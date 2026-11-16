@@ -63,6 +63,15 @@ while ((Get-Date) -lt $end) {
   $text = if (Test-Path $out) { Get-Content -Raw -Encoding UTF8 $out } else { "" }
   $tail = if ($text.Length -gt 400) { $text.Substring($text.Length - 400) } else { $text }
 
+  if ($text -match '(?i)Failed to authenticate|OAuth session expired|Invalid API key|Please run /login|not logged in') {
+    $stopReason = "Claude Code no tiene la sesion iniciada"
+    Log $stopReason
+    Notify "Turno nocturno detenido" "Claude Code no tiene la sesion iniciada. Abre una terminal, ejecuta claude y haz /login." "high"
+    break
+  }
+  if ($text -match '(?i)has not been trusted') {
+    Log "Aviso: la carpeta no es de confianza; se ignoran los permisos permitidos de .claude/settings.json."
+  }
   if ($text -match '(?i)weekly (usage )?limit|limite semanal') {
     $stopReason = "limite semanal alcanzado"
     Log $stopReason

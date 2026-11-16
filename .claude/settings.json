@@ -53,9 +53,9 @@
       "PowerShell(Remove-Item *C:\\*)", "PowerShell(Remove-Item *..\\*)", "PowerShell(Remove-Item *~*)",
       "PowerShell(Remove-Item *$HOME*)", "PowerShell(Remove-Item *$env:*)",
 
-      "Edit(//c/Users/VJ/Documents/VRVC*)", "Write(//c/Users/VJ/Documents/VRVC*)",
-      "Edit(//c/Users/VJ/Documents/src/**)", "Write(//c/Users/VJ/Documents/src/**)",
-      "Edit(//c/Users/VJ/Documents/VRVC_ST/**)", "Write(//c/Users/VJ/Documents/VRVC_ST/**)"
+      "Edit(//c/Users/VJ/Documents/VRVC*)",
+      "Edit(//c/Users/VJ/Documents/src/**)",
+      "Edit(//c/Users/VJ/Documents/VRVC_ST/**)"
     ]
   },
   "hooks": {
