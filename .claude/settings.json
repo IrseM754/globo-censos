@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read", "Edit", "Write", "Glob", "Grep", "WebFetch", "WebSearch",
+
+      "Bash(git status:*)", "Bash(git diff:*)", "Bash(git log:*)", "Bash(git show:*)",
+      "Bash(git add:*)", "Bash(git commit:*)", "Bash(git checkout:*)", "Bash(git switch:*)",
+      "Bash(git branch:*)", "Bash(git restore:*)", "Bash(git stash:*)", "Bash(git mv:*)",
+      "Bash(git rm:*)", "Bash(git rev-parse:*)", "Bash(git ls-files:*)", "Bash(git tag:*)",
+      "PowerShell(git status *)", "PowerShell(git diff *)", "PowerShell(git log *)", "PowerShell(git show *)",
+      "PowerShell(git add *)", "PowerShell(git commit *)", "PowerShell(git checkout *)", "PowerShell(git switch *)",
+      "PowerShell(git branch *)", "PowerShell(git restore *)", "PowerShell(git stash *)", "PowerShell(git mv *)",
+      "PowerShell(git rm *)", "PowerShell(git rev-parse *)", "PowerShell(git ls-files *)",
+
+      "Bash(python -m venv .venv:*)", "Bash(py -m venv .venv:*)",
+      "Bash(.venv/Scripts/python:*)", "Bash(.venv/Scripts/python.exe:*)",
+      "Bash(.venv/Scripts/pip:*)", "Bash(.venv/Scripts/pip.exe:*)", "Bash(.venv/Scripts/pytest:*)",
+      "PowerShell(python -m venv .venv*)", "PowerShell(py -m venv .venv*)",
+      "PowerShell(.venv\\Scripts\\python *)", "PowerShell(.venv\\Scripts\\python.exe *)",
+      "PowerShell(.venv\\Scripts\\pip *)", "PowerShell(.venv\\Scripts\\pip.exe *)", "PowerShell(.venv\\Scripts\\pytest *)",
+
+      "Bash(npm:*)", "Bash(npx:*)", "PowerShell(npm *)", "PowerShell(npx *)",
+
+      "Bash(curl:*)", "Bash(curl.exe:*)", "Bash(wget:*)",
+      "PowerShell(curl.exe *)", "PowerShell(Invoke-WebRequest *)",
+
+      "Bash(unzip:*)", "Bash(tar:*)", "Bash(gunzip:*)", "Bash(7z:*)",
+      "PowerShell(Expand-Archive *)", "PowerShell(tar *)",
+
+      "Bash(ls:*)", "Bash(mkdir:*)", "Bash(cat:*)", "Bash(head:*)", "Bash(tail:*)", "Bash(wc:*)",
+      "Bash(find:*)", "Bash(grep:*)", "Bash(sort:*)", "Bash(cp:*)", "Bash(mv:*)", "Bash(touch:*)", "Bash(echo:*)",
+      "PowerShell(Get-ChildItem *)", "PowerShell(New-Item *)", "PowerShell(Get-Content *)", "PowerShell(Copy-Item *)", "PowerShell(Move-Item *)",
+
+      "Bash(docker run:*)", "Bash(docker pull:*)", "Bash(docker images:*)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File scripts/notify.ps1:*)",
+      "PowerShell(powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\notify.ps1 *)",
+      "PowerShell(.\\scripts\\notify.ps1 *)"
+    ],
+    "deny": [
+      "Bash(sudo:*)", "Bash(*sudo *)", "Bash(runas:*)",
+      "PowerShell(*-Verb RunAs*)", "PowerShell(runas *)", "PowerShell(*sudo *)",
+
+      "Bash(git push --force:*)", "Bash(git push -f:*)", "Bash(git push *--force*)", "Bash(git push * -f*)",
+      "Bash(git push --force-with-lease:*)",
+      "PowerShell(git push *--force*)", "PowerShell(git push * -f*)",
+      "Bash(git reset --hard:*)", "Bash(git reset * --hard*)", "PowerShell(git reset *--hard*)",
+      "Bash(git clean:*)", "PowerShell(git clean *)",
+
+      "Bash(rm -rf /*)", "Bash(rm -rf ~*)", "Bash(rm -rf ..*)", "Bash(rm -rf C:*)", "Bash(rm -rf /c/*)",
+      "Bash(rm -rf $HOME*)", "Bash(rm * ../*)", "Bash(rm * /c/*)", "Bash(rm * C:*)",
+      "PowerShell(Remove-Item *C:\\*)", "PowerShell(Remove-Item *..\\*)", "PowerShell(Remove-Item *~*)",
+      "PowerShell(Remove-Item *$HOME*)", "PowerShell(Remove-Item *$env:*)",
+
+      "Edit(//c/Users/VJ/Documents/VRVC*)", "Write(//c/Users/VJ/Documents/VRVC*)",
+      "Edit(//c/Users/VJ/Documents/src/**)", "Write(//c/Users/VJ/Documents/src/**)",
+      "Edit(//c/Users/VJ/Documents/VRVC_ST/**)", "Write(//c/Users/VJ/Documents/VRVC_ST/**)"
+    ]
+  },
+  "hooks": {
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"$CLAUDE_PROJECT_DIR/scripts/notify.ps1\" -Hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

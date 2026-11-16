@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+logs/
+tiles/*.pmtiles
+web/dist/
+__pycache__/

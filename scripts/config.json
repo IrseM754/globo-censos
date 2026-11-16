@@ -1,0 +1,11 @@
+{
+  "ntfyServer": "https://ntfy.sh",
+  "ntfyTopic": "globo-noche-x7q4m2p9",
+  "speakFromHour": 8,
+  "speakUntilHour": 23,
+  "model": "sonnet",
+  "maxTasksPerSession": 3,
+  "shiftEnd": "07:00",
+  "maxTurnsPerSession": 200,
+  "usageLimitRetryMinutes": 15
+}
