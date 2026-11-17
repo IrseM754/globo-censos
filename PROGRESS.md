@@ -146,3 +146,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Canadá: fronteras 2021 desbloqueadas vía ArcGIS REST oficial de StatCan (sin Cloudflare); tablas del censo siguen bloqueadas (Q6 actualizada). Nueva Q9 (título público, no bloquea).
 - Fase 3 desbloqueada para el turno: la interfaz se puede desarrollar con una fuente GeoJSON mientras Docker no arranque.
 - Problemas: ninguno nuevo. Docker sigue pendiente del usuario.
+
+### Sesión nocturna 2026-11-17 (continuación Fase 1b)
+- Tareas hechas: E4 (`config/categories.yaml`, 725 categorías, validador comprueba el YAML), E5 (`name`/`name_en` con Wikidata CC0), E6 (`i18n/en.json` + `t()`).
+- Commits: b3ae25b (E4), 3d88044 (E5), 2840a8b (E6). Tests 12/12, validador OK en los 7 ficheros, `npm run build` OK.
+- Pendiente: E7 (README en inglés). Sin preguntas nuevas. Problemas: ninguno (la sandbox bloquea heredocs con llaves; se usaron las herramientas de edición).
