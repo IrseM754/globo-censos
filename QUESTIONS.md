@@ -56,3 +56,21 @@ C) Paleta por familia de categorías (grupos de etnias/religiones/lenguas empare
 Recomendación: A.
 Respuesta: C — paleta por familias, inspirada en los colores de los mapas de cultura y religión de Europa Universalis IV.
 Pendiente antes de implementar (Fase 3): proponer en este fichero la lista concreta de familias y su color para aprobación explícita, como exige la regla 3 (toda agrupación de categorías étnicas/religiosas/lingüísticas necesita aprobación, aunque sea solo para el color).
+
+## Q6 — Fronteras de Canadá (divisiones censales): portal bloqueado por Cloudflare · ABIERTA · 2026-11-17
+Contexto: el portal de StatCan para las fronteras de divisiones censales (CD) 2021
+(`www12.statcan.gc.ca/.../boundary-limites/files-fichiers/lcd_000b21a_e.zip`) esta protegido por
+un reto de Cloudflare (`Cf-Mitigated: challenge`) que bloquea la descarga automatica (curl/requests
+con y sin cabeceras de navegador -> 403). No encontre un mirror alternativo sin ese bloqueo en una
+primera busqueda (open.canada.ca, www150.statcan.gc.ca).
+Opciones:
+A) Lo descargas tu una vez a mano desde el navegador (pagina "Census Divisions", formato shapefile,
+   ArcGIS, 2021) y lo dejas en `data/raw/canada/statcan/lcd_000b21a_e.zip`; el agente escribe el
+   SOURCE.md y el transform a partir de ahi.
+B) El agente investiga el Web Data Service (WDS) de StatCan u otra API que pueda dar las geometrias
+   sin el bloqueo — mas trabajo, sin garantia de que exista para geometria (normalmente el WDS es
+   para tablas, no shapefiles).
+C) Aplazar Canada hasta encontrar otra via; seguir con EE. UU./Europa mientras tanto.
+Recomendación: A (lo más rápido y fiable) — es una descarga puntual, no recurrente, salvo que
+Statcan actualice la version de fronteras en el futuro (poco frecuente, censo cada 5 años).
+Respuesta:

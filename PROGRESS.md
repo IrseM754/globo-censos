@@ -20,15 +20,15 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 
 ## Fase 2 — Norteamérica
 (Niveles múltiples por país — Q3. Variables separadas por modo — Q2: cada tabla es un modo de mapa propio.)
-- [ ] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md — nivel prioritario
-- [ ] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable
+- [x] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md — nivel prioritario — `pipeline/download_boundaries_us_counties.py` + `transform_boundaries_us.py`, CB2024, 3235 condados y equivalentes
+- [x] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable — mismo script, 56 estados+DC+territorios
 - [ ] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"]
 - [ ] EE. UU.: ACS — ascendencia (B04006) [modo "Etnicidad" separado — Q2]
 - [ ] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"]
 - [ ] EE. UU.: investigar si existe tabla de nacionalidad/ciudadanía por país a nivel condado; si no, anotar "sin datos" en ese modo para EE. UU.
 - [ ] EE. UU.: ACS — lengua hablada en casa (C16001/B16001) [modo "Idioma"]
 - [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"]
-- [ ] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional)
+- [ ] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional) — **BLOQUEADA** (Q6: portal de StatCan protegido por un reto de Cloudflare, descarga automática imposible por ahora)
 - [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"]
 - [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"]
 - [ ] Canadá: censo 2021 — religión por CD [modo "Religión"]
