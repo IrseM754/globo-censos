@@ -57,7 +57,7 @@ Recomendación: A.
 Respuesta: C — paleta por familias, inspirada en los colores de los mapas de cultura y religión de Europa Universalis IV.
 Pendiente antes de implementar (Fase 3): proponer en este fichero la lista concreta de familias y su color para aprobación explícita, como exige la regla 3 (toda agrupación de categorías étnicas/religiosas/lingüísticas necesita aprobación, aunque sea solo para el color).
 
-## Q6 — Fronteras de Canadá (divisiones censales): portal bloqueado por Cloudflare · ABIERTA · 2026-11-17
+## Q6 — Canadá: portal de StatCan bloqueado por Cloudflare · ABIERTA (solo tablas; fronteras resueltas) · 2026-11-17
 Contexto: el portal de StatCan para las fronteras de divisiones censales (CD) 2021
 (`www12.statcan.gc.ca/.../boundary-limites/files-fichiers/lcd_000b21a_e.zip`) esta protegido por
 un reto de Cloudflare (`Cf-Mitigated: challenge`) que bloquea la descarga automatica (curl/requests
@@ -73,6 +73,20 @@ B) El agente investiga el Web Data Service (WDS) de StatCan u otra API que pueda
 C) Aplazar Canada hasta encontrar otra via; seguir con EE. UU./Europa mientras tanto.
 Recomendación: A (lo más rápido y fiable) — es una descarga puntual, no recurrente, salvo que
 Statcan actualice la version de fronteras en el futuro (poco frecuente, censo cada 5 años).
+**Actualización 2026-11-17 02:15 (sesión interactiva)**: las **fronteras quedan resueltas sin acción tuya**. El servicio
+ArcGIS REST oficial de StatCan (`geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer`)
+sirve las mismas Digital Boundary Files 2021 sin Cloudflare → `pipeline/download_boundaries_canada.py` +
+`transform_boundaries_canada.py` (293 divisiones censales + 13 provincias/territorios, `CA2021`).
+Sigue bloqueado lo de las **tablas del censo** (origen étnico, lengua materna, religión, lugar de nacimiento por CD):
+`www12.statcan.gc.ca` (Cloudflare) y `www150.statcan.gc.ca` incluida la API WDS (`/t1/wds/rest/...`, 403 de nginx
+también con POST y sin cabeceras de navegador) rechazan la descarga automática.
+Opciones para las tablas:
+A) Descargas tú a mano una vez el "Census Profile 2021, comprehensive download" a nivel de división censal
+   (CSV, catálogo 98-401-X2021…; página "Census Profile → Download data") y lo dejas en `data/raw/canada/census2021_profile/`;
+   el agente escribe SOURCE.md y el transform a partir de ahí.
+B) El agente busca otra vía automática (p. ej. el CKAN de open.canada.ca o un mirror oficial) — sin garantías.
+C) Aplazar Canadá.
+Recomendación: A (descarga puntual: el censo es quinquenal). Mientras tanto el turno prueba B como mucho 30 min.
 Respuesta:
 
 ## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · ABIERTA · 2026-11-17
@@ -101,4 +115,12 @@ Propuesta (hex orientativos, estilo EU4):
 - Religión: cristianas (católica/ortodoxa/protestante), islam, judaísmo, religiones orientales, sin religión; se concretará al cargar el primer censo con religión.
 Opciones: A) Aprobar tal cual. B) Aprobar con cambios (indícalos). C) Sin agrupar: un color por categoría y gris para el resto (contradice Q5).
 Recomendación: A para B03002, C16001 y B05006 (agrupaciones ya publicadas por el Census); B para ascendencia: la asignación concreta de las 106 categorías a familias se propondrá en `data/palette/ancestry_families.csv` para que la revises.
+Respuesta:
+
+## Q9 — Título público de la web (en inglés) · ABIERTA · 2026-11-17
+Contexto: con la decisión de publicar en inglés, la web necesita un título visible (pestaña del navegador, cabecera,
+README). El nombre interno del repo es `globo-censos`. No bloquea nada: se usa un título provisional desde
+`web/src/i18n/en.json` (clave `app.title`) y cambiarlo es editar una línea.
+Opciones: A) "Census Globe" (provisional). B) "Atlas of Origins". C) Otro (indícalo).
+Recomendación: A como provisional hasta que decidas.
 Respuesta:

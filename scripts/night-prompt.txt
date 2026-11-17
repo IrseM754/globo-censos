@@ -3,7 +3,7 @@ Eres el agente del turno nocturno del proyecto globo-censos. El usuario no esta 
 1. Lee CLAUDE.md (reglas obligatorias), PROGRESS.md y QUESTIONS.md. Aplica primero las respuestas marcadas RESPONDIDA.
 2. Comprueba que estas en la rama `night` (git branch --show-current). Si no, cambia a ella. Nunca hagas commit en main ni push.
 3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez, por orden: la primera pendiente que no este BLOQUEADA ni ATASCADA.
-   - Cada tarea termina con PROGRESS.md actualizado y un commit propio en `night` (mensaje: "<fase>: <tarea>").
+   - Cada tarea termina con PROGRESS.md actualizado y un commit propio en `night`. Mensaje de commit EN INGLES: "Phase <n>: <task>" (ver CLAUDE.md, "Idioma de publicacion").
    - Si necesitas una decision del usuario: pregunta en QUESTIONS.md (contexto, opciones, recomendacion), marca la tarea BLOQUEADA, avisa con
      powershell -NoProfile -ExecutionPolicy Bypass -File scripts/notify.ps1 -Title "Pregunta nueva" -Message "<resumen>"
      y pasa a otra tarea.

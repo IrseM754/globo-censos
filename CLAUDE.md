@@ -15,6 +15,16 @@ El panel indica siempre qué variable exacta del censo es. Si un país publica *
 
 Estilo de mapa tipo gran estrategia: cada región con el color de su categoría mayoritaria, rayada con el color de la secundaria a partir de un **umbral de activación (10 % por defecto, igual para las tres capas)**; por encima del umbral, la intensidad del rayado (densidad/opacidad) **crece de forma progresiva** con la proporción de la categoría secundaria — no es un rayado binario de intensidad fija. El panel muestra siempre el desglose **completo** tal como lo publica el censo; el color del mapa, cuando hay muchas categorías pequeñas, usa una **paleta por familias** (categorías étnicas/lingüísticas/religiosas emparentadas en el mismo tono), inspirada en los colores de los mapas de cultura y religión de Europa Universalis IV — la lista concreta de familias y sus colores necesita aprobación explícita en QUESTIONS.md antes de implementarse (regla 3). Al hacer clic, un panel con el desglose completo, el año y la fuente. Los datos se actualizan solos cuando las fuentes oficiales publican versiones nuevas.
 
+## Idioma de publicación (decisión del usuario, 2026-11-17) — obligatorio
+El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las nocturnas:
+- **Toda la web en inglés**: interfaz, leyendas, panel de desglose, nombres de capas y modos, mensajes de "no data", página de metodología y fuentes.
+- **Textos de la interfaz en un fichero de traducción aparte** (`web/src/i18n/en.json`), nunca escritos a mano en el código, aunque de momento solo haya inglés.
+- **Categorías** (etnias, religiones, lenguas, países…): se muestra el nombre en inglés y se guarda también el original **tal como lo publica el censo** (regla 3), ambos en `config/categories.yaml`. Los datos procesados (`category`) siguen guardando el nombre original; la traducción se aplica al mostrar. Si una traducción no es obvia o es sensible (etnónimos, religiones, territorios disputados), **preguntar en QUESTIONS.md** y no inventarla. Si el censo ya publica en inglés, el nombre inglés es el mismo.
+- **Regiones**: nombre oficial (como en Eurostat/GISCO o en cada censo) y, si existe, el exónimo inglés habitual (p. ej. "Bavaria" para Bayern). Columnas `name` y `name_en` en los catálogos `data/boundaries/*.regions.csv` (`name_en` vacío = se muestra `name`). Los exónimos salen de una fuente descargada y citada (p. ej. etiquetas inglesas de Wikidata por código NUTS), no de memoria.
+- **Marca de hueco en los datos**: la categoría `no data` (antes `sin datos`).
+- **Código, comentarios, docstrings, mensajes de commit, README, SOURCE.md y documentación pública: en inglés**, pensando en que el repositorio pueda publicarse.
+- **Siguen en español**: PROGRESS.md, QUESTIONS.md, CLAUDE.md, los avisos (`notify.ps1`) y las respuestas al usuario.
+
 ## Arquitectura
 ```
 data/raw/<pais>/<fuente>/        ficheros descargados tal cual + SOURCE.md
@@ -52,14 +62,14 @@ Cada combinación visible de (`layer`, `variable`) es un **modo de mapa** indepe
 ### Validador (`pipeline/validate.py`) — obligatorio antes de cada commit con datos
 - Las proporciones de cada (región, capa, variable, año) suman 1 (tolerancia 0,005), incluida la categoría residual publicada.
 - Códigos de región válidos para su `boundary_version`.
-- Ninguna región de la geometría falta en los datos (o está marcada explícitamente "sin datos").
+- Ninguna región de la geometría falta en los datos (o está marcada explícitamente con la categoría `no data`).
 - Sin duplicados de (region_id, layer, variable, year, category).
 - Cada `source_id` tiene su SOURCE.md.
 
 ## Reglas (obligatorias)
 1. **Ninguna cifra se escribe a mano ni sale de la memoria del modelo.** Todo dato viene de un fichero descargado de una fuente oficial, con un `SOURCE.md` junto al fichero (URL, fecha de descarga, licencia, año de referencia) y un script reproducible que lo transforma.
 2. Formato común largo y validador verde antes de cada commit que toque datos.
-3. **Nombres de categorías tal como los publica cada censo.** Cualquier agrupación de categorías étnicas, religiosas o lingüísticas requiere aprobación del usuario → pregunta en QUESTIONS.md. Los huecos se marcan "sin datos", **nunca se estiman**.
+3. **Nombres de categorías tal como los publica cada censo.** Cualquier agrupación de categorías étnicas, religiosas o lingüísticas requiere aprobación del usuario → pregunta en QUESTIONS.md. Los huecos se marcan con la categoría `no data`, **nunca se estiman**.
 4. **Una tarea cada vez, un commit por tarea, en la rama `night`.** Nunca `git push --force`, nunca commit en `main`, nunca `sudo`/elevación, **nunca tocar nada fuera de esta carpeta** (en particular, el proyecto del gemelo digital VRVC: `C:\Users\VJ\Documents\VRVC.project`, `src\`, `VRVC_ST\`). Python siempre desde `.venv\Scripts\python.exe`; nunca `pip install` en el Python global.
 5. Si algo falla 3 veces → marcar la tarea como **ATASCADA** en PROGRESS.md (con el motivo) y seguir con otra. Máximo unas 2 horas por país; si un portal es imposible, preguntar en QUESTIONS.md y pasar al siguiente.
 6. Si hace falta una decisión del usuario: escribirla en **QUESTIONS.md** (contexto, opciones, recomendación), marcar la tarea **BLOQUEADA**, avisar con `scripts/notify.ps1` y seguir con otra tarea. No esperar.
