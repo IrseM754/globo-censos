@@ -19,7 +19,10 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [ ] Prueba de punta a punta con un único país pequeño — bloqueada por Docker/tippecanoe (ver Fase 0)
 
 ## Fase 2 — Norteamérica
-(Niveles múltiples por país — Q3. Variables separadas por modo — Q2: cada tabla es un modo de mapa propio.)
+(Niveles múltiples por país — Q3. Variables separadas por modo — Q2: cada tabla es un modo de mapa propio.
+La API de ACS del Census funciona sin clave para volúmenes pequeños; si algún script la necesita,
+NUNCA escribirla en el código ni en un fichero versionado — pedirla al usuario y guardarla en una
+variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md si hace falta.)
 - [x] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md — nivel prioritario — `pipeline/download_boundaries_us_counties.py` + `transform_boundaries_us.py`, CB2024, 3235 condados y equivalentes
 - [x] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable — mismo script, 56 estados+DC+territorios
 - [ ] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"]
@@ -85,3 +88,12 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Fase 1 esquema + validador con tests; hook pre-commit verificado; `build_tiles.py` (parcial).
 - Commits: a807882, 7a7b9b4, y el de build_tiles (ver git log).
 - Problemas: Docker sigue sin arrancar, así que tippecanoe no se pudo probar. Siguiente tarea pendiente: `web/` (Vite + TS + MapLibre).
+
+### 2026-11-17 (tarde/noche) — sesión interactiva, continuación
+- Corregido un bug real en `night-shift.ps1`: el detector de `SIN_TAREAS` hacía match por subcadena y se disparaba con frases como "SIN_TAREAS no aplica" (pasó exactamente eso en la sesión de prueba de 15 min), parando el turno aunque quedaran tareas. Ahora compara la última línea exacta.
+- Corregido otro bug real: esta sesión de Windows tenía cacheado el PATH de antes de instalar Node.js; cualquier proceso hijo (incluido uno lanzado por el Programador de tareas sin relogin) heredaría ese PATH obsoleto y `npm` fallaría al llegar a la tarea de `web/`. `night-shift.ps1` ahora relee el PATH del registro al arrancar.
+- `web/` (Vite + TS + MapLibre, modo globo): hecho, con otro bug real encontrado y corregido (ver Fase 1) — la URL del worker de MapLibre tras el build de Vite apuntaba a un chunk inexistente. Verificado visualmente con Chromium headless + Playwright (sin errores de consola; la curvatura de la esfera se confirmó con un polígono de prueba, luego retirado).
+- Fronteras descargadas con SOURCE.md: NUTS2024 (GISCO, Europa, 1798 regiones) y CB2024 condados+estados (Census, EE. UU., 3235+56 regiones). Canadá bloqueada por un reto de Cloudflare en StatCan (Q6, aviso enviado).
+- Commits: `5a5ec73`, `cae6ace`, `6c8f676`, `dec938f`, `dd17132` (ver `git log`).
+- Decisiones del usuario sobre modos de mapa, niveles geográficos, umbral y paleta registradas en QUESTIONS.md (Q1-Q5, todas RESPONDIDA salvo el detalle pendiente de Q5).
+- Pendiente para mañana: que el usuario arranque Docker Desktop (Fase 0) y resuelva Q6 (Canadá) descargando el zip a mano.
