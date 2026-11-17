@@ -1,3 +1,21 @@
 {
-  "app.title": "Census Globe"
+  "app.title": "Census Globe",
+  "modes.heading": "Map mode",
+  "kind.birthplace": "Place of birth",
+  "kind.ethnicity": "Ethnicity",
+  "kind.nationality": "Nationality",
+  "kind.language": "Language",
+  "kind.religion": "Religion",
+  "kind.none": "No official data",
+  "mode.us.birthplace": "Foreign-born by country of birth",
+  "mode.us.race": "Race and Hispanic origin",
+  "mode.us.ancestry": "Ancestry",
+  "mode.us.citizenship": "Citizenship status",
+  "mode.us.language": "Language spoken at home",
+  "variable.B05006": "ACS 5-year table B05006 (Place of Birth for the Foreign-Born Population)",
+  "variable.B03002": "ACS 5-year table B03002 (Hispanic or Latino Origin by Race)",
+  "variable.B04006": "ACS 5-year table B04006 (People Reporting Ancestry)",
+  "variable.B05001": "ACS 5-year table B05001 (Nativity and Citizenship Status)",
+  "variable.C16001": "ACS 5-year table C16001 (Language Spoken at Home)",
+  "dev.loading": "Loading development data…"
 }

@@ -2,7 +2,7 @@
  * Runtime hatch pattern images for MapLibre `fill-pattern` (diagonal stripes).
  * Density grows with `level` (1..HATCH_LEVELS): thicker stripes, tighter spacing.
  */
-import { HATCH_LEVELS } from "./styling";
+import { HATCH_LEVELS } from "./styling.ts";
 
 export const PATTERN_SIZE = 16;
 

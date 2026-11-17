@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, addProtocol, setWorkerUrl, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -8,6 +8,9 @@ import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { Protocol } from "pmtiles";
 import "./style.css";
 import { t } from "./i18n";
+import { DEFAULT_THRESHOLD } from "./styling";
+import { MODE_KINDS, US_MODES, paintFor, type MapMode } from "./modes";
+import { NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, NODATA_PATTERN_ID, drawHatch, drawNoDataHatch } from "./hatch";
 
 document.title = t("app.title");
 setWorkerUrl(maplibreWorkerUrl);
@@ -17,27 +20,114 @@ setWorkerUrl(maplibreWorkerUrl);
 const protocol = new Protocol();
 addProtocol("pmtiles", protocol.tile);
 
-// TODO(Phase 1 end / Phase 3): once pipeline/build_tiles.py can produce a real
-// .pmtiles (waiting for Docker/tippecanoe to start, see PROGRESS.md), add the
-// pmtiles://<path> vector source and the fill + hatch layers per map mode here.
-// For now it only checks that the globe renders.
+// Until a real PMTiles exists (Docker/tippecanoe, see PROGRESS.md) the data comes from a
+// development GeoJSON built by pipeline/build_dev_geojson.py (git-ignored).
+const DEV_URL = "/dev/us_states.geojson";
+const SOURCE_ID = "regions";
+
 const style: StyleSpecification = {
   version: 8,
   projection: { type: "globe" },
   sources: {},
-  layers: [
-    {
-      id: "background",
-      type: "background",
-      paint: { "background-color": "#0a1a2a" },
-    },
-  ],
+  layers: [{ id: "background", type: "background", paint: { "background-color": "#0a1a2a" } }],
 };
 
-new MapLibreMap({
-  container: "map",
-  style,
-  center: [10, 35],
-  zoom: 0,
-  minZoom: 0,
+const map = new MapLibreMap({ container: "map", style, center: [-98, 38], zoom: 1.5, minZoom: 0 });
+
+let currentMode: MapMode = US_MODES[1];
+let threshold = DEFAULT_THRESHOLD;
+interface DevCollection {
+  type: "FeatureCollection";
+  features: { type: "Feature"; geometry: unknown; properties: Record<string, unknown> }[];
+}
+let geojson: DevCollection | null = null;
+const registered = new Set<string>();
+
+function ensurePattern(id: string, color: string, level: number): void {
+  if (registered.has(id) || map.hasImage(id)) return;
+  map.addImage(id, drawHatch(color, level));
+  registered.add(id);
+}
+
+/** Recompute the paint properties of every feature for the current mode and threshold. */
+function repaint(): void {
+  if (!geojson) return;
+  for (const f of geojson.features) {
+    const p = paintFor(f.properties?.[currentMode.key], threshold);
+    if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
+    Object.assign(f.properties!, {
+      fill: p.fill,
+      pattern: p.pattern,
+      hatchOpacity: p.hatchOpacity,
+    });
+  }
+  (map.getSource(SOURCE_ID) as GeoJSONSource).setData(geojson);
+}
+
+function buildModeSelector(): void {
+  const panel = document.getElementById("modes")!;
+  const heading = document.createElement("h2");
+  heading.textContent = t("modes.heading");
+  panel.append(heading);
+  for (const kind of MODE_KINDS) {
+    const group = document.createElement("div");
+    group.className = "mode-group";
+    const title = document.createElement("div");
+    title.className = "mode-kind";
+    title.textContent = t(`kind.${kind}`);
+    group.append(title);
+    const modes = US_MODES.filter((m) => m.kind === kind);
+    if (modes.length === 0) {
+      // No official data for this variable in the loaded country: shown disabled.
+      const none = document.createElement("button");
+      none.disabled = true;
+      none.textContent = t("kind.none");
+      group.append(none);
+    }
+    for (const mode of modes) {
+      const b = document.createElement("button");
+      b.textContent = t(mode.label);
+      b.title = t(mode.variableLabel);
+      b.dataset.mode = mode.key;
+      b.setAttribute("aria-pressed", String(mode.key === currentMode.key));
+      b.addEventListener("click", () => {
+        currentMode = mode;
+        panel.querySelectorAll<HTMLButtonElement>("button[data-mode]").forEach((el) =>
+          el.setAttribute("aria-pressed", String(el.dataset.mode === mode.key)),
+        );
+        repaint();
+      });
+      group.append(b);
+    }
+    panel.append(group);
+  }
+}
+
+map.on("load", async () => {
+  map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
+  registered.add(NODATA_PATTERN_ID);
+  ensurePattern(`hatch:${NODATA_HATCH_COLOR}:${NODATA_HATCH_LEVEL}`, NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
+  geojson = await (await fetch(DEV_URL)).json();
+  map.addSource(SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({
+    id: "regions-fill",
+    type: "fill",
+    source: SOURCE_ID,
+    paint: { "fill-color": ["get", "fill"] },
+  });
+  map.addLayer({
+    id: "regions-hatch",
+    type: "fill",
+    source: SOURCE_ID,
+    filter: ["!=", ["get", "pattern"], ""],
+    paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
+  });
+  map.addLayer({
+    id: "regions-outline",
+    type: "line",
+    source: SOURCE_ID,
+    paint: { "line-color": "#0a1a2a", "line-width": 0.5 },
+  });
+  buildModeSelector();
+  repaint();
 });
