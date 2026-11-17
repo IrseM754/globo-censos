@@ -47,10 +47,11 @@ def transform_one(zip_name: str, level: str) -> None:
                 "level": level,
                 "boundary_version": BOUNDARY_VERSION,
                 "name": row.get("NAME"),
+                "name_en": "",  # the official name is already English
                 "state_fp": row.get("STATEFP"),
             },
         })
-        catalog_rows.append((BOUNDARY_VERSION, level, region_id))
+        catalog_rows.append((BOUNDARY_VERSION, level, region_id, row.get("NAME"), ""))
 
     geo_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{level}.geojson"
     geo_path.write_text(
@@ -62,7 +63,7 @@ def transform_one(zip_name: str, level: str) -> None:
     csv_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{level}.regions.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["boundary_version", "level", "region_id"])
+        w.writerow(["boundary_version", "level", "region_id", "name", "name_en"])
         w.writerows(catalog_rows)
     print(f"Saved: {csv_path} ({len(catalog_rows)} rows)")
 

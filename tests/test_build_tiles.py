@@ -35,3 +35,12 @@ def test_nodata_and_geojson_join():
     assert json.loads(out[0]["properties"][k])["cats"][0][0] == "A"
     assert json.loads(out[1]["properties"][k])["nodata"] is True
     assert k not in out[2]["properties"]
+
+
+def test_region_names_propagate():
+    props = dict(region_id="1", name="Bayern", name_en="Bavaria")
+    geom = dict(type="FeatureCollection",
+                features=[dict(type="Feature", geometry=None, properties=props)])
+    out = bt.build_geojson(geom, pd.DataFrame([row("1", "A", 1, 1.0)]))["features"][0]
+    assert out["properties"]["name"] == "Bayern"
+    assert out["properties"]["name_en"] == "Bavaria"

@@ -21,12 +21,27 @@ BOUNDARY_VERSION = "NUTS2024"
 LEVEL_BY_CODE = {0: "NUTS0", 1: "NUTS1", 2: "NUTS2", 3: "NUTS3"}
 
 
+LABELS_PATH = ROOT / "data" / "raw" / "wikidata" / "nuts_labels" / "nuts_labels_en.json"
+
+
+def load_english_labels() -> dict[str, str]:
+    """{NUTS code: English label} from the Wikidata download (empty if missing)."""
+    if not LABELS_PATH.is_file():
+        print(f"Warning: {LABELS_PATH} missing; name_en left empty")
+        return {}
+    labels: dict[str, str] = {}
+    for b in json.loads(LABELS_PATH.read_text(encoding="utf-8"))["results"]["bindings"]:
+        labels.setdefault(b["code"]["value"], b["label"]["value"])
+    return labels
+
+
 def main() -> int:
     if not RAW_PATH.is_file():
         print(f"Missing {RAW_PATH}; run pipeline/download_boundaries_gisco.py first")
         return 1
 
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
+    labels = load_english_labels()
     out_features = []
     catalog_rows = []
     for f in raw["features"]:
@@ -35,6 +50,9 @@ def main() -> int:
         if level is None:
             continue
         region_id = p["NUTS_ID"]
+        name = p.get("NUTS_NAME") or p.get("NAME_LATN")
+        en = labels.get(region_id, "")
+        name_en = en if en and en != name else ""  # only when it differs from the official name
         out_features.append({
             "type": "Feature",
             "geometry": f["geometry"],
@@ -42,11 +60,12 @@ def main() -> int:
                 "region_id": region_id,
                 "level": level,
                 "boundary_version": BOUNDARY_VERSION,
-                "name": p.get("NAME_LATN"),
+                "name": name,
+                "name_en": name_en,
                 "country": p.get("CNTR_CODE"),
             },
         })
-        catalog_rows.append((BOUNDARY_VERSION, level, region_id))
+        catalog_rows.append((BOUNDARY_VERSION, level, region_id, name, name_en))
 
     BOUNDARIES_DIR.mkdir(parents=True, exist_ok=True)
     geo_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}.geojson"
@@ -59,7 +78,7 @@ def main() -> int:
     csv_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}.regions.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["boundary_version", "level", "region_id"])
+        w.writerow(["boundary_version", "level", "region_id", "name", "name_en"])
         w.writerows(catalog_rows)
     print(f"Saved: {csv_path} ({len(catalog_rows)} rows)")
     return 0

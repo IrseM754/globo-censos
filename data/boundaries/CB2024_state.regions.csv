@@ -1,57 +1,57 @@
-boundary_version,level,region_id
-CB2024,state,35
-CB2024,state,46
-CB2024,state,06
-CB2024,state,21
-CB2024,state,01
-CB2024,state,13
-CB2024,state,05
-CB2024,state,42
-CB2024,state,29
-CB2024,state,08
-CB2024,state,49
-CB2024,state,40
-CB2024,state,47
-CB2024,state,56
-CB2024,state,18
-CB2024,state,25
-CB2024,state,16
-CB2024,state,02
-CB2024,state,32
-CB2024,state,17
-CB2024,state,50
-CB2024,state,27
-CB2024,state,38
-CB2024,state,19
-CB2024,state,33
-CB2024,state,10
-CB2024,state,11
-CB2024,state,66
-CB2024,state,60
-CB2024,state,09
-CB2024,state,30
-CB2024,state,04
-CB2024,state,31
-CB2024,state,53
-CB2024,state,72
-CB2024,state,48
-CB2024,state,39
-CB2024,state,55
-CB2024,state,41
-CB2024,state,28
-CB2024,state,37
-CB2024,state,51
-CB2024,state,54
-CB2024,state,22
-CB2024,state,36
-CB2024,state,26
-CB2024,state,20
-CB2024,state,12
-CB2024,state,78
-CB2024,state,34
-CB2024,state,24
-CB2024,state,45
-CB2024,state,23
-CB2024,state,15
-CB2024,state,69
-CB2024,state,44
+boundary_version,level,region_id,name,name_en
+CB2024,state,35,New Mexico,
+CB2024,state,46,South Dakota,
+CB2024,state,06,California,
+CB2024,state,21,Kentucky,
+CB2024,state,01,Alabama,
+CB2024,state,13,Georgia,
+CB2024,state,05,Arkansas,
+CB2024,state,42,Pennsylvania,
+CB2024,state,29,Missouri,
+CB2024,state,08,Colorado,
+CB2024,state,49,Utah,
+CB2024,state,40,Oklahoma,
+CB2024,state,47,Tennessee,
+CB2024,state,56,Wyoming,
+CB2024,state,18,Indiana,
+CB2024,state,25,Massachusetts,
+CB2024,state,16,Idaho,
+CB2024,state,02,Alaska,
+CB2024,state,32,Nevada,
+CB2024,state,17,Illinois,
+CB2024,state,50,Vermont,
+CB2024,state,27,Minnesota,
+CB2024,state,38,North Dakota,
+CB2024,state,19,Iowa,
+CB2024,state,33,New Hampshire,
+CB2024,state,10,Delaware,
+CB2024,state,11,District of Columbia,
+CB2024,state,66,Guam,
+CB2024,state,60,American Samoa,
+CB2024,state,09,Connecticut,
+CB2024,state,30,Montana,
+CB2024,state,04,Arizona,
+CB2024,state,31,Nebraska,
+CB2024,state,53,Washington,
+CB2024,state,72,Puerto Rico,
+CB2024,state,48,Texas,
+CB2024,state,39,Ohio,
+CB2024,state,55,Wisconsin,
+CB2024,state,41,Oregon,
+CB2024,state,28,Mississippi,
+CB2024,state,37,North Carolina,
+CB2024,state,51,Virginia,
+CB2024,state,54,West Virginia,
+CB2024,state,22,Louisiana,
+CB2024,state,36,New York,
+CB2024,state,26,Michigan,
+CB2024,state,20,Kansas,
+CB2024,state,12,Florida,
+CB2024,state,78,United States Virgin Islands,
+CB2024,state,34,New Jersey,
+CB2024,state,24,Maryland,
+CB2024,state,45,South Carolina,
+CB2024,state,23,Maine,
+CB2024,state,15,Hawaii,
+CB2024,state,69,Commonwealth of the Northern Mariana Islands,
+CB2024,state,44,Rhode Island,
