@@ -36,6 +36,17 @@ export function drawHatch(color: string, level: number, size = PATTERN_SIZE): Im
   return ctx.getImageData(0, 0, size, size);
 }
 
+/** "No data" regions: grey base with grey diagonal hatching (never estimated). */
+export const NODATA_BASE_COLOR = "#4a4f55";
+export const NODATA_HATCH_COLOR = "#9aa0a6";
+export const NODATA_HATCH_LEVEL = 2;
+
+export function drawNoDataHatch(size = PATTERN_SIZE): ImageData {
+  return drawHatch(NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, size);
+}
+
+export const NODATA_PATTERN_ID = patternId(NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
+
 /** Image id used for `fill-pattern`. */
 export function patternId(color: string, level: number): string {
   return `hatch:${color}:${level}`;

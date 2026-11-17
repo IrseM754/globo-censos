@@ -54,7 +54,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] Proponer en QUESTIONS.md (Q5) la lista concreta de familias de categorías y su color (inspirado en EU4) — propuesta escrita como Q8 (ABIERTA)
 - [ ] Paleta de colores por familias de categorías (una vez aprobada la lista anterior) — **BLOQUEADA** (Q8)
 - [x] Relleno por mayoritaria + rayado de la secundaria: umbral de activación 10 % (igual en las tres capas) con intensidad progresiva según crece la proporción (Q4) — hecha la lógica pura `web/src/styling.ts` (`classifyRegion`, intensidad lineal 0→1 entre el umbral y el 50 %, 4 niveles de densidad, opacidad 0,3–1; residuales no pintan; color provisional `TODO(Q8)`), `web/src/hatch.ts` (patrón diagonal por canvas para `fill-pattern`) y 6 tests (`npm --prefix web test`). Falta cablearlo a las capas de MapLibre cuando exista la fuente GeoJSON de desarrollo (tarea del selector de modos).
-- [ ] Gris rayado para "sin datos"
+- [x] Gris rayado para "sin datos" — constantes y patrón en `web/src/hatch.ts` (`drawNoDataHatch`, `NODATA_PATTERN_ID`, base gris #4a4f55 + rayas #9aa0a6); `classifyRegion` ya devuelve `nodata`. Falta registrarlo como imagen y capa en MapLibre al cablear el selector de modos.
 - [ ] Selector de modos de mapa estilo Paradox: lugar de nacimiento / etnicidad / nacionalidad / idioma / religión, con botones separados cuando un país publique varias variables del mismo tipo (Q2)
 - [ ] Selector de nivel geográfico cuando un país tenga más de uno (ej. condado/estado en EE. UU.) (Q3)
 - [ ] Panel al hacer clic: desglose completo, variable, año, fuente (enlace)
@@ -158,6 +158,6 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Pendiente: Fase 3 sin bloqueo (relleno + rayado progresivo con fuente GeoJSON de desarrollo, gris rayado, selector de modos...). No se empezó la tercera tarea por tamaño; la hará la próxima sesión. Sin preguntas nuevas.
 
 ### 2026-11-17 (turno nocturno) — sesión 6
-- Tareas: Fase 3 relleno por mayoritaria + rayado progresivo (lógica pura `styling.ts`, patrón `hatch.ts`, 6 tests). Solo una tarea: el cableado con MapLibre queda para el selector de modos.
+- Tareas: Fase 3 relleno por mayoritaria + rayado progresivo (lógica pura `styling.ts`, patrón `hatch.ts`, 6 tests); gris rayado "no data". El cableado con MapLibre queda para el selector de modos.
 - Commits: ver `git log` (`Phase 3: ...`). `npm run build` OK, tests web 6/6.
 - Problemas: órdenes compuestas (`cd && ...`, `node --test` directo) denegadas; se usó `npm --prefix web ...` y un script `test` en package.json. Siguiente: gris rayado "no data" y selector de modos con fuente GeoJSON de desarrollo.
