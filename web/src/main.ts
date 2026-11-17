@@ -12,7 +12,15 @@ import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { US_LEVELS, defaultLevel, type GeoLevel } from "./levels";
 import { MODE_KINDS, US_MODES, paintFor, type MapMode } from "./modes";
-import { NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, NODATA_PATTERN_ID, drawHatch, drawNoDataHatch } from "./hatch";
+import {
+  NODATA_BASE_COLOR,
+  NODATA_HATCH_COLOR,
+  NODATA_HATCH_LEVEL,
+  NODATA_PATTERN_ID,
+  drawHatch,
+  drawNoDataHatch,
+} from "./hatch";
+import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 
 document.title = t("app.title");
 setWorkerUrl(maplibreWorkerUrl);
@@ -132,6 +140,83 @@ function buildModeSelector(): void {
     }
     panel.append(group);
   }
+  const legend = document.createElement("div");
+  legend.id = "legend";
+  buildThresholdControl(panel, legend);
+  renderLegend(legend);
+  panel.append(legend);
+}
+
+function swatch(image: ImageData, base: string): HTMLCanvasElement {
+  const c = document.createElement("canvas");
+  c.width = image.width;
+  c.height = image.height;
+  c.className = "swatch";
+  const ctx = c.getContext("2d")!;
+  ctx.fillStyle = base;
+  ctx.fillRect(0, 0, c.width, c.height);
+  const layer = document.createElement("canvas");
+  layer.width = image.width;
+  layer.height = image.height;
+  layer.getContext("2d")!.putImageData(image, 0, 0);
+  ctx.drawImage(layer, 0, 0);
+  return c;
+}
+
+function buildThresholdControl(panel: HTMLElement, legend: HTMLElement): void {
+  const heading = document.createElement("h2");
+  heading.textContent = t("threshold.heading");
+  const label = document.createElement("label");
+  const slider = document.createElement("input");
+  slider.type = "range";
+  slider.min = String(THRESHOLD_MIN);
+  slider.max = String(THRESHOLD_MAX);
+  slider.step = String(THRESHOLD_STEP);
+  slider.value = String(threshold);
+  const out = document.createElement("output");
+  out.textContent = formatPercent(threshold);
+  slider.addEventListener("input", () => {
+    threshold = clampThreshold(Number(slider.value));
+    out.textContent = formatPercent(threshold);
+    renderLegend(legend);
+    repaint();
+  });
+  label.append(slider, out);
+  const help = document.createElement("p");
+  help.className = "help";
+  help.textContent = t("threshold.help");
+  panel.append(heading, label, help);
+}
+
+function renderLegend(legend: HTMLElement): void {
+  legend.replaceChildren();
+  const heading = document.createElement("h2");
+  heading.textContent = t("legend.heading");
+  legend.append(heading);
+  const row = (text: string, ...swatches: HTMLElement[]): void => {
+    const d = document.createElement("div");
+    d.className = "legend-row";
+    d.append(...swatches);
+    const s = document.createElement("span");
+    s.textContent = text;
+    d.append(s);
+    legend.append(d);
+  };
+  row(t("legend.majority"));
+  row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
+  const ramp = document.createElement("div");
+  ramp.className = "legend-ramp";
+  for (const step of hatchSteps(threshold)) {
+    const wrap = document.createElement("figure");
+    wrap.style.opacity = String(step.opacity);
+    wrap.append(swatch(drawHatch("#d9c9a3", step.level), "#3f6fb5"));
+    const cap = document.createElement("figcaption");
+    cap.textContent = formatPercent(step.fromShare);
+    wrap.append(cap);
+    ramp.append(wrap);
+  }
+  legend.append(ramp);
+  row(t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
 }
 
 function showDetail(props: Record<string, unknown>): void {

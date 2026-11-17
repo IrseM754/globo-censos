@@ -58,7 +58,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] Selector de modos de mapa estilo Paradox (Q2) — `web/src/modes.ts` (registro `US_MODES`: 5 modos independientes, 2 de etnicidad por separado; `paintFor` puro, 5 tests nuevos → 11/11), panel de botones en `main.ts` agrupado por las 5 variables base (Religión deshabilitada: "No official data" en EE. UU.), capas fill + hatch + outline con relleno por mayoritaria y rayado progresivo, gris rayado para `no data`. Datos de desarrollo: `pipeline/build_dev_geojson.py` → `web/public/dev/us_states.geojson` (estados, 5 modos; en .gitignore). `npm run build` OK. **No verificado visualmente** (no hay Playwright en el repo esta sesión); revisar en `npm --prefix web run dev`. Colores provisionales `TODO(Q8)`.
 - [x] Selector de nivel geográfico (Q3) — `web/src/levels.ts` (`US_LEVELS`: condado prioritario y por defecto, estado), botones en el panel que recargan la fuente; `build_dev_geojson.py` ahora genera `us_state.geojson` y `us_county.geojson` (66 MB, coordenadas redondeadas a 3 decimales, solo desarrollo, en .gitignore). Tests web 12/12, build OK. Sin verificación visual (igual que el selector de modos).
 - [x] Panel al hacer clic: desglose completo, variable, año, fuente — `web/src/panel.ts` (`panelModel`, 3 tests; web 15/15) + panel `#detail` en `main.ts` (solo `textContent`, sin innerHTML). Limitaciones: la fuente se muestra como `source_id` (aún sin enlace: no hay remoto ni página de metodología) y las categorías se muestran con el nombre original del censo (las 3 fuentes actuales ya publican en inglés; cuando haya otras, aplicar `config/categories.yaml`). Sin verificación visual.
-- [ ] Leyenda y control del umbral de activación
+- [x] Leyenda y control del umbral — `web/src/legend.ts` (límites 5–30 %, por defecto 10 %, `hatchSteps`; 3 tests, web 18/18), deslizador y leyenda en el panel; textos en `en.json`. Build y tsc OK. Sin verificación visual. Colores de categoría en la leyenda llegarán con la paleta (Q8). de activación
 
 ## Fase 4 — Europa: fronteras y Eurostat
 - [x] Fronteras NUTS (GISCO), versión vigente + SOURCE.md — `pipeline/download_boundaries_gisco.py` + `pipeline/transform_boundaries_gisco.py`; NUTS2024, resolución 1:20M, los 4 niveles (NUTS0-3, 1798 regiones) en `data/boundaries/NUTS2024.geojson` + `.regions.csv`. Validador y tests verdes.
@@ -166,3 +166,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Fase 3 selector de modos (5 modos EE. UU. independientes, cableado MapLibre con GeoJSON de desarrollo), selector de nivel (condado prioritario/estado), panel al clic con desglose completo.
 - Commits: ver `git log` (`Phase 3: ...`). `npm run build` OK, tests web 15/15, validador OK.
 - Problemas: sin Playwright en el entorno esta sesión → nada verificado visualmente; revisar con `npm --prefix web run dev` tras `build_dev_geojson.py`. Compuestos Bash denegados (se usaron Edit/Write). Pendiente: leyenda y control del umbral; paleta (Q8) y PMTiles siguen bloqueados.
+
+### 2026-11-17 (turno nocturno) — sesión 8
+- Tareas: Fase 3 leyenda y control del umbral (deslizador 5–30 %, defecto 10 %).
+- Commits: ver `git log` (`Phase 3: ...`). Tests web 18/18, build OK.
+- Problemas: heredocs con llaves denegados (se usó Write). Quedan solo tareas bloqueadas (Q6, Q7, Q8, Docker) o dependientes de ellas.

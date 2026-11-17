@@ -29,5 +29,11 @@
   "panel.count": "Count",
   "panel.nodata": "No official data for this variable in this region.",
   "panel.close": "Close",
+  "threshold.heading": "Hatch activation threshold",
+  "threshold.help": "A region is hatched with its second category once that category reaches this share.",
+  "legend.heading": "Legend",
+  "legend.majority": "Fill colour: majority category",
+  "legend.hatch": "Hatching: second category; denser as its share grows (from {share})",
+  "legend.nodata": "No official data",
   "dev.loading": "Loading development data…"
 }

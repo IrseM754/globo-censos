@@ -59,3 +59,13 @@ html, body {
 }
 #modes button[aria-pressed="true"] { background: #2f5d8a; border-color: #5b9bd5; }
 #modes button:disabled { opacity: 0.5; cursor: default; }
+#modes { max-height: calc(100% - 24px); overflow-y: auto; }
+#modes .help { margin: 2px 0 8px; color: #9aa0a6; font-size: 12px; }
+#modes label { display: flex; gap: 8px; align-items: center; }
+#modes input[type="range"] { flex: 1; }
+#legend { margin-top: 10px; border-top: 1px solid #33485c; padding-top: 8px; }
+.legend-row { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+.legend-ramp { display: flex; gap: 6px; margin: 4px 0; }
+.legend-ramp figure { margin: 0; text-align: center; font-size: 11px; }
+.legend-ramp figcaption { color: #9aa0a6; }
+.swatch { width: 28px; height: 20px; border: 1px solid #33485c; }
