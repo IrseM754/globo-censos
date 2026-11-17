@@ -130,3 +130,12 @@ README). El nombre interno del repo es `globo-censos`. No bloquea nada: se usa u
 Opciones: A) "Census Globe" (provisional). B) "Atlas of Origins". C) Otro (indícalo).
 Recomendación: A como provisional hasta que decidas.
 Respuesta:
+
+## Q10 — Estonia: nivel geográfico y geometría · ABIERTA · 2026-11-17
+Contexto: Statistics Estonia publica el censo 2021 por API PxWeb abierta y sin Cloudflare (`andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/...`) con las cinco variables: etnicidad (RL21429, "ethnic nationality"), lengua materna (RL21434), religión (RL21452, solo ≥15 años), ciudadanía (RL21422) y país de nacimiento (RL21423, solo condado). Las tablas "administrative unit" traen una jerarquía mezclada en la dimensión `Elukoht` (condados, municipios/parroquias con códigos EHAK, ciudades, aldeas), no un nivel limpio. Los NUTS3 de Estonia son solo 5 regiones (muy gruesos) y no coinciden con los 15 condados; la geometría que tenemos (NUTS2024) no incluye condados ni municipios.
+Opciones:
+A) Nivel municipio (LAU, ~79 unidades): geometría = GISCO LAU (descarga nueva con SOURCE.md) y mapear códigos EHAK ↔ LAU_ID; condados como nivel adicional si se encuentra geometría oficial (Maa-amet).
+B) Solo condados (15): geometría de Maa-amet (Estonian Land Board), tablas por condado.
+C) Solo NUTS3 (5 regiones): sin descargas nuevas, pero muy poco detalle.
+Recomendación: A (municipio prioritario) y B como segundo nivel seleccionable (Q3). Religión y país de nacimiento tienen menos cobertura (≥15 años / solo condado): modos propios con su población base indicada, sin mezclarlos con otros.
+Respuesta:

@@ -68,7 +68,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 
 ## Fase 5 — Europa censo por censo (máx. ~2 h por país)
 Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Suiza, Finlandia; después el resto.
-- [ ] Estonia · [ ] Letonia · [ ] Lituania
+- [ ] Estonia — **BLOQUEADA** (Q10: nivel y geometría; API PxWeb de Statistics Estonia verificada: RL21429/RL21434/RL21452/RL21422) · [ ] Letonia · [ ] Lituania
 - [ ] Eslovenia · [ ] Croacia · [ ] Bosnia y Herzegovina · [ ] Serbia · [ ] Montenegro · [ ] Macedonia del Norte · [ ] Albania · [ ] Kosovo · [ ] Bulgaria · [ ] Rumanía
 - [ ] Polonia · [ ] Chequia · [ ] Eslovaquia · [ ] Hungría
 - [ ] Reino Unido (Inglaterra y Gales / Escocia / Irlanda del Norte) · [ ] Irlanda
@@ -176,3 +176,4 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Fase 4 integración de Europa (Eurostat) en la interfaz con GeoJSON de desarrollo (selector de área, niveles NUTS, 2 modos).
 - Commits: ver `git log` (`Phase 4: ...`). Tests web 18/18, pytest 12/12, validador OK, build OK.
 - Problemas: heredocs con llaves denegados (Write/Edit). Sin verificación visual. Quedan solo tareas bloqueadas (Q6, Q7, Q8, Docker) o Fase 5 (censos por país, no iniciados).
+- Segunda tarea: Estonia investigada (API PxWeb abierta, 5 variables); BLOQUEADA por Q10 (nivel/geometría), aviso enviado. Siguiente: Letonia.
