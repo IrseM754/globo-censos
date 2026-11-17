@@ -7,6 +7,13 @@ param(
   [string]$Model = ""
 )
 $ErrorActionPreference = "Continue"
+
+# Releer el PATH desde el registro: si se instaló algo (p. ej. Node.js) despues de
+# iniciar sesion, este proceso y sus hijos (cmd.exe, claude -p, npm) heredarian el
+# PATH obsoleto de la sesion en curso hasta un reinicio/relogin. Forzamos el actual.
+$env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" +
+            [Environment]::GetEnvironmentVariable("Path", "User")
+
 $root = Split-Path $PSScriptRoot -Parent
 Set-Location $root
 $cfg = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot "config.json") | ConvertFrom-Json
