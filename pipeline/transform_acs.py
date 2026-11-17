@@ -48,8 +48,11 @@ TABLES = {
     },
     "B05006": {
         # Poblacion nacida en el extranjero por pais de nacimiento (universo: solo extranjeros;
-        # los nacidos en EE. UU. no figuran en la tabla). share = sobre la poblacion extranjera.
+        # los nacidos en EE. UU. no figuran en la tabla). En condados pequenos las hojas publicadas
+        # no suman exactamente B05006_001 (ruido de muestreo/controles ACS) -> share = valor /
+        # suma de hojas publicadas; `value` intacto.
         "layer": "culture",
+        "share_base": "leaf_sum",
         "variable": "foreign_born_place_of_birth",
         "leaves": "auto",
         "fmt": "parquet",

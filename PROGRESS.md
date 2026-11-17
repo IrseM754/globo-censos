@@ -27,7 +27,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable — mismo script, 56 estados+DC+territorios
 - [x] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"] — `pipeline/download_acs.py` + `transform_acs.py` → `data/processed/eeuu_acs5_B03002.csv` (variable `race_hispanic_origin`, ACS 2020-2024, 3291 regiones, 17 marcadas `sin datos` por total vacío/0; validador verde). NOTA: la API api.census.gov ahora exige clave (missing_key) → se usa el Table-Based Summary File (www2.census.gov), sin clave; los .dat/Geos (~180 MB) están en .gitignore y se regeneran con el script. Para las siguientes tablas ACS basta añadir su entrada en `TABLES` de transform_acs.py y ejecutar download_acs.py <TABLA>.
 - [x] EE. UU.: ACS — ascendencia (B04006) [modo "Etnicidad" separado — Q2] — `data/processed/eeuu_acs5_B04006.parquet` (variable `ancestry`, 3291 regiones, 343k filas, validador verde). OJO: B04006_001 es la población total y las categorías suman más (una persona declara hasta 2 ascendencias), así que `share` = respuestas / suma de respuestas publicadas (para sumar 1); `value` son las cifras publicadas intactas. Si prefieres share sobre población total (no suma 1, habría que relajar el validador), dilo en QUESTIONS.
-- [ ] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"]
+- [x] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"] — `data/processed/eeuu_acs5_B05006.parquet` (variable `foreign_born_place_of_birth`, 3291 regiones, validador verde). Solo cubre población nacida en el extranjero (los nacidos en EE. UU. no están en la tabla). En condados pequeños las hojas no suman exactamente B05006_001 (ruido ACS) → `share` = valor / suma de hojas publicadas.
 - [ ] EE. UU.: investigar si existe tabla de nacionalidad/ciudadanía por país a nivel condado; si no, anotar "sin datos" en ese modo para EE. UU.
 - [ ] EE. UU.: ACS — lengua hablada en casa (C16001/B16001) [modo "Idioma"]
 - [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"]
@@ -97,3 +97,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Commits: `5a5ec73`, `cae6ace`, `6c8f676`, `dec938f`, `dd17132` (ver `git log`).
 - Decisiones del usuario sobre modos de mapa, niveles geográficos, umbral y paleta registradas en QUESTIONS.md (Q1-Q5, todas RESPONDIDA salvo el detalle pendiente de Q5).
 - Pendiente para mañana: que el usuario arranque Docker Desktop (Fase 0) y resuelva Q6 (Canadá) descargando el zip a mano.
+
+### 2026-11-17 (turno nocturno) — sesión 2
+- Tareas: ACS B03002 (raza/etnia), B04006 (ascendencia), B05006 (lugar de nacimiento) por condado y estado.
+- Commits: ver `git log` (tres tareas + una limpieza de JSON HTML subidos por error).
+- Problemas: api.census.gov ya exige clave (missing_key) -> se usa el Table-Based Summary File de www2.census.gov (sin clave); .dat/Geos grandes en .gitignore. B04006/B05006: share normalizado por la suma de hojas publicadas (ver notas en Fase 2). Siguiente: nacionalidad/ciudadanía EE. UU. (investigar).
