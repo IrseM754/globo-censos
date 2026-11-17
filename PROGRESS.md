@@ -8,15 +8,15 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [x] Crear `.venv` con pandas, geopandas, pyarrow, requests, pytest, openpyxl; `requirements.txt`
 - [x] `.gitignore` básico (.venv, node_modules, tiles/*.pmtiles, logs/); ampliar con data/raw grandes cuando existan
 - [x] Hook pre-commit: bloquea commits en main y ejecuta `pipeline/validate.py` cuando exista
-- [~] Comprobar la ruta de tippecanoe (Docker o WSL) y documentarla en CLAUDE.md — Docker Desktop instalado, imagen `tippecanoe` elegida como ruta; el motor (backend WSL2) no termina de arrancar (`docker info` da 500). **Acción del usuario**: abrir Docker Desktop una vez con la interfaz gráfica y completar el primer arranque (aceptar términos / activar integración WSL2); luego verificar con `docker run --rm tippecanoe tippecanoe --version`.
+- [~] Comprobar la ruta de tippecanoe (Docker o WSL) y documentarla en CLAUDE.md — Docker Desktop instalado, imagen `tippecanoe` elegida como ruta; el motor (backend WSL2) lleva más de una hora sin arrancar (`docker info` sigue dando 500 tras reintentos). No es solo un primer arranque lento. **Acción del usuario**: abrir Docker Desktop con la interfaz gráfica y mirar si pide algo (aceptar términos, activar "Use WSL 2 based engine" en Settings → General, o que falte la característica de Windows "Plataforma de máquina virtual"/"WSL"). Verificar después con `docker run --rm tippecanoe tippecanoe --version`.
 - [x] Node.js disponible — instalado por el usuario (Q1 respondida): node v26.13.1, npm 11.20.0.
 
 ## Fase 1 — Esqueleto técnico
 - [x] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests (8 tests en `tests/`; convenciones: `source_id` = `<pais>/<fuente>` → `data/raw/<pais>/<fuente>/SOURCE.md`; catálogo de regiones en `data/boundaries/*.regions.csv`; hueco explícito = categoría `sin datos` con value/share vacíos)
 - [x] Hook de git pre-commit que ejecuta el validador (ya instalado en Fase 0; verificado: ejecutó `validate.py` en el commit anterior)
 - [~] `pipeline/build_tiles.py`: geometría + datos → GeoJSON → PMTiles — parte GeoJSON hecha y probada (2 tests); el paso tippecanoe (Docker) está escrito pero SIN probar porque el motor Docker no arranca (ver Fase 0). Falta verificarlo cuando el usuario arranque Docker.
-- [ ] `web/`: Vite + TS + MapLibre en modo globo cargando un PMTiles de prueba
-- [ ] Prueba de punta a punta con un único país pequeño
+- [~] `web/`: Vite + TS + MapLibre en modo globo — hecho y verificado (Chromium headless + SwiftShader vía Playwright: sin errores de consola, `load`/`idle` disparan, curvatura de la esfera confirmada con un polígono de prueba). Corregido un bug real de empaquetado: la URL del worker de MapLibre tras `vite build` apuntaba a un chunk inexistente (`setWorkerUrl` + import `?url` lo arregla). Falta cargar un PMTiles real — bloqueado por Docker/tippecanoe.
+- [ ] Prueba de punta a punta con un único país pequeño — bloqueada por Docker/tippecanoe (ver Fase 0)
 
 ## Fase 2 — Norteamérica
 (Niveles múltiples por país — Q3. Variables separadas por modo — Q2: cada tabla es un modo de mapa propio.)
@@ -45,7 +45,7 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [ ] Leyenda y control del umbral de activación
 
 ## Fase 4 — Europa: fronteras y Eurostat
-- [ ] Fronteras NUTS (GISCO), versión vigente + SOURCE.md
+- [x] Fronteras NUTS (GISCO), versión vigente + SOURCE.md — `pipeline/download_boundaries_gisco.py` + `pipeline/transform_boundaries_gisco.py`; NUTS2024, resolución 1:20M, los 4 niveles (NUTS0-3, 1798 regiones) en `data/boundaries/NUTS2024.geojson` + `.regions.csv`. Validador y tests verdes.
 - [ ] Eurostat: población por nacionalidad (NUTS2/3 donde exista)
 - [ ] Eurostat: población por país de nacimiento
 - [ ] Integrar en las teselas y la interfaz (capa Cultura, variable indicada)
