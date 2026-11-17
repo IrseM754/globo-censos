@@ -25,7 +25,7 @@ NUNCA escribirla en el código ni en un fichero versionado — pedirla al usuari
 variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md si hace falta.)
 - [x] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md — nivel prioritario — `pipeline/download_boundaries_us_counties.py` + `transform_boundaries_us.py`, CB2024, 3235 condados y equivalentes
 - [x] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable — mismo script, 56 estados+DC+territorios
-- [ ] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"]
+- [x] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"] — `pipeline/download_acs.py` + `transform_acs.py` → `data/processed/eeuu_acs5_B03002.csv` (variable `race_hispanic_origin`, ACS 2020-2024, 3291 regiones, 17 marcadas `sin datos` por total vacío/0; validador verde). NOTA: la API api.census.gov ahora exige clave (missing_key) → se usa el Table-Based Summary File (www2.census.gov), sin clave; los .dat/Geos (~180 MB) están en .gitignore y se regeneran con el script. Para las siguientes tablas ACS basta añadir su entrada en `TABLES` de transform_acs.py y ejecutar download_acs.py <TABLA>.
 - [ ] EE. UU.: ACS — ascendencia (B04006) [modo "Etnicidad" separado — Q2]
 - [ ] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"]
 - [ ] EE. UU.: investigar si existe tabla de nacionalidad/ciudadanía por país a nivel condado; si no, anotar "sin datos" en ese modo para EE. UU.

@@ -4,3 +4,8 @@ logs/
 tiles/*.pmtiles
 web/dist/
 __pycache__/
+
+# ACS Summary File crudos (grandes; se regeneran con pipeline/download_acs.py)
+data/raw/eeuu/acs5_*/*.dat
+data/raw/eeuu/acs5_*/Geos*.txt
+data/raw/eeuu/acs5_*/*Table_Shells.txt
