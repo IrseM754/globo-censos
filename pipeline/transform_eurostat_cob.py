@@ -10,6 +10,7 @@ Niveles: NUTS0/NUTS2/NUTS3 con codigos presentes en NUTS2024; regiones de la geo
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -18,11 +19,16 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
-DATASET = "cens_21cob_r3"
+DATASET = sys.argv[1] if len(sys.argv) > 1 else "cens_21cob_r3"  # cens_21cob_r3 | cens_21ctz_r3
+_BASE_RES = ["EUR_OTH", "AFR_OTH", "AME_N_OTH", "AME_X_N_OTH", "ASI_OTH", "OCE_OTH"]
+CFG = {
+    "cens_21cob_r3": ("c_birth", "country_of_birth", _BASE_RES + ["OTH", "UNK"]),
+    "cens_21ctz_r3": ("citizen", "citizenship_country", _BASE_RES + ["RNC", "STLS", "UNK"]),
+}
+DIM, VARIABLE, RESIDUALS = CFG[DATASET]
 SOURCE_ID = "europa/eurostat_" + DATASET
 VERSION = "NUTS2024"
 LEVELS = ("NUTS0", "NUTS2", "NUTS3")
-RESIDUALS = ["EUR_OTH", "AFR_OTH", "AME_N_OTH", "AME_X_N_OTH", "ASI_OTH", "OCE_OTH", "OTH", "UNK"]
 
 
 def transform() -> pd.DataFrame:
@@ -30,12 +36,12 @@ def transform() -> pd.DataFrame:
     d = json.loads(path.read_text(encoding="utf-8"))
     dims, size = d["id"], d["size"]
     cat = {k: d["dimension"][k]["category"] for k in dims}
-    labels = cat["c_birth"]["label"]
-    cb_idx, geo_idx = cat["c_birth"]["index"], cat["geo"]["index"]
+    labels = cat[DIM]["label"]
+    cb_idx, geo_idx = cat[DIM]["index"], cat["geo"]["index"]
     year = int(next(iter(cat["time"]["index"])))
     for k in ("freq", "sex", "age", "unit", "time"):
         assert size[dims.index(k)] == 1, (k, size)
-    assert dims.index("c_birth") < dims.index("geo")
+    assert dims.index(DIM) < dims.index("geo")
     n_geo = size[dims.index("geo")]
     vals = d["value"]
 
@@ -48,7 +54,7 @@ def transform() -> pd.DataFrame:
     rows = []
     for rid, lvl in zip(regions["region_id"], regions["level"]):
         base = dict(region_id=rid, level=lvl, boundary_version=VERSION, year=year, layer="culture",
-                    variable="country_of_birth", source_id=SOURCE_ID)
+                    variable=VARIABLE, source_id=SOURCE_ID)
         data = {}
         if rid in geo_idx:
             for cb in leaves:
