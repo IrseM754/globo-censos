@@ -57,6 +57,15 @@ TABLES = {
         "leaves": "auto",
         "fmt": "parquet",
     },
+    "B05001": {
+        # Estatus de ciudadania (nativity and citizenship status). NO es nacionalidad por pais: el
+        # Census no publica ciudadania por pais a nivel condado/estado (B05002/B05007 solo
+        # nacidos en el extranjero). Particion exhaustiva de la poblacion total.
+        "layer": "culture",
+        "variable": "citizenship",
+        "leaves": "auto",
+        "fmt": "csv",
+    },
 }
 
 
