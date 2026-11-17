@@ -13,7 +13,7 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 
 ## Fase 1 — Esqueleto técnico
 - [x] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests (8 tests en `tests/`; convenciones: `source_id` = `<pais>/<fuente>` → `data/raw/<pais>/<fuente>/SOURCE.md`; catálogo de regiones en `data/boundaries/*.regions.csv`; hueco explícito = categoría `sin datos` con value/share vacíos)
-- [ ] Hook de git pre-commit que ejecuta el validador
+- [x] Hook de git pre-commit que ejecuta el validador (ya instalado en Fase 0; verificado: ejecutó `validate.py` en el commit anterior)
 - [ ] `pipeline/build_tiles.py`: geometría + datos → GeoJSON → PMTiles
 - [ ] `web/`: Vite + TS + MapLibre en modo globo cargando un PMTiles de prueba
 - [ ] Prueba de punta a punta con un único país pequeño
