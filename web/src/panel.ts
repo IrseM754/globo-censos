@@ -1,0 +1,40 @@
+/**
+ * Click panel model (pure): the COMPLETE breakdown exactly as the census publishes it,
+ * plus year and source. Nothing is grouped or truncated here (rule 3).
+ */
+import { parsePayload } from "./modes.ts";
+
+export interface PanelRow {
+  category: string;
+  /** Percentage string, e.g. "12.3 %". */
+  share: string;
+  value: string;
+}
+
+export interface PanelModel {
+  year: number | null;
+  sourceId: string | null;
+  noData: boolean;
+  rows: PanelRow[];
+}
+
+export function formatShare(share: number): string {
+  return `${(share * 100).toFixed(1)} %`;
+}
+
+export function panelModel(raw: unknown): PanelModel {
+  const p = parsePayload(raw);
+  if (!p || p.nodata || !p.cats) {
+    return { year: p?.year ?? null, sourceId: p?.source_id ?? null, noData: true, rows: [] };
+  }
+  return {
+    year: p.year,
+    sourceId: p.source_id,
+    noData: false,
+    rows: p.cats.map(([category, share, value]) => ({
+      category,
+      share: formatShare(share),
+      value: Math.round(value).toLocaleString("en-US"),
+    })),
+  };
+}

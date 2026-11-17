@@ -21,5 +21,13 @@
   "levels.priority": "(priority)",
   "level.us.county": "County",
   "level.us.state": "State",
+  "panel.variable": "Variable",
+  "panel.year": "Reference year",
+  "panel.source": "Source",
+  "panel.category": "Category",
+  "panel.share": "Share",
+  "panel.count": "Count",
+  "panel.nodata": "No official data for this variable in this region.",
+  "panel.close": "Close",
   "dev.loading": "Loading development data…"
 }

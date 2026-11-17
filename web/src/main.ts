@@ -9,6 +9,7 @@ import { Protocol } from "pmtiles";
 import "./style.css";
 import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
+import { panelModel } from "./panel";
 import { US_LEVELS, defaultLevel, type GeoLevel } from "./levels";
 import { MODE_KINDS, US_MODES, paintFor, type MapMode } from "./modes";
 import { NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, NODATA_PATTERN_ID, drawHatch, drawNoDataHatch } from "./hatch";
@@ -133,6 +134,42 @@ function buildModeSelector(): void {
   }
 }
 
+function showDetail(props: Record<string, unknown>): void {
+  const box = document.getElementById("detail")!;
+  const model = panelModel(props[currentMode.key]);
+  const el = (tag: string, text?: string): HTMLElement => {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  };
+  box.replaceChildren();
+  const close = el("button", t("panel.close"));
+  close.addEventListener("click", () => (box.hidden = true));
+  const name = String(props.name_en || props.name || props.region_id);
+  box.append(close, el("h2", name));
+  const dl = el("dl");
+  const add = (k: string, v: string): void => void dl.append(el("dt", k + ":"), el("dd", v));
+  add(t("panel.variable"), `${t(currentMode.label)} — ${t(currentMode.variableLabel)}`);
+  if (model.year !== null) add(t("panel.year"), String(model.year));
+  if (model.sourceId) add(t("panel.source"), model.sourceId);
+  box.append(dl);
+  if (model.noData) {
+    box.append(el("p", t("panel.nodata")));
+  } else {
+    const table = el("table");
+    const head = el("tr");
+    head.append(el("th", t("panel.category")), el("th", t("panel.share")), el("th", t("panel.count")));
+    table.append(head);
+    for (const r of model.rows) {
+      const tr = el("tr");
+      tr.append(el("td", r.category), el("td", r.share), el("td", r.value));
+      table.append(tr);
+    }
+    box.append(table);
+  }
+  box.hidden = false;
+}
+
 map.on("load", async () => {
   map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
   registered.add(NODATA_PATTERN_ID);
@@ -158,6 +195,12 @@ map.on("load", async () => {
     source: SOURCE_ID,
     paint: { "line-color": "#0a1a2a", "line-width": 0.5 },
   });
+  map.on("click", "regions-fill", (e) => {
+    const f = e.features?.[0];
+    if (f?.properties) showDetail(f.properties);
+  });
+  map.on("mouseenter", "regions-fill", () => (map.getCanvas().style.cursor = "pointer"));
+  map.on("mouseleave", "regions-fill", () => (map.getCanvas().style.cursor = ""));
   buildModeSelector();
   repaint();
 });

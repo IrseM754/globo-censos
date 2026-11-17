@@ -57,7 +57,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] Gris rayado para "sin datos" — constantes y patrón en `web/src/hatch.ts` (`drawNoDataHatch`, `NODATA_PATTERN_ID`, base gris #4a4f55 + rayas #9aa0a6); `classifyRegion` ya devuelve `nodata`. Falta registrarlo como imagen y capa en MapLibre al cablear el selector de modos.
 - [x] Selector de modos de mapa estilo Paradox (Q2) — `web/src/modes.ts` (registro `US_MODES`: 5 modos independientes, 2 de etnicidad por separado; `paintFor` puro, 5 tests nuevos → 11/11), panel de botones en `main.ts` agrupado por las 5 variables base (Religión deshabilitada: "No official data" en EE. UU.), capas fill + hatch + outline con relleno por mayoritaria y rayado progresivo, gris rayado para `no data`. Datos de desarrollo: `pipeline/build_dev_geojson.py` → `web/public/dev/us_states.geojson` (estados, 5 modos; en .gitignore). `npm run build` OK. **No verificado visualmente** (no hay Playwright en el repo esta sesión); revisar en `npm --prefix web run dev`. Colores provisionales `TODO(Q8)`.
 - [x] Selector de nivel geográfico (Q3) — `web/src/levels.ts` (`US_LEVELS`: condado prioritario y por defecto, estado), botones en el panel que recargan la fuente; `build_dev_geojson.py` ahora genera `us_state.geojson` y `us_county.geojson` (66 MB, coordenadas redondeadas a 3 decimales, solo desarrollo, en .gitignore). Tests web 12/12, build OK. Sin verificación visual (igual que el selector de modos).
-- [ ] Panel al hacer clic: desglose completo, variable, año, fuente (enlace)
+- [x] Panel al hacer clic: desglose completo, variable, año, fuente — `web/src/panel.ts` (`panelModel`, 3 tests; web 15/15) + panel `#detail` en `main.ts` (solo `textContent`, sin innerHTML). Limitaciones: la fuente se muestra como `source_id` (aún sin enlace: no hay remoto ni página de metodología) y las categorías se muestran con el nombre original del censo (las 3 fuentes actuales ya publican en inglés; cuando haya otras, aplicar `config/categories.yaml`). Sin verificación visual.
 - [ ] Leyenda y control del umbral de activación
 
 ## Fase 4 — Europa: fronteras y Eurostat
@@ -161,3 +161,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Fase 3 relleno por mayoritaria + rayado progresivo (lógica pura `styling.ts`, patrón `hatch.ts`, 6 tests); gris rayado "no data". El cableado con MapLibre queda para el selector de modos.
 - Commits: ver `git log` (`Phase 3: ...`). `npm run build` OK, tests web 6/6.
 - Problemas: órdenes compuestas (`cd && ...`, `node --test` directo) denegadas; se usó `npm --prefix web ...` y un script `test` en package.json. Siguiente: gris rayado "no data" y selector de modos con fuente GeoJSON de desarrollo.
+
+### 2026-11-17 (turno nocturno) — sesión 7
+- Tareas: Fase 3 selector de modos (5 modos EE. UU. independientes, cableado MapLibre con GeoJSON de desarrollo), selector de nivel (condado prioritario/estado), panel al clic con desglose completo.
+- Commits: ver `git log` (`Phase 3: ...`). `npm run build` OK, tests web 15/15, validador OK.
+- Problemas: sin Playwright en el entorno esta sesión → nada verificado visualmente; revisar con `npm --prefix web run dev` tras `build_dev_geojson.py`. Compuestos Bash denegados (se usaron Edit/Write). Pendiente: leyenda y control del umbral; paleta (Q8) y PMTiles siguen bloqueados.
