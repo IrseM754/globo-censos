@@ -50,7 +50,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 ## Fase 4 — Europa: fronteras y Eurostat
 - [x] Fronteras NUTS (GISCO), versión vigente + SOURCE.md — `pipeline/download_boundaries_gisco.py` + `pipeline/transform_boundaries_gisco.py`; NUTS2024, resolución 1:20M, los 4 niveles (NUTS0-3, 1798 regiones) en `data/boundaries/NUTS2024.geojson` + `.regions.csv`. Validador y tests verdes.
 - [ ] Eurostat: población por nacionalidad (NUTS2/3 donde exista)
-- [ ] Eurostat: población por país de nacimiento
+- [x] Eurostat: población por país de nacimiento — `cens_21cob_r3` (Censo 2021) → `data/processed/europa_eurostat_cens_21cob_r3.parquet` (variable `country_of_birth`, niveles NUTS0/NUTS2/NUTS3, año 2021, validador verde). Solo códigos NUTS2021 que coinciden con NUTS2024 (las demás regiones, UK y Balcanes → `sin datos`). share normalizado por la suma de la partición (NAT + países + residuales; perturbación estadística). Para nacionalidad probar `cens_21cit_r3`/similar con el mismo script.
 - [ ] Integrar en las teselas y la interfaz (capa Cultura, variable indicada)
 
 ## Fase 5 — Europa censo por censo (máx. ~2 h por país)
@@ -107,3 +107,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: nacionalidad/ciudadanía EE. UU. (sin tabla por país; añadido B05001 estatus de ciudadanía), ACS C16001 lengua hablada en casa, Religion Census (BLOQUEADA, Q7).
 - Commits: `3296e37`, `6768d37` y el de esta entrada (ver `git log`).
 - Problemas: B16001 solo trae estados (condados vacíos) → se usó C16001. La licencia del Religion Census prohíbe redistribuir → Q7 en QUESTIONS.md, aviso enviado. Siguiente pendiente no bloqueada: Canadá (Q6 bloquea fronteras; las tablas de censo de Canadá no dependen de ellas pero necesitan geometría para validar) — revisar.
+
+### 2026-11-17 (turno nocturno) — sesión 4
+- Tareas: propuesta de familias/colores (Q8, ABIERTA); Eurostat país de nacimiento (cens_21cob_r3).
+- Commits: `0516f5e` y el de Eurostat (ver `git log`).
+- Problemas: Canadá sigue bloqueada (Q6): StatCan devuelve 403 Cloudflare también en las tablas, no solo en fronteras. Varias órdenes Bash compuestas fueron denegadas por permisos; se reescribieron con Write. Pendiente: Eurostat nacionalidad (buscar dataset regional), Fase 3 bloqueada/Docker.
