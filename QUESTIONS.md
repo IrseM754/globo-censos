@@ -139,3 +139,12 @@ B) Solo condados (15): geometría de Maa-amet (Estonian Land Board), tablas por 
 C) Solo NUTS3 (5 regiones): sin descargas nuevas, pero muy poco detalle.
 Recomendación: A (municipio prioritario) y B como segundo nivel seleccionable (Q3). Religión y país de nacimiento tienen menos cobertura (≥15 años / solo condado): modos propios con su población base indicada, sin mezclarlos con otros.
 Respuesta:
+
+## Q11 — Letonia: datos de registro anual, no de censo · ABIERTA · 2026-11-17
+Contexto: el portal oficial de Letonia (PxWeb abierto: `data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/...`) publica etnicidad (IRE031: 9 etnias nombradas + "Other ethnicities, including not selected and not indicated"), ciudadanía (IRV031/IRV012) y país de nacimiento (IRV071) por región, ciudad estatal y municipio, cada 1 de enero de 2012 a 2026. Son estadísticas del registro de población, no del censo 2021 (no he comprobado si hay tablas de lengua/religión del censo por municipio). Algunas tablas ya vienen reducidas por el INE letón (IRE071: solo Latvians/Russians/Other). La geometría de municipios (LV0xxxxxx, reforma de 2021) no está en nuestros datos: habría que descargar GISCO LAU o la del registro de tierras.
+Opciones:
+A) Usar las tablas de registro más recientes (2026) como modos Etnicidad / Citizenship / Country of birth, etiquetadas "population register, 1 Jan 2026"; geometría GISCO LAU.
+B) Usar solo datos del censo 2021 (buscar tablas de censo en el portal; puede no haber lengua/religión por municipio).
+C) Saltar Letonia.
+Recomendación: A para etnicidad/ciudadanía/nacimiento (etiquetado como registro, no censo) y B para lengua/religión si existen. Lituania: `osp.stat.gov.lt` devuelve Cloudflare 403 (como StatCan, Q6); queda bloqueada hasta que se decida.
+Respuesta:
