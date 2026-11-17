@@ -89,7 +89,8 @@ while ((Get-Date) -lt $end) {
     while ((Get-Date) -lt $until) { Start-Sleep -Seconds 60 }
     continue
   }
-  if ($text -match 'SIN_TAREAS') { $stopReason = "no quedan tareas desbloqueadas"; Log $stopReason; break }
+  $lastLine = ($text -split "`r?`n" | Where-Object { $_.Trim() -ne '' } | Select-Object -Last 1)
+  if ($lastLine -and $lastLine.Trim() -eq 'SIN_TAREAS') { $stopReason = "no quedan tareas desbloqueadas"; Log $stopReason; break }
 
   if ($p.ExitCode -ne 0) {
     $failStreak++
