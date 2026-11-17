@@ -32,14 +32,14 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] EE. UU.: ACS — lengua hablada en casa [modo "Idioma"] — C16001 → `data/processed/eeuu_acs5_C16001.csv` (variable `language_at_home`, 13 categorías de nivel 1 tal cual las publica el Census, sin el subdesglose por dominio del inglés; 3291 regiones, validador verde). B16001 (≈40 lenguas) descartada: solo trae datos a nivel estado, los condados vienen vacíos. Si quieres B16001 como modo extra solo para estados, dilo.
 - [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"] — **BLOQUEADA** (Q7: la licencia de ASARB prohíbe redistribuir los datos; además son adherentes, no suman 1). No se descargó nada.
 - [ ] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional) — **BLOQUEADA** (Q6: portal de StatCan protegido por un reto de Cloudflare, descarga automática imposible por ahora)
-- [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"]
-- [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"]
-- [ ] Canadá: censo 2021 — religión por CD [modo "Religión"]
-- [ ] Canadá: investigar lugar de nacimiento / nacionalidad por CD (StatCan suele publicarlo)
+- [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"] — **BLOQUEADA** (Q6: www12 y www150.statcan.gc.ca dan 403/Cloudflare también para las tablas; sin geometría no se valida)
+- [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"] — **BLOQUEADA** (Q6)
+- [ ] Canadá: censo 2021 — religión por CD [modo "Religión"] — **BLOQUEADA** (Q6)
+- [ ] Canadá: investigar lugar de nacimiento / nacionalidad por CD (StatCan suele publicarlo) — **BLOQUEADA** (Q6)
 
 ## Fase 3 — Interfaz estilo mapa de estrategia
-- [ ] Proponer en QUESTIONS.md (Q5) la lista concreta de familias de categorías y su color (inspirado en EU4) para aprobación antes de codificar la paleta
-- [ ] Paleta de colores por familias de categorías (una vez aprobada la lista anterior)
+- [x] Proponer en QUESTIONS.md (Q5) la lista concreta de familias de categorías y su color (inspirado en EU4) — propuesta escrita como Q8 (ABIERTA)
+- [ ] Paleta de colores por familias de categorías (una vez aprobada la lista anterior) — **BLOQUEADA** (Q8)
 - [ ] Relleno por mayoritaria + rayado de la secundaria: umbral de activación 10 % (igual en las tres capas) con intensidad progresiva según crece la proporción (Q4)
 - [ ] Gris rayado para "sin datos"
 - [ ] Selector de modos de mapa estilo Paradox: lugar de nacimiento / etnicidad / nacionalidad / idioma / religión, con botones separados cuando un país publique varias variables del mismo tipo (Q2)

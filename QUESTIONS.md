@@ -90,3 +90,15 @@ C) Descartar el Religion Census; religión en EE. UU. = "sin datos" (el Census B
 D) Publicar igualmente (no recomendado).
 Recomendación: A en paralelo con C como estado por defecto (región gris rayada).
 Respuesta:
+
+## Q8 — Familias de categorías y colores (detalle de Q5) · ABIERTA · 2026-11-17
+Contexto: Q5 pide aprobar la lista concreta de familias antes de codificar la paleta (regla 3). Es SOLO para el color del mapa; el panel sigue mostrando las categorías tal cual las publica el censo. Propuesta basada en las categorías ya cargadas (EE. UU.); se ampliará país a país con nuevas preguntas al añadir censos. Regla general: "sin datos" y residuales ("Other…") nunca pintan ni rayan; dentro de una familia, las categorías varían en luminosidad.
+Propuesta (hex orientativos, estilo EU4):
+- Etnicidad B03002 (1 categoría = 1 color, sin agrupar): White #d9c9a3 · Black #3b3b3b · American Indian/Alaska Native #b5532c · Asian #e0b020 · Native Hawaiian/Pacific Islander #2a9d9d · Some other race #8a6bb0 · Two or more races #9a9a9a · Hispanic or Latino #c8372d.
+- Ascendencia B04006 (106 categorías → familias): Germánica/Noroeste de Europa azul #3f6fb5 · Insular/celta verde #3f9b5a · Sur de Europa/latina naranja #e0802a · Este de Europa/eslava rojo #b8403a · Oriente Medio/Norte de África amarillo #d9b93a · África subsahariana marrón #7a5230 · Asia teal #2a9d9d · Indígena/Oceanía/Caribe/Latinoamérica púrpura #8a6bb0 · "American", "Canadian" y similares sin origen geográfico gris #9a9a9a.
+- Lugar de nacimiento B05006: familias = continentes que el propio Census publica en su jerarquía (Europe, Asia, Africa, Americas, Oceania), un tono por continente.
+- Idioma C16001: 1 categoría = 1 color (13 grupos ya publicados por el Census).
+- Religión: cristianas (católica/ortodoxa/protestante), islam, judaísmo, religiones orientales, sin religión; se concretará al cargar el primer censo con religión.
+Opciones: A) Aprobar tal cual. B) Aprobar con cambios (indícalos). C) Sin agrupar: un color por categoría y gris para el resto (contradice Q5).
+Recomendación: A para B03002, C16001 y B05006 (agrupaciones ya publicadas por el Census); B para ascendencia: la asignación concreta de las 106 categorías a familias se propondrá en `data/palette/ancestry_families.csv` para que la revises.
+Respuesta:
