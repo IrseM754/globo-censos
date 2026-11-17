@@ -9,6 +9,7 @@ import { Protocol } from "pmtiles";
 import "./style.css";
 import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
+import { US_LEVELS, defaultLevel, type GeoLevel } from "./levels";
 import { MODE_KINDS, US_MODES, paintFor, type MapMode } from "./modes";
 import { NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, NODATA_PATTERN_ID, drawHatch, drawNoDataHatch } from "./hatch";
 
@@ -22,7 +23,6 @@ addProtocol("pmtiles", protocol.tile);
 
 // Until a real PMTiles exists (Docker/tippecanoe, see PROGRESS.md) the data comes from a
 // development GeoJSON built by pipeline/build_dev_geojson.py (git-ignored).
-const DEV_URL = "/dev/us_states.geojson";
 const SOURCE_ID = "regions";
 
 const style: StyleSpecification = {
@@ -34,6 +34,7 @@ const style: StyleSpecification = {
 
 const map = new MapLibreMap({ container: "map", style, center: [-98, 38], zoom: 1.5, minZoom: 0 });
 
+let currentLevel: GeoLevel = defaultLevel(US_LEVELS);
 let currentMode: MapMode = US_MODES[1];
 let threshold = DEFAULT_THRESHOLD;
 interface DevCollection {
@@ -64,8 +65,37 @@ function repaint(): void {
   (map.getSource(SOURCE_ID) as GeoJSONSource).setData(geojson);
 }
 
+async function loadLevel(level: GeoLevel): Promise<void> {
+  currentLevel = level;
+  geojson = await (await fetch(level.devUrl)).json();
+  repaint();
+}
+
+function buildLevelSelector(panel: HTMLElement): void {
+  const heading = document.createElement("h2");
+  heading.textContent = t("levels.heading");
+  panel.append(heading);
+  const group = document.createElement("div");
+  group.className = "mode-group";
+  for (const level of US_LEVELS) {
+    const b = document.createElement("button");
+    b.textContent = level.priority ? `${t(level.label)} ${t("levels.priority")}` : t(level.label);
+    b.dataset.level = level.id;
+    b.setAttribute("aria-pressed", String(level.id === currentLevel.id));
+    b.addEventListener("click", async () => {
+      panel.querySelectorAll<HTMLButtonElement>("button[data-level]").forEach((el) =>
+        el.setAttribute("aria-pressed", String(el.dataset.level === level.id)),
+      );
+      await loadLevel(level);
+    });
+    group.append(b);
+  }
+  panel.append(group);
+}
+
 function buildModeSelector(): void {
   const panel = document.getElementById("modes")!;
+  buildLevelSelector(panel);
   const heading = document.createElement("h2");
   heading.textContent = t("modes.heading");
   panel.append(heading);
@@ -107,7 +137,7 @@ map.on("load", async () => {
   map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
   registered.add(NODATA_PATTERN_ID);
   ensurePattern(`hatch:${NODATA_HATCH_COLOR}:${NODATA_HATCH_LEVEL}`, NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
-  geojson = await (await fetch(DEV_URL)).json();
+  geojson = await (await fetch(currentLevel.devUrl)).json();
   map.addSource(SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   map.addLayer({
     id: "regions-fill",

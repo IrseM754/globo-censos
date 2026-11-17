@@ -17,5 +17,9 @@
   "variable.B04006": "ACS 5-year table B04006 (People Reporting Ancestry)",
   "variable.B05001": "ACS 5-year table B05001 (Nativity and Citizenship Status)",
   "variable.C16001": "ACS 5-year table C16001 (Language Spoken at Home)",
+  "levels.heading": "Geographic level",
+  "levels.priority": "(priority)",
+  "level.us.county": "County",
+  "level.us.state": "State",
   "dev.loading": "Loading development data…"
 }
