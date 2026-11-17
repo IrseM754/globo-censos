@@ -87,6 +87,12 @@ A) Descargas tú a mano una vez el "Census Profile 2021, comprehensive download"
 B) El agente busca otra vía automática (p. ej. el CKAN de open.canada.ca o un mirror oficial) — sin garantías.
 C) Aplazar Canadá.
 Recomendación: A (descarga puntual: el censo es quinquenal). Mientras tanto el turno prueba B como mucho 30 min.
+**Resultado de B (turno nocturno 2026-11-17)**: el CKAN de open.canada.ca (`/data/api/action/package_search`) responde
+bien (licencia Open Government Licence – Canada), pero el dataset "Census Profile, 2021 Census of Population"
+(id `750e6035-adf8-4426-966f-4c25b12a999e`) solo enlaza a `www12.statcan.gc.ca/.../comp/getFile.cfm?LANG=E&GEONO=0xx&FILETYPE=CSV`,
+el mismo host con Cloudflare: HTTP 403 también con ese URL exacto. No hay mirror alternativo en esa ficha. B agotada;
+se necesita la opción A (descarga manual). Nota útil para A: los ficheros por `GEONO` son por tipo geográfico (hay que
+elegir el de divisiones censales).
 Respuesta:
 
 ## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · ABIERTA · 2026-11-17

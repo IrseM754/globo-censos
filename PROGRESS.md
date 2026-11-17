@@ -43,7 +43,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] EE. UU.: ACS — lengua hablada en casa [modo "Idioma"] — C16001 → `data/processed/eeuu_acs5_C16001.csv` (variable `language_at_home`, 13 categorías de nivel 1 tal cual las publica el Census, sin el subdesglose por dominio del inglés; 3291 regiones, validador verde). B16001 (≈40 lenguas) descartada: solo trae datos a nivel estado, los condados vienen vacíos. Si quieres B16001 como modo extra solo para estados, dilo.
 - [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"] — **BLOQUEADA** (Q7: la licencia de ASARB prohíbe redistribuir los datos; además son adherentes, no suman 1). No se descargó nada.
 - [x] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional) — resuelto vía ArcGIS REST de StatCan (ver Fase 1, `CA2021`)
-- [ ] Canadá: buscar como mucho 30 min otra vía automática para las tablas del censo 2021 por CD (opción B de Q6: CKAN de open.canada.ca, mirrors oficiales). Si no aparece, anotar en Q6 lo probado y dejar las tablas BLOQUEADAS. Nunca intentar saltar Cloudflare.
+- [x] Canadá: buscar otra vía automática para las tablas del censo 2021 por CD — probado el CKAN de open.canada.ca: solo enlaza al mismo host con Cloudflare (403). Sin vía alternativa; anotado en Q6, tablas siguen BLOQUEADAS.
 - [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"] — **BLOQUEADA** (Q6, tablas: www12 y www150.statcan.gc.ca, incluida la API WDS, dan 403; la geometría ya existe)
 - [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"] — **BLOQUEADA** (Q6)
 - [ ] Canadá: censo 2021 — religión por CD [modo "Religión"] — **BLOQUEADA** (Q6)
