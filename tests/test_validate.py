@@ -73,6 +73,16 @@ def test_no_data_must_be_empty(raw):
     assert any("never estimated" in e for e in v.validate(df, None, raw))
 
 
+def test_categories_listed():
+    entry_a = dict(original="A", en="A", status="ok")
+    entry_b = dict(original="B", en="B", status="ok")
+    cfg = {"us/acs": {"ethnic_origin": [entry_a]}}
+    errs = v.validate_categories(good(), cfg)
+    assert len(errs) == 1 and "'B'" in errs[0]
+    cfg["us/acs"]["ethnic_origin"].append(entry_b)
+    assert v.validate_categories(good(), cfg) == []
+
+
 def test_bad_layer_and_missing_columns(raw):
     df = good()
     df["layer"] = "wealth"

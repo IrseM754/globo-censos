@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
@@ -97,6 +98,19 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
     return errors
 
 
+def validate_categories(df: pd.DataFrame, cfg: dict) -> list[str]:
+    """Every category in the data must be listed in config/categories.yaml."""
+    errors: list[str] = []
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    for (sid, var), g in d.groupby(["source_id", "variable"]):
+        known = {e["original"] for e in cfg.get(str(sid), {}).get(str(var), [])}
+        missing = set(g["category"].astype(str)) - known
+        if missing:
+            errors.append(f"{len(missing)} categories of ({sid}, {var}) missing from "
+                          f"categories.yaml: {sorted(missing)[:5]}")
+    return errors
+
+
 def main(argv: list[str]) -> int:
     files = [Path(a) for a in argv] or sorted(
         p for p in schema.PROCESSED_DIR.glob("*") if p.suffix in (".csv", ".parquet"))
@@ -104,9 +118,14 @@ def main(argv: list[str]) -> int:
         print("validate: no files in data/processed (OK)")
         return 0
     catalog = load_region_catalog()
+    cats_file = schema.ROOT / "config" / "categories.yaml"
+    cats = yaml.safe_load(cats_file.read_text(encoding="utf-8")) if cats_file.is_file() else None
     failed = False
     for f in files:
-        errs = validate(schema.read_table(f), catalog)
+        df = schema.read_table(f)
+        errs = validate(df, catalog)
+        if cats is not None:
+            errs += validate_categories(df, cats)
         if errs:
             failed = True
             print(f"FAILED {f}:")
