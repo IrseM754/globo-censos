@@ -64,7 +64,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] Fronteras NUTS (GISCO), versión vigente + SOURCE.md — `pipeline/download_boundaries_gisco.py` + `pipeline/transform_boundaries_gisco.py`; NUTS2024, resolución 1:20M, los 4 niveles (NUTS0-3, 1798 regiones) en `data/boundaries/NUTS2024.geojson` + `.regions.csv`. Validador y tests verdes.
 - [x] Eurostat: población por nacionalidad (NUTS2/3 donde exista) — `cens_21ctz_r3` → `data/processed/europa_eurostat_cens_21ctz_r3.parquet` (variable `citizenship_country`, NUTS0/2/3, 2021, validador verde); mismo script que país de nacimiento (`transform_eurostat_cob.py <dataset>`).
 - [x] Eurostat: población por país de nacimiento — `cens_21cob_r3` (Censo 2021) → `data/processed/europa_eurostat_cens_21cob_r3.parquet` (variable `country_of_birth`, niveles NUTS0/NUTS2/NUTS3, año 2021, validador verde). Solo códigos NUTS2021 que coinciden con NUTS2024 (las demás regiones, UK y Balcanes → `sin datos`). share normalizado por la suma de la partición (NAT + países + residuales; perturbación estadística). Para nacionalidad probar `cens_21cit_r3`/similar con el mismo script.
-- [ ] Integrar en las teselas y la interfaz (capa Cultura, variable indicada)
+- [~] Integrar en las teselas y la interfaz (capa Cultura, variable indicada) — parte interfaz hecha con GeoJSON de desarrollo: `build_dev_geojson.py` ahora genera `europe_NUTS0/2/3.geojson`; `web/src/areas.ts` (selector de área EE. UU./Europa), `EUROPE_LEVELS` (NUTS3 prioritario, NUTS2, país) y `EUROPE_MODES` (país de nacimiento, ciudadanía por país como modos separados; etnicidad/idioma/religión deshabilitados "No official data"). Build y tests 18/18 + 12/12 OK, sin verificación visual. **Falta la parte PMTiles** (Docker).
 
 ## Fase 5 — Europa censo por censo (máx. ~2 h por país)
 Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Suiza, Finlandia; después el resto.
@@ -171,3 +171,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Fase 3 leyenda y control del umbral (deslizador 5–30 %, defecto 10 %).
 - Commits: ver `git log` (`Phase 3: ...`). Tests web 18/18, build OK.
 - Problemas: heredocs con llaves denegados (se usó Write). Quedan solo tareas bloqueadas (Q6, Q7, Q8, Docker) o dependientes de ellas.
+
+### 2026-11-17 (turno nocturno) — sesión 9
+- Tareas: Fase 4 integración de Europa (Eurostat) en la interfaz con GeoJSON de desarrollo (selector de área, niveles NUTS, 2 modos).
+- Commits: ver `git log` (`Phase 4: ...`). Tests web 18/18, pytest 12/12, validador OK, build OK.
+- Problemas: heredocs con llaves denegados (Write/Edit). Sin verificación visual. Quedan solo tareas bloqueadas (Q6, Q7, Q8, Docker) o Fase 5 (censos por país, no iniciados).

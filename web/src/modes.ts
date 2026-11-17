@@ -30,6 +30,12 @@ export const US_MODES: MapMode[] = [
   { key: "language__language_at_home", kind: "language", label: "mode.us.language", variableLabel: "variable.C16001" },
 ];
 
+/** Modes available for Europe (Eurostat Census 2021 hub, NUTS regions). */
+export const EUROPE_MODES: MapMode[] = [
+  { key: "culture__country_of_birth", kind: "birthplace", label: "mode.eu.birthplace", variableLabel: "variable.cens_21cob_r3" },
+  { key: "culture__citizenship_country", kind: "nationality", label: "mode.eu.citizenship", variableLabel: "variable.cens_21ctz_r3" },
+];
+
 export interface PaintProps {
   fill: string;
   /** Hatch image id, or "" when the region is not hatched. */

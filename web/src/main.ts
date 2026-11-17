@@ -10,8 +10,9 @@ import "./style.css";
 import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
-import { US_LEVELS, defaultLevel, type GeoLevel } from "./levels";
-import { MODE_KINDS, US_MODES, paintFor, type MapMode } from "./modes";
+import { defaultLevel, type GeoLevel } from "./levels";
+import { MODE_KINDS, paintFor, type MapMode } from "./modes";
+import { AREAS, type Area } from "./areas";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -43,8 +44,9 @@ const style: StyleSpecification = {
 
 const map = new MapLibreMap({ container: "map", style, center: [-98, 38], zoom: 1.5, minZoom: 0 });
 
-let currentLevel: GeoLevel = defaultLevel(US_LEVELS);
-let currentMode: MapMode = US_MODES[1];
+let currentArea: Area = AREAS[0];
+let currentLevel: GeoLevel = defaultLevel(currentArea.levels);
+let currentMode: MapMode = currentArea.modes[1] ?? currentArea.modes[0];
 let threshold = DEFAULT_THRESHOLD;
 interface DevCollection {
   type: "FeatureCollection";
@@ -86,7 +88,7 @@ function buildLevelSelector(panel: HTMLElement): void {
   panel.append(heading);
   const group = document.createElement("div");
   group.className = "mode-group";
-  for (const level of US_LEVELS) {
+  for (const level of currentArea.levels) {
     const b = document.createElement("button");
     b.textContent = level.priority ? `${t(level.label)} ${t("levels.priority")}` : t(level.label);
     b.dataset.level = level.id;
@@ -102,8 +104,36 @@ function buildLevelSelector(panel: HTMLElement): void {
   panel.append(group);
 }
 
+async function switchArea(area: Area): Promise<void> {
+  currentArea = area;
+  currentLevel = defaultLevel(area.levels);
+  currentMode = area.modes[0];
+  document.getElementById("detail")!.hidden = true;
+  map.jumpTo({ center: area.center, zoom: area.zoom });
+  buildModeSelector();
+  await loadLevel(currentLevel);
+}
+
+function buildAreaSelector(panel: HTMLElement): void {
+  const heading = document.createElement("h2");
+  heading.textContent = t("area.heading");
+  panel.append(heading);
+  const group = document.createElement("div");
+  group.className = "mode-group";
+  for (const area of AREAS) {
+    const b = document.createElement("button");
+    b.textContent = t(area.label);
+    b.setAttribute("aria-pressed", String(area.id === currentArea.id));
+    b.addEventListener("click", () => void switchArea(area));
+    group.append(b);
+  }
+  panel.append(group);
+}
+
 function buildModeSelector(): void {
   const panel = document.getElementById("modes")!;
+  panel.replaceChildren();
+  buildAreaSelector(panel);
   buildLevelSelector(panel);
   const heading = document.createElement("h2");
   heading.textContent = t("modes.heading");
@@ -115,7 +145,7 @@ function buildModeSelector(): void {
     title.className = "mode-kind";
     title.textContent = t(`kind.${kind}`);
     group.append(title);
-    const modes = US_MODES.filter((m) => m.kind === kind);
+    const modes = currentArea.modes.filter((m) => m.kind === kind);
     if (modes.length === 0) {
       // No official data for this variable in the loaded country: shown disabled.
       const none = document.createElement("button");
