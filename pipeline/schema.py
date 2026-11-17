@@ -17,7 +17,7 @@ COLUMNS = [
 LAYERS = ("culture", "religion", "language")
 # Marca explícita de hueco: una fila por (región, capa, variable, año) con esta
 # categoría, value/share vacíos. Nunca se estima (regla 3).
-NO_DATA_CATEGORY = "sin datos"
+NO_DATA_CATEGORY = "no data"
 SHARE_TOLERANCE = 0.005
 KEY_COLS = ["region_id", "layer", "variable", "year"]
 

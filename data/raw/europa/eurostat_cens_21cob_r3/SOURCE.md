@@ -6,6 +6,6 @@
 - **Año de referencia**: 2021 (ronda de censos 2021).
 - **Variable**: `country_of_birth` (c_birth). Filtros: edad = total, sexo = total.
 - **Cobertura**: países de la UE + IS, LI, NO, CH según disponibilidad; NO incluye Reino Unido ni Balcanes no UE.
-- **Clasificación**: los códigos son NUTS 2021; solo se usan los que coinciden con NUTS2024 (GISCO). Las regiones NUTS2024 sin dato se marcan `sin datos` (no se estima ni se traducen códigos).
+- **Clasificación**: los códigos son NUTS 2021; solo se usan los que coinciden con NUTS2024 (GISCO). Las regiones NUTS2024 sin dato se marcan `no data` (no se estima ni se traducen códigos).
 - **Nota**: las cifras llevan perturbación estadística y no suman exactamente el TOTAL; `share` = valor / suma de categorías de la partición usada (ver `pipeline/transform_eurostat_cob.py`).
 - **Fichero**: `cens_21cob_r3.json` (JSON-stat) (5 MB, versionado). Reproducir: `pipeline/download_eurostat.py` + `pipeline/transform_eurostat_cob.py`.

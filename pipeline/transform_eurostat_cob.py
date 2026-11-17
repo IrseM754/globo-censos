@@ -5,7 +5,7 @@ Variable `country_of_birth`, capa culture. Particion usada (sin solapes):
   + residuales publicados (*_OTH sin EU_OTH, OTH, UNK).
 Se excluyen los agregados (TOTAL, FOR, NEU, EU_OTH, continentes...). share = valor / suma de la particion
 (las cifras de Eurostat llevan perturbacion estadistica y no suman exactamente TOTAL).
-Niveles: NUTS0/NUTS2/NUTS3 con codigos presentes en NUTS2024; regiones de la geometria sin dato -> 'sin datos'.
+Niveles: NUTS0/NUTS2/NUTS3 con codigos presentes en NUTS2024; regiones de la geometria sin dato -> 'no data'.
 """
 from __future__ import annotations
 
@@ -78,7 +78,7 @@ def main() -> int:
     out = schema.PROCESSED_DIR / ("europa_eurostat_" + DATASET + ".parquet")
     df.to_parquet(out, index=False)
     nd = df[df["category"] == schema.NO_DATA_CATEGORY].groupby("level").size()
-    print(out, len(df), "filas; sin datos por nivel:", nd.to_dict())
+    print(out, len(df), "filas; no data por nivel:", nd.to_dict())
     return 0
 
 

@@ -61,7 +61,7 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
     if (data["value"] < 0).any():
         errors.append("value negativo")
     if df[nodata][["value", "share"]].notna().any().any():
-        errors.append("filas 'sin datos' con value/share rellenos (no se estima)")
+        errors.append("rows 'no data' with value/share rellenos (no se estima)")
 
     dup_cols = ["region_id", "layer", "variable", "year", "category"]
     dups = df.duplicated(dup_cols, keep=False)
@@ -92,7 +92,7 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
             for (layer, var, year), gg in g.groupby(["layer", "variable", "year"]):
                 missing = valid - set(gg["region_id"])
                 if missing:
-                    errors.append(f"{len(missing)} regiones sin datos ni marca 'sin datos' en "
+                    errors.append(f"{len(missing)} regions with neither data nor a 'no data' mark in "
                                   f"({bv}, {lv}, {layer}, {var}, {year}): {sorted(missing)[:5]}")
     return errors
 

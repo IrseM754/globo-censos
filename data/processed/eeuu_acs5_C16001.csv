@@ -41885,19 +41885,19 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 72149,county,CB2024,2024,language,language_at_home,Other and unspecified languages,0.0,0.0,eeuu/acs5_2024
 72151,county,CB2024,2024,language,language_at_home,Other and unspecified languages,0.0,0.0,eeuu/acs5_2024
 72153,county,CB2024,2024,language,language_at_home,Other and unspecified languages,0.0,0.0,eeuu/acs5_2024
-60010,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-60020,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-60030,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-60040,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-60050,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-66010,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-69085,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-69100,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-69110,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-69120,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-78010,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-78020,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-78030,county,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
+60010,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+60020,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+60030,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+60040,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+60050,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+66010,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+69085,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+69100,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+69110,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+69120,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+78010,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+78020,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+78030,county,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
 01,state,CB2024,2024,language,language_at_home,Speak only English,4503218.0,0.9395346993446734,eeuu/acs5_2024
 02,state,CB2024,2024,language,language_at_home,Speak only English,585162.0,0.8492054508250251,eeuu/acs5_2024
 04,state,CB2024,2024,language,language_at_home,Speak only English,5184054.0,0.7425607191763163,eeuu/acs5_2024
@@ -42574,7 +42574,7 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 55,state,CB2024,2024,language,language_at_home,Other and unspecified languages,16075.0,0.002871055580421169,eeuu/acs5_2024
 56,state,CB2024,2024,language,language_at_home,Other and unspecified languages,1852.0,0.0033604662556204344,eeuu/acs5_2024
 72,state,CB2024,2024,language,language_at_home,Other and unspecified languages,191.0,6.096801892243017e-05,eeuu/acs5_2024
-60,state,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-66,state,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-69,state,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
-78,state,CB2024,2024,language,language_at_home,sin datos,,,eeuu/acs5_2024
+60,state,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+66,state,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+69,state,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024
+78,state,CB2024,2024,language,language_at_home,no data,,,eeuu/acs5_2024

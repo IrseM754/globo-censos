@@ -7,7 +7,7 @@ Escribe data/processed/eeuu_acs5_<tabla>.{csv,parquet} con los niveles county y 
 
 Las categorias son las hojas de la tabla con el nombre publicado por el Census (regla 3),
 precedidas de la cadena de ramas padre tal cual se publican. No se agrupa nada.
-Regiones de la geometria sin dato (total vacio o 0) -> categoria 'sin datos'.
+Regiones de la geometria sin dato (total vacio o 0) -> categoria 'no data'.
 """
 from __future__ import annotations
 

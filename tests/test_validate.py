@@ -54,7 +54,7 @@ def test_missing_source(raw):
 def test_unknown_region_and_missing_region(raw):
     cat = {("TIGER2020", "county"): {"01001", "01003"}}
     errs = v.validate(good(), cat, raw)
-    assert any("sin datos ni marca" in e for e in errs)
+    assert any("neither data nor a 'no data' mark" in e for e in errs)
     df = good()
     df["region_id"] = "99999"
     assert any("no válidos" in e for e in v.validate(df, cat, raw))

@@ -25775,19 +25775,19 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 72149,county,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,21443.0,0.9947578400445352,eeuu/acs5_2024
 72151,county,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,29264.0,0.9953741496598639,eeuu/acs5_2024
 72153,county,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,32808.0,0.9943927499772679,eeuu/acs5_2024
-60010,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-60020,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-60030,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-60040,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-60050,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-66010,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-69085,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-69100,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-69110,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-69120,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-78010,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-78020,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-78030,county,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
+60010,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+60020,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+60030,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+60040,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+60050,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+66010,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+69085,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+69100,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+69110,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+69120,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+78010,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+78020,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+78030,county,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
 01,state,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,3224860.0,0.6339703324389868,eeuu/acs5_2024
 02,state,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,424584.0,0.5771109655215535,eeuu/acs5_2024
 04,state,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,3879594.0,0.5257730282193483,eeuu/acs5_2024
@@ -26204,7 +26204,7 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 55,state,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,471930.0,0.07978701821442628,eeuu/acs5_2024
 56,state,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,62047.0,0.1065372932896289,eeuu/acs5_2024
 72,state,CB2024,2024,culture,race_hispanic_origin,Hispanic or Latino,3200873.0,0.989662088563585,eeuu/acs5_2024
-60,state,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-66,state,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-69,state,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
-78,state,CB2024,2024,culture,race_hispanic_origin,sin datos,,,eeuu/acs5_2024
+60,state,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+66,state,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+69,state,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
+78,state,CB2024,2024,culture,race_hispanic_origin,no data,,,eeuu/acs5_2024
