@@ -3,11 +3,11 @@
 Uso:  .venv\\Scripts\\python.exe pipeline/transform_acs.py [B03002 ...]   (sin args: todas las configuradas)
 
 Lee data/raw/eeuu/acs5_2024/{acsdt5y2024-<tabla>.dat, ACS20245YR_Table_Shells.txt}
-Escribe data/processed/eeuu_acs5_<tabla>.csv con los niveles county y state (Q3).
+Escribe data/processed/eeuu_acs5_<tabla>.{csv,parquet} con los niveles county y state (Q3).
 
-Las categorias son las hojas de la tabla con el nombre publicado por el Census (regla 3);
-si la etiqueta es ambigua entre ramas, se antepone la de la rama padre tal cual se publica.
-No se agrupa nada. Regiones de la geometria sin dato en la tabla -> categoria 'sin datos'.
+Las categorias son las hojas de la tabla con el nombre publicado por el Census (regla 3),
+precedidas de la cadena de ramas padre tal cual se publican. No se agrupa nada.
+Regiones de la geometria sin dato (total vacio o 0) -> categoria 'sin datos'.
 """
 from __future__ import annotations
 
@@ -24,15 +24,35 @@ RAW = schema.RAW_DIR / "eeuu" / f"acs5_{YEAR}"
 BOUNDARY_VERSION = "CB2024"
 SOURCE_ID = f"eeuu/acs5_{YEAR}"
 LEVELS = {"county": "0500000US", "state": "0400000US"}  # prefijo de GEO_ID
+TOTAL = 1
 
-# tabla -> (layer, variable, variables hoja que suman el total 001)
+# tabla -> configuracion. "leaves": lista explicita de variables hoja o "auto" (toda fila cuya
+# siguiente fila no es mas profunda). "fmt": csv|parquet (parquet para tablas grandes).
 TABLES = {
     "B03002": {
         "layer": "culture",
         "variable": "race_hispanic_origin",
-        # hojas: no hispanos por raza (003-009) + hispanos/latinos (012, total sin desglosar)
+        # no hispanos por raza (003-009, 009 sin desglosar) + hispanos/latinos (012, total sin desglosar)
         "leaves": [3, 4, 5, 6, 7, 8, 9, 12],
-        "total": 1,
+        "fmt": "csv",
+    },
+    "B04006": {
+        # Ascendencia: una persona puede declarar hasta dos; B04006_001 es la poblacion total y
+        # las hojas suman MAS que eso (respuestas, no personas) -> share = respuestas / suma de
+        # respuestas publicadas (suma 1). Las cifras `value` son las publicadas, intactas.
+        "layer": "culture",
+        "variable": "ancestry",
+        "share_base": "leaf_sum",
+        "leaves": "auto",
+        "fmt": "parquet",
+    },
+    "B05006": {
+        # Poblacion nacida en el extranjero por pais de nacimiento (universo: solo extranjeros;
+        # los nacidos en EE. UU. no figuran en la tabla). share = sobre la poblacion extranjera.
+        "layer": "culture",
+        "variable": "foreign_born_place_of_birth",
+        "leaves": "auto",
+        "fmt": "parquet",
     },
 }
 
@@ -48,63 +68,82 @@ def load_labels(table: str) -> dict[int, tuple[str, int]]:
     return out
 
 
+def auto_leaves(labels: dict[int, tuple[str, int]]) -> list[int]:
+    nums = sorted(labels)
+    return [n for i, n in enumerate(nums)
+            if n != TOTAL and (i + 1 == len(nums) or labels[nums[i + 1]][1] <= labels[n][1])]
+
+
 def category_names(labels: dict[int, tuple[str, int]], leaves: list[int]) -> dict[int, str]:
-    """Etiqueta publicada; las hojas bajo un padre (indent 1) llevan 'Padre Hoja'."""
+    """Etiqueta publicada precedida de la cadena de ramas padre (tal cual se publican)."""
     names = {}
     for n in leaves:
         label, indent = labels[n]
-        if indent >= 2:
-            parent = next(labels[m][0] for m in range(n - 1, 0, -1) if labels[m][1] == indent - 1)
-            label = f"{parent} {label}"
-        names[n] = label.rstrip(":")
+        chain = [label.rstrip(":")]
+        want = indent - 1
+        for m in range(n - 1, 0, -1):
+            if want >= 1 and labels[m][1] == want:
+                chain.append(labels[m][0].rstrip(":"))
+                want -= 1
+        names[n] = ": ".join(reversed(chain))
     return names
 
 
 def transform(table: str) -> pd.DataFrame:
     cfg = TABLES[table]
     labels = load_labels(table)
-    names = category_names(labels, cfg["leaves"])
-    raw = pd.read_csv(RAW / f"acsdt5y{YEAR}-{table.lower()}.dat", sep="|", dtype=str)
-    rows = []
+    leaves = auto_leaves(labels) if cfg["leaves"] == "auto" else cfg["leaves"]
+    names = category_names(labels, leaves)
+    assert len(set(names.values())) == len(leaves), "nombres de categoria duplicados"
+    tcol = f"{table}_E{TOTAL:03d}"
+    lcols = [f"{table}_E{n:03d}" for n in leaves]
+    raw = pd.read_csv(RAW / f"acsdt5y{YEAR}-{table.lower()}.dat", sep="|", dtype=str,
+                      usecols=["GEO_ID", tcol] + lcols)
+    frames = []
     for level, prefix in LEVELS.items():
         sub = raw[raw["GEO_ID"].str.startswith(prefix)].copy()
         sub["region_id"] = sub["GEO_ID"].str[len(prefix):]
-        total = pd.to_numeric(sub[f"{table}_E{cfg['total']:03d}"], errors="coerce")
         catalog = pd.read_csv(schema.BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{level}.regions.csv", dtype=str)
-        have = set(sub["region_id"])
-        base = {"level": level, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
-                "layer": cfg["layer"], "variable": cfg["variable"], "source_id": SOURCE_ID}
-        for i, rid in enumerate(sub["region_id"]):
-            t = total.iloc[i]
-            if pd.isna(t) or t <= 0:
-                rows.append({**base, "region_id": rid, "category": schema.NO_DATA_CATEGORY,
-                             "value": None, "share": None})
-                continue
-            for n in cfg["leaves"]:
-                v = pd.to_numeric(sub[f"{table}_E{n:03d}"].iloc[i], errors="coerce")
-                rows.append({**base, "region_id": rid, "category": names[n],
-                             "value": v, "share": v / t})
-        for rid in sorted(set(catalog["region_id"]) - have):
-            rows.append({**base, "region_id": rid, "category": schema.NO_DATA_CATEGORY,
-                         "value": None, "share": None})
-    df = pd.DataFrame(rows)[schema.COLUMNS]
-    # Solo regiones del catalogo (la tabla puede traer otras geografias con el mismo prefijo)
-    valid = {lv: set(pd.read_csv(schema.BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{lv}.regions.csv",
-                                 dtype=str)["region_id"]) for lv in LEVELS}
-    keep = [r in valid[l] for r, l in zip(df["region_id"], df["level"])]
-    extra = (~pd.Series(keep)).sum()
-    if extra:
-        print(f"  aviso: {extra} filas de regiones fuera del catalogo {BOUNDARY_VERSION} descartadas")
-    return df[keep]
+        valid = set(catalog["region_id"])
+        extra = (~sub["region_id"].isin(valid)).sum()
+        if extra:
+            print(f"  aviso: {extra} regiones {level} fuera del catalogo {BOUNDARY_VERSION} descartadas")
+        sub = sub[sub["region_id"].isin(valid)].reset_index(drop=True)
+        if cfg.get("share_base") == "leaf_sum":
+            total = sub[lcols].apply(pd.to_numeric, errors="coerce").sum(axis=1, min_count=1)
+        else:
+            total = pd.to_numeric(sub[tcol], errors="coerce")
+        ok = total.notna() & (total > 0)
+        wide = sub.loc[ok, ["region_id"] + lcols].copy()
+        wide.columns = ["region_id"] + [names[n] for n in leaves]
+        long = wide.melt(id_vars="region_id", var_name="category", value_name="value")
+        long["value"] = pd.to_numeric(long["value"], errors="coerce")
+        long["share"] = long["value"] / long["region_id"].map(dict(zip(sub.loc[ok, "region_id"], total[ok])))
+        nodata_ids = sorted(valid - set(sub.loc[ok, "region_id"]))
+        nodata = pd.DataFrame({"region_id": nodata_ids, "category": schema.NO_DATA_CATEGORY,
+                               "value": float("nan"), "share": float("nan")})
+        part = pd.concat([long, nodata], ignore_index=True)
+        part["level"] = level
+        part["boundary_version"] = BOUNDARY_VERSION
+        part["year"] = YEAR
+        part["layer"] = cfg["layer"]
+        part["variable"] = cfg["variable"]
+        part["source_id"] = SOURCE_ID
+        frames.append(part)
+    return pd.concat(frames, ignore_index=True)[schema.COLUMNS]
 
 
 def main(argv: list[str]) -> int:
     schema.PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     for table in argv or list(TABLES):
         df = transform(table)
-        out = schema.PROCESSED_DIR / f"eeuu_acs5_{table}.csv"
-        df.to_csv(out, index=False)
-        print(f"Guardado: {out} ({len(df)} filas, {df['region_id'].nunique()} regiones)")
+        out = schema.PROCESSED_DIR / f"eeuu_acs5_{table}.{TABLES[table]['fmt']}"
+        if out.suffix == ".parquet":
+            schema.coerce(df).to_parquet(out, index=False)
+        else:
+            df.to_csv(out, index=False)
+        print(f"Guardado: {out} ({len(df)} filas, {df['region_id'].nunique()} regiones, "
+              f"{out.stat().st_size / 1e6:.1f} MB)")
     return 0
 
 
