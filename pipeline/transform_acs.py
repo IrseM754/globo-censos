@@ -57,6 +57,17 @@ TABLES = {
         "leaves": "auto",
         "fmt": "parquet",
     },
+    "C16001": {
+        # Lengua hablada en casa, poblacion de 5+ anos. Categorias = filas de nivel 1 publicadas
+        # (cada lengua/grupo de lenguas con su total); se omite el subdesglose por dominio del
+        # ingles (nivel 2), que no es una lengua. No se agrupa nada.
+        # B16001 (mas detallada, ~40 lenguas) solo trae datos a nivel estado: los condados vienen
+        # vacios, por eso se usa C16001 que cubre condado y estado.
+        "layer": "language",
+        "variable": "language_at_home",
+        "leaves": [2, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36],
+        "fmt": "csv",
+    },
     "B05001": {
         # Estatus de ciudadania (nativity and citizenship status). NO es nacionalidad por pais: el
         # Census no publica ciudadania por pais a nivel condado/estado (B05002/B05007 solo

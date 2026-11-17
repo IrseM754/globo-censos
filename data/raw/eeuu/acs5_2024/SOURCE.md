@@ -1,7 +1,7 @@
 # U.S. Census Bureau — American Community Survey 5-Year Estimates 2024 (2020-2024), Table-Based Summary File
 
 - **URL base**: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/ (`data/5YRData/` y `documentation/`)
-- **Tablas descargadas**: B03002, B04006, B05001, B05006
+- **Tablas descargadas**: B03002, B04006, B05001, B05006, C16001
 - **Fecha de descarga**: 2026-11-17
 - **Licencia**: dominio público (U.S. Government Work).
 - **Año de referencia**: 2024 (periodo 2020-2024, estimaciones a 5 años).
