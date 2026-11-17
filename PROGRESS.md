@@ -14,7 +14,7 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 ## Fase 1 — Esqueleto técnico
 - [x] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests (8 tests en `tests/`; convenciones: `source_id` = `<pais>/<fuente>` → `data/raw/<pais>/<fuente>/SOURCE.md`; catálogo de regiones en `data/boundaries/*.regions.csv`; hueco explícito = categoría `sin datos` con value/share vacíos)
 - [x] Hook de git pre-commit que ejecuta el validador (ya instalado en Fase 0; verificado: ejecutó `validate.py` en el commit anterior)
-- [ ] `pipeline/build_tiles.py`: geometría + datos → GeoJSON → PMTiles
+- [~] `pipeline/build_tiles.py`: geometría + datos → GeoJSON → PMTiles — parte GeoJSON hecha y probada (2 tests); el paso tippecanoe (Docker) está escrito pero SIN probar porque el motor Docker no arranca (ver Fase 0). Falta verificarlo cuando el usuario arranque Docker.
 - [ ] `web/`: Vite + TS + MapLibre en modo globo cargando un PMTiles de prueba
 - [ ] Prueba de punta a punta con un único país pequeño
 
@@ -80,3 +80,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Repetida la prueba del turno nocturno (ver más abajo); corregida una regla `deny` mal escrita en `.claude/settings.json` (`Bash(rm * C:*)` → `Bash(rm * C*)`, el patrón original nunca podía casar).
 - Decisiones del usuario registradas en QUESTIONS.md: Q1 (Node, respondida), Q2 (modos de mapa separados: lugar de nacimiento/etnicidad/nacionalidad/idioma/religión, estilo Paradox), Q3 (niveles geográficos múltiples y seleccionables por país), Q4 (umbral de activación 10 % con intensificación progresiva), Q5 (paleta por familias inspirada en EU4, pendiente de propuesta concreta antes de implementar).
 - CLAUDE.md actualizado con las decisiones anteriores. PROGRESS.md reescrito en Fase 0/2/3 para reflejarlas.
+
+### 2026-11-17 (turno nocturno) — sesión 1
+- Tareas: Fase 1 esquema + validador con tests; hook pre-commit verificado; `build_tiles.py` (parcial).
+- Commits: a807882, 7a7b9b4, y el de build_tiles (ver git log).
+- Problemas: Docker sigue sin arrancar, así que tippecanoe no se pudo probar. Siguiente tarea pendiente: `web/` (Vite + TS + MapLibre).
