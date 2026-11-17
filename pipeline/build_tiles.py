@@ -1,13 +1,13 @@
-"""Geometría + datos (formato común) -> GeoJSON -> PMTiles (tippecanoe en Docker).
+"""Geometry + data (common format) -> GeoJSON -> PMTiles (tippecanoe in Docker).
 
-Uso:
-  .venv\\Scripts\\python.exe pipeline/build_tiles.py GEOMETRIA.geojson DATOS.csv SALIDA.pmtiles [--geojson-only]
+Usage:
+  .venv\\Scripts\\python.exe pipeline/build_tiles.py GEOMETRY.geojson DATA.csv OUTPUT.pmtiles [--geojson-only]
 
-Por cada modo (layer, variable) la feature recibe la propiedad "<layer>__<variable>"
-con un JSON {"year":..,"source_id":..,"cats":[[categoria, share, value], ...]} ordenado
-por share descendente y con el desglose COMPLETO tal como lo publica el censo.
-Si la región no tiene datos para un modo, la propiedad queda ausente o con "nodata": true
-(el frontend la pinta gris rayado). Nunca se estima.
+For each mode (layer, variable) the feature gets the property "<layer>__<variable>"
+holding JSON {"year":..,"source_id":..,"cats":[[category, share, value], ...]} sorted
+by descending share, with the COMPLETE breakdown exactly as the census publishes it.
+If the region has no data for a mode, the property is absent or has "nodata": true
+(the frontend draws it as grey hatching). Never estimated.
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ def mode_key(layer: str, variable: str) -> str:
 
 
 def mode_properties(df: pd.DataFrame) -> dict[str, dict[str, dict]]:
-    """{region_id: {mode_key: payload}}. Usa el año más reciente por (región, modo)."""
+    """{region_id: {mode_key: payload}}. Uses the latest year per (region, mode)."""
     out: dict[str, dict[str, dict]] = {}
     df = schema.coerce(df)
     for (rid, layer, var), g in df.groupby(["region_id", "layer", "variable"]):
@@ -57,10 +57,10 @@ def build_geojson(geometry: dict, df: pd.DataFrame, id_field: str = "region_id")
 
 
 def run_tippecanoe(geojson: Path, out: Path, layer_name: str = "regions") -> None:
-    """tippecanoe vía imagen Docker `tippecanoe` (ver CLAUDE.md)."""
+    """Run tippecanoe through the `tippecanoe` Docker image (see CLAUDE.md)."""
     probe = subprocess.run(["docker", "info"], capture_output=True)
     if probe.returncode != 0:
-        raise RuntimeError("Docker no está disponible (docker info falla); ver PROGRESS.md Fase 0")
+        raise RuntimeError("Docker is not available (docker info fails); see PROGRESS.md Phase 0")
     work = geojson.parent.resolve()
     cmd = ["docker", "run", "--rm", "-v", f"{work}:/work", "tippecanoe", "tippecanoe",
            "-o", f"/work/{out.name}", "-l", layer_name, "-zg", "--force",

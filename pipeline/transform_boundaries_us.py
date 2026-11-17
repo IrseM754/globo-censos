@@ -1,11 +1,11 @@
-"""Fronteras de EE. UU. (raw, shapefiles del Census) -> geometria + catalogo (data/boundaries/).
+"""U.S. boundaries (raw Census shapefiles) -> geometry + catalog (data/boundaries/).
 
-Uso:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_us.py
+Usage:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_us.py
 
-Lee:
+Reads:
   data/raw/eeuu/census_cb/cb_2024_us_county_500k.zip
   data/raw/eeuu/census_cb/cb_2024_us_state_500k.zip
-Escribe (uno por nivel, mismo boundary_version para poder alternar — Q3):
+Writes (one per level, same boundary_version so levels can be switched — Q3):
   data/boundaries/CB2024_county.geojson / .regions.csv
   data/boundaries/CB2024_state.geojson  / .regions.csv
 """
@@ -31,7 +31,7 @@ LEVELS = {
 def transform_one(zip_name: str, level: str) -> None:
     zip_path = RAW_DIR / zip_name
     if not zip_path.is_file():
-        print(f"Falta {zip_path}; ejecuta antes pipeline/download_boundaries_us_counties.py")
+        print(f"Missing {zip_path}; run pipeline/download_boundaries_us_counties.py first")
         return
     gdf = gpd.read_file(f"zip://{zip_path}").to_crs(4326)
 
@@ -57,14 +57,14 @@ def transform_one(zip_name: str, level: str) -> None:
         json.dumps({"type": "FeatureCollection", "features": out_features}, ensure_ascii=False),
         encoding="utf-8",
     )
-    print(f"Guardado: {geo_path} ({len(out_features)} features)")
+    print(f"Saved: {geo_path} ({len(out_features)} features)")
 
     csv_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{level}.regions.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["boundary_version", "level", "region_id"])
         w.writerows(catalog_rows)
-    print(f"Guardado: {csv_path} ({len(catalog_rows)} filas)")
+    print(f"Saved: {csv_path} ({len(catalog_rows)} rows)")
 
 
 def main() -> int:

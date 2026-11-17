@@ -37,17 +37,17 @@ def test_valid(raw):
 def test_sum_not_one(raw):
     df = good()
     df.loc[1, "share"] = 0.2
-    assert any("suman" in e for e in v.validate(df, None, raw))
+    assert any("sum to" in e for e in v.validate(df, None, raw))
 
 
 def test_duplicates(raw):
     df = pd.concat([good(), good().iloc[:1]])
-    assert any("duplicadas" in e for e in v.validate(df, None, raw))
+    assert any("duplicate" in e for e in v.validate(df, None, raw))
 
 
 def test_missing_source(raw):
     df = good()
-    df["source_id"] = "us/otra"
+    df["source_id"] = "us/other"
     assert any("SOURCE.md" in e for e in v.validate(df, None, raw))
 
 
@@ -57,7 +57,7 @@ def test_unknown_region_and_missing_region(raw):
     assert any("neither data nor a 'no data' mark" in e for e in errs)
     df = good()
     df["region_id"] = "99999"
-    assert any("no válidos" in e for e in v.validate(df, cat, raw))
+    assert any("invalid region_id" in e for e in v.validate(df, cat, raw))
 
 
 def test_explicit_no_data_covers_region(raw):
@@ -70,11 +70,11 @@ def test_explicit_no_data_covers_region(raw):
 def test_no_data_must_be_empty(raw):
     nd = row(cat=schema.NO_DATA_CATEGORY, value=5, share=0.1, region="01003")
     df = pd.concat([good(), pd.DataFrame([nd])])
-    assert any("no se estima" in e for e in v.validate(df, None, raw))
+    assert any("never estimated" in e for e in v.validate(df, None, raw))
 
 
 def test_bad_layer_and_missing_columns(raw):
     df = good()
     df["layer"] = "wealth"
-    assert any("capas" in e for e in v.validate(df, None, raw))
-    assert any("Faltan" in e for e in v.validate(good().drop(columns=["share"]), None, raw))
+    assert any("invalid layers" in e for e in v.validate(df, None, raw))
+    assert any("Missing" in e for e in v.validate(good().drop(columns=["share"]), None, raw))

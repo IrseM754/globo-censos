@@ -1,13 +1,13 @@
-"""ACS 5 años (raw, Table-Based Summary File) -> formato común largo (data/processed/).
+"""ACS 5-year (raw Table-Based Summary File) -> common long format (data/processed/).
 
-Uso:  .venv\\Scripts\\python.exe pipeline/transform_acs.py [B03002 ...]   (sin args: todas las configuradas)
+Usage:  .venv\\Scripts\\python.exe pipeline/transform_acs.py [B03002 ...]   (no args: all configured tables)
 
-Lee data/raw/eeuu/acs5_2024/{acsdt5y2024-<tabla>.dat, ACS20245YR_Table_Shells.txt}
-Escribe data/processed/eeuu_acs5_<tabla>.{csv,parquet} con los niveles county y state (Q3).
+Reads data/raw/eeuu/acs5_2024/{acsdt5y2024-<table>.dat, ACS20245YR_Table_Shells.txt}
+Writes data/processed/eeuu_acs5_<table>.{csv,parquet} with the county and state levels (Q3).
 
-Las categorias son las hojas de la tabla con el nombre publicado por el Census (regla 3),
-precedidas de la cadena de ramas padre tal cual se publican. No se agrupa nada.
-Regiones de la geometria sin dato (total vacio o 0) -> categoria 'no data'.
+Categories are the table leaves under the name published by the Census (rule 3),
+prefixed by the chain of parent branches exactly as published. Nothing is grouped.
+Geometry regions without data (empty or zero total) -> category 'no data'.
 """
 from __future__ import annotations
 
@@ -23,23 +23,23 @@ YEAR = 2024
 RAW = schema.RAW_DIR / "eeuu" / f"acs5_{YEAR}"
 BOUNDARY_VERSION = "CB2024"
 SOURCE_ID = f"eeuu/acs5_{YEAR}"
-LEVELS = {"county": "0500000US", "state": "0400000US"}  # prefijo de GEO_ID
+LEVELS = {"county": "0500000US", "state": "0400000US"}  # GEO_ID prefix
 TOTAL = 1
 
-# tabla -> configuracion. "leaves": lista explicita de variables hoja o "auto" (toda fila cuya
-# siguiente fila no es mas profunda). "fmt": csv|parquet (parquet para tablas grandes).
+# table -> configuration. "leaves": explicit list of leaf variables, or "auto" (every row whose
+# next row is not deeper). "fmt": csv|parquet (parquet for large tables).
 TABLES = {
     "B03002": {
         "layer": "culture",
         "variable": "race_hispanic_origin",
-        # no hispanos por raza (003-009, 009 sin desglosar) + hispanos/latinos (012, total sin desglosar)
+        # non-Hispanic by race (003-009, 009 not broken down) + Hispanic/Latino (012, total not broken down)
         "leaves": [3, 4, 5, 6, 7, 8, 9, 12],
         "fmt": "csv",
     },
     "B04006": {
-        # Ascendencia: una persona puede declarar hasta dos; B04006_001 es la poblacion total y
-        # las hojas suman MAS que eso (respuestas, no personas) -> share = respuestas / suma de
-        # respuestas publicadas (suma 1). Las cifras `value` son las publicadas, intactas.
+        # Ancestry: a person may report up to two; B04006_001 is the total population and
+        # the leaves sum to MORE than that (responses, not people) -> share = responses / sum of
+        # published responses (sums to 1). The `value` figures are the published ones, untouched.
         "layer": "culture",
         "variable": "ancestry",
         "share_base": "leaf_sum",
@@ -47,10 +47,10 @@ TABLES = {
         "fmt": "parquet",
     },
     "B05006": {
-        # Poblacion nacida en el extranjero por pais de nacimiento (universo: solo extranjeros;
-        # los nacidos en EE. UU. no figuran en la tabla). En condados pequenos las hojas publicadas
-        # no suman exactamente B05006_001 (ruido de muestreo/controles ACS) -> share = valor /
-        # suma de hojas publicadas; `value` intacto.
+        # Foreign-born population by country of birth (universe: foreign-born only;
+        # U.S.-born people are not in the table). In small counties the published leaves
+        # do not sum exactly to B05006_001 (ACS sampling/control noise) -> share = value /
+        # sum of published leaves; `value` untouched.
         "layer": "culture",
         "share_base": "leaf_sum",
         "variable": "foreign_born_place_of_birth",
@@ -58,20 +58,20 @@ TABLES = {
         "fmt": "parquet",
     },
     "C16001": {
-        # Lengua hablada en casa, poblacion de 5+ anos. Categorias = filas de nivel 1 publicadas
-        # (cada lengua/grupo de lenguas con su total); se omite el subdesglose por dominio del
-        # ingles (nivel 2), que no es una lengua. No se agrupa nada.
-        # B16001 (mas detallada, ~40 lenguas) solo trae datos a nivel estado: los condados vienen
-        # vacios, por eso se usa C16001 que cubre condado y estado.
+        # Language spoken at home, population aged 5+. Categories = published level-1 rows
+        # (each language/language group with its total); the breakdown by English proficiency
+        # (level 2) is omitted because it is not a language. Nothing is grouped.
+        # B16001 (more detailed, ~40 languages) only has state-level data: counties are
+        # empty, which is why C16001 is used (it covers county and state).
         "layer": "language",
         "variable": "language_at_home",
         "leaves": [2, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36],
         "fmt": "csv",
     },
     "B05001": {
-        # Estatus de ciudadania (nativity and citizenship status). NO es nacionalidad por pais: el
-        # Census no publica ciudadania por pais a nivel condado/estado (B05002/B05007 solo
-        # nacidos en el extranjero). Particion exhaustiva de la poblacion total.
+        # Citizenship status (nativity and citizenship status). NOT nationality by country: the
+        # Census does not publish citizenship by country at county/state level (B05002/B05007
+        # only cover the foreign-born). Exhaustive partition of the total population.
         "layer": "culture",
         "variable": "citizenship",
         "leaves": "auto",
@@ -81,7 +81,7 @@ TABLES = {
 
 
 def load_labels(table: str) -> dict[int, tuple[str, int]]:
-    """num -> (etiqueta, indentacion) desde Table_Shells."""
+    """num -> (label, indentation) from Table_Shells."""
     out = {}
     with open(RAW / f"ACS{YEAR}5YR_Table_Shells.txt", encoding="utf-8") as fh:
         for line in fh:
@@ -98,7 +98,7 @@ def auto_leaves(labels: dict[int, tuple[str, int]]) -> list[int]:
 
 
 def category_names(labels: dict[int, tuple[str, int]], leaves: list[int]) -> dict[int, str]:
-    """Etiqueta publicada precedida de la cadena de ramas padre (tal cual se publican)."""
+    """Published label prefixed by the chain of parent branches (as published)."""
     names = {}
     for n in leaves:
         label, indent = labels[n]
@@ -117,7 +117,7 @@ def transform(table: str) -> pd.DataFrame:
     labels = load_labels(table)
     leaves = auto_leaves(labels) if cfg["leaves"] == "auto" else cfg["leaves"]
     names = category_names(labels, leaves)
-    assert len(set(names.values())) == len(leaves), "nombres de categoria duplicados"
+    assert len(set(names.values())) == len(leaves), "duplicate category names"
     tcol = f"{table}_E{TOTAL:03d}"
     lcols = [f"{table}_E{n:03d}" for n in leaves]
     raw = pd.read_csv(RAW / f"acsdt5y{YEAR}-{table.lower()}.dat", sep="|", dtype=str,
@@ -130,7 +130,7 @@ def transform(table: str) -> pd.DataFrame:
         valid = set(catalog["region_id"])
         extra = (~sub["region_id"].isin(valid)).sum()
         if extra:
-            print(f"  aviso: {extra} regiones {level} fuera del catalogo {BOUNDARY_VERSION} descartadas")
+            print(f"  warning: {extra} {level} regions outside catalog {BOUNDARY_VERSION} dropped")
         sub = sub[sub["region_id"].isin(valid)].reset_index(drop=True)
         if cfg.get("share_base") == "leaf_sum":
             total = sub[lcols].apply(pd.to_numeric, errors="coerce").sum(axis=1, min_count=1)
@@ -165,7 +165,7 @@ def main(argv: list[str]) -> int:
             schema.coerce(df).to_parquet(out, index=False)
         else:
             df.to_csv(out, index=False)
-        print(f"Guardado: {out} ({len(df)} filas, {df['region_id'].nunique()} regiones, "
+        print(f"Saved: {out} ({len(df)} rows, {df['region_id'].nunique()} regions, "
               f"{out.stat().st_size / 1e6:.1f} MB)")
     return 0
 

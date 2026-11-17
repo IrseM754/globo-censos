@@ -1,7 +1,7 @@
-# Pipeline de datos (Python 3.12, siempre desde .venv\Scripts\python.exe)
+# Data pipeline (Python 3.12, always run from .venv\Scripts\python.exe)
 pandas==2.2.3
 geopandas==1.0.1
 pyarrow==18.1.0
 requests==2.32.3
-openpyxl==3.1.5          # hojas de calculo de censos (xlsx)
+openpyxl==3.1.5          # census spreadsheets (xlsx)
 pytest==8.3.4

@@ -1,8 +1,8 @@
-"""Descarga las fronteras cartograficas de EE. UU. (Census Bureau) tal cual: condados y estados.
+"""Download the U.S. cartographic boundaries (Census Bureau) as published: counties and states.
 
-Uso:  .venv\\Scripts\\python.exe pipeline/download_boundaries_us_counties.py
+Usage:  .venv\\Scripts\\python.exe pipeline/download_boundaries_us_counties.py
 
-Escribe:
+Writes:
   data/raw/eeuu/census_cb/cb_2024_us_county_500k.zip
   data/raw/eeuu/census_cb/cb_2024_us_state_500k.zip
   data/raw/eeuu/census_cb/SOURCE.md
@@ -45,11 +45,11 @@ def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for filename, url in FILES.items():
         out_path = OUT_DIR / filename
-        print(f"Descargando {url} ...")
+        print(f"Downloading {url} ...")
         resp = requests.get(url, timeout=120)
         resp.raise_for_status()
         out_path.write_bytes(resp.content)
-        print(f"Guardado: {out_path} ({len(resp.content) / 1_000_000:.1f} MB)")
+        print(f"Saved: {out_path} ({len(resp.content) / 1_000_000:.1f} MB)")
 
     source_path = OUT_DIR / "SOURCE.md"
     source_path.write_text(
@@ -60,7 +60,7 @@ def main() -> int:
         ),
         encoding="utf-8",
     )
-    print(f"Guardado: {source_path}")
+    print(f"Saved: {source_path}")
     return 0
 
 

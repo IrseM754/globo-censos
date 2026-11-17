@@ -1,15 +1,15 @@
-"""Descarga tablas ACS 5 años (Table-Based Summary File del Census Bureau) tal cual.
+"""Download ACS 5-year tables (Census Bureau Table-Based Summary File) as published.
 
-La API api.census.gov exige clave (redirige a missing_key.html), asi que se usan los
-ficheros masivos del Summary File, que no la necesitan. Cada tabla trae TODAS las
-geografias de EE. UU. (estados, condados, ...) en un solo .dat.
+The api.census.gov API requires a key (it redirects to missing_key.html), so the bulk
+Summary File downloads are used instead; they need no key. Each table carries ALL
+U.S. geographies (states, counties, ...) in a single .dat file.
 
-Uso:  .venv\\Scripts\\python.exe pipeline/download_acs.py B03002 [B04006 ...]
+Usage:  .venv\\Scripts\\python.exe pipeline/download_acs.py B03002 [B04006 ...]
 
-Escribe en data/raw/eeuu/acs5_<año>/:
-  acsdt5y<año>-<tabla>.dat      datos (delimitado por '|')
-  Geos<año>5YR.txt              catalogo de geografias (GEO_ID <-> nombre/nivel)
-  ACS<año>5YR_Table_Shells.txt  etiquetas oficiales de cada variable
+Writes to data/raw/eeuu/acs5_<year>/:
+  acsdt5y<year>-<table>.dat     data ('|' delimited)
+  Geos<year>5YR.txt             geography catalog (GEO_ID <-> name/level)
+  ACS<year>5YR_Table_Shells.txt official labels of every variable
   SOURCE.md
 """
 from __future__ import annotations
@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-YEAR = 2024  # ACS 5 años 2020-2024
+YEAR = 2024  # ACS 5-year 2020-2024
 BASE = f"https://www2.census.gov/programs-surveys/acs/summary_file/{YEAR}/table-based-SF"
 OUT_DIR = ROOT / "data" / "raw" / "eeuu" / f"acs5_{YEAR}"
 COMMON = [f"documentation/Geos{YEAR}5YR.txt", f"documentation/ACS{YEAR}5YR_Table_Shells.txt"]
@@ -41,7 +41,7 @@ SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-Year Estimat
 
 
 def fetch(rel: str, dest: Path) -> None:
-    print(f"Descargando {rel} ...")
+    print(f"Downloading {rel} ...")
     with requests.get(f"{BASE}/{rel}", stream=True, timeout=300) as r:
         r.raise_for_status()
         with open(dest, "wb") as fh:

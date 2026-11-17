@@ -1,11 +1,11 @@
-"""Fronteras NUTS de GISCO (raw) -> geometria + catalogo de regiones (data/boundaries/).
+"""GISCO NUTS boundaries (raw) -> geometry + region catalog (data/boundaries/).
 
-Uso:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_gisco.py
+Usage:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_gisco.py
 
-Lee:   data/raw/europa/gisco/NUTS_RG_20M_2024_4326.geojson
-Escribe:
-  data/boundaries/NUTS2024.geojson        (region_id, level, name -> para build_tiles.py)
-  data/boundaries/NUTS2024.regions.csv    (boundary_version, level, region_id -> para validate.py)
+Reads:  data/raw/europa/gisco/NUTS_RG_20M_2024_4326.geojson
+Writes:
+  data/boundaries/NUTS2024.geojson        (region_id, level, name -> for build_tiles.py)
+  data/boundaries/NUTS2024.regions.csv    (boundary_version, level, region_id -> for validate.py)
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ LEVEL_BY_CODE = {0: "NUTS0", 1: "NUTS1", 2: "NUTS2", 3: "NUTS3"}
 
 def main() -> int:
     if not RAW_PATH.is_file():
-        print(f"Falta {RAW_PATH}; ejecuta antes pipeline/download_boundaries_gisco.py")
+        print(f"Missing {RAW_PATH}; run pipeline/download_boundaries_gisco.py first")
         return 1
 
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
@@ -54,14 +54,14 @@ def main() -> int:
         json.dumps({"type": "FeatureCollection", "features": out_features}, ensure_ascii=False),
         encoding="utf-8",
     )
-    print(f"Guardado: {geo_path} ({len(out_features)} features)")
+    print(f"Saved: {geo_path} ({len(out_features)} features)")
 
     csv_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}.regions.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["boundary_version", "level", "region_id"])
         w.writerows(catalog_rows)
-    print(f"Guardado: {csv_path} ({len(catalog_rows)} filas)")
+    print(f"Saved: {csv_path} ({len(catalog_rows)} rows)")
     return 0
 
 

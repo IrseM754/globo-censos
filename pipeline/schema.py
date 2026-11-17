@@ -1,4 +1,4 @@
-"""Esquema del formato común largo (ver CLAUDE.md)."""
+"""Schema of the common long format (see CLAUDE.md)."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -15,8 +15,8 @@ COLUMNS = [
     "variable", "category", "value", "share", "source_id",
 ]
 LAYERS = ("culture", "religion", "language")
-# Marca explícita de hueco: una fila por (región, capa, variable, año) con esta
-# categoría, value/share vacíos. Nunca se estima (regla 3).
+# Explicit gap marker: one row per (region, layer, variable, year) with this
+# category and empty value/share. Never estimated (rule 3).
 NO_DATA_CATEGORY = "no data"
 SHARE_TOLERANCE = 0.005
 KEY_COLS = ["region_id", "layer", "variable", "year"]
@@ -30,7 +30,7 @@ DTYPES = {
 
 
 def read_table(path: Path) -> pd.DataFrame:
-    """Lee un CSV o Parquet del formato común con los tipos esperados."""
+    """Read a common-format CSV or Parquet file with the expected dtypes."""
     path = Path(path)
     if path.suffix == ".parquet":
         df = pd.read_parquet(path)
@@ -42,7 +42,7 @@ def read_table(path: Path) -> pd.DataFrame:
 def coerce(df: pd.DataFrame) -> pd.DataFrame:
     missing = [c for c in COLUMNS if c not in df.columns]
     if missing:
-        raise ValueError(f"Faltan columnas: {missing}")
+        raise ValueError(f"Missing columns: {missing}")
     out = df[COLUMNS].copy()
     for col, dt in DTYPES.items():
         if dt in ("Int64", "Float64"):

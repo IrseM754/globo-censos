@@ -1,6 +1,6 @@
-"""Descarga datasets de Eurostat (API de difusion, sin clave) a data/raw/europa/eurostat_<dataset>/.
+"""Download Eurostat datasets (dissemination API, no key) to data/raw/europa/eurostat_<dataset>/.
 
-Uso: python download_eurostat.py cens_21cob_r3
+Usage: python download_eurostat.py cens_21cob_r3
 """
 from __future__ import annotations
 

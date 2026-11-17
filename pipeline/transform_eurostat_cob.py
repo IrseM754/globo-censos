@@ -1,11 +1,11 @@
-"""Eurostat cens_21cob_r3 (Censo 2021: poblacion por pais de nacimiento) -> formato comun.
+"""Eurostat cens_21cob_r3 / cens_21ctz_r3 (Census 2021: population by country of birth / citizenship) -> common format.
 
-Variable `country_of_birth`, capa culture. Particion usada (sin solapes):
-  NAT (pais declarante) + paises individuales (codigo de 2 letras, salvo el propio pais, que va en NAT)
-  + residuales publicados (*_OTH sin EU_OTH, OTH, UNK).
-Se excluyen los agregados (TOTAL, FOR, NEU, EU_OTH, continentes...). share = valor / suma de la particion
-(las cifras de Eurostat llevan perturbacion estadistica y no suman exactamente TOTAL).
-Niveles: NUTS0/NUTS2/NUTS3 con codigos presentes en NUTS2024; regiones de la geometria sin dato -> 'no data'.
+Layer culture; variable `country_of_birth` or `citizenship_country`. Partition used (no overlaps):
+  NAT (reporting country) + individual countries (2-letter code, except the country itself, which is in NAT)
+  + published residuals (*_OTH without EU_OTH, OTH, UNK).
+Aggregates (TOTAL, FOR, NEU, EU_OTH, continents...) are excluded. share = value / sum of the partition
+(Eurostat figures carry statistical perturbation and do not sum exactly to TOTAL).
+Levels: NUTS0/NUTS2/NUTS3 with codes present in NUTS2024; geometry regions without data -> 'no data'.
 """
 from __future__ import annotations
 
@@ -59,7 +59,7 @@ def transform() -> pd.DataFrame:
         if rid in geo_idx:
             for cb in leaves:
                 if len(cb) == 2 and cb == rid[:2]:
-                    continue  # el propio pais declarante va en NAT
+                    continue  # the reporting country itself goes in NAT
                 v = get(cb, rid)
                 if v is not None:
                     data[cb] = v
@@ -78,7 +78,7 @@ def main() -> int:
     out = schema.PROCESSED_DIR / ("europa_eurostat_" + DATASET + ".parquet")
     df.to_parquet(out, index=False)
     nd = df[df["category"] == schema.NO_DATA_CATEGORY].groupby("level").size()
-    print(out, len(df), "filas; no data por nivel:", nd.to_dict())
+    print(out, len(df), "rows; no data by level:", nd.to_dict())
     return 0
 
 

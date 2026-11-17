@@ -1,8 +1,8 @@
-"""Descarga las fronteras NUTS de GISCO (Eurostat) tal cual, sin transformar.
+"""Download the GISCO (Eurostat) NUTS boundaries as published, untransformed.
 
-Uso:  .venv\\Scripts\\python.exe pipeline/download_boundaries_gisco.py
+Usage:  .venv\\Scripts\\python.exe pipeline/download_boundaries_gisco.py
 
-Escribe:
+Writes:
   data/raw/europa/gisco/NUTS_RG_20M_2024_4326.geojson
   data/raw/europa/gisco/SOURCE.md
 """
@@ -36,18 +36,18 @@ de la UE/EFTA/candidatos que publica GISCO. `NUTS_ID` es el código de región o
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out_path = OUT_DIR / FILENAME
-    print(f"Descargando {URL} ...")
+    print(f"Downloading {URL} ...")
     resp = requests.get(URL, timeout=120)
     resp.raise_for_status()
     out_path.write_bytes(resp.content)
-    print(f"Guardado: {out_path} ({len(resp.content) / 1_000_000:.1f} MB)")
+    print(f"Saved: {out_path} ({len(resp.content) / 1_000_000:.1f} MB)")
 
     source_path = OUT_DIR / "SOURCE.md"
     source_path.write_text(
         SOURCE_MD.format(url=URL, fecha=date.today().isoformat()),
         encoding="utf-8",
     )
-    print(f"Guardado: {source_path}")
+    print(f"Saved: {source_path}")
     return 0
 
 
