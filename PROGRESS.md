@@ -151,3 +151,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas hechas: E4 (`config/categories.yaml`, 725 categorías, validador comprueba el YAML), E5 (`name`/`name_en` con Wikidata CC0), E6 (`i18n/en.json` + `t()`).
 - Commits: b3ae25b (E4), 3d88044 (E5), 2840a8b (E6). Tests 12/12, validador OK en los 7 ficheros, `npm run build` OK.
 - Pendiente: E7 (README en inglés). Sin preguntas nuevas. Problemas: ninguno (la sandbox bloquea heredocs con llaves; se usaron las herramientas de edición).
+
+### Sesión nocturna 2026-11-17 (Fase 1b final)
+- Tareas hechas: E7 (README.md en inglés; Fase 1b completa), Canadá vía alternativa (CKAN de open.canada.ca: solo enlaza al host con Cloudflare, 403; anotado en Q6).
+- Commits: 8e63055 (E7), fdd86e3 (Canadá/Q6). Tests 12/12, validador OK.
+- Pendiente: Fase 3 sin bloqueo (relleno + rayado progresivo con fuente GeoJSON de desarrollo, gris rayado, selector de modos...). No se empezó la tercera tarea por tamaño; la hará la próxima sesión. Sin preguntas nuevas.
