@@ -49,7 +49,7 @@
       "Bash(git clean:*)", "PowerShell(git clean *)",
 
       "Bash(rm -rf /*)", "Bash(rm -rf ~*)", "Bash(rm -rf ..*)", "Bash(rm -rf C:*)", "Bash(rm -rf /c/*)",
-      "Bash(rm -rf $HOME*)", "Bash(rm * ../*)", "Bash(rm * /c/*)", "Bash(rm * C:*)",
+      "Bash(rm -rf $HOME*)", "Bash(rm * ../*)", "Bash(rm * /c/*)", "Bash(rm * C*)",
       "PowerShell(Remove-Item *C:\\*)", "PowerShell(Remove-Item *..\\*)", "PowerShell(Remove-Item *~*)",
       "PowerShell(Remove-Item *$HOME*)", "PowerShell(Remove-Item *$env:*)",
 

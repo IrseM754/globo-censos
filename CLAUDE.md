@@ -1,15 +1,19 @@
 # globo-censos
 
 ## Objetivo
-Web con un globo interactivo (estilo Zoom Earth) que muestra por región tres capas en Europa, EE. UU. y Canadá:
+Web con un globo interactivo (estilo Zoom Earth) con **modos de mapa seleccionables, al estilo de los mapas de modo de Paradox (EU4/CK3)**: el usuario cambia manualmente de modo con botones; no hay jerarquía automática que oculte variables. Variables previstas en Europa, EE. UU. y Canadá:
 
-- **Cultura**: origen étnico donde el censo lo publique; si no, nacionalidad o país de nacimiento. El panel indica siempre qué variable es.
-- **Religión**.
-- **Lengua**: materna o hablada en casa, la que exista (el panel indica cuál).
+- **Lugar de nacimiento**
+- **Etnicidad** (origen étnico)
+- **Nacionalidad**
+- **Idioma** (materna o hablada en casa, la que exista)
+- **Religión**
 
-Cada capa aparece solo donde haya datos oficiales. **Nada de riqueza ni economía** por ahora.
+El panel indica siempre qué variable exacta del censo es. Si un país publica **más de una variable del mismo tipo** (p. ej. EE. UU.: raza/etnia *y* ascendencia, ambas "etnicidad" en sentidos distintos), **cada una es su propio modo independiente**, nunca se fusionan ni se anidan bajo un mismo botón con jerarquía/fallback. Un modo aparece solo donde haya datos oficiales para esa variable; donde no, la región se pinta **gris rayado**. **Nada de riqueza ni economía** por ahora.
 
-Estilo de mapa tipo gran estrategia: cada región con el color de su categoría mayoritaria, rayada con el color de la secundaria si esta supera un umbral (**15 % por defecto, configurable**). Al hacer clic, un panel con el desglose completo, el año y la fuente. Zonas sin datos en **gris rayado**. Los datos se actualizan solos cuando las fuentes oficiales publican versiones nuevas.
+**Nivel geográfico**: se estudia país por país. Cuando un país tenga datos oficiales a más de un nivel, ambos son seleccionables manualmente (no solo por zoom), con uno marcado como prioritario. Ejemplo estándar: EE. UU. con condado (prioridad) y estado.
+
+Estilo de mapa tipo gran estrategia: cada región con el color de su categoría mayoritaria, rayada con el color de la secundaria a partir de un **umbral de activación (10 % por defecto, igual para las tres capas)**; por encima del umbral, la intensidad del rayado (densidad/opacidad) **crece de forma progresiva** con la proporción de la categoría secundaria — no es un rayado binario de intensidad fija. El panel muestra siempre el desglose **completo** tal como lo publica el censo; el color del mapa, cuando hay muchas categorías pequeñas, usa una **paleta por familias** (categorías étnicas/lingüísticas/religiosas emparentadas en el mismo tono), inspirada en los colores de los mapas de cultura y religión de Europa Universalis IV — la lista concreta de familias y sus colores necesita aprobación explícita en QUESTIONS.md antes de implementarse (regla 3). Al hacer clic, un panel con el desglose completo, el año y la fuente. Los datos se actualizan solos cuando las fuentes oficiales publican versiones nuevas.
 
 ## Arquitectura
 ```
@@ -22,10 +26,10 @@ web/                             Vite + TypeScript + MapLibre GL (projection: gl
 scripts/                         notify.ps1, night-shift.ps1, utilidades de Windows
 .github/workflows/               actualización automática (fase 6)
 ```
-- Pipeline: Python 3.12 en `.venv` (pandas, geopandas, pyarrow, requests).
-- Teselas: tippecanoe → PMTiles. En Windows no hay binario nativo: usar Docker (Docker Desktop está instalado) o WSL; si no es posible, anotarlo en QUESTIONS.md.
-- Frontend: Vite + TypeScript + MapLibre GL en modo globo, leyendo PMTiles con el protocolo `pmtiles://`.
-- Sistema: Windows 11, PowerShell 5.1. Node.js **no está instalado** (ver QUESTIONS.md).
+- Pipeline: Python 3.12 en `.venv` (pandas, geopandas, pyarrow, requests, openpyxl, pytest) — ver `requirements.txt`.
+- Teselas: tippecanoe → PMTiles. En Windows no hay binario nativo: usar la imagen Docker `tippecanoe` (Docker Desktop instalado; backend WSL2 — confirmar que el daemon está arrancado con `docker info` antes de usarlo). Si no es posible, anotarlo en QUESTIONS.md.
+- Frontend: Vite + TypeScript + MapLibre GL en modo globo, leyendo PMTiles con el protocolo `pmtiles://`. Node.js v26 / npm 11 instalados.
+- Sistema: Windows 11, PowerShell 5.1.
 
 ### Formato común de datos (largo)
 Una fila por región × capa × categoría:
@@ -42,6 +46,8 @@ Una fila por región × capa × categoría:
 | `value` | recuento |
 | `share` | proporción (0–1) sobre el total de la región para esa variable |
 | `source_id` | identificador que apunta a un SOURCE.md |
+
+Cada combinación visible de (`layer`, `variable`) es un **modo de mapa** independiente en la interfaz (estilo Paradox): dentro de `layer=culture` puede haber varios modos a la vez (`ethnic_origin`, `country_of_birth`, `citizenship`) si el país los publica, cada uno con su propio botón, sin fusionarlos ni elegir uno automáticamente.
 
 ### Validador (`pipeline/validate.py`) — obligatorio antes de cada commit con datos
 - Las proporciones de cada (región, capa, variable, año) suman 1 (tolerancia 0,005), incluida la categoría residual publicada.

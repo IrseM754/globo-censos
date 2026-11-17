@@ -5,11 +5,11 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 
 ## Fase 0 — Preparación
 - [x] Estructura del repositorio, CLAUDE.md, PROGRESS.md, QUESTIONS.md, avisos, permisos y turno nocturno (configuración inicial)
-- [ ] Crear `.venv` con pandas, geopandas, pyarrow, requests, pytest; `requirements.txt`
+- [x] Crear `.venv` con pandas, geopandas, pyarrow, requests, pytest, openpyxl; `requirements.txt`
 - [x] `.gitignore` básico (.venv, node_modules, tiles/*.pmtiles, logs/); ampliar con data/raw grandes cuando existan
 - [x] Hook pre-commit: bloquea commits en main y ejecuta `pipeline/validate.py` cuando exista
-- [ ] Comprobar la ruta de tippecanoe (Docker o WSL) y documentarla en CLAUDE.md
-- [ ] Node.js disponible (BLOQUEADA hasta respuesta Q1)
+- [~] Comprobar la ruta de tippecanoe (Docker o WSL) y documentarla en CLAUDE.md — Docker Desktop instalado, imagen `tippecanoe` elegida como ruta; el motor (backend WSL2) no termina de arrancar (`docker info` da 500). **Acción del usuario**: abrir Docker Desktop una vez con la interfaz gráfica y completar el primer arranque (aceptar términos / activar integración WSL2); luego verificar con `docker run --rm tippecanoe tippecanoe --version`.
+- [x] Node.js disponible — instalado por el usuario (Q1 respondida): node v26.13.1, npm 11.20.0.
 
 ## Fase 1 — Esqueleto técnico
 - [ ] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests
@@ -19,23 +19,30 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [ ] Prueba de punta a punta con un único país pequeño
 
 ## Fase 2 — Norteamérica
-- [ ] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md
-- [ ] EE. UU.: ACS 5 años por condado — raza/etnia (B03002)
-- [ ] EE. UU.: ACS — ascendencia (B04006)
-- [ ] EE. UU.: ACS — lengua hablada en casa (C16001/B16001)
-- [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga)
-- [ ] Canadá: fronteras de divisiones censales 2021
-- [ ] Canadá: censo 2021 — origen étnico por CD
-- [ ] Canadá: censo 2021 — lengua materna por CD
-- [ ] Canadá: censo 2021 — religión por CD
+(Niveles múltiples por país — Q3. Variables separadas por modo — Q2: cada tabla es un modo de mapa propio.)
+- [ ] EE. UU.: fronteras de condados (Census TIGER/cartographic boundary) + SOURCE.md — nivel prioritario
+- [ ] EE. UU.: fronteras de estados (Census TIGER/cartographic boundary) + SOURCE.md — nivel adicional seleccionable
+- [ ] EE. UU.: ACS 5 años por condado y por estado — raza/etnia (B03002) [modo "Etnicidad"]
+- [ ] EE. UU.: ACS — ascendencia (B04006) [modo "Etnicidad" separado — Q2]
+- [ ] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"]
+- [ ] EE. UU.: investigar si existe tabla de nacionalidad/ciudadanía por país a nivel condado; si no, anotar "sin datos" en ese modo para EE. UU.
+- [ ] EE. UU.: ACS — lengua hablada en casa (C16001/B16001) [modo "Idioma"]
+- [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"]
+- [ ] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional)
+- [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"]
+- [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"]
+- [ ] Canadá: censo 2021 — religión por CD [modo "Religión"]
+- [ ] Canadá: investigar lugar de nacimiento / nacionalidad por CD (StatCan suele publicarlo)
 
 ## Fase 3 — Interfaz estilo mapa de estrategia
-- [ ] Paleta de colores por categoría (estable entre regiones)
-- [ ] Relleno por mayoritaria + rayado de la secundaria si supera el umbral (15 % configurable)
+- [ ] Proponer en QUESTIONS.md (Q5) la lista concreta de familias de categorías y su color (inspirado en EU4) para aprobación antes de codificar la paleta
+- [ ] Paleta de colores por familias de categorías (una vez aprobada la lista anterior)
+- [ ] Relleno por mayoritaria + rayado de la secundaria: umbral de activación 10 % (igual en las tres capas) con intensidad progresiva según crece la proporción (Q4)
 - [ ] Gris rayado para "sin datos"
-- [ ] Selector de capa (Cultura / Religión / Lengua) y de variable cuando haya varias
+- [ ] Selector de modos de mapa estilo Paradox: lugar de nacimiento / etnicidad / nacionalidad / idioma / religión, con botones separados cuando un país publique varias variables del mismo tipo (Q2)
+- [ ] Selector de nivel geográfico cuando un país tenga más de uno (ej. condado/estado en EE. UU.) (Q3)
 - [ ] Panel al hacer clic: desglose completo, variable, año, fuente (enlace)
-- [ ] Leyenda y control del umbral
+- [ ] Leyenda y control del umbral de activación
 
 ## Fase 4 — Europa: fronteras y Eurostat
 - [ ] Fronteras NUTS (GISCO), versión vigente + SOURCE.md
@@ -66,3 +73,10 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 <!-- Añadir al final: ### AAAA-MM-DD HH:MM — sesión N · tareas · commits · problemas -->
 ### 2026-11-16 — configuración inicial (interactiva)
 - Creado el repositorio, documentos de trabajo, avisos ntfy, permisos y turno nocturno.
+
+### 2026-11-17 — Fase 0 y decisiones iniciales (interactiva)
+- Entorno comprobado: node v26.13.1 / npm 11.20.0 (instalados por el usuario), python 3.12.3, git 2.49.0. `.venv` creado con `requirements.txt` (pandas, geopandas, pyarrow, requests, openpyxl, pytest).
+- Docker Desktop instalado pero el motor no arranca (`docker info` → 500); pendiente que el usuario complete el primer arranque desde la interfaz gráfica.
+- Repetida la prueba del turno nocturno (ver más abajo); corregida una regla `deny` mal escrita en `.claude/settings.json` (`Bash(rm * C:*)` → `Bash(rm * C*)`, el patrón original nunca podía casar).
+- Decisiones del usuario registradas en QUESTIONS.md: Q1 (Node, respondida), Q2 (modos de mapa separados: lugar de nacimiento/etnicidad/nacionalidad/idioma/religión, estilo Paradox), Q3 (niveles geográficos múltiples y seleccionables por país), Q4 (umbral de activación 10 % con intensificación progresiva), Q5 (paleta por familias inspirada en EU4, pendiente de propuesta concreta antes de implementar).
+- CLAUDE.md actualizado con las decisiones anteriores. PROGRESS.md reescrito en Fase 0/2/3 para reflejarlas.
