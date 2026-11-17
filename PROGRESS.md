@@ -12,7 +12,7 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [x] Node.js disponible — instalado por el usuario (Q1 respondida): node v26.13.1, npm 11.20.0.
 
 ## Fase 1 — Esqueleto técnico
-- [ ] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests
+- [x] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests (8 tests en `tests/`; convenciones: `source_id` = `<pais>/<fuente>` → `data/raw/<pais>/<fuente>/SOURCE.md`; catálogo de regiones en `data/boundaries/*.regions.csv`; hueco explícito = categoría `sin datos` con value/share vacíos)
 - [ ] Hook de git pre-commit que ejecuta el validador
 - [ ] `pipeline/build_tiles.py`: geometría + datos → GeoJSON → PMTiles
 - [ ] `web/`: Vite + TS + MapLibre en modo globo cargando un PMTiles de prueba

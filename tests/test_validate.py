@@ -1,0 +1,80 @@
+import sys
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import schema  # noqa: E402
+import validate as v  # noqa: E402
+
+
+def row(region="01001", cat="A", value=60, share=0.6, sid="us/acs", **kw):
+    d = dict(region_id=region, level="county", boundary_version="TIGER2020", year=2022,
+             layer="culture", variable="ethnic_origin", category=cat, value=value,
+             share=share, source_id=sid)
+    d.update(kw)
+    return d
+
+
+@pytest.fixture
+def raw(tmp_path):
+    p = tmp_path / "us" / "acs"
+    p.mkdir(parents=True)
+    (p / "SOURCE.md").write_text("x")
+    return tmp_path
+
+
+def good():
+    return pd.DataFrame([row(cat="A"), row(cat="B", value=40, share=0.4)])
+
+
+def test_valid(raw):
+    cat = {("TIGER2020", "county"): {"01001"}}
+    assert v.validate(good(), cat, raw) == []
+
+
+def test_sum_not_one(raw):
+    df = good()
+    df.loc[1, "share"] = 0.2
+    assert any("suman" in e for e in v.validate(df, None, raw))
+
+
+def test_duplicates(raw):
+    df = pd.concat([good(), good().iloc[:1]])
+    assert any("duplicadas" in e for e in v.validate(df, None, raw))
+
+
+def test_missing_source(raw):
+    df = good()
+    df["source_id"] = "us/otra"
+    assert any("SOURCE.md" in e for e in v.validate(df, None, raw))
+
+
+def test_unknown_region_and_missing_region(raw):
+    cat = {("TIGER2020", "county"): {"01001", "01003"}}
+    errs = v.validate(good(), cat, raw)
+    assert any("sin datos ni marca" in e for e in errs)
+    df = good()
+    df["region_id"] = "99999"
+    assert any("no válidos" in e for e in v.validate(df, cat, raw))
+
+
+def test_explicit_no_data_covers_region(raw):
+    cat = {("TIGER2020", "county"): {"01001", "01003"}}
+    nd = row(region="01003", cat=schema.NO_DATA_CATEGORY, value=None, share=None)
+    df = pd.concat([good(), pd.DataFrame([nd])])
+    assert v.validate(df, cat, raw) == []
+
+
+def test_no_data_must_be_empty(raw):
+    nd = row(cat=schema.NO_DATA_CATEGORY, value=5, share=0.1, region="01003")
+    df = pd.concat([good(), pd.DataFrame([nd])])
+    assert any("no se estima" in e for e in v.validate(df, None, raw))
+
+
+def test_bad_layer_and_missing_columns(raw):
+    df = good()
+    df["layer"] = "wealth"
+    assert any("capas" in e for e in v.validate(df, None, raw))
+    assert any("Faltan" in e for e in v.validate(good().drop(columns=["share"]), None, raw))
