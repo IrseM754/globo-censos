@@ -28,15 +28,15 @@ COMMON = [f"documentation/Geos{YEAR}5YR.txt", f"documentation/ACS{YEAR}5YR_Table
 
 SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-Year Estimates {year} (2020-2024), Table-Based Summary File
 
-- **URL base**: {base}/ (`data/5YRData/` y `documentation/`)
-- **Tablas descargadas**: {tablas}
-- **Fecha de descarga**: {fecha}
-- **Licencia**: dominio público (U.S. Government Work).
-- **Año de referencia**: {year} (periodo 2020-2024, estimaciones a 5 años).
-- **Por qué no la API**: `api.census.gov` exige clave desde hace poco; estos ficheros no.
-- **Niveles**: condado (prioritario) y estado, ambos dentro de cada `.dat`; se separan con `Geos{year}5YR.txt`.
-- **Ficheros**: `acsdt5y{year}-<tabla>.dat` (datos), `Geos{year}5YR.txt` (geografias),
-  `ACS{year}5YR_Table_Shells.txt` (etiquetas oficiales de variables).
+- **Base URL**: {base}/ (`data/5YRData/` and `documentation/`)
+- **Tables downloaded**: {tablas}
+- **Download date**: {fecha}
+- **Licence**: public domain (U.S. Government Work).
+- **Reference year**: {year} (period 2020-2024, 5-year estimates).
+- **Why not the API**: `api.census.gov` recently started requiring a key; these files do not.
+- **Levels**: county (priority) and state, both inside each `.dat`; they are separated using `Geos{year}5YR.txt`.
+- **Files**: `acsdt5y{year}-<table>.dat` (data), `Geos{year}5YR.txt` (geographies),
+  `ACS{year}5YR_Table_Shells.txt` (official variable labels).
 """
 
 

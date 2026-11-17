@@ -19,16 +19,16 @@ OUT_DIR = ROOT / "data" / "raw" / "europa" / "gisco"
 URL = "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326.geojson"
 FILENAME = "NUTS_RG_20M_2024_4326.geojson"
 
-SOURCE_MD = """# GISCO — fronteras NUTS
+SOURCE_MD = """# GISCO — NUTS boundaries
 
 - **URL**: {url}
-- **Fecha de descarga**: {fecha}
-- **Licencia**: Eurostat/GISCO — reutilización libre con cita de la fuente \
+- **Download date**: {fecha}
+- **Licence**: Eurostat/GISCO — free reuse with acknowledgement of the source \
 (https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics).
-- **Año de referencia (versión NUTS)**: 2024 (`NUTS2024`, vigente en la UE desde el 1 de enero de 2024).
-- **Resolución**: 1:20 millón (`20M`), geometrías simplificadas aptas para un mapa mundial completo.
-- **Contenido**: los cuatro niveles NUTS en un solo fichero (`LEVL_CODE` 0, 1, 2, 3), todos los países \
-de la UE/EFTA/candidatos que publica GISCO. `NUTS_ID` es el código de región oficial.
+- **Reference year (NUTS version)**: 2024 (`NUTS2024`, in force in the EU since 1 January 2024).
+- **Resolution**: 1:20 million (`20M`), simplified geometries suitable for a full world map.
+- **Content**: the four NUTS levels in a single file (`LEVL_CODE` 0, 1, 2, 3), all EU/EFTA/candidate \
+countries published by GISCO. `NUTS_ID` is the official region code.
 - **CRS**: EPSG:4326 (lon/lat).
 """
 

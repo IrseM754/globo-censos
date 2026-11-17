@@ -1,13 +1,13 @@
-# U.S. Census Bureau — Cartographic Boundary Files (condados y estados)
+# U.S. Census Bureau — Cartographic Boundary Files (counties and states)
 
 - **URLs**:
-  - condados: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip
-  - estados: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip
-- **Fecha de descarga**: 2026-11-17
-- **Licencia**: dominio publico (U.S. Government Work).
-- **Año de referencia**: 2024 (`CB2024`).
-- **Resolución**: 1:500 000 (`500k`), generalizada para mapas web (no usar para analisis geodesico fino).
-- **Contenido**:
-  - condados (`cb_2024_us_county_500k`): un poligono por condado y equivalentes (parroquias de Luisiana, boroughs/census areas de Alaska, ciudades independientes...). `GEOID` (FIPS de 5 digitos, estado+condado) es el codigo de region oficial — nivel prioritario (Q3).
-  - estados (`cb_2024_us_state_500k`): un poligono por estado + DC + territorios. `GEOID` (FIPS de 2 digitos) es el codigo de region oficial — nivel adicional seleccionable (Q3).
-- **Formato**: shapefile (.shp/.dbf/.shx/.prj) dentro de cada zip.
+  - counties: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip
+  - states: https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip
+- **Download date**: 2026-11-17
+- **Licence**: public domain (U.S. Government Work).
+- **Reference year**: 2024 (`CB2024`).
+- **Resolution**: 1:500,000 (`500k`), generalised for web maps (do not use for fine geodetic analysis).
+- **Content**:
+  - counties (`cb_2024_us_county_500k`): one polygon per county or equivalent (Louisiana parishes, Alaska boroughs/census areas, independent cities...). `GEOID` (5-digit FIPS, state+county) is the official region code — priority level (Q3).
+  - states (`cb_2024_us_state_500k`): one polygon per state + DC + territories. `GEOID` (2-digit FIPS) is the official region code — additional selectable level (Q3).
+- **Format**: shapefile (.shp/.dbf/.shx/.prj) inside each zip.
