@@ -30,7 +30,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 - [x] EE. UU.: ACS — lugar de nacimiento (B05006, población nacida en el extranjero por país) [modo "Lugar de nacimiento"] — `data/processed/eeuu_acs5_B05006.parquet` (variable `foreign_born_place_of_birth`, 3291 regiones, validador verde). Solo cubre población nacida en el extranjero (los nacidos en EE. UU. no están en la tabla). En condados pequeños las hojas no suman exactamente B05006_001 (ruido ACS) → `share` = valor / suma de hojas publicadas.
 - [x] EE. UU.: investigar si existe tabla de nacionalidad/ciudadanía por país a nivel condado — NO existe (B05002/B05007 solo cubren nacidos en el extranjero, y no por ciudadanía-país a condado). Modo "Nacionalidad" por país = **sin datos** en EE. UU. Sí se publica el estatus de ciudadanía (B05001: ciudadano nacido en EE. UU. / en PR e islas / en el extranjero de padres estadounidenses / naturalizado / no ciudadano) → añadido como variable `citizenship` en `data/processed/eeuu_acs5_B05001.csv` (3291 regiones, validador verde). Es un modo propio "Ciudadanía (estatus)"; si prefieres no mostrarlo bajo "Nacionalidad", dilo.
 - [x] EE. UU.: ACS — lengua hablada en casa [modo "Idioma"] — C16001 → `data/processed/eeuu_acs5_C16001.csv` (variable `language_at_home`, 13 categorías de nivel 1 tal cual las publica el Census, sin el subdesglose por dominio del inglés; 3291 regiones, validador verde). B16001 (≈40 lenguas) descartada: solo trae datos a nivel estado, los condados vienen vacíos. Si quieres B16001 como modo extra solo para estados, dilo.
-- [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"]
+- [ ] EE. UU.: U.S. Religion Census 2020 por condado (comprobar licencia de descarga) [modo "Religión"] — **BLOQUEADA** (Q7: la licencia de ASARB prohíbe redistribuir los datos; además son adherentes, no suman 1). No se descargó nada.
 - [ ] Canadá: fronteras de divisiones censales 2021 (+ provincias como nivel adicional) — **BLOQUEADA** (Q6: portal de StatCan protegido por un reto de Cloudflare, descarga automática imposible por ahora)
 - [ ] Canadá: censo 2021 — origen étnico por CD [modo "Etnicidad"]
 - [ ] Canadá: censo 2021 — lengua materna por CD [modo "Idioma"]
@@ -102,3 +102,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: ACS B03002 (raza/etnia), B04006 (ascendencia), B05006 (lugar de nacimiento) por condado y estado.
 - Commits: ver `git log` (tres tareas + una limpieza de JSON HTML subidos por error).
 - Problemas: api.census.gov ya exige clave (missing_key) -> se usa el Table-Based Summary File de www2.census.gov (sin clave); .dat/Geos grandes en .gitignore. B04006/B05006: share normalizado por la suma de hojas publicadas (ver notas en Fase 2). Siguiente: nacionalidad/ciudadanía EE. UU. (investigar).
+
+### 2026-11-17 (turno nocturno) — sesión 3
+- Tareas: nacionalidad/ciudadanía EE. UU. (sin tabla por país; añadido B05001 estatus de ciudadanía), ACS C16001 lengua hablada en casa, Religion Census (BLOQUEADA, Q7).
+- Commits: `3296e37`, `6768d37` y el de esta entrada (ver `git log`).
+- Problemas: B16001 solo trae estados (condados vacíos) → se usó C16001. La licencia del Religion Census prohíbe redistribuir → Q7 en QUESTIONS.md, aviso enviado. Siguiente pendiente no bloqueada: Canadá (Q6 bloquea fronteras; las tablas de censo de Canadá no dependen de ellas pero necesitan geometría para validar) — revisar.

@@ -74,3 +74,19 @@ C) Aplazar Canada hasta encontrar otra via; seguir con EE. UU./Europa mientras t
 Recomendación: A (lo más rápido y fiable) — es una descarga puntual, no recurrente, salvo que
 Statcan actualice la version de fronteras en el futuro (poco frecuente, censo cada 5 años).
 Respuesta:
+
+## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · ABIERTA · 2026-11-17
+Contexto: los datos de religión por condado de EE. UU. (U.S. Religion Census 2020, ASARB; ficheros
+`2020_USRC_Group_Detail.xlsx` / `2020_USRC_Summaries.xlsx` en usreligioncensus.org/node/1639) son de descarga
+gratuita, pero su FAQ dice: "permiso para usar los datos en estudios, informes o análisis, **pero no para
+redistribuir ni volver a publicar los datos**" (ASARB es el titular del copyright). Una web pública con el
+desglose por condado sería redistribución. Además, el dato son *adherentes* de congregaciones (parte estimados
+por el propio censo), no población total: no suman 1 y no hay categoría residual publicada ("sin afiliación"
+habría que calcularla con población ACS = estimación, contra la regla 3).
+Opciones:
+A) Pedir permiso por escrito a ASARB (contact-us del sitio) y esperar; mientras tanto EE. UU. = "sin datos" en Religión.
+B) Usar solo para análisis interno sin publicar las cifras (no sirve para la web).
+C) Descartar el Religion Census; religión en EE. UU. = "sin datos" (el Census Bureau no pregunta religión).
+D) Publicar igualmente (no recomendado).
+Recomendación: A en paralelo con C como estado por defecto (región gris rayada).
+Respuesta:
