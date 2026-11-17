@@ -1,0 +1,92 @@
+/**
+ * Strategy-map styling rules (pure functions, no MapLibre / DOM dependency).
+ *
+ * Each region is painted with the colour of its majority category; if the runner-up
+ * category reaches the activation threshold (10 % by default, same for all layers,
+ * decision Q4) the region is also hatched with the runner-up colour, and the hatch
+ * intensity grows progressively with the runner-up share (not a binary hatch).
+ *
+ * The data comes from build_tiles.py: the mode property is JSON
+ * {"year","source_id","cats":[[category, share, value],...]} sorted by descending
+ * share, or {"nodata": true}.
+ */
+
+export const DEFAULT_THRESHOLD = 0.1;
+/** Runner-up share at which the hatch reaches maximum intensity. */
+export const FULL_INTENSITY_SHARE = 0.5;
+/** Number of discrete hatch densities (one pattern image per level). */
+export const HATCH_LEVELS = 4;
+
+export type CategoryRow = [category: string, share: number, value: number];
+
+export interface ModePayload {
+  year: number;
+  source_id: string;
+  nodata?: boolean;
+  cats?: CategoryRow[];
+}
+
+export interface Hatch {
+  /** Runner-up category (original census name). */
+  category: string;
+  share: number;
+  /** 0..1, grows linearly from 0 at the threshold to 1 at FULL_INTENSITY_SHARE. */
+  intensity: number;
+  /** Discrete density 1..HATCH_LEVELS, derived from intensity. */
+  level: number;
+  /** Hatch line opacity, 0.3..1. */
+  opacity: number;
+}
+
+export type RegionStyle =
+  | { kind: "nodata" }
+  | { kind: "fill"; primary: string; primaryShare: number; hatch: Hatch | null };
+
+/** Residual / placeholder categories never paint or hatch a region. */
+export function isResidualDefault(category: string): boolean {
+  return category === "no data";
+}
+
+export function hatchIntensity(share: number, threshold = DEFAULT_THRESHOLD): number {
+  if (share < threshold) return 0;
+  const span = Math.max(FULL_INTENSITY_SHARE - threshold, 1e-9);
+  return Math.min(1, Math.max(0, (share - threshold) / span));
+}
+
+export function classifyRegion(
+  payload: ModePayload | null | undefined,
+  threshold = DEFAULT_THRESHOLD,
+  isResidual: (category: string) => boolean = isResidualDefault,
+): RegionStyle {
+  if (!payload || payload.nodata || !payload.cats || payload.cats.length === 0) {
+    return { kind: "nodata" };
+  }
+  const cats = payload.cats.filter(([c]) => !isResidual(c));
+  if (cats.length === 0) return { kind: "nodata" };
+  const [primary, primaryShare] = cats[0];
+  let hatch: Hatch | null = null;
+  if (cats.length > 1) {
+    const [category, share] = cats[1];
+    if (share >= threshold) {
+      const intensity = hatchIntensity(share, threshold);
+      hatch = {
+        category,
+        share,
+        intensity,
+        level: Math.min(HATCH_LEVELS, 1 + Math.floor(intensity * HATCH_LEVELS)),
+        opacity: 0.3 + 0.7 * intensity,
+      };
+    }
+  }
+  return { kind: "fill", primary, primaryShare, hatch };
+}
+
+/**
+ * Provisional neutral colour per category (stable hash -> hue).
+ * TODO(Q8): replace with the family palette once the user approves it.
+ */
+export function provisionalColor(category: string): string {
+  let h = 0;
+  for (let i = 0; i < category.length; i++) h = (h * 31 + category.charCodeAt(i)) >>> 0;
+  return `hsl(${h % 360} 45% 55%)`;
+}

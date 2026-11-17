@@ -53,7 +53,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 (Mientras no haya PMTiles por Docker, desarrollar y probar la interfaz con una **fuente GeoJSON** de MapLibre generada con `build_tiles.py ... --geojson-only`, p. ej. estados de EE. UU. + B03002 (ligero), copiada a `web/public/dev/` y **sin versionar** (añadir a `.gitignore`). Todos los textos vía `en.json` (Fase 1b E6). Estas tareas NO dependen de Q8: usar una paleta provisional neutra marcada `TODO(Q8)`.)
 - [x] Proponer en QUESTIONS.md (Q5) la lista concreta de familias de categorías y su color (inspirado en EU4) — propuesta escrita como Q8 (ABIERTA)
 - [ ] Paleta de colores por familias de categorías (una vez aprobada la lista anterior) — **BLOQUEADA** (Q8)
-- [ ] Relleno por mayoritaria + rayado de la secundaria: umbral de activación 10 % (igual en las tres capas) con intensidad progresiva según crece la proporción (Q4)
+- [x] Relleno por mayoritaria + rayado de la secundaria: umbral de activación 10 % (igual en las tres capas) con intensidad progresiva según crece la proporción (Q4) — hecha la lógica pura `web/src/styling.ts` (`classifyRegion`, intensidad lineal 0→1 entre el umbral y el 50 %, 4 niveles de densidad, opacidad 0,3–1; residuales no pintan; color provisional `TODO(Q8)`), `web/src/hatch.ts` (patrón diagonal por canvas para `fill-pattern`) y 6 tests (`npm --prefix web test`). Falta cablearlo a las capas de MapLibre cuando exista la fuente GeoJSON de desarrollo (tarea del selector de modos).
 - [ ] Gris rayado para "sin datos"
 - [ ] Selector de modos de mapa estilo Paradox: lugar de nacimiento / etnicidad / nacionalidad / idioma / religión, con botones separados cuando un país publique varias variables del mismo tipo (Q2)
 - [ ] Selector de nivel geográfico cuando un país tenga más de uno (ej. condado/estado en EE. UU.) (Q3)
@@ -156,3 +156,8 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas hechas: E7 (README.md en inglés; Fase 1b completa), Canadá vía alternativa (CKAN de open.canada.ca: solo enlaza al host con Cloudflare, 403; anotado en Q6).
 - Commits: 8e63055 (E7), fdd86e3 (Canadá/Q6). Tests 12/12, validador OK.
 - Pendiente: Fase 3 sin bloqueo (relleno + rayado progresivo con fuente GeoJSON de desarrollo, gris rayado, selector de modos...). No se empezó la tercera tarea por tamaño; la hará la próxima sesión. Sin preguntas nuevas.
+
+### 2026-11-17 (turno nocturno) — sesión 6
+- Tareas: Fase 3 relleno por mayoritaria + rayado progresivo (lógica pura `styling.ts`, patrón `hatch.ts`, 6 tests). Solo una tarea: el cableado con MapLibre queda para el selector de modos.
+- Commits: ver `git log` (`Phase 3: ...`). `npm run build` OK, tests web 6/6.
+- Problemas: órdenes compuestas (`cd && ...`, `node --test` directo) denegadas; se usó `npm --prefix web ...` y un script `test` en package.json. Siguiente: gris rayado "no data" y selector de modos con fuente GeoJSON de desarrollo.
