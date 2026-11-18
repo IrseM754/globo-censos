@@ -93,9 +93,9 @@ bien (licencia Open Government Licence – Canada), pero el dataset "Census Prof
 el mismo host con Cloudflare: HTTP 403 también con ese URL exacto. No hay mirror alternativo en esa ficha. B agotada;
 se necesita la opción A (descarga manual). Nota útil para A: los ficheros por `GEONO` son por tipo geográfico (hay que
 elegir el de divisiones censales).
-Respuesta:
+Respuesta: Opción A (descarga manual). NOTA 2026-11-18 04:20: el fichero dejado es `data/raw/canada/statcan_dbf2021/lpr_000b21a_e/` = fronteras cartográficas de PROVINCIAS (shapefile 265 MB), no el perfil del censo; las fronteras ya estaban resueltas por la vía REST. Sigue faltando el Census Profile 2021 por división censal (ver opción A de las tablas). Ese shapefile queda fuera de git (.gitignore). Se mantiene ABIERTA hasta que esté el CSV en `data/raw/canada/census2021_profile/`.
 
-## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · ABIERTA · 2026-11-17
+## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · RESPONDIDA · 2026-11-17
 Contexto: los datos de religión por condado de EE. UU. (U.S. Religion Census 2020, ASARB; ficheros
 `2020_USRC_Group_Detail.xlsx` / `2020_USRC_Summaries.xlsx` en usreligioncensus.org/node/1639) son de descarga
 gratuita, pero su FAQ dice: "permiso para usar los datos en estudios, informes o análisis, **pero no para
@@ -109,9 +109,9 @@ B) Usar solo para análisis interno sin publicar las cifras (no sirve para la we
 C) Descartar el Religion Census; religión en EE. UU. = "sin datos" (el Census Bureau no pregunta religión).
 D) Publicar igualmente (no recomendado).
 Recomendación: A en paralelo con C como estado por defecto (región gris rayada).
-Respuesta:
+Respuesta: D — publicar los datos de ASARB igualmente (decisión del usuario, avisado del riesgo de licencia). Mitigación aplicada: citar a ASARB en el panel y en la página de fuentes, NO versionar los xlsx crudos (se regeneran con el script de descarga, como Q14 B), y nota en el panel de que son adherentes de congregaciones, no población total. Share = adherentes de cada grupo / suma de adherentes publicados (suma 1); sin calcular ninguna categoría "no afiliados".
 
-## Q8 — Familias de categorías y colores (detalle de Q5) · ABIERTA · 2026-11-17
+## Q8 — Familias de categorías y colores (detalle de Q5) · RESPONDIDA · 2026-11-17
 Contexto: Q5 pide aprobar la lista concreta de familias antes de codificar la paleta (regla 3). Es SOLO para el color del mapa; el panel sigue mostrando las categorías tal cual las publica el censo. Propuesta basada en las categorías ya cargadas (EE. UU.); se ampliará país a país con nuevas preguntas al añadir censos. Regla general: "sin datos" y residuales ("Other…") nunca pintan ni rayan; dentro de una familia, las categorías varían en luminosidad.
 Propuesta (hex orientativos, estilo EU4):
 - Etnicidad B03002 (1 categoría = 1 color, sin agrupar): White #d9c9a3 · Black #3b3b3b · American Indian/Alaska Native #b5532c · Asian #e0b020 · Native Hawaiian/Pacific Islander #2a9d9d · Some other race #8a6bb0 · Two or more races #9a9a9a · Hispanic or Latino #c8372d.
@@ -121,7 +121,7 @@ Propuesta (hex orientativos, estilo EU4):
 - Religión: cristianas (católica/ortodoxa/protestante), islam, judaísmo, religiones orientales, sin religión; se concretará al cargar el primer censo con religión.
 Opciones: A) Aprobar tal cual. B) Aprobar con cambios (indícalos). C) Sin agrupar: un color por categoría y gris para el resto (contradice Q5).
 Recomendación: A para B03002, C16001 y B05006 (agrupaciones ya publicadas por el Census); B para ascendencia: la asignación concreta de las 106 categorías a familias se propondrá en `data/palette/ancestry_families.csv` para que la revises.
-Respuesta:
+Respuesta: A (aprobada). REGLA GENERAL NUEVA (ver CLAUDE.md, "Decisiones de diseño"): las decisiones de diseño fáciles de revertir (paletas, colores, familias de color de cada país, detalles visuales, textos de la interfaz) NO se preguntan: el agente elige la opción más sensata, la documenta y el usuario la revisa al final en la vista del proyecto.
 
 ## Q9 — Título público de la web (en inglés) · ABIERTA · 2026-11-17
 Contexto: con la decisión de publicar en inglés, la web necesita un título visible (pestaña del navegador, cabecera,
@@ -129,27 +129,27 @@ README). El nombre interno del repo es `globo-censos`. No bloquea nada: se usa u
 `web/src/i18n/en.json` (clave `app.title`) y cambiarlo es editar una línea.
 Opciones: A) "Census Globe" (provisional). B) "Atlas of Origins". C) Otro (indícalo).
 Recomendación: A como provisional hasta que decidas.
-Respuesta:
+Respuesta: Le gusta un nombre en latín o de la historia española (p. ej. "Padrón Real"); pide más opciones de ese estilo (propuestas en la conversación del 2026-11-18). Mientras tanto, título provisional "Census Globe". No bloquea.
 
-## Q10 — Estonia: nivel geográfico y geometría · ABIERTA · 2026-11-17
+## Q10 — Estonia: nivel geográfico y geometría · RESPONDIDA · 2026-11-17
 Contexto: Statistics Estonia publica el censo 2021 por API PxWeb abierta y sin Cloudflare (`andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/...`) con las cinco variables: etnicidad (RL21429, "ethnic nationality"), lengua materna (RL21434), religión (RL21452, solo ≥15 años), ciudadanía (RL21422) y país de nacimiento (RL21423, solo condado). Las tablas "administrative unit" traen una jerarquía mezclada en la dimensión `Elukoht` (condados, municipios/parroquias con códigos EHAK, ciudades, aldeas), no un nivel limpio. Los NUTS3 de Estonia son solo 5 regiones (muy gruesos) y no coinciden con los 15 condados; la geometría que tenemos (NUTS2024) no incluye condados ni municipios.
 Opciones:
 A) Nivel municipio (LAU, ~79 unidades): geometría = GISCO LAU (descarga nueva con SOURCE.md) y mapear códigos EHAK ↔ LAU_ID; condados como nivel adicional si se encuentra geometría oficial (Maa-amet).
 B) Solo condados (15): geometría de Maa-amet (Estonian Land Board), tablas por condado.
 C) Solo NUTS3 (5 regiones): sin descargas nuevas, pero muy poco detalle.
 Recomendación: A (municipio prioritario) y B como segundo nivel seleccionable (Q3). Religión y país de nacimiento tienen menos cobertura (≥15 años / solo condado): modos propios con su población base indicada, sin mezclarlos con otros.
-Respuesta:
+Respuesta: Recomendación: A (municipio prioritario, geometría GISCO LAU, mapeo EHAK↔LAU) + B (condados como segundo nivel si hay geometría oficial).
 
-## Q11 — Letonia: datos de registro anual, no de censo · ABIERTA · 2026-11-17
+## Q11 — Letonia: datos de registro anual, no de censo · RESPONDIDA · 2026-11-17
 Contexto: el portal oficial de Letonia (PxWeb abierto: `data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/...`) publica etnicidad (IRE031: 9 etnias nombradas + "Other ethnicities, including not selected and not indicated"), ciudadanía (IRV031/IRV012) y país de nacimiento (IRV071) por región, ciudad estatal y municipio, cada 1 de enero de 2012 a 2026. Son estadísticas del registro de población, no del censo 2021 (no he comprobado si hay tablas de lengua/religión del censo por municipio). Algunas tablas ya vienen reducidas por el INE letón (IRE071: solo Latvians/Russians/Other). La geometría de municipios (LV0xxxxxx, reforma de 2021) no está en nuestros datos: habría que descargar GISCO LAU o la del registro de tierras.
 Opciones:
 A) Usar las tablas de registro más recientes (2026) como modos Etnicidad / Citizenship / Country of birth, etiquetadas "population register, 1 Jan 2026"; geometría GISCO LAU.
 B) Usar solo datos del censo 2021 (buscar tablas de censo en el portal; puede no haber lengua/religión por municipio).
 C) Saltar Letonia.
 Recomendación: A para etnicidad/ciudadanía/nacimiento (etiquetado como registro, no censo) y B para lengua/religión si existen. Lituania: `osp.stat.gov.lt` devuelve Cloudflare 403 (como StatCan, Q6); queda bloqueada hasta que se decida.
-Respuesta:
+Respuesta: Recomendación: A para etnicidad/ciudadanía/nacimiento (registro, último año disponible) y B para lengua/religión del censo 2021 si existen. OBLIGATORIO: el año del dato debe verse siempre, también en el tooltip al pasar el ratón por una región (entre paréntesis junto al resto de detalles, p. ej. "Ethnicity (population register, 1 Jan 2026)"). Regla general para todos los países, ver CLAUDE.md.
 
-## Q12 — Eslovenia: solo hay etnia/religión/lengua del censo de 2002 · ABIERTA · 2026-11-18
+## Q12 — Eslovenia: solo hay etnia/religión/lengua del censo de 2002 · RESPONDIDA · 2026-11-18
 Contexto: los censos eslovenos de 2011 y 2021 se basaron en registros y **no preguntaron** etnia, religión ni lengua. Las cifras oficiales más recientes de esas tres variables son del **censo de 2002** (SURS, API PxWeb abierta, licencia CC BY 4.0 según el catálogo NIO). Ya descargadas con SOURCE.md en `data/raw/eslovenia/surs_census2002/` (`pipeline/download_surs.py`):
 - Por **región estadística** (12): etnia detallada (05W2209S, 21 categorías), religión detallada (05W2210S, 14), lengua materna (05W2207S, 13) y lengua de conversación en la familia (05W2211S, 14).
 - Por **municipio de 2002** (193): religión (05W1006S, 10) y lengua materna (05W1007S, 13); la etnia por municipio solo distingue "Slovenes / others" (05W1002S).
@@ -160,22 +160,22 @@ B) Sumar los municipios de 2002 a los NUTS3 actuales con una tabla de correspond
 C) Nivel municipio (193) con geometría histórica de municipios de 2002 (habría que encontrarla: GURS/SURS) — más detalle, más trabajo.
 D) No mostrar datos de 2002: Eslovenia solo con los modos de Eurostat 2021; etnia/religión/idioma en gris rayado.
 Recomendación: B para religión y lengua materna (exacto, celdas suprimidas → la región queda `no data` si falta alguna, nunca se estima), más etnia detallada con A como modo propio marcado "2002 regions"; y decidir una regla general de antigüedad máxima (p. ej. aceptar censos desde 2001) porque se repetirá en otros países.
-Respuesta:
+Respuesta: Recomendación: B para religión y lengua materna + etnia detallada con A como modo propio marcado "2002 regions". Regla general de antigüedad: se aceptan censos desde 2001, siempre mostrando el año.
 
-## Q13 — Bosnia y Herzegovina: censo 2013 (BHAS) · ABIERTA · 2026-11-18
+## Q13 — Bosnia y Herzegovina: censo 2013 (BHAS) · RESPONDIDA · 2026-11-18
 Contexto: el censo de 2013 publica etnia (19 categorías + residuales), religión (20) y lengua materna (17) por entidad, cantón y municipio (`data/raw/bih/bhas_census2013/`). Las etiquetas existen en tres versiones oficiales (bosnio, croata y serbio, cada una con inglés) y difieren en nombres sensibles (p. ej. la lengua "bosanski/bošnjački"); la Republika Srpska no reconoció la metodología de los resultados. Geometría disponible: solo NUTS2 (3 entidades); cantones/municipios necesitarían geometría nueva. La licencia no se indica en la web.
 Opciones: A) Nivel entidad (NUTS2) ahora, con la etiqueta inglesa oficial mostrada y el original de la versión bosnia guardado; nota en el panel sobre la disputa. B) Igual que A más municipios con geometría nueva. C) Esperar / saltar BiH.
 Recomendación: A (y B más adelante), mostrando las etiquetas inglesas publicadas por BHAS, que son idénticas en las tres versiones.
-Respuesta:
+Respuesta: Recomendación: A (entidades/NUTS2 ahora, etiqueta inglesa oficial de BHAS, original bosnio guardado, nota sobre la disputa en el panel); B (municipios) más adelante.
 
-## Q14 — Montenegro: licencia de MONSTAT (no bloquea) · ABIERTA · 2026-11-18
+## Q14 — Montenegro: licencia de MONSTAT (no bloquea) · RESPONDIDA · 2026-11-18
 Contexto: el censo 2023 de Montenegro ya está procesado a nivel país (etnia, religión, lengua materna, lengua hablada habitualmente, ciudadanía; `data/processed/crna_gora_monstat_census2023.csv`). MONSTAT publica las tablas en abierto, pero no indica licencia de reutilización; el pie de la web dice "Copyrights © 2025 All Rights Reserved by MONSTAT". Serbia (SORS), en cambio, permite redistribuir citando la fuente. Para mostrar cifras agregadas en el mapa basta con citar la fuente en la práctica habitual, pero redistribuir los Excel en el repositorio público es más dudoso.
 Opciones: A) Mostrar los datos citando a MONSTAT y versionar los Excel (como ahora). B) Mostrar los datos citando a MONSTAT, pero no versionar los Excel (se regeneran con `download_monstat_montenegro.py`). C) Escribir a MONSTAT (contact@monstat.org) para pedir permiso antes de publicar.
 Recomendación: B ahora (sacar los Excel del repositorio antes de hacerlo público) y C antes del lanzamiento.
-Respuesta:
+Respuesta: B — mostrar citando a MONSTAT, sin versionar los Excel crudos (sacarlos del repo, se regeneran con el script). Escribir a MONSTAT antes del lanzamiento (C) queda como tarea de la Fase 7.
 
-## Q15 — Macedonia del Norte: regiones estadísticas (NUTS3) y licencia · ABIERTA · 2026-11-18
+## Q15 — Macedonia del Norte: regiones estadísticas (NUTS3) y licencia · RESPONDIDA · 2026-11-18
 Contexto: el censo 2021 (API MakStat) ya está procesado a nivel país (etnia, religión, lengua materna, lengua hablada en casa, ciudadanía, lugar de nacimiento; `data/processed/severna_makedonija_makstat_census2021.csv`). Las tablas solo dan la República, la Ciudad de Skopie y los 80 municipios; **no hay desglose por las 8 regiones estadísticas** (NUTS3 MK001–MK008), que ahora salen como `no data`. Hasta ahora (Croacia, Serbia) solo se han usado filas regionales publicadas tal cual. Además, la SSO no publica condiciones de reutilización localizables en su web.
 Opciones: A) Sumar los municipios a las 8 regiones con la correspondencia oficial LAU–NUTS de Eurostat/GISCO (suma exacta de recuentos publicados, sin estimar; se indicaría en el panel "aggregated from municipalities"). B) Dejar solo el nivel país hasta tener geometría de municipios (LAU) y mostrar los municipios directamente. C) Ambas: A ahora y B después.
 Recomendación: C. Sobre la licencia: citar a la SSO y escribirles antes del lanzamiento (como Q14).
-Respuesta:
+Respuesta: C — sumar municipios a las 8 regiones con la correspondencia oficial LAU–NUTS ("aggregated from municipalities" en el panel) ahora, y nivel municipio con geometría LAU después. Licencia: citar a la SSO y escribirles antes del lanzamiento (Fase 7).

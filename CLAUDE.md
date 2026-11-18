@@ -25,6 +25,16 @@ El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las n
 - **Código, comentarios, docstrings, mensajes de commit, README, SOURCE.md y documentación pública: en inglés**, pensando en que el repositorio pueda publicarse.
 - **Siguen en español**: PROGRESS.md, QUESTIONS.md, CLAUDE.md, los avisos (`notify.ps1`) y las respuestas al usuario.
 
+## Decisiones de diseño (decisión del usuario, 2026-11-18, Q8) — obligatorio
+- Las decisiones **de diseño y fáciles de revertir** (paletas, colores y familias de color de cada país, detalles visuales, disposición, textos de la interfaz) **no se preguntan**: el agente elige la opción más sensata, la deja documentada (en el código/config y una línea en PROGRESS.md) y sigue. El usuario las revisa al final en la vista del proyecto y pide cambios si algo no le convence. Por eso deben quedar en configuración fácil de cambiar (p. ej. `config/*.yaml`), no repartidas por el código.
+- **Sí se pregunta** en QUESTIONS.md lo que no es fácil de revertir o afecta a datos, fuentes o licencias: qué fuente o año usar, nivel geográfico y geometría, agregaciones de datos, traducciones sensibles, licencias.
+- Esto sustituye a la exigencia de aprobar la lista de familias de color antes de implementarla (regla 3 y objetivo): la paleta propuesta en Q8 está aprobada y las familias de nuevos países las decide el agente con el mismo criterio.
+
+## Año y procedencia siempre visibles (Q11, Q12)
+- El año (y si es censo o registro) de cada dato se muestra siempre: en el panel y **también en el tooltip al pasar el ratón** por una región, entre paréntesis junto al resto de detalles, p. ej. "Ethnicity (population register, 1 Jan 2026)" o "Religion (census 2002)".
+- Antigüedad máxima aceptada: censos desde 2001, siempre con su año visible.
+- Fuentes con licencia restrictiva o sin licencia clara (ASARB, MONSTAT, SSO…): se muestran citando la fuente, pero **los ficheros crudos no se versionan** (se regeneran con su script de descarga). Pedir permiso a esas fuentes queda para la Fase 7.
+
 ## Arquitectura
 ```
 data/raw/<pais>/<fuente>/        ficheros descargados tal cual + SOURCE.md
