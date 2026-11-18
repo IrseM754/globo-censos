@@ -2183,3 +2183,221 @@ europa/eurostat_cens_21ctz_r3:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+hrvatska/dzs_census2021:
+  citizenship:
+  - en: Stateless
+    original: Bez državljanstva
+    status: ok
+  - en: Croatian, all
+    original: Hrvatsko, svega
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Foreign
+    original: Strano
+    status: ok
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Austrians
+    original: Austrijanci
+    status: ok
+  - en: Bosniacs
+    original: Bošnjaci
+    status: ok
+  - en: Bulgarians
+    original: Bugari
+    status: ok
+  - en: Montenegrins
+    original: Crnogorci
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Declared religion
+    original: Izjasnili se u smislu vjerske pripadnosti
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Hungarians
+    original: Mađari
+    status: ok
+  - en: Not declared
+    original: Ne izjašnjavaju se
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Not classified
+    original: Neraspoređeno
+    status: ok
+  - en: Germans
+    original: Nijemci
+    status: ok
+  - en: Other
+    original: Ostali
+    status: ok
+  - en: Poles
+    original: Poljaci
+    status: ok
+  - en: Regional affiliation
+    original: Regionalna pripadnost
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Romanians
+    original: Rumunji
+    status: ok
+  - en: Russians
+    original: Rusi
+    status: ok
+  - en: Ruthenians
+    original: Rusini
+    status: ok
+  - en: Slovaks
+    original: Slovaci
+    status: ok
+  - en: Slovenians
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  - en: Italians
+    original: Talijani
+    status: ok
+  - en: Turks
+    original: Turci
+    status: ok
+  - en: Ukrainians
+    original: Ukrajinci
+    status: ok
+  - en: Vlachs
+    original: Vlasi
+    status: ok
+  - en: Czechs
+    original: Česi
+    status: ok
+  - en: Jews
+    original: Židovi
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Bulgarian
+    original: Bugarski
+    status: ok
+  - en: Montenegrin
+    original: Crnogorski
+    status: ok
+  - en: Hebrew
+    original: Hebrejski
+    status: ok
+  - en: Croatian
+    original: Hrvatski
+    status: ok
+  - en: Croato-Serbian
+    original: Hrvatsko-srpski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: Hungarian
+    original: Mađarski
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: German
+    original: Njemački
+    status: ok
+  - en: Other languages
+    original: Ostali jezici
+    status: ok
+  - en: Polish
+    original: Poljski
+    status: ok
+  - en: Romani
+    original: Romski
+    status: ok
+  - en: Romanian
+    original: Rumunjski
+    status: ok
+  - en: Ruthenian
+    original: Rusinski
+    status: ok
+  - en: Russian
+    original: Ruski
+    status: ok
+  - en: Slovak
+    original: Slovački
+    status: ok
+  - en: Slovenian
+    original: Slovenski
+    status: ok
+  - en: Serbian
+    original: Srpski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srpsko-hrvatski
+    status: ok
+  - en: Italian
+    original: Talijanski
+    status: ok
+  - en: Turkish
+    original: Turski
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinski
+    status: ok
+  - en: Vlach
+    original: Vlaški
+    status: ok
+  - en: Czech
+    original: Češki
+    status: ok
+  religion:
+  - en: Agnostics and sceptics
+    original: Agnostici i skeptici
+    status: ok
+  - en: Oriental religions
+    original: Istočne religije
+    status: ok
+  - en: Catholics
+    original: Katolici
+    status: ok
+  - en: Muslims
+    original: Muslimani
+    status: ok
+  - en: Not declared
+    original: Ne izjašnjavaju se
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Not religious and atheists
+    original: Nisu vjernici i ateisti
+    status: ok
+  - en: Other religions, movements and life philosophies
+    original: Ostale religije, pokreti i svjetonazori
+    status: ok
+  - en: Other Christians
+    original: Ostali kršćani
+    status: ok
+  - en: Orthodox
+    original: Pravoslavci
+    status: ok
+  - en: Protestants
+    original: Protestanti
+    status: ok
+  - en: Jews
+    original: Židovi
+    status: ok

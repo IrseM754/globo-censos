@@ -3,7 +3,9 @@
 For each (source_id, variable) it lists every category exactly as published
 by the census (`original`) and its English display name (`en`).
 Sources that already publish in English (checked against their raw files)
-get en = original; anything else gets en empty + status needs_review
+get en = original; bilingual sources whose transform writes a sidecar
+data/processed/<name>.labels_en.json ({variable: {original: English label as
+published by the census}}) get that label; anything else gets en empty + status needs_review
 (translations of ethnonyms/religions are never invented, see QUESTIONS.md).
 Existing entries are never overwritten.
 
@@ -11,6 +13,7 @@ Usage:  .venv\\Scripts\\python.exe pipeline/build_categories.py
 """
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -35,16 +38,23 @@ def load(path: Path = CATEGORIES_FILE) -> dict:
     return {}
 
 
-def update(cfg: dict, df) -> int:
-    """Add missing categories from df to cfg. Return the number added."""
+def update(cfg: dict, df, published_en: dict | None = None) -> int:
+    """Add missing categories from df to cfg. Return the number added.
+
+    published_en: {variable: {original: en}} with English labels published by the census itself.
+    """
     added = 0
+    published_en = published_en or {}
     df = df[df["category"] != schema.NO_DATA_CATEGORY]
     for (sid, var), g in df.groupby(["source_id", "variable"]):
         entries = cfg.setdefault(str(sid), {}).setdefault(str(var), [])
         known = {e["original"] for e in entries}
         for cat in sorted(set(g["category"].astype(str)) - known):
+            en_pub = published_en.get(str(var), {}).get(cat)
             if sid in ENGLISH_SOURCES:
                 entries.append({"original": cat, "en": cat, "status": "ok"})
+            elif en_pub:
+                entries.append({"original": cat, "en": en_pub, "status": "ok"})
             else:
                 entries.append({"original": cat, "en": "", "status": "needs_review"})
             added += 1
@@ -56,7 +66,9 @@ def main() -> int:
     added = 0
     for f in sorted(schema.PROCESSED_DIR.glob("*")):
         if f.suffix in (".csv", ".parquet"):
-            added += update(cfg, schema.read_table(f))
+            sidecar = f.with_name(f.stem + ".labels_en.json")
+            pub = json.loads(sidecar.read_text(encoding="utf-8")) if sidecar.is_file() else None
+            added += update(cfg, schema.read_table(f), pub)
     CATEGORIES_FILE.parent.mkdir(parents=True, exist_ok=True)
     CATEGORIES_FILE.write_text(
         yaml.safe_dump(cfg, allow_unicode=True, sort_keys=True, width=1000),
