@@ -196,3 +196,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Tareas: Eslovenia investigada (etnia/religión/lengua solo del censo 2002; tablas SURS descargadas) → BLOQUEADA Q12. Croacia hecha (censo 2021: etnia, religión, lengua materna, ciudadanía a NUTS3/NUTS0, validador verde, tests 16/16). Bosnia: tablas 2013 descargadas → BLOQUEADA Q13.
 - Commits: `402878b` (Eslovenia), `827f990` (Croacia), y el de Bosnia + este registro.
 - Problemas: sesión cortada por límite de uso; Bosnia sin script de descarga todavía. Siguiente tarea libre: Serbia.
+
+### 2026-11-18 03:33 (turno nocturno, tarea programada)
+- Tareas: Serbia hecha (censo 2022 RZS: etnia, religión, lengua materna, lugar de nacimiento, ciudadanía a NUTS3/NUTS2/NUTS0). Montenegro hecho (censo 2023 MONSTAT: 5 modos a nivel país) → Q14 (licencia, no bloquea). Macedonia del Norte hecha (censo 2021, API MakStat: 6 modos a nivel país) → Q15 (sin regiones NUTS3; licencia).
+- Commits: `8da9d4f` (Serbia), `ecddc8c` (Montenegro), `5bc20fc` (Macedonia del Norte) y este registro. Validador 11/11 OK, pytest 26/26. Nuevo paquete en `.venv`: `xlrd` (tablas .xls de Serbia), añadido a `requirements.txt`.
+- Problemas: durante la sesión apareció sin que este turno lo creara `data/raw/canada/statcan_dbf2021/lpr_000b21a_e/` (shapefile de provincias de 254 MB, ficheros fechados 2021, carpeta creada a las 03:38 por otro proceso). Se coló en el primer commit de Serbia (no publicado); se deshizo con `git reset --soft` y se rehízo el commit sin él. **Se deja sin versionar y sin tocar**; si es del usuario, conviene añadirlo a `.gitignore` (pesa > 100 MB). Siguiente tarea libre: Albania.
