@@ -212,3 +212,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Respuestas aplicadas en QUESTIONS.md: Q7 D, Q8 A, Q10, Q11, Q12, Q13 y Q15 recomendación/C, Q14 B. Q6 sigue abierta (el usuario dejó el shapefile de provincias, no el perfil del censo; ignorado en git). Q9 abierta (nombre en latín/historia española; provisional "Census Globe").
 - Reglas nuevas en CLAUDE.md: decisiones de diseño reversibles sin preguntar; año y tipo de fuente siempre visibles (también en tooltip); censos desde 2001; crudos de fuentes con licencia dudosa no se versionan.
 - Tareas desbloqueadas y nuevas (LAU + correspondencia, tooltip, paleta, Macedonia agregada, Excel de MONSTAT fuera del repo, correos de permiso).
+
+### 2026-11-18 04:35 (turno nocturno, tarea programada)
+- Tareas: religión EE. UU. (U.S. Religion Census 2020 de ASARB, condado y estado, 217 grupos; xlsx crudos sin versionar por Q7; modo "Religious adherents" con nota en el panel). Paleta por familias (`config/palette.yaml` → `web/src/palette.json`, 8 modos; residuales ya no pintan). Tooltip al pasar el ratón con año y tipo de fuente entre paréntesis (Q11).
+- Commits: `e0104c4` (religión EE. UU.), `ed2f847` (paleta), `d24e94e` (tooltip) y este registro. Validador 12/12 OK, pytest 33/33, web 25/25, `npm run build` OK.
+- Problemas: arrancar el servidor de desarrollo para verlo en el navegador fue denegado (sesión desatendida) → paleta y tooltip **sin verificación visual**; revisar con `build_dev_geojson.py` + `npm --prefix web run dev`. Sin preguntas nuevas. Siguiente tarea libre: Fase 4, fronteras GISCO LAU + correspondencia LAU–NUTS.
