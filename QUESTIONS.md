@@ -167,3 +167,9 @@ Contexto: el censo de 2013 publica etnia (19 categorías + residuales), religió
 Opciones: A) Nivel entidad (NUTS2) ahora, con la etiqueta inglesa oficial mostrada y el original de la versión bosnia guardado; nota en el panel sobre la disputa. B) Igual que A más municipios con geometría nueva. C) Esperar / saltar BiH.
 Recomendación: A (y B más adelante), mostrando las etiquetas inglesas publicadas por BHAS, que son idénticas en las tres versiones.
 Respuesta:
+
+## Q14 — Montenegro: licencia de MONSTAT (no bloquea) · ABIERTA · 2026-11-18
+Contexto: el censo 2023 de Montenegro ya está procesado a nivel país (etnia, religión, lengua materna, lengua hablada habitualmente, ciudadanía; `data/processed/crna_gora_monstat_census2023.csv`). MONSTAT publica las tablas en abierto, pero no indica licencia de reutilización; el pie de la web dice "Copyrights © 2025 All Rights Reserved by MONSTAT". Serbia (SORS), en cambio, permite redistribuir citando la fuente. Para mostrar cifras agregadas en el mapa basta con citar la fuente en la práctica habitual, pero redistribuir los Excel en el repositorio público es más dudoso.
+Opciones: A) Mostrar los datos citando a MONSTAT y versionar los Excel (como ahora). B) Mostrar los datos citando a MONSTAT, pero no versionar los Excel (se regeneran con `download_monstat_montenegro.py`). C) Escribir a MONSTAT (contact@monstat.org) para pedir permiso antes de publicar.
+Recomendación: B ahora (sacar los Excel del repositorio antes de hacerlo público) y C antes del lanzamiento.
+Respuesta:
