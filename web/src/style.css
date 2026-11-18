@@ -69,3 +69,10 @@ html, body {
 .legend-ramp figure { margin: 0; text-align: center; font-size: 11px; }
 .legend-ramp figcaption { color: #9aa0a6; }
 .swatch { display: inline-block; flex: none; width: 28px; height: 20px; border: 1px solid #33485c; }
+
+/* Hover tooltip (MapLibre popup) */
+.region-tooltip .maplibregl-popup-content { padding: 6px 8px; background: rgba(10, 26, 42, 0.92); color: #e6edf3; font: 12px/1.35 system-ui, sans-serif; border-radius: 4px; pointer-events: none; }
+.region-tooltip .maplibregl-popup-tip { display: none; }
+.region-tooltip { pointer-events: none; }
+.tt-region { font-weight: 600; }
+.tt-mode { color: #9aa0a6; }

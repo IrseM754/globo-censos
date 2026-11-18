@@ -1,0 +1,38 @@
+/**
+ * Hover tooltip model (pure). Always shows the reference year and the kind of source
+ * (census, survey, population register...) in brackets next to the mode, e.g.
+ * "Ethnicity: Race and Hispanic origin (ACS 5-year estimates, 2020–2024)" (rule Q11).
+ * Source kinds are UI text: keys "sourcekind.<source_id>" in i18n/en.json, with "{year}".
+ */
+import { t, tMaybe } from "./i18n.ts";
+import { classifyRegion } from "./styling.ts";
+import { parsePayload, type MapMode } from "./modes.ts";
+import { residualFor } from "./palette.ts";
+import { formatShare } from "./panel.ts";
+
+/** "census 2021", "population register, 1 Jan 2026"... for a source and year. */
+export function sourceKind(sourceId: string | null | undefined, year: number | null | undefined): string {
+  const y = year == null ? "" : String(year);
+  const template = (sourceId && tMaybe(`sourcekind.${sourceId}`)) || t("sourcekind.default");
+  return template.replace("{year}", y);
+}
+
+export interface TooltipModel {
+  region: string;
+  /** "<base kind>: <mode> (<source kind with year>)". */
+  mode: string;
+  /** "Largest group: <category> <share>" or the no-data message. */
+  detail: string;
+}
+
+export function tooltipModel(props: Record<string, unknown>, mode: MapMode): TooltipModel {
+  const region = String(props.name_en || props.name || props.region_id || "");
+  const payload = parsePayload(props[mode.key]);
+  const kind = t(`kind.${mode.kind}` as const);
+  const when = payload ? ` (${sourceKind(payload.source_id, payload.year)})` : "";
+  const style = classifyRegion(payload, 0.1, residualFor(mode.key));
+  const detail = style.kind === "nodata"
+    ? t("legend.nodata")
+    : `${t("tooltip.largest")}: ${style.primary} ${formatShare(style.primaryShare)}`;
+  return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail };
+}

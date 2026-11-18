@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -10,6 +10,7 @@ import "./style.css";
 import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
+import { sourceKind, tooltipModel } from "./tooltip";
 import { defaultLevel, type GeoLevel } from "./levels";
 import { MODE_KINDS, paintFor, type MapMode } from "./modes";
 import { familiesFor } from "./palette";
@@ -274,7 +275,7 @@ function showDetail(props: Record<string, unknown>): void {
   const dl = el("dl");
   const add = (k: string, v: string): void => void dl.append(el("dt", k + ":"), el("dd", v));
   add(t("panel.variable"), `${t(currentMode.label)} — ${t(currentMode.variableLabel)}`);
-  if (model.year !== null) add(t("panel.year"), String(model.year));
+  if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
   if (model.sourceId) add(t("panel.source"), model.sourceId);
   box.append(dl);
   if (currentMode.note) box.append(el("p", t(currentMode.note)));
@@ -324,8 +325,25 @@ map.on("load", async () => {
     const f = e.features?.[0];
     if (f?.properties) showDetail(f.properties);
   });
+  const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
+  map.on("mousemove", "regions-fill", (e) => {
+    const f = e.features?.[0];
+    if (!f?.properties) return;
+    const m = tooltipModel(f.properties, currentMode);
+    const box = document.createElement("div");
+    for (const [cls, text] of [["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail]]) {
+      const line = document.createElement("div");
+      line.className = cls;
+      line.textContent = text;
+      box.append(line);
+    }
+    hover.setLngLat(e.lngLat).setDOMContent(box).addTo(map);
+  });
   map.on("mouseenter", "regions-fill", () => (map.getCanvas().style.cursor = "pointer"));
-  map.on("mouseleave", "regions-fill", () => (map.getCanvas().style.cursor = ""));
+  map.on("mouseleave", "regions-fill", () => {
+    map.getCanvas().style.cursor = "";
+    hover.remove();
+  });
   buildModeSelector();
   repaint();
 });
