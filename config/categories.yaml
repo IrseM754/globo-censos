@@ -3576,6 +3576,70 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+latvija/csp_register:
+  citizenship:
+  - en: Other citizenship
+    original: Cita valstiskā piederība
+    status: ok
+  - en: Citizens of European Union 27 countries from 2020 (excluding Latvia)
+    original: Eiropas Savienības 27 valstu (no 2020. g., bez Latvijas) pilsoņi
+    status: ok
+  - en: Non-citizens of Latvia
+    original: Latvijas nepilsoņi
+    status: ok
+  - en: Citizens of Latvia
+    original: Latvijas pilsoņi
+    status: ok
+  country_of_birth:
+  - en: United Kingdom
+    original: Apvienotā Karaliste
+    status: ok
+  - en: Other countries (excluding EU-27 from 2020)
+    original: Citas valstis (izņemot ES-27 no 2020. g.)
+    status: ok
+  - en: EU-27 from 2020 (excluding Latvia)
+    original: ES-27 no 2020. g. (bez Latvijas)
+    status: ok
+  - en: Latvia
+    original: Latvija
+    status: ok
+  - en: CIS
+    original: NVS
+    status: ok
+  - en: Other countries
+    original: Pārējās valstis
+    status: ok
+  ethnicity:
+  - en: Belarusians
+    original: Baltkrievi
+    status: ok
+  - en: Other ethnicities, including not selected and not indicated ethnicity
+    original: Citas tautības, ieskaitot neizvēlētu un nezināmu
+    status: ok
+  - en: Jews
+    original: Ebreji
+    status: ok
+  - en: Estonians
+    original: Igauņi
+    status: ok
+  - en: Russians
+    original: Krievi
+    status: ok
+  - en: Latvians
+    original: Latvieši
+    status: ok
+  - en: Lithuanians
+    original: Lietuvieši
+    status: ok
+  - en: Poles
+    original: Poļi
+    status: ok
+  - en: Roma
+    original: Romi (čigāni)
+    status: ok
+  - en: Ukrainians
+    original: Ukraiņi
+    status: ok
 severna_makedonija/makstat_census2021:
   citizenship:
   - en: Only Republic of North Macedonia

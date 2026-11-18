@@ -60,5 +60,6 @@
   "sourcekind.crna_gora/monstat_census2023": "census {year}",
   "sourcekind.severna_makedonija/makstat_census2021": "census {year}",
   "sourcekind.estonia/stat_census2021": "census {year}",
+  "sourcekind.latvija/csp_register": "population register, 1 Jan {year}",
   "note.makstat2021_nuts3": "Statistical regions: aggregated from the 80 municipalities as published (exact sums). Source: State Statistical Office of the Republic of North Macedonia, Census 2021."
 }
