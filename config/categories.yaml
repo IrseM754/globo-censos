@@ -1809,6 +1809,173 @@ eeuu/asarb_usrc2020:
   - en: Wisler Mennonite Conference (Ohio-Indiana)
     original: Wisler Mennonite Conference (Ohio-Indiana)
     status: ok
+estonia/stat_census2021:
+  citizenship:
+  - en: Estonian citizenship
+    original: Eesti kodakondsus
+    status: ok
+  - en: Citizenship undetermined
+    original: Kodakondsus määramata
+    status: ok
+  - en: Citizenship unknown
+    original: Kodakondsus teadmata
+    status: ok
+  - en: Citizenship of another country
+    original: Muu riigi kodakondsus
+    status: ok
+  - en: Russian citizenship
+    original: Venemaa kodakondsus
+    status: ok
+  ethnicity:
+  - en: Armenian
+    original: Armeenlane
+    status: ok
+  - en: Estonian
+    original: Eestlane
+    status: ok
+  - en: Jew
+    original: Juut
+    status: ok
+  - en: Lithuanian
+    original: Leedulane
+    status: ok
+  - en: Latvian
+    original: Lätlane
+    status: ok
+  - en: Other ethnic nationalities
+    original: Muud rahvused
+    status: ok
+  - en: Pole
+    original: Poolakas
+    status: ok
+  - en: Ethnic nationality unknown
+    original: Rahvus teadmata
+    status: ok
+  - en: German
+    original: Sakslane
+    status: ok
+  - en: Finn
+    original: Soomlane
+    status: ok
+  - en: Tatar
+    original: Tatarlane
+    status: ok
+  - en: Ukrainian
+    original: Ukrainlane
+    status: ok
+  - en: Belarusian
+    original: Valgevenelane
+    status: ok
+  - en: Russian
+    original: Venelane
+    status: ok
+  mother_tongue:
+  - en: Armenian
+    original: Armeenia keel
+    status: ok
+  - en: Azerbaijani
+    original: Aserbaidžaani keel
+    status: ok
+  - en: Estonian
+    original: Eesti keel
+    status: ok
+  - en: Mother tongue unknown
+    original: Emakeel teadmata
+    status: ok
+  - en: Spanish
+    original: Hispaania keel
+    status: ok
+  - en: English
+    original: Inglise keel
+    status: ok
+  - en: Lithuanian
+    original: Leedu keel
+    status: ok
+  - en: Latvian
+    original: Läti keel
+    status: ok
+  - en: Other mother tongue
+    original: Muu emakeel
+    status: ok
+  - en: French
+    original: Prantsuse keel
+    status: ok
+  - en: German
+    original: Saksa keel
+    status: ok
+  - en: Finnish
+    original: Soome keel
+    status: ok
+  - en: Tatar
+    original: Tatari keel
+    status: ok
+  - en: Ukrainian
+    original: Ukraina keel
+    status: ok
+  - en: Belarusian
+    original: Valgevene keel
+    status: ok
+  - en: Russian
+    original: Vene keel
+    status: ok
+  religion:
+  - en: Adventist
+    original: Adventist
+    status: ok
+  - en: Baptist
+    original: Baptist
+    status: ok
+  - en: Buddhist
+    original: Budist
+    status: ok
+  - en: Does not feel an affiliation to any religion
+    original: Ei pea omaks ühtegi usku
+    status: ok
+  - en: Refused to answer
+    original: Ei soovinud vastata
+    status: ok
+  - en: Muslim
+    original: Islamiusuline
+    status: ok
+  - en: Jehovah's Witness
+    original: Jehoova tunnistaja
+    status: ok
+  - en: Roman Catholic
+    original: Katoliiklane
+    status: ok
+  - en: Christian Free Congregations
+    original: Kristlik vabakoguduslane
+    status: ok
+  - en: Lutheran
+    original: Luterlane
+    status: ok
+  - en: Earth Believer
+    original: Maausuline
+    status: ok
+  - en: Methodist
+    original: Metodist
+    status: ok
+  - en: Other religion
+    original: Muu usk
+    status: ok
+  - en: Pentecostal
+    original: Nelipühilane
+    status: ok
+  - en: Religious affiliation unknown
+    original: Suhe religiooni teadmata
+    status: ok
+  - en: Taara Beliver
+    original: Taarausuline
+    status: ok
+  - en: Religion unknown
+    original: Usk teadmata
+    status: ok
+  - en: Old Believer
+    original: Vanausuline
+    status: ok
+  - en: Orthodox
+    original: Õigeusklik
+    status: ok
 europa/eurostat_cens_21cob_r3:
   country_of_birth:
   - en: Afghanistan

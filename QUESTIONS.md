@@ -179,3 +179,13 @@ Contexto: el censo 2021 (API MakStat) ya está procesado a nivel país (etnia, r
 Opciones: A) Sumar los municipios a las 8 regiones con la correspondencia oficial LAU–NUTS de Eurostat/GISCO (suma exacta de recuentos publicados, sin estimar; se indicaría en el panel "aggregated from municipalities"). B) Dejar solo el nivel país hasta tener geometría de municipios (LAU) y mostrar los municipios directamente. C) Ambas: A ahora y B después.
 Recomendación: C. Sobre la licencia: citar a la SSO y escribirles antes del lanzamiento (como Q14).
 Respuesta: C — sumar municipios a las 8 regiones con la correspondencia oficial LAU–NUTS ("aggregated from municipalities" en el panel) ahora, y nivel municipio con geometría LAU después. Licencia: citar a la SSO y escribirles antes del lanzamiento (Fase 7).
+
+## Q16 — Estonia: religión con celdas suprimidas en casi todos los municipios (no bloquea) · ABIERTA · 2026-11-18
+Contexto: el censo 2021 de Estonia ya está procesado (etnia, lengua materna, ciudadanía y religión ≥15 años; municipio LAU prioritario, NUTS3 y país; `data/processed/estonia_stat_census2021.parquet`). En la tabla de religión (RL21452), Statistics Estonia redondea a decenas y marca con "." ("data too uncertain for publication") las confesiones pequeñas en **77 de los 79 municipios** y en la región NUTS3 EE00A. Aplicando la regla de Eslovenia (celda suprimida → `no data`), la religión solo se ve a nivel país, en 4 de las 5 regiones NUTS3 y en 2 municipios. Las grandes categorías (luterana, ortodoxa, "no se siente afín a ninguna religión", "no quiso responder") sí están publicadas en todos los municipios.
+Opciones:
+A) Dejarlo así: religión en municipios = `no data` salvo los 2 completos (sin cálculos).
+B) Mostrar las categorías publicadas y añadir una categoría residual explícita "Not published (too uncertain)" = total publicado − suma de lo publicado (resta de cifras oficiales, sin estimar el reparto; no pinta ni raya, como los residuales). Por el redondeo a decenas puede desviarse unas decenas de personas.
+C) Mostrar las categorías publicadas con share = valor / total aunque no sumen 1 (habría que relajar el validador solo para esta fuente) y avisar en el panel.
+Recomendación: B (el mapa por municipio queda útil, el color sale de las categorías grandes publicadas y el panel muestra el hueco como tal).
+Nota aparte (no requiere respuesta salvo objeción): 4 municipios tienen en las tablas de 2021 un código EHAK que ya no está en LAU 2024 (Antsla 0142→0145, Narva-Jõesuu 0514→0515, Sillamäe 0735→0736, Valga 0855→0857); se han casado por nombre idéntico. EHAK suele cambiar el código cuando cambia el territorio, así que los polígonos de 2024 pueden diferir algo del territorio de 2021.
+Respuesta:
