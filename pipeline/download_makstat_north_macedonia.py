@@ -2,7 +2,7 @@
 
 For each table: the metadata and a JSON-stat 2 extract (every municipality incl. the Republic row,
 sex = total, age group = total, every category) in English and in Macedonian. Saved as-is to
-data/raw/severna_makedonija/makstat_census2021/ with a SOURCE.md (SHA-256 recorded). Small; versioned.
+data/raw/severna_makedonija/makstat_census2021/ with a SOURCE.md (SHA-256 recorded). Not versioned (no clear reuse licence; CLAUDE.md, QUESTIONS.md Q15): regenerate with this script.
 
 Usage: python download_makstat_north_macedonia.py
 """
@@ -40,6 +40,8 @@ SOURCE_MD = """# MakStat — Census of Population, Households and Dwellings 2021
 
 - **API**: MakStat PxWeb, {api} (database "Population Census 2021"); English (`en`) and Macedonian (`mk`).
 - **Download date**: {date}
+- **Raw files not versioned** (no reuse licence found; QUESTIONS.md Q15, CLAUDE.md): regenerate with
+  `pipeline/download_makstat_north_macedonia.py`. Only aggregated figures are shown, citing the SSO.
 - **Licence**: SSO terms of use — see QUESTIONS.md Q15 (to be confirmed). Source cited as: State Statistical Office
   of the Republic of North Macedonia, Census of Population, Households and Dwellings 2021.
 - **Reference year**: 2021 (census reference date 31 August 2021).

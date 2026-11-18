@@ -4,7 +4,7 @@ Final results page: https://www.monstat.org/eng/page.php?id=1990&pageid=1758 (En
 https://www.monstat.org/cg/page.php?id=2282&pageid=1992 (Montenegrin). Release II (ethnicity,
 religion, mother tongue, language usually spoken) and release III (citizenship), each in the
 Montenegrin original (_CG) and the English edition (_ENG), saved as-is to
-data/raw/crna_gora/monstat_census2023/ with a SOURCE.md (SHA-256 recorded). Small; versioned.
+data/raw/crna_gora/monstat_census2023/ with a SOURCE.md (SHA-256 recorded). Not versioned (no clear reuse licence; CLAUDE.md, QUESTIONS.md Q14): regenerate with this script.
 
 Usage: python download_monstat_montenegro.py
 """
@@ -31,6 +31,8 @@ SOURCE_MD = """# MONSTAT — 2023 Census of Population, Households and Dwellings
 
 - **Source pages**: {page_en} (English) · {page_cg} (Montenegrin)
 - **Download date**: {date}
+- **Raw files not versioned** (no clear reuse licence; QUESTIONS.md Q14 = B): regenerate with
+  `pipeline/download_monstat_montenegro.py`. Only aggregated figures are shown, citing MONSTAT.
 - **Licence**: no reuse licence is stated on the release pages; the site footer reads "Copyrights © 2025 All
   Rights Reserved by MONSTAT" (checked {date}). The tables are published openly for download. Source cited as:
   Statistical Office of Montenegro (MONSTAT), 2023 Census. Redistribution terms are an open question (QUESTIONS.md Q14).

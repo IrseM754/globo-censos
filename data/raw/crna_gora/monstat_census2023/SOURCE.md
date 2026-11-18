@@ -5,6 +5,7 @@
 - **Licence**: no reuse licence is stated on the release pages; the site footer reads "Copyrights © 2025 All
   Rights Reserved by MONSTAT" (checked 2026-11-18). The tables are published openly for download. Source cited as:
   Statistical Office of Montenegro (MONSTAT), 2023 Census. Redistribution terms are an open question (QUESTIONS.md Q14).
+- **Raw files not versioned** (no clear reuse licence; QUESTIONS.md Q14 = B): regenerate with `pipeline/download_monstat_montenegro.py`. Only aggregated figures are shown, citing MONSTAT.
 - **Reference year**: 2023 (census reference moment 31 October 2023, midnight).
 - **Files** (saved as published; regenerate with `pipeline/download_monstat_montenegro.py`):
   - `release_II_CG.xlsx` — https://www.monstat.org/uploads/files/popis%202021/saopstenja/TABELA_Popis%20stanovnistva%202023%20II_CG.xlsx (50033 bytes, SHA-256 c0cf062f1c4c96452d8f6709f0dbb4fbcc27770ebca0096154a05a6fd731a1b9)

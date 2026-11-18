@@ -4,6 +4,7 @@
 - **Download date**: 2026-11-18
 - **Licence**: SSO terms of use — see QUESTIONS.md Q15 (to be confirmed). Source cited as: State Statistical Office
   of the Republic of North Macedonia, Census of Population, Households and Dwellings 2021.
+- **Raw files not versioned** (no reuse licence found; QUESTIONS.md Q15, CLAUDE.md): regenerate with `pipeline/download_makstat_north_macedonia.py`. Only aggregated figures are shown, citing the SSO.
 - **Reference year**: 2021 (census reference date 31 August 2021).
 - **Tables** (for each: `<id>.meta.<lang>.json` = table metadata, `<id>.<lang>.json` = JSON-stat 2 extract with
   sex = total and age group = total; regenerate with `pipeline/download_makstat_north_macedonia.py`):
