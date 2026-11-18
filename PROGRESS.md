@@ -11,6 +11,8 @@ Elige siempre la primera tarea pendiente que no esté bloqueada ni atascada, res
 - [~] Comprobar la ruta de tippecanoe (Docker o WSL) y documentarla en CLAUDE.md — Docker Desktop instalado, imagen `tippecanoe` elegida como ruta; el motor (backend WSL2) lleva más de una hora sin arrancar (`docker info` sigue dando 500 tras reintentos). No es solo un primer arranque lento. **Acción del usuario**: abrir Docker Desktop con la interfaz gráfica y mirar si pide algo (aceptar términos, activar "Use WSL 2 based engine" en Settings → General, o que falte la característica de Windows "Plataforma de máquina virtual"/"WSL"). Verificar después con `docker run --rm tippecanoe tippecanoe --version`.
 - [x] Node.js disponible — instalado por el usuario (Q1 respondida): node v26.13.1, npm 11.20.0.
 
+- [x] Turno nocturno pasado a una **tarea programada de la app de Claude** (`globo-censos-turno-nocturno`, cron `30 0-6,23 * * *`: una sesión por hora de 23:30 a 06:30, visible en la barra lateral → Scheduled). Instrucciones en `scripts/night-prompt.txt`. La tarea del Programador de Windows (`night-shift.ps1`) queda **desactivada** (no borrada) para no tener dos agentes a la vez.
+
 ## Fase 1 — Esqueleto técnico
 - [x] Esquema del formato común (`pipeline/schema.py`) y `pipeline/validate.py` con tests (8 tests en `tests/`; convenciones: `source_id` = `<pais>/<fuente>` → `data/raw/<pais>/<fuente>/SOURCE.md`; catálogo de regiones en `data/boundaries/*.regions.csv`; hueco explícito = categoría `sin datos` con value/share vacíos)
 - [x] Hook de git pre-commit que ejecuta el validador (ya instalado en Fase 0; verificado: ejecutó `validate.py` en el commit anterior)
@@ -182,3 +184,10 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - Tareas: Letonia investigada (API PxWeb abierta; datos de registro anual, no censo) → BLOQUEADA por Q11. Lituania: portal tras Cloudflare 403 → BLOQUEADA (Q11).
 - Commits: ver `git log` (`Phase 5: ...`). No se descargaron datos.
 - Problemas: ninguno técnico. Eslovenia en adelante queda pendiente (no se abordó en esta sesión).
+
+### 2026-11-18 01:00 — sesión interactiva (app de escritorio)
+- Revisados los turnos del 17: 19 commits (Fase 1b completa, Fase 3 interfaz con GeoJSON, Europa en la interfaz, bálticos investigados → Q10/Q11). Validador, tests y build en verde.
+- Problema encontrado: los dos turnos se pararon con `SIN_TAREAS` teniendo tareas libres (Fase 5 desde Eslovenia): el agente bloqueaba países "por prudencia" porque otros tenían preguntas abiertas. `night-prompt.txt` reescrito con reglas explícitas para elegir tarea (cada país es independiente; SIN_TAREAS solo tras listar cada bloqueo).
+- Avisos: el de Q11 fue denegado por permisos porque el agente usó la barra normal en la herramienta PowerShell (solo está permitida `scripts
+otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No se pudo añadir la variante a `.claude/settings.json`: el clasificador de permisos no deja editarlo desde una sesión; lo puede hacer el usuario.)
+- Turno nocturno migrado a tarea programada de la app (ver Fase 0); tarea de Windows desactivada.

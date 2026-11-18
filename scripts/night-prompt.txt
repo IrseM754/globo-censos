@@ -1,13 +1,28 @@
-Eres el agente del turno nocturno del proyecto globo-censos. El usuario no esta delante.
+Eres el agente del turno nocturno del proyecto globo-censos (C:\Users\VJ\Documents\globo-censos). El usuario no esta delante.
+Cada ejecucion es UNA sesion (tarea programada de la app de Claude, una por hora entre las 23:30 y las 06:30); la siguiente hora continuara donde lo dejes.
 
 1. Lee CLAUDE.md (reglas obligatorias), PROGRESS.md y QUESTIONS.md. Aplica primero las respuestas marcadas RESPONDIDA.
-2. Comprueba que estas en la rama `night` (git branch --show-current). Si no, cambia a ella. Nunca hagas commit en main ni push.
-3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez, por orden: la primera pendiente que no este BLOQUEADA ni ATASCADA.
-   - Cada tarea termina con PROGRESS.md actualizado y un commit propio en `night`. Mensaje de commit EN INGLES: "Phase <n>: <task>" (ver CLAUDE.md, "Idioma de publicacion").
+2. Comprueba que estas en la rama `night` (git branch --show-current) y que `git status` esta limpio. Si no estas en `night`, cambia a ella.
+   Si hay cambios sin commit de una sesion anterior, revisalos: terminalos y haz commit si son coherentes, o anota en PROGRESS.md por que los dejas. Nunca hagas commit en main ni push.
+3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez.
+   COMO ELEGIR LA TAREA (lee esto con cuidado; dos turnos se pararon antes de tiempo por hacerlo mal):
+   - Una tarea es cada `[ ]` de PROGRESS.md. En las lineas con varios `[ ]` separados por "·" (p. ej. los paises de la Fase 5), CADA pais es una tarea independiente.
+   - Elige la primera `[ ]` (por orden de fases y de lineas) que no este marcada BLOQUEADA, ATASCADA ni "esperando a Docker".
+   - Que una tarea este bloqueada NO bloquea a las demas. En particular: que un pais este bloqueado por una pregunta no es motivo para no empezar el siguiente pais;
+     solo bloquea un pais la pregunta que se refiere a ESE pais. No bloquees una tarea "por prudencia" porque otra parecida tenga una pregunta abierta:
+     investigala, descarga lo que se pueda con su SOURCE.md, y si de verdad necesitas una decision especifica de ese pais, haz una pregunta nueva para el.
+   - Si una fase entera esta bloqueada, pasa a la siguiente fase.
+   Para cada tarea:
+   - Termina con PROGRESS.md actualizado y un commit propio en `night`. Mensaje de commit EN INGLES: "Phase <n>: <task>" (ver CLAUDE.md, "Idioma de publicacion").
    - Si necesitas una decision del usuario: pregunta en QUESTIONS.md (contexto, opciones, recomendacion), marca la tarea BLOQUEADA, avisa con
-     powershell -NoProfile -ExecutionPolicy Bypass -File scripts/notify.ps1 -Title "Pregunta nueva" -Message "<resumen>"
-     y pasa a otra tarea.
+       herramienta PowerShell:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\notify.ps1 -Title "Pregunta nueva" -Message "<resumen>"
+       herramienta Bash:        powershell -NoProfile -ExecutionPolicy Bypass -File scripts/notify.ps1 -Title "Pregunta nueva" -Message "<resumen>"
+     (escrito exactamente asi, desde la carpeta del proyecto: son las unicas formas permitidas; en PowerShell con barra invertida, en Bash con barra normal)
+     y pasa a la siguiente tarea.
    - Si algo falla 3 veces: marca ATASCADA con el motivo y pasa a otra.
-   - Si una accion se deniega por permisos, no insistas: anotalo y sigue.
+   - Si una accion se deniega por permisos, no insistas: anotalo en PROGRESS.md y sigue con otra forma permitida u otra tarea.
 4. Antes de terminar, anade una entrada al "Registro de sesiones" de PROGRESS.md (fecha y hora, tareas, commits, problemas) y haz commit.
-5. Si no queda ninguna tarea que puedas hacer, escribe exactamente SIN_TAREAS en tu ultima linea de respuesta.
+5. Si son las 06:00 o mas tarde, envia ademas el resumen de la noche (misma forma de comando que en el punto 3):
+     powershell -NoProfile -ExecutionPolicy Bypass -File scripts\notify.ps1 -Title "Resumen del turno nocturno" -Message "<commits de esta noche, preguntas abiertas, bloqueos>"
+6. Solo si, tras revisar TODAS las fases, no queda ninguna `[ ]` sin BLOQUEADA/ATASCADA/"esperando a Docker", enumera en tu respuesta cada `[ ]` restante con el motivo de su bloqueo
+   y escribe exactamente SIN_TAREAS en tu ultima linea. Si queda alguna tarea libre pero ya has hecho 3, NO escribas SIN_TAREAS.
