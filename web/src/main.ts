@@ -268,6 +268,7 @@ function showDetail(props: Record<string, unknown>): void {
   if (model.year !== null) add(t("panel.year"), String(model.year));
   if (model.sourceId) add(t("panel.source"), model.sourceId);
   box.append(dl);
+  if (currentMode.note) box.append(el("p", t(currentMode.note)));
   if (model.noData) {
     box.append(el("p", t("panel.nodata")));
   } else {

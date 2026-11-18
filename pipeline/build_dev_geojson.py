@@ -26,7 +26,7 @@ OUT_DIR = ROOT / "web" / "public" / "dev"
 
 # area -> (glob of processed files, level -> geometry file)
 AREAS = {
-    "us": ("eeuu_acs5_*", {"state": "CB2024_state.geojson", "county": "CB2024_county.geojson"}),
+    "us": ("eeuu_*", {"state": "CB2024_state.geojson", "county": "CB2024_county.geojson"}),
     "europe": (
         "europa_eurostat_*",
         {"NUTS0": "NUTS2024.geojson", "NUTS2": "NUTS2024.geojson", "NUTS3": "NUTS2024.geojson"},

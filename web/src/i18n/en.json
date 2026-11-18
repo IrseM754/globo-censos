@@ -45,5 +45,8 @@
   "legend.majority": "Fill colour: majority category",
   "legend.hatch": "Hatching: second category; denser as its share grows (from {share})",
   "legend.nodata": "No official data",
-  "dev.loading": "Loading development data…"
+  "dev.loading": "Loading development data…",
+  "mode.us.religion": "Religious adherents",
+  "variable.usrc2020": "2020 U.S. Religion Census (ASARB): adherents by religious group",
+  "note.usrc2020": "Adherents of congregations of each reporting group, not total population; no unaffiliated category is published. Source: Association of Statisticians of American Religious Bodies (ASARB), 2020 U.S. Religion Census."
 }

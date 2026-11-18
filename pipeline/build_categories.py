@@ -27,6 +27,7 @@ CATEGORIES_FILE = schema.ROOT / "config" / "categories.yaml"
 # Sources whose published labels are already English.
 ENGLISH_SOURCES = {
     "eeuu/acs5_2024",                       # US Census Bureau ACS: English labels
+    "eeuu/asarb_usrc2020",                  # ASARB U.S. Religion Census: English group names
     "europa/eurostat_cens_21cob_r3",        # Eurostat API requested with lang=EN
     "europa/eurostat_cens_21ctz_r3",        # Eurostat API requested with lang=EN
 }

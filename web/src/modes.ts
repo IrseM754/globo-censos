@@ -19,6 +19,8 @@ export interface MapMode {
   label: MessageKey;
   /** Exact census variable shown to the user (i18n key). */
   variableLabel: MessageKey;
+  /** Optional caveat shown in the detail panel (i18n key). */
+  note?: MessageKey;
 }
 
 /** Modes available for the United States (ACS 5-year). Other countries add theirs here. */
@@ -28,6 +30,7 @@ export const US_MODES: MapMode[] = [
   { key: "culture__ancestry", kind: "ethnicity", label: "mode.us.ancestry", variableLabel: "variable.B04006" },
   { key: "culture__citizenship", kind: "nationality", label: "mode.us.citizenship", variableLabel: "variable.B05001" },
   { key: "language__language_at_home", kind: "language", label: "mode.us.language", variableLabel: "variable.C16001" },
+  { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020", note: "note.usrc2020" },
 ];
 
 /** Modes available for Europe (Eurostat Census 2021 hub, NUTS regions). */
