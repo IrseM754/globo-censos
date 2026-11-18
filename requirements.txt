@@ -4,5 +4,6 @@ geopandas==1.0.1
 pyarrow==18.1.0
 requests==2.32.3
 openpyxl==3.1.5          # census spreadsheets (xlsx)
+xlrd==2.0.2              # census spreadsheets (legacy .xls)
 pytest==8.3.4
 pyyaml==6.0.2

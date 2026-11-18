@@ -2401,3 +2401,210 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+srbija/rzs_census2022:
+  citizenship:
+  - en: Without citizenship
+    original: Без држављанства
+    status: ok
+  - en: Citizenship of the Republic of Serbia
+    original: Држављанство Републике Србије
+    status: ok
+  - en: Citizenship of the Republic of Serbia and another country
+    original: Држављанство Републике Србије и друге државе
+    status: ok
+  - en: Citizenship of another country
+    original: Држављанство друге државе
+    status: ok
+  ethnicity:
+  - en: Yugoslavs
+    original: Југословени
+    status: ok
+  - en: Albanians
+    original: Албанци
+    status: ok
+  - en: Bosniaks
+    original: Бошњаци
+    status: ok
+  - en: Bulgarians
+    original: Бугари
+    status: ok
+  - en: Bunjevci
+    original: Буњевци
+    status: ok
+  - en: Vlachs
+    original: Власи
+    status: ok
+  - en: Goranci
+    original: Горанци
+    status: ok
+  - en: Macedonians
+    original: Македонци
+    status: ok
+  - en: Hungarians
+    original: Мађари
+    status: ok
+  - en: Muslims
+    original: Муслимани
+    status: ok
+  - en: Germans
+    original: Немци
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Did not declare
+    original: Нису се изјаснили
+    status: ok
+  - en: Other
+    original: Остали
+    status: ok
+  - en: Regional affiliation
+    original: Регионална припадност
+    status: ok
+  - en: Roma people
+    original: Роми
+    status: ok
+  - en: Romanians
+    original: Румуни
+    status: ok
+  - en: Russians
+    original: Руси
+    status: ok
+  - en: Ruthenians
+    original: Русини
+    status: ok
+  - en: Slovaks
+    original: Словаци
+    status: ok
+  - en: Slovenians
+    original: Словенци
+    status: ok
+  - en: Serbs
+    original: Срби
+    status: ok
+  - en: Ukrainians
+    original: Украјинци
+    status: ok
+  - en: Croats
+    original: Хрвати
+    status: ok
+  - en: Montenegrins
+    original: Црногорци
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Албански
+    status: ok
+  - en: Bosnian
+    original: Босански
+    status: ok
+  - en: Bulgarian
+    original: Бугарски
+    status: ok
+  - en: Bunjevački
+    original: Буњевачки
+    status: ok
+  - en: Vlach language
+    original: Влашки
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Hungarian
+    original: Мађарски
+    status: ok
+  - en: German
+    original: Немачки
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Did not declare
+    original: Нису се изјаснили
+    status: ok
+  - en: Other languages
+    original: Остали језици
+    status: ok
+  - en: Roma language
+    original: Ромски
+    status: ok
+  - en: Romanian
+    original: Румунски
+    status: ok
+  - en: Ruthenian
+    original: Русински
+    status: ok
+  - en: Russian
+    original: Руски
+    status: ok
+  - en: Slovak
+    original: Словачки
+    status: ok
+  - en: Slovenian
+    original: Словеначки
+    status: ok
+  - en: Serbian
+    original: Српски
+    status: ok
+  - en: Ukrainian
+    original: Украјински
+    status: ok
+  - en: Croatian
+    original: Хрватски
+    status: ok
+  - en: Montenegrin
+    original: Црногорски
+    status: ok
+  place_of_birth:
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Born in the Republic of Serbia
+    original: Рођени у Републици Србији
+    status: ok
+  - en: Born in the countries that comprised SFRY, after the declaration of independence
+    original: Рођени у државама које су биле у саставу СФРЈ, након проглашења самосталности
+    status: ok
+  - en: Born in the countries that comprised SFRY, before the declaration of independence
+    original: Рођени у државама које су биле у саставу СФРЈ, пре проглашења самосталности
+    status: ok
+  - en: Born in other countries
+    original: Рођени у осталим државама
+    status: ok
+  religion:
+  - en: Judaism
+    original: Јудаистичка
+    status: ok
+  - en: Agnostics
+    original: Агностици
+    status: ok
+  - en: Islam
+    original: Исламска
+    status: ok
+  - en: Eastern religions
+    original: Источњачке вероисповести
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Not believers (atheists)
+    original: Нису верници (атеисти)
+    status: ok
+  - en: Did not declare
+    original: Нису се изјаснили
+    status: ok
+  - en: Other religions
+    original: Остале вероисповести
+    status: ok
+  - en: Christian, Catholic
+    original: Хришћанска, католичка
+    status: ok
+  - en: Christian, Other Christian
+    original: Хришћанска, остале хришћанске
+    status: ok
+  - en: Christian, Orthodox
+    original: Хришћанска, православна
+    status: ok
+  - en: Christian, Protestant
+    original: Хришћанска, протестантска
+    status: ok
