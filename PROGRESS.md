@@ -71,7 +71,7 @@ variable de entorno o en un fichero fuera del repo, y preguntar en QUESTIONS.md 
 ## Fase 5 — Europa censo por censo (máx. ~2 h por país)
 Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Suiza, Finlandia; después el resto.
 - [ ] Estonia — **BLOQUEADA** (Q10: nivel y geometría; API PxWeb de Statistics Estonia verificada: RL21429/RL21434/RL21452/RL21422) · [ ] Letonia — **BLOQUEADA** (Q11: datos de registro anual, no de censo; API PxWeb verificada) · [ ] Lituania — **BLOQUEADA** (Q11: osp.stat.gov.lt da Cloudflare 403)
-- [ ] Eslovenia · [ ] Croacia · [ ] Bosnia y Herzegovina · [ ] Serbia · [ ] Montenegro · [ ] Macedonia del Norte · [ ] Albania · [ ] Kosovo · [ ] Bulgaria · [ ] Rumanía
+- [ ] Eslovenia — **BLOQUEADA** (Q12: etnia/religión/lengua solo del censo 2002; 7 tablas SURS descargadas con `pipeline/download_surs.py` en `data/raw/eslovenia/surs_census2002/`; falta decidir geografía y antigüedad) · [ ] Croacia · [ ] Bosnia y Herzegovina · [ ] Serbia · [ ] Montenegro · [ ] Macedonia del Norte · [ ] Albania · [ ] Kosovo · [ ] Bulgaria · [ ] Rumanía
 - [ ] Polonia · [ ] Chequia · [ ] Eslovaquia · [ ] Hungría
 - [ ] Reino Unido (Inglaterra y Gales / Escocia / Irlanda del Norte) · [ ] Irlanda
 - [ ] Suiza · [ ] Finlandia

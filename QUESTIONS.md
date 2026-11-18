@@ -148,3 +148,16 @@ B) Usar solo datos del censo 2021 (buscar tablas de censo en el portal; puede no
 C) Saltar Letonia.
 Recomendación: A para etnicidad/ciudadanía/nacimiento (etiquetado como registro, no censo) y B para lengua/religión si existen. Lituania: `osp.stat.gov.lt` devuelve Cloudflare 403 (como StatCan, Q6); queda bloqueada hasta que se decida.
 Respuesta:
+
+## Q12 — Eslovenia: solo hay etnia/religión/lengua del censo de 2002 · ABIERTA · 2026-11-18
+Contexto: los censos eslovenos de 2011 y 2021 se basaron en registros y **no preguntaron** etnia, religión ni lengua. Las cifras oficiales más recientes de esas tres variables son del **censo de 2002** (SURS, API PxWeb abierta, licencia CC BY 4.0 según el catálogo NIO). Ya descargadas con SOURCE.md en `data/raw/eslovenia/surs_census2002/` (`pipeline/download_surs.py`):
+- Por **región estadística** (12): etnia detallada (05W2209S, 21 categorías), religión detallada (05W2210S, 14), lengua materna (05W2207S, 13) y lengua de conversación en la familia (05W2211S, 14).
+- Por **municipio de 2002** (193): religión (05W1006S, 10) y lengua materna (05W1007S, 13); la etnia por municipio solo distingue "Slovenes / others" (05W1002S).
+Problemas: (1) son datos de hace 24 años (el panel mostraría "2002"); (2) las regiones de 2002 no son exactamente los NUTS3 de 2024 (dos cambiaron de nombre y en 2015 algunos municipios cambiaron de región), y no tenemos geometría de regiones de 2002 ni de municipios de 2002; (3) algunas celdas municipales vienen suprimidas (vacías) por confidencialidad. País de nacimiento y ciudadanía de 2021 ya están cubiertos por Eurostat (NUTS3).
+Opciones:
+A) Usar las tablas regionales de 2002 sobre los NUTS3 actuales emparejando por nombre (12↔12), con una nota en el panel de que las fronteras de 2002 difieren ligeramente. Rápido, pero inexacto en los municipios que cambiaron.
+B) Sumar los municipios de 2002 a los NUTS3 actuales con una tabla de correspondencia oficial (GISCO LAU→NUTS, descarga nueva), solo si cada municipio de 2002 cae entero en un NUTS3 actual (comprobable). Exacto para religión y lengua materna; la etnia quedaría solo "Slovenes / others" (o la regional detallada con la nota de A).
+C) Nivel municipio (193) con geometría histórica de municipios de 2002 (habría que encontrarla: GURS/SURS) — más detalle, más trabajo.
+D) No mostrar datos de 2002: Eslovenia solo con los modos de Eurostat 2021; etnia/religión/idioma en gris rayado.
+Recomendación: B para religión y lengua materna (exacto, celdas suprimidas → la región queda `no data` si falta alguna, nunca se estima), más etnia detallada con A como modo propio marcado "2002 regions"; y decidir una regla general de antigüedad máxima (p. ej. aceptar censos desde 2001) porque se repetirá en otros países.
+Respuesta:
