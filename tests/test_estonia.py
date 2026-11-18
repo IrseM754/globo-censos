@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import transform_boundaries_estonia_counties as cty  # noqa: E402
 import transform_stat_estonia as ee  # noqa: E402
 
 
@@ -38,6 +39,7 @@ def test_regions_matches_code_and_name_and_recodes_by_name():
     recoded = {}
     out = ee.regions(residence, lau, recoded)
     assert out == {"EE001": ("EE001", "NUTS3", "NUTS2024"),
+                   "00370000000000": ("EE_0037", "county", "EHAK2017"),
                    "00370141000001": ("EE_0141", "LAU", "LAU2024"),
                    "00450514000001": ("EE_0515", "LAU", "LAU2024")}
     assert recoded == {"EE_0514": "EE_0515"}
@@ -60,3 +62,30 @@ def test_partition_share_over_sum_of_items():
 def test_partition_rejects_large_difference():
     with pytest.raises(ValueError):
         ee.partition({"1": 100, "2": 60, "3": 20}, "1", ["2", "3"], rounded=False)
+
+
+def test_regions_county_only_table_skips_municipalities():
+    residence = {"1": "Kogu Eesti", "00370000000000": "Harju maakond", "003707840000L4": "..Tallinn"}
+    out = ee.regions(residence, {"EE_0784": "Tallinn"}, counties={"EE_0037"},
+                     levels=frozenset({"county"}))
+    assert out == {"00370000000000": ("EE_0037", "county", "EHAK2017")}
+
+
+def test_regions_rejects_missing_county():
+    with pytest.raises(ValueError):
+        ee.regions({"00370000000000": "Harju maakond"}, {}, counties={"EE_0037", "EE_0039"},
+                   levels=frozenset({"county"}))
+
+
+def test_county_english_names_from_metadata():
+    meta = {"variables": [{"code": "Elukoht", "values": ["1", "00370000000000", "003707840000L4"],
+                           "valueTexts": ["Whole country", "Harju county", "..Tallinn"]}]}
+    assert cty.english_names(meta) == {"0037": "Harju county"}
+
+
+def test_county_versions_must_be_in_force_since_2017():
+    cty.check_versions([{"ehak_kood": "0037", "vers_algus": "2017-10-26T11:25:10Z", "vers_lopp": None}])
+    with pytest.raises(ValueError):
+        cty.check_versions([{"ehak_kood": "0037", "vers_algus": "2023-01-01T00:00:00Z", "vers_lopp": None}])
+    with pytest.raises(ValueError):
+        cty.check_versions([{"ehak_kood": "0037", "vers_algus": "2013-01-01", "vers_lopp": "2017-10-26"}])

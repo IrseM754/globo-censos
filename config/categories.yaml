@@ -1826,6 +1826,52 @@ estonia/stat_census2021:
   - en: Russian citizenship
     original: Venemaa kodakondsus
     status: ok
+  country_of_birth:
+  - en: Azerbaijan
+    original: Aserbaidžaan
+    status: ok
+  - en: Estonia
+    original: Eesti
+    status: ok
+  - en: Georgia
+    original: Gruusia
+    status: ok
+  - en: Kazakhstan
+    original: Kasahstan
+    status: ok
+  - en: Lithuania
+    original: Leedu
+    status: ok
+  - en: Latvia
+    original: Läti
+    status: ok
+  - en: Other foreign country
+    original: Muu välisriik
+    status: ok
+  - en: Germany
+    original: Saksamaa
+    status: ok
+  - en: Finland
+    original: Soome
+    status: ok
+  - en: United Kingdom
+    original: Suurbritannia
+    status: ok
+  - en: Country of birth unknown
+    original: Sünniriik teadmata
+    status: ok
+  - en: Ukraine
+    original: Ukraina
+    status: ok
+  - en: Uzbekistan
+    original: Usbekistan
+    status: ok
+  - en: Belarus
+    original: Valgevene
+    status: ok
+  - en: Russian Federation
+    original: Venemaa
+    status: ok
   ethnicity:
   - en: Armenian
     original: Armeenlane
