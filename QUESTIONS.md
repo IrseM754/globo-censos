@@ -173,3 +173,9 @@ Contexto: el censo 2023 de Montenegro ya está procesado a nivel país (etnia, r
 Opciones: A) Mostrar los datos citando a MONSTAT y versionar los Excel (como ahora). B) Mostrar los datos citando a MONSTAT, pero no versionar los Excel (se regeneran con `download_monstat_montenegro.py`). C) Escribir a MONSTAT (contact@monstat.org) para pedir permiso antes de publicar.
 Recomendación: B ahora (sacar los Excel del repositorio antes de hacerlo público) y C antes del lanzamiento.
 Respuesta:
+
+## Q15 — Macedonia del Norte: regiones estadísticas (NUTS3) y licencia · ABIERTA · 2026-11-18
+Contexto: el censo 2021 (API MakStat) ya está procesado a nivel país (etnia, religión, lengua materna, lengua hablada en casa, ciudadanía, lugar de nacimiento; `data/processed/severna_makedonija_makstat_census2021.csv`). Las tablas solo dan la República, la Ciudad de Skopie y los 80 municipios; **no hay desglose por las 8 regiones estadísticas** (NUTS3 MK001–MK008), que ahora salen como `no data`. Hasta ahora (Croacia, Serbia) solo se han usado filas regionales publicadas tal cual. Además, la SSO no publica condiciones de reutilización localizables en su web.
+Opciones: A) Sumar los municipios a las 8 regiones con la correspondencia oficial LAU–NUTS de Eurostat/GISCO (suma exacta de recuentos publicados, sin estimar; se indicaría en el panel "aggregated from municipalities"). B) Dejar solo el nivel país hasta tener geometría de municipios (LAU) y mostrar los municipios directamente. C) Ambas: A ahora y B después.
+Recomendación: C. Sobre la licencia: citar a la SSO y escribirles antes del lanzamiento (como Q14).
+Respuesta:

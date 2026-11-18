@@ -2710,6 +2710,244 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+severna_makedonija/makstat_census2021:
+  citizenship:
+  - en: Only Republic of North Macedonia
+    original: Државјани на Република Северна Македонија
+    status: ok
+  - en: Republic of North Macedonia and another country
+    original: Државјани на Република Северна Македонија и друга држава
+    status: ok
+  - en: Another country
+    original: Државјани на друга држава
+    status: ok
+  - en: Stateless
+    original: Лица без државјанство
+    status: ok
+  ethnicity:
+  - en: Albanians
+    original: Албанци
+    status: ok
+  - en: Bosniaks
+    original: Бошњаци
+    status: ok
+  - en: Vlachs
+    original: Власи
+    status: ok
+  - en: Other
+    original: Други
+    status: ok
+  - en: Persons for whom data are taken from administrative sources
+    original: Лица за кои податоците се превземени од административни извори
+    status: ok
+  - en: Macedonians
+    original: Македонци
+    status: ok
+  - en: Undeclared
+    original: Не се изјасниле
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Romas
+    original: Роми
+    status: ok
+  - en: Serbians
+    original: Срби
+    status: ok
+  - en: Turkish
+    original: Турци
+    status: ok
+  language_at_home:
+  - en: Albanian
+    original: Албански
+    status: ok
+  - en: English
+    original: Англиски
+    status: ok
+  - en: Arabic
+    original: Арапски
+    status: ok
+  - en: Bosniak
+    original: Бошњачки
+    status: ok
+  - en: Bulgarian
+    original: Бугарски
+    status: ok
+  - en: Vlachs
+    original: Влашки
+    status: ok
+  - en: German
+    original: Германски
+    status: ok
+  - en: Greek
+    original: Грчки
+    status: ok
+  - en: Danish
+    original: Дански
+    status: ok
+  - en: Other languages not mentioned
+    original: Други неспомнати јазици
+    status: ok
+  - en: Armenian
+    original: Ерменски
+    status: ok
+  - en: Sign language
+    original: Знаковен јазик
+    status: ok
+  - en: Italian
+    original: Италијански
+    status: ok
+  - en: Persons for whom data are taken from administrative sources
+    original: Лица за кои податоците се превземени од административни извори
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Norwegian
+    original: Норвешки
+    status: ok
+  - en: Polish
+    original: Полски
+    status: ok
+  - en: Romanian
+    original: Романски
+    status: ok
+  - en: Romani
+    original: Ромски
+    status: ok
+  - en: Russian
+    original: Руски
+    status: ok
+  - en: Slovak
+    original: Словачки
+    status: ok
+  - en: Slovenian
+    original: Словенечки
+    status: ok
+  - en: Serbian
+    original: Српски
+    status: ok
+  - en: Serbo-Croatian
+    original: Српскохрватски
+    status: ok
+  - en: Turkish
+    original: Турски
+    status: ok
+  - en: Hungarian
+    original: Унгарски
+    status: ok
+  - en: French
+    original: Француски
+    status: ok
+  - en: Dutch
+    original: Холандски
+    status: ok
+  - en: Croatian
+    original: Хрватски
+    status: ok
+  - en: Croatian-Serbian
+    original: Хрватскосрпски
+    status: ok
+  - en: Montenegrin
+    original: Црногорски
+    status: ok
+  - en: Czech
+    original: Чешки
+    status: ok
+  - en: Swedish
+    original: Шведски
+    status: ok
+  - en: Spanish
+    original: Шпански
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Албански
+    status: ok
+  - en: Bosniak
+    original: Бошњачки
+    status: ok
+  - en: Vlachs
+    original: Влашки
+    status: ok
+  - en: Other languages not mentioned
+    original: Други неспомнати јазици
+    status: ok
+  - en: Sign language
+    original: Знаковен јазик
+    status: ok
+  - en: Persons for whom data are taken from administrative sources
+    original: Лица за кои податоците се превземени од административни извори
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Romani
+    original: Ромски
+    status: ok
+  - en: Serbian
+    original: Српски
+    status: ok
+  - en: Turkish
+    original: Турски
+    status: ok
+  place_of_birth:
+  - en: Total population born in the Republic of North Macedonia
+    original: Вкупно родени во РС Македонија
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Born in another country
+    original: Родени во друга држава
+    status: ok
+  religion:
+  - en: Jehovah's Witnesses
+    original: Јеховини сведоци
+    status: ok
+  - en: Other
+    original: Друго
+    status: ok
+  - en: Evangelists
+    original: Евангелисти
+    status: ok
+  - en: Evangelists- methodist
+    original: Евангелисти-методисти
+    status: ok
+  - en: Catholics
+    original: Католици
+    status: ok
+  - en: Persons for whom data are taken from administrative sources
+    original: Лица за кои податоците се превземени од административни извори
+    status: ok
+  - en: Muslims (Islam)
+    original: Муслимани (Ислам)
+    status: ok
+  - en: atheist
+    original: Не е верник (атеист)
+    status: ok
+  - en: Not declare
+    original: Не се изјаснил
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Orthodox
+    original: Православни
+    status: ok
+  - en: Protestants
+    original: Протестанти
+    status: ok
+  - en: Christians
+    original: Христијани
+    status: ok
 srbija/rzs_census2022:
   citizenship:
   - en: Without citizenship
