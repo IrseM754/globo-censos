@@ -161,3 +161,9 @@ C) Nivel municipio (193) con geometría histórica de municipios de 2002 (habrí
 D) No mostrar datos de 2002: Eslovenia solo con los modos de Eurostat 2021; etnia/religión/idioma en gris rayado.
 Recomendación: B para religión y lengua materna (exacto, celdas suprimidas → la región queda `no data` si falta alguna, nunca se estima), más etnia detallada con A como modo propio marcado "2002 regions"; y decidir una regla general de antigüedad máxima (p. ej. aceptar censos desde 2001) porque se repetirá en otros países.
 Respuesta:
+
+## Q13 — Bosnia y Herzegovina: censo 2013 (BHAS) · ABIERTA · 2026-11-18
+Contexto: el censo de 2013 publica etnia (19 categorías + residuales), religión (20) y lengua materna (17) por entidad, cantón y municipio (`data/raw/bih/bhas_census2013/`). Las etiquetas existen en tres versiones oficiales (bosnio, croata y serbio, cada una con inglés) y difieren en nombres sensibles (p. ej. la lengua "bosanski/bošnjački"); la Republika Srpska no reconoció la metodología de los resultados. Geometría disponible: solo NUTS2 (3 entidades); cantones/municipios necesitarían geometría nueva. La licencia no se indica en la web.
+Opciones: A) Nivel entidad (NUTS2) ahora, con la etiqueta inglesa oficial mostrada y el original de la versión bosnia guardado; nota en el panel sobre la disputa. B) Igual que A más municipios con geometría nueva. C) Esperar / saltar BiH.
+Recomendación: A (y B más adelante), mostrando las etiquetas inglesas publicadas por BHAS, que son idénticas en las tres versiones.
+Respuesta:
