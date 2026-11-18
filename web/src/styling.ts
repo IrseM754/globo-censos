@@ -82,8 +82,7 @@ export function classifyRegion(
 }
 
 /**
- * Provisional neutral colour per category (stable hash -> hue).
- * TODO(Q8): replace with the family palette once the user approves it.
+ * Fallback colour for categories missing from config/palette.yaml (stable hash -> hue).
  */
 export function provisionalColor(category: string): string {
   let h = 0;

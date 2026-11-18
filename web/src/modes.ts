@@ -4,7 +4,8 @@
  * Modes are grouped under the five base kinds only for display.
  */
 import type { MessageKey } from "./i18n";
-import { classifyRegion, provisionalColor, type ModePayload } from "./styling.ts";
+import { classifyRegion, type ModePayload } from "./styling.ts";
+import { colorFor, residualFor } from "./palette.ts";
 import { NODATA_BASE_COLOR, NODATA_PATTERN_ID, patternId } from "./hatch.ts";
 
 export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" | "religion";
@@ -60,18 +61,19 @@ export function parsePayload(raw: unknown): ModePayload | null {
   return (raw as ModePayload) ?? null;
 }
 
-/** Paint properties of one region for one mode (pure; colour is provisional, TODO(Q8)). */
-export function paintFor(raw: unknown, threshold: number): PaintProps {
-  const style = classifyRegion(parsePayload(raw), threshold);
+/** Paint properties of one region for one mode (pure; colours from config/palette.yaml). */
+export function paintFor(raw: unknown, threshold: number, modeKey?: string): PaintProps {
+  const style = classifyRegion(parsePayload(raw), threshold, residualFor(modeKey));
+  const color = (category: string): string => colorFor(modeKey, category);
   if (style.kind === "nodata") {
     return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, hatchColor: "", hatchLevel: 0 };
   }
   if (!style.hatch) {
-    return { fill: provisionalColor(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
+    return { fill: color(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
   }
-  const hatchColor = provisionalColor(style.hatch.category);
+  const hatchColor = color(style.hatch.category);
   return {
-    fill: provisionalColor(style.primary),
+    fill: color(style.primary),
     pattern: patternId(hatchColor, style.hatch.level),
     hatchOpacity: style.hatch.opacity,
     hatchColor,

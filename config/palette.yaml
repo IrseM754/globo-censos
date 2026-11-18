@@ -1,0 +1,163 @@
+# Map colours by category family (EU4-inspired). DESIGN DECISION, easy to revert:
+# Q8 approved the family palette; families of new modes are chosen by the agent and reviewed by
+# the user at the end (CLAUDE.md, "Decisiones de diseño"). Colours ONLY: the detail panel always
+# lists every category exactly as the census publishes it; nothing here aggregates data.
+#
+# After editing, regenerate the web copy:  .venv\Scripts\python.exe pipeline/build_palette.py
+# (writes web/src/palette.json; fails if a category of a configured mode matches no rule).
+#
+# How a category gets its colour, per mode (key "<layer>__<variable>" as in the tiles):
+#   1. `residual` (global + per mode): full-match regexes of categories that never paint or hatch
+#      a region (gaps, "Unknown", "Other ..." leftovers). They still appear in the panel.
+#   2. `rules`: ordered [regex, target] pairs, first full match wins (case-insensitive);
+#      target = a family id below or a literal "#rrggbb".
+#   3. `default`: family for categories no rule matched (omit to make unmatched ones an error).
+# Members of the same family get the family hue with lightness spread over `lightness_spread`
+# (sorted by name, so the result is stable). Literal "#rrggbb" targets are used as they are.
+
+lightness_spread: 0.30
+
+residual:
+  - "no data"
+  - "Unknown"
+  - "Others"
+
+families:
+  # Places of birth / citizenship (continents, as the US Census hierarchy groups them)
+  home: {color: "#d9c9a3", label: "Born in / citizen of the reporting country"}
+  europe: {color: "#3f6fb5", label: "Europe"}
+  asia: {color: "#2a9d9d", label: "Asia"}
+  africa: {color: "#7a5230", label: "Africa"}
+  americas: {color: "#8a6bb0", label: "Americas"}
+  oceania: {color: "#3f9b5a", label: "Oceania"}
+  status_other: {color: "#9a9a9a", label: "Other status (stateless, recognised non-citizens)"}
+  # Ancestry (Q8)
+  anc_germanic: {color: "#3f6fb5", label: "Germanic / North-west European"}
+  anc_insular: {color: "#3f9b5a", label: "British Isles / Celtic"}
+  anc_latin: {color: "#e0802a", label: "Southern European / Latin"}
+  anc_eastern: {color: "#b8403a", label: "Eastern European / Slavic"}
+  anc_mena: {color: "#d9b93a", label: "Middle East / North Africa"}
+  anc_subsaharan: {color: "#7a5230", label: "Sub-Saharan African"}
+  anc_asian: {color: "#2a9d9d", label: "Asian"}
+  anc_caribbean: {color: "#8a6bb0", label: "Caribbean / Latin American / Indigenous / Oceania"}
+  anc_national: {color: "#9a9a9a", label: "National or continental (American, Canadian, European...)"}
+  # Religion (EU4-like hues)
+  rel_catholic: {color: "#d8b93b", label: "Catholic"}
+  rel_orthodox: {color: "#e3a08a", label: "Eastern Orthodox"}
+  rel_oriental: {color: "#b5533a", label: "Oriental Orthodox and Saint Thomas Christians"}
+  rel_anglican: {color: "#8a4fa0", label: "Anglican / Episcopal"}
+  rel_lutheran: {color: "#3f6fb5", label: "Lutheran"}
+  rel_reformed: {color: "#2a7f9e", label: "Reformed / Presbyterian / Congregational"}
+  rel_baptist: {color: "#26457a", label: "Baptist"}
+  rel_methodist: {color: "#6e8fcf", label: "Methodist / Holiness"}
+  rel_pentecostal: {color: "#5bb0d8", label: "Pentecostal"}
+  rel_anabaptist: {color: "#6b8e3a", label: "Anabaptist and Brethren"}
+  rel_restorationist: {color: "#7a5fa8", label: "Restorationist / Adventist"}
+  rel_protestant_other: {color: "#8fb3e3", label: "Other Protestant and non-denominational"}
+  rel_lds: {color: "#c46f2a", label: "Latter-day Saints"}
+  rel_jewish: {color: "#8fd0e8", label: "Jewish"}
+  rel_muslim: {color: "#2e8b3e", label: "Muslim"}
+  rel_buddhist: {color: "#d9822b", label: "Buddhist"}
+  rel_hindu: {color: "#2a9d8f", label: "Hindu"}
+  rel_other: {color: "#a59bb0", label: "Other religions"}
+
+# Country lists shared by the Eurostat place-of-birth and citizenship modes (YAML anchors).
+_eurostat_rules: &eurostat_rules
+  - ["Reporting country", home]
+  - ["Stateless|Recognised non-citizens", status_other]
+  - ["Algeria|Angola|Benin|Botswana|Burkina Faso|Burundi|Cabo Verde|Cameroon|Central African Republic|Chad|Comoros|Congo|C.te d.Ivoire|Democratic Republic of the Congo|Djibouti|Egypt|Equatorial Guinea|Eritrea|Eswatini|Ethiopia|Gabon|Gambia, The|Ghana|Guinea|Guinea-Bissau|Kenya|Lesotho|Liberia|Libya|Madagascar|Malawi|Mali|Mauritania|Mauritius|Morocco|Mozambique|Namibia|Niger|Nigeria|Rwanda|Saint Helena, Ascension and Tristan da Cunha|Senegal|Seychelles|Sierra Leone|Somalia|South Africa|South Sudan|Sudan|S.o Tom. and Pr.ncipe|Tanzania|Togo|Tunisia|Uganda|Western Sahara|Zambia|Zimbabwe|Other African countries.*", africa]
+  - ["Afghanistan|Armenia|Azerbaijan|Bahrain|Bangladesh|Bhutan|Brunei Darussalam|Cambodia|China|Georgia|India|Indonesia|Iran|Iraq|Israel|Japan|Jordan|Kazakhstan|Kuwait|Kyrgyzstan|Laos|Lebanon|Malaysia|Maldives|Mongolia|Myanmar/Burma|Nepal|North Korea|Oman|Pakistan|Palestine\\*|Philippines|Qatar|Saudi Arabia|Singapore|South Korea|Sri Lanka|Syria|Taiwan|Tajikistan|Thailand|Timor-Leste|Turkmenistan|T.rkiye|United Arab Emirates|Uzbekistan|Viet Nam|Yemen|Other Asian countries.*", asia]
+  - ["Anguilla|Antigua and Barbuda|Argentina|Aruba|Bahamas|Barbados|Belize|Bermuda|Bolivia|Brazil|British Virgin Islands|Canada|Cayman Islands|Chile|Colombia|Costa Rica|Cuba|Cura.ao|Dominica|Dominican Republic|Ecuador|El Salvador|Falkland Islands|Greenland|Grenada|Guatemala|Guyana|Haiti|Honduras|Jamaica|Mexico|Montserrat|Nicaragua|Panama|Paraguay|Peru|Saint Barth.lemy|Saint Kitts and Nevis|Saint Lucia|Saint Martin|Saint Pierre and Miquelon|Saint Vincent and the Grenadines|Sint Maarten|Suriname|Trinidad and Tobago|Turks and Caicos Islands|United States|Uruguay|Venezuela|Other Caribbean, Central and South American countries|Other Northern American countries", americas]
+  - ["Australia|Cook Islands|Federated States of Micronesia|Fiji|French Polynesia|French Southern and Antarctic Lands|Kiribati|Marshall Islands|Nauru|New Caledonia|New Zealand|Palau|Papua New Guinea|Pitcairn Islands|Samoa|Solomon Islands|Tonga|Tuvalu|Vanuatu|Wallis and Futuna|Other Oceanian countries.*", oceania]
+  - ["Albania|Andorra|Austria|Belarus|Belgium|Bosnia and Herzegovina|Bulgaria|Croatia|Cyprus|Czechia|Denmark|Estonia|Faroes|Finland|France|Germany|Gibraltar|Greece|Guernsey|Holy See|Hungary|Iceland|Ireland|Isle of Man|Italy|Jersey|Kosovo\\*|Latvia|Liechtenstein|Lithuania|Luxembourg|Malta|Moldova|Monaco|Montenegro|Netherlands|North Macedonia|Norway|Poland|Portugal|Romania|Russia|San Marino|Serbia|Slovakia|Slovenia|Spain|Sweden|Switzerland|Ukraine|United Kingdom|Other European countries.*", europe]
+
+modes:
+  culture__race_hispanic_origin:   # ACS B03002: one colour per published category (Q8)
+    sources: [eeuu/acs5_2024]
+    rules:
+      - ["Hispanic or Latino", "#c8372d"]
+      - [".*White alone", "#d9c9a3"]
+      - [".*Black or African American alone", "#3b3b3b"]
+      - [".*American Indian and Alaska Native alone", "#b5532c"]
+      - [".*Asian alone", "#e0b020"]
+      - [".*Native Hawaiian and Other Pacific Islander alone", "#2a9d9d"]
+      - [".*Some other race alone", "#8a6bb0"]
+      - [".*Two or more races", "#9a9a9a"]
+
+  culture__ancestry:   # ACS B04006, families of Q8
+    sources: [eeuu/acs5_2024]
+    residual: ["Other groups", "Unclassified or not reported"]
+    rules:
+      - ["Arab: .*|Armenian|Assyrian/Chaldean/Syriac|Iranian|Israeli|Turkish|Afghan", anc_mena]
+      - ["Subsaharan African: .*", anc_subsaharan]
+      - ["West Indian .*|Guyanese", anc_caribbean]
+      - ["American|Canadian|Australian|New Zealander|European", anc_national]
+      - ["English|British|Scottish|Welsh|Irish|Scotch-Irish|Celtic", anc_insular]
+      - ["Italian|Portuguese|French \\(except Basque\\)|Basque|Cajun|French Canadian|Greek|Maltese|Cypriot|Brazilian", anc_latin]
+      - ["Polish|Russian|Ukrainian|Czech|Czechoslovakian|Slovak|Slovene|Croatian|Serbian|Bulgarian|Macedonian|Carpatho Rusyn|Slavic|Soviet Union|Yugoslavian|Eastern European|Hungarian|Romanian|Latvian|Lithuanian|Albanian", anc_eastern]
+      - ["German|Dutch|Belgian|Luxembourger|Swiss|Austrian|Danish|Norwegian|Swedish|Icelander|Scandinavian|Northern European|Pennsylvania German|German Russian|Alsatian|Finnish|Estonian", anc_germanic]
+
+  culture__foreign_born_place_of_birth:   # ACS B05006: continent of the Census hierarchy (Q8)
+    sources: [eeuu/acs5_2024]
+    rules:
+      - ["Europe: .*", europe]
+      - ["Asia: .*", asia]
+      - ["Africa: .*", africa]
+      - ["Americas: .*", americas]
+      - ["Oceania: .*", oceania]
+
+  culture__citizenship:   # ACS B05001 (status, not country)
+    sources: [eeuu/acs5_2024]
+    rules:
+      - ["U.S. citizen, born in the United States", "#d9c9a3"]
+      - ["U.S. citizen, born in Puerto Rico or U.S. Island Areas", "#c8a86a"]
+      - ["U.S. citizen, born abroad of American parent\\(s\\)", "#a8b87a"]
+      - ["U.S. citizen by naturalization", "#3f6fb5"]
+      - ["Not a U.S. citizen", "#b8403a"]
+
+  language__language_at_home:   # ACS C16001: one colour per published group (Q8)
+    sources: [eeuu/acs5_2024]
+    residual: ["Other and unspecified languages"]
+    rules:
+      - ["Speak only English", "#3f9b5a"]
+      - ["Spanish", "#e0802a"]
+      - ["French, Haitian, or Cajun", "#3f6fb5"]
+      - ["German or other West Germanic languages", "#8a9cc2"]
+      - ["Russian, Polish, or other Slavic languages", "#b8403a"]
+      - ["Other Indo-European languages", "#c98a9a"]
+      - ["Korean", "#5a6fb0"]
+      - ["Chinese \\(incl. Mandarin, Cantonese\\)", "#e0b020"]
+      - ["Vietnamese", "#c8372d"]
+      - ["Tagalog \\(incl. Filipino\\)", "#2a9d9d"]
+      - ["Other Asian and Pacific Island languages", "#7fc0b0"]
+      - ["Arabic", "#2e8b3e"]
+
+  religion__religious_adherents:   # ASARB 2020 U.S. Religion Census (217 groups)
+    sources: [eeuu/asarb_usrc2020]
+    rules:
+      - [".*Judaism", rel_jewish]
+      - ["Muslim Estimate", rel_muslim]
+      - [".*Buddhist", rel_buddhist]
+      - ["Hindu .*", rel_hindu]
+      - ["Baha'i Faith USA|Unitarian Universalist .*|Swedenborgian Church|Amana Church Society", rel_other]
+      - ["Church of Jesus Christ of Latter-day Saints", rel_lds]
+      - [".*(Mennonite|Amish|Hutterite|Bruderhof|Anabaptist|Dunkard|Schwenkfelder).*|Church of the Brethren|.*German Baptist.*|Old Brethren.*|Old Order River Brethren|Independent Conservative Brethren|United Zion Church|Apostolic Christian Church.*|Christian Apostolic Church|German Apostolic / Christian Apostolic Churches|Apostolic Christian Faith|Believers in Christ|Nazarene Christian Congregation.*", rel_anabaptist]
+      - [".*(Coptic|Armenian|Ethiopian|Eritrean|Syriac|Syrian|Malankara|Knanaya).*", rel_oriental]
+      - [".*Orthodox.*", rel_orthodox]
+      - [".*Catholic.*", rel_catholic]
+      - [".*(Methodist|Wesleyan|Nazarene|United Brethren).*|Salvation Army|Evangelical Church, The|Missionary Church|Church of God \\(Anderson, Indiana\\)|Reformed Zion Union Apostolic Church", rel_methodist]
+      - ["Episcopal Church", rel_anglican]
+      - [".*Lutheran.*|Moravian Church .*", rel_lutheran]
+      - [".*(Presbyterian|Reformed|Congregational|Congregations of North America).*|United Church of Christ|Evangelical Covenant Church", rel_reformed]
+      - [".*(Pentecostal|Assemblies of God|Foursquare|Full Gospel|Open Bible|Vineyard|Apostolic Faith|Bible Way|Holy Church|House of Prayer).*|Church of God in Christ|Church of God \\(Cleveland, Tennessee\\)", rel_pentecostal]
+      - [".*Baptist.*|Central Baptist Association|.*Old Regular Baptists|.*Old Time Baptists", rel_baptist]
+      - [".*(Churches of Christ|Disciples of Christ|Advent|Church of God General Conference|Churches of God, General Conference|Jehovah).*", rel_restorationist]
+    default: rel_protestant_other
+
+  culture__country_of_birth:   # Eurostat cens_21cob_r3
+    sources: [europa/eurostat_cens_21cob_r3]
+    rules: *eurostat_rules
+
+  culture__citizenship_country:   # Eurostat cens_21ctz_r3
+    sources: [europa/eurostat_cens_21ctz_r3]
+    rules: *eurostat_rules

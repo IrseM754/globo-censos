@@ -12,6 +12,7 @@ import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { defaultLevel, type GeoLevel } from "./levels";
 import { MODE_KINDS, paintFor, type MapMode } from "./modes";
+import { familiesFor } from "./palette";
 import { AREAS, type Area } from "./areas";
 import {
   NODATA_BASE_COLOR,
@@ -65,7 +66,7 @@ function ensurePattern(id: string, color: string, level: number): void {
 function repaint(): void {
   if (!geojson) return;
   for (const f of geojson.features) {
-    const p = paintFor(f.properties?.[currentMode.key], threshold);
+    const p = paintFor(f.properties?.[currentMode.key], threshold, currentMode.key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     Object.assign(f.properties!, {
       fill: p.fill,
@@ -165,6 +166,8 @@ function buildModeSelector(): void {
           el.setAttribute("aria-pressed", String(el.dataset.mode === mode.key)),
         );
         repaint();
+        const legendBox = document.getElementById("legend");
+        if (legendBox) renderLegend(legendBox);
       });
       group.append(b);
     }
@@ -233,6 +236,12 @@ function renderLegend(legend: HTMLElement): void {
     legend.append(d);
   };
   row(t("legend.majority"));
+  for (const [label, color] of familiesFor(currentMode.key)) {
+    const sw = document.createElement("span");
+    sw.className = "swatch";
+    sw.style.background = color;
+    row(label, sw);
+  }
   row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
   const ramp = document.createElement("div");
   ramp.className = "legend-ramp";
