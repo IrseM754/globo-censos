@@ -57,8 +57,11 @@ SOURCE_MD = """# MakStat — Census of Population, Households and Dwellings 2021
 - **Note**: the 2021 census includes the category "Persons for whom data are taken from administrative sources"
   (residents not enumerated in the field, counted from registers, without ethno-cultural data); it is kept as published.
 - **Geography**: the tables give the Republic, the City of Skopje and the 80 municipalities; there is no statistical
-  region (NUTS 3) breakdown. Only the Republic row is used for now (NUTS0 MK; NUTS1 MK0 and NUTS2 MK00 are the same
-  territory). Municipalities are kept for later (LAU geometry / aggregation, see QUESTIONS.md Q15).
+  region (NUTS 3) breakdown. The Republic row is used for NUTS0 MK and NUTS2 MK00 (same territory). The 8 statistical
+  regions (NUTS3 MK001-MK008) are **aggregated from the 80 municipalities** (exact sums of published counts): each
+  municipality is matched by its Macedonian name to its GISCO LAU 2024 unit and assigned to its region with Eurostat's
+  official LAU 2024 -> NUTS 2024 correspondence (`data/boundaries/LAU2024.nuts2024.csv`); the City of Skopje row
+  (aggregate of 10 municipalities) is not used. T1016P21 is country-only, so it has no regional data (QUESTIONS.md Q15 = C).
 """
 
 

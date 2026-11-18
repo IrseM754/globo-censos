@@ -28,3 +28,19 @@ def test_cell_values_country_only_table():
     js = _js(["Lang", "Sex"], [3, 1], [["0", "1", "2"], ["0"]], [5, 4, 1])
     assert mk.muni_dim(js) is None
     assert mk.cell_values(js) == ("Lang", {"0": 5, "1": 4, "2": 1})
+
+
+def test_cell_values_selects_municipality_item():
+    munis = ["0000", "m1", "m2"] + [f"x{i}" for i in range(79)]
+    values = [10, 7, 3, 6, 5, 1, 4, 2, 2] + [0, 0, 0] * 79
+    js = _js(["Muni", "Sex", "Cat"], [82, 1, 3], [munis, ["0"], ["00", "01", "02"]], values)
+    assert mk.cell_values(js, 2) == ("Cat", {"00": 4, "01": 2, "02": 2})
+
+
+def test_nuts3_partitions_sums_municipalities_and_skips_aggregates():
+    names = ["Република Северна Македонија", "Град Скопје", "A", "B"] + [f"x{i}" for i in range(78)]
+    values = [10, 7, 3, 9, 9, 0, 6, 5, 1, 4, 2, 2] + [0, 0, 0] * 78
+    js = _js(["Muni", "Sex", "Cat"], [82, 1, 3], [names, ["0"], ["00", "01", "02"]], values)
+    mapping = {"A": "R1", "B": "R2", **{f"x{i}": "R2" for i in range(78)}}
+    out = mk.nuts3_partitions(js, ["00", "01", "02"], {"00": 10, "01": 7, "02": 3}, mapping)
+    assert out == {"R1": {"00": 6, "01": 5, "02": 1}, "R2": {"00": 4, "01": 2, "02": 2}}

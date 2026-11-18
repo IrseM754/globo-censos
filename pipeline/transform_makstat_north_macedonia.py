@@ -14,9 +14,15 @@ North Macedonia" (place of usual residence / elsewhere in the same municipality 
 municipality) are a breakdown of it and are excluded. Every partition must add up exactly to the
 published total (checked); share = value / total.
 
-North Macedonia has no statistical-region breakdown in these tables, so data are written for the
-whole country only: NUTS0 MK, NUTS2 MK00 (same territory). NUTS3 (8 statistical regions) gets
-'no data' (see QUESTIONS.md Q15). All other NUTS2024 regions of those levels get 'no data'.
+The Republic row is written to NUTS0 MK and NUTS2 MK00 (same territory). The tables have no
+statistical-region breakdown, so NUTS3 (8 statistical regions) is aggregated from the 80
+municipalities (QUESTIONS.md Q15 = C): each municipality is matched to its LAU 2024 unit by its
+Macedonian name (exact match required, all 80 must match) and the LAU unit to its NUTS3 region with
+Eurostat's official LAU 2024 -> NUTS 2024 table (data/boundaries/LAU2024.nuts2024.csv); published
+counts are summed exactly. The "City of Skopje" row is an aggregate of 10 municipalities and is not
+used. Checks: every category summed over the 80 municipalities equals the Republic value, and every
+region partition adds up to its total. The country-only table T1016P21 leaves NUTS3 as 'no data'.
+All other NUTS2024 regions of those levels get 'no data'.
 
 Writes data/processed/severna_makedonija_makstat_census2021.csv and the .labels_en.json sidecar.
 """
@@ -38,6 +44,9 @@ LABELS_OUT = schema.PROCESSED_DIR / "severna_makedonija_makstat_census2021.label
 VERSION = "NUTS2024"
 YEAR = 2021
 REGIONS = {"MK": "NUTS0", "MK00": "NUTS2"}
+LAU_CATALOG = schema.BOUNDARIES_DIR / "LAU2024.regions.csv"
+LAU_NUTS = schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv"
+NON_MUNICIPAL = {"Република Северна Македонија", "Град Скопје"}  # Republic, City of Skopje (aggregates)
 GAP_LEVELS = ("NUTS0", "NUTS2", "NUTS3")
 # table -> (layer, variable, English labels of items excluded from the partition)
 TABLES = {
@@ -68,10 +77,11 @@ def muni_dim(js: dict) -> str | None:
     return None
 
 
-def cell_values(js: dict) -> tuple[str, dict]:
-    """Return (category dimension id, {category code: value}) for the first item of every other
-    dimension (Republic, sex total, age total). The category dimension is the only one with > 1 item
-    apart from the municipality dimension (absent in the country-only table T1016P21)."""
+def cell_values(js: dict, muni_pos: int = 0) -> tuple[str, dict]:
+    """Return (category dimension id, {category code: value}) for municipality item `muni_pos`
+    (0 = Republic) and the first item of every other dimension (sex total, age total). The category
+    dimension is the only one with > 1 item apart from the municipality dimension (absent in the
+    country-only table T1016P21)."""
     ids, sizes = js["id"], js["size"]
     cat_dims = [d for d, n in zip(ids, sizes) if n > 1 and d != muni_dim(js)]
     if len(cat_dims) != 1:
@@ -83,7 +93,9 @@ def cell_values(js: dict) -> tuple[str, dict]:
     for d, n in zip(reversed(ids), reversed(sizes)):
         strides[d] = s
         s *= n
-    out = {code: js["value"][pos * strides[cat]] for code, pos in codes}
+    muni = muni_dim(js)
+    base = muni_pos * strides[muni] if muni else 0
+    out = {code: js["value"][base + pos * strides[cat]] for code, pos in codes}
     return cat, out
 
 
@@ -93,7 +105,43 @@ def first_label(js: dict, dim: str) -> str:
     return clean(cat["label"][code])
 
 
-def read_table(tid: str, labels: dict) -> list[dict]:
+def municipality_nuts3() -> dict[str, str]:
+    """{Macedonian LAU name: NUTS3 code} for North Macedonia's 80 LAU 2024 units."""
+    cat = pd.read_csv(LAU_CATALOG, dtype=str, keep_default_na=False)
+    corr = pd.read_csv(LAU_NUTS, dtype=str).set_index("lau_id")["nuts3"]
+    mk_cat = cat[cat["country"] == "MK"]
+    out = {clean(n): corr[rid] for n, rid in zip(mk_cat["name"], mk_cat["region_id"])}
+    if len(out) != 80:
+        raise ValueError(f"expected 80 North Macedonian LAU, got {len(out)}")
+    return out
+
+
+def nuts3_partitions(js: dict, codes: list[str], republic: dict, muni_to_nuts3: dict) -> dict:
+    """{NUTS3: {category code: summed value}} from the municipality items of a JSON-stat extract."""
+    muni = muni_dim(js)
+    mcat = js["dimension"][muni]["category"]
+    out: dict[str, dict] = {}
+    seen = set()
+    for code, pos in sorted(mcat["index"].items(), key=lambda kv: kv[1]):
+        name = clean(mcat["label"][code])
+        if name in NON_MUNICIPAL:
+            continue
+        if name not in muni_to_nuts3:
+            raise ValueError(f"municipality without LAU match: {name}")
+        seen.add(name)
+        _, vals = cell_values(js, pos)
+        acc = out.setdefault(muni_to_nuts3[name], {})
+        for c in codes:
+            acc[c] = acc.get(c, 0) + int(vals[c] or 0)
+    if seen != set(muni_to_nuts3):
+        raise ValueError(f"LAU without municipality data: {sorted(set(muni_to_nuts3) - seen)}")
+    for c in codes:
+        if sum(r[c] for r in out.values()) != int(republic[c] or 0):
+            raise ValueError(f"category {c}: municipalities do not add up to the Republic value")
+    return out
+
+
+def read_table(tid: str, labels: dict, muni_to_nuts3: dict | None = None) -> list[dict]:
     layer, variable, excluded = TABLES[tid]
     en, mk = load(RAW / f"{tid}.en.json"), load(RAW / f"{tid}.mk.json")
     muni = muni_dim(en)
@@ -120,22 +168,37 @@ def read_table(tid: str, labels: dict) -> list[dict]:
         labels.setdefault(variable, {})[m] = e
     if sum(part.values()) != total:
         raise ValueError(f"{tid}: partition {sum(part.values())} != total {total}")
-    return [dict(region_id=rid, level=lv, boundary_version=VERSION, year=YEAR, layer=layer,
+    rows = [dict(region_id=rid, level=lv, boundary_version=VERSION, year=YEAR, layer=layer,
                  variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
             for rid, lv in REGIONS.items() for c, v in part.items() if v]
+    if muni is None or muni_to_nuts3 is None:
+        return rows
+    kept = [code for code, _ in items[1:] if clean(lab_en[code]) not in excluded]
+    regions = nuts3_partitions(mk, [total_code] + kept, vals, muni_to_nuts3)
+    for nuts3, acc in sorted(regions.items()):
+        r_total = acc[total_code]
+        if sum(acc[c] for c in kept) != r_total:
+            raise ValueError(f"{tid} {nuts3}: partition != total {r_total}")
+        rows += [dict(region_id=nuts3, level="NUTS3", boundary_version=VERSION, year=YEAR,
+                      layer=layer, variable=variable, category=clean(lab_mk[c]), value=acc[c],
+                      share=acc[c] / r_total, source_id=SOURCE_ID)
+                 for c in kept if acc[c]]
+    return rows
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
     labels: dict = {}
     rows = []
+    muni_to_nuts3 = municipality_nuts3()
     for tid in TABLES:
-        rows += read_table(tid, labels)
+        rows += read_table(tid, labels, muni_to_nuts3)
+    covered = {(r["layer"], r["variable"], r["region_id"]) for r in rows}
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
     gaps = []
     for layer, variable, _ in TABLES.values():
         for level in GAP_LEVELS:
             for rid in reg.loc[reg["level"] == level, "region_id"]:
-                if rid not in REGIONS:
+                if (layer, variable, rid) not in covered:
                     gaps.append(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR,
                                      layer=layer, variable=variable, category=schema.NO_DATA_CATEGORY,
                                      value=None, share=None, source_id=SOURCE_ID))
