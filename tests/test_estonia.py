@@ -50,8 +50,15 @@ def test_regions_rejects_name_mismatch():
         ee.regions({"00370141000001": "..Harku vald"}, {"EE_0141": "Anija vald"})
 
 
-def test_partition_suppressed_item_gives_none():
-    assert ee.partition({"1": 10, "2": 10, "3": None}, "1", ["2", "3"], rounded=True) is None
+def test_partition_suppressed_item_adds_not_published_residual():
+    # Q16 = B: published items kept, residual = published total - sum of published items, shares over the total.
+    shares = ee.partition({"1": 100, "2": 70, "3": None, "4": 10}, "1", ["2", "3", "4"], rounded=True)
+    assert shares == pytest.approx({"2": 0.7, "4": 0.1, ee.RESIDUAL: 0.2})
+
+
+def test_partition_suppressed_total_or_negative_residual_gives_none():
+    assert ee.partition({"1": None, "2": 10, "3": None}, "1", ["2", "3"], rounded=True) is None
+    assert ee.partition({"1": 10, "2": 20, "3": None}, "1", ["2", "3"], rounded=True) is None
 
 
 def test_partition_share_over_sum_of_items():

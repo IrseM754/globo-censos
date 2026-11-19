@@ -2134,6 +2134,9 @@ eslovenia/surs_census2002:
   - en: Montenegrins
     original: Črnogorci
     status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
   language_at_home:
   - en: Albanian
     original: Albanski
@@ -2176,6 +2179,9 @@ eslovenia/surs_census2002:
     status: ok
   - en: Serbo-Croatian
     original: Srbsko-hrvaški
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
     status: ok
   mother_tongue:
   - en: Albanian
@@ -2259,6 +2265,9 @@ eslovenia/surs_census2002:
     status: ok
   - en: Orthodox
     original: Pravoslavna
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
     status: ok
 estonia/stat_census2021:
   citizenship:
@@ -2472,6 +2481,9 @@ estonia/stat_census2021:
     status: ok
   - en: Orthodox
     original: Õigeusklik
+    status: ok
+  - en: Not published (too uncertain)
+    original: Not published (too uncertain)
     status: ok
 europa/eurostat_cens_21cob_r3:
   country_of_birth:

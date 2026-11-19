@@ -19,6 +19,7 @@ lightness_spread: 0.30
 
 residual:
   - "no data"
+  - "Not published .*"   # suppressed cells: residual of published figures (Q16 = B)
   - "Unknown"
   - "Others"
 

@@ -27,7 +27,9 @@
   the official LAU 2024 -> NUTS 2024 table; Mirna and Ankaran, created after 2007, were split from Trebnje and
   Koper in the same NUTS3, checked with 05C4004S). 8 of 12 regions qualify (all except Savinjska, Zasavska,
   Posavska, Osrednjeslovenska). Ethnicity uses all 12 regions, labelled "2002 statistical regions".
-  Confidential cells ('z') -> 'no data' for that region and variable; '-' = 0.
+  Confidential cells ('z') are never filled: the published items are kept and the explicit residual
+  "Not published (confidential)" = published regional total - sum of the published items is added
+  (QUESTIONS.md Q16 = B); '-' = 0.
 - **Files**: `<table>.json` (JSON-stat2 data), `<table>.meta.json` (PxWeb metadata, English labels) and
   `<table>.meta.sl.json` (same metadata with the original Slovenian labels). Reproduce:
   `pipeline/download_surs.py`.

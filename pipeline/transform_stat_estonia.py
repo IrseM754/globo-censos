@@ -31,8 +31,10 @@ Religion figures are rounded to tens by Statistics Estonia ("due to rounding, th
 data may differ from the sum"): the partition may differ from the total by at most 5 per item.
 In every table share = value / sum of the published items of the partition (sums to 1; same rule as the
 Eurostat census tables); `value` keeps the published figures unchanged. Religion cells marked "." ("data too uncertain for
-publication") are never filled: a region with any suppressed item gets 'no data' for religion
-(QUESTIONS.md Q16). All other NUTS2024 / LAU2024 / EHAK2017 regions of those levels get 'no data'
+publication") are never filled: when a region has suppressed items but its total is published, the published
+items are kept and the explicit residual "Not published (too uncertain)" = published total - sum of the published
+items is added; then share = value / published total (QUESTIONS.md Q16 = B). A region whose total is suppressed
+(or whose rounded published items exceed the total) gets 'no data'. All other NUTS2024 / LAU2024 / EHAK2017 regions of those levels get 'no data'
 (country of birth: 'no data' at every level except county).
 
 Writes data/processed/estonia_stat_census2021.parquet and the .labels_en.json sidecar.
@@ -79,6 +81,9 @@ ROUNDING_PER_ITEM = 5
 MAX_MUNICIPAL_DIFF = 10
 max_diff: dict[str, int] = {}
 max_partition_diff: dict[str, int] = {}
+RESIDUAL = "__not_published__"
+residuals: list[int] = []
+negative_residuals: list[int] = []
 
 
 def clean(s) -> str:
@@ -162,9 +167,25 @@ def regions(residence: dict[str, str], lau: dict[str, str], recoded: dict | None
 
 
 def partition(vals: dict, total_code: str, kept: list[str], rounded: bool) -> dict | None:
-    """{code: share} for one region, or None when an item is suppressed (-> 'no data')."""
-    if vals[total_code] is None or any(vals[c] is None for c in kept):
+    """{code: share} for one region, or None when its total is suppressed (-> 'no data').
+
+    With suppressed items (and a published total) the result also has the key RESIDUAL, whose value is
+    the published total minus the sum of the published items (Q16 = B); shares are over the total."""
+    if vals[total_code] is None:
         return None
+    if any(vals[c] is None for c in kept):
+        total = vals[total_code]
+        published = {c: vals[c] for c in kept if vals[c] is not None}
+        residual = total - sum(published.values())
+        if residual < 0:
+            # Rounding to tens can make the published items exceed the total; the gap is then not
+            # measurable, so the region keeps 'no data' rather than a negative or invented residual.
+            negative_residuals.append(residual)
+            return None
+        out = {c: v / total for c, v in published.items()}
+        out[RESIDUAL] = residual / total
+        residuals.append(residual)
+        return out
     total, s = vals[total_code], sum(vals[c] for c in kept)
     limit = ROUNDING_PER_ITEM * len(kept) if rounded else MAX_MUNICIPAL_DIFF
     if abs(s - total) > limit:
@@ -224,6 +245,12 @@ def read_table(tid: str, labels: dict, lau: dict[str, str], recoded: dict | None
                           variable=variable, category=clean(lab_et[c]), value=data[code][c],
                           share=shares[c], source_id=SOURCE_ID)
                      for c in kept if data[code][c]]
+            if shares.get(RESIDUAL):
+                residual = data[code][total_code] - sum(data[code][c] for c in kept if data[code][c])
+                rows.append(dict(region_id=rid, level=lv, boundary_version=bv, year=YEAR, layer=layer,
+                                 variable=variable, category=schema.NOT_PUBLISHED_UNCERTAIN, value=residual,
+                                 share=shares[RESIDUAL], source_id=SOURCE_ID))
+                labels.setdefault(variable, {})[schema.NOT_PUBLISHED_UNCERTAIN] = schema.NOT_PUBLISHED_UNCERTAIN
     return rows, suppressed
 
 
@@ -271,7 +298,10 @@ def main() -> int:
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows;", d.groupby("variable")["category"].nunique().to_dict())
     print("regions with data:", d.groupby(["variable", "level"])["region_id"].nunique().to_dict())
-    print("regions 'no data' because of suppressed cells:", suppressed)
+    print("regions 'no data' because of a suppressed total or a negative residual:", suppressed)
+    print(f"residual '{schema.NOT_PUBLISHED_UNCERTAIN}' added in {len(residuals)} regions "
+          f"(min {min(residuals, default=0)}, max {max(residuals, default=0)}); "
+          f"negative residuals left as 'no data': {negative_residuals}")
     print("EHAK codes matched by name (code revised since 2021):", recoded)
     print("max |sum of municipalities - country| per category:", max_diff)
     print("max |partition - published total|:", max_partition_diff)

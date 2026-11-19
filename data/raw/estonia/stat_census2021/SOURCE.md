@@ -50,5 +50,7 @@
 - **Published discrepancies kept as published**: in the municipal rows of RL21429/RL21434/RL21422 the categories
   differ from the published total by up to 9 persons, and each category summed over the 79 municipalities differs
   from the country figure by up to 10 (totals match exactly). RL21452 (religion) is rounded to tens and cells
-  marked "." ("data too uncertain for publication") are suppressed: those regions are 'no data' for religion
-  (77 of the 79 municipalities, 13 of the 15 counties and NUTS 3 EE00A; QUESTIONS.md Q16). Shares = value / sum of the published items.
+  marked "." ("data too uncertain for publication") are suppressed (77 of the 79 municipalities, 13 of the 15
+  counties and NUTS 3 EE00A). They are never filled: the published items are kept and the explicit residual
+  "Not published (too uncertain)" = published total - sum of the published items is added, with shares over the
+  published total (QUESTIONS.md Q16 = B). Elsewhere shares = value / sum of the published items.

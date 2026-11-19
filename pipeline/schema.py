@@ -18,6 +18,11 @@ LAYERS = ("culture", "religion", "language")
 # Explicit gap marker: one row per (region, layer, variable, year) with this
 # category and empty value/share. Never estimated (rule 3).
 NO_DATA_CATEGORY = "no data"
+# Explicit residual for suppressed cells whose region total IS published (QUESTIONS.md Q16 = B):
+# value = published total - sum of the published items (a difference of official figures, never an
+# estimate of the hidden items). Shown in the panel; never paints or hatches (config/palette.yaml).
+NOT_PUBLISHED_UNCERTAIN = "Not published (too uncertain)"
+NOT_PUBLISHED_CONFIDENTIAL = "Not published (confidential)"
 SHARE_TOLERANCE = 0.005
 KEY_COLS = ["region_id", "layer", "variable", "year"]
 

@@ -44,7 +44,8 @@ export type RegionStyle =
 
 /** Residual / placeholder categories never paint or hatch a region. */
 export function isResidualDefault(category: string): boolean {
-  return category === "no data";
+  // "Not published (...)": residual of suppressed cells (QUESTIONS.md Q16 = B); panel only, never paints.
+  return category === "no data" || category.startsWith("Not published (");
 }
 
 export function hatchIntensity(share: number, threshold = DEFAULT_THRESHOLD): number {

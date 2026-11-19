@@ -22,8 +22,9 @@ Region mapping (Q12 = B for religion and language, A for ethnicity):
 - religion, mother_tongue, language_at_home: only exact regions; the others get 'no data'.
 - ethnicity: all 12 regions, as a mode marked "2002 statistical regions" (option A; the panel note
   says which regions differ from today's boundaries).
-Cells flagged 'z' (confidential) leave the region without a complete partition -> 'no data' for that
-variable (never estimated); '-' means zero. The partition must add up exactly to the published total.
+Cells flagged 'z' (confidential) are never filled: the published items are kept and the explicit residual
+"Not published (confidential)" = published regional total - sum of the published items is added
+(QUESTIONS.md Q16 = B); a region whose total is not published gets 'no data'. '-' means zero. The partition must add up exactly to the published total.
 NUTS0 (SI) uses the Slovenia row. Every other NUTS0/NUTS3 region of NUTS2024 gets 'no data'.
 
 Writes data/processed/slovenija_surs_census2002.csv and .labels_en.json (Slovenian label -> English
@@ -149,8 +150,12 @@ def region_map() -> tuple[dict, set]:
     return mapping, exact
 
 
+RESIDUAL = "__not_published__"
+
+
 def transform() -> tuple[pd.DataFrame, dict, dict]:
     mapping, exact = region_map()
+    residuals: dict[str, list[str]] = {}
     rows: list[dict] = []
     labels: dict = {}
     report: dict = {"exact_regions": sorted(mapping[c] for c in exact)}
@@ -175,16 +180,25 @@ def transform() -> tuple[pd.DataFrame, dict, dict]:
                     confidential = True
                 vals[c] = 0 if v is None else v
             if confidential:
-                skipped.append(rid)
-                continue
+                if total is None:
+                    skipped.append(rid)
+                    continue
+                residual = total - sum(vals.values())
+                if residual <= 0:
+                    raise ValueError(f"{table} {rid}: confidential cells but residual {residual}")
+                vals[RESIDUAL] = residual
+                residuals.setdefault(variable, []).append(rid)
+                labels.setdefault(variable, {})[schema.NOT_PUBLISHED_CONFIDENTIAL] = schema.NOT_PUBLISHED_CONFIDENTIAL
             if sum(vals.values()) != total:
                 raise ValueError(f"{table} {rid}: partition {sum(vals.values())} != total {total}")
             for c, v in vals.items():
                 if v:
                     rows.append(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR,
-                                     layer=layer, variable=variable, category=sl[c], value=v,
-                                     share=v / total, source_id=SOURCE_ID))
-        report[variable + "_confidential"] = skipped
+                                     layer=layer, variable=variable,
+                                     category=schema.NOT_PUBLISHED_CONFIDENTIAL if c == RESIDUAL else sl[c],
+                                     value=v, share=v / total, source_id=SOURCE_ID))
+        report[variable + "_total_not_published"] = skipped
+        report[variable + "_residual_not_published"] = residuals.get(variable, [])
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
     have = {(r["variable"], r["region_id"]) for r in rows}
     gaps = []
