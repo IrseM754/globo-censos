@@ -4676,6 +4676,83 @@ eeuu/asarb_usrc2020:
   - en: Wisler Mennonite Conference (Ohio-Indiana)
     original: Wisler Mennonite Conference (Ohio-Indiana)
     status: ok
+eire/cso_saps2022:
+  citizenship_country:
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Other EU27 (2020)
+    original: Other EU27 (2020)
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Rest of world
+    original: Rest of world
+    status: ok
+  - en: UK
+    original: UK
+    status: ok
+  country_of_birth:
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Other EU27 (2020)
+    original: Other EU27 (2020)
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Rest of world
+    original: Rest of world
+    status: ok
+  - en: UK
+    original: UK
+    status: ok
+  ethnicity:
+  - en: Asian or Asian Irish
+    original: Asian or Asian Irish
+    status: ok
+  - en: Black or Black Irish
+    original: Black or Black Irish
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Other White
+    original: Other White
+    status: ok
+  - en: White Irish
+    original: White Irish
+    status: ok
+  - en: White Irish Traveller
+    original: White Irish Traveller
+    status: ok
+  religion:
+  - en: Catholic
+    original: Catholic
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Other religion
+    original: Other religion
+    status: ok
 eslovenia/surs_census2002:
   ethnicity:
   - en: Albanians

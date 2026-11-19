@@ -31,6 +31,7 @@ ENGLISH_SOURCES = {
     "europa/eurostat_cens_21cob_r3",        # Eurostat API requested with lang=EN
     "europa/eurostat_cens_21ctz_r3",        # Eurostat API requested with lang=EN
     "canada/census2021_profile",            # StatCan Census Profile 2021, English edition
+    "eire/cso_saps2022",                    # CSO Ireland SAPS 2022: English glossary labels
 }
 
 
