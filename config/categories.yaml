@@ -1,3 +1,97 @@
+albania/instat_census2023:
+  ethnicity:
+  - en: Aromanian
+    original: Aromune
+    status: ok
+  - en: None
+    original: Asnjë
+    status: ok
+  - en: Bosnian
+    original: Boshnjake
+    status: ok
+  - en: Bulgarian
+    original: Bullgare
+    status: ok
+  - en: Egyptian
+    original: Egjyptiane
+    status: ok
+  - en: Greek
+    original: Greke
+    status: ok
+  - en: Mixed ethnic identity
+    original: Grup etno-kulturor i përzier
+    status: ok
+  - en: Montenegrin
+    original: Malazeze
+    status: ok
+  - en: Macedonian
+    original: Maqedonase
+    status: ok
+  - en: Not available
+    original: Nuk disponohet
+    status: ok
+  - en: Prefer not to answer
+    original: Preferoj të mos përgjigjem
+    status: ok
+  - en: Roma
+    original: Rome
+    status: ok
+  - en: Serbian
+    original: Serbe
+    status: ok
+  - en: Albanian
+    original: Shqiptare
+    status: ok
+  - en: Other ethnic identity
+    original: Tjetër grup etno-kulturor
+    status: ok
+  language_at_home:
+  - en: Mixed languages
+    original: Disa gjuhë
+    status: ok
+  - en: Other language
+    original: Gjuhë tjetër
+    status: ok
+  - en: Not available
+    original: Nuk disponohet
+    status: ok
+  - en: Prefer not to answer
+    original: Preferoj të mos përgjigjem
+    status: ok
+  - en: Albanian
+    original: Shqip
+    status: ok
+  religion:
+  - en: Atheists
+    original: Ateist
+    status: ok
+  - en: Believers without denomination
+    original: Besimtarë të pacilcësuar
+    status: ok
+  - en: Christian - Catholicism
+    original: Krishterë - Katolik
+    status: ok
+  - en: Christian - Orthodoxy
+    original: Krishterë - Ortodoks
+    status: ok
+  - en: Christian - Evangelists (Protestant)
+    original: Krishterë - Ungjillore (Protestant)
+    status: ok
+  - en: Muslim
+    original: Mysliman
+    status: ok
+  - en: Muslim - Bektashism
+    original: Mysliman - Bektashi
+    status: ok
+  - en: Not available
+    original: Nuk disponohet
+    status: ok
+  - en: Prefer not to answer
+    original: Preferoj të mos përgjigjem
+    status: ok
+  - en: Other religion or faith
+    original: Tjetër besim fetar
+    status: ok
 bih/bhas_census2013:
   ethnicity:
   - en: Albanian
