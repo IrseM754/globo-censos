@@ -1,0 +1,93 @@
+﻿{
+  "@context": ["http://www.w3.org/ns/csvw",{"@language": "cs"}],
+  "url": "sldb2021_vira.csv",
+  "tableSchema": {
+    "columns": [
+	{
+      "name": "idhod",
+      "titles": "idhod",
+      "dc:description":"unikátní identifikátor údaje Veřejné databáze ČSÚ",
+      "required": true,
+      "datatype": "string"
+    }, 
+	{
+      "name": "hodnota",
+      "titles": "hodnota",
+      "dc:description":"zjištěná hodnota v numerickém formátu",
+      "required": true,
+      "datatype": "number"
+    }, 
+	{
+      "name": "ukaz_kod",
+      "titles": "ukaz_kod",
+      "dc:description":"kód ukazatele (statistické proměnné)",
+      "required": true,
+      "datatype": "string"
+    }, 
+	{
+      "name": "vira_cis",
+      "titles": "vira_cis",
+      "dc:description":"číselník pro náboženskou víru; pokud není uveden, jedná se o celkový údaj bez rozlišení náboženské víry",
+      "required": false,
+      "datatype": "string"
+    }, 
+	{
+      "name": "vira_kod",
+      "titles": "vira_kod",
+      "dc:description":"kód položky z číselníku pro náboženskou víru; pokud není uveden, jedná se o celkový údaj bez rozlišení náboženské víry",
+      "required": false,
+      "datatype": "string"
+    }, 
+	{
+      "name": "uzemi_cis",
+      "titles": "uzemi_cis",
+      "dc:description":"kód číselníku pro území",
+      "required": true,
+      "datatype": "string"
+    }, 
+	{
+      "name": "uzemi_kod",
+      "titles": "uzemi_kod",
+      "dc:description":"kód položky z číselníku pro území",
+      "required": true,
+      "datatype": "string"
+	}, 
+	{
+      "name": "sldb_rok",
+      "titles": "sldb_rok",
+      "dc:description":"rok sčítání ve formátu YYYY",
+      "required": true,
+      "datatype": "number"
+    }, 
+	{
+      "name": "sldb_datum",
+      "titles": "sldb_datum",
+      "dc:description":"rozhodné datum sčítání ve formátu YYYY-MM-DD",
+      "required": true,
+      "datatype": "date"
+    }, 
+	{
+      "name": "ukaz_txt",
+      "titles": "ukaz_txt",
+      "dc:description":"text ukazatele",
+      "required": true,
+      "datatype": "string"
+    }, 
+	{
+      "name": "vira_txt",
+      "titles": "vira_txt",
+      "dc:description":"text položky z číselníku pro náboženskou víru",
+      "required": false,
+      "datatype": "string"
+    }, 
+	{
+      "name": "uzemi_txt",
+      "titles": "uzemi_txt",
+      "dc:description":"text položky z číselníku pro území",
+      "required": true,
+      "datatype": "string"
+    }
+    ],
+    "primaryKey": "idhod"
+  }
+}

@@ -2213,6 +2213,658 @@ canada/census2021_profile:
   - en: West Asian
     original: West Asian
     status: ok
+cesko/czso_census2021:
+  ethnicity:
+  - en: ''
+    original: Afghánská celkem
+    status: needs_review
+  - en: ''
+    original: Albánská celkem
+    status: needs_review
+  - en: ''
+    original: Americká (USA) celkem
+    status: needs_review
+  - en: ''
+    original: Anglická celkem
+    status: needs_review
+  - en: ''
+    original: Arabská celkem
+    status: needs_review
+  - en: ''
+    original: Arménská celkem
+    status: needs_review
+  - en: ''
+    original: Australská celkem
+    status: needs_review
+  - en: ''
+    original: Azerbájdžánská celkem
+    status: needs_review
+  - en: ''
+    original: Baskická celkem
+    status: needs_review
+  - en: ''
+    original: Belgická celkem
+    status: needs_review
+  - en: ''
+    original: Bosenská (muslimská) celkem
+    status: needs_review
+  - en: ''
+    original: Britská celkem
+    status: needs_review
+  - en: ''
+    original: Bulharská celkem
+    status: needs_review
+  - en: ''
+    original: Běloruská celkem
+    status: needs_review
+  - en: ''
+    original: Chorvatská celkem
+    status: needs_review
+  - en: ''
+    original: Dánská celkem
+    status: needs_review
+  - en: ''
+    original: Estonská celkem
+    status: needs_review
+  - en: ''
+    original: Evropská celkem
+    status: needs_review
+  - en: ''
+    original: Finská celkem
+    status: needs_review
+  - en: ''
+    original: Francouzská celkem
+    status: needs_review
+  - en: ''
+    original: Galicijská celkem
+    status: needs_review
+  - en: ''
+    original: Gruzínská celkem
+    status: needs_review
+  - en: ''
+    original: Indická celkem
+    status: needs_review
+  - en: ''
+    original: Irská celkem
+    status: needs_review
+  - en: ''
+    original: Irácká celkem
+    status: needs_review
+  - en: ''
+    original: Islandská celkem
+    status: needs_review
+  - en: ''
+    original: Italská celkem
+    status: needs_review
+  - en: ''
+    original: Japonská celkem
+    status: needs_review
+  - en: ''
+    original: Jiná celkem
+    status: needs_review
+  - en: ''
+    original: Kanadská celkem
+    status: needs_review
+  - en: ''
+    original: Katalánská celkem
+    status: needs_review
+  - en: ''
+    original: Kazašská celkem
+    status: needs_review
+  - en: ''
+    original: Korejská celkem
+    status: needs_review
+  - en: ''
+    original: Kurdská celkem
+    status: needs_review
+  - en: ''
+    original: Kyrgyzská celkem
+    status: needs_review
+  - en: ''
+    original: Litevská celkem
+    status: needs_review
+  - en: ''
+    original: Lotyšská celkem
+    status: needs_review
+  - en: ''
+    original: Lužickosrbská celkem
+    status: needs_review
+  - en: ''
+    original: Makedonská celkem
+    status: needs_review
+  - en: ''
+    original: Maďarská celkem
+    status: needs_review
+  - en: ''
+    original: Moldavská celkem
+    status: needs_review
+  - en: ''
+    original: Mongolská celkem
+    status: needs_review
+  - en: ''
+    original: Moravská celkem
+    status: needs_review
+  - en: ''
+    original: Nizozemská celkem
+    status: needs_review
+  - en: ''
+    original: Norská celkem
+    status: needs_review
+  - en: ''
+    original: Německá celkem
+    status: needs_review
+  - en: ''
+    original: Palestinská celkem
+    status: needs_review
+  - en: ''
+    original: Polská celkem
+    status: needs_review
+  - en: ''
+    original: Portugalská celkem
+    status: needs_review
+  - en: ''
+    original: Rakouská celkem
+    status: needs_review
+  - en: ''
+    original: Romská celkem
+    status: needs_review
+  - en: ''
+    original: Rumunská celkem
+    status: needs_review
+  - en: ''
+    original: Ruská celkem
+    status: needs_review
+  - en: ''
+    original: Rusínská celkem
+    status: needs_review
+  - en: ''
+    original: Skotská celkem
+    status: needs_review
+  - en: ''
+    original: Slezská celkem
+    status: needs_review
+  - en: ''
+    original: Slovenská celkem
+    status: needs_review
+  - en: ''
+    original: Slovinská celkem
+    status: needs_review
+  - en: ''
+    original: Srbská celkem
+    status: needs_review
+  - en: ''
+    original: Syrská celkem
+    status: needs_review
+  - en: ''
+    original: Turecká celkem
+    status: needs_review
+  - en: ''
+    original: Turkmenská celkem
+    status: needs_review
+  - en: ''
+    original: Tádžická celkem
+    status: needs_review
+  - en: ''
+    original: Ukrajinská celkem
+    status: needs_review
+  - en: ''
+    original: Uzbecká celkem
+    status: needs_review
+  - en: ''
+    original: Valonská celkem
+    status: needs_review
+  - en: ''
+    original: Velšská celkem
+    status: needs_review
+  - en: ''
+    original: Vietnamská celkem
+    status: needs_review
+  - en: ''
+    original: Vlámská celkem
+    status: needs_review
+  - en: ''
+    original: Černohorská celkem
+    status: needs_review
+  - en: ''
+    original: Československá celkem
+    status: needs_review
+  - en: ''
+    original: Česká celkem
+    status: needs_review
+  - en: ''
+    original: Čečenská celkem
+    status: needs_review
+  - en: ''
+    original: Čínská celkem
+    status: needs_review
+  - en: ''
+    original: Řecká celkem
+    status: needs_review
+  - en: ''
+    original: Španělská celkem
+    status: needs_review
+  - en: ''
+    original: Švédská celkem
+    status: needs_review
+  - en: ''
+    original: Švýcarská celkem
+    status: needs_review
+  - en: ''
+    original: Židovská celkem
+    status: needs_review
+  mother_tongue:
+  - en: ''
+    original: Albánský jazyk
+    status: needs_review
+  - en: ''
+    original: Anglický jazyk
+    status: needs_review
+  - en: ''
+    original: Arabský jazyk
+    status: needs_review
+  - en: ''
+    original: Arménský jazyk
+    status: needs_review
+  - en: ''
+    original: Azerbájdžánský jazyk
+    status: needs_review
+  - en: ''
+    original: Bengálský jazyk
+    status: needs_review
+  - en: ''
+    original: Bosenský jazyk
+    status: needs_review
+  - en: ''
+    original: Bulharský jazyk
+    status: needs_review
+  - en: ''
+    original: Běloruský jazyk
+    status: needs_review
+  - en: ''
+    original: Chorvatský jazyk
+    status: needs_review
+  - en: ''
+    original: Francouzský jazyk
+    status: needs_review
+  - en: ''
+    original: Gruzínský jazyk
+    status: needs_review
+  - en: ''
+    original: Hebrejský jazyk
+    status: needs_review
+  - en: ''
+    original: Hindský jazyk
+    status: needs_review
+  - en: ''
+    original: Italský jazyk
+    status: needs_review
+  - en: ''
+    original: Japonský jazyk
+    status: needs_review
+  - en: ''
+    original: Jiný jazyk
+    status: needs_review
+  - en: ''
+    original: Kazašský jazyk
+    status: needs_review
+  - en: ''
+    original: Korejský jazyk
+    status: needs_review
+  - en: ''
+    original: Kyrgyzský jazyk
+    status: needs_review
+  - en: ''
+    original: Litevský jazyk
+    status: needs_review
+  - en: ''
+    original: Lotyšský jazyk
+    status: needs_review
+  - en: ''
+    original: Makedonský jazyk
+    status: needs_review
+  - en: ''
+    original: Maďarský jazyk
+    status: needs_review
+  - en: ''
+    original: Moldavský jazyk
+    status: needs_review
+  - en: ''
+    original: Mongolský jazyk
+    status: needs_review
+  - en: ''
+    original: Moravský jazyk
+    status: needs_review
+  - en: ''
+    original: Nezjištěno
+    status: needs_review
+  - en: ''
+    original: Nizozemský jazyk
+    status: needs_review
+  - en: ''
+    original: Not published (other or two mother tongues)
+    status: needs_review
+  - en: ''
+    original: Německý jazyk
+    status: needs_review
+  - en: ''
+    original: Osoby se dvěma mateřskými jazyky
+    status: needs_review
+  - en: ''
+    original: Paňdžábský jazyk
+    status: needs_review
+  - en: ''
+    original: Paštunský jazyk
+    status: needs_review
+  - en: ''
+    original: Perský jazyk
+    status: needs_review
+  - en: ''
+    original: Polský jazyk
+    status: needs_review
+  - en: ''
+    original: Romský jazyk
+    status: needs_review
+  - en: ''
+    original: Rumunský jazyk
+    status: needs_review
+  - en: ''
+    original: Ruský jazyk
+    status: needs_review
+  - en: ''
+    original: Rusínský jazyk
+    status: needs_review
+  - en: ''
+    original: Slezský jazyk
+    status: needs_review
+  - en: ''
+    original: Slovenský jazyk
+    status: needs_review
+  - en: ''
+    original: Slovinský jazyk
+    status: needs_review
+  - en: ''
+    original: Srbochorvatský jazyk
+    status: needs_review
+  - en: ''
+    original: Srbský jazyk
+    status: needs_review
+  - en: ''
+    original: Turecký jazyk
+    status: needs_review
+  - en: ''
+    original: Turkmenský jazyk
+    status: needs_review
+  - en: ''
+    original: Tádžický jazyk
+    status: needs_review
+  - en: ''
+    original: Ukrajinský jazyk
+    status: needs_review
+  - en: ''
+    original: Urdský jazyk
+    status: needs_review
+  - en: ''
+    original: Uzbecký jazyk
+    status: needs_review
+  - en: ''
+    original: Vietnamský jazyk
+    status: needs_review
+  - en: ''
+    original: Znakový jazyk
+    status: needs_review
+  - en: ''
+    original: Černohorský jazyk
+    status: needs_review
+  - en: ''
+    original: Český jazyk
+    status: needs_review
+  - en: ''
+    original: Čečenský jazyk
+    status: needs_review
+  - en: ''
+    original: Čínský jazyk
+    status: needs_review
+  - en: ''
+    original: Řecký jazyk
+    status: needs_review
+  - en: ''
+    original: Španělský jazyk
+    status: needs_review
+  religion:
+  - en: ''
+    original: Anglikánská církev
+    status: needs_review
+  - en: ''
+    original: Apoštolská církev
+    status: needs_review
+  - en: ''
+    original: Armáda spásy - církev
+    status: needs_review
+  - en: ''
+    original: Bahá'í víra
+    status: needs_review
+  - en: ''
+    original: Bez náboženské víry
+    status: needs_review
+  - en: ''
+    original: Bratrská jednota baptistů
+    status: needs_review
+  - en: ''
+    original: Buddhismus Diamantové cesty linie Karma Kagjü
+    status: needs_review
+  - en: ''
+    original: Církev Ježíše Krista Svatých posledních dnů v České republice
+    status: needs_review
+  - en: ''
+    original: Církev Křesťanská společenství
+    status: needs_review
+  - en: ''
+    original: Církev Nová naděje
+    status: needs_review
+  - en: ''
+    original: Církev Nový Život
+    status: needs_review
+  - en: ''
+    original: Církev Oáza
+    status: needs_review
+  - en: ''
+    original: Církev Slovo života
+    status: needs_review
+  - en: ''
+    original: Církev Svatého Řehoře Osvětitele
+    status: needs_review
+  - en: ''
+    original: Církev adventistů sedmého dne
+    status: needs_review
+  - en: ''
+    original: Církev bratrská
+    status: needs_review
+  - en: ''
+    original: Církev sjednocení (moonisté)
+    status: needs_review
+  - en: ''
+    original: Církev víry
+    status: needs_review
+  - en: ''
+    original: Církev československá husitská
+    status: needs_review
+  - en: ''
+    original: Církev řeckokatolická
+    status: needs_review
+  - en: ''
+    original: Církev římskokatolická
+    status: needs_review
+  - en: ''
+    original: Církev živého Boha
+    status: needs_review
+  - en: ''
+    original: Evangelická církev augsburského vyznání v České republice
+    status: needs_review
+  - en: ''
+    original: Evangelická církev metodistická
+    status: needs_review
+  - en: ''
+    original: Federace židovských obcí v České republice
+    status: needs_review
+  - en: ''
+    original: Hnutí Grálu
+    status: needs_review
+  - en: ''
+    original: Hnutí Nového věku (New Age)
+    status: needs_review
+  - en: ''
+    original: Jedi
+    status: needs_review
+  - en: ''
+    original: Jednota bratrská
+    status: needs_review
+  - en: ''
+    original: Jiné
+    status: needs_review
+  - en: ''
+    original: Kněžské bratrstvo svatého Pia X.
+    status: needs_review
+  - en: ''
+    original: Křesťanská církev essejská
+    status: needs_review
+  - en: ''
+    original: Křesťanské sbory
+    status: needs_review
+  - en: ''
+    original: Luterská evangelická církev a. v. v České republice
+    status: needs_review
+  - en: ''
+    original: Mezinárodní společnost pro vědomí Krišny, Hnutí Hare Krišna
+    status: needs_review
+  - en: ''
+    original: Neuvedeno
+    status: needs_review
+  - en: ''
+    original: Novoapoštolská církev v ČR
+    status: needs_review
+  - en: ''
+    original: Náboženská společnost Svědkové Jehovovi
+    status: needs_review
+  - en: ''
+    original: Náboženská společnost českých unitářů
+    status: needs_review
+  - en: ''
+    original: Obec křesťanů v České republice
+    status: needs_review
+  - en: ''
+    original: Pravoslavná církev v českých zemích
+    status: needs_review
+  - en: ''
+    original: Ruská pravoslavná církev, podvorje patriarchy moskevského a celé Rusi v České republice
+    status: needs_review
+  - en: ''
+    original: Scientologická církev
+    status: needs_review
+  - en: ''
+    original: Sith
+    status: needs_review
+  - en: ''
+    original: Slezská církev evangelická augsburského vyznání
+    status: needs_review
+  - en: ''
+    original: Společenství Josefa Zezulky
+    status: needs_review
+  - en: ''
+    original: Společenství baptistických sborů
+    status: needs_review
+  - en: ''
+    original: Společenství buddhismu v České republice
+    status: needs_review
+  - en: ''
+    original: Starokatolická církev v ČR
+    status: needs_review
+  - en: ''
+    original: Théravádový buddhismus
+    status: needs_review
+  - en: ''
+    original: Višva Nirmala Dharma
+    status: needs_review
+  - en: ''
+    original: agnosticismus
+    status: needs_review
+  - en: ''
+    original: animismus
+    status: needs_review
+  - en: ''
+    original: ateismus
+    status: needs_review
+  - en: ''
+    original: buddhismus
+    status: needs_review
+  - en: ''
+    original: deismus
+    status: needs_review
+  - en: ''
+    original: druidismus
+    status: needs_review
+  - en: ''
+    original: esoterismus
+    status: needs_review
+  - en: ''
+    original: hinduismus
+    status: needs_review
+  - en: ''
+    original: islám
+    status: needs_review
+  - en: ''
+    original: judaismus
+    status: needs_review
+  - en: ''
+    original: katolická víra (katolík)
+    status: needs_review
+  - en: ''
+    original: konfucianismus
+    status: needs_review
+  - en: ''
+    original: křesťanství
+    status: needs_review
+  - en: ''
+    original: pastafariánství
+    status: needs_review
+  - en: ''
+    original: pohanství
+    status: needs_review
+  - en: ''
+    original: protestantská/evangelická víra (protestant, evangelík)
+    status: needs_review
+  - en: ''
+    original: rastafariánství
+    status: needs_review
+  - en: ''
+    original: satanismus
+    status: needs_review
+  - en: ''
+    original: sikhismus
+    status: needs_review
+  - en: ''
+    original: taoismus
+    status: needs_review
+  - en: ''
+    original: věřící - hlásící se k církvi - název neuveden
+    status: needs_review
+  - en: ''
+    original: věřící - nehlásící se k žádné církvi ani náboženské společnosti
+    status: needs_review
+  - en: ''
+    original: zoroastrismus
+    status: needs_review
+  - en: ''
+    original: Ústředí muslimských obcí
+    status: needs_review
+  - en: ''
+    original: Českobratrská církev evangelická
+    status: needs_review
+  - en: ''
+    original: Česká hinduistická náboženská společnost
+    status: needs_review
+  - en: ''
+    original: šintoismus
+    status: needs_review
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless
