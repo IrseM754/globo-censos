@@ -30,6 +30,7 @@ ENGLISH_SOURCES = {
     "eeuu/asarb_usrc2020",                  # ASARB U.S. Religion Census: English group names
     "europa/eurostat_cens_21cob_r3",        # Eurostat API requested with lang=EN
     "europa/eurostat_cens_21ctz_r3",        # Eurostat API requested with lang=EN
+    "canada/census2021_profile",            # StatCan Census Profile 2021, English edition
 }
 
 

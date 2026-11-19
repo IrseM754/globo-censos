@@ -1,0 +1,143 @@
+"""Statistics Canada Census Profile 2021, census divisions (98-401-X2021004, CSV) -> common format.
+
+The zip is downloaded by hand (the StatCan site rejects automated clients; QUESTIONS.md Q6) and read
+directly, without unpacking. One row per census division x characteristic; column C1_COUNT_TOTAL.
+
+Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID of its "Total - ..." row
+(checked against its published name, so a reissued file with other IDs fails loudly):
+  1698 Ethnic or cultural origin (25% sample) -> culture/ethnic_origin
+
+Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
+origin is a multiple-response variable: a person may report several origins, so the published counts
+add up to more than the population, and the block lists only the origins most frequently reported at
+the Canada level (footnote 121; there is no residual item). As with the US ACS ancestry table, `value`
+keeps the published counts and share = responses / sum of the published responses in the division,
+so the shares add up to 1; the panel note states this. In two Northwest Territories regions (6101,
+6103) the listed origins add up to less than the population (local Indigenous origins not in the
+national list), so their shares overstate the listed groups (QUESTIONS.md Q19, not blocking).
+
+Counts are randomly rounded by StatCan (multiples of 5). Cells published with a symbol (x, F, ..)
+are never estimated: a division with any such cell in a block gets 'no data' for that mode (rule 3);
+none occur in the 2021 file for the blocks used here. Items with a published 0 are not written.
+
+region_id = ALT_GEO_CODE (4-digit CDUID), as in data/boundaries/CA2021_census_division.regions.csv.
+Labels are published in English (source in build_categories.ENGLISH_SOURCES).
+
+Writes data/processed/canada_statcan_census2021.parquet.
+"""
+from __future__ import annotations
+
+import sys
+import zipfile
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+
+SOURCE_ID = "canada/census2021_profile"
+RAW = schema.RAW_DIR / "canada" / "census2021_profile"
+ZIP = RAW / "98-401-X2021004_eng_CSV.zip"
+MEMBER = "98-401-X2021004_English_CSV_data.csv"
+OUT = schema.PROCESSED_DIR / "canada_statcan_census2021.parquet"
+VERSION = "CA2021"
+LEVEL = "census_division"
+YEAR = 2021
+# CHARACTERISTIC_ID of the block's total row -> (expected name prefix, layer, variable, multiple response)
+BLOCKS = {
+    1698: ("Total - Ethnic or cultural origin for the population in private households",
+           "culture", "ethnic_origin", True),
+}
+USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
+           "C1_COUNT_TOTAL", "SYMBOL"]
+
+
+def indent(name: str) -> int:
+    return len(name) - len(name.lstrip(" "))
+
+
+def read_profile(path: Path = ZIP) -> pd.DataFrame:
+    with zipfile.ZipFile(path) as z, z.open(MEMBER) as f:
+        df = pd.read_csv(f, encoding="latin-1", dtype=str, keep_default_na=False, usecols=USECOLS)
+    if set(df["GEO_LEVEL"]) != {"Census division"}:
+        raise ValueError(f"unexpected GEO_LEVEL values: {set(df['GEO_LEVEL'])}")
+    df["cid"] = df["CHARACTERISTIC_ID"].astype(int)
+    return df
+
+
+def block_items(chars: pd.DataFrame, total_id: int) -> list[tuple[int, str, bool]]:
+    """[(id, label, is_leaf)] of the items under the total row `total_id` (in profile order).
+
+    chars: one row per characteristic (cid, CHARACTERISTIC_NAME), sorted by cid. The block ends at the
+    first row not indented deeper than the total row.
+    """
+    names = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))
+    ids = sorted(names)
+    base = indent(names[total_id])
+    items = []
+    for cid in ids[ids.index(total_id) + 1:]:
+        if indent(names[cid]) <= base:
+            break
+        items.append((cid, names[cid]))
+    out = []
+    for k, (cid, name) in enumerate(items):
+        nxt = items[k + 1][1] if k + 1 < len(items) else None
+        out.append((cid, name.strip(), nxt is None or indent(nxt) <= indent(name)))
+    return out
+
+
+def transform(path: Path = ZIP) -> pd.DataFrame:
+    df = read_profile(path)
+    chars = df.drop_duplicates("cid")[["cid", "CHARACTERISTIC_NAME"]].sort_values("cid")
+    reg = pd.read_csv(schema.BOUNDARIES_DIR / "CA2021_census_division.regions.csv", dtype=str)
+    regions = list(reg.loc[reg["level"] == LEVEL, "region_id"])
+    if set(df["ALT_GEO_CODE"]) != set(regions):
+        raise ValueError("census divisions in the profile differ from the CA2021 catalogue")
+    rows = []
+    for total_id, (prefix, layer, variable, multiple) in BLOCKS.items():
+        name = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))[total_id]
+        if not name.startswith(prefix):
+            raise ValueError(f"characteristic {total_id} is '{name}', expected '{prefix}...'")
+        leaves = [(cid, lab) for cid, lab, leaf in block_items(chars, total_id) if leaf]
+        if len({lab for _, lab in leaves}) != len(leaves):
+            raise ValueError(f"{variable}: duplicate leaf labels")
+        ids = [total_id] + [cid for cid, _ in leaves]
+        sub = df[df["cid"].isin(ids)]
+        for rid, g in sub.groupby("ALT_GEO_CODE"):
+            g = g.set_index("cid")
+            if (g["SYMBOL"].str.strip() != "").any() or (g["C1_COUNT_TOTAL"] == "").any():
+                rows.append(dict(region_id=rid, level=LEVEL, boundary_version=VERSION, year=YEAR,
+                                 layer=layer, variable=variable, category=schema.NO_DATA_CATEGORY,
+                                 value=None, share=None, source_id=SOURCE_ID))
+                continue
+            vals = {lab: int(float(g.at[cid, "C1_COUNT_TOTAL"])) for cid, lab in leaves}
+            total = int(float(g.at[total_id, "C1_COUNT_TOTAL"]))
+            denom = sum(vals.values())
+            if not multiple and abs(denom - total) > max(5, 0.01 * total):
+                raise ValueError(f"{variable} {rid}: leaves {denom} vs total {total}")
+            # Multiple responses usually exceed the population (median 1.58x in 2021). Below it, the
+            # national selection misses many local origins: 2021 has two such divisions, Northwest
+            # Territories regions 6101 and 6103 (0.73x, 0.74x; QUESTIONS.md Q19). Fail on anything worse.
+            if multiple and denom < total * 0.7:
+                raise ValueError(f"{variable} {rid}: responses {denom} << population {total}")
+            if denom == 0:
+                raise ValueError(f"{variable} {rid}: empty partition")
+            rows += [dict(region_id=rid, level=LEVEL, boundary_version=VERSION, year=YEAR,
+                          layer=layer, variable=variable, category=lab, value=v,
+                          share=v / denom, source_id=SOURCE_ID)
+                     for lab, v in vals.items() if v]
+    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+
+
+def main() -> int:
+    df = transform()
+    df.to_parquet(OUT, index=False)
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    print(OUT, len(df), "rows;", d.groupby("variable")["category"].nunique().to_dict(),
+          "regions:", d.groupby("variable")["region_id"].nunique().to_dict())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

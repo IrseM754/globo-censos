@@ -261,6 +261,758 @@ bih/bhas_census2013:
   - en: Serbian
     original: Srpska
     status: ok
+canada/census2021_profile:
+  ethnic_origin:
+  - en: Abenaki
+    original: Abenaki
+    status: ok
+  - en: Acadian
+    original: Acadian
+    status: ok
+  - en: Afghan
+    original: Afghan
+    status: ok
+  - en: African American
+    original: African American
+    status: ok
+  - en: African Canadian
+    original: African Canadian
+    status: ok
+  - en: African Caribbean
+    original: African Caribbean
+    status: ok
+  - en: African Nova Scotian
+    original: African Nova Scotian
+    status: ok
+  - en: African, n.o.s.
+    original: African, n.o.s.
+    status: ok
+  - en: Akan, n.o.s.
+    original: Akan, n.o.s.
+    status: ok
+  - en: Albanian
+    original: Albanian
+    status: ok
+  - en: Albertan
+    original: Albertan
+    status: ok
+  - en: Algerian
+    original: Algerian
+    status: ok
+  - en: Algonquin
+    original: Algonquin
+    status: ok
+  - en: American
+    original: American
+    status: ok
+  - en: Amhara
+    original: Amhara
+    status: ok
+  - en: Anishinaabe, n.o.s.
+    original: Anishinaabe, n.o.s.
+    status: ok
+  - en: Arab, n.o.s.
+    original: Arab, n.o.s.
+    status: ok
+  - en: Argentinian
+    original: Argentinian
+    status: ok
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Asian, n.o.s.
+    original: Asian, n.o.s.
+    status: ok
+  - en: Assyrian
+    original: Assyrian
+    status: ok
+  - en: Atikamekw
+    original: Atikamekw
+    status: ok
+  - en: Australian
+    original: Australian
+    status: ok
+  - en: Austrian
+    original: Austrian
+    status: ok
+  - en: Azerbaijani
+    original: Azerbaijani
+    status: ok
+  - en: Azorean
+    original: Azorean
+    status: ok
+  - en: Bamileke
+    original: Bamileke
+    status: ok
+  - en: Bangladeshi
+    original: Bangladeshi
+    status: ok
+  - en: Bantu, n.o.s.
+    original: Bantu, n.o.s.
+    status: ok
+  - en: Barbadian
+    original: Barbadian
+    status: ok
+  - en: Basque
+    original: Basque
+    status: ok
+  - en: Belgian
+    original: Belgian
+    status: ok
+  - en: Bengali
+    original: Bengali
+    status: ok
+  - en: Beninese
+    original: Beninese
+    status: ok
+  - en: Berber
+    original: Berber
+    status: ok
+  - en: Black, n.o.s.
+    original: Black, n.o.s.
+    status: ok
+  - en: Blackfoot, n.o.s.
+    original: Blackfoot, n.o.s.
+    status: ok
+  - en: Bosnian
+    original: Bosnian
+    status: ok
+  - en: Brazilian
+    original: Brazilian
+    status: ok
+  - en: Breton
+    original: Breton
+    status: ok
+  - en: British Columbian
+    original: British Columbian
+    status: ok
+  - en: British Isles, n.o.s.
+    original: British Isles, n.o.s.
+    status: ok
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Burmese
+    original: Burmese
+    status: ok
+  - en: Burundian
+    original: Burundian
+    status: ok
+  - en: Byelorussian
+    original: Byelorussian
+    status: ok
+  - en: Cambodian (Khmer)
+    original: Cambodian (Khmer)
+    status: ok
+  - en: Cameroonian
+    original: Cameroonian
+    status: ok
+  - en: Canadian
+    original: Canadian
+    status: ok
+  - en: Cape Bretoner
+    original: Cape Bretoner
+    status: ok
+  - en: Caribbean, n.o.s.
+    original: Caribbean, n.o.s.
+    status: ok
+  - en: Caucasian (White), n.o.s.
+    original: Caucasian (White), n.o.s.
+    status: ok
+  - en: Celtic, n.o.s.
+    original: Celtic, n.o.s.
+    status: ok
+  - en: Central African
+    original: Central African
+    status: ok
+  - en: Central or West African, n.o.s.
+    original: Central or West African, n.o.s.
+    status: ok
+  - en: Chaldean
+    original: Chaldean
+    status: ok
+  - en: Cherokee
+    original: Cherokee
+    status: ok
+  - en: Chilean
+    original: Chilean
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Christian, n.i.e.
+    original: Christian, n.i.e.
+    status: ok
+  - en: Colombian
+    original: Colombian
+    status: ok
+  - en: Congolese
+    original: Congolese
+    status: ok
+  - en: Coptic
+    original: Coptic
+    status: ok
+  - en: Costa Rican
+    original: Costa Rican
+    status: ok
+  - en: Cree, n.o.s.
+    original: Cree, n.o.s.
+    status: ok
+  - en: Croatian
+    original: Croatian
+    status: ok
+  - en: Cuban
+    original: Cuban
+    status: ok
+  - en: Czech
+    original: Czech
+    status: ok
+  - en: Czechoslovakian, n.o.s.
+    original: Czechoslovakian, n.o.s.
+    status: ok
+  - en: Danish
+    original: Danish
+    status: ok
+  - en: Dene, n.o.s.
+    original: Dene, n.o.s.
+    status: ok
+  - en: Dominican
+    original: Dominican
+    status: ok
+  - en: Dutch
+    original: Dutch
+    status: ok
+  - en: East or Southeast Asian, n.o.s.
+    original: East or Southeast Asian, n.o.s.
+    status: ok
+  - en: Eastern European, n.o.s.
+    original: Eastern European, n.o.s.
+    status: ok
+  - en: Ecuadorian
+    original: Ecuadorian
+    status: ok
+  - en: Edo
+    original: Edo
+    status: ok
+  - en: Egyptian
+    original: Egyptian
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Eritrean
+    original: Eritrean
+    status: ok
+  - en: Estonian
+    original: Estonian
+    status: ok
+  - en: Ethiopian
+    original: Ethiopian
+    status: ok
+  - en: European, n.o.s.
+    original: European, n.o.s.
+    status: ok
+  - en: Fijian
+    original: Fijian
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: Finnish
+    original: Finnish
+    status: ok
+  - en: First Nations (North American Indian), n.o.s.
+    original: First Nations (North American Indian), n.o.s.
+    status: ok
+  - en: Flemish
+    original: Flemish
+    status: ok
+  - en: Franco Ontarian
+    original: Franco Ontarian
+    status: ok
+  - en: French Canadian
+    original: French Canadian
+    status: ok
+  - en: French, n.o.s.
+    original: French, n.o.s.
+    status: ok
+  - en: Fulani
+    original: Fulani
+    status: ok
+  - en: Gaspesian
+    original: Gaspesian
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Ghanaian
+    original: Ghanaian
+    status: ok
+  - en: Goan
+    original: Goan
+    status: ok
+  - en: Greek
+    original: Greek
+    status: ok
+  - en: Grenadian
+    original: Grenadian
+    status: ok
+  - en: Guatemalan
+    original: Guatemalan
+    status: ok
+  - en: Guinean
+    original: Guinean
+    status: ok
+  - en: Gujarati
+    original: Gujarati
+    status: ok
+  - en: Guyanese
+    original: Guyanese
+    status: ok
+  - en: Haitian
+    original: Haitian
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Hispanic, n.o.s.
+    original: Hispanic, n.o.s.
+    status: ok
+  - en: Honduran
+    original: Honduran
+    status: ok
+  - en: Hong Konger
+    original: Hong Konger
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Huron (Wendat)
+    original: Huron (Wendat)
+    status: ok
+  - en: Icelandic
+    original: Icelandic
+    status: ok
+  - en: Igbo
+    original: Igbo
+    status: ok
+  - en: Igorot
+    original: Igorot
+    status: ok
+  - en: Ilocano
+    original: Ilocano
+    status: ok
+  - en: Indian (India)
+    original: Indian (India)
+    status: ok
+  - en: Indo-Caribbean
+    original: Indo-Caribbean
+    status: ok
+  - en: Indo-Guyanese
+    original: Indo-Guyanese
+    status: ok
+  - en: Indonesian
+    original: Indonesian
+    status: ok
+  - en: Innu/Montagnais, n.o.s.
+    original: Innu/Montagnais, n.o.s.
+    status: ok
+  - en: Inuit, n.o.s.
+    original: Inuit, n.o.s.
+    status: ok
+  - en: Iranian
+    original: Iranian
+    status: ok
+  - en: Iraqi
+    original: Iraqi
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Iroquois (Haudenosaunee), n.o.s.
+    original: Iroquois (Haudenosaunee), n.o.s.
+    status: ok
+  - en: Israeli
+    original: Israeli
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Ivorian
+    original: Ivorian
+    status: ok
+  - en: Jamaican
+    original: Jamaican
+    status: ok
+  - en: Japanese
+    original: Japanese
+    status: ok
+  - en: Jatt
+    original: Jatt
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Jordanian
+    original: Jordanian
+    status: ok
+  - en: Kabyle
+    original: Kabyle
+    status: ok
+  - en: Karen
+    original: Karen
+    status: ok
+  - en: Kashmiri
+    original: Kashmiri
+    status: ok
+  - en: Kenyan
+    original: Kenyan
+    status: ok
+  - en: Korean
+    original: Korean
+    status: ok
+  - en: Kurdish
+    original: Kurdish
+    status: ok
+  - en: Laotian
+    original: Laotian
+    status: ok
+  - en: Latin, Central or South American, n.o.s.
+    original: Latin, Central or South American, n.o.s.
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Lebanese
+    original: Lebanese
+    status: ok
+  - en: Libyan
+    original: Libyan
+    status: ok
+  - en: Lithuanian
+    original: Lithuanian
+    status: ok
+  - en: Macedonian
+    original: Macedonian
+    status: ok
+  - en: Malagasy
+    original: Malagasy
+    status: ok
+  - en: Malay
+    original: Malay
+    status: ok
+  - en: Malayali
+    original: Malayali
+    status: ok
+  - en: Malaysian
+    original: Malaysian
+    status: ok
+  - en: Maliseet
+    original: Maliseet
+    status: ok
+  - en: Maltese
+    original: Maltese
+    status: ok
+  - en: Manitoban
+    original: Manitoban
+    status: ok
+  - en: Mauritian
+    original: Mauritian
+    status: ok
+  - en: Mayan
+    original: Mayan
+    status: ok
+  - en: Mennonite
+    original: Mennonite
+    status: ok
+  - en: Mexican
+    original: Mexican
+    status: ok
+  - en: Mi'kmaq, n.o.s.
+    original: Mi'kmaq, n.o.s.
+    status: ok
+  - en: Mohawk
+    original: Mohawk
+    status: ok
+  - en: Moldovan
+    original: Moldovan
+    status: ok
+  - en: Mongolian
+    original: Mongolian
+    status: ok
+  - en: Moroccan
+    original: Moroccan
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: Métis
+    original: Métis
+    status: ok
+  - en: Nepali
+    original: Nepali
+    status: ok
+  - en: New Brunswicker
+    original: New Brunswicker
+    status: ok
+  - en: New Zealander
+    original: New Zealander
+    status: ok
+  - en: Newfoundlander
+    original: Newfoundlander
+    status: ok
+  - en: Nicaraguan
+    original: Nicaraguan
+    status: ok
+  - en: Nigerian
+    original: Nigerian
+    status: ok
+  - en: Norman
+    original: Norman
+    status: ok
+  - en: North African, n.o.s.
+    original: North African, n.o.s.
+    status: ok
+  - en: North American Indigenous, n.o.s.
+    original: North American Indigenous, n.o.s.
+    status: ok
+  - en: North American, n.o.s.
+    original: North American, n.o.s.
+    status: ok
+  - en: Northern European, n.o.s.
+    original: Northern European, n.o.s.
+    status: ok
+  - en: Northern Irish
+    original: Northern Irish
+    status: ok
+  - en: Norwegian
+    original: Norwegian
+    status: ok
+  - en: Nova Scotian
+    original: Nova Scotian
+    status: ok
+  - en: Oji-Cree
+    original: Oji-Cree
+    status: ok
+  - en: Ojibway
+    original: Ojibway
+    status: ok
+  - en: Ontarian
+    original: Ontarian
+    status: ok
+  - en: Oromo
+    original: Oromo
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: Palestinian
+    original: Palestinian
+    status: ok
+  - en: Paraguayan
+    original: Paraguayan
+    status: ok
+  - en: Pashtun
+    original: Pashtun
+    status: ok
+  - en: Pennsylvania Dutch
+    original: Pennsylvania Dutch
+    status: ok
+  - en: Persian
+    original: Persian
+    status: ok
+  - en: Peruvian
+    original: Peruvian
+    status: ok
+  - en: Plains Cree
+    original: Plains Cree
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Prince Edward Islander
+    original: Prince Edward Islander
+    status: ok
+  - en: Punjabi
+    original: Punjabi
+    status: ok
+  - en: Qalipu Mi'kmaq
+    original: Qalipu Mi'kmaq
+    status: ok
+  - en: Québécois
+    original: Québécois
+    status: ok
+  - en: Roma
+    original: Roma
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Rwandan
+    original: Rwandan
+    status: ok
+  - en: Salvadorean
+    original: Salvadorean
+    status: ok
+  - en: Saskatchewanian
+    original: Saskatchewanian
+    status: ok
+  - en: Saulteaux
+    original: Saulteaux
+    status: ok
+  - en: Scottish
+    original: Scottish
+    status: ok
+  - en: Senegalese
+    original: Senegalese
+    status: ok
+  - en: Serbian
+    original: Serbian
+    status: ok
+  - en: Sicilian
+    original: Sicilian
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
+  - en: Singaporean
+    original: Singaporean
+    status: ok
+  - en: Sinhalese
+    original: Sinhalese
+    status: ok
+  - en: Slavic, n.o.s.
+    original: Slavic, n.o.s.
+    status: ok
+  - en: Slovak
+    original: Slovak
+    status: ok
+  - en: Slovenian
+    original: Slovenian
+    status: ok
+  - en: Somali
+    original: Somali
+    status: ok
+  - en: South African
+    original: South African
+    status: ok
+  - en: South Asian, n.o.s.
+    original: South Asian, n.o.s.
+    status: ok
+  - en: Southern or East African, n.o.s.
+    original: Southern or East African, n.o.s.
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Sri Lankan
+    original: Sri Lankan
+    status: ok
+  - en: St. Lucian
+    original: St. Lucian
+    status: ok
+  - en: Sudanese
+    original: Sudanese
+    status: ok
+  - en: Swedish
+    original: Swedish
+    status: ok
+  - en: Swiss
+    original: Swiss
+    status: ok
+  - en: Syrian
+    original: Syrian
+    status: ok
+  - en: Taiwanese
+    original: Taiwanese
+    status: ok
+  - en: Tajik
+    original: Tajik
+    status: ok
+  - en: Tamil
+    original: Tamil
+    status: ok
+  - en: Tanzanian
+    original: Tanzanian
+    status: ok
+  - en: Telugu
+    original: Telugu
+    status: ok
+  - en: Thai
+    original: Thai
+    status: ok
+  - en: Tibetan
+    original: Tibetan
+    status: ok
+  - en: Tigrinya
+    original: Tigrinya
+    status: ok
+  - en: Trinidadian/Tobagonian
+    original: Trinidadian/Tobagonian
+    status: ok
+  - en: Tunisian
+    original: Tunisian
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Ugandan
+    original: Ugandan
+    status: ok
+  - en: Ukrainian
+    original: Ukrainian
+    status: ok
+  - en: United Empire Loyalist
+    original: United Empire Loyalist
+    status: ok
+  - en: Uruguayan
+    original: Uruguayan
+    status: ok
+  - en: Venezuelan
+    original: Venezuelan
+    status: ok
+  - en: Vietnamese
+    original: Vietnamese
+    status: ok
+  - en: Vincentian
+    original: Vincentian
+    status: ok
+  - en: Welsh
+    original: Welsh
+    status: ok
+  - en: West Indian, n.o.s.
+    original: West Indian, n.o.s.
+    status: ok
+  - en: West or Central Asian or Middle Eastern, n.o.s.
+    original: West or Central Asian or Middle Eastern, n.o.s.
+    status: ok
+  - en: Western European, n.o.s.
+    original: Western European, n.o.s.
+    status: ok
+  - en: Woodland Cree
+    original: Woodland Cree
+    status: ok
+  - en: Yemeni
+    original: Yemeni
+    status: ok
+  - en: Yoruba
+    original: Yoruba
+    status: ok
+  - en: Yugoslavian, n.o.s.
+    original: Yugoslavian, n.o.s.
+    status: ok
+  - en: Zimbabwean
+    original: Zimbabwean
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless
