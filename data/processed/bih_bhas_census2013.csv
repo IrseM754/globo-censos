@@ -1,0 +1,1222 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Bošnjak/Bošnjakinja,1769592.0,0.5011363124685124,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Srbin/Srpkinja,1086733.0,0.3077553290576833,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Hrvat/Hrvatica,544780.0,0.15427795803021047,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Bosanac/Bosanka,37110.0,0.010509297372335824,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Rom/Romkinja,12583.0,0.0035634192626273695,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Musliman/Muslimanka,12121.0,0.0034325840326079908,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Bosanac i Hercegovac/Bosanka i Hercegovka,11406.0,0.0032301009385303807,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Albanac/Albanka,2659.0,0.0007530105554578539,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Jugosloven/Jugoslovenka,2570.0,0.0007278063661251164,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Ukrajinac/Ukrajinka,2331.0,0.0006601232060068663,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Crnogorac/Crnogorka,1883.0,0.0005332526799274686,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Turčin/Turkinja,1108.0,0.0003137779975356533,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Slovenac/Slovenka,937.0,0.00026535197084016893,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Pravoslavac/Pravoslavka,826.0,0.00023391753245888955,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Makedonac/Makedonka,738.0,0.00020899653626472214,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Ostali,10267.0,0.0029075439536990545,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Ne izjašnjava se,27055.0,0.007661790364013628,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,culture,ethnicity,Nepoznato,6460.0,0.001829427675162744,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Bošnjak/Bošnjakinja,1562372.0,0.7040185290327232,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Srbin/Srpkinja,56550.0,0.025481926082136966,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Hrvat/Hrvatica,497883.0,0.22435044745451105,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac/Bosanka,35687.0,0.01608087526247961,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Rom/Romkinja,10036.0,0.004522309640324078,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Musliman/Muslimanka,10222.0,0.004606122872000072,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac i Hercegovac/Bosanka i Hercegovka,11160.0,0.0050287939005596565,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Albanac/Albanka,2404.0,0.0010832634889736033,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Jugosloven/Jugoslovenka,881.0,0.00039698632852984384,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Ukrajinac/Ukrajinka,78.0,3.5147484251223404e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Crnogorac/Crnogorka,696.0,0.0003136237056263011,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Turčin/Turkinja,1097.0,0.0004943178233793856,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Slovenac/Slovenka,398.0,0.00017934229143572967,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Pravoslavac/Pravoslavka,191.0,8.606627553825218e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Makedonac/Makedonka,301.0,0.0001356332405079262,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Ostali,6687.0,0.0030132208613837296,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Ne izjašnjava se,18344.0,0.008265967321851822,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,culture,ethnicity,Nepoznato,4233.0,0.001907426933787547,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Bošnjak/Bošnjakinja,171839.0,0.1398858536513888,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Srbin/Srpkinja,1001299.0,0.8151092905294023,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Hrvat/Hrvatica,29645.0,0.024132566713583187,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac/Bosanka,1249.0,0.001016750744653918,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Rom/Romkinja,2057.0,0.0016745046291057723,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Musliman/Muslimanka,1730.0,0.0014083096783436976,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac i Hercegovac/Bosanka i Hercegovka,196.0,0.0001595541600898062,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Albanac/Albanka,150.0,0.0001221077755789333,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Jugosloven/Jugoslovenka,1622.0,0.0013203920799268656,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Ukrajinac/Ukrajinka,2252.0,0.0018332447373583854,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Crnogorac/Crnogorka,1156.0,0.0009410439237949794,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Turčin/Turkinja,8.0,6.51241469754311e-06,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Slovenac/Slovenka,530.0,0.00043144747371223107,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Pravoslavac/Pravoslavka,583.0,0.00047459222108345414,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Makedonac/Makedonka,412.0,0.0003353893569234702,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Ostali,3379.0,0.002750681157874771,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Ne izjašnjava se,8189.0,0.006666270494772566,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,culture,ethnicity,Nepoznato,2127.0,0.0017314882577092745,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Bošnjak/Bošnjakinja,35381.0,0.42364337372479527,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Srbin/Srpkinja,28884.0,0.3458498970257196,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Hrvat/Hrvatica,17252.0,0.2065711959385028,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac/Bosanka,174.0,0.002083433114612769,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Rom/Romkinja,490.0,0.005867139230806073,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Musliman/Muslimanka,169.0,0.0020235643469514826,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Bosanac i Hercegovac/Bosanka i Hercegovka,50.0,0.0005986876766128646,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Albanac/Albanka,105.0,0.0012572441208870157,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Jugosloven/Jugoslovenka,67.0,0.0008022414866612385,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Ukrajinac/Ukrajinka,1.0,1.1973753532257291e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Crnogorac/Crnogorka,31.0,0.00037118635949997603,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Turčin/Turkinja,3.0,3.5921260596771874e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Slovenac/Slovenka,9.0,0.00010776378179031562,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Pravoslavac/Pravoslavka,52.0,0.0006226351836773792,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Makedonac/Makedonka,25.0,0.0002993438383064323,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Ostali,201.0,0.002406724459983716,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Ne izjašnjava se,522.0,0.006250299343838307,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,culture,ethnicity,Nepoznato,100.0,0.0011973753532257291,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Islamska,1790454.0,0.5070442877253616,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Pravoslavna,1085760.0,0.30747978213385463,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Katolička,536333.0,0.15188582558870897,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Muslimanska,22068.0,0.006249506181964618,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Rimokatolička,6799.0,0.0019254301491380026,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Srpska,3898.0,0.0011038868541461883,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Jehovini svjedoci,1171.0,0.0003316191652655686,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Grkokatolička,982.0,0.0002780956620758227,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Protestant,655.0,0.00018549150576340517,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Romska,612.0,0.00017331420080489153,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Hrišćanska,567.0,0.00016057050956923776,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Bošnjačka,411.0,0.00011639237995230461,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Hrvat,275.0,7.787811310677316e-05,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Adventistička,193.0,5.465627574402625e-05,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Bosanac,154.0,4.361174333979297e-05,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Agnostik,10816.0,0.003063016986774031,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Ateist,27853.0,0.007887778488592555,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Ostali,2870.0,0.0008127643076961417,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Ne izjašnjava se,32700.0,0.009260415631241754,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,religion,religion,Nepoznato,6588.0,0.0018656763968997148,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Islamska,1581868.0,0.7128035976604392,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Pravoslavna,57120.0,0.025738773082434368,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Katolička,490450.0,0.22100107244887843,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Muslimanska,20212.0,0.009107704508791377,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Rimokatolička,5515.0,0.0024851073800704754,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Srpska,465.0,0.00020953307918998568,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Jehovini svjedoci,844.0,0.0003803138039491353,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Grkokatolička,26.0,1.1715828083741134e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Protestant,550.0,0.00024783482484837016,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Romska,392.0,0.00017663863880102018,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Hrišćanska,241.0,0.00010859671416083128,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Bošnjačka,302.0,0.0001360838492803778,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Hrvat,231.0,0.00010409062643631546,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Adventistička,35.0,1.5771307035805372e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Bosanac,142.0,6.398644568812465e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Agnostik,9425.0,0.004246987680356161,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Ateist,21508.0,0.009691693477888627,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Ostali,1930.0,0.0008696749308315534,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Ne izjašnjava se,23672.0,0.010666810861473851,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,religion,religion,Nepoznato,4292.0,0.0019340128513621903,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Islamska,172742.0,0.140620942460374,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Pravoslavna,999802.0,0.8138906549291246,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Katolička,28883.0,0.023512259213642205,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Muslimanska,1667.0,0.0013570244126005456,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Rimokatolička,1066.0,0.0008677792584476195,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Srpska,3279.0,0.0026692759741554824,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Jehovini svjedoci,317.0,0.00025805443239014573,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Grkokatolička,955.0,0.0007774195045192088,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Protestant,91.0,7.407871718455288e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Romska,207.0,0.000168508730298928,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Hrišćanska,312.0,0.0002539841732041813,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Bošnjačka,103.0,8.384733923086754e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Hrvat,37.0,3.0119917976136885e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Adventistička,158.0,0.00012862019027647643,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Bosanac,10.0,8.140518371928888e-06,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Agnostik,1288.0,0.0010484987663044408,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Ateist,6014.0,0.004895707748878033,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Ostali,901.0,0.0007334607053107927,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Ne izjašnjava se,8392.0,0.0068315230177227225,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,religion,religion,Nepoznato,2199.0,0.0017900999899871624,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Islamska,35844.0,0.4291872216102304,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Pravoslavna,28838.0,0.3452991043632358,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Katolička,17000.0,0.20355381004837397,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Muslimanska,189.0,0.0022630394175966284,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Rimokatolička,218.0,0.0026102782700320897,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Srpska,154.0,0.0018439580439676229,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Jehovini svjedoci,10.0,0.00011973753532257291,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Grkokatolička,1.0,1.1973753532257291e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Protestant,14.0,0.00016763254945160208,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Romska,13.0,0.0001556587959193448,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Hrišćanska,14.0,0.00016763254945160208,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Bošnjačka,6.0,7.184252119354375e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Hrvat,7.0,8.381627472580104e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Bosanac,2.0,2.3947507064514583e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Agnostik,103.0,0.0012332966138225011,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Ateist,331.0,0.0039633124191771636,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Ostali,39.0,0.00046697638775803436,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Ne izjašnjava se,636.0,0.007615307246515638,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,religion,religion,Nepoznato,97.0,0.0011614540926289574,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bosanski,1866585.0,0.5286040645578406,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Srpski,1086027.0,0.30755539470185284,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Hrvatski,515481.0,0.1459806822632456,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Srpsko-Hrvatski,27299.0,0.007730889489824729,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Romski,5766.0,0.0016328916369951056,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Albanski,2420.0,0.0006853273953396038,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatsko-Srpski,1897.0,0.0005372173838674498,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Turski,1233.0,0.00034917713985691386,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Hrvatsko-Srpski,1195.0,0.00033841580059125063,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bošnjački,1167.0,0.0003304863927112883,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Ukrajinski,1081.0,0.000306131782794261,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bosansko-Srpsko-Hrvatski,890.0,0.00025204189332737496,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatski,714.0,0.00020219990093904013,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Bosanskohercegovački,636.0,0.00018011083613057356,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Njemački,632.0,0.00017897806357629323,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Ostali,10649.0,0.003015723732632827,bih/bhas_census2013
+BA,NUTS0,NUTS2024,2013,language,mother_tongue,Nepoznato,7487.0,0.0021202670284742207,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanski,1656461.0,0.7464158578239202,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Srpski,43845.0,0.019756941628139617,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatski,478624.0,0.21567217310586603,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Srpsko-Hrvatski,14704.0,0.006625751390128063,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Romski,4138.0,0.0018646191004046467,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Albanski,2215.0,0.0009980984309802543,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatsko-Srpski,1856.0,0.0008363298816701363,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Turski,1222.0,0.0005506439199358333,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatsko-Srpski,789.0,0.0003555303214642983,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bošnjački,876.0,0.0003947332846675859,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Ukrajinski,54.0,2.4332873712385434e-05,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Srpsko-Hrvatski,857.0,0.00038617171799100583,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatski,705.0,0.00031767918457836536,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanskohercegovački,596.0,0.00026856282838114295,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Njemački,440.0,0.00019826785987869612,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Ostali,7181.0,0.003235821594974811,bih/bhas_census2013
+BA01,NUTS2,NUTS2024,2013,language,mother_tongue,Nepoznato,4657.0,0.002098485053307018,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanski,173764.0,0.1414529034379851,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Srpski,1013178.0,0.8247794123034167,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatski,20104.0,0.016365698134925836,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Srpsko-Hrvatski,11927.0,0.009709196262199585,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Romski,1390.0,0.0011315320536981154,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Albanski,144.0,0.00011722346455577598,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatsko-Srpski,31.0,2.5235606952979553e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Turski,7.0,5.698362860350222e-06,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatsko-Srpski,386.0,0.00031422400915645505,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bošnjački,279.0,0.00022712046257681597,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Ukrajinski,1026.0,0.0008352171849599039,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Srpsko-Hrvatski,27.0,2.1979399604207997e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatski,8.0,6.51241469754311e-06,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanskohercegovački,35.0,2.8491814301751105e-05,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Njemački,171.0,0.00013920286415998397,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Ostali,3254.0,0.00264892467822566,bih/bhas_census2013
+BA02,NUTS2,NUTS2024,2013,language,mother_tongue,Nepoznato,2692.0,0.0021914275457232566,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanski,36360.0,0.43536567843287516,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Srpski,29004.0,0.3472867474495905,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatski,16753.0,0.20059629292590642,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Srpsko-Hrvatski,668.0,0.007998467359547871,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Romski,238.0,0.0028497533406772356,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Albanski,61.0,0.0007303989654676948,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatsko-Srpski,10.0,0.00011973753532257291,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Turski,4.0,4.7895014129029165e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Hrvatsko-Srpski,20.0,0.00023947507064514583,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bošnjački,12.0,0.0001436850423870875,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Ukrajinski,1.0,1.1973753532257291e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Srpsko-Hrvatski,6.0,7.184252119354375e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bosansko-Hrvatski,1.0,1.1973753532257291e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Bosanskohercegovački,5.0,5.986876766128646e-05,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Njemački,21.0,0.0002514488241774031,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Ostali,214.0,0.0025623832559030606,bih/bhas_census2013
+BA03,NUTS2,NUTS2024,2013,language,mother_tongue,Nepoznato,138.0,0.0016523779874515062,bih/bhas_census2013
+SI,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SK,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+UA,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+XK,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AL,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CY,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EE,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FR,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HR,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IE,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IS,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IT,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LI,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LT,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LU,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LV,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ME,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+MK,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+MT,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RS,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE,NUTS0,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITC4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF5,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITF6,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITG1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITG2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITH1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITH2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITH3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITH4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITH5,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITI1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITI2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITI3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITI4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LI00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LT01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LT02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LU00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+LV00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ME00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+MK00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+MT00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL13,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL34,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL35,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL36,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NL42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO06,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO0A,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO07,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO08,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO09,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+NO0B,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL43,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL51,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL52,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL61,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL62,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL63,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL71,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL72,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL81,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL82,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL84,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL91,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PL92,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT15,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT19,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT1A,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT1B,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT1C,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT1D,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT20,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+PT30,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RO42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RS11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RS12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RS21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+RS22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SE33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SI03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SI04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SK01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SK02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SK03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SK04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR10,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR51,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR52,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR61,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR62,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR63,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR71,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES13,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES24,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES30,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES43,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES51,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES52,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR72,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR81,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR82,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR83,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TR90,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRA1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRA2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRB1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRB2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRC1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES53,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES61,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES62,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES63,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES64,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES70,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI19,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI1B,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI1C,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRC2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+TRC3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI1D,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FI20,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FR10,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRB0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRC1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRC2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRD1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRD2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRE1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRE2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRF1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRF2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRF3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRG0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRH0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRI1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRI2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRI3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRJ1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRJ2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRK1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRK2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRL0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRM0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRY1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRY2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRY3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRY4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+FRY5,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HR02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HR03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HR05,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HR06,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+XK00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+HU33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IE04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IE05,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IE06,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+IS00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITC1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITC2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ITC3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AL01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AL02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AL03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT13,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+AT34,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE10,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE24,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE25,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE34,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BE35,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG31,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK05,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EE00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL30,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL43,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL51,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL52,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL53,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL54,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL61,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL62,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL63,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL64,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+EL65,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+ES12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG32,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG33,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG34,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG41,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+BG42,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH05,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH06,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CH07,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CY00,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ03,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ04,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ05,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ06,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ07,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+CZ08,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE11,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE12,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE13,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE14,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE21,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE22,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE23,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE24,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE25,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE26,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE27,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE30,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE40,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE50,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE60,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE71,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE72,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE73,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE80,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE91,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE92,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE93,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DE94,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEA1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEA2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEA3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEA4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEA5,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEB1,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEB2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEB3,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEC0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DED2,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DED4,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DED5,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEE0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEF0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DEG0,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK01,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+DK02,NUTS2,NUTS2024,2013,culture,ethnicity,no data,,,bih/bhas_census2013
+SI,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SK,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+UA,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+XK,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AL,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CY,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EE,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FR,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HR,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IE,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IS,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IT,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LI,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LT,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LU,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LV,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ME,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+MK,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+MT,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RS,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE,NUTS0,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITC4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF5,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITF6,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITG1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITG2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITH1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITH2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITH3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITH4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITH5,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITI1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITI2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITI3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITI4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LI00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LT01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LT02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LU00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+LV00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ME00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+MK00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+MT00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL13,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL34,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL35,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL36,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NL42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO06,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO0A,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO07,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO08,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO09,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+NO0B,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL43,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL51,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL52,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL61,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL62,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL63,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL71,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL72,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL81,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL82,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL84,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL91,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PL92,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT15,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT19,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT1A,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT1B,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT1C,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT1D,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT20,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+PT30,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RO42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RS11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RS12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RS21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+RS22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SE33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SI03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SI04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SK01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SK02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SK03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SK04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR10,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR51,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR52,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR61,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR62,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR63,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR71,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES13,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES24,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES30,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES43,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES51,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES52,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR72,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR81,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR82,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR83,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TR90,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRA1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRA2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRB1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRB2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRC1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES53,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES61,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES62,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES63,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES64,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES70,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI19,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI1B,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI1C,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRC2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+TRC3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI1D,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FI20,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FR10,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRB0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRC1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRC2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRD1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRD2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRE1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRE2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRF1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRF2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRF3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRG0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRH0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRI1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRI2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRI3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRJ1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRJ2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRK1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRK2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRL0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRM0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRY1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRY2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRY3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRY4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+FRY5,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HR02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HR03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HR05,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HR06,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+XK00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+HU33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IE04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IE05,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IE06,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+IS00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITC1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITC2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ITC3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AL01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AL02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AL03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT13,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+AT34,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE10,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE24,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE25,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE34,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BE35,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG31,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK05,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EE00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL30,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL43,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL51,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL52,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL53,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL54,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL61,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL62,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL63,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL64,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+EL65,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+ES12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG32,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG33,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG34,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG41,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+BG42,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH05,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH06,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CH07,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CY00,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ03,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ04,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ05,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ06,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ07,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+CZ08,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE11,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE12,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE13,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE14,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE21,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE22,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE23,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE24,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE25,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE26,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE27,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE30,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE40,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE50,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE60,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE71,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE72,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE73,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE80,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE91,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE92,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE93,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DE94,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEA1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEA2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEA3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEA4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEA5,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEB1,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEB2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEB3,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEC0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DED2,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DED4,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DED5,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEE0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEF0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DEG0,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK01,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+DK02,NUTS2,NUTS2024,2013,religion,religion,no data,,,bih/bhas_census2013
+SI,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SK,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+UA,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+XK,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AL,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CY,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EE,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FR,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HR,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IE,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IS,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IT,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LI,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LT,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LU,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LV,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ME,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+MK,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+MT,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RS,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE,NUTS0,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITC4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF5,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITF6,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITG1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITG2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITH1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITH2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITH3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITH4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITH5,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITI1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITI2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITI3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITI4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LI00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LT01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LT02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LU00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+LV00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ME00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+MK00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+MT00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL13,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL34,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL35,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL36,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NL42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO06,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO0A,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO07,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO08,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO09,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+NO0B,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL43,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL51,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL52,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL61,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL62,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL63,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL71,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL72,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL81,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL82,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL84,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL91,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PL92,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT15,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT19,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT1A,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT1B,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT1C,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT1D,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT20,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+PT30,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RO42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RS11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RS12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RS21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+RS22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SE33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SI03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SI04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SK01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SK02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SK03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+SK04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR10,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR51,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR52,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR61,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR62,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR63,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR71,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES13,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES24,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES30,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES43,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES51,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES52,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR72,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR81,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR82,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR83,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TR90,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRA1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRA2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRB1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRB2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRC1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES53,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES61,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES62,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES63,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES64,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES70,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI19,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI1B,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI1C,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRC2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+TRC3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI1D,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FI20,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FR10,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRB0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRC1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRC2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRD1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRD2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRE1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRE2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRF1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRF2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRF3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRG0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRH0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRI1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRI2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRI3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRJ1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRJ2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRK1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRK2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRL0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRM0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRY1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRY2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRY3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRY4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+FRY5,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HR02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HR03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HR05,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HR06,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+XK00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+HU33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IE04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IE05,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IE06,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+IS00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITC1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITC2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ITC3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AL01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AL02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AL03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT13,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+AT34,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE10,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE24,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE25,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE34,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BE35,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG31,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK05,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EE00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL30,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL43,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL51,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL52,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL53,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL54,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL61,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL62,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL63,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL64,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+EL65,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+ES12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG32,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG33,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG34,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG41,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+BG42,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH05,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH06,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CH07,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CY00,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ03,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ04,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ05,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ06,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ07,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+CZ08,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE11,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE12,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE13,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE14,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE21,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE22,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE23,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE24,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE25,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE26,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE27,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE30,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE40,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE50,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE60,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE71,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE72,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE73,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE80,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE91,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE92,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE93,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DE94,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEA1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEA2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEA3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEA4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEA5,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEB1,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEB2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEB3,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEC0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DED2,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DED4,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DED5,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEE0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEF0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DEG0,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK01,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013
+DK02,NUTS2,NUTS2024,2013,language,mother_tongue,no data,,,bih/bhas_census2013

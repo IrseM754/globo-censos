@@ -1,3 +1,172 @@
+bih/bhas_census2013:
+  ethnicity:
+  - en: Albanian
+    original: Albanac/Albanka
+    status: ok
+  - en: Bosnian and Herzegovinian
+    original: Bosanac i Hercegovac/Bosanka i Hercegovka
+    status: ok
+  - en: Bosnian
+    original: Bosanac/Bosanka
+    status: ok
+  - en: Bosniak
+    original: Bošnjak/Bošnjakinja
+    status: ok
+  - en: Montenegrin
+    original: Crnogorac/Crnogorka
+    status: ok
+  - en: Croat
+    original: Hrvat/Hrvatica
+    status: ok
+  - en: Yugoslav
+    original: Jugosloven/Jugoslovenka
+    status: ok
+  - en: Macedonian
+    original: Makedonac/Makedonka
+    status: ok
+  - en: Muslim
+    original: Musliman/Muslimanka
+    status: ok
+  - en: Undeclared
+    original: Ne izjašnjava se
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Others
+    original: Ostali
+    status: ok
+  - en: Orthodox
+    original: Pravoslavac/Pravoslavka
+    status: ok
+  - en: Romani
+    original: Rom/Romkinja
+    status: ok
+  - en: Slovenian
+    original: Slovenac/Slovenka
+    status: ok
+  - en: Serb
+    original: Srbin/Srpkinja
+    status: ok
+  - en: Turk
+    original: Turčin/Turkinja
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinac/Ukrajinka
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Bosnian-Croatian
+    original: Bosansko-Hrvatski
+    status: ok
+  - en: Bosnian-Croatian-Serbian
+    original: Bosansko-Hrvatsko-Srpski
+    status: ok
+  - en: Bosnian-Serbian-Croatian
+    original: Bosansko-Srpsko-Hrvatski
+    status: ok
+  - en: Bosnian-Herzegovinian
+    original: Bosanskohercegovački
+    status: ok
+  - en: Bosniak
+    original: Bošnjački
+    status: ok
+  - en: Croatian
+    original: Hrvatski
+    status: ok
+  - en: Croato-Serbian
+    original: Hrvatsko-Srpski
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: German
+    original: Njemački
+    status: ok
+  - en: Other
+    original: Ostali
+    status: ok
+  - en: Romani
+    original: Romski
+    status: ok
+  - en: Serbian
+    original: Srpski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srpsko-Hrvatski
+    status: ok
+  - en: Turkish
+    original: Turski
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinski
+    status: ok
+  religion:
+  - en: Adventist
+    original: Adventistička
+    status: ok
+  - en: Agnostic
+    original: Agnostik
+    status: ok
+  - en: Atheist
+    original: Ateist
+    status: ok
+  - en: Bosnian
+    original: Bosanac
+    status: ok
+  - en: Bosniak
+    original: Bošnjačka
+    status: ok
+  - en: Greek Catholic
+    original: Grkokatolička
+    status: ok
+  - en: Christian
+    original: Hrišćanska
+    status: ok
+  - en: Croat
+    original: Hrvat
+    status: ok
+  - en: Islam
+    original: Islamska
+    status: ok
+  - en: Jehovah's Witnesses
+    original: Jehovini svjedoci
+    status: ok
+  - en: Catholic
+    original: Katolička
+    status: ok
+  - en: Muslim
+    original: Muslimanska
+    status: ok
+  - en: Undeclared
+    original: Ne izjašnjava se
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Others
+    original: Ostali
+    status: ok
+  - en: Orthodox
+    original: Pravoslavna
+    status: ok
+  - en: Protestant
+    original: Protestant
+    status: ok
+  - en: Roman Catholic
+    original: Rimokatolička
+    status: ok
+  - en: Romani
+    original: Romska
+    status: ok
+  - en: Serbian
+    original: Srpska
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless

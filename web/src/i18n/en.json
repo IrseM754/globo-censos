@@ -62,7 +62,9 @@
   "sourcekind.estonia/stat_census2021": "census {year}",
   "sourcekind.latvija/csp_register": "population register, 1 Jan {year}",
   "sourcekind.eslovenia/surs_census2002": "census {year}",
+  "sourcekind.bih/bhas_census2013": "census {year}",
   "note.makstat2021_nuts3": "Statistical regions: aggregated from the 80 municipalities as published (exact sums). Source: State Statistical Office of the Republic of North Macedonia, Census 2021.",
   "note.surs2002_regions": "2002 statistical regions: Zasavska, Posavska (then Spodnjeposavska), Savinjska and Osrednjeslovenska had different boundaries in 2002 (municipalities moved between regions in 2015). Source: Statistical Office of the Republic of Slovenia (SURS), Census 2002.",
-  "note.surs2002_nuts3": "Shown only for the 8 regions whose 2002 municipalities are the same as today (checked against the census 2002 population recalculated to current municipalities). Source: Statistical Office of the Republic of Slovenia (SURS), Census 2002."
+  "note.surs2002_nuts3": "Shown only for the 8 regions whose 2002 municipalities are the same as today (checked against the census 2002 population recalculated to current municipalities). Source: Statistical Office of the Republic of Slovenia (SURS), Census 2002.",
+  "note.bhas2013": "Final results published by the Agency for Statistics of Bosnia and Herzegovina (BHAS) in 2016; the Republika Srpska authorities did not accept the methodology used to process them. Labels as published in the census (Bosnian edition; the Croatian and Serbian editions use the same English labels). Source: BHAS, Census 2013."
 }
