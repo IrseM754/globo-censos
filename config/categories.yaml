@@ -6117,6 +6117,29 @@ kosovo/kas_census2024:
   - en: Others
     original: Të tjerë
     status: ok
+latvija/csp_census2011:
+  language_at_home:
+  - en: Belarusian
+    original: Baltkrievu
+    status: ok
+  - en: Other
+    original: Cita valoda
+    status: ok
+  - en: Russian
+    original: Krievu
+    status: ok
+  - en: Latvian
+    original: Latviešu
+    status: ok
+  - en: Lithuanian
+    original: Lietuviešu
+    status: ok
+  - en: Polish
+    original: Poļu
+    status: ok
+  - en: Ukrainian
+    original: Ukraiņu
+    status: ok
 latvija/csp_register:
   citizenship:
   - en: Other citizenship
