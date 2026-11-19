@@ -262,6 +262,13 @@ bih/bhas_census2013:
     original: Srpska
     status: ok
 canada/census2021_profile:
+  citizenship:
+  - en: Canadian citizens
+    original: Canadian citizens
+    status: ok
+  - en: Not Canadian citizens
+    original: Not Canadian citizens
+    status: ok
   ethnic_origin:
   - en: Abenaki
     original: Abenaki
@@ -1012,6 +1019,172 @@ canada/census2021_profile:
     status: ok
   - en: Zimbabwean
     original: Zimbabwean
+    status: ok
+  immigrant_place_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Algeria
+    original: Algeria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnia and Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazil
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo, Democratic Republic of the
+    original: Congo, Democratic Republic of the
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Ethiopia
+    original: Ethiopia
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Guyana
+    original: Guyana
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Korea, South
+    original: Korea, South
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Oceania and other places of birth
+    original: Oceania and other places of birth
+    status: ok
+  - en: Other places of birth in Africa
+    original: Other places of birth in Africa
+    status: ok
+  - en: Other places of birth in Americas
+    original: Other places of birth in Americas
+    status: ok
+  - en: Other places of birth in Asia
+    original: Other places of birth in Asia
+    status: ok
+  - en: Other places of birth in Europe
+    original: Other places of birth in Europe
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa, Republic of
+    original: South Africa, Republic of
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Taiwan
+    original: Taiwan
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trinidad and Tobago
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States of America
+    original: United States of America
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
     status: ok
   mother_tongue:
   - en: African, n.o.s.

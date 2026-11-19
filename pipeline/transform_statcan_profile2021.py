@@ -9,6 +9,8 @@ Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID o
    393 Mother tongue (100% data, excl. institutional residents) -> language/mother_tongue
   1949 Religion (25% sample)                 -> religion/religion
   1683 Visible minority (25% sample)         -> culture/visible_minority
+  1522 Citizenship (25% sample)              -> culture/citizenship (status; top level only)
+  1544 Place of birth, immigrants (25%)      -> culture/immigrant_place_of_birth
 
 Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
 origin is a multiple-response variable: a person may report several origins, so the published counts
@@ -28,7 +30,15 @@ including "Christian, n.o.s.") plus the other published groups, "No religion and
 included. Visible minority is a single-response, exhaustive variable (Employment Equity Act
 definition): its leaves are the 12 published groups ("Multiple visible minorities" and
 "Visible minority, n.i.e." included) plus "Not a visible minority"; it is a map mode of its own,
-separate from ethnic origin (QUESTIONS.md Q2). In two Northwest Territories regions (6101,
+separate from ethnic origin (QUESTIONS.md Q2).
+
+Citizenship is a status variable (Canadian citizens / Not Canadian citizens); the profile splits
+Canadian citizens only by age (under 18, 18 and over), so the partition is taken at the first level
+of the block (max_depth=1) instead of the leaves. The profile has no citizenship by country.
+Place of birth covers only the immigrant population (like the US ACS foreign-born table B05006): its
+leaves are the published countries plus "Other places of birth in <continent>" and "Oceania and
+other places of birth"; non-immigrants and non-permanent residents are not in the block. The
+recent-immigrant block (1604, 2016-2021 arrivals) is not used. In two Northwest Territories regions (6101,
 6103) the listed origins add up to less than the population (local Indigenous origins not in the
 national list), so their shares overstate the listed groups (QUESTIONS.md Q19, not blocking).
 
@@ -70,7 +80,13 @@ BLOCKS = {
            "religion", "religion", False),
     1683: ("Total - Visible minority for the population in private households",
            "culture", "visible_minority", False),
+    1522: ("Total - Citizenship for the population in private households",
+           "culture", "citizenship", False),
+    1544: ("Total - Place of birth for the immigrant population in private households",
+           "culture", "immigrant_place_of_birth", False),
 }
+# Blocks whose partition is a fixed hierarchy level instead of the leaves (see docstring).
+MAX_DEPTH = {1522: 1}
 USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
            "C1_COUNT_TOTAL", "SYMBOL"]
 
@@ -88,11 +104,13 @@ def read_profile(path: Path = ZIP) -> pd.DataFrame:
     return df
 
 
-def block_items(chars: pd.DataFrame, total_id: int) -> list[tuple[int, str, bool]]:
+def block_items(chars: pd.DataFrame, total_id: int,
+                max_depth: int | None = None) -> list[tuple[int, str, bool]]:
     """[(id, label, is_leaf)] of the items under the total row `total_id` (in profile order).
 
     chars: one row per characteristic (cid, CHARACTERISTIC_NAME), sorted by cid. The block ends at the
-    first row not indented deeper than the total row.
+    first row not indented deeper than the total row. With max_depth, items deeper than that many
+    levels below the total are dropped first, so the items at max_depth become the leaves.
     """
     names = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))
     ids = sorted(names)
@@ -102,6 +120,9 @@ def block_items(chars: pd.DataFrame, total_id: int) -> list[tuple[int, str, bool
         if indent(names[cid]) <= base:
             break
         items.append((cid, names[cid]))
+    if max_depth is not None:
+        levels = sorted({indent(n) for _, n in items})[:max_depth]
+        items = [(cid, n) for cid, n in items if indent(n) in levels]
     out = []
     for k, (cid, name) in enumerate(items):
         nxt = items[k + 1][1] if k + 1 < len(items) else None
@@ -121,7 +142,8 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
         name = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))[total_id]
         if not name.startswith(prefix):
             raise ValueError(f"characteristic {total_id} is '{name}', expected '{prefix}...'")
-        leaves = [(cid, lab) for cid, lab, leaf in block_items(chars, total_id) if leaf]
+        leaves = [(cid, lab) for cid, lab, leaf in block_items(chars, total_id, MAX_DEPTH.get(total_id))
+                  if leaf]
         if len({lab for _, lab in leaves}) != len(leaves):
             raise ValueError(f"{variable}: duplicate leaf labels")
         ids = [total_id] + [cid for cid, _ in leaves]

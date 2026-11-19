@@ -73,3 +73,24 @@ def test_transform_visible_minority():
     assert "Total visible minority population" not in cats  # parent replaced by its groups
     assert {"Not a visible minority", "South Asian", "Multiple visible minorities"} <= cats
     assert len(cats) == 13
+
+
+@needs_raw
+def test_transform_citizenship_status_top_level():
+    df = ca.transform()
+    ctz = df[df["variable"] == "citizenship"]
+    assert ctz["region_id"].nunique() == 293
+    assert set(ctz["category"]) == {"Canadian citizens", "Not Canadian citizens"}
+    assert ((ctz.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
+
+
+@needs_raw
+def test_transform_immigrant_place_of_birth_leaves():
+    df = ca.transform()
+    pob = df[df["variable"] == "immigrant_place_of_birth"]
+    assert pob["region_id"].nunique() == 293 and (pob["layer"] == "culture").all()
+    cats = set(pob["category"])
+    assert {"India", "United Kingdom", "Other places of birth in Asia",
+            "Oceania and other places of birth"} <= cats
+    assert not {"Americas", "Europe", "Africa", "Asia"} & cats  # continents replaced by leaves
+    assert ((pob.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
