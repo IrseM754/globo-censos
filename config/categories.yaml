@@ -6856,6 +6856,206 @@ latvija/csp_register:
   - en: Ukrainians
     original: Ukraiņi
     status: ok
+magyarorszag/ksh_census2022:
+  ethnicity:
+  - en: Bulgarian
+    original: Bolgár nemzetiségű
+    status: ok
+  - en: Gipsy (Romani)
+    original: Cigány (roma) nemzetiségű
+    status: ok
+  - en: Greek
+    original: Görög nemzetiségű
+    status: ok
+  - en: Croatian
+    original: Horvát nemzetiségű
+    status: ok
+  - en: Polish
+    original: Lengyel nemzetiségű
+    status: ok
+  - en: Hungarian
+    original: Magyar nemzetiségű
+    status: ok
+  - en: Other ethnic groups
+    original: Más nemzetiségű
+    status: ok
+  - en: No answer to ethnic groups
+    original: Nem válaszolt a nemzetiségi kérdésekre
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: German
+    original: Német nemzetiségű
+    status: ok
+  - en: Romanian
+    original: Román nemzetiségű
+    status: ok
+  - en: Ruthenian
+    original: Ruszin nemzetiségű
+    status: ok
+  - en: Serbian
+    original: Szerb nemzetiségű
+    status: ok
+  - en: Slovakian
+    original: Szlovák nemzetiségű
+    status: ok
+  - en: Slovenian
+    original: Szlovén nemzetiségű
+    status: ok
+  - en: Ukrainian
+    original: Ukrán nemzetiségű
+    status: ok
+  - en: Armenian
+    original: Örmény nemzetiségű
+    status: ok
+  language_at_home:
+  - en: Bulgarian  language spoken with family members or friends
+    original: Bolgárul beszél családi, baráti közösségben
+    status: ok
+  - en: Gipsy (Boyash)  language spoken with family members or friends
+    original: Cigányul (beás) beszél családi, baráti közösségben
+    status: ok
+  - en: Gipsy (Romani) language spoken with family members or friends
+    original: Cigányul (romani) beszél családi, baráti közösségben
+    status: ok
+  - en: Greek language spoken with family members or friends
+    original: Görögül beszél családi, baráti közösségben
+    status: ok
+  - en: Croatian language spoken with family members or friends
+    original: Horvátul beszél családi, baráti közösségben
+    status: ok
+  - en: Polish language spoken with family members or friends
+    original: Lengyelül beszél családi, baráti közösségben
+    status: ok
+  - en: Hungarian language spoken with family members or friends
+    original: Magyarul beszél családi, baráti közösségben
+    status: ok
+  - en: Other language spoken with family members or friends
+    original: Más nyelven beszél családi, baráti közösségben
+    status: ok
+  - en: No answer to question about language spoken with family members or friends
+    original: Nem válaszolt a családi, baráti közösségben használt nyelv kérdésre
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: German language spoken with family members or friends
+    original: Németül beszél családi, baráti közösségben
+    status: ok
+  - en: Romanian language spoken with family members or friends
+    original: Románul beszél családi, baráti közösségben
+    status: ok
+  - en: Ruthenian language spoken with family members or friends
+    original: Ruszinul beszél családi, baráti közösségben
+    status: ok
+  - en: Serbian language spoken with family members or friends
+    original: Szerbül beszél családi, baráti közösségben
+    status: ok
+  - en: Slovakian language spoken with family members or friends
+    original: Szlovákul beszél családi, baráti közösségben
+    status: ok
+  - en: Slovenian language spoken with family members or friends
+    original: Szlovénül beszél családi, baráti közösségben
+    status: ok
+  - en: Ukrainian language spoken with family members or friends
+    original: Ukránul beszél családi, baráti közösségben
+    status: ok
+  - en: Armenian language spoken with family members or friends
+    original: Örményül beszél családi, baráti közösségben
+    status: ok
+  mother_tongue:
+  - en: Bulgarian mother tongue
+    original: Bolgár anyanyelvű
+    status: ok
+  - en: Gipsy (Boyash) mother tongue
+    original: Cigány (beás) anyanyelvű
+    status: ok
+  - en: Gipsy (Romani) mother tongue
+    original: Cigány (romani) anyanyelvű
+    status: ok
+  - en: Greek mother tongue
+    original: Görög anyanyelvű
+    status: ok
+  - en: Croatian mother tongue
+    original: Horvát anyanyelvű
+    status: ok
+  - en: Polish mother tongue
+    original: Lengyel anyanyelvű
+    status: ok
+  - en: Hungarian mother tongue
+    original: Magyar anyanyelvű
+    status: ok
+  - en: Other mother tongue
+    original: Más anyanyelvű
+    status: ok
+  - en: No answer to mother tongue question
+    original: Nem válaszolt az anyanyelv kérdésre
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: German mother tongue
+    original: Német anyanyelvű
+    status: ok
+  - en: Romanian mother tongue
+    original: Román anyanyelvű
+    status: ok
+  - en: Ruthenian mother tongue
+    original: Ruszin anyanyelvű
+    status: ok
+  - en: Serbian mother tongue
+    original: Szerb anyanyelvű
+    status: ok
+  - en: Slovakian mother tongue
+    original: Szlovák anyanyelvű
+    status: ok
+  - en: Slovenian mother tongue
+    original: Szlovén anyanyelvű
+    status: ok
+  - en: Ukrainian mother tongue
+    original: Ukrán anyanyelvű
+    status: ok
+  - en: Armenian mother tongue
+    original: Örmény anyanyelvű
+    status: ok
+  religion:
+  - en: Lutheran
+    original: Evangélikus
+    status: ok
+  - en: Jewish
+    original: Izraelita
+    status: ok
+  - en: Greek Catholic among Catholics
+    original: Katolikuson belül görögkatolikus
+    status: ok
+  - en: Roman Catholic among Catholics
+    original: Katolikuson belül római katolikus
+    status: ok
+  - en: Other Christian denomination
+    original: Más keresztény felekezet
+    status: ok
+  - en: Belong to other church, denomination
+    original: Más vallási közösséghez, felekezethez tartozó
+    status: ok
+  - en: No answer
+    original: Nem válaszolt
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Orthodox Christian
+    original: Ortodox keresztény
+    status: ok
+  - en: Other Catholic (not itemized)
+    original: Other Catholic (not itemized)
+    status: ok
+  - en: Calvinist
+    original: Református
+    status: ok
+  - en: Not belong to any church, denomination
+    original: Vallási közösséghez, felekezethez nem tartozó
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: ''
