@@ -30,13 +30,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 PAGE = "https://www.recensamantromania.ro/rezultate-rpl-2021/rezultate-definitive/"
-BASE = "https://www.recensamantromania.ro/wp-content/uploads/2023/06/"
-# file -> (Archive capture timestamp, SHA-1 content digest in base32 as recorded by the Archive CDX index)
+BASE = "https://www.recensamantromania.ro/wp-content/uploads/"
+# file (path under BASE) -> (Archive capture timestamp, SHA-1 content digest in base32 as recorded by the
+# Archive CDX index, identical in every capture)
 FILES = {
-    "Tabel-2.02.1-si-Tabel-2.02.2.xlsx": ("20260702143447", "GOKKWVK4RWKAZ7DQ3O4I6J5L4O74NFE3"),
-    "Tabel-2.03.1-si-Tabel-2.03.2.xlsx": ("20260719115919", "MUIRB4YHH52VITFC76EOYB6BOGDZJWES"),
-    "Tabel-2.04.1-si-Tabel-2.04.2.xlsx": ("20260719115919", "GSDWBVOLP2N6FYDMPD7V5LEPL424MKJK"),
+    "2023/06/Tabel-2.02.1-si-Tabel-2.02.2.xlsx": ("20260702143447", "GOKKWVK4RWKAZ7DQ3O4I6J5L4O74NFE3"),
+    "2023/06/Tabel-2.03.1-si-Tabel-2.03.2.xlsx": ("20260719115919", "MUIRB4YHH52VITFC76EOYB6BOGDZJWES"),
+    "2023/06/Tabel-2.04.1-si-Tabel-2.04.2.xlsx": ("20260719115919", "GSDWBVOLP2N6FYDMPD7V5LEPL424MKJK"),
+    "2023/06/1.06_1.06.1-si-1.06.2.xls": ("20250406120934", "QTKOJNOYNOPD3BALMCFT4BO4AWCLBR5T"),
 }
+MAGIC = (b"PK", bytes.fromhex("d0cf11e0"))  # xlsx (zip) / legacy xls (OLE2)
 ARCHIVE = "https://web.archive.org/web/{ts}id_/{url}"
 OUT_DIR = schema.RAW_DIR / "romania" / "ins_census2021"
 UA = {"User-Agent": "census-globe-pipeline"}
@@ -46,7 +49,10 @@ SOURCE_MD = """# INS — Population and Housing Census 2021 (RPL 2021), final re
 - **Publisher**: Institutul National de Statistica (INS, National Institute of Statistics, Romania).
 - **Page**: {page} ("Rezultate definitive"), tables
   2.2 "Populatia rezidenta dupa etnie", 2.3 "... dupa limba materna", 2.4 "... dupa religie"
-  (macroregions, development regions, counties, municipalities, towns and communes).
+  (macroregions, development regions, counties, municipalities, towns and communes) and
+  1.6 "Populatia rezidenta dupa locul nasterii" (sheet 1.6.2: counties, municipalities, towns and communes;
+  born in the census locality / another locality of the census county (urban, rural) / another county
+  (urban, rural) / another country (EU, non-EU)).
 - **Files** (official URL; how each was obtained in the last run):
 {files}
 - **Download date**: {date}
@@ -58,9 +64,10 @@ SOURCE_MD = """# INS — Population and Housing Census 2021 (RPL 2021), final re
   shown citing the source ("Sursa: INS, Recensamantul populatiei si locuintelor din anul 2021, date
   definitive"), raw workbooks **not versioned**, permission request listed for Phase 7.
 - **Reference date**: 1 December 2021 (resident population).
-- **Layout**: sheet x.1 = ROMANIA, MACROREGIUNEA 1-4 (NUTS1, not used), development regions (NUTS2) and counties
+- **Layout** (tables 2.x): sheet x.1 = ROMANIA, MACROREGIUNEA 1-4 (NUTS1, not used), development regions (NUTS2) and counties
   (judete, NUTS3), by name; sheet x.2 = counties and their municipalities/towns/communes (UAT = LAU), by name
   (no codes). "-" = zero, "*" = confidential value (`valoare confidentiala`). Categories in Romanian only.
+  Table 1.6 (.xls): sheet 1.6.2 has ROMANIA, county and municipality rows by name, without indentation.
 - Transform: `pipeline/transform_ins_romania.py`.
 """
 
@@ -70,7 +77,7 @@ def fetch(name: str, ts: str, sha1_b32: str) -> tuple[bytes, str]:
     try:
         r = requests.get(url, headers=UA, timeout=60)
         r.raise_for_status()
-        if r.content.startswith(b"PK"):
+        if r.content.startswith(MAGIC):
             return r.content, f"official URL {url}"
     except requests.RequestException as e:
         print(f"{name}: official URL failed ({type(e).__name__}); trying the Internet Archive")
@@ -88,11 +95,11 @@ def main() -> int:
     lines = []
     for name, (ts, sha1) in FILES.items():
         content, how = fetch(name, ts, sha1)
-        if not content.startswith(b"PK"):
-            raise ValueError(f"{name}: not an xlsx file")
-        (OUT_DIR / name).write_bytes(content)
+        if not content.startswith(MAGIC):
+            raise ValueError(f"{name}: not a spreadsheet file")
+        (OUT_DIR / Path(name).name).write_bytes(content)
         sha256 = hashlib.sha256(content).hexdigest()
-        lines.append(f"  - `{name}` <{BASE}{name}> ({len(content)} bytes, SHA-256 {sha256}); {how}")
+        lines.append(f"  - `{Path(name).name}` <{BASE}{name}> ({len(content)} bytes, SHA-256 {sha256}); {how}")
         print(name, len(content), "bytes", sha256)
     (OUT_DIR / "SOURCE.md").write_text(
         SOURCE_MD.format(page=PAGE, files="\n".join(lines), date=dt.date.today().isoformat()), encoding="utf-8")

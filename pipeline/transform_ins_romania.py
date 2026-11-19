@@ -3,6 +3,9 @@
   Tabel 2.02 ethnicity     -> culture/ethnicity
   Tabel 2.03 mother tongue -> language/mother_tongue
   Tabel 2.04 religion      -> religion/religion
+  Tabel 1.06 place of birth (sheet 1.6.2) -> culture/place_of_birth at NUTS0, NUTS3 and LAU (no NUTS2 rows);
+             see place_of_birth(). Country of citizenship (table 1.18, counties) is not used: Eurostat
+             cens_21ctz_r3 already gives it for Romania at NUTS0/2/3 (`citizenship_country`).
 (see data/raw/romania/ins_census2021/SOURCE.md)
 
 Geography (rows are named, not coded):
@@ -46,6 +49,22 @@ BOOKS = {
     "Tabel-2.03.1-si-Tabel-2.03.2.xlsx": ("language", "mother_tongue", "2.3.1 POPULATIA REZIDENTA DUPA LIMBA MATERNA"),
     "Tabel-2.04.1-si-Tabel-2.04.2.xlsx": ("religion", "religion", "2.4.1 POPULATIA REZIDENTA DUPA RELIGIE"),
 }
+# Table 1.6 place of birth (sheet 1.6.2: ROMANIA, counties, municipalities; columns 1-11 after the name)
+BIRTH_BOOK, BIRTH_SHEET = "1.06_1.06.1-si-1.06.2.xls", "tab 1.6.2"
+BIRTH_TITLE = "1.6.2. POPULATIA REZIDENTA DUPA LOCUL NASTERII"
+# value columns (0 = column 2 of the table): 0 census locality; 1 other locality of the county (2 urban,
+# 3 rural); 4 other county (5 urban, 6 rural); 7 other country (8 EU, 9 non-EU). Leaves = finest partition.
+BIRTH_LEAVES = (0, 2, 3, 5, 6, 8, 9)
+BIRTH_LABELS = [
+    "Localitatea de recenzare",
+    "Alta localitate din judetul de recenzare: Urban",
+    "Alta localitate din judetul de recenzare: Rural",
+    "Alt judet: Urban",
+    "Alt judet: Rural",
+    "Alta tara: Alta tara UE",
+    "Alta tara: Alta tara din afara UE",
+]
+BUCHAREST_NUTS3, BUCHAREST_LAU = "RO321", "RO_179132"
 HEADER_ROW, NUMBER_ROW = 3, 4
 N_CATEGORIES = 23
 # (NUTS3, normalised census name) -> LAU 2024 id, for the names spelled differently in GISCO (checked by hand:
@@ -127,6 +146,81 @@ def rows_for(tgt: tuple, layer: str, variable: str, labels: list[str], total: in
                  category=lab, value=v, share=v / total, source_id=SOURCE_ID) for lab, v in out]
 
 
+def xls_number(v) -> int | None:
+    """Cell of the legacy .xls table: float count, "-" = zero, "*" = confidential (None)."""
+    if isinstance(v, str) and v.strip() == "-":
+        return 0
+    if isinstance(v, str) and v.strip() == CONFIDENTIAL:
+        return None
+    if isinstance(v, float) and v == int(v) and v >= 0:
+        return int(v)
+    raise ValueError(f"unexpected cell {v!r}")
+
+
+def lost_i_match(raw: str, county: str, lau_by_name: dict) -> str | None:
+    """LAU id for a name of table 1.06 where some "ȚI" lost the I: try every Ț as Ț or ȚI; unique match only."""
+    parts = raw.split("Ț")
+    found = set()
+    for mask in range(1, 2 ** (len(parts) - 1)):
+        s = parts[0]
+        for k, part in enumerate(parts[1:]):
+            s += ("ȚI" if mask >> k & 1 else "Ț") + part
+        if (county, norm(s)) in lau_by_name:
+            found.add(lau_by_name[(county, norm(s))])
+    return found.pop() if len(found) == 1 else None
+
+
+def place_of_birth(by_name: dict, lau_by_name: dict, ro_lau: set[str], pop: dict[str, int]) -> list[dict]:
+    """Table 1.6.2 -> culture/place_of_birth at NUTS0, NUTS3 and LAU (finest published partition).
+
+    Rows are not indented, and some communes share a county's name (e.g. Calarasi, Satu Mare), so a row is a
+    county row only if its name is a county's and its total equals that county's resident population in
+    table 2.02 (`pop`). In this file "TI" after T-comma often lost its I ("DOROBANȚ" = Dorobanți), so a name
+    not found is retried with "Ț" -> "ȚI". Every matched unit must have the same total as in table 2.02."""
+    import xlrd  # legacy .xls only here
+    sh = xlrd.open_workbook(RAW / BIRTH_BOOK).sheet_by_name(BIRTH_SHEET)
+    if not str(sh.cell_value(1, 0)).startswith(BIRTH_TITLE):
+        raise ValueError(f"{BIRTH_BOOK}: unexpected title {sh.cell_value(1, 0)!r}")
+    numbers = [str(c) for c in sh.row_values(6)[:12]]
+    if numbers != ["A"] + [f"{i}.0" for i in range(1, 12)]:
+        raise ValueError(f"{BIRTH_BOOK}: unexpected column numbers {numbers}")
+    out, county, seen, counties, county_rows = [], None, set(), set(), {}
+    for i in range(7, sh.nrows):
+        r = sh.row_values(i)
+        if not isinstance(r[0], str) or not r[0].strip() or not isinstance(r[1], float):
+            continue
+        name, total = norm(r[0]), xls_number(r[1])
+        v = [xls_number(x) for x in r[2:12]]
+        for parent, kids in ((1, (2, 3)), (4, (5, 6)), (7, (8, 9))):  # published subtotals must add up
+            if None not in (v[parent], *(v[k] for k in kids)) and v[parent] != sum(v[k] for k in kids):
+                raise ValueError(f"{BIRTH_BOOK} {r[0]!r}: subtotal column {parent + 2} does not add up")
+        vals = [v[j] for j in BIRTH_LEAVES]
+        if name == "ROMANIA":
+            tgt = ("RO", "NUTS0", "NUTS2024")
+        elif (by_name.get(("NUTS3", name)) not in (None, county)
+              and pop[by_name[("NUTS3", name)]] == total):
+            county = by_name[("NUTS3", name)]
+            counties.add(county)
+            county_rows[county] = (total, vals)
+            tgt = (county, "NUTS3", "NUTS2024")
+        else:  # municipality (Bucharest's municipality row repeats its county row)
+            rid = lau_by_name.get((county, name)) or lost_i_match(r[0], county, lau_by_name)
+            if rid is None or rid in seen or pop[rid] != total:
+                raise ValueError(f"{BIRTH_BOOK}: {r[0]!r} ({county}) not matched to a single LAU unit "
+                                 f"with the same population")
+            seen.add(rid)
+            tgt = (rid, "LAU", "LAU2024")
+        out += rows_for(tgt, "culture", "place_of_birth", BIRTH_LABELS, total, vals)
+    # Bucharest (county = one LAU unit) has only its county row in this table: same territory and population.
+    if BUCHAREST_LAU not in seen and pop[BUCHAREST_LAU] == county_rows[BUCHAREST_NUTS3][0]:
+        seen.add(BUCHAREST_LAU)
+        out += rows_for((BUCHAREST_LAU, "LAU", "LAU2024"), "culture", "place_of_birth", BIRTH_LABELS,
+                        *county_rows[BUCHAREST_NUTS3])
+    if len(counties) != 42 or seen != ro_lau:
+        raise ValueError(f"{BIRTH_BOOK}: {len(counties)} counties; LAU without row: {sorted(ro_lau - seen)}")
+    return out
+
+
 def catalog():
     reg = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f"{v}.regions.csv", dtype=str, keep_default_na=False)
                      for v in ("NUTS2024", "LAU2024")])
@@ -147,7 +241,7 @@ def catalog():
 
 def transform() -> pd.DataFrame:
     reg, by_name, lau_by_name, ro_lau = catalog()
-    rows = []
+    rows, pop = [], {}  # pop: resident population per NUTS3/LAU id (table 2.02), to check table 1.06
     for book, (layer, variable, title) in BOOKS.items():
         wb = openpyxl.load_workbook(RAW / book, read_only=True)
         try:
@@ -192,16 +286,21 @@ def transform() -> pd.DataFrame:
             if rid is None or rid in seen:
                 raise ValueError(f"{book}: {r[0]!r} ({county}) not matched to a single LAU unit")
             seen.add(rid)
+            if pop.setdefault(rid, total_vals[0]) != total_vals[0]:
+                raise ValueError(f"{book}: population of {rid} differs between tables")
             rows += rows_for((rid, "LAU", "LAU2024"), layer, variable, labels, *total_vals)
         if seen != ro_lau:
             raise ValueError(f"{book}: LAU units without census row: {sorted(ro_lau - seen)}")
         for n3, (total, vals) in county_vals.items():
             total, vals = county_merged.get(n3, (total, vals))
+            if pop.setdefault(n3, total) != total:
+                raise ValueError(f"{book}: population of {n3} differs between tables")
             rows += rows_for((n3, "NUTS3", "NUTS2024"), layer, variable, labels, total, vals)
         print(f"{variable}: {len(county_merged)} counties with cells published only in sheet x.2")
+    rows += place_of_birth(by_name, lau_by_name, ro_lau, pop)
     covered = {(r["variable"], r["region_id"]) for r in rows}
     gaps = []
-    for layer, variable, _ in BOOKS.values():
+    for layer, variable, _ in [*BOOKS.values(), ("culture", "place_of_birth", None)]:
         for (bv, lvl), g in reg.groupby(["boundary_version", "level"]):
             if (bv, lvl) in GAP_LEVELS:
                 gaps += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=layer,

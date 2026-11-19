@@ -48,3 +48,20 @@ def test_transform_levels_and_partitions():
     for county in ("RO123", "RO124"):  # Covasna, Harghita: Hungarian majority
         assert eth[eth["region_id"] == county].set_index("category")["share"].idxmax() == "Maghiari"
     assert eth[eth["region_id"] == "RO"].set_index("category")["share"].idxmax() == "Români"
+
+
+def test_lost_i_match():
+    lau = {("RO311", "TITESTI"): "RO_1", ("RO421", "DOROBANTI"): "RO_2"}
+    assert ro.lost_i_match("ȚȚEȘTI", "RO311", lau) == "RO_1"
+    assert ro.lost_i_match("DOROBANȚ", "RO421", lau) == "RO_2"
+    assert ro.lost_i_match("ABC", "RO421", lau) is None
+
+
+@needs_raw
+def test_place_of_birth():
+    df = ro.transform()
+    v = df[(df["variable"] == "place_of_birth") & (df["category"] != schema.NO_DATA_CATEGORY)]
+    assert v.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS3": 42, "LAU": 3181}
+    assert ((v.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
+    buc = v[v["region_id"] == ro.BUCHAREST_LAU].set_index("category")["value"]
+    assert buc.equals(v[v["region_id"] == ro.BUCHAREST_NUTS3].set_index("category")["value"])

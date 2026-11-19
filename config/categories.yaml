@@ -6328,6 +6328,31 @@ romania/ins_census2021:
   - en: ''
     original: Ucraineana
     status: needs_review
+  place_of_birth:
+  - en: ''
+    original: 'Alt judet: Rural'
+    status: needs_review
+  - en: ''
+    original: 'Alt judet: Urban'
+    status: needs_review
+  - en: ''
+    original: 'Alta localitate din judetul de recenzare: Rural'
+    status: needs_review
+  - en: ''
+    original: 'Alta localitate din judetul de recenzare: Urban'
+    status: needs_review
+  - en: ''
+    original: 'Alta tara: Alta tara UE'
+    status: needs_review
+  - en: ''
+    original: 'Alta tara: Alta tara din afara UE'
+    status: needs_review
+  - en: ''
+    original: Localitatea de recenzare
+    status: needs_review
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
   religion:
   - en: ''
     original: Adventista de Ziua a Saptea
