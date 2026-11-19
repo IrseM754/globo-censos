@@ -251,7 +251,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Preguntas: nueva **Q19** (no bloquea): origen étnico de Canadá solo lista los 250 orígenes más frecuentes a nivel nacional; en 6101/6103 (Territorios del Noroeste) las respuestas listadas no llegan a la población y los porcentajes salen inflados. Aviso enviado.
 - Problemas: el redondeo aleatorio de StatCan hace que las hojas no sumen exactamente el total (hasta 110 personas; 3,6 % en Stikine) → tolerancia ≤1 % o 4 personas por celda no nula. El perfil por CD no incluye provincias (nivel provincia pendiente de otro fichero de descarga manual). Añadida tarea: minoría visible por CD (modo propio). Siguiente tarea libre: Canadá, lugar de nacimiento / nacionalidad por CD (bloques 1522 ciudadanía y 1544 lugar de nacimiento de inmigrantes del mismo zip).
 
-### 2026-11-19 05:10 (turno nocturno, tarea programada)
+### 2026-11-19 04:47 (turno nocturno, tarea programada)
 - Tareas: (Fase 2, Canadá, mismo zip del Census Profile) **minoría visible** por CD (13 categorías, modo propio separado del origen étnico) y **ciudadanía (estatus) + lugar de nacimiento de los inmigrantes** por CD (el perfil no publica ciudadanía por país); (Fase 5) **Bulgaria** (censo 2021 del NSI: etnia, lengua materna y religión a municipio LAU, NUTS3, NUTS2 y país; nomenclatura étnica ampliada a nivel país).
 - Commits: `1031e7c` (minoría visible), `a6052b7` (ciudadanía y lugar de nacimiento), `497e876` (Bulgaria) y este registro. Validador verde (20 ficheros), pytest 75/75.
 - Preguntas: ninguna nueva. Sin respuestas nuevas del usuario (Q9, Q18, Q19 siguen ABIERTAS).
