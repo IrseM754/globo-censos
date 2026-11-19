@@ -1815,6 +1815,76 @@ canada/census2021_profile:
   - en: Éwé
     original: Éwé
     status: ok
+  religion:
+  - en: Anabaptist
+    original: Anabaptist
+    status: ok
+  - en: Anglican
+    original: Anglican
+    status: ok
+  - en: Baptist
+    original: Baptist
+    status: ok
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Catholic
+    original: Catholic
+    status: ok
+  - en: Christian Orthodox
+    original: Christian Orthodox
+    status: ok
+  - en: Christian, n.o.s.
+    original: Christian, n.o.s.
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jehovah's Witness
+    original: Jehovah's Witness
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Latter Day Saints
+    original: Latter Day Saints
+    status: ok
+  - en: Lutheran
+    original: Lutheran
+    status: ok
+  - en: Methodist and Wesleyan (Holiness)
+    original: Methodist and Wesleyan (Holiness)
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: No religion and secular perspectives
+    original: No religion and secular perspectives
+    status: ok
+  - en: Other Christian and Christian-related traditions
+    original: Other Christian and Christian-related traditions
+    status: ok
+  - en: Other religions and spiritual traditions
+    original: Other religions and spiritual traditions
+    status: ok
+  - en: Pentecostal and other Charismatic
+    original: Pentecostal and other Charismatic
+    status: ok
+  - en: Presbyterian
+    original: Presbyterian
+    status: ok
+  - en: Reformed
+    original: Reformed
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
+  - en: Traditional (North American Indigenous) spirituality
+    original: Traditional (North American Indigenous) spirituality
+    status: ok
+  - en: United Church
+    original: United Church
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless

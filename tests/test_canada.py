@@ -47,3 +47,16 @@ def test_transform_mother_tongue_leaves():
     assert {"Inuktitut", "English and French"} <= cats
     assert not {"Single responses", "Official languages", "Indigenous languages"} & cats
     assert mt[mt["region_id"] == "2466"].set_index("category")["share"].idxmax() == "French"
+
+
+@needs_raw
+def test_transform_religion_denominations():
+    df = ca.transform()
+    rel = df[df["variable"] == "religion"]
+    assert rel["region_id"].nunique() == 293 and (rel["layer"] == "religion").all()
+    sums = rel.groupby("region_id")["share"].sum()
+    assert ((sums - 1).abs() < 1e-9).all()
+    cats = set(rel["category"])
+    assert "Christian" not in cats  # parent replaced by its published denominations
+    assert {"Catholic", "Christian, n.o.s.", "No religion and secular perspectives"} <= cats
+    assert len(cats) == 23

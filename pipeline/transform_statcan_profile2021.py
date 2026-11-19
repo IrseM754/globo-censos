@@ -7,6 +7,7 @@ Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID o
 (checked against its published name, so a reissued file with other IDs fails loudly):
   1698 Ethnic or cultural origin (25% sample) -> culture/ethnic_origin
    393 Mother tongue (100% data, excl. institutional residents) -> language/mother_tongue
+  1949 Religion (25% sample)                 -> religion/religion
 
 Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
 origin is a multiple-response variable: a person may report several origins, so the published counts
@@ -20,7 +21,10 @@ languages, plus the published multiple-response groups such as "English and Fren
 the partition. Because each published count is rounded independently, the leaves may differ slightly
 from the published total (checked: within 1%, or 4 people per non-zero cell; 2021 maximum 110
 people, 3.6% in the 685-person Stikine division), so share = value / sum of the leaves,
-as for the other sources with disclosure control (e.g. Estonia). In two Northwest Territories regions (6101,
+as for the other sources with disclosure control (e.g. Estonia). Religion is handled the same way:
+its leaves are the Christian denominations (the "Christian" parent is replaced by its children,
+including "Christian, n.o.s.") plus the other published groups, "No religion and secular perspectives"
+included. In two Northwest Territories regions (6101,
 6103) the listed origins add up to less than the population (local Indigenous origins not in the
 national list), so their shares overstate the listed groups (QUESTIONS.md Q19, not blocking).
 
@@ -58,6 +62,8 @@ BLOCKS = {
            "culture", "ethnic_origin", True),
     393: ("Total - Mother tongue for the total population excluding institutional residents",
           "language", "mother_tongue", False),
+    1949: ("Total - Religion for the population in private households",
+           "religion", "religion", False),
 }
 USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
            "C1_COUNT_TOTAL", "SYMBOL"]
