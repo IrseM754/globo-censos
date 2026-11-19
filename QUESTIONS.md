@@ -57,7 +57,7 @@ Recomendación: A.
 Respuesta: C — paleta por familias, inspirada en los colores de los mapas de cultura y religión de Europa Universalis IV.
 Pendiente antes de implementar (Fase 3): proponer en este fichero la lista concreta de familias y su color para aprobación explícita, como exige la regla 3 (toda agrupación de categorías étnicas/religiosas/lingüísticas necesita aprobación, aunque sea solo para el color).
 
-## Q6 — Canadá: portal de StatCan bloqueado por Cloudflare · ABIERTA (solo tablas; fronteras resueltas) · 2026-11-17
+## Q6 — Canadá: portal de StatCan bloqueado por Cloudflare · RESPONDIDA · 2026-11-17
 Contexto: el portal de StatCan para las fronteras de divisiones censales (CD) 2021
 (`www12.statcan.gc.ca/.../boundary-limites/files-fichiers/lcd_000b21a_e.zip`) esta protegido por
 un reto de Cloudflare (`Cf-Mitigated: challenge`) que bloquea la descarga automatica (curl/requests
@@ -94,6 +94,7 @@ el mismo host con Cloudflare: HTTP 403 también con ese URL exacto. No hay mirro
 se necesita la opción A (descarga manual). Nota útil para A: los ficheros por `GEONO` son por tipo geográfico (hay que
 elegir el de divisiones censales).
 Respuesta: Opción A (descarga manual). NOTA 2026-11-18 04:20: el fichero dejado es `data/raw/canada/statcan_dbf2021/lpr_000b21a_e/` = fronteras cartográficas de PROVINCIAS (shapefile 265 MB), no el perfil del censo; las fronteras ya estaban resueltas por la vía REST. Sigue faltando el Census Profile 2021 por división censal (ver opción A de las tablas). Ese shapefile queda fuera de git (.gitignore). Se mantiene ABIERTA hasta que esté el CSV en `data/raw/canada/census2021_profile/`.
+**Resuelta 2026-11-19**: el usuario descargó a mano el Census Profile 2021 por división censal (98-401-X2021004, CSV, 293 CD); está en `data/raw/canada/census2021_profile/` con su SOURCE.md. Las cuatro tareas de tablas de Canadá quedan DESBLOQUEADAS (transform a partir de ese zip; no hay script de descarga porque la página exige navegador).
 
 ## Q7 — U.S. Religion Census 2020: licencia que prohíbe redistribuir · RESPONDIDA · 2026-11-17
 Contexto: los datos de religión por condado de EE. UU. (U.S. Religion Census 2020, ASARB; ficheros
