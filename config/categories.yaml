@@ -1013,6 +1013,808 @@ canada/census2021_profile:
   - en: Zimbabwean
     original: Zimbabwean
     status: ok
+  mother_tongue:
+  - en: African, n.o.s.
+    original: African, n.o.s.
+    status: ok
+  - en: Afrikaans
+    original: Afrikaans
+    status: ok
+  - en: Akan (Twi)
+    original: Akan (Twi)
+    status: ok
+  - en: Albanian
+    original: Albanian
+    status: ok
+  - en: American Sign Language
+    original: American Sign Language
+    status: ok
+  - en: Amharic
+    original: Amharic
+    status: ok
+  - en: Anicinabemowin (Algonquin)
+    original: Anicinabemowin (Algonquin)
+    status: ok
+  - en: Anishinaabemowin (Chippewa)
+    original: Anishinaabemowin (Chippewa)
+    status: ok
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: Aramaic, n.o.s.
+    original: Aramaic, n.o.s.
+    status: ok
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Assamese
+    original: Assamese
+    status: ok
+  - en: Assiniboine
+    original: Assiniboine
+    status: ok
+  - en: Assyrian Neo-Aramaic
+    original: Assyrian Neo-Aramaic
+    status: ok
+  - en: Athabaskan languages, n.i.e.
+    original: Athabaskan languages, n.i.e.
+    status: ok
+  - en: Atikamekw
+    original: Atikamekw
+    status: ok
+  - en: Austro-Asiatic languages, n.i.e
+    original: Austro-Asiatic languages, n.i.e
+    status: ok
+  - en: Austronesian languages, n.i.e.
+    original: Austronesian languages, n.i.e.
+    status: ok
+  - en: Azerbaijani
+    original: Azerbaijani
+    status: ok
+  - en: Baluchi
+    original: Baluchi
+    status: ok
+  - en: Bamanankan
+    original: Bamanankan
+    status: ok
+  - en: Belarusian
+    original: Belarusian
+    status: ok
+  - en: Bengali
+    original: Bengali
+    status: ok
+  - en: Berber languages, n.i.e.
+    original: Berber languages, n.i.e.
+    status: ok
+  - en: Bikol
+    original: Bikol
+    status: ok
+  - en: Bilen
+    original: Bilen
+    status: ok
+  - en: Bisaya, n.o.s.
+    original: Bisaya, n.o.s.
+    status: ok
+  - en: Blackfoot
+    original: Blackfoot
+    status: ok
+  - en: Bosnian
+    original: Bosnian
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Burmese
+    original: Burmese
+    status: ok
+  - en: Catalan
+    original: Catalan
+    status: ok
+  - en: Cayuga
+    original: Cayuga
+    status: ok
+  - en: Cebuano
+    original: Cebuano
+    status: ok
+  - en: Celtic languages, n.i.e.
+    original: Celtic languages, n.i.e.
+    status: ok
+  - en: Chaldean Neo-Aramaic
+    original: Chaldean Neo-Aramaic
+    status: ok
+  - en: Chinese languages, n.i.e.
+    original: Chinese languages, n.i.e.
+    status: ok
+  - en: Chinese, n.o.s.
+    original: Chinese, n.o.s.
+    status: ok
+  - en: Coptic
+    original: Coptic
+    status: ok
+  - en: Cree, n.o.s.
+    original: Cree, n.o.s.
+    status: ok
+  - en: Creole languages, n.i.e.
+    original: Creole languages, n.i.e.
+    status: ok
+  - en: Creole, n.o.s.
+    original: Creole, n.o.s.
+    status: ok
+  - en: Croatian
+    original: Croatian
+    status: ok
+  - en: Cushitic languages, n.i.e.
+    original: Cushitic languages, n.i.e.
+    status: ok
+  - en: Czech
+    original: Czech
+    status: ok
+  - en: Daawaamwin (Odawa)
+    original: Daawaamwin (Odawa)
+    status: ok
+  - en: Dakelh (Carrier)
+    original: Dakelh (Carrier)
+    status: ok
+  - en: Dakota
+    original: Dakota
+    status: ok
+  - en: Dane-zaa (Beaver)
+    original: Dane-zaa (Beaver)
+    status: ok
+  - en: Danish
+    original: Danish
+    status: ok
+  - en: Dari
+    original: Dari
+    status: ok
+  - en: Deh Gah Ghotie Zhatie (South Slavey)
+    original: Deh Gah Ghotie Zhatie (South Slavey)
+    status: ok
+  - en: Dene, n.o.s.
+    original: Dene, n.o.s.
+    status: ok
+  - en: Dinka
+    original: Dinka
+    status: ok
+  - en: Dravidian languages, n.i.e.
+    original: Dravidian languages, n.i.e.
+    status: ok
+  - en: Dutch
+    original: Dutch
+    status: ok
+  - en: Edo
+    original: Edo
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: English and French
+    original: English and French
+    status: ok
+  - en: English and non-official language(s)
+    original: English and non-official language(s)
+    status: ok
+  - en: English, French and non-official language(s)
+    original: English, French and non-official language(s)
+    status: ok
+  - en: Estonian
+    original: Estonian
+    status: ok
+  - en: Fijian
+    original: Fijian
+    status: ok
+  - en: Finnish
+    original: Finnish
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: French and non-official language(s)
+    original: French and non-official language(s)
+    status: ok
+  - en: Frisian
+    original: Frisian
+    status: ok
+  - en: Fulah (Pular, Pulaar, Fulfulde)
+    original: Fulah (Pular, Pulaar, Fulfulde)
+    status: ok
+  - en: Ga
+    original: Ga
+    status: ok
+  - en: Ganda
+    original: Ganda
+    status: ok
+  - en: Georgian
+    original: Georgian
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Germanic languages, n.i.e.
+    original: Germanic languages, n.i.e.
+    status: ok
+  - en: Gikuyu
+    original: Gikuyu
+    status: ok
+  - en: Gitxsan (Gitksan)
+    original: Gitxsan (Gitksan)
+    status: ok
+  - en: Greek
+    original: Greek
+    status: ok
+  - en: Gujarati
+    original: Gujarati
+    status: ok
+  - en: Gwich'in
+    original: Gwich'in
+    status: ok
+  - en: Haida
+    original: Haida
+    status: ok
+  - en: Haisla
+    original: Haisla
+    status: ok
+  - en: Haitian Creole
+    original: Haitian Creole
+    status: ok
+  - en: Hakka
+    original: Hakka
+    status: ok
+  - en: Halkomelem
+    original: Halkomelem
+    status: ok
+  - en: Harari
+    original: Harari
+    status: ok
+  - en: Hausa
+    original: Hausa
+    status: ok
+  - en: Hebrew
+    original: Hebrew
+    status: ok
+  - en: Heiltsuk
+    original: Heiltsuk
+    status: ok
+  - en: Hiligaynon
+    original: Hiligaynon
+    status: ok
+  - en: Hindi
+    original: Hindi
+    status: ok
+  - en: Hmong-Mien languages
+    original: Hmong-Mien languages
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Icelandic
+    original: Icelandic
+    status: ok
+  - en: Igbo
+    original: Igbo
+    status: ok
+  - en: Ililimowin (Moose Cree)
+    original: Ililimowin (Moose Cree)
+    status: ok
+  - en: Ilocano
+    original: Ilocano
+    status: ok
+  - en: Indigenous languages, n.i.e.
+    original: Indigenous languages, n.i.e.
+    status: ok
+  - en: Indigenous languages, n.o.s.
+    original: Indigenous languages, n.o.s.
+    status: ok
+  - en: Indo-Aryan languages, n.i.e.
+    original: Indo-Aryan languages, n.i.e.
+    status: ok
+  - en: Indo-European languages, n.i.e.
+    original: Indo-European languages, n.i.e.
+    status: ok
+  - en: Indo-Iranian languages, n.i.e.
+    original: Indo-Iranian languages, n.i.e.
+    status: ok
+  - en: Indonesian
+    original: Indonesian
+    status: ok
+  - en: Innu (Montagnais)
+    original: Innu (Montagnais)
+    status: ok
+  - en: Inu Ayimun (Southern East Cree)
+    original: Inu Ayimun (Southern East Cree)
+    status: ok
+  - en: Inuinnaqtun
+    original: Inuinnaqtun
+    status: ok
+  - en: Inuktitut
+    original: Inuktitut
+    status: ok
+  - en: Inuktut (Inuit) languages, n.i.e.
+    original: Inuktut (Inuit) languages, n.i.e.
+    status: ok
+  - en: Inuvialuktun
+    original: Inuvialuktun
+    status: ok
+  - en: Iranian Persian
+    original: Iranian Persian
+    status: ok
+  - en: Iranian languages, n.i.e.
+    original: Iranian languages, n.i.e.
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Italic (Romance) languages, n.i.e.
+    original: Italic (Romance) languages, n.i.e.
+    status: ok
+  - en: Iyiyiw-Ayimiwin (Northern East Cree)
+    original: Iyiyiw-Ayimiwin (Northern East Cree)
+    status: ok
+  - en: Jamaican English Creole
+    original: Jamaican English Creole
+    status: ok
+  - en: Japanese
+    original: Japanese
+    status: ok
+  - en: Kabyle
+    original: Kabyle
+    status: ok
+  - en: Kacchi
+    original: Kacchi
+    status: ok
+  - en: Kankanaey
+    original: Kankanaey
+    status: ok
+  - en: Kannada
+    original: Kannada
+    status: ok
+  - en: Karenic languages, n.i.e.
+    original: Karenic languages, n.i.e.
+    status: ok
+  - en: Kashmiri
+    original: Kashmiri
+    status: ok
+  - en: Kaska (Nahani)
+    original: Kaska (Nahani)
+    status: ok
+  - en: Kazakh
+    original: Kazakh
+    status: ok
+  - en: Khmer (Cambodian)
+    original: Khmer (Cambodian)
+    status: ok
+  - en: Kinaray-a
+    original: Kinaray-a
+    status: ok
+  - en: Kinyarwanda (Rwanda)
+    original: Kinyarwanda (Rwanda)
+    status: ok
+  - en: Konkani
+    original: Konkani
+    status: ok
+  - en: Korean
+    original: Korean
+    status: ok
+  - en: Krio
+    original: Krio
+    status: ok
+  - en: Ktunaxa (Kutenai)
+    original: Ktunaxa (Kutenai)
+    status: ok
+  - en: Kuki-Chin languages
+    original: Kuki-Chin languages
+    status: ok
+  - en: Kurdish
+    original: Kurdish
+    status: ok
+  - en: Kwak'wala (Kwakiutl)
+    original: Kwak'wala (Kwakiutl)
+    status: ok
+  - en: Lao
+    original: Lao
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Lillooet
+    original: Lillooet
+    status: ok
+  - en: Lingala
+    original: Lingala
+    status: ok
+  - en: Lithuanian
+    original: Lithuanian
+    status: ok
+  - en: Low German, n.o.s.
+    original: Low German, n.o.s.
+    status: ok
+  - en: Low Saxon
+    original: Low Saxon
+    status: ok
+  - en: Luba-Kasai
+    original: Luba-Kasai
+    status: ok
+  - en: Macedonian
+    original: Macedonian
+    status: ok
+  - en: Malagasy, n.o.s.
+    original: Malagasy, n.o.s.
+    status: ok
+  - en: Malay
+    original: Malay
+    status: ok
+  - en: Malayalam
+    original: Malayalam
+    status: ok
+  - en: Maltese
+    original: Maltese
+    status: ok
+  - en: Mandarin
+    original: Mandarin
+    status: ok
+  - en: Marathi
+    original: Marathi
+    status: ok
+  - en: Merina
+    original: Merina
+    status: ok
+  - en: Mi'kmaq
+    original: Mi'kmaq
+    status: ok
+  - en: Michif
+    original: Michif
+    status: ok
+  - en: Min Dong
+    original: Min Dong
+    status: ok
+  - en: Min Nan (Chaochow, Teochow, Fukien, Taiwanese)
+    original: Min Nan (Chaochow, Teochow, Fukien, Taiwanese)
+    status: ok
+  - en: Mina
+    original: Mina
+    status: ok
+  - en: Mohawk
+    original: Mohawk
+    status: ok
+  - en: Mongolian
+    original: Mongolian
+    status: ok
+  - en: Morisyen
+    original: Morisyen
+    status: ok
+  - en: Multiple non-official languages
+    original: Multiple non-official languages
+    status: ok
+  - en: Mwani
+    original: Mwani
+    status: ok
+  - en: Mòoré
+    original: Mòoré
+    status: ok
+  - en: Naskapi
+    original: Naskapi
+    status: ok
+  - en: Ndebele
+    original: Ndebele
+    status: ok
+  - en: Nehinawewin (Swampy Cree)
+    original: Nehinawewin (Swampy Cree)
+    status: ok
+  - en: Nehiyawewin (Plains Cree)
+    original: Nehiyawewin (Plains Cree)
+    status: ok
+  - en: Nepali
+    original: Nepali
+    status: ok
+  - en: Niger-Congo languages, n.i.e.
+    original: Niger-Congo languages, n.i.e.
+    status: ok
+  - en: Nihithawiwin (Woods Cree)
+    original: Nihithawiwin (Woods Cree)
+    status: ok
+  - en: Nilo-Saharan languages, n.i.e.
+    original: Nilo-Saharan languages, n.i.e.
+    status: ok
+  - en: Nisga'a
+    original: Nisga'a
+    status: ok
+  - en: Northern Tutchone
+    original: Northern Tutchone
+    status: ok
+  - en: Norwegian
+    original: Norwegian
+    status: ok
+  - en: Ntlakapamux (Thompson)
+    original: Ntlakapamux (Thompson)
+    status: ok
+  - en: Nuer
+    original: Nuer
+    status: ok
+  - en: Nuu-chah-nulth (Nootka)
+    original: Nuu-chah-nulth (Nootka)
+    status: ok
+  - en: Odia
+    original: Odia
+    status: ok
+  - en: Oji-Cree
+    original: Oji-Cree
+    status: ok
+  - en: Ojibway, n.o.s.
+    original: Ojibway, n.o.s.
+    status: ok
+  - en: Oneida
+    original: Oneida
+    status: ok
+  - en: Oriya, n.o.s.
+    original: Oriya, n.o.s.
+    status: ok
+  - en: Oromo
+    original: Oromo
+    status: ok
+  - en: Other languages, n.i.e.
+    original: Other languages, n.i.e.
+    status: ok
+  - en: Pampangan (Kapampangan, Pampango)
+    original: Pampangan (Kapampangan, Pampango)
+    status: ok
+  - en: Pangasinan
+    original: Pangasinan
+    status: ok
+  - en: Parsi
+    original: Parsi
+    status: ok
+  - en: Pashto
+    original: Pashto
+    status: ok
+  - en: Pennsylvania German
+    original: Pennsylvania German
+    status: ok
+  - en: Persian (Farsi), n.o.s.
+    original: Persian (Farsi), n.o.s.
+    status: ok
+  - en: Plautdietsch
+    original: Plautdietsch
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Punjabi (Panjabi)
+    original: Punjabi (Panjabi)
+    status: ok
+  - en: Quebec Sign Language
+    original: Quebec Sign Language
+    status: ok
+  - en: Rohingya
+    original: Rohingya
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Rundi (Kirundi)
+    original: Rundi (Kirundi)
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Rusyn
+    original: Rusyn
+    status: ok
+  - en: S'gaw Karen
+    original: S'gaw Karen
+    status: ok
+  - en: Salish languages, n.i.e.
+    original: Salish languages, n.i.e.
+    status: ok
+  - en: Sango
+    original: Sango
+    status: ok
+  - en: Satuotine Yati (North Slavey)
+    original: Satuotine Yati (North Slavey)
+    status: ok
+  - en: Saulteau (Western Ojibway)
+    original: Saulteau (Western Ojibway)
+    status: ok
+  - en: Scottish Gaelic
+    original: Scottish Gaelic
+    status: ok
+  - en: Secwepemctsin (Shuswap)
+    original: Secwepemctsin (Shuswap)
+    status: ok
+  - en: Semitic languages, n.i.e.
+    original: Semitic languages, n.i.e.
+    status: ok
+  - en: Serbian
+    original: Serbian
+    status: ok
+  - en: Serbo-Croatian, n.i.e.
+    original: Serbo-Croatian, n.i.e.
+    status: ok
+  - en: Shona
+    original: Shona
+    status: ok
+  - en: Sign languages, n.i.e.
+    original: Sign languages, n.i.e.
+    status: ok
+  - en: Sindhi
+    original: Sindhi
+    status: ok
+  - en: Sinhala (Sinhalese)
+    original: Sinhala (Sinhalese)
+    status: ok
+  - en: Sino-Tibetan languages, n.i.e.
+    original: Sino-Tibetan languages, n.i.e.
+    status: ok
+  - en: Siouan languages, n.i.e.
+    original: Siouan languages, n.i.e.
+    status: ok
+  - en: Slavey, n.o.s.
+    original: Slavey, n.o.s.
+    status: ok
+  - en: Slavic languages, n.i.e.
+    original: Slavic languages, n.i.e.
+    status: ok
+  - en: Slovak
+    original: Slovak
+    status: ok
+  - en: Slovene (Slovenian)
+    original: Slovene (Slovenian)
+    status: ok
+  - en: Somali
+    original: Somali
+    status: ok
+  - en: Soninke
+    original: Soninke
+    status: ok
+  - en: Sotho-Tswana languages
+    original: Sotho-Tswana languages
+    status: ok
+  - en: Southern Tutchone
+    original: Southern Tutchone
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Squamish
+    original: Squamish
+    status: ok
+  - en: Stoney
+    original: Stoney
+    status: ok
+  - en: Straits
+    original: Straits
+    status: ok
+  - en: Swahili
+    original: Swahili
+    status: ok
+  - en: Swedish
+    original: Swedish
+    status: ok
+  - en: Swiss German
+    original: Swiss German
+    status: ok
+  - en: Syilx (Okanagan)
+    original: Syilx (Okanagan)
+    status: ok
+  - en: Tagalog (Pilipino, Filipino)
+    original: Tagalog (Pilipino, Filipino)
+    status: ok
+  - en: Tahltan
+    original: Tahltan
+    status: ok
+  - en: Tai-Kadai languages, n.i.e.
+    original: Tai-Kadai languages, n.i.e.
+    status: ok
+  - en: Tamazight
+    original: Tamazight
+    status: ok
+  - en: Tamil
+    original: Tamil
+    status: ok
+  - en: Telugu
+    original: Telugu
+    status: ok
+  - en: Thai
+    original: Thai
+    status: ok
+  - en: Tibetan
+    original: Tibetan
+    status: ok
+  - en: Tibeto-Burman languages, n.i.e.
+    original: Tibeto-Burman languages, n.i.e.
+    status: ok
+  - en: Tigrigna
+    original: Tigrigna
+    status: ok
+  - en: Tlicho (Dogrib)
+    original: Tlicho (Dogrib)
+    status: ok
+  - en: Tlingit
+    original: Tlingit
+    status: ok
+  - en: Tse'khene (Sekani)
+    original: Tse'khene (Sekani)
+    status: ok
+  - en: Tsilhqot'in (Chilcotin)
+    original: Tsilhqot'in (Chilcotin)
+    status: ok
+  - en: Tsimshian
+    original: Tsimshian
+    status: ok
+  - en: Tsuu T'ina (Sarsi)
+    original: Tsuu T'ina (Sarsi)
+    status: ok
+  - en: Tulu
+    original: Tulu
+    status: ok
+  - en: Turkic languages, n.i.e.
+    original: Turkic languages, n.i.e.
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Tutchone, n.o.s.
+    original: Tutchone, n.o.s.
+    status: ok
+  - en: Ukrainian
+    original: Ukrainian
+    status: ok
+  - en: Urdu
+    original: Urdu
+    status: ok
+  - en: Uyghur
+    original: Uyghur
+    status: ok
+  - en: Uzbek
+    original: Uzbek
+    status: ok
+  - en: Vietnamese
+    original: Vietnamese
+    status: ok
+  - en: Vlaams (Flemish)
+    original: Vlaams (Flemish)
+    status: ok
+  - en: Wakashan languages, n.i.e.
+    original: Wakashan languages, n.i.e.
+    status: ok
+  - en: Waray-Waray
+    original: Waray-Waray
+    status: ok
+  - en: Welsh
+    original: Welsh
+    status: ok
+  - en: Wetsuwet'en-Babine
+    original: Wetsuwet'en-Babine
+    status: ok
+  - en: Wojenaka
+    original: Wojenaka
+    status: ok
+  - en: Wolastoqewi (Malecite)
+    original: Wolastoqewi (Malecite)
+    status: ok
+  - en: Wolof
+    original: Wolof
+    status: ok
+  - en: Wu (Shanghainese)
+    original: Wu (Shanghainese)
+    status: ok
+  - en: Yiddish
+    original: Yiddish
+    status: ok
+  - en: Yoruba
+    original: Yoruba
+    status: ok
+  - en: Yue (Cantonese)
+    original: Yue (Cantonese)
+    status: ok
+  - en: Éwé
+    original: Éwé
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless

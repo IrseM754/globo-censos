@@ -6,13 +6,21 @@ directly, without unpacking. One row per census division x characteristic; colum
 Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID of its "Total - ..." row
 (checked against its published name, so a reissued file with other IDs fails loudly):
   1698 Ethnic or cultural origin (25% sample) -> culture/ethnic_origin
+   393 Mother tongue (100% data, excl. institutional residents) -> language/mother_tongue
 
 Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
 origin is a multiple-response variable: a person may report several origins, so the published counts
 add up to more than the population, and the block lists only the origins most frequently reported at
 the Canada level (footnote 121; there is no residual item). As with the US ACS ancestry table, `value`
 keeps the published counts and share = responses / sum of the published responses in the division,
-so the shares add up to 1; the panel note states this. In two Northwest Territories regions (6101,
+so the shares add up to 1; the panel note states this.
+
+Mother tongue is exhaustive and hierarchical (single responses by language family down to individual
+languages, plus the published multiple-response groups such as "English and French"); its leaves form
+the partition. Because each published count is rounded independently, the leaves may differ slightly
+from the published total (checked: within 1%, or 4 people per non-zero cell; 2021 maximum 110
+people, 3.6% in the 685-person Stikine division), so share = value / sum of the leaves,
+as for the other sources with disclosure control (e.g. Estonia). In two Northwest Territories regions (6101,
 6103) the listed origins add up to less than the population (local Indigenous origins not in the
 national list), so their shares overstate the listed groups (QUESTIONS.md Q19, not blocking).
 
@@ -48,6 +56,8 @@ YEAR = 2021
 BLOCKS = {
     1698: ("Total - Ethnic or cultural origin for the population in private households",
            "culture", "ethnic_origin", True),
+    393: ("Total - Mother tongue for the total population excluding institutional residents",
+          "language", "mother_tongue", False),
 }
 USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
            "C1_COUNT_TOTAL", "SYMBOL"]
@@ -114,7 +124,8 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
             vals = {lab: int(float(g.at[cid, "C1_COUNT_TOTAL"])) for cid, lab in leaves}
             total = int(float(g.at[total_id, "C1_COUNT_TOTAL"]))
             denom = sum(vals.values())
-            if not multiple and abs(denom - total) > max(5, 0.01 * total):
+            nonzero = sum(1 for v in vals.values() if v)
+            if not multiple and abs(denom - total) > max(0.01 * total, 4 * (nonzero + 1)):
                 raise ValueError(f"{variable} {rid}: leaves {denom} vs total {total}")
             # Multiple responses usually exceed the population (median 1.58x in 2021). Below it, the
             # national selection misses many local origins: 2021 has two such divisions, Northwest

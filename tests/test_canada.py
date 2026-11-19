@@ -33,3 +33,17 @@ def test_transform_ethnic_origin():
     # Nunavut's Baffin region: Inuit is the largest published origin.
     baffin = eo[eo["region_id"] == "6204"].set_index("category")["share"]
     assert baffin.idxmax() == "Inuit, n.o.s."
+
+
+@needs_raw
+def test_transform_mother_tongue_leaves():
+    df = ca.transform()
+    mt = df[df["variable"] == "mother_tongue"]
+    assert mt["region_id"].nunique() == 293 and (mt["layer"] == "language").all()
+    sums = mt.groupby("region_id")["share"].sum()
+    assert ((sums - 1).abs() < 1e-9).all()
+    cats = set(mt["category"])
+    # Leaves only: individual languages and the multiple-response groups, never their parents.
+    assert {"Inuktitut", "English and French"} <= cats
+    assert not {"Single responses", "Official languages", "Indigenous languages"} & cats
+    assert mt[mt["region_id"] == "2466"].set_index("category")["share"].idxmax() == "French"
