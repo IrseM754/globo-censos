@@ -4027,6 +4027,132 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+kosovo/kas_census2024:
+  citizenship:
+  - en: Bosnia and Herzegovina
+    original: Bosnie e Hercegovinë
+    status: ok
+  - en: Germany
+    original: Gjermani
+    status: ok
+  - en: Kosovo
+    original: Kosovë
+    status: ok
+  - en: Croatia
+    original: Kroaci
+    status: ok
+  - en: Montenegro
+    original: Mali i Zi
+    status: ok
+  - en: Macedonia
+    original: Maqedoni
+    status: ok
+  - en: Stateless
+    original: Pa shtetësi
+    status: ok
+  - en: USA
+    original: SHBA
+    status: ok
+  - en: Serbia
+    original: Serbi
+    status: ok
+  - en: Albania
+    original: Shqipëri
+    status: ok
+  - en: Other countries
+    original: Shtete tjera
+    status: ok
+  - en: Kosovar and other nationalities
+    original: Shtetesi Kosovare dhe tjetër
+    status: ok
+  - en: Turkey
+    original: Turqi
+    status: ok
+  - en: Unknown
+    original: Të panjohura
+    status: ok
+  ethnicity:
+  - en: Ashkali
+    original: Ashkali
+    status: ok
+  - en: Bosniak
+    original: Boshnjak
+    status: ok
+  - en: Egyptian
+    original: Egjiptian
+    status: ok
+  - en: Gorani
+    original: Goran
+    status: ok
+  - en: Prefers not to answer
+    original: Preferon mos të përgjigjet
+    status: ok
+  - en: Romani
+    original: Rom
+    status: ok
+  - en: Serb
+    original: Serb
+    status: ok
+  - en: Albanian
+    original: Shqiptar
+    status: ok
+  - en: Turk
+    original: Turk
+    status: ok
+  - en: Others
+    original: Të tjerë
+    status: ok
+  mother_tongue:
+  - en: Bosnian
+    original: Boshnjake
+    status: ok
+  - en: Romani
+    original: Rome
+    status: ok
+  - en: Serb
+    original: Serbe
+    status: ok
+  - en: Albanian
+    original: Shqipe
+    status: ok
+  - en: Turkish
+    original: Turke
+    status: ok
+  - en: Other (specify)
+    original: Të tjera, specifikacione
+    status: ok
+  place_of_birth:
+  - en: Abroad
+    original: Jashtë vendit
+    status: ok
+  - en: Same municipality and settlement as current place of usual residence
+    original: Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm
+    status: ok
+  - en: Different municipality from the one of current usual residence
+    original: Komuna e ndryshme nga vendi aktual i banimit të zakonshëm
+    status: ok
+  - en: Same municipality as current usual residence but different settlement
+    original: Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm
+    status: ok
+  religion:
+  - en: No religious affiliation
+    original: Asnjë besim fetar
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: Catholic
+    original: Katolik
+    status: ok
+  - en: Orthodox
+    original: Ortodoks
+    status: ok
+  - en: Prefers not to answer
+    original: Preferon të mos përgjigjet
+    status: ok
+  - en: Others
+    original: Të tjerë
+    status: ok
 latvija/csp_register:
   citizenship:
   - en: Other citizenship

@@ -39,3 +39,5 @@ data/raw/latvija/csp_register/*.json
 data/raw/estonia/ehak_counties/*.geojson
 # INSTAT Albania census 2023 (licence unclear; regenerate with pipeline/download_instat_albania.py)
 data/raw/albania/instat_census2023/*.json
+# KAS Kosovo census 2024 (licence not stated; regenerate with pipeline/download_kas_kosovo.py)
+data/raw/kosovo/kas_census2024/*.json
