@@ -1885,6 +1885,46 @@ canada/census2021_profile:
   - en: United Church
     original: United Church
     status: ok
+  visible_minority:
+  - en: Arab
+    original: Arab
+    status: ok
+  - en: Black
+    original: Black
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: Japanese
+    original: Japanese
+    status: ok
+  - en: Korean
+    original: Korean
+    status: ok
+  - en: Latin American
+    original: Latin American
+    status: ok
+  - en: Multiple visible minorities
+    original: Multiple visible minorities
+    status: ok
+  - en: Not a visible minority
+    original: Not a visible minority
+    status: ok
+  - en: South Asian
+    original: South Asian
+    status: ok
+  - en: Southeast Asian
+    original: Southeast Asian
+    status: ok
+  - en: Visible minority, n.i.e.
+    original: Visible minority, n.i.e.
+    status: ok
+  - en: West Asian
+    original: West Asian
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless

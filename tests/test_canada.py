@@ -60,3 +60,16 @@ def test_transform_religion_denominations():
     assert "Christian" not in cats  # parent replaced by its published denominations
     assert {"Catholic", "Christian, n.o.s.", "No religion and secular perspectives"} <= cats
     assert len(cats) == 23
+
+
+@needs_raw
+def test_transform_visible_minority():
+    df = ca.transform()
+    vm = df[df["variable"] == "visible_minority"]
+    assert vm["region_id"].nunique() == 293 and (vm["layer"] == "culture").all()
+    sums = vm.groupby("region_id")["share"].sum()
+    assert ((sums - 1).abs() < 1e-9).all()
+    cats = set(vm["category"])
+    assert "Total visible minority population" not in cats  # parent replaced by its groups
+    assert {"Not a visible minority", "South Asian", "Multiple visible minorities"} <= cats
+    assert len(cats) == 13

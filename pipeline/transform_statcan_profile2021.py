@@ -8,6 +8,7 @@ Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID o
   1698 Ethnic or cultural origin (25% sample) -> culture/ethnic_origin
    393 Mother tongue (100% data, excl. institutional residents) -> language/mother_tongue
   1949 Religion (25% sample)                 -> religion/religion
+  1683 Visible minority (25% sample)         -> culture/visible_minority
 
 Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
 origin is a multiple-response variable: a person may report several origins, so the published counts
@@ -19,12 +20,15 @@ so the shares add up to 1; the panel note states this.
 Mother tongue is exhaustive and hierarchical (single responses by language family down to individual
 languages, plus the published multiple-response groups such as "English and French"); its leaves form
 the partition. Because each published count is rounded independently, the leaves may differ slightly
-from the published total (checked: within 1%, or 4 people per non-zero cell; 2021 maximum 110
+from the published total (checked: within 1%, or 4 people per leaf incl. zeros; 2021 maximum 110
 people, 3.6% in the 685-person Stikine division), so share = value / sum of the leaves,
 as for the other sources with disclosure control (e.g. Estonia). Religion is handled the same way:
 its leaves are the Christian denominations (the "Christian" parent is replaced by its children,
 including "Christian, n.o.s.") plus the other published groups, "No religion and secular perspectives"
-included. In two Northwest Territories regions (6101,
+included. Visible minority is a single-response, exhaustive variable (Employment Equity Act
+definition): its leaves are the 12 published groups ("Multiple visible minorities" and
+"Visible minority, n.i.e." included) plus "Not a visible minority"; it is a map mode of its own,
+separate from ethnic origin (QUESTIONS.md Q2). In two Northwest Territories regions (6101,
 6103) the listed origins add up to less than the population (local Indigenous origins not in the
 national list), so their shares overstate the listed groups (QUESTIONS.md Q19, not blocking).
 
@@ -64,6 +68,8 @@ BLOCKS = {
           "language", "mother_tongue", False),
     1949: ("Total - Religion for the population in private households",
            "religion", "religion", False),
+    1683: ("Total - Visible minority for the population in private households",
+           "culture", "visible_minority", False),
 }
 USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
            "C1_COUNT_TOTAL", "SYMBOL"]
@@ -131,7 +137,10 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
             total = int(float(g.at[total_id, "C1_COUNT_TOTAL"]))
             denom = sum(vals.values())
             nonzero = sum(1 for v in vals.values() if v)
-            if not multiple and abs(denom - total) > max(0.01 * total, 4 * (nonzero + 1)):
+            # Random rounding moves each cell by at most 4, and a published 0 may hide 1-4 people,
+            # so zero leaves count too (2021 visible minority, Stikine 5957: leaves 640 vs 655).
+            if not multiple and abs(denom - total) > max(0.01 * total, 4 * (nonzero + 1),
+                                                         4 * (len(vals) + 1)):
                 raise ValueError(f"{variable} {rid}: leaves {denom} vs total {total}")
             # Multiple responses usually exceed the population (median 1.58x in 2021). Below it, the
             # national selection misses many local origins: 2021 has two such divisions, Northwest
