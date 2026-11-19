@@ -6181,6 +6181,226 @@ latvija/csp_register:
   - en: Ukrainians
     original: Ukraiņi
     status: ok
+romania/ins_census2021:
+  ethnicity:
+  - en: ''
+    original: Albanezi
+    status: needs_review
+  - en: ''
+    original: Alta etnie
+    status: needs_review
+  - en: ''
+    original: Armeni
+    status: needs_review
+  - en: ''
+    original: Bulgari
+    status: needs_review
+  - en: ''
+    original: Cehi
+    status: needs_review
+  - en: ''
+    original: Croati
+    status: needs_review
+  - en: ''
+    original: Evrei
+    status: needs_review
+  - en: ''
+    original: Germani
+    status: needs_review
+  - en: ''
+    original: Greci
+    status: needs_review
+  - en: ''
+    original: Informatie nedisponibila
+    status: needs_review
+  - en: ''
+    original: Italieni
+    status: needs_review
+  - en: ''
+    original: Macedoneni
+    status: needs_review
+  - en: ''
+    original: Maghiari
+    status: needs_review
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: ''
+    original: Polonezi
+    status: needs_review
+  - en: ''
+    original: Romi
+    status: needs_review
+  - en: ''
+    original: Români
+    status: needs_review
+  - en: ''
+    original: Rusi-Lipoveni
+    status: needs_review
+  - en: ''
+    original: Ruteni
+    status: needs_review
+  - en: ''
+    original: Sarbi
+    status: needs_review
+  - en: ''
+    original: Slovaci
+    status: needs_review
+  - en: ''
+    original: Tatari
+    status: needs_review
+  - en: ''
+    original: Turci
+    status: needs_review
+  - en: ''
+    original: Ucraineni
+    status: needs_review
+  mother_tongue:
+  - en: ''
+    original: Albaneza
+    status: needs_review
+  - en: ''
+    original: Alta limba materna
+    status: needs_review
+  - en: ''
+    original: Armeana
+    status: needs_review
+  - en: ''
+    original: Bulgara
+    status: needs_review
+  - en: ''
+    original: Ceha
+    status: needs_review
+  - en: ''
+    original: Croata
+    status: needs_review
+  - en: ''
+    original: Germana
+    status: needs_review
+  - en: ''
+    original: Greaca
+    status: needs_review
+  - en: ''
+    original: Idis
+    status: needs_review
+  - en: ''
+    original: Informatie nedisponibila
+    status: needs_review
+  - en: ''
+    original: Italiana
+    status: needs_review
+  - en: ''
+    original: Macedoneana
+    status: needs_review
+  - en: ''
+    original: Maghiara
+    status: needs_review
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: ''
+    original: Polona
+    status: needs_review
+  - en: ''
+    original: Romani
+    status: needs_review
+  - en: ''
+    original: Româna
+    status: needs_review
+  - en: ''
+    original: Rusa
+    status: needs_review
+  - en: ''
+    original: Ruteana
+    status: needs_review
+  - en: ''
+    original: Sarba
+    status: needs_review
+  - en: ''
+    original: Slovaca
+    status: needs_review
+  - en: ''
+    original: Tatara
+    status: needs_review
+  - en: ''
+    original: Turca
+    status: needs_review
+  - en: ''
+    original: Ucraineana
+    status: needs_review
+  religion:
+  - en: ''
+    original: Adventista de Ziua a Saptea
+    status: needs_review
+  - en: ''
+    original: Agnostic
+    status: needs_review
+  - en: ''
+    original: Alta religie (asociatii religioase sau grupari religioase)
+    status: needs_review
+  - en: ''
+    original: Armeana (Arhiepiscopia Bisericii Armene)
+    status: needs_review
+  - en: ''
+    original: Ateu
+    status: needs_review
+  - en: ''
+    original: Baptista (Cultul Crestin Baptist)
+    status: needs_review
+  - en: ''
+    original: Crestina de Rit Vechi
+    status: needs_review
+  - en: ''
+    original: Crestina dupa Evanghelie
+    status: needs_review
+  - en: ''
+    original: Evanghelica (Biserica Evanghelica Romana)
+    status: needs_review
+  - en: ''
+    original: Evanghelica Lutherana (Biserica Evanghelica Lutherana din România)
+    status: needs_review
+  - en: ''
+    original: Evanghelica de Confesiune Augustana
+    status: needs_review
+  - en: ''
+    original: Fara religie
+    status: needs_review
+  - en: ''
+    original: Greco-Catolica (Biserica Romana Unita cu Roma)
+    status: needs_review
+  - en: ''
+    original: Informatie nedisponibila
+    status: needs_review
+  - en: ''
+    original: Martorii lui Iehova
+    status: needs_review
+  - en: ''
+    original: Mozaica (Federatia Comunitatilor Evreiesti din România - Cultul Mozaic)
+    status: needs_review
+  - en: ''
+    original: Musulmana (Cultul Musulman)
+    status: needs_review
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: ''
+    original: Ortodoxa (Biserica Ortodoxa Româna)
+    status: needs_review
+  - en: ''
+    original: Ortodoxa Sarba
+    status: needs_review
+  - en: ''
+    original: Penticostala (Cultul Crestin Penticostal - Biserica lui Dumnezeu Apostolica)
+    status: needs_review
+  - en: ''
+    original: Reformata
+    status: needs_review
+  - en: ''
+    original: Romano-Catolica
+    status: needs_review
+  - en: ''
+    original: Unitariana (Biserica Unitariana Maghiara)
+    status: needs_review
 severna_makedonija/makstat_census2021:
   citizenship:
   - en: Only Republic of North Macedonia

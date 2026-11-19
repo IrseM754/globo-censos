@@ -72,6 +72,8 @@
   "sourcekind.kosovo/kas_census2024": "census {year}",
   "sourcekind.balgariya/nsi_census2021": "census {year}",
   "note.nsi2021": "Ethnic group, mother tongue and religion were voluntary questions in the 2021 census; \"Cannot determine\", \"Don't want to answer\" and \"Unknown\" (persons added from administrative sources with no information in the registers) are shown as published. The country total lists the extended ethnic nomenclature; districts and municipalities only the main groups. Source: National Statistical Institute (NSI), Census 2021.",
+  "sourcekind.romania/ins_census2021": "census {year}",
+  "note.ins2021": "Resident population on 1 December 2021. \"Informatie nedisponibila\" (information not available) is shown as published; values marked confidential by INS are grouped as \"Not published (confidential)\" (total minus the published categories), never estimated. Source: INS – National Institute of Statistics, Population and Housing Census 2021, final results.",
   "sourcekind.canada/census2021_profile": "census {year}",
   "note.statcan2021_visible_minority": "Visible minority as defined by the Employment Equity Act: persons, other than Indigenous peoples, who are non-Caucasian in race or non-white in colour; population in private households (25% sample). A separate map mode from ethnic or cultural origin. Counts randomly rounded. Source: Statistics Canada, Census Profile, 2021 Census of Population.",
   "note.statcan2021_citizenship": "Citizenship status (Canadian citizens / not Canadian citizens); the census profile does not publish citizenship by country for census divisions. Population in private households (25% sample). Counts randomly rounded. Source: Statistics Canada, Census Profile, 2021 Census of Population.",
