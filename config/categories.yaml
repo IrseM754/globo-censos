@@ -9773,6 +9773,268 @@ severna_makedonija/makstat_census2021:
   - en: Christians
     original: Христијани
     status: ok
+slovensko/susr_census2021:
+  ethnicity:
+  - en: Albanian
+    original: albánska
+    status: ok
+  - en: English
+    original: anglická
+    status: ok
+  - en: Bulgarian
+    original: bulharská
+    status: ok
+  - en: Croatian
+    original: chorvátska
+    status: ok
+  - en: French
+    original: francúzska
+    status: ok
+  - en: Greek
+    original: grécka
+    status: ok
+  - en: other
+    original: iná
+    status: ok
+  - en: Iranian
+    original: iránska
+    status: ok
+  - en: Canadian
+    original: kanadská
+    status: ok
+  - en: Korean
+    original: kórejská
+    status: ok
+  - en: Hungarian
+    original: maďarská
+    status: ok
+  - en: Moravian
+    original: moravská
+    status: ok
+  - en: German
+    original: nemecká
+    status: ok
+  - en: not found out
+    original: nezistená
+    status: ok
+  - en: Polish
+    original: poľská
+    status: ok
+  - en: Austrian
+    original: rakúska
+    status: ok
+  - en: Romanian
+    original: rumunská
+    status: ok
+  - en: Russian
+    original: ruská
+    status: ok
+  - en: Ruthenian
+    original: rusínska
+    status: ok
+  - en: Romani
+    original: rómska
+    status: ok
+  - en: Silesian
+    original: sliezska
+    status: ok
+  - en: Slovak
+    original: slovenská
+    status: ok
+  - en: Serbian
+    original: srbská
+    status: ok
+  - en: Italian
+    original: talianska
+    status: ok
+  - en: Turkish
+    original: turecká
+    status: ok
+  - en: Ukrainian
+    original: ukrajinská
+    status: ok
+  - en: Vietnamese
+    original: vietnamská
+    status: ok
+  - en: Irish
+    original: írska
+    status: ok
+  - en: Czech
+    original: česká
+    status: ok
+  - en: Chinese
+    original: čínska
+    status: ok
+  - en: Jewish
+    original: židovská
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: albánsky
+    status: ok
+  - en: English
+    original: anglický
+    status: ok
+  - en: Arabic
+    original: arabský
+    status: ok
+  - en: Bulgarian
+    original: bulharský
+    status: ok
+  - en: Croatian
+    original: chorvátsky
+    status: ok
+  - en: French
+    original: francúzsky
+    status: ok
+  - en: other
+    original: iný
+    status: ok
+  - en: Yiddish / Hebrew
+    original: jidiš alebo hebrejský
+    status: ok
+  - en: Korean
+    original: kórejský
+    status: ok
+  - en: Hungarian
+    original: maďarský
+    status: ok
+  - en: German
+    original: nemecký
+    status: ok
+  - en: not found out
+    original: nezistený
+    status: ok
+  - en: Persian
+    original: perzský
+    status: ok
+  - en: Polish
+    original: poľský
+    status: ok
+  - en: Romanian
+    original: rumunský
+    status: ok
+  - en: Russian
+    original: ruský
+    status: ok
+  - en: Ruthenian
+    original: rusínsky
+    status: ok
+  - en: Romani
+    original: rómsky
+    status: ok
+  - en: Slovak
+    original: slovenský
+    status: ok
+  - en: Slovak sign language
+    original: slovenský posunkový jazyk
+    status: ok
+  - en: Serbian
+    original: srbský
+    status: ok
+  - en: Italian
+    original: taliansky
+    status: ok
+  - en: Turkish
+    original: turecký
+    status: ok
+  - en: Ukrainian
+    original: ukrajinský
+    status: ok
+  - en: Vietnamese
+    original: vietnamský
+    status: ok
+  - en: Czech
+    original: český
+    status: ok
+  - en: Chinese
+    original: čínsky
+    status: ok
+  - en: Spanish
+    original: španielsky
+    status: ok
+  religion:
+  - en: Apostolic Church in Slovakia
+    original: Apoštolská cirkev na Slovensku
+    status: ok
+  - en: Bahá'i Community in the Slovak Republic
+    original: Bahájske spoločenstvo v Slovenskej republike
+    status: ok
+  - en: Unity of Brethren Baptists in the Slovak Republic (Baptist)
+    original: Bratská jednota baptistov v Slovenskej republike (baptistické)
+    status: ok
+  - en: Church of Jesus Christ of Latter-day Saints in the Slovak Republic
+    original: Cirkev Ježiša Krista Svätých neskorších dní v Slovenskej republike
+    status: ok
+  - en: Seventh-day Adventist Church, Slovak Association
+    original: Cirkev adventistov siedmeho dňa, Slovenské združenie
+    status: ok
+  - en: Church of the Brethren in the Slovak Republic
+    original: Cirkev bratská v Slovenskej republike
+    status: ok
+  - en: Czechoslovak Hussite Church in Slovakia
+    original: Cirkev československá husitská na Slovensku
+    status: ok
+  - en: Evangelical Church of the Augsburg Confession in Slovakia
+    original: Evanjelická cirkev augsburského vyznania na Slovensku (evanjelické)
+    status: ok
+  - en: Evangelical Methodist Church, Slovak area
+    original: Evanjelická cirkev metodistická, Slovenská oblasť
+    status: ok
+  - en: Greek Catholic Church in Slovakia (Greek Catholic)
+    original: Gréckokatolícka cirkev na Slovensku (gréckokatolícke)
+    status: ok
+  - en: Christian Congregations in Slovakia
+    original: Kresťanské zbory na Slovensku
+    status: ok
+  - en: New Apostolic Church in the Slovak Republic
+    original: Novoapoštolská cirkev v Slovenskej republike
+    status: ok
+  - en: Religious Society of Jehova’s Witnesses in the Slovak Republic
+    original: Náboženská spoločnosť Jehovovi svedkovia v Slovenskej republike
+    status: ok
+  - en: Orthodox Church in Slovakia (Orthodox)
+    original: Pravoslávna cirkev na Slovensku (pravoslávne)
+    status: ok
+  - en: Reformed Christian Church in Slovakia (Calvinist)
+    original: Reformovaná kresťanská cirkev na Slovensku (kalvínske)
+    status: ok
+  - en: Roman Catholic Church in the Slovak Republic (Roman Catholic)
+    original: Rímskokatolícka cirkev v Slovenskej republike (rímskokatolícke)
+    status: ok
+  - en: Old Catholic Church in Slovakia (Old Catholic)
+    original: Starokatolícka cirkev na Slovensku (starokatolícke)
+    status: ok
+  - en: ad hoc movements
+    original: ad hoc hnutia
+    status: ok
+  - en: with no religious belief
+    original: bez náboženského vyznania
+    status: ok
+  - en: Buddhism
+    original: budhizmus
+    status: ok
+  - en: Hinduism
+    original: hinduizmus
+    status: ok
+  - en: other
+    original: iné
+    status: ok
+  - en: Islam
+    original: islam
+    status: ok
+  - en: not found out
+    original: nezistené
+    status: ok
+  - en: other and not ascertained christian church
+    original: ostatné a nepresne určené kresťanské cirkvi
+    status: ok
+  - en: paganism and natural spirituality
+    original: pohanstvo a prírodné duchovno
+    status: ok
+  - en: Jewish community in Slovakia (Jewish)
+    original: Židovská obec na Slovensku (židovské)
+    status: ok
 srbija/rzs_census2022:
   citizenship:
   - en: Without citizenship
