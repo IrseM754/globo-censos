@@ -92,6 +92,121 @@ albania/instat_census2023:
   - en: Other religion or faith
     original: Tjetër besim fetar
     status: ok
+balgariya/nsi_census2021:
+  ethnicity:
+  - en: English
+    original: Английска
+    status: ok
+  - en: Armenian
+    original: Арменска
+    status: ok
+  - en: Bulgarian-Mohammedan
+    original: Българомохамеданска
+    status: ok
+  - en: Bulgarian
+    original: Българска
+    status: ok
+  - en: Vlach
+    original: Влашка
+    status: ok
+  - en: Greek
+    original: Гръцка
+    status: ok
+  - en: Other
+    original: Друга
+    status: ok
+  - en: Jewish
+    original: Еврейска
+    status: ok
+  - en: Italian
+    original: Италианска
+    status: ok
+  - en: Karakachan
+    original: Каракачанска
+    status: ok
+  - en: Macedonian
+    original: Македонска
+    status: ok
+  - en: Don't want to answer
+    original: Не желая да отговоря
+    status: ok
+  - en: Cannot determine
+    original: Не мога да определя
+    status: ok
+  - en: Unknown
+    original: Непоказана
+    status: ok
+  - en: Polish
+    original: Полска
+    status: ok
+  - en: Pomak
+    original: Помашка
+    status: ok
+  - en: Roma
+    original: Ромска
+    status: ok
+  - en: Romanian
+    original: Румънска
+    status: ok
+  - en: Russian
+    original: Руска
+    status: ok
+  - en: Tatar
+    original: Татарска
+    status: ok
+  - en: Turkish
+    original: Турска
+    status: ok
+  - en: Ukrainian
+    original: Украинска
+    status: ok
+  mother_tongue:
+  - en: Bulgarian
+    original: Български
+    status: ok
+  - en: Other
+    original: Друг
+    status: ok
+  - en: Don't want to answer
+    original: Не желая да отговоря
+    status: ok
+  - en: Cannot determine
+    original: Не мога да определя
+    status: ok
+  - en: Unknown
+    original: Непоказан
+    status: ok
+  - en: Roma
+    original: Ромски
+    status: ok
+  - en: Turkish
+    original: Турски
+    status: ok
+  religion:
+  - en: Other
+    original: Друго
+    status: ok
+  - en: Muslim
+    original: Мюсюлманско
+    status: ok
+  - en: Don't want to answer
+    original: Не желая да отговоря
+    status: ok
+  - en: Cannot determine
+    original: Не мога да определя
+    status: ok
+  - en: Unknown
+    original: Непоказано
+    status: ok
+  - en: No religion
+    original: Нямам
+    status: ok
+  - en: Christian
+    original: Християнско
+    status: ok
+  - en: Jewish
+    original: Юдейско
+    status: ok
 bih/bhas_census2013:
   ethnicity:
   - en: Albanian

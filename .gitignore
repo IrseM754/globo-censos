@@ -41,3 +41,5 @@ data/raw/estonia/ehak_counties/*.geojson
 data/raw/albania/instat_census2023/*.json
 # KAS Kosovo census 2024 (licence not stated; regenerate with pipeline/download_kas_kosovo.py)
 data/raw/kosovo/kas_census2024/*.json
+# NSI Bulgaria census 2021 (licence forbids derivative works; regenerate with pipeline/download_nsi_bulgaria.py)
+data/raw/balgariya/nsi_census2021/*.xlsx

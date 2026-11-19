@@ -1,0 +1,45 @@
+{
+ "ethnicity": {
+  "Английска": "English",
+  "Арменска": "Armenian",
+  "Българомохамеданска": "Bulgarian-Mohammedan",
+  "Българска": "Bulgarian",
+  "Влашка": "Vlach",
+  "Гръцка": "Greek",
+  "Друга": "Other",
+  "Еврейска": "Jewish",
+  "Италианска": "Italian",
+  "Каракачанска": "Karakachan",
+  "Македонска": "Macedonian",
+  "Не желая да отговоря": "Don't want to answer",
+  "Не мога да определя": "Cannot determine",
+  "Непоказана": "Unknown",
+  "Полска": "Polish",
+  "Помашка": "Pomak",
+  "Ромска": "Roma",
+  "Румънска": "Romanian",
+  "Руска": "Russian",
+  "Татарска": "Tatar",
+  "Турска": "Turkish",
+  "Украинска": "Ukrainian"
+ },
+ "mother_tongue": {
+  "Български": "Bulgarian",
+  "Друг": "Other",
+  "Не желая да отговоря": "Don't want to answer",
+  "Не мога да определя": "Cannot determine",
+  "Непоказан": "Unknown",
+  "Ромски": "Roma",
+  "Турски": "Turkish"
+ },
+ "religion": {
+  "Друго": "Other",
+  "Мюсюлманско": "Muslim",
+  "Не желая да отговоря": "Don't want to answer",
+  "Не мога да определя": "Cannot determine",
+  "Непоказано": "Unknown",
+  "Нямам": "No religion",
+  "Християнско": "Christian",
+  "Юдейско": "Jewish"
+ }
+}
