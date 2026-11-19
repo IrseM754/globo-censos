@@ -41,6 +41,9 @@ def test_regions_maps_nuts3_and_lau_and_skips_others():
     assert out == {"LV00A": ("LV00A", "NUTS3", "NUTS2024"),
                    "LV0001000": ("LV_0001000", "LAU", "LAU2024"),
                    "LV0038000": ("LV_0038000", "LAU", "LAU2024")}
+    # The merged Madona (from 1 Jul 2025) goes to the derived boundary when its catalog is given (Q17 = 1A).
+    out = lv.regions(areas, set(), {}, {"LV_0038001": "Madonas novads (no 01.07.2025.)"})
+    assert out == {"LV0038001": ("LV_0038001", "LAU", "LVMERGE2025")}
 
 
 def test_regions_rejects_name_mismatch():

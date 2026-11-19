@@ -15,8 +15,10 @@ published total (share = value / total). Suppressed cells ("…") are never fill
 Geography: Latvia -> NUTS0 LV and NUTS2 LV00 (same territory); the statistical-region rows whose code is a
 NUTS 2024 NUTS3 code (LV00A, LV00B, LV00C, LV009, LV005; the pre-2024 regions are not used); territorial
 units `LV<7 digits>` whose `LV_<7 digits>` is a GISCO LAU 2024 unit (7 State cities + municipalities), with
-the Latvian name checked against the LAU name. Units without data in the reference year (Madona and Varakļāni,
-merged on 1 July 2025) get 'no data', as do all other NUTS2024 / LAU2024 regions of those levels.
+the Latvian name checked against the LAU name. Madona and Varakļāni were merged on 1 July 2025: the merged
+municipality (area code LV0038001) goes to the derived boundary LVMERGE2025 `LV_0038001` (the two LAU 2024 polygons
+dissolved, pipeline/transform_boundaries_latvia_madona.py; QUESTIONS.md Q17 = 1A), and the two former LAU 2024
+units, without data in the reference year, get 'no data', as do all other NUTS2024 / LAU2024 regions of those levels.
 
 Writes data/processed/latvija_csp_register.parquet and the .labels_en.json sidecar.
 """
@@ -40,7 +42,10 @@ AREA = "AREA"
 COUNTRY_CODE = "LV"
 COUNTRY_REGIONS = {"LV": ("NUTS0", "NUTS2024"), "LV00": ("NUTS2", "NUTS2024")}
 LAU_RE = re.compile(r"LV(\d{7})")
-GAP_LEVELS = {("NUTS2024", "NUTS0"), ("NUTS2024", "NUTS2"), ("NUTS2024", "NUTS3"), ("LAU2024", "LAU")}
+GAP_LEVELS = {("NUTS2024", "NUTS0"), ("NUTS2024", "NUTS2"), ("NUTS2024", "NUTS3"), ("LAU2024", "LAU"),
+              ("LVMERGE2025", "LAU")}
+# Units published after LAU 2024 -> derived boundary (area code -> region_id in LVMERGE2025).
+DERIVED = {"LV0038001": "LV_0038001"}
 FINE_BIRTH = ["LV", "EU27_2020_X_LV", "UK", "CIS", "OTH"]
 COARSE_BIRTH = ["LV", "EU27_2020_X_LV", "NEU27_2020"]
 # table -> (layer, variable, category dimension, partitions to try in order; None = every item but the total)
@@ -106,9 +111,12 @@ def choose_partition(vals: dict, partitions: list[list[str]]) -> list[str] | Non
     return None
 
 
-def regions(areas: dict[str, str], nuts3: set[str], lau: dict[str, str]) -> dict[str, tuple[str, str, str]]:
+def regions(areas: dict[str, str], nuts3: set[str], lau: dict[str, str],
+            derived: dict[str, str] | None = None) -> dict[str, tuple[str, str, str]]:
     """{area code: (region_id, level, boundary_version)} for NUTS3 and LAU rows. `areas` = {code: Latvian
-    label}, `lau` = {LAU id: national name}; a LAU unit's label must equal its LAU name."""
+    label}, `lau` = {LAU id: national name}; a LAU unit's label must equal its LAU name. `derived` =
+    {LVMERGE2025 id: name} for units created after LAU 2024 (label must equal the name)."""
+    derived = derived or {}
     out = {}
     for code, label in areas.items():
         if code in nuts3:
@@ -118,10 +126,16 @@ def regions(areas: dict[str, str], nuts3: set[str], lau: dict[str, str]) -> dict
             if base_name(label) != lau[rid]:
                 raise ValueError(f"{code}: label {clean(label)!r} != LAU name {lau[rid]!r}")
             out[code] = (rid, "LAU", "LAU2024")
+        elif code in DERIVED and DERIVED[code] in derived:
+            rid = DERIVED[code]
+            if clean(label) != derived[rid]:
+                raise ValueError(f"{code}: label {clean(label)!r} != LVMERGE2025 name {derived[rid]!r}")
+            out[code] = (rid, "LAU", "LVMERGE2025")
     return out
 
 
-def read_table(tid: str, labels: dict, nuts3: set[str], lau: dict[str, str]) -> tuple[list[dict], int, dict]:
+def read_table(tid: str, labels: dict, nuts3: set[str], lau: dict[str, str],
+               derived: dict[str, str] | None = None) -> tuple[list[dict], int, dict]:
     layer, variable, cat, partitions = TABLES[tid]
     en, lv = load(RAW / f"{tid}.en.json"), load(RAW / f"{tid}.lv.json")
     if en["value"] != lv["value"] or ordered(en, cat) != ordered(lv, cat):
@@ -135,7 +149,7 @@ def read_table(tid: str, labels: dict, nuts3: set[str], lau: dict[str, str]) -> 
     lab_lv = lv["dimension"][cat]["category"]["label"]
     data = cells(lv, cat)
     targets = {COUNTRY_CODE: list(COUNTRY_REGIONS.items())}
-    for code, (rid, lvl, bv) in regions(lv["dimension"][AREA]["category"]["label"], nuts3, lau).items():
+    for code, (rid, lvl, bv) in regions(lv["dimension"][AREA]["category"]["label"], nuts3, lau, derived).items():
         targets[code] = [(rid, (lvl, bv))]
     rows, used = [], {}
     for code, tgts in targets.items():
@@ -159,7 +173,7 @@ def read_table(tid: str, labels: dict, nuts3: set[str], lau: dict[str, str]) -> 
 
 def catalog() -> pd.DataFrame:
     return pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f"{v}.regions.csv", dtype=str,
-                                  keep_default_na=False) for v in ("NUTS2024", "LAU2024")])
+                                  keep_default_na=False) for v in ("NUTS2024", "LAU2024", "LVMERGE2025")])
 
 
 def transform() -> tuple[pd.DataFrame, dict, dict]:
@@ -167,10 +181,14 @@ def transform() -> tuple[pd.DataFrame, dict, dict]:
     nuts3 = set(reg.loc[(reg["level"] == "NUTS3") & reg["region_id"].str.startswith("LV"), "region_id"])
     lv_lau = reg[(reg["boundary_version"] == "LAU2024") & reg["region_id"].str.startswith("LV_")]
     lau = {rid: clean(n) for rid, n in zip(lv_lau["region_id"], lv_lau["name"])}
+    merged = reg[reg["boundary_version"] == "LVMERGE2025"]
+    derived = {rid: clean(n) for rid, n in zip(merged["region_id"], merged["name"])}
+    if set(derived) != set(DERIVED.values()):
+        raise ValueError(f"LVMERGE2025 catalog {sorted(derived)} != {sorted(DERIVED.values())}")
     labels: dict = {}
     rows, years, report = [], set(), {}
     for tid in TABLES:
-        r, year, used = read_table(tid, labels, nuts3, lau)
+        r, year, used = read_table(tid, labels, nuts3, lau, derived)
         rows += r
         years.add(year)
         report[tid] = used

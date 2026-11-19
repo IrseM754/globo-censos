@@ -36,6 +36,8 @@
 - **Geography**: Latvia -> NUTS0 LV and NUTS2 LV00 (same territory); the statistical regions valid from 1 January
   2024 (LV00A Riga, LV00B Kurzeme, LV00C Vidzeme, LV009 Zemgale, LV005 Latgale = NUTS 2024 NUTS3 codes); the 7 State
   cities and the municipalities -> GISCO LAU 2024 (`LV_<code>`). Madona municipality was merged with Varakļāni
-  municipality on 1 July 2025 (the 2026 table gives "Madona municipality (from 01.07.2025.)"); LAU 2024 still has
-  both units, so they are 'no data' at municipality level (QUESTIONS.md Q17). Towns, neighbourhoods and the
+  municipality on 1 July 2025 (the 2026 table gives "Madona municipality (from 01.07.2025.)", area code LV0038001);
+  LAU 2024 still has both units. The merged municipality is mapped to the derived boundary LVMERGE2025
+  `LV_0038001` (the two LAU 2024 polygons dissolved, `pipeline/transform_boundaries_latvia_madona.py`; QUESTIONS.md
+  Q17 = 1A) and the two former LAU 2024 units are 'no data'. Towns, neighbourhoods and the
   State cities inside municipalities (Jēkabpils, Ogre, Valmiera) are not used.
