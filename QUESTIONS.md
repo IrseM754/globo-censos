@@ -190,6 +190,8 @@ Recomendación: B (el mapa por municipio queda útil, el color sale de las categ
 Nota aparte (no requiere respuesta salvo objeción): 4 municipios tienen en las tablas de 2021 un código EHAK que ya no está en LAU 2024 (Antsla 0142→0145, Narva-Jõesuu 0514→0515, Sillamäe 0735→0736, Valga 0855→0857); se han casado por nombre idéntico. EHAK suele cambiar el código cuando cambia el territorio, así que los polígonos de 2024 pueden diferir algo del territorio de 2021.
 Respuesta:
 
+Nota 2026-11-19: **Eslovenia** (censo 2002, tablas regionales) tiene el mismo caso: celdas confidenciales `z` en etnia (4 regiones), religión (3) y lengua en casa (3) → hoy `no data`. Lo que se decida aquí se aplicará también a Eslovenia.
+
 ## Q17 — Letonia: Madona/Varakļāni, lengua/religión de 2011 y licencia (no bloquea) · ABIERTA · 2026-11-18
 Contexto: Letonia ya está procesada con las tablas de registro a **1 de enero de 2026** (Q11 = A): etnicidad (IRE031), ciudadanía (IRV031) y país de nacimiento (IRV071) a municipio (LAU 2024), NUTS3 y país (`data/processed/latvija_csp_register.parquet`). Tres cosas:
 1) **Madona y Varakļāni** se fusionaron el 1 jul 2025; los datos de 2026 dan el municipio fusionado, pero la geometría LAU 2024 tiene los dos por separado, así que ambos salen `no data`. Opciones: A) Unir los dos polígonos LAU (Madonas novads + Varakļānu novads) en uno "Madona (from 1 Jul 2025)" y mostrar 2026 — es geometría derivada, no oficial. B) Usar 1 ene 2025 para toda Letonia (encaja exacto con LAU 2024, un año más viejo). C) Dejarlo así hasta que GISCO publique LAU con la fusión. Recomendación: A (las fronteras exteriores son oficiales; solo desaparece la línea interna).

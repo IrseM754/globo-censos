@@ -1809,6 +1809,194 @@ eeuu/asarb_usrc2020:
   - en: Wisler Mennonite Conference (Ohio-Indiana)
     original: Wisler Mennonite Conference (Ohio-Indiana)
     status: ok
+eslovenia/surs_census2002:
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Austrians
+    original: Avstrijci
+    status: ok
+  - en: Bosnians
+    original: Bošnjaki
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Italians
+    original: Italijani
+    status: ok
+  - en: Hungarians
+    original: Madžari
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Muslims
+    original: Muslimani
+    status: ok
+  - en: Germans
+    original: Nemci
+    status: ok
+  - en: Undeclared - others
+    original: Neopredeljeni - drugi
+    status: ok
+  - en: Undeclared - declared as Bosnians
+    original: Neopredeljeni - opredelili so se kot Bosanci
+    status: ok
+  - en: Undeclared - declared as Yugoslavs
+    original: Neopredeljeni - opredelili so se kot Jugoslovani
+    status: ok
+  - en: Undeclared - regionally declared
+    original: Neopredeljeni - regionalno opredeljeni
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Did not want to reply
+    original: Niso želeli odgovoriti
+    status: ok
+  - en: Declared - others
+    original: Opredeljeni - drugi
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Slovenes
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  - en: Montenegrins
+    original: Črnogorci
+    status: ok
+  language_at_home:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Other languages
+    original: Drugi jeziki
+    status: ok
+  - en: Croatian
+    original: Hrvaški
+    status: ok
+  - en: Italian
+    original: Italijanski
+    status: ok
+  - en: Hungarian
+    original: Madžarski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: German
+    original: Nemški
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Romany
+    original: Romski
+    status: ok
+  - en: Slovene
+    original: Slovenski
+    status: ok
+  - en: Slovene and other
+    original: Slovenski in drug jezik
+    status: ok
+  - en: Serbian
+    original: Srbski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srbsko-hrvaški
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Other
+    original: Drugi
+    status: ok
+  - en: Croatian
+    original: Hrvaški
+    status: ok
+  - en: Italian
+    original: Italijanski
+    status: ok
+  - en: Hungarian
+    original: Madžarski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: German
+    original: Nemški
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Romany
+    original: Romski
+    status: ok
+  - en: Slovene
+    original: Slovenski
+    status: ok
+  - en: Serbian
+    original: Srbski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srbsko-hrvaški
+    status: ok
+  religion:
+  - en: Agnostic
+    original: Agnostiki
+    status: ok
+  - en: Other Christian
+    original: Druge krščanske
+    status: ok
+  - en: Other Protestant
+    original: Druge protestantske
+    status: ok
+  - en: Other religion
+    original: Druge veroizpovedi
+    status: ok
+  - en: Evangelical
+    original: Evangeličanska
+    status: ok
+  - en: Islam
+    original: Islamska
+    status: ok
+  - en: Believer but belongs to no religion
+    original: Je vernik, ne pripada nobeni veroizpovedi
+    status: ok
+  - en: Jews
+    original: Judovska
+    status: ok
+  - en: Catholic
+    original: Katoliška
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Unbeliever, atheist
+    original: Ni vernik, ateist
+    status: ok
+  - en: Did not want to reply
+    original: Ni želel odgovoriti
+    status: ok
+  - en: Oriental
+    original: Orientalske
+    status: ok
+  - en: Orthodox
+    original: Pravoslavna
+    status: ok
 estonia/stat_census2021:
   citizenship:
   - en: Estonian citizenship
