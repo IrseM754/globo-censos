@@ -241,6 +241,28 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "lietuva/lsd_census2021": {
+    "text:https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010301#Was renewed: [0-9-]+": {
+      "checked": "2026-11-20T04:49:17Z",
+      "fingerprint": "1 matches sha256:5654eb2836d290c6",
+      "since": "2026-11-20T04:49:17Z"
+    },
+    "text:https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010306_1#Was renewed: [0-9-]+": {
+      "checked": "2026-11-20T04:49:17Z",
+      "fingerprint": "1 matches sha256:0cdd6f820b171c6f",
+      "since": "2026-11-20T04:49:17Z"
+    },
+    "text:https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010503#Was renewed: [0-9-]+": {
+      "checked": "2026-11-20T04:49:17Z",
+      "fingerprint": "1 matches sha256:b92c5ac996c1b285",
+      "since": "2026-11-20T04:49:17Z"
+    },
+    "text:https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010509#Was renewed: [0-9-]+": {
+      "checked": "2026-11-20T04:49:17Z",
+      "fingerprint": "1 matches sha256:2a2c314549bb6e3c",
+      "since": "2026-11-20T04:49:17Z"
+    }
+  },
   "magyarorszag/ksh_census2022": {
     "json:https://nepszamlalas2022.ksh.hu/api/version": {
       "checked": "2026-11-20T01:41:51Z",

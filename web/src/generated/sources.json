@@ -432,6 +432,33 @@
    ]
   },
   {
+   "source_id": "lietuva/lsd_census2021",
+   "title": "Statistics Lithuania (State Data Agency) — Population and Housing Census 2021",
+   "downloaded": "2026-11-20",
+   "reference": "census of 1 January 2021 (register-based census).",
+   "licence": "not verified — the licence/terms page is on the portal, which is not reachable from scripts. Figures are shown citing the source: State Data Agency (Statistics Lithuania), Population and Housing Census 2021. Raw files not versioned (CLAUDE.md): regenerate with pipeline/download_lsd_lithuania.py.",
+   "url": "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "magyarorszag/ksh_census2022",
    "title": "KSH — Population Census 2022 (Népszámlálás 2022): settlement data on ethnicity, mother tongue, language used with family/friends and religion (Hungarian Central Statistical Office)",
    "downloaded": "2026-11-19",

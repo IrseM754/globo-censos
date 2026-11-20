@@ -103,3 +103,11 @@ def test_real_config_covers_every_source():
     sources = cu.load_config()
     on_disk = {f"{p.parent.parent.name}/{p.parent.name}" for p in schema.RAW_DIR.glob("*/*/SOURCE.md")}
     assert set(sources) == on_disk
+
+
+def test_text_fingerprint():
+    a = cu.text_fingerprint("<x>(Was renewed: 2022-12-19)</x><y>(Was renewed: 2022-12-19)</y>", r"Was renewed: [0-9-]+")
+    b = cu.text_fingerprint("<x>(Was renewed: 2023-01-02)</x>", r"Was renewed: [0-9-]+")
+    assert a.startswith("1 matches") and a != b
+    with pytest.raises(cu.ProbeError):
+        cu.text_fingerprint("nothing", r"Was renewed: [0-9-]+")

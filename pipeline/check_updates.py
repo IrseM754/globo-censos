@@ -12,6 +12,8 @@ Probe kinds
   links   GET the page `url` -> sorted set of href/src values matching the regex `pattern` (new or renamed
           files show up as a new link set). Stored as a SHA-256 plus the number of links.
   hash    GET `url` -> SHA-256 of the body (small metadata documents only).
+  text    GET `url` -> sorted set of the matches of the regex `pattern` in the body (e.g. an update date inside a
+          metadata document whose header changes on every request). Stored as a SHA-256 plus the number of matches.
   manual  no automatic probe (portal blocked, no version metadata...); `reason` is printed in the report.
 
 A probe that fails (network error, HTTP error, missing field) is reported as an error and never counts as a
@@ -44,7 +46,7 @@ CONFIG = schema.ROOT / "config" / "update_checks.yaml"
 STATE = schema.ROOT / "data" / "update_state.json"
 HEADERS = {"User-Agent": "census-globe-pipeline (update check)"}
 TIMEOUT = 60
-KINDS = ("pxweb", "json", "http", "links", "hash", "manual")
+KINDS = ("pxweb", "json", "http", "links", "hash", "text", "manual")
 CHANGED_EXIT = 3
 
 
@@ -122,6 +124,14 @@ def links_fingerprint(html: str, pattern: str) -> str:
     return f"{len(links)} links sha256:{digest}"
 
 
+def text_fingerprint(body: str, pattern: str) -> str:
+    matches = sorted(set(re.findall(pattern, body)))
+    if not matches:
+        raise ProbeError(f"no match for {pattern!r}")
+    digest = hashlib.sha256("\n".join(matches).encode("utf-8")).hexdigest()[:16]
+    return f"{len(matches)} matches sha256:{digest}"
+
+
 def body_fingerprint(content: bytes) -> str:
     return "sha256:" + hashlib.sha256(content).hexdigest()[:16]
 
@@ -162,6 +172,8 @@ def run_probe(probe: dict) -> str:
         return http_fingerprint(r.headers)
     if kind == "links":
         return links_fingerprint(_get(probe["url"]).text, probe["pattern"])
+    if kind == "text":
+        return text_fingerprint(_get(probe["url"]).text, probe["pattern"])
     if kind == "hash":
         return body_fingerprint(_get(probe["url"], probe.get("params")).content)
     raise ProbeError(f"unknown probe kind {kind!r}")
@@ -197,8 +209,8 @@ def load_config(path: Path = CONFIG) -> dict[str, list[dict]]:
                 errors.append(f"{sid}: pxweb probe without table")
             elif kind == "json" and not p.get("fields"):
                 errors.append(f"{sid}: json probe without fields")
-            elif kind == "links" and not p.get("pattern"):
-                errors.append(f"{sid}: links probe without pattern")
+            elif kind in ("links", "text") and not p.get("pattern"):
+                errors.append(f"{sid}: {kind} probe without pattern")
         keys = [probe_key(p) for p in probes if p.get("kind") in KINDS]
         if len(keys) != len(set(keys)):
             errors.append(f"{sid}: duplicate probes")

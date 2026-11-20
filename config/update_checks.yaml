@@ -112,6 +112,11 @@ sources:
         verified by hash. Check https://www.recensamantromania.ro/rezultate-rpl-2021/rezultate-definitive/ by hand.
 
   # ---------------------------------------------------------------- Baltics and Finland
+  lietuva/lsd_census2021:   # SDMX dataflow metadata: "(Was renewed: <date>)" in the description
+    - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010301", pattern: 'Was renewed: [0-9-]+'}
+    - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010503", pattern: 'Was renewed: [0-9-]+'}
+    - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010509", pattern: 'Was renewed: [0-9-]+'}
+    - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010306_1", pattern: 'Was renewed: [0-9-]+'}
   estonia/stat_census2021:
     - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/rahvus-emakeel", table: RL21429}
     - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/rahvus-emakeel", table: RL21434}

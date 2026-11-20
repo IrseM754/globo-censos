@@ -6933,6 +6933,271 @@ latvija/csp_register:
   - en: Ukrainians
     original: Ukraiņi
     status: ok
+lietuva/lsd_census2021:
+  ethnicity:
+  - en: Afghans
+    original: Afganai
+    status: ok
+  - en: Albanians
+    original: Albanai
+    status: ok
+  - en: Britons
+    original: Anglai
+    status: ok
+  - en: Arabs
+    original: Arabai
+    status: ok
+  - en: Armenians
+    original: Armėnai
+    status: ok
+  - en: Azerbaijani
+    original: Azerbaidžaniečiai
+    status: ok
+  - en: Belarusians
+    original: Baltarusiai
+    status: ok
+  - en: Bashkirs
+    original: Baškirai
+    status: ok
+  - en: Bulgarians
+    original: Bulgarai
+    status: ok
+  - en: Danes
+    original: Danai
+    status: ok
+  - en: Egyptians
+    original: Egiptiečiai
+    status: ok
+  - en: Estonians
+    original: Estai
+    status: ok
+  - en: Gagauzes
+    original: Gagaūzai
+    status: ok
+  - en: Greeks
+    original: Graikai
+    status: ok
+  - en: Georgians
+    original: Gruzinai
+    status: ok
+  - en: Spanish
+    original: Ispanai
+    status: ok
+  - en: Italians
+    original: Italai
+    status: ok
+  - en: Japanese
+    original: Japonai
+    status: ok
+  - en: Karaims
+    original: Karaimai
+    status: ok
+  - en: Karelians
+    original: Karelai
+    status: ok
+  - en: Kazakhs
+    original: Kazachai
+    status: ok
+  - en: Chinese
+    original: Kinai
+    status: ok
+  - en: Kyrgyz
+    original: Kirgizai
+    status: ok
+  - en: Other
+    original: Kitos
+    status: ok
+  - en: Komis
+    original: Komiai
+    status: ok
+  - en: Koreans
+    original: Korėjiečiai
+    status: ok
+  - en: Latvians
+    original: Latviai
+    status: ok
+  - en: Poles
+    original: Lenkai
+    status: ok
+  - en: Lezgins
+    original: Lezginai
+    status: ok
+  - en: Lithuanians
+    original: Lietuviai
+    status: ok
+  - en: Maris
+    original: Mariai
+    status: ok
+  - en: Mexicans
+    original: Meksikiečiai
+    status: ok
+  - en: Moldovans
+    original: Moldavai
+    status: ok
+  - en: Mordvinians
+    original: Mordviai
+    status: ok
+  - en: Not indicated
+    original: Nenurodyta
+    status: ok
+  - en: Norwegians
+    original: Norvegai
+    status: ok
+  - en: Dutch
+    original: Olandai
+    status: ok
+  - en: Ossetians
+    original: Osetinai
+    status: ok
+  - en: French
+    original: Prancūzai
+    status: ok
+  - en: Roma
+    original: Romai
+    status: ok
+  - en: Romanians
+    original: Rumunai
+    status: ok
+  - en: Russians
+    original: Rusai
+    status: ok
+  - en: Serbs
+    original: Serbai
+    status: ok
+  - en: Finns
+    original: Suomiai
+    status: ok
+  - en: Tajiks
+    original: Tadžikai
+    status: ok
+  - en: Tatars
+    original: Totoriai
+    status: ok
+  - en: Turks
+    original: Turkai
+    status: ok
+  - en: Turkmens
+    original: Turkmėnai
+    status: ok
+  - en: Udmurts
+    original: Udmurtai
+    status: ok
+  - en: Ukrainians
+    original: Ukrainiečiai
+    status: ok
+  - en: Uzbeks
+    original: Uzbekai
+    status: ok
+  - en: Hungarians
+    original: Vengrai
+    status: ok
+  - en: Vietnamese
+    original: Vietnamiečiai
+    status: ok
+  - en: Germans
+    original: Vokiečiai
+    status: ok
+  - en: Czechs
+    original: Čekai
+    status: ok
+  - en: Chechens
+    original: Čečėnai
+    status: ok
+  - en: Chuvashs
+    original: Čiuvašai
+    status: ok
+  - en: Swedes
+    original: Švedai
+    status: ok
+  - en: Jews
+    original: Žydai
+    status: ok
+  mother_tongue:
+  - en: Belarusian
+    original: Baltarusių
+    status: ok
+  - en: Two mother tongues
+    original: Dvi gimtosios kalbos
+    status: ok
+  - en: Other
+    original: Kitos
+    status: ok
+  - en: Latvian, Lettish
+    original: Latvių
+    status: ok
+  - en: Polish
+    original: Lenkų
+    status: ok
+  - en: Lithuanian
+    original: Lietuvių
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Romani
+    original: Romų
+    status: ok
+  - en: Russian
+    original: Rusų
+    status: ok
+  - en: Ukrainian
+    original: Ukrainiečių
+    status: ok
+  - en: German
+    original: Vokiečių
+    status: ok
+  religion:
+  - en: Baptists and Free Churches
+    original: Baptistų ir „laisvųjų bažnyčių “
+    status: ok
+  - en: Evangelical Lutherans
+    original: Evangelikų liuteronų
+    status: ok
+  - en: Evangelical Reformed Believers
+    original: Evangelikų reformatų
+    status: ok
+  - en: Greek Catholics (Uniates)
+    original: Graikų apeigų katalikų (unitų)
+    status: ok
+  - en: Judaists
+    original: Judėjų
+    status: ok
+  - en: Karaims
+    original: Karaimų
+    status: ok
+  - en: Other
+    original: Kitų
+    status: ok
+  - en: Sunni Muslims
+    original: Musulmonų sunitų
+    status: ok
+  - en: New Apostolic Church
+    original: Naujosios apaštalų Bažnyčios
+    status: ok
+  - en: Not indicated
+    original: Nenurodyta
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Not any
+    original: Nė vienai
+    status: ok
+  - en: Roman Catholics
+    original: Romos katalikų
+    status: ok
+  - en: Pentecostalists
+    original: Sekmininkų
+    status: ok
+  - en: Old Believers
+    original: Sentikių
+    status: ok
+  - en: Seventh-Day Adventist Church
+    original: Septintos dienos adventistų
+    status: ok
+  - en: Orthodox
+    original: Stačiatikių (ortodoksų)
+    status: ok
 magyarorszag/ksh_census2022:
   ethnicity:
   - en: Bulgarian
