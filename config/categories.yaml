@@ -12889,3 +12889,486 @@ switzerland/bfs_structural_survey:
   - en: ''
     original: Römisch-katholisch
     status: needs_review
+uk/ons_census2021_ew:
+  country_of_birth:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: Antarctica and Oceania (including Australasia) and Other
+    original: Antarctica and Oceania (including Australasia) and Other
+    status: ok
+  - en: British Overseas
+    original: British Overseas
+    status: ok
+  - en: 'Europe: EU countries: All other EU countries'
+    original: 'Europe: EU countries: All other EU countries'
+    status: ok
+  - en: 'Europe: EU countries: European Union EU14'
+    original: 'Europe: EU countries: European Union EU14'
+    status: ok
+  - en: 'Europe: EU countries: European Union EU2'
+    original: 'Europe: EU countries: European Union EU2'
+    status: ok
+  - en: 'Europe: EU countries: European Union EU8'
+    original: 'Europe: EU countries: European Union EU8'
+    status: ok
+  - en: 'Europe: Non-EU countries - All other non-EU countries'
+    original: 'Europe: Non-EU countries - All other non-EU countries'
+    status: ok
+  - en: 'Europe: United Kingdom'
+    original: 'Europe: United Kingdom'
+    status: ok
+  - en: Middle East and Asia
+    original: Middle East and Asia
+    status: ok
+  - en: The Americas and the Caribbean
+    original: The Americas and the Caribbean
+    status: ok
+  ethnicity:
+  - en: 'Asian, Asian British or Asian Welsh: Bangladeshi'
+    original: 'Asian, Asian British or Asian Welsh: Bangladeshi'
+    status: ok
+  - en: 'Asian, Asian British or Asian Welsh: Chinese'
+    original: 'Asian, Asian British or Asian Welsh: Chinese'
+    status: ok
+  - en: 'Asian, Asian British or Asian Welsh: Indian'
+    original: 'Asian, Asian British or Asian Welsh: Indian'
+    status: ok
+  - en: 'Asian, Asian British or Asian Welsh: Other Asian'
+    original: 'Asian, Asian British or Asian Welsh: Other Asian'
+    status: ok
+  - en: 'Asian, Asian British or Asian Welsh: Pakistani'
+    original: 'Asian, Asian British or Asian Welsh: Pakistani'
+    status: ok
+  - en: 'Black, Black British, Black Welsh, Caribbean or African: African'
+    original: 'Black, Black British, Black Welsh, Caribbean or African: African'
+    status: ok
+  - en: 'Black, Black British, Black Welsh, Caribbean or African: Caribbean'
+    original: 'Black, Black British, Black Welsh, Caribbean or African: Caribbean'
+    status: ok
+  - en: 'Black, Black British, Black Welsh, Caribbean or African: Other Black'
+    original: 'Black, Black British, Black Welsh, Caribbean or African: Other Black'
+    status: ok
+  - en: 'Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups'
+    original: 'Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups'
+    status: ok
+  - en: 'Mixed or Multiple ethnic groups: White and Asian'
+    original: 'Mixed or Multiple ethnic groups: White and Asian'
+    status: ok
+  - en: 'Mixed or Multiple ethnic groups: White and Black African'
+    original: 'Mixed or Multiple ethnic groups: White and Black African'
+    status: ok
+  - en: 'Mixed or Multiple ethnic groups: White and Black Caribbean'
+    original: 'Mixed or Multiple ethnic groups: White and Black Caribbean'
+    status: ok
+  - en: 'Other ethnic group: Any other ethnic group'
+    original: 'Other ethnic group: Any other ethnic group'
+    status: ok
+  - en: 'Other ethnic group: Arab'
+    original: 'Other ethnic group: Arab'
+    status: ok
+  - en: 'White: English, Welsh, Scottish, Northern Irish or British'
+    original: 'White: English, Welsh, Scottish, Northern Irish or British'
+    status: ok
+  - en: 'White: Gypsy or Irish Traveller'
+    original: 'White: Gypsy or Irish Traveller'
+    status: ok
+  - en: 'White: Irish'
+    original: 'White: Irish'
+    status: ok
+  - en: 'White: Other White'
+    original: 'White: Other White'
+    status: ok
+  - en: 'White: Roma'
+    original: 'White: Roma'
+    status: ok
+  main_language:
+  - en: 'African language: Afrikaans'
+    original: 'African language: Afrikaans'
+    status: ok
+  - en: 'African language: Akan'
+    original: 'African language: Akan'
+    status: ok
+  - en: 'African language: Amharic'
+    original: 'African language: Amharic'
+    status: ok
+  - en: 'African language: Any other African language'
+    original: 'African language: Any other African language'
+    status: ok
+  - en: 'African language: Any other Nigerian language'
+    original: 'African language: Any other Nigerian language'
+    status: ok
+  - en: 'African language: Any other West African language'
+    original: 'African language: Any other West African language'
+    status: ok
+  - en: 'African language: Igbo'
+    original: 'African language: Igbo'
+    status: ok
+  - en: 'African language: Krio'
+    original: 'African language: Krio'
+    status: ok
+  - en: 'African language: Lingala'
+    original: 'African language: Lingala'
+    status: ok
+  - en: 'African language: Luganda'
+    original: 'African language: Luganda'
+    status: ok
+  - en: 'African language: Shona'
+    original: 'African language: Shona'
+    status: ok
+  - en: 'African language: Somali'
+    original: 'African language: Somali'
+    status: ok
+  - en: 'African language: Swahili or Kiswahili'
+    original: 'African language: Swahili or Kiswahili'
+    status: ok
+  - en: 'African language: Tigrinya'
+    original: 'African language: Tigrinya'
+    status: ok
+  - en: 'African language: Yoruba'
+    original: 'African language: Yoruba'
+    status: ok
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: 'Caribbean Creole: Any other Caribbean Creole'
+    original: 'Caribbean Creole: Any other Caribbean Creole'
+    status: ok
+  - en: 'Caribbean Creole: English-based Caribbean Creole'
+    original: 'Caribbean Creole: English-based Caribbean Creole'
+    status: ok
+  - en: 'East Asian language: All other Chinese'
+    original: 'East Asian language: All other Chinese'
+    status: ok
+  - en: 'East Asian language: Any other East Asian language'
+    original: 'East Asian language: Any other East Asian language'
+    status: ok
+  - en: 'East Asian language: Cantonese Chinese'
+    original: 'East Asian language: Cantonese Chinese'
+    status: ok
+  - en: 'East Asian language: Japanese'
+    original: 'East Asian language: Japanese'
+    status: ok
+  - en: 'East Asian language: Korean'
+    original: 'East Asian language: Korean'
+    status: ok
+  - en: 'East Asian language: Malay'
+    original: 'East Asian language: Malay'
+    status: ok
+  - en: 'East Asian language: Mandarin Chinese'
+    original: 'East Asian language: Mandarin Chinese'
+    status: ok
+  - en: 'East Asian language: Tagalog or Filipino'
+    original: 'East Asian language: Tagalog or Filipino'
+    status: ok
+  - en: 'East Asian language: Thai'
+    original: 'East Asian language: Thai'
+    status: ok
+  - en: 'East Asian language: Vietnamese'
+    original: 'East Asian language: Vietnamese'
+    status: ok
+  - en: English (English or Welsh in Wales)
+    original: English (English or Welsh in Wales)
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: North or South American language
+    original: North or South American language
+    status: ok
+  - en: Oceanic or Australian language
+    original: Oceanic or Australian language
+    status: ok
+  - en: 'Other European language (EU and non-EU): Bosnian, Croatian, Serbian, and Montenegrin'
+    original: 'Other European language (EU and non-EU): Bosnian, Croatian, Serbian, and Montenegrin'
+    status: ok
+  - en: 'Other European language (EU): Any other European language (EU)'
+    original: 'Other European language (EU): Any other European language (EU)'
+    status: ok
+  - en: 'Other European language (EU): Bulgarian'
+    original: 'Other European language (EU): Bulgarian'
+    status: ok
+  - en: 'Other European language (EU): Czech'
+    original: 'Other European language (EU): Czech'
+    status: ok
+  - en: 'Other European language (EU): Danish'
+    original: 'Other European language (EU): Danish'
+    status: ok
+  - en: 'Other European language (EU): Dutch'
+    original: 'Other European language (EU): Dutch'
+    status: ok
+  - en: 'Other European language (EU): Estonian'
+    original: 'Other European language (EU): Estonian'
+    status: ok
+  - en: 'Other European language (EU): Finnish'
+    original: 'Other European language (EU): Finnish'
+    status: ok
+  - en: 'Other European language (EU): German'
+    original: 'Other European language (EU): German'
+    status: ok
+  - en: 'Other European language (EU): Greek'
+    original: 'Other European language (EU): Greek'
+    status: ok
+  - en: 'Other European language (EU): Hungarian'
+    original: 'Other European language (EU): Hungarian'
+    status: ok
+  - en: 'Other European language (EU): Italian'
+    original: 'Other European language (EU): Italian'
+    status: ok
+  - en: 'Other European language (EU): Latvian'
+    original: 'Other European language (EU): Latvian'
+    status: ok
+  - en: 'Other European language (EU): Lithuanian'
+    original: 'Other European language (EU): Lithuanian'
+    status: ok
+  - en: 'Other European language (EU): Maltese'
+    original: 'Other European language (EU): Maltese'
+    status: ok
+  - en: 'Other European language (EU): Polish'
+    original: 'Other European language (EU): Polish'
+    status: ok
+  - en: 'Other European language (EU): Romanian'
+    original: 'Other European language (EU): Romanian'
+    status: ok
+  - en: 'Other European language (EU): Slovak'
+    original: 'Other European language (EU): Slovak'
+    status: ok
+  - en: 'Other European language (EU): Slovenian'
+    original: 'Other European language (EU): Slovenian'
+    status: ok
+  - en: 'Other European language (EU): Swedish'
+    original: 'Other European language (EU): Swedish'
+    status: ok
+  - en: 'Other European language (non EU): Albanian'
+    original: 'Other European language (non EU): Albanian'
+    status: ok
+  - en: 'Other European language (non EU): Any other Eastern European language (non EU)'
+    original: 'Other European language (non EU): Any other Eastern European language (non EU)'
+    status: ok
+  - en: 'Other European language (non EU): Northern European language (non EU)'
+    original: 'Other European language (non EU): Northern European language (non EU)'
+    status: ok
+  - en: 'Other European language (non EU): Ukrainian'
+    original: 'Other European language (non EU): Ukrainian'
+    status: ok
+  - en: 'Other European language (non-national): Any Romani language'
+    original: 'Other European language (non-national): Any Romani language'
+    status: ok
+  - en: 'Other European language (non-national): Yiddish'
+    original: 'Other European language (non-national): Yiddish'
+    status: ok
+  - en: 'Other UK language: Cornish'
+    original: 'Other UK language: Cornish'
+    status: ok
+  - en: 'Other UK language: Gaelic (Irish)'
+    original: 'Other UK language: Gaelic (Irish)'
+    status: ok
+  - en: 'Other UK language: Gaelic (Not otherwise specified)'
+    original: 'Other UK language: Gaelic (Not otherwise specified)'
+    status: ok
+  - en: 'Other UK language: Gaelic (Scottish)'
+    original: 'Other UK language: Gaelic (Scottish)'
+    status: ok
+  - en: 'Other UK language: Irish Traveller Cant'
+    original: 'Other UK language: Irish Traveller Cant'
+    status: ok
+  - en: 'Other UK language: Manx Gaelic'
+    original: 'Other UK language: Manx Gaelic'
+    status: ok
+  - en: 'Other UK language: Romany English'
+    original: 'Other UK language: Romany English'
+    status: ok
+  - en: 'Other UK language: Scots'
+    original: 'Other UK language: Scots'
+    status: ok
+  - en: 'Other UK language: Ulster Scots'
+    original: 'Other UK language: Ulster Scots'
+    status: ok
+  - en: Other language
+    original: Other language
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: 'Sign language: Any other sign language'
+    original: 'Sign language: Any other sign language'
+    status: ok
+  - en: 'Sign language: Any sign communication system'
+    original: 'Sign language: Any sign communication system'
+    status: ok
+  - en: 'Sign language: British Sign Language'
+    original: 'Sign language: British Sign Language'
+    status: ok
+  - en: 'South Asian language: Any other South Asian language'
+    original: 'South Asian language: Any other South Asian language'
+    status: ok
+  - en: 'South Asian language: Bengali (with Sylheti and Chatgaya)'
+    original: 'South Asian language: Bengali (with Sylheti and Chatgaya)'
+    status: ok
+  - en: 'South Asian language: Gujarati'
+    original: 'South Asian language: Gujarati'
+    status: ok
+  - en: 'South Asian language: Hindi'
+    original: 'South Asian language: Hindi'
+    status: ok
+  - en: 'South Asian language: Malayalam'
+    original: 'South Asian language: Malayalam'
+    status: ok
+  - en: 'South Asian language: Marathi'
+    original: 'South Asian language: Marathi'
+    status: ok
+  - en: 'South Asian language: Nepalese'
+    original: 'South Asian language: Nepalese'
+    status: ok
+  - en: 'South Asian language: Pakistani Pahari (with Mirpuri and Potwari)'
+    original: 'South Asian language: Pakistani Pahari (with Mirpuri and Potwari)'
+    status: ok
+  - en: 'South Asian language: Panjabi'
+    original: 'South Asian language: Panjabi'
+    status: ok
+  - en: 'South Asian language: Sinhala'
+    original: 'South Asian language: Sinhala'
+    status: ok
+  - en: 'South Asian language: Tamil'
+    original: 'South Asian language: Tamil'
+    status: ok
+  - en: 'South Asian language: Telugu'
+    original: 'South Asian language: Telugu'
+    status: ok
+  - en: 'South Asian language: Urdu'
+    original: 'South Asian language: Urdu'
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Welsh or Cymraeg (in England only)
+    original: Welsh or Cymraeg (in England only)
+    status: ok
+  - en: 'West or Central Asian language: Any other West or Central Asian language'
+    original: 'West or Central Asian language: Any other West or Central Asian language'
+    status: ok
+  - en: 'West or Central Asian language: Hebrew'
+    original: 'West or Central Asian language: Hebrew'
+    status: ok
+  - en: 'West or Central Asian language: Kurdish'
+    original: 'West or Central Asian language: Kurdish'
+    status: ok
+  - en: 'West or Central Asian language: Pashto'
+    original: 'West or Central Asian language: Pashto'
+    status: ok
+  - en: 'West or Central Asian language: Persian or Farsi'
+    original: 'West or Central Asian language: Persian or Farsi'
+    status: ok
+  passports_held:
+  - en: 'Africa: Central and Western Africa'
+    original: 'Africa: Central and Western Africa'
+    status: ok
+  - en: 'Africa: North Africa'
+    original: 'Africa: North Africa'
+    status: ok
+  - en: 'Africa: South and Eastern Africa'
+    original: 'Africa: South and Eastern Africa'
+    status: ok
+  - en: Antarctica and Oceania, including Australasia
+    original: Antarctica and Oceania, including Australasia
+    status: ok
+  - en: British Overseas Territories
+    original: British Overseas Territories
+    status: ok
+  - en: 'Europe: Ireland'
+    original: 'Europe: Ireland'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: France'
+    original: 'Europe: Other Europe: EU Member countries: France'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Germany'
+    original: 'Europe: Other Europe: EU Member countries: Germany'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Italy'
+    original: 'Europe: Other Europe: EU Member countries: Italy'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Lithuania'
+    original: 'Europe: Other Europe: EU Member countries: Lithuania'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Other EU countries'
+    original: 'Europe: Other Europe: EU Member countries: Other EU countries'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Poland'
+    original: 'Europe: Other Europe: EU Member countries: Poland'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Portugal'
+    original: 'Europe: Other Europe: EU Member countries: Portugal'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Romania'
+    original: 'Europe: Other Europe: EU Member countries: Romania'
+    status: ok
+  - en: 'Europe: Other Europe: EU Member countries: Spain'
+    original: 'Europe: Other Europe: EU Member countries: Spain'
+    status: ok
+  - en: 'Europe: Other Europe: Rest of Europe: Other Europe'
+    original: 'Europe: Other Europe: Rest of Europe: Other Europe'
+    status: ok
+  - en: 'Europe: Other Europe: Rest of Europe: Turkey'
+    original: 'Europe: Other Europe: Rest of Europe: Turkey'
+    status: ok
+  - en: 'Europe: United Kingdom'
+    original: 'Europe: United Kingdom'
+    status: ok
+  - en: 'Middle East and Asia: Central Asia'
+    original: 'Middle East and Asia: Central Asia'
+    status: ok
+  - en: 'Middle East and Asia: Eastern Asia'
+    original: 'Middle East and Asia: Eastern Asia'
+    status: ok
+  - en: 'Middle East and Asia: Middle East'
+    original: 'Middle East and Asia: Middle East'
+    status: ok
+  - en: 'Middle East and Asia: South-East Asia'
+    original: 'Middle East and Asia: South-East Asia'
+    status: ok
+  - en: 'Middle East and Asia: Southern Asia'
+    original: 'Middle East and Asia: Southern Asia'
+    status: ok
+  - en: No passport held
+    original: No passport held
+    status: ok
+  - en: 'The Americas and the Caribbean: Central and South America'
+    original: 'The Americas and the Caribbean: Central and South America'
+    status: ok
+  - en: 'The Americas and the Caribbean: North America and the Caribbean'
+    original: 'The Americas and the Caribbean: North America and the Caribbean'
+    status: ok
+  religion:
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Christian
+    original: Christian
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Not answered
+    original: Not answered
+    status: ok
+  - en: Other religion
+    original: Other religion
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok

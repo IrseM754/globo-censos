@@ -693,6 +693,33 @@
    "boundary_versions": [
     "NUTS2024"
    ]
+  },
+  {
+   "source_id": "uk/ons_census2021_ew",
+   "title": "ONS — Census 2021 (England and Wales) topic summaries: ethnic group, religion, main language, country of birth, passports held (via Nomis)",
+   "downloaded": "2026-11-20",
+   "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); Nomis marks every value \"F — Free (free for publication)\". Source to cite: Office for National Statistics, Census 2021, via Nomis. Raw files not versioned (~18 MB of verbose CSV); regenerate with the script.",
+   "reference": "2021 (census day 21 March 2021; usual residents).",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.data.csv?date=latest&geography=TYPE424&measures=20100",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "culture/passports_held",
+    "language/main_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "UKITL2021",
+    "UKLAD2023"
+   ]
   }
  ],
  "reference_sources": [
@@ -752,15 +779,14 @@
    "title": "Kosovo municipalities — geoBoundaries gbOpen XKX ADM2",
    "downloaded": "2026-11-20",
    "licence": "Creative Commons Attribution-ShareAlike 2.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). The geometry is derived from OpenStreetMap: attribution \"© OpenStreetMap contributors, via geoBoundaries\" is required and derived geometry is shared under the same terms.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
-   "source_id": "uk/ons_census2021_ew",
-   "title": "ONS — Census 2021 (England and Wales) topic summaries: ethnic group, religion, main language, country of birth, passports held (via Nomis)",
+   "source_id": "uk/ons_geography",
+   "title": "UK boundaries — ONS Open Geography Portal",
    "downloaded": "2026-11-20",
-   "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/); Nomis marks every value \"F — Free (free for publication)\". Source to cite: Office for National Statistics, Census 2021, via Nomis. Raw files not versioned (~18 MB of verbose CSV); regenerate with the script.",
-   "reference": "2021 (census day 21 March 2021; usual residents).",
-   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.data.csv?date=latest&geography=TYPE424&measures=20100",
+   "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026.\" (Northern Ireland LGD geometry: also © Crown copyright, LPS/OSNI, reproduced by ONS under the same terms.)",
+   "url": "https://geoportal.statistics.gov.uk/",
    "raw_versioned": false
   },
   {

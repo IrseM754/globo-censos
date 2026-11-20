@@ -34,6 +34,7 @@ ENGLISH_SOURCES = {
     "eire/cso_saps2022",                    # CSO Ireland SAPS 2022: English glossary labels
     "switzerland/bfs_statpop",              # FSO STATPOP: English edition of the PxWeb table
     "suomi/statfi_vaerak",                  # Statistics Finland StatFin: English edition of the PxWeb tables
+    "uk/ons_census2021_ew",                 # ONS Census 2021 (Nomis): English labels
 }
 
 

@@ -170,6 +170,10 @@ sources:
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2043_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2024_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2025_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+  uk/ons_geography:   # ONS Open Geography Portal feature services (last data edit of each layer)
+    - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2023_UK_BGC_V2/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
+    - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/International_Territorial_Level_1_January_2021_UK_BGC_2022/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
+    - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
   eire/cso_saps2022:
     - kind: links
       url: https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/

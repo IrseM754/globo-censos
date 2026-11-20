@@ -427,5 +427,22 @@
       "fingerprint": "2022-11-29 09:30:00",
       "since": "2026-11-20T01:41:51Z"
     }
+  },
+  "uk/ons_geography": {
+    "json:https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/International_Territorial_Level_1_January_2021_UK_BGC_2022/FeatureServer/0?f=json": {
+      "checked": "2026-11-20T22:47:13Z",
+      "fingerprint": "1669046149215",
+      "since": "2026-11-20T22:47:13Z"
+    },
+    "json:https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0?f=json": {
+      "checked": "2026-11-20T22:47:13Z",
+      "fingerprint": "1701082844174",
+      "since": "2026-11-20T22:47:13Z"
+    },
+    "json:https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2023_UK_BGC_V2/FeatureServer/0?f=json": {
+      "checked": "2026-11-20T22:47:13Z",
+      "fingerprint": "1690403175596",
+      "since": "2026-11-20T22:47:13Z"
+    }
   }
 }
