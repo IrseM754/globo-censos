@@ -276,3 +276,14 @@ B) Igual que A pero repositorio **público** (requiere antes los permisos de reu
 C) Sin GitHub: una tarea programada de Windows en este ordenador ejecuta `check_updates.py` cada semana y avisa por ntfy si una fuente cambió; la actualización la hace el turno nocturno.
 Recomendación: C ya mismo (no necesita nada tuyo y lo puede dejar listo el agente) y A cuando quieras publicar el código.
 Respuesta:
+
+## Q29 — Despliegue: plataforma de alojamiento de la web y de las teselas (BLOQUEA la tarea «Despliegue» de la Fase 7) · ABIERTA · 2026-11-20
+Contexto: la web es estática (`npm run build` en `web/` genera `web/dist/` con dos páginas: el globo y «Sources & methodology»); no necesita servidor propio. Lo único pesado serán las teselas PMTiles, que MapLibre lee por peticiones HTTP de rango (`Range`), así que el alojamiento debe servirlas con soporte de rangos y CORS. Su tamaño aún no se conoce (Docker/tippecanoe sigue sin arrancar), pero con municipios LAU de media Europa y condados de EE. UU. es probable que superen el límite por fichero de git/GitHub. Depende también de Q28 (repositorio), Q9 (título público) y de los permisos de la Fase 7 (borradores en `docs/permission-requests/`). Crear cuentas, aceptar términos y publicar lo haces tú; el agente deja el build y la configuración listos.
+Opciones:
+A) **GitHub Pages** para la web + las teselas en un almacenamiento de objetos con rangos (p. ej. Cloudflare R2). Encaja con Q28 A/B (repositorio en GitHub, despliegue desde Actions). Requiere repositorio público o plan de pago para Pages con repositorio privado.
+B) **Cloudflare Pages** para la web + **Cloudflare R2** para las teselas: todo en un proveedor, sin coste de tráfico saliente en R2, rangos y CORS configurables; funciona con repositorio privado o subiendo `web/dist` a mano con `wrangler`.
+C) Netlify o Vercel para la web + almacenamiento de objetos aparte para las teselas (equivalente a A/B; más pensado para webs con funciones de servidor que aquí no hacen falta).
+D) Servidor propio o VPS (control total; hay que mantenerlo).
+E) De momento solo local (`npm run preview`), sin publicar hasta tener las teselas y los permisos.
+Recomendación: B (estático + teselas grandes en el mismo proveedor, no obliga a hacer público el repositorio). Mientras no respondas, el agente puede preparar sin publicar nada un script de build de despliegue que no dependa de la plataforma (`web/dist` + URL de teselas configurable). Comprueba los límites actuales del plan gratuito antes de decidir: no los he verificado.
+Respuesta:
