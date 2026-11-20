@@ -15,7 +15,8 @@ Geography:
   SK0                        -> NUTS0 SK
   kraj code (= NUTS3 code)   -> NUTS3 (name checked); SK010 also -> NUTS2 SK01 (the same region: Bratislava)
   municipality SK0xxxx<6>    -> LAU 2024 `SK_<last 6 digits>` (name checked; its NUTS3 must be the code prefix)
-  NUTS2 SK02-SK04 (groups of kraje) are not published -> 'no data' (summing kraje not approved, see QUESTIONS.md).
+  NUTS2 SK02-SK04 (groups of kraje) are not published -> summed from their kraje (exact: no thresholds or
+  hidden cells; approved in QUESTIONS.md Q23.1), with the note "aggregated from regions" (note.susr2021_nuts2).
 Every level is checked to add up to the country. Regions without data get 'no data' (validator coverage).
 
 Writes data/processed/slovensko_susr_census2021.parquet and the .labels_en.json sidecar.
@@ -41,6 +42,8 @@ INDICATORS = {"11": ("culture", "ethnicity", "Number of population by ethnicity"
               "14": ("language", "mother_tongue", "Number of population by mother tongue"),
               "15": ("religion", "religion", "Number of population by religious belief")}
 UNITS = ("SR", "KR", "OB")
+# NUTS2 regions published only as unions of kraje: NUTS2 code = first 4 characters of the kraj (NUTS3) code.
+AGGREGATED_NUTS2 = ("SK02", "SK03", "SK04")
 GAP_LEVELS = {("NUTS2024", "NUTS0"), ("NUTS2024", "NUTS2"), ("NUTS2024", "NUTS3"), ("LAU2024", "LAU")}
 
 
@@ -86,6 +89,9 @@ def target(unit: str, code: str, name: str, names: dict, lau_to_nuts3: dict) -> 
 
 def transform() -> tuple[pd.DataFrame, dict]:
     names, lau_to_nuts3, reg = catalog()
+    for code in AGGREGATED_NUTS2:
+        if ("NUTS2024", code) not in names:
+            raise ValueError(f"NUTS2 {code} missing from the NUTS2024 catalog")
     rows, labels = [], {}
     for ind, (layer, variable, _) in INDICATORS.items():
         sums = {}
@@ -100,6 +106,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if len({v["name"] for v in cats.values()}) != len(cats):
                 raise ValueError(f"{variable} {unit}: duplicated category label")
             per_cat = {}
+            nuts2 = {}            # aggregated NUTS2 code -> {category: value}, summed from kraje
             for code, r in table["data"].items():
                 types = r["types"]
                 if set(types) - set(cats) - {"total"}:
@@ -114,10 +121,21 @@ def transform() -> tuple[pd.DataFrame, dict]:
                     continue
                 for c, v in vals.items():
                     per_cat[c] = per_cat.get(c, 0) + v
+                if unit == "KR" and code[:4] in AGGREGATED_NUTS2:
+                    agg = nuts2.setdefault(code[:4], {})
+                    for c, v in vals.items():
+                        agg[c] = agg.get(c, 0) + v
                 for rid, lvl, bv in target(unit, code, r["name"], names, lau_to_nuts3):
                     rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=layer,
                                   variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                              for c, v in vals.items() if v]
+            if unit == "KR" and set(nuts2) != set(AGGREGATED_NUTS2):
+                raise ValueError(f"{variable}: kraje found for NUTS2 {sorted(nuts2)}")
+            for rid, agg in sorted(nuts2.items()):
+                total = sum(agg.values())
+                rows += [dict(region_id=rid, level="NUTS2", boundary_version="NUTS2024", year=YEAR, layer=layer,
+                              variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
+                         for c, v in agg.items() if v]
             sums[unit] = per_cat
         if not sums["SR"] == sums["KR"] == sums["OB"]:
             raise ValueError(f"{variable}: regions or municipalities do not add up to the country")
