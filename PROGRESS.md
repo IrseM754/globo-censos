@@ -332,3 +332,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `e0ef820` (Kosovo municipios) y este registro.
 - Problemas: ninguno serio. `.claude/launch.json` sigue sin versionar (se deja tal cual). Resumen de la noche enviado por notify.ps1 (son más de las 06:00).
 - Estado: no queda ninguna `[ ]` libre: Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker.
+
+### 2026-11-20 23:35 — turno nocturno (tarea programada) · 3 tareas
+- Respuestas Q19–Q29 ya aplicadas en `e0d8f82`; sin respuestas nuevas (Q9 sigue ABIERTA). Docker sigue sin comprobar (no hacía falta).
+- **Fase 5 · Reino Unido** (sigue `[ ]`): geometría ONS LAD 2023 (edición «May 2023», mismos 361 códigos LAD23) + ITL1 2021 con la tabla LAD→ITL1; Inglaterra y Gales (Nomis, 318 LAD + 10 ITL1: etnia, religión, lengua principal, país de nacimiento, pasaportes); Irlanda del Norte (NISRA Main Statistics, 11 LGD + TLN, mismas cinco variables). Escocia **BLOQUEADA** por Q30 (las tablas por council area solo salen del generador de tablas del NRS, que exige aceptar condiciones de uso). Queda la interfaz.
+- **Fase 5 · Canadá «Visible minority»**: ya estaba hecho (commit `1031e7c`, 19-nov); marcado `[x]`.
+- **Fase 5 · Traducciones de Rumanía** (Q20.2): 76 categorías traducidas, para revisión final del usuario. Polonia y Chequia pendientes.
+- Commits: `a5c749b` (UK geometría + E&W), `d0cdab9` (Q30), `dc2fdee` (Irlanda del Norte), `edc7273` (Canadá), `9fd0fa4` (Rumanía) y este registro.
+- Problemas: el NRS de Escocia no tiene descargas estáticas 2022 por council area (pregunta Q30 avisada por notify.ps1). Un test de `check_updates` exigía registrar las fuentes nuevas: añadidas `uk/ons_geography` y `uk/nisra_census2021` a `config/update_checks.yaml` con huella inicial. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
+- Estado: quedan `[ ]` libres (traducciones de Polonia y Chequia, Eslovaquia NUTS2 y segunda etnia, Suiza, Finlandia `FI_507M`, check-updates.ps1, preparación de despliegue).
