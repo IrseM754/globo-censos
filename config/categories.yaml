@@ -9834,249 +9834,249 @@ polska/gus_census2021:
     status: needs_review
 romania/ins_census2021:
   ethnicity:
-  - en: ''
+  - en: Albanians
     original: Albanezi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Other ethnicity
     original: Alta etnie
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Armenians
     original: Armeni
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Bulgarians
     original: Bulgari
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Czechs
     original: Cehi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Croats
     original: Croati
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Jews
     original: Evrei
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Germans
     original: Germani
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Greeks
     original: Greci
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Information not available
     original: Informatie nedisponibila
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Italians
     original: Italieni
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Macedonians
     original: Macedoneni
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Hungarians
     original: Maghiari
-    status: needs_review
+    status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
-  - en: ''
+  - en: Poles
     original: Polonezi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Roma
     original: Romi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Romanians
     original: Români
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Lipovan Russians
     original: Rusi-Lipoveni
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Ruthenians
     original: Ruteni
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Serbs
     original: Sarbi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Slovaks
     original: Slovaci
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Tatars
     original: Tatari
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Turks
     original: Turci
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Ukrainians
     original: Ucraineni
-    status: needs_review
+    status: ok
   mother_tongue:
-  - en: ''
+  - en: Albanian
     original: Albaneza
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Other mother tongue
     original: Alta limba materna
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Armenian
     original: Armeana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Bulgarian
     original: Bulgara
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Czech
     original: Ceha
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Croatian
     original: Croata
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: German
     original: Germana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Greek
     original: Greaca
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Yiddish
     original: Idis
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Information not available
     original: Informatie nedisponibila
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Italian
     original: Italiana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Macedonian
     original: Macedoneana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Hungarian
     original: Maghiara
-    status: needs_review
+    status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
-  - en: ''
+  - en: Polish
     original: Polona
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Romani
     original: Romani
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Romanian
     original: Româna
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Russian
     original: Rusa
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Ruthenian
     original: Ruteana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Serbian
     original: Sarba
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Slovak
     original: Slovaca
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Tatar
     original: Tatara
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Turkish
     original: Turca
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Ukrainian
     original: Ucraineana
-    status: needs_review
+    status: ok
   place_of_birth:
-  - en: ''
+  - en: 'Another county: rural'
     original: 'Alt judet: Rural'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: 'Another county: urban'
     original: 'Alt judet: Urban'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: 'Another locality in the county of enumeration: rural'
     original: 'Alta localitate din judetul de recenzare: Rural'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: 'Another locality in the county of enumeration: urban'
     original: 'Alta localitate din judetul de recenzare: Urban'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: 'Another country: other EU country'
     original: 'Alta tara: Alta tara UE'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: 'Another country: country outside the EU'
     original: 'Alta tara: Alta tara din afara UE'
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Locality of enumeration
     original: Localitatea de recenzare
-    status: needs_review
+    status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
   religion:
-  - en: ''
+  - en: Seventh-day Adventist
     original: Adventista de Ziua a Saptea
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Agnostic
     original: Agnostic
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Other religion (religious associations or religious groups)
     original: Alta religie (asociatii religioase sau grupari religioase)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Armenian (Archdiocese of the Armenian Church)
     original: Armeana (Arhiepiscopia Bisericii Armene)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Atheist
     original: Ateu
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Baptist (Christian Baptist Denomination)
     original: Baptista (Cultul Crestin Baptist)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Old Rite Christian
     original: Crestina de Rit Vechi
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Christian according to the Gospel
     original: Crestina dupa Evanghelie
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Evangelical (Romanian Evangelical Church)
     original: Evanghelica (Biserica Evanghelica Romana)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Evangelical Lutheran (Evangelical Lutheran Church in Romania)
     original: Evanghelica Lutherana (Biserica Evanghelica Lutherana din România)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Evangelical Church of the Augsburg Confession
     original: Evanghelica de Confesiune Augustana
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: No religion
     original: Fara religie
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Greek Catholic (Romanian Church United with Rome)
     original: Greco-Catolica (Biserica Romana Unita cu Roma)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Information not available
     original: Informatie nedisponibila
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Jehovah's Witnesses
     original: Martorii lui Iehova
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Jewish (Federation of Jewish Communities in Romania - Mosaic Denomination)
     original: Mozaica (Federatia Comunitatilor Evreiesti din România - Cultul Mozaic)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Muslim (Muslim Denomination)
     original: Musulmana (Cultul Musulman)
-    status: needs_review
+    status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
-  - en: ''
+  - en: Orthodox (Romanian Orthodox Church)
     original: Ortodoxa (Biserica Ortodoxa Româna)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Serbian Orthodox
     original: Ortodoxa Sarba
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Pentecostal (Pentecostal Christian Denomination - Apostolic Church of God)
     original: Penticostala (Cultul Crestin Penticostal - Biserica lui Dumnezeu Apostolica)
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Reformed
     original: Reformata
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Roman Catholic
     original: Romano-Catolica
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Unitarian (Hungarian Unitarian Church)
     original: Unitariana (Biserica Unitariana Maghiara)
-    status: needs_review
+    status: ok
 severna_makedonija/makstat_census2021:
   citizenship:
   - en: Only Republic of North Macedonia
