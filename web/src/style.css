@@ -76,3 +76,53 @@ html, body {
 .region-tooltip { pointer-events: none; }
 .tt-region { font-weight: 600; }
 .tt-mode { color: #9aa0a6; }
+
+/* Accessibility: visible keyboard focus everywhere (the map canvas included). */
+:focus-visible { outline: 2px solid #ffd479; outline-offset: 2px; }
+#detail:focus { outline: none; }
+#detail:focus-visible { outline: 2px solid #ffd479; }
+
+/* Small screens: controls behind a toggle, detail panel as a bottom sheet. */
+#modes-toggle { display: none; }
+#modes.collapsed { display: none; }
+@media (min-width: 641px) {
+  #modes.collapsed { display: block; } /* the toggle only exists on small screens */
+}
+@media (max-width: 640px) {
+  #modes-toggle {
+    display: block;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    padding: 8px 12px;
+    color: #e6edf3;
+    background: rgba(10, 26, 42, 0.92);
+    border: 1px solid #33485c;
+    border-radius: 6px;
+    font: 14px/1.2 system-ui, sans-serif;
+  }
+  #modes-toggle[aria-expanded="true"] { background: #2f5d8a; border-color: #5b9bd5; }
+  #modes {
+    top: 52px;
+    left: 8px;
+    right: 8px;
+    max-width: none;
+    max-height: calc(60% - 52px);
+    z-index: 2;
+  }
+  #detail {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    width: auto;
+    max-height: 45%;
+    z-index: 3;
+  }
+}
+/* Touch screens: larger hit targets. */
+@media (pointer: coarse) {
+  #modes button, #detail button { min-height: 40px; }
+  #modes input[type="range"] { min-height: 32px; }
+}

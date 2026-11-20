@@ -110,5 +110,9 @@
   "sourcekind.suomi/statfi_vaerak": "population register, 31 Dec {year}",
   "note.statfi_language": "Language recorded in the Population Information System, population on 31 December (register, full count). One language per person. Municipal cells under 10 persons are confidential; the rest of the total is shown as \"Not published (confidential)\", never estimated. Mäntyharju and Pertunmaa, merged since 2024, are shown without data until their new boundary is added. Source: Statistics Finland, Population structure, CC BY 4.0.",
   "note.statfi_municipal": "Population on 31 December by municipality (Population Information System, full count). Municipal cells under 10 persons are confidential; the rest of the total is shown as \"Not published (confidential)\", never estimated. Mäntyharju and Pertunmaa, merged since 2024, are shown without data until their new boundary is added; at region and national level this mode shows the 2021 census tables published by Eurostat. Source: Statistics Finland, Population structure, CC BY 4.0.",
-  "note.statfi_religion": "Religious community, population on 31 December (register, full count), formed by Statistics Finland from parish membership data; whole country only. Source: Statistics Finland, Population structure, CC BY 4.0."
+  "note.statfi_religion": "Religious community, population on 31 December (register, full count), formed by Statistics Finland from parish membership data; whole country only. Source: Statistics Finland, Population structure, CC BY 4.0.",
+  "a11y.map": "Interactive globe with census data by region",
+  "a11y.controls": "Map controls",
+  "a11y.detail": "Region details",
+  "controls.toggle": "Map modes"
 }
