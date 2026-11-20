@@ -341,3 +341,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `a5c749b` (UK geometría + E&W), `d0cdab9` (Q30), `dc2fdee` (Irlanda del Norte), `edc7273` (Canadá), `9fd0fa4` (Rumanía) y este registro.
 - Problemas: el NRS de Escocia no tiene descargas estáticas 2022 por council area (pregunta Q30 avisada por notify.ps1). Un test de `check_updates` exigía registrar las fuentes nuevas: añadidas `uk/ons_geography` y `uk/nisra_census2021` a `config/update_checks.yaml` con huella inicial. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
 - Estado: quedan `[ ]` libres (traducciones de Polonia y Chequia, Eslovaquia NUTS2 y segunda etnia, Suiza, Finlandia `FI_507M`, check-updates.ps1, preparación de despliegue).
+
+### 2026-11-21 00:35 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q30 siguen ABIERTAS).
+- **Fase 5b · Traducciones de Polonia** (Q21.4): 810 categorías (etnia 238, lengua en casa 350, religión 222) con forma inglesa habitual y nombres oficiales de iglesias cuando existen. Para revisión final del usuario.
+- **Fase 5b · Traducciones de Chequia** (Q22.2): 216 categorías; «X celkem» → «X (alone or with another)». Tarea de traducciones cerrada `[x]`.
+- **Fase 5b · Eslovaquia NUTS2** (Q23.1): SK02–SK04 sumados de los kraje, nota `note.susr2021_nuts2`, test nuevo.
+- Commits: `14e2e6a` (Polonia), `e193b06` (Chequia), `d000553` (Eslovaquia NUTS2) y este registro. pytest 130/130 tras Polonia; tests de Eslovaquia 3/3; validador verde en cada commit.
+- Problemas: ninguno serio. `build_sources_page.py` cambia `raw_versioned` de una fuente ajena a esta sesión (estado de crudos en disco); no se versionó, queda para revisar. Quedan 8 categorías suizas `needs_review` (van con la tarea de Suiza, Q26.3). `.claude/launch.json` sigue sin versionar (se deja tal cual).
+- Estado: quedan `[ ]` libres (Eslovaquia segunda etnia, Suiza, Finlandia `FI_507M`, check-updates.ps1, preparación de despliegue).
