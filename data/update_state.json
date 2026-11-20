@@ -401,6 +401,33 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "uk/nisra_census2021": {
+    "hash:https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx": {
+      "checked": "2026-11-20T22:57:22Z",
+      "fingerprint": "sha256:5da7d30e1f8ca8c3",
+      "since": "2026-11-20T22:57:22Z"
+    },
+    "hash:https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a20.xlsx": {
+      "checked": "2026-11-20T22:57:22Z",
+      "fingerprint": "sha256:5029c0ee28642322",
+      "since": "2026-11-20T22:57:22Z"
+    },
+    "hash:https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b01.xlsx": {
+      "checked": "2026-11-20T22:57:22Z",
+      "fingerprint": "sha256:db6d0b27f5112d9f",
+      "since": "2026-11-20T22:57:22Z"
+    },
+    "hash:https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b12.xlsx": {
+      "checked": "2026-11-20T22:57:22Z",
+      "fingerprint": "sha256:f60287a5f7137065",
+      "since": "2026-11-20T22:57:22Z"
+    },
+    "hash:https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b19.xlsx": {
+      "checked": "2026-11-20T22:57:22Z",
+      "fingerprint": "sha256:bb043ddeff66f4e9",
+      "since": "2026-11-20T22:57:22Z"
+    }
+  },
   "uk/ons_census2021_ew": {
     "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2024_1.def.sdmx.json": {
       "checked": "2026-11-20T01:41:51Z",

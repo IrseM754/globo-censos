@@ -35,6 +35,7 @@ ENGLISH_SOURCES = {
     "switzerland/bfs_statpop",              # FSO STATPOP: English edition of the PxWeb table
     "suomi/statfi_vaerak",                  # Statistics Finland StatFin: English edition of the PxWeb tables
     "uk/ons_census2021_ew",                 # ONS Census 2021 (Nomis): English labels
+    "uk/nisra_census2021",                  # NISRA Census 2021 main statistics: English labels
 }
 
 

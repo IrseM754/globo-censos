@@ -174,6 +174,12 @@ sources:
     - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2023_UK_BGC_V2/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
     - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/International_Territorial_Level_1_January_2021_UK_BGC_2022/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
     - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
+  uk/nisra_census2021:   # NISRA main statistics workbooks (content hash)
+    - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b01.xlsx"}
+    - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b19.xlsx"}
+    - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b12.xlsx"}
+    - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"}
+    - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a20.xlsx"}
   eire/cso_saps2022:
     - kind: links
       url: https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/

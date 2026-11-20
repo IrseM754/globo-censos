@@ -12889,6 +12889,192 @@ switzerland/bfs_structural_survey:
   - en: ''
     original: Römisch-katholisch
     status: needs_review
+uk/nisra_census2021:
+  country_of_birth:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: Antarctica, Oceania and Other
+    original: Antarctica, Oceania and Other
+    status: ok
+  - en: 'Europe: Other EU countries'
+    original: 'Europe: Other EU countries'
+    status: ok
+  - en: 'Europe: Other non-EU countries'
+    original: 'Europe: Other non-EU countries'
+    status: ok
+  - en: 'Europe: Republic of Ireland'
+    original: 'Europe: Republic of Ireland'
+    status: ok
+  - en: 'Europe: United Kingdom: England'
+    original: 'Europe: United Kingdom: England'
+    status: ok
+  - en: 'Europe: United Kingdom: Northern Ireland'
+    original: 'Europe: United Kingdom: Northern Ireland'
+    status: ok
+  - en: 'Europe: United Kingdom: Scotland'
+    original: 'Europe: United Kingdom: Scotland'
+    status: ok
+  - en: 'Europe: United Kingdom: Wales'
+    original: 'Europe: United Kingdom: Wales'
+    status: ok
+  - en: Middle East and Asia
+    original: Middle East and Asia
+    status: ok
+  - en: North America, Central America and Caribbean
+    original: North America, Central America and Caribbean
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  ethnicity:
+  - en: Arab
+    original: Arab
+    status: ok
+  - en: Black African
+    original: Black African
+    status: ok
+  - en: Black Other
+    original: Black Other
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Irish Traveller
+    original: Irish Traveller
+    status: ok
+  - en: Mixed
+    original: Mixed
+    status: ok
+  - en: Other Asian
+    original: Other Asian
+    status: ok
+  - en: Other ethnicities
+    original: Other ethnicities
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: Roma
+    original: Roma
+    status: ok
+  - en: White
+    original: White
+    status: ok
+  main_language:
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Cantonese
+    original: Cantonese
+    status: ok
+  - en: Chinese (not otherwise specified)
+    original: Chinese (not otherwise specified)
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Lithuanian
+    original: Lithuanian
+    status: ok
+  - en: Malayalam
+    original: Malayalam
+    status: ok
+  - en: Other languages
+    original: Other languages
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Slovak
+    original: Slovak
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Tetun
+    original: Tetun
+    status: ok
+  - en: Tagalog/Filipino
+    original: Tagalog/Filipino
+    status: ok
+  passports_held:
+  - en: Ireland and other (not United Kingdom)
+    original: Ireland and other (not United Kingdom)
+    status: ok
+  - en: Ireland only
+    original: Ireland only
+    status: ok
+  - en: No passport
+    original: No passport
+    status: ok
+  - en: Other only (not United Kingdom or Ireland)
+    original: Other only (not United Kingdom or Ireland)
+    status: ok
+  - en: United Kingdom and Ireland only
+    original: United Kingdom and Ireland only
+    status: ok
+  - en: United Kingdom and other (not Ireland)
+    original: United Kingdom and other (not Ireland)
+    status: ok
+  - en: United Kingdom only
+    original: United Kingdom only
+    status: ok
+  - en: United Kingdom, Ireland and other
+    original: United Kingdom, Ireland and other
+    status: ok
+  religion:
+  - en: Catholic
+    original: Catholic
+    status: ok
+  - en: Church of Ireland
+    original: Church of Ireland
+    status: ok
+  - en: Methodist Church in Ireland
+    original: Methodist Church in Ireland
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Other Christian (including Christian related)
+    original: Other Christian (including Christian related)
+    status: ok
+  - en: Other religions
+    original: Other religions
+    status: ok
+  - en: Presbyterian Church in Ireland
+    original: Presbyterian Church in Ireland
+    status: ok
+  - en: Religion not stated
+    original: Religion not stated
+    status: ok
 uk/ons_census2021_ew:
   country_of_birth:
   - en: Africa

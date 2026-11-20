@@ -695,6 +695,33 @@
    ]
   },
   {
+   "source_id": "uk/nisra_census2021",
+   "title": "NISRA — Census 2021 (Northern Ireland) main statistics: ethnic group, religion, main language, country of birth, passports held",
+   "downloaded": "2026-11-20",
+   "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: NISRA, Census 2021\".",
+   "reference": "2021 (census day 21 March 2021; usual residents; main language: usual residents aged 3+).",
+   "url": "https://www.nisra.gov.uk/statistics/2021-census/results/main-statistics",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "culture/passports_held",
+    "language/main_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "UKITL2021",
+    "UKLAD2023"
+   ]
+  },
+  {
    "source_id": "uk/ons_census2021_ew",
    "title": "ONS — Census 2021 (England and Wales) topic summaries: ethnic group, religion, main language, country of birth, passports held (via Nomis)",
    "downloaded": "2026-11-20",
@@ -787,7 +814,7 @@
    "downloaded": "2026-11-20",
    "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026.\" (Northern Ireland LGD geometry: also © Crown copyright, LPS/OSNI, reproduced by ONS under the same terms.)",
    "url": "https://geoportal.statistics.gov.uk/",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "wikidata/nuts_labels",

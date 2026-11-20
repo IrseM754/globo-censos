@@ -62,3 +62,30 @@ def test_transform_partitions_and_gaps():
     assert not data["category"].str.startswith("Total:").any()
     assert set(data["variable"]) == {"ethnicity", "religion", "main_language", "country_of_birth",
                                      "passports_held"}
+
+
+import transform_nisra_ni as ni  # noqa: E402
+
+needs_ni = pytest.mark.skipif(not (ni.RAW / "census-2021-ms-b01.xlsx").exists()
+                              or not (schema.BOUNDARIES_DIR / "UKLAD2023.regions.csv").exists(),
+                              reason="NISRA workbooks or UK boundaries missing")
+
+
+def test_nisra_clean_label_drops_notes_and_line_breaks():
+    assert ni.clean_label("Europe: \nUnited Kingdom:\n Northern Ireland") == "Europe: United Kingdom: Northern Ireland"
+    assert ni.clean_label("Catholic \n[note 2]") == "Catholic"
+    assert ni.clean_label("Europe: \nOther EU countries\n[notes 1, 2]") == "Europe: Other EU countries"
+    assert ni.clean_label("Tagalog/\nFilipino") == "Tagalog/Filipino"
+
+
+@needs_ni
+def test_nisra_transform_lgd_and_ni():
+    df = ni.transform()
+    data = df[df["category"] != schema.NO_DATA_CATEGORY]
+    sums = data.groupby(schema.KEY_COLS)["share"].sum()
+    assert ((sums - 1).abs() < 1e-9).all()
+    lads = data[data["level"] == "local_authority"]
+    assert set(lads["region_id"].str[:3]) == {"N09"}
+    assert lads.groupby("variable")["region_id"].nunique().eq(11).all()
+    assert set(data[data["level"] == "ITL1"]["region_id"]) == {"TLN"}
+    assert not data["category"].str.contains(r"\[note|\n", regex=True).any()
