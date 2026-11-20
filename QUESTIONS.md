@@ -267,3 +267,12 @@ Respuesta:
 ## Q27 — Finlandia: Mäntyharju + Pertunmaa fusionados (no bloquea) · ABIERTA · 2026-11-20
 Contexto: hecho el registro de población 2025 de Statistics Finland (lengua por municipio/región/país, ciudadanía y país de nacimiento por municipio, religión solo país). Las tablas usan la división municipal de 2026; comparando la población a 31 dic 2023 en ambas divisiones (tablas 11rf y 11re, descargadas) solo cambia un caso: **Pertunmaa (588) unido a Mäntyharju (507)**, que quedan `no data` a nivel municipio (la cifra de 2026 no corresponde a ningún polígono LAU 2024). Opciones: A) geometría derivada uniendo los dos polígonos LAU 2024 (como Madona en Letonia, Q17.1 = A), código propio p. ej. `FI_507M`; B) dejarlos `no data`. Recomendación: A (y aplicar el mismo criterio que decidas para Suiza en Q26.1).
 Respuesta:
+
+## Q28 — Actualización automática: repositorio remoto para GitHub Actions (BLOQUEA esa tarea de la Fase 6) · ABIERTA · 2026-11-20
+Contexto: ya está la detección de versiones nuevas (`pipeline/check_updates.py`, 34 fuentes, huellas en `data/update_state.json`; `--exit-code` sale con 3 si alguna fuente cambió). La tarea siguiente («GitHub Actions programado: descargar → transformar → validar → teselas → PR») necesita un repositorio remoto, y ahora no hay ninguno (`git remote -v` vacío). El agente no crea cuentas ni repositorios ni hace push (regla 4 y permisos). Notas: varias fuentes no se pueden versionar ni redistribuir en crudo (ASARB, MONSTAT, NSI, INS…), así que el workflow las descargaría en cada ejecución sin subirlas; StatCan y el INS de Rumanía no responden a descargas automáticas (quedan `manual`); las teselas pesan demasiado para git (irían como artefacto o a la plataforma de despliegue).
+Opciones:
+A) Creas tú un repositorio **privado** en GitHub, lo añades como `origin` y haces el primer push de `main`; el workflow (semanal) ejecuta `check_updates.py` y, si hay cambios, descarga + transforma + valida esas fuentes y abre un PR con los datos procesados y las huellas nuevas (sin crudos restringidos).
+B) Igual que A pero repositorio **público** (requiere antes los permisos de reutilización de la Fase 7 para las fuentes restrictivas, que ya no se versionan).
+C) Sin GitHub: una tarea programada de Windows en este ordenador ejecuta `check_updates.py` cada semana y avisa por ntfy si una fuente cambió; la actualización la hace el turno nocturno.
+Recomendación: C ya mismo (no necesita nada tuyo y lo puede dejar listo el agente) y A cuando quieras publicar el código.
+Respuesta:
