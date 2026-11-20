@@ -1,0 +1,179 @@
+# New-version detection for each official source (Phase 6) — read by pipeline/check_updates.py.
+# Key = source_id (data/raw/<country>/<source>/SOURCE.md). Probe kinds are documented in the script.
+# Fingerprints are stored in data/update_state.json; a changed fingerprint means "re-run the download script and
+# look at the new release" (it is never applied automatically: a new release can change categories or geography).
+# Choice of probes: the cheapest official version signal available — PxWeb "updated", Eurostat/Nomis/FSO update
+# fields, HTTP ETag/Last-Modified of the downloaded files, or the set of data-file links on the release page
+# (catches a new or corrected file). For census tables a change usually means a correction; for registers and
+# the ACS it means a new reference year.
+
+sources:
+  # ---------------------------------------------------------------- United States / Canada
+  eeuu/acs5_2024:
+    - kind: links   # a new 5-year release appears as a new year folder
+      url: https://www2.census.gov/programs-surveys/acs/summary_file/
+      pattern: '^20\d\d/$'
+      note: new ACS 5-year release (new year folder)
+    - kind: http
+      url: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b03002.dat
+  eeuu/asarb_usrc2020:
+    - kind: links
+      url: https://www.usreligioncensus.org/node/1639
+      pattern: '\.xlsx$'
+  eeuu/census_cb:
+    - kind: links   # cartographic boundary vintages GENZ<year>
+      url: https://www2.census.gov/geo/tiger/
+      pattern: '^GENZ20\d\d/$'
+      note: new cartographic boundary vintage
+  canada/census2021_profile:
+    - kind: manual
+      reason: StatCan download portal is behind a Cloudflare challenge (Q6); the 2021 Census Profile is final; check
+        the 2026 Census release schedule by hand.
+  canada/statcan_dbf2021:
+    - kind: hash
+      url: https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer?f=json
+
+  # ---------------------------------------------------------------- Europe-wide
+  europa/eurostat_cens_21cob_r3:
+    - kind: json
+      url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21cob_r3
+      params: {geo: MT, lang: en}
+      fields: [updated]
+  europa/eurostat_cens_21ctz_r3:
+    - kind: json
+      url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3
+      params: {geo: MT, lang: en}
+      fields: [updated]
+  europa/gisco:
+    - kind: hash    # list of NUTS releases (a new NUTS version appears here)
+      url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/datasets.json
+    - kind: http
+      url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326.geojson
+  europa/gisco_lau:
+    - kind: hash    # list of LAU releases
+      url: https://gisco-services.ec.europa.eu/distribution/v2/lau/datasets.json
+  europa/eurostat_lau_nuts:
+    - kind: links
+      url: https://ec.europa.eu/eurostat/web/nuts/local-administrative-units
+      pattern: '\.xlsx'
+  wikidata/nuts_labels:
+    - kind: manual
+      reason: Wikidata labels change continuously; refresh them only with a new NUTS version (europa/gisco).
+
+  # ---------------------------------------------------------------- Balkans
+  hrvatska/dzs_census2021:
+    - kind: http
+      url: https://podaci.dzs.hr/media/td3jvrbu/popis_2021-stanovnistvo_po_gradovima_opcinama.xlsx
+  bih/bhas_census2013:
+    - kind: links
+      url: https://www.popis.gov.ba/popis2013/knjige.php?id=2
+      pattern: '\.xlsx$'
+  srbija/rzs_census2022:
+    - kind: links
+      url: https://popis2022.stat.gov.rs/en-US/popisni-podaci-eksel-tabele/
+      pattern: '\.xlsx?$'
+  crna_gora/monstat_census2023:
+    - kind: links
+      url: https://www.monstat.org/eng/page.php?id=1990&pageid=1758
+      pattern: '\.xlsx?$'
+  severna_makedonija/makstat_census2021:
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieVkupno/NaseleniePopis2021/EtnoKulturniKarakteristiki", table: T1008P21}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieVkupno/NaseleniePopis2021/EtnoKulturniKarakteristiki", table: T1012P21}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieVkupno/NaseleniePopis2021/EtnoKulturniKarakteristiki", table: T1015P21}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieSet", table: T1016P21}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieVkupno/NaseleniePopis2021/Drzavjanstvo", table: T1021P21}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Popisi/Popis2021/NaselenieVkupno/NaseleniePopis2021/Demografija", table: T1059P21}
+  albania/instat_census2023:
+    - kind: links   # the PX-Web JSON API is disabled: table list of the prefecture folder
+      url: https://databaza.instat.gov.al:8083/pxweb/en/DST/START__Census2023__Census_Qark/
+      pattern: 'START__Census2023__Census_Qark/CENS_'
+    - kind: links
+      url: https://databaza.instat.gov.al:8083/pxweb/en/DST/START__Census2023__Cens/
+      pattern: 'START__Census2023__Cens/CE'
+  kosovo/kas_census2024:
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_05}
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_63}
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_10}
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_22}
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_21}
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: tab11census}
+  eslovenia/surs_census2002:
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2209S}
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2210S}
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2207S}
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2211S}
+  balgariya/nsi_census2021:
+    - kind: links
+      url: https://www.nsi.bg/en/statistical-data/151/1349
+      pattern: 'file/download/'
+  romania/ins_census2021:
+    - kind: manual
+      reason: the INS servers drop connections from this machine (Q20.1); data come from Internet Archive copies
+        verified by hash. Check https://www.recensamantromania.ro/rezultate-rpl-2021/rezultate-definitive/ by hand.
+
+  # ---------------------------------------------------------------- Baltics and Finland
+  estonia/stat_census2021:
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/rahvus-emakeel", table: RL21429}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/rahvus-emakeel", table: RL21434}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/usk", table: RL21452}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/kodakondsus", table: RL21422}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/kodakondsus", table: RL21423}
+  estonia/ehak_counties:
+    - kind: manual
+      reason: the WFS has no version metadata; county boundaries only change with an administrative reform
+        (EHAK classifier). Check the Land Board EHAK releases by hand.
+  latvija/csp_register:
+    - {kind: pxweb, url: "https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/IRE", table: IRE031, note: yearly register update}
+    - {kind: pxweb, url: "https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/IRV", table: IRV031}
+    - {kind: pxweb, url: "https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/IRV", table: IRV071}
+  latvija/csp_census2011:
+    - {kind: pxweb, url: "https://data.stat.gov.lv/api/v1/en/OSP_OD/tautassk/taut/tsk2011", table: TSG11-07}
+  suomi/statfi_vaerak:
+    - {kind: pxweb, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak", table: 11rm, note: yearly register update}
+    - {kind: pxweb, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak", table: 11rl}
+    - {kind: pxweb, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak", table: 11rh}
+    - {kind: pxweb, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak", table: 11rq}
+    - {kind: pxweb, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak", table: 11rx}
+
+  # ---------------------------------------------------------------- Central Europe
+  polska/gus_census2021:
+    - kind: links
+      url: https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/tablice-z-ostatecznymi-danymi-w-zakresie-przynaleznosci-narodowo-etnicznej-jezyka-uzywanego-w-domu-oraz-przynaleznosci-do-wyznania-religijnego,10,1.html
+      pattern: '\.xlsx$'
+  cesko/czso_census2021:
+    - {kind: http, url: "https://csu.gov.cz/docs/107508/8c121222-8d78-85ed-95d8-dc86246c5ba0/sldb2021_narodnost.csv?version=1.0"}
+    - {kind: http, url: "https://csu.gov.cz/docs/107508/87997b45-9487-ccd0-980c-1b879f337058/sldb2021_jazyk1.csv?version=1.0"}
+    - {kind: http, url: "https://csu.gov.cz/docs/107508/4250766c-69e6-3845-0eb4-580f7a692558/sldb2021_vira.csv?version=2.0"}
+  slovensko/susr_census2021:   # load-balanced servers give different ETag/Last-Modified for the same file -> content hash
+    - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_KR.json"}
+    - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json"}
+    - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json"}
+  magyarorszag/ksh_census2022:
+    - kind: json    # version of the census database API (changes with any database update)
+      url: https://nepszamlalas2022.ksh.hu/api/version
+      fields: [version]
+
+  # ---------------------------------------------------------------- British Isles
+  uk/ons_census2021_ew:
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2049_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2043_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2024_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2025_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+  eire/cso_saps2022:
+    - kind: links
+      url: https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/
+      pattern: '\.(csv|xlsx|zip)$'
+
+  # ---------------------------------------------------------------- Switzerland
+  switzerland/bfs_statpop:
+    - {kind: pxweb, url: "https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-0102010000_104", table: px-x-0102010000_104, note: yearly register update}
+  switzerland/bfs_structural_survey:
+    - kind: json    # the current asset of each order number (a new edition gets a new DAM id)
+      url: https://dam-api.bfs.admin.ch/hub/api/dam/assets
+      params: {orderNr: je-d-01.08.01.02, limit: 5}
+      fields: [data.0.ids.damId, data.0.bfs.embargo]
+    - kind: json
+      url: https://dam-api.bfs.admin.ch/hub/api/dam/assets
+      params: {orderNr: je-d-01.08.02.02, limit: 5}
+      fields: [data.0.ids.damId, data.0.bfs.embargo]

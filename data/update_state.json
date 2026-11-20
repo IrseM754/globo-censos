@@ -1,0 +1,402 @@
+{
+  "albania/instat_census2023": {
+    "links:https://databaza.instat.gov.al:8083/pxweb/en/DST/START__Census2023__Cens/#START__Census2023__Cens/CE": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "39 links sha256:cc7a22c39ec193b6",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "links:https://databaza.instat.gov.al:8083/pxweb/en/DST/START__Census2023__Census_Qark/#START__Census2023__Census_Qark/CENS_": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "39 links sha256:3bea17a75f53cfd5",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "balgariya/nsi_census2021": {
+    "links:https://www.nsi.bg/en/statistical-data/151/1349#file/download/": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "9 links sha256:4360d5a4557901e5",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "bih/bhas_census2013": {
+    "links:https://www.popis.gov.ba/popis2013/knjige.php?id=2#\\.xlsx$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "488 links sha256:3bddcd3120a56996",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "canada/statcan_dbf2021": {
+    "hash:https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Digital_boundary_files/MapServer?f=json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "sha256:5a60079ab699a75f",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "cesko/czso_census2021": {
+    "http:https://csu.gov.cz/docs/107508/4250766c-69e6-3845-0eb4-580f7a692558/sldb2021_vira.csv?version=2.0": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "last-modified=Tue, 25 Mar 2025 10:28:08 GMT",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "http:https://csu.gov.cz/docs/107508/87997b45-9487-ccd0-980c-1b879f337058/sldb2021_jazyk1.csv?version=1.0": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "last-modified=Tue, 09 Apr 2024 00:15:35 GMT",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "http:https://csu.gov.cz/docs/107508/8c121222-8d78-85ed-95d8-dc86246c5ba0/sldb2021_narodnost.csv?version=1.0": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "last-modified=Tue, 09 Apr 2024 00:09:50 GMT",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "crna_gora/monstat_census2023": {
+    "links:https://www.monstat.org/eng/page.php?id=1990&pageid=1758#\\.xlsx?$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "20 links sha256:048ade5f00b8cba4",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "eeuu/acs5_2024": {
+    "http:https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b03002.dat": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "last-modified=Thu, 29 Jan 2026 12:32:30 GMT; content-length=83256772",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "links:https://www2.census.gov/programs-surveys/acs/summary_file/#^20\\d\\d/$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "21 links sha256:054fe537faccac33",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "eeuu/asarb_usrc2020": {
+    "links:https://www.usreligioncensus.org/node/1639#\\.xlsx$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2 links sha256:b30d8a6a72fbc3a8",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "eeuu/census_cb": {
+    "links:https://www2.census.gov/geo/tiger/#^GENZ20\\d\\d/$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "15 links sha256:23bad1647204d635",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "eire/cso_saps2022": {
+    "links:https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/#\\.(csv|xlsx|zip)$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "11 links sha256:ae1ebf4890083b98",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "eslovenia/surs_census2002": {
+    "pxweb:05W2207S": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-04-02T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:05W2209S": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-04-02T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:05W2210S": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-04-02T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:05W2211S": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-04-02T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "estonia/stat_census2021": {
+    "pxweb:RL21422": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-09-01T14:53:33",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:RL21423": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-07-05T16:40:01",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:RL21429": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-09-01T14:53:33",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:RL21434": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-09-01T14:53:33",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:RL21452": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-24T12:28:27",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "europa/eurostat_cens_21cob_r3": {
+    "json:https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21cob_r3?geo=MT&lang=en": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-05-21T23:00:00+0200",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "europa/eurostat_cens_21ctz_r3": {
+    "json:https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3?geo=MT&lang=en": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-05-21T23:00:00+0200",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "europa/eurostat_lau_nuts": {
+    "links:https://ec.europa.eu/eurostat/web/nuts/local-administrative-units#\\.xlsx": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "24 links sha256:c9aa4b48c0627069",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "europa/gisco": {
+    "hash:https://gisco-services.ec.europa.eu/distribution/v2/nuts/datasets.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "sha256:65d1328c6a64347f",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "http:https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326.geojson": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "etag=\"2d33a2-65c4e09bf4b40\"; last-modified=Fri, 25 Sep 2026 12:41:41 GMT; content-length=2962338",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "europa/gisco_lau": {
+    "hash:https://gisco-services.ec.europa.eu/distribution/v2/lau/datasets.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "sha256:0715b05fa82d22c5",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "hrvatska/dzs_census2021": {
+    "http:https://podaci.dzs.hr/media/td3jvrbu/popis_2021-stanovnistvo_po_gradovima_opcinama.xlsx": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "etag=\"1dbdc423aeb2fc3\"; last-modified=Fri, 13 Jun 2025 09:04:57 GMT; content-length=18279747",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "kosovo/kas_census2024": {
+    "pxweb:census2024_05": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-02-01T15:37:39",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:census2024_10": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-01-31T15:43:48",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:census2024_21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-07-09T09:01:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:census2024_22": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-02-28T12:02:46",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:census2024_63": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-06-11T10:33:27",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:tab11census": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2025-07-07T14:54:36",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "latvija/csp_census2011": {
+    "pxweb:TSG11-07": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2021-04-07T15:21:29",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "latvija/csp_register": {
+    "pxweb:IRE031": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-06-02T13:14:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:IRV031": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-10-01T13:08:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:IRV071": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-10-01T13:08:00",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "magyarorszag/ksh_census2022": {
+    "json:https://nepszamlalas2022.ksh.hu/api/version": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "V67",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "polska/gus_census2021": {
+    "links:https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/tablice-z-ostatecznymi-danymi-w-zakresie-przynaleznosci-narodowo-etnicznej-jezyka-uzywanego-w-domu-oraz-przynaleznosci-do-wyznania-religijnego,10,1.html#\\.xlsx$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "5 links sha256:35b0ad1388415291",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "severna_makedonija/makstat_census2021": {
+    "pxweb:T1008P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-03-30T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:T1012P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-03-30T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:T1015P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-03-30T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:T1016P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-03-30T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:T1021P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-04-29T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:T1059P21": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-09-30T12:00:00",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "slovensko/susr_census2021": {
+    "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:43:03Z",
+      "fingerprint": "sha256:51514c105f9e7263",
+      "since": "2026-11-20T01:43:03Z"
+    },
+    "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:43:03Z",
+      "fingerprint": "sha256:7fab75602cf0b13f",
+      "since": "2026-11-20T01:43:03Z"
+    },
+    "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:43:03Z",
+      "fingerprint": "sha256:20f5c89c75aeedf9",
+      "since": "2026-11-20T01:43:03Z"
+    },
+    "http:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "etag=\"6ada36f5-b362e\"; last-modified=Thu, 22 Oct 2026 16:16:53 GMT; content-length=734766",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "http:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "etag=\"6ada3723-aafb2\"; last-modified=Thu, 22 Oct 2026 16:17:39 GMT; content-length=700338",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "http:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "etag=\"6ada3732-a82de\"; last-modified=Thu, 22 Oct 2026 16:17:54 GMT; content-length=688862",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "srbija/rzs_census2022": {
+    "links:https://popis2022.stat.gov.rs/en-US/popisni-podaci-eksel-tabele/#\\.xlsx?$": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "63 links sha256:82a427918c1af877",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "suomi/statfi_vaerak": {
+    "pxweb:11rh": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-07-01T18:34:27",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:11rl": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-07-01T18:34:30",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:11rm": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-07-01T18:34:34",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:11rq": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-07-01T18:34:42",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "pxweb:11rx": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-07-01T18:35:20",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "switzerland/bfs_statpop": {
+    "pxweb:px-x-0102010000_104": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2026-08-20T08:37:44",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "switzerland/bfs_structural_survey": {
+    "json:https://dam-api.bfs.admin.ch/hub/api/dam/assets?limit=5&orderNr=je-d-01.08.01.02": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "36399475 | 2026-03-05T07:30:00Z",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "json:https://dam-api.bfs.admin.ch/hub/api/dam/assets?limit=5&orderNr=je-d-01.08.02.02": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "36347568 | 2026-01-29T07:30:00Z",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "uk/ons_census2021_ew": {
+    "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2024_1.def.sdmx.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-02 09:30:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2025_1.def.sdmx.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-02 09:30:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.def.sdmx.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-29 11:30:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2043_1.def.sdmx.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-29 09:30:00",
+      "since": "2026-11-20T01:41:51Z"
+    },
+    "json:https://www.nomisweb.co.uk/api/v01/dataset/NM_2049_1.def.sdmx.json": {
+      "checked": "2026-11-20T01:41:51Z",
+      "fingerprint": "2022-11-29 09:30:00",
+      "since": "2026-11-20T01:41:51Z"
+    }
+  }
+}

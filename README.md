@@ -62,6 +62,12 @@ Typical flow for a source: `pipeline/download_*.py` → `pipeline/transform_*.py
 `pipeline/build_tiles.py`. Building PMTiles needs [tippecanoe](https://github.com/felt/tippecanoe)
 (on Windows via Docker); `build_tiles.py --geojson-only` produces GeoJSON without it.
 
+New releases of the sources are detected with `pipeline/check_updates.py`: cheap probes per source
+(`config/update_checks.yaml`: PxWeb "updated" dates, Eurostat/Nomis/FSO update fields, HTTP ETag/Last-Modified,
+the set of data-file links on a release page) compared with the fingerprints recorded in `data/update_state.json`.
+`--record` stores the new fingerprints; `--exit-code` exits with 3 when a source changed (for automation). A change
+means "re-run that source's download and transform scripts and review the release"; nothing is applied automatically.
+
 Web app (Node.js and npm):
 
 ```
