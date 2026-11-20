@@ -310,3 +310,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md (Q9, Q18–Q29 siguen ABIERTAS). Docker sigue sin arrancar (`docker info` falla).
 - Ninguna `[ ]` libre: Lituania (Cloudflare 403), Kosovo municipios (Q18), Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker. Las `[~]` restantes dependen de Docker o de la vista previa (denegada en sesiones anteriores).
 - Commits: solo este registro. `.claude/launch.json` sigue sin versionar (se deja tal cual).
+
+### 2026-11-20 05:35 — turno nocturno (tarea programada) · 1 tarea
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q18–Q29 siguen ABIERTAS). Docker sigue sin arrancar.
+- **Fase 5 · Lituania** (estaba BLOQUEADA por Cloudflare 403, pero la propia tarea pedía buscar otra vía, y no se había hecho): la API SDMX pública de Statistics Lithuania (`osp-rs.stat.gov.lt`) sí responde → censo 2021, 3 modos (etnia, lengua materna, religión) a municipio LAU 2024 (60), NUTS3 (10), NUTS2 (2) y país. Celdas confidenciales → residual «Not published (confidential)» (Q16 = B); ruido de ≤14 personas en la etnia por territorio (como Estonia). Nuevo tipo de sonda `text` en la detección de versiones. Licencia no verificada → crudos sin versionar. pytest 120/120, validador verde.
+- Commits: `9255b50` (Lituania) y este registro.
+- Problemas: ninguno serio. No se envía el resumen de la noche porque aún no son las 06:00 (lo enviará la sesión de las 06:30). `.claude/launch.json` sigue sin versionar (se deja tal cual).
+- Estado: vuelve a no quedar ninguna `[ ]` libre: Kosovo municipios (Q18), Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker.
