@@ -297,3 +297,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Fase 7 · Rendimiento, accesibilidad, móvil** (`[~]`, primera pasada): ARIA, foco y Escape en el panel, controles plegables y hoja inferior en móvil, repintado limitado a un fotograma, tooltip sin reconstrucciones innecesarias. tsc/tests/build OK.
 - Commits: `6a0aea1` (detección de versiones), `73e07e5` (Q28), `bd9b3ec` (Fase 7) y este registro.
 - Problemas: el arranque del servidor de vista previa (para verificar la interfaz) se denegó → sin verificación visual; el borrado del `.claude/launch.json` que creé para ello también se denegó → queda sin versionar (se puede borrar o reutilizar). Sin respuestas nuevas del usuario (Q9, Q18–Q27 siguen ABIERTAS). Siguiente tarea libre: Fase 7 «Página Fuentes y metodología» (y terminar la pasada de rendimiento/móvil cuando haya teselas).
+
+### 2026-11-20 03:35 — turno nocturno (tarea programada) · 3 tareas
+- **Fase 7 · Página «Sources & methodology»**: `web/sources.html` + `pipeline/build_sources_page.py` (lista de fuentes generada de los SOURCE.md y de los datos procesados → `web/src/generated/sources.json`; 26 fuentes de datos + 8 de geometría/etiquetas), textos en `en.json`, enlace desde el panel de modos. tsc, tests web 29/29, pytest del script 2/2, build OK.
+- **Fase 7 · Correos de permiso**: 9 borradores en `docs/permission-requests/` (ASARB, MONSTAT, SSO, BHAS, CSP, INSTAT, KAS, NSI, INS) + README. No se envía nada: los revisa y envía el usuario.
+- **Fase 7 · Despliegue**: **BLOQUEADA** por la nueva **Q29** (plataforma; recomendado Cloudflare Pages + R2). Aviso enviado.
+- Commits: `a3e421a` (página de fuentes), `8d10160` (borradores de permiso), `0c48251` (Q29) y este registro.
+- Problemas: el arranque del servidor de vista previa se denegó otra vez → página nueva sin verificación visual (solo tsc/tests/build). `.claude/launch.json` sigue sin versionar (de la sesión anterior; se deja tal cual). Sin respuestas nuevas del usuario (Q9, Q18–Q29 ABIERTAS).
+- Estado: no queda ninguna `[ ]` libre; todas las pendientes están BLOQUEADAS (UK Q25, GitHub Actions Q28, Despliegue Q29) o esperan a Docker (prueba de punta a punta). Lo único que avanzaría sin el usuario son las `[~]` (pasada de rendimiento/móvil, integración en teselas), que dependen de Docker o de poder abrir la vista previa.
