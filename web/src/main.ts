@@ -231,6 +231,11 @@ function buildModeSelector(): void {
   buildThresholdControl(panel, legend);
   renderLegend(legend);
   panel.append(legend);
+  const about = document.createElement("a");
+  about.className = "about-link";
+  about.href = "./sources.html";
+  about.textContent = t("nav.sources");
+  panel.append(about);
 }
 
 function swatch(image: ImageData, base: string): HTMLCanvasElement {

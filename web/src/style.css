@@ -126,3 +126,4 @@ html, body {
   #modes button, #detail button { min-height: 40px; }
   #modes input[type="range"] { min-height: 32px; }
 }
+.about-link { display: block; margin-top: 10px; padding-top: 8px; border-top: 1px solid #33485c; color: #79b8ff; }

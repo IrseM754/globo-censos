@@ -1,0 +1,23 @@
+/* "Sources & methodology" page; same dark palette as the map controls (style.css). */
+:root { color-scheme: dark; }
+html, body { margin: 0; background: #0a1a2a; color: #e6edf3; }
+body { font: 15px/1.55 system-ui, sans-serif; }
+#page { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 26px; margin: 12px 0 8px; }
+h2 { font-size: 19px; margin: 28px 0 6px; border-bottom: 1px solid #33485c; padding-bottom: 4px; }
+h3 { font-size: 15px; margin: 0 0 6px; }
+p { margin: 0 0 10px; }
+.intro { color: #c9d1d9; }
+.count { color: #9aa0a6; font-size: 13px; }
+a { color: #79b8ff; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #5b9bd5; outline-offset: 2px; }
+.back { font-size: 14px; }
+.source { background: #12263a; border: 1px solid #33485c; border-radius: 6px; padding: 10px 12px; margin: 10px 0; }
+.source dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 0; font-size: 13px; }
+.source dt { color: #9aa0a6; }
+.source dd { margin: 0; overflow-wrap: anywhere; }
+code { font-size: 12px; color: #c9d1d9; }
+@media (max-width: 560px) {
+  .source dl { grid-template-columns: 1fr; }
+  .source dd { margin-bottom: 4px; }
+}
