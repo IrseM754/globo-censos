@@ -57,9 +57,11 @@ SOURCE_MD = """# KAS — Population and Housing Census 2024 (Kosovo Agency of St
   - census2024_22 mother tongue -> `mother_tongue`
   - census2024_21 place of birth -> `place_of_birth` (finest published partition)
   - tab11census country of citizenship -> `citizenship`
-- **Geography**: the tables give KOSOVA and its 38 municipalities. The KOSOVA row is used for NUTS0 XK, NUTS1 XK0 and
-  NUTS2 XK00 (same territory in NUTS 2024). Municipalities and the 7 NUTS3 regions are not used yet: GISCO publishes no
-  LAU geometry for Kosovo and no official municipality -> NUTS3 correspondence was found.
+- **Geography**: the tables give KOSOVA and its 38 municipalities. The KOSOVA row is used for NUTS0 XK and NUTS2 XK00
+  (same territory in NUTS 2024). The 38 municipalities are drawn on the geoBoundaries ADM2 geometry
+  (`data/raw/kosovo/geoboundaries_adm2/`, boundary version XKMUN2017; GISCO publishes no LAU geometry for Kosovo) and
+  summed to the 7 NUTS3 regions with `data/boundaries/XKMUN2017.nuts2024.csv` (no official municipality -> NUTS3
+  correspondence exists; assignment by largest area overlap, QUESTIONS.md Q18 = A).
 """
 
 

@@ -373,13 +373,15 @@
    "levels": [
     "NUTS0",
     "NUTS2",
-    "NUTS3"
+    "NUTS3",
+    "municipality"
    ],
    "years": [
     "2024"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "XKMUN2017"
    ]
   },
   {
@@ -743,6 +745,13 @@
    "licence": "Eurostat/GISCO — free reuse with acknowledgement of the source (\"© EuroGeographics for the administrative boundaries\"); see the dataset page.",
    "reference": "LAU 2024 (situation on 1 January 2024).",
    "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/geojson/LAU_RG_01M_2024_4326.geojson",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "kosovo/geoboundaries_adm2",
+   "title": "Kosovo municipalities — geoBoundaries gbOpen XKX ADM2",
+   "downloaded": "2026-11-20",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). The geometry is derived from OpenStreetMap: attribution \"© OpenStreetMap contributors, via geoBoundaries\" is required and derived geometry is shared under the same terms.",
    "raw_versioned": false
   },
   {

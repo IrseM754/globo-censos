@@ -185,6 +185,13 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "kosovo/geoboundaries_adm2": {
+    "json:https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/": {
+      "checked": "2026-11-20T05:43:16Z",
+      "fingerprint": "XKX-ADM2-46174442 | Dec 12, 2023 | 38",
+      "since": "2026-11-20T05:43:16Z"
+    }
+  },
   "kosovo/kas_census2024": {
     "pxweb:census2024_05": {
       "checked": "2026-11-20T01:41:51Z",

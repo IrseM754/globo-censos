@@ -97,6 +97,11 @@ sources:
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_22}
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_21}
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: tab11census}
+  kosovo/geoboundaries_adm2:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/
+      fields: [boundaryID, buildDate, admUnitCount]
+      note: new geoBoundaries release of the Kosovo municipalities
   eslovenia/surs_census2002:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2209S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2210S}
