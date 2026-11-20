@@ -317,3 +317,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `9255b50` (Lituania) y este registro.
 - Problemas: ninguno serio. No se envía el resumen de la noche porque aún no son las 06:00 (lo enviará la sesión de las 06:30). `.claude/launch.json` sigue sin versionar (se deja tal cual).
 - Estado: vuelve a no quedar ninguna `[ ]` libre: Kosovo municipios (Q18), Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker.
+
+### 2026-11-20 06:34 — turno nocturno (tarea programada) · 1 tarea
+- Q18 ya aplicada en la sesión anterior (commit `f0bc202`); sin otras respuestas nuevas (Q9, Q19–Q29 siguen ABIERTAS). Docker sigue sin arrancar.
+- **Fase 5 · Kosovo: municipios (38) y NUTS3 (7)**: geometría de geoBoundaries ADM2 (OSM; el geoportal catastral no tiene descarga pública) → `XKMUN2017`; nombres casados con KAS uno a uno; NUTS3 por solapamiento de áreas (Eurostat no publica población NUTS3 de Kosovo, así que la comprobación de Q18 contra Eurostat no era posible y se sustituye por la de áreas). 5 modos a municipio, NUTS3 y país; municipios suman exactamente el país. pytest 123/123, validador verde.
+- Commits: `e0ef820` (Kosovo municipios) y este registro.
+- Problemas: ninguno serio. `.claude/launch.json` sigue sin versionar (se deja tal cual). Resumen de la noche enviado por notify.ps1 (son más de las 06:00).
+- Estado: no queda ninguna `[ ]` libre: Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker.
