@@ -305,3 +305,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `a3e421a` (página de fuentes), `8d10160` (borradores de permiso), `0c48251` (Q29) y este registro.
 - Problemas: el arranque del servidor de vista previa se denegó otra vez → página nueva sin verificación visual (solo tsc/tests/build). `.claude/launch.json` sigue sin versionar (de la sesión anterior; se deja tal cual). Sin respuestas nuevas del usuario (Q9, Q18–Q29 ABIERTAS).
 - Estado: no queda ninguna `[ ]` libre; todas las pendientes están BLOQUEADAS (UK Q25, GitHub Actions Q28, Despliegue Q29) o esperan a Docker (prueba de punta a punta). Lo único que avanzaría sin el usuario son las `[~]` (pasada de rendimiento/móvil, integración en teselas), que dependen de Docker o de poder abrir la vista previa.
+
+### 2026-11-20 04:35 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q18–Q29 siguen ABIERTAS). Docker sigue sin arrancar (`docker info` falla).
+- Ninguna `[ ]` libre: Lituania (Cloudflare 403), Kosovo municipios (Q18), Reino Unido (Q25), GitHub Actions (Q28), Despliegue (Q29) BLOQUEADAS; prueba de punta a punta esperando a Docker. Las `[~]` restantes dependen de Docker o de la vista previa (denegada en sesiones anteriores).
+- Commits: solo este registro. `.claude/launch.json` sigue sin versionar (se deja tal cual).
