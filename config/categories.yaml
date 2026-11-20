@@ -11122,3 +11122,66 @@ switzerland/bfs_statpop:
   - en: In Switzerland
     original: In Switzerland
     status: ok
+switzerland/bfs_structural_survey:
+  main_language:
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Other languages
+    original: Andere Sprachen
+    status: ok
+  - en: Bosnian, Montenegrin, Croatian, Serbian
+    original: Bosnisch, Montenegrinisch, Kroatisch, Serbisch
+    status: ok
+  - en: German (or Swiss German)
+    original: Deutsch (oder Schweizerdeutsch)
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: French (or Franco-Provençal patois)
+    original: Französisch (oder Patois Romand)
+    status: ok
+  - en: Italian (or Ticino/Grisons Italian dialect)
+    original: Italienisch (oder Tessiner/Bündner-italienischer Dialekt)
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romansh
+    original: Rätoromanisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  religion:
+  - en: ''
+    original: Andere Religionsgemeinschaften
+    status: needs_review
+  - en: ''
+    original: Andere christliche Glaubensgemeinschaften
+    status: needs_review
+  - en: ''
+    original: Evangelisch-reformiert
+    status: needs_review
+  - en: ''
+    original: Islamische Glaubensgemeinschaften
+    status: needs_review
+  - en: ''
+    original: Jüdische Glaubensgemeinschaften
+    status: needs_review
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: ''
+    original: Ohne Religionszugehörigkeit
+    status: needs_review
+  - en: ''
+    original: Religionszugehörigkeit unbekannt
+    status: needs_review
+  - en: ''
+    original: Römisch-katholisch
+    status: needs_review
