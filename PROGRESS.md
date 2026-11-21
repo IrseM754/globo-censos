@@ -416,7 +416,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Decisiones nuevas en CLAUDE.md: mapamundi Mercator único sin selector de áreas; Europa = continente (límites de Turquía y Rusia, Georgia/Armenia/Chipre/Groenlandia dentro, Vaticano/Azerbaiyán/Kazajistán fuera).
 - Tareas R1–R7 en la Fase 0b (prioridad máxima). Q30 (Escocia) sigue abierta. Docker sigue sin arrancar.
 
-### 2026-11-21 23:35 → 2026-11-22 00:40 — turno nocturno (tarea programada) · 3 tareas
+### 2026-11-21 23:35 → 2026-11-22 00:10 — turno nocturno (tarea programada) · 3 tareas
 - Sin respuestas nuevas en QUESTIONS.md (Q9 sigue ABIERTA). Docker funciona.
 - **Fase 0 · tippecanoe**: imagen local `tippecanoe:2.79.0` construida desde la etiqueta fija de felt/tippecanoe; probada con un GeoJSON real → PMTiles; documentada en CLAUDE.md (`702f49d`).
 - **Fase 0b · R1**: Eurostat (país de nacimiento, ciudadanía) sobre GISCO NUTS 2021 1:1M sin recodificar; solo quedan sin datos Mayotte y Svalbard/Jan Mayen (Eurostat no publica población); la web elige la geometría según el modo (`c4939ea`).
