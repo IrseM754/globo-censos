@@ -12,6 +12,7 @@ import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { defaultLevel, type GeoLevel } from "./levels";
+import { dataConfig, devGeojsonUrl } from "./data-urls";
 import { MODE_KINDS, paintFor, type MapMode } from "./modes";
 import { familiesFor } from "./palette";
 import { AREAS, type Area } from "./areas";
@@ -74,6 +75,9 @@ addProtocol("pmtiles", protocol.tile);
 // Until a real PMTiles exists (Docker/tippecanoe, see PROGRESS.md) the data comes from a
 // development GeoJSON built by pipeline/build_dev_geojson.py (git-ignored).
 const SOURCE_ID = "regions";
+// Data locations (data-urls.ts). DATA.tilesBase (VITE_TILES_URL) is set in deployment builds; the
+// switch from the development GeoJSON to those PMTiles is the pending Phase 4 tiles task.
+const DATA = dataConfig(import.meta.env);
 
 const style: StyleSpecification = {
   version: 8,
@@ -145,7 +149,7 @@ function labelledGroup(titleText: string, titleClass: string, titleTag = "div"):
 
 async function loadLevel(level: GeoLevel): Promise<void> {
   currentLevel = level;
-  geojson = await (await fetch(level.devUrl)).json();
+  geojson = await (await fetch(devGeojsonUrl(level.file, DATA))).json();
   repaint();
 }
 
@@ -373,7 +377,7 @@ map.on("load", async () => {
   map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
   registered.add(NODATA_PATTERN_ID);
   ensurePattern(`hatch:${NODATA_HATCH_COLOR}:${NODATA_HATCH_LEVEL}`, NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
-  geojson = await (await fetch(currentLevel.devUrl)).json();
+  geojson = await (await fetch(devGeojsonUrl(currentLevel.file, DATA))).json();
   map.addSource(SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   map.addLayer({
     id: "regions-fill",

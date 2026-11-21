@@ -9,20 +9,23 @@ export interface GeoLevel {
   label: MessageKey;
   /** The priority level is the default one and is flagged in the selector. */
   priority: boolean;
-  /** Development GeoJSON URL (replaced by PMTiles once tippecanoe works). */
-  devUrl: string;
+  /**
+   * File stem of the level's data: `dev/<file>.geojson` in development and `<file>.pmtiles` under
+   * VITE_TILES_URL in a deployment build (see data-urls.ts).
+   */
+  file: string;
 }
 
 export const US_LEVELS: GeoLevel[] = [
-  { id: "county", label: "level.us.county", priority: true, devUrl: "/dev/us_county.geojson" },
-  { id: "state", label: "level.us.state", priority: false, devUrl: "/dev/us_state.geojson" },
+  { id: "county", label: "level.us.county", priority: true, file: "us_county" },
+  { id: "state", label: "level.us.state", priority: false, file: "us_state" },
 ];
 
 /** Europe (Eurostat Census 2021 hub): NUTS3 is the priority level, NUTS2 and country are selectable. */
 export const EUROPE_LEVELS: GeoLevel[] = [
-  { id: "NUTS3", label: "level.eu.nuts3", priority: true, devUrl: "/dev/europe_NUTS3.geojson" },
-  { id: "NUTS2", label: "level.eu.nuts2", priority: false, devUrl: "/dev/europe_NUTS2.geojson" },
-  { id: "NUTS0", label: "level.eu.nuts0", priority: false, devUrl: "/dev/europe_NUTS0.geojson" },
+  { id: "NUTS3", label: "level.eu.nuts3", priority: true, file: "europe_NUTS3" },
+  { id: "NUTS2", label: "level.eu.nuts2", priority: false, file: "europe_NUTS2" },
+  { id: "NUTS0", label: "level.eu.nuts0", priority: false, file: "europe_NUTS0" },
 ];
 
 export function defaultLevel(levels: GeoLevel[]): GeoLevel {

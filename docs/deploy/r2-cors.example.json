@@ -1,0 +1,9 @@
+[
+  {
+    "AllowedOrigins": ["https://example.pages.dev", "http://localhost:4173", "http://localhost:5173"],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["range", "if-match"],
+    "ExposeHeaders": ["etag"],
+    "MaxAgeSeconds": 3000
+  }
+]
