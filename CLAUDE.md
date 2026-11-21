@@ -1,7 +1,7 @@
 # globo-censos
 
 ## Objetivo
-Web con un globo interactivo (estilo Zoom Earth) con **modos de mapa seleccionables, al estilo de los mapas de modo de Paradox (EU4/CK3)**: el usuario cambia manualmente de modo con botones; no hay jerarquía automática que oculte variables. Variables previstas en Europa, EE. UU. y Canadá:
+Web con un mapamundi interactivo plano (estilo Zoom Earth 2D, proyección Mercator) con **modos de mapa seleccionables, al estilo de los mapas de modo de Paradox (EU4/CK3)**: el usuario cambia manualmente de modo con botones; no hay jerarquía automática que oculte variables. Variables previstas en Europa, EE. UU. y Canadá:
 
 - **Lugar de nacimiento**
 - **Etnicidad** (origen étnico)
@@ -35,6 +35,16 @@ El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las n
 - Antigüedad máxima aceptada: censos desde 2001, siempre con su año visible.
 - Fuentes con licencia restrictiva o sin licencia clara (ASARB, MONSTAT, SSO…): se muestran citando la fuente, pero **los ficheros crudos no se versionan** (se regeneran con su script de descarga). Pedir permiso a esas fuentes queda para la Fase 7.
 
+## Cobertura geográfica y tipo de mapa (decisión del usuario, 2026-11-21) — obligatorio
+- **Un único mapamundi plano en proyección Mercator** (estilo Zoom Earth 2D), **no globo**, y **sin separar por áreas** (nada de selector EE. UU./Canadá/Europa/Reino Unido): todo lo cubierto se ve a la vez en el mismo mapa.
+- **Cubierto**: EE. UU., Canadá y **Europa como continente, no la UE**. El resto del mundo (África, Asia, Latinoamérica, México, Oceanía…) se dibuja en **gris rayado** "not covered", distinto del gris de "no data" de una región cubierta.
+- **Límites de Europa**:
+  - Incluir: todos los países europeos, también fuera de la UE (Reino Unido en el mismo mapa, Noruega, Suiza, Balcanes, Bielorrusia, Ucrania, Moldavia, Andorra, San Marino…), **Georgia, Armenia, Chipre y Groenlandia**. Ceuta y Melilla se mantienen.
+  - **Turquía**: solo la **Tracia turca** (Edirne, Kırklareli, Tekirdağ) y la **parte europea de Estambul** si hay datos por distrito; si los datos de Estambul solo existen para la provincia entera, Estambul queda en gris (nunca se reparte un dato provincial). El resto de Turquía, fuera.
+  - **Rusia**: hasta los Urales, **incluyendo enteros los sujetos federales que lindan con los Urales** (sin partir ninguna región). El resto de Rusia, fuera. La lista concreta de sujetos se documenta en el script con su criterio.
+  - **Fuera**: Ciudad del Vaticano, Azerbaiyán, Kazajistán.
+- Las fronteras deben tener **suficiente detalle** (nada de polígonos "rectangulares"): usar las resoluciones finas (GISCO 1:1M, Census 500k…) y simplificar solo por nivel de zoom en las teselas.
+
 ## Arquitectura
 ```
 data/raw/<pais>/<fuente>/        ficheros descargados tal cual + SOURCE.md
@@ -42,13 +52,13 @@ data/processed/                  formato común (Parquet/CSV largo)
 data/boundaries/                 geometrías (NUTS, condados, divisiones censales)
 pipeline/                        Python: download_*.py, transform_*.py, validate.py, build_tiles.py
 tiles/                           PMTiles generados (no versionar si pesan > 50 MB)
-web/                             Vite + TypeScript + MapLibre GL (projection: globe)
+web/                             Vite + TypeScript + MapLibre GL (projection: mercator)
 scripts/                         notify.ps1, night-shift.ps1, utilidades de Windows
 .github/workflows/               actualización automática (fase 6)
 ```
 - Pipeline: Python 3.12 en `.venv` (pandas, geopandas, pyarrow, requests, openpyxl, pytest) — ver `requirements.txt`.
 - Teselas: tippecanoe → PMTiles. En Windows no hay binario nativo: usar la imagen Docker `tippecanoe` (Docker Desktop instalado; backend WSL2 — confirmar que el daemon está arrancado con `docker info` antes de usarlo). Si no es posible, anotarlo en QUESTIONS.md.
-- Frontend: Vite + TypeScript + MapLibre GL en modo globo, leyendo PMTiles con el protocolo `pmtiles://`. Node.js v26 / npm 11 instalados.
+- Frontend: Vite + TypeScript + MapLibre GL en proyección Mercator (no globo), leyendo PMTiles con el protocolo `pmtiles://`. Node.js v26 / npm 11 instalados.
 - Sistema: Windows 11, PowerShell 5.1.
 
 ### Formato común de datos (largo)
