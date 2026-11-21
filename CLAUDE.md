@@ -57,7 +57,8 @@ scripts/                         notify.ps1, night-shift.ps1, utilidades de Wind
 .github/workflows/               actualización automática (fase 6)
 ```
 - Pipeline: Python 3.12 en `.venv` (pandas, geopandas, pyarrow, requests, openpyxl, pytest) — ver `requirements.txt`.
-- Teselas: tippecanoe → PMTiles. En Windows no hay binario nativo: usar la imagen Docker `tippecanoe` (Docker Desktop instalado; backend WSL2 — confirmar que el daemon está arrancado con `docker info` antes de usarlo). Si no es posible, anotarlo en QUESTIONS.md.
+- Teselas: tippecanoe → PMTiles. En Windows no hay binario nativo: usar la imagen Docker local `tippecanoe` (= `tippecanoe:2.79.0`, **tippecanoe v2.79.0**), construida el 2026-11-21 directamente desde la etiqueta fija del repositorio oficial, sin clonar nada en disco:
+  `docker build -t tippecanoe:2.79.0 -t tippecanoe "https://github.com/felt/tippecanoe.git#2.79.0"` (commit `68ab8dcc`). Verificar con `docker run --rm tippecanoe tippecanoe --version`. Uso: `docker run --rm -v "<carpeta absoluta>:/work" tippecanoe tippecanoe -o /work/x.pmtiles ... /work/x.geojson` (desde Git Bash, anteponer `MSYS_NO_PATHCONV=1` y usar `$(pwd -W)`). Docker Desktop 29.9.3, backend WSL2 — confirmar que el daemon está arrancado con `docker info` antes de usarlo. Si no es posible, anotarlo en QUESTIONS.md.
 - Frontend: Vite + TypeScript + MapLibre GL en proyección Mercator (no globo), leyendo PMTiles con el protocolo `pmtiles://`. Node.js v26 / npm 11 instalados.
 - Sistema: Windows 11, PowerShell 5.1.
 
