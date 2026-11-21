@@ -393,3 +393,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: solo este registro.
 - Problemas: ninguno. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
 - Estado: no queda ninguna `[ ]` libre. Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
+
+### 2026-11-21 06:35 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q30 siguen ABIERTAS). Docker sigue sin arrancar (`docker info`: no existe la tubería `dockerDesktopLinuxEngine`).
+- No se hizo ninguna tarea: no queda ninguna `[ ]` libre.
+- Commits: solo este registro. Enviado el resumen de la noche por `notify.ps1`.
+- Problemas: ninguno. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
+- Estado: no queda ninguna `[ ]` libre. Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
