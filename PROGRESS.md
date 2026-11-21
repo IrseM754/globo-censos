@@ -350,3 +350,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `14e2e6a` (Polonia), `e193b06` (Chequia), `d000553` (Eslovaquia NUTS2) y este registro. pytest 130/130 tras Polonia; tests de Eslovaquia 3/3; validador verde en cada commit.
 - Problemas: ninguno serio. `build_sources_page.py` cambia `raw_versioned` de una fuente ajena a esta sesión (estado de crudos en disco); no se versionó, queda para revisar. Quedan 8 categorías suizas `needs_review` (van con la tarea de Suiza, Q26.3). `.claude/launch.json` sigue sin versionar (se deja tal cual).
 - Estado: quedan `[ ]` libres (Eslovaquia segunda etnia, Suiza, Finlandia `FI_507M`, check-updates.ps1, preparación de despliegue).
+
+### 2026-11-21 01:35 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q30 siguen ABIERTAS).
+- **Fase 5b · Eslovaquia «Second ethnicity»** (Q23.2): indicador 12 descargado (`download_susr_slovakia.py 12`), modo `culture/second_ethnicity` a municipio (2866), kraj, NUTS2 y país. Decisión de diseño: share sobre las personas con segunda etnia (total publicado), no sobre la población; 61 municipios sin nadie con segunda etnia → `no data`.
+- **Fase 5b · Suiza, fusiones** (Q26.1, Q26.3): geometría derivada `CHMERGE2025` (16 unidades, 39 polígonos LAU 2024) con STATPOP; todos los residentes quedan sobre un polígono. Los 2 intercambios de territorio van como unidad conjunta con datos sumados (a revisar por el usuario; reversible). Traducciones de religión aplicadas.
+- **Fase 5b · Finlandia `FI_507M`** (Q27): geometría derivada `FIMERGE2026` con los datos de Mäntyharju 2026.
+- Commits: `c622e24` (Eslovaquia), `0014561` (Suiza), `eb6ff18` (Finlandia) y este registro. pytest 134/134, validador verde en cada commit.
+- Problemas: ninguno serio (un par de escapes rotos al editar el script de descarga con heredoc, corregidos). `sources.json` corrige `raw_versioned` de NISRA a `true` (sus crudos sí están versionados; incluido en el commit de Eslovaquia). `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
+- Estado: quedan `[ ]` libres (check-updates.ps1 de la Fase 6, preparación de despliegue de la Fase 7; Reino Unido: interfaz).
