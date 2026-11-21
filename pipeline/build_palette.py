@@ -2,7 +2,8 @@
 
 Resolves, for every configured map mode, the colour of each category published by the mode's
 sources (see the comments in config/palette.yaml). Colours only: no data is aggregated.
-Fails (exit 1) if a category matches no rule and the mode has no default, or if a rule points
+Rules and residual patterns are tried on both the census name and its English name from
+config/categories.yaml. Fails (exit 1) if a category matches no rule and the mode has no default, or if a rule points
 to an unknown family.
 
 Output: {"families": {id: {color, label}},
@@ -40,28 +41,55 @@ def shade(color: str, offset: float) -> str:
     return "#" + "".join(f"{round(c * 255):02x}" for c in (r, g, b))
 
 
-def categories_of(cats_cfg: dict, sources: list[str], variable: str) -> list[str]:
-    out: set[str] = set()
+NATIONAL_SUFFIX = "__national"   # Eurostat-clashing national modes (build_dev_geojson.py)
+
+
+def categories_of(cats_cfg: dict, sources: list[str], variable: str) -> dict[str, str]:
+    """{original category: English name ("" if none)} of a variable over several sources."""
+    out: dict[str, str] = {}
     for sid in sources:
         for e in cats_cfg.get(sid, {}).get(variable, []):
-            out.add(e["original"])
-    return sorted(out)
+            out.setdefault(e["original"], e.get("en") or "")
+    return dict(sorted(out.items()))
+
+
+def flatten(items: list, pairs: bool = False) -> list:
+    """Rule lists may nest other lists (YAML anchors of shared rule sets): flatten them.
+    With pairs=True the leaves are [regex, target] pairs, otherwise regex strings."""
+    out: list = []
+    for it in items:
+        leaf = (isinstance(it, list) and len(it) == 2 and all(isinstance(x, str) for x in it)) if pairs             else isinstance(it, str)
+        out.extend([it] if leaf else flatten(it, pairs))
+    return out
+
+
+def variable_of(key: str) -> str:
+    variable = key.split("__", 1)[1]
+    return variable[: -len(NATIONAL_SUFFIX)] if variable.endswith(NATIONAL_SUFFIX) else variable
 
 
 def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
     families = cfg["families"]
-    variable = key.split("__", 1)[1]
+    variable = variable_of(key)
     cats = categories_of(cats_cfg, mode["sources"], variable)
     if not cats:
         raise ValueError(f"{key}: no categories found for sources {mode['sources']}")
-    residual_rx = [re.compile(p, re.I) for p in cfg.get("residual", []) + mode.get("residual", [])]
-    rules = [(re.compile(p, re.I), t) for p, t in mode.get("rules", [])]
+    residual_rx = [re.compile(p, re.I) for p in flatten(cfg.get("residual", []) + mode.get("residual", []))]
+    rules = [(re.compile(p, re.I), t) for p, t in flatten(mode.get("rules", []), pairs=True)]
+    search = mode.get("match", "full") == "search"
+
+    def hit(rx: re.Pattern, names: tuple[str, ...], use_search: bool) -> bool:
+        return any((rx.search(n) if use_search else rx.fullmatch(n)) for n in names if n)
+
     errors, residual, assigned = [], [], {}
-    for cat in cats:
-        if any(rx.fullmatch(cat) for rx in residual_rx):
+    for cat, en in cats.items():
+        # Residual patterns see both names; rules see the English name when there is one
+        # (stems such as "\bPol" must not hit words of the census language by chance).
+        if any(hit(rx, (cat, en), False) for rx in residual_rx):
             residual.append(cat)
             continue
-        target = next((t for rx, t in rules if rx.fullmatch(cat)), mode.get("default"))
+        names = (en or cat,)
+        target = next((t for rx, t in rules if hit(rx, names, search)), mode.get("default"))
         if target is None:
             errors.append(f"{key}: no rule for category {cat!r}")
         elif not HEX.fullmatch(target) and target not in families:

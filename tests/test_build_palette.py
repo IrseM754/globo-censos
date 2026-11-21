@@ -42,3 +42,34 @@ def test_repository_palette_builds_without_errors():
     cats = yaml.safe_load(bp.CATEGORIES_FILE.read_text(encoding="utf-8"))
     _, errors = bp.build(cfg, cats)
     assert errors == []
+
+
+def test_search_rules_use_english_name_nested_rules_and_national_key():
+    cfg = {
+        "residual": ["no data"],
+        "families": {"w": {"color": "#c8372d", "label": "West Slavic"},
+                     "s": {"color": "#a03070", "label": "South Slavic"}},
+        "modes": {"culture__ethnicity__national": {
+            "sources": ["s/a"], "match": "search", "residual": [["Not declared"]],
+            "rules": [[[r"\bPol(e|es|ish)\b", "w"]], ["Serb", "s"]]}},
+    }
+    cats = {"s/a": {"ethnicity": [
+        {"original": "polska", "en": "Polish"},
+        {"original": "Srbi", "en": "Serbs"},
+        {"original": "nie wskazano", "en": "Not declared"},
+    ]}}
+    out, errors = bp.build(cfg, cats)
+    assert errors == []
+    m = out["modes"]["culture__ethnicity__national"]
+    assert m["family"] == {"polska": "w", "Srbi": "s"}
+    assert m["residual"] == ["nie wskazano"]
+
+
+def test_rules_ignore_census_language_when_english_exists():
+    # "slovenská" (Slovak, in Slovak) must not hit a South Slavic "Sloven" stem.
+    cfg = {"families": {"w": {"color": "#c8372d", "label": "W"}, "s": {"color": "#a03070", "label": "S"}},
+           "modes": {"culture__ethnicity": {"sources": ["s/a"], "match": "search",
+                                            "rules": [["Sloven", "s"], ["Slovak", "w"]]}}}
+    cats = {"s/a": {"ethnicity": [{"original": "slovenská", "en": "Slovak"}]}}
+    out, errors = bp.build(cfg, cats)
+    assert errors == [] and out["modes"]["culture__ethnicity"]["family"] == {"slovenská": "w"}
