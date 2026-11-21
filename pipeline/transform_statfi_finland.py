@@ -20,8 +20,10 @@ Geography:
                          municipalities, the table uses one of them). The tables use the regional division of
                          1 January 2026: municipalities changed by a merger since the LAU 2024 reference date
                          (population on 31 Dec 2023 differs between the 2026 division, 11re, and that year's own
-                         division, 11rf, or the 2023 municipality is absent from the 2026 division) get 'no data',
-                         as do LAU 2024 units with no municipality in the table.
+                         division, 11rf, or the 2023 municipality is absent from the 2026 division) get 'no data'
+                         on their LAU 2024 polygons, as do LAU 2024 units with no municipality in the table; the
+                         merged municipality goes to the derived boundary FIMERGE2026 instead (QUESTIONS.md Q27 = A,
+                         transform_boundaries_finland_mergers.py: FI_507M = Mäntyharju + Pertunmaa polygons).
   region MKnn         -> NUTS3: the NUTS 2024 region whose LAU 2024 municipalities (official LAU -> NUTS 2024
                          correspondence) add up to the region's total population; every fully published language
                          is checked to add up as well.
@@ -60,6 +62,16 @@ TABLES = {
     "country_of_birth": ("culture", "11rq", COUNTRY, ("LAU",)),
 }
 MUNI_RE = re.compile(r"^KU(\d{3})$")
+DERIVED_VERSION = "FIMERGE2026"
+DERIVED_GEOJSON = schema.BOUNDARIES_DIR / f"{DERIVED_VERSION}.geojson"
+
+
+def derived_units() -> dict[str, str]:
+    """{municipality number: FIMERGE2026 region_id} from the derived geometry (empty if not built)."""
+    if not DERIVED_GEOJSON.exists():
+        return {}
+    fc = json.loads(DERIVED_GEOJSON.read_text(encoding="utf-8"))
+    return {f["properties"]["municipality"]: f["properties"]["region_id"] for f in fc["features"]}
 
 
 def extract_path(table: str) -> Path:
@@ -162,6 +174,9 @@ def transform() -> pd.DataFrame:
     rows, years, written = [], set(), {}
     muni_totals = {}
     merged = merged_municipalities()
+    derived = derived_units()
+    if not set(derived) <= merged:
+        raise ValueError(f"derived units for unchanged municipalities: {sorted(set(derived) - merged)}")
     for variable, (layer, table, cat_dim, levels) in TABLES.items():
         year, values, areas, cats = read_extract(table, cat_dim)
         years.add(year)
@@ -190,15 +205,16 @@ def transform() -> pd.DataFrame:
             total = values[(f"KU{n}", TOTAL)]
             if variable == "registered_language":
                 muni_totals[rid] = total
-            if n in merged:
+            if n in merged and n not in derived:
                 continue   # its LAU 2024 polygon no longer matches the municipality of the table -> 'no data'
+            rid, bv = (derived[n], DERIVED_VERSION) if n in derived else (rid, "LAU2024")
             pub = {cats[c]: values[(f"KU{n}", c)] for c in lv if values[(f"KU{n}", c)] is not None}
             diff = total - sum(pub.values())
             if diff < 0 or (diff > 0 and len(pub) == len(lv)) or total <= 0:
                 raise ValueError(f"{table} {rid}: partition {sum(pub.values())} vs total {total}")
             if diff:
                 pub[schema.NOT_PUBLISHED_CONFIDENTIAL] = diff
-            rows += [row(rid, "LAU", "LAU2024", year, layer, variable, c, v, total) for c, v in pub.items() if v]
+            rows += [row(rid, "LAU", bv, year, layer, variable, c, v, total) for c, v in pub.items() if v]
         if "NUTS0" in levels:
             total = values[(COUNTRY_ROW, TOTAL)]
             rows += [row("FI", "NUTS0", "NUTS2024", year, layer, variable, cats[c], values[(COUNTRY_ROW, c)], total)

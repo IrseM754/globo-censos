@@ -42,3 +42,16 @@ def test_transform_levels_partitions_and_gaps():
     assert lang.idxmax() == "Swedish"                    # Åland
     rel = d[(d["variable"] == "religion") & (d["region_id"] == "FI")].set_index("category")["value"]
     assert rel.idxmax() == "Evangelical Lutheran Church of Finland" and "CHRISTIANITY" not in rel
+
+
+@needs_raw
+def test_derived_merged_municipality():
+    import transform_boundaries_finland_mergers as mg
+    fc, catalog = mg.build()
+    assert catalog["region_id"].tolist() == ["FI_507M"]
+    assert fc["features"][0]["properties"]["components"] == ["FI_507", "FI_588"]
+    df = fi.transform()
+    d = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["region_id"] == "FI_507M")]
+    assert set(d["boundary_version"]) == {"FIMERGE2026"}
+    assert set(d["variable"]) == {"registered_language", "citizenship_country", "country_of_birth"}
+    assert ((d.groupby("variable")["share"].sum() - 1).abs() < 1e-9).all()
