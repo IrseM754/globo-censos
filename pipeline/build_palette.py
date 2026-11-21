@@ -9,7 +9,12 @@ to an unknown family.
 Output: {"families": {id: {color, label}},
          "modes": {mode_key: {"colors": {category: "#rrggbb"},
                               "family": {category: family_id},
-                              "residual": [category, ...]}}}
+                              "residual": [category, ...]}},
+         "non_native": {...}}   (copied from palette.yaml)
+
+Also writes config/natives.yaml to web/src/natives.json
+({source_id: {variable: {native, neutral, foreign_only}}}) for the non-native view of the
+place-of-birth and citizenship modes (R2).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/build_palette.py
 """
@@ -29,6 +34,8 @@ import schema  # noqa: E402
 PALETTE_FILE = schema.ROOT / "config" / "palette.yaml"
 CATEGORIES_FILE = schema.ROOT / "config" / "categories.yaml"
 OUT = schema.ROOT / "web" / "src" / "palette.json"
+NATIVES_FILE = schema.ROOT / "config" / "natives.yaml"
+NATIVES_OUT = schema.ROOT / "web" / "src" / "natives.json"
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
 
 
@@ -113,12 +120,26 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
 
 
 def build(cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
-    out = {"families": cfg["families"], "modes": {}}
+    out = {"families": cfg["families"], "modes": {}, "non_native": cfg.get("non_native", {})}
     errors: list[str] = []
     for key, mode in cfg["modes"].items():
         out["modes"][key], errs = resolve_mode(key, mode, cfg, cats_cfg)
         errors += errs
     return out, errors
+
+
+def build_natives(cfg: dict) -> dict:
+    """{source_id: {variable: {"native": [...], "neutral": [...], "foreign_only": bool}}}."""
+    out: dict = {}
+    for sid, variables in (cfg.get("sources") or {}).items():
+        for var, spec in variables.items():
+            spec = spec or {}
+            out.setdefault(sid, {})[var] = {
+                "native": list(spec.get("native", [])),
+                "neutral": list(spec.get("neutral", [])),
+                "foreign_only": bool(spec.get("foreign_only", False)),
+            }
+    return out
 
 
 def main() -> int:
@@ -131,6 +152,9 @@ def main() -> int:
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     for key, m in out["modes"].items():
         print(f"{key}: {len(m['colors'])} coloured, {len(m['residual'])} residual")
+    natives = build_natives(yaml.safe_load(NATIVES_FILE.read_text(encoding="utf-8")))
+    NATIVES_OUT.write_text(json.dumps(natives, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"{NATIVES_OUT}: {sum(len(v) for v in natives.values())} source variables")
     return 0
 
 

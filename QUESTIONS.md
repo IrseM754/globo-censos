@@ -296,3 +296,13 @@ B) Descargo los ZIP de áreas de salida (sin condiciones) y **sumo las OA a coun
 C) Escocia solo a nivel ITL1 (TLM) con las tablas «Scotland» si son accesibles sin condiciones, y council areas en gris rayado.
 Recomendación: A (son las cifras publicadas al nivel que queremos); B si prefieres no aceptar términos.
 Respuesta: **A** (2026-11-21). Condiciones leídas (https://www.scotlandscensus.gov.uk/webapi/jsf/terms.xhtml, acceso como invitado, sin cuenta): no intentar identificar personas, hogares u organizaciones; no usar la información de forma que pueda dañar a alguien; avisar al NRS de posibles revelaciones de datos; usar los resultados según la **Open Government Licence** (se pueden copiar, publicar y redistribuir citando al NRS); seguir las indicaciones y límites del sistema; el uso puede monitorizarse; el NRS no se hace responsable. Compatibles con el proyecto (crudos versionables bajo OGL). El usuario autorizó aceptar las condiciones de invitado (2026-11-21); las cinco tablas se descargaron ese día desde el navegador integrado de la app (el generador es una aplicación JSF interactiva; no hay script de descarga) a `data/raw/uk/nrs_census2022/`.
+
+## Q31 — Irlanda del Norte: ¿los pasaportes irlandeses cuentan como «nacionales» en la vista de no nativos? (no bloquea) · ABIERTA · 2026-11-22
+Contexto: R2 (hecha): en los modos de nacimiento y ciudadanía el mapa pinta por defecto la población **no nativa** (nacidos fuera / extranjeros) y el panel sigue mostrando todo el desglose. Qué categorías cuentan como «nativas» está en `config/natives.yaml`, fuente a fuente. Caso delicado: el modo **Passports held** de NISRA (Irlanda del Norte). Por el Acuerdo de Viernes Santo, las personas nacidas allí pueden ser británicas, irlandesas o ambas, y una gran parte de la población nativa solo tiene pasaporte irlandés.
+Opciones:
+A) Pasaporte irlandés (solo o combinado) = nacional en Irlanda del Norte (lo aplicado provisionalmente). En Inglaterra y Gales (ONS) «Europe: Ireland» sigue contando como extranjero.
+B) Solo los pasaportes británicos (solos o con otro) son nacionales; «Ireland only» y «Ireland and other» cuentan como no nativos.
+C) Sacar el modo de pasaportes de NISRA de la vista de no nativos (siempre la regla de la mayoritaria).
+Además: «No passport» / «No passport held» se dejan fuera del cálculo (ni nativos ni no nativos).
+Recomendación: A (refleja el estatus legal de doble identidad; B pintaría como «extranjeros» a buena parte de la población nativa).
+Respuesta:

@@ -7899,5 +7899,11 @@
    },
    "residual": []
   }
+ },
+ "non_native": {
+  "all_native_color": "#f1ede2",
+  "full_share": 0.5,
+  "gamma": 0.6,
+  "low_color": "#f1ede2"
  }
 }

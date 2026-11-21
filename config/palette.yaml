@@ -24,6 +24,17 @@
 
 lightness_spread: 0.30
 
+# Place-of-birth and citizenship modes, non-native view (task R2; native categories per source in
+# config/natives.yaml). The fill is the family colour of the largest non-native category, mixed
+# with `low_color` by the share of non-natives: t = (share / full_share) ** gamma, capped at 1
+# (gamma < 1 spreads the low shares, where most regions are). `all_native_color`: regions without
+# any non-native population.
+non_native:
+  low_color: "#f1ede2"
+  full_share: 0.5
+  gamma: 0.6
+  all_native_color: "#f1ede2"
+
 residual:
   - "no data"
   - "Not published .*"   # suppressed cells: residual of published figures (Q16 = B)

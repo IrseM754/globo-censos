@@ -19,6 +19,8 @@ import { AREAS, type Area } from "./areas";
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { visibleFeatures } from "./versions";
+import { hasNonNativeView, mix, nonNativePaint, rampPosition } from "./nonnative";
+import { NON_NATIVE_RAMP } from "./palette";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -95,6 +97,9 @@ let currentArea: Area = AREAS[0];
 let currentLevel: GeoLevel = defaultLevel(currentArea.levels);
 let currentMode: MapMode = currentArea.modes[1] ?? currentArea.modes[0];
 let threshold = DEFAULT_THRESHOLD;
+/** R2: place-of-birth / citizenship modes show the non-native population unless this is on. */
+let includeNatives = false;
+const nonNativeActive = (): boolean => !includeNatives && hasNonNativeView(currentMode);
 interface DevCollection {
   type: "FeatureCollection";
   features: { type: "Feature"; geometry: unknown; properties: Record<string, unknown> }[];
@@ -116,7 +121,8 @@ function repaint(): void {
   if (!geojson) return;
   const features = visibleFeatures(geojson, currentMode.key);
   for (const f of features) {
-    const p = paintFor(f.properties?.[currentMode.key], threshold, currentMode.key);
+    const raw = f.properties?.[currentMode.key];
+    const p = (nonNativeActive() && nonNativePaint(raw, threshold, currentMode.key)) || paintFor(raw, threshold, currentMode.key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     Object.assign(f.properties!, {
       fill: p.fill,
@@ -239,6 +245,7 @@ function buildModeSelector(): void {
   }
   const legend = document.createElement("div");
   legend.id = "legend";
+  buildNativesToggle(panel, legend);
   buildThresholdControl(panel, legend);
   renderLegend(legend);
   panel.append(legend);
@@ -263,6 +270,33 @@ function swatch(image: ImageData, base: string): HTMLCanvasElement {
   layer.getContext("2d")!.putImageData(image, 0, 0);
   ctx.drawImage(layer, 0, 0);
   return c;
+}
+
+function buildNativesToggle(panel: HTMLElement, legend: HTMLElement): void {
+  const label = document.createElement("label");
+  label.className = "natives-toggle";
+  const box = document.createElement("input");
+  box.type = "checkbox";
+  box.checked = includeNatives;
+  box.setAttribute("aria-describedby", "natives-help");
+  box.addEventListener("change", () => {
+    includeNatives = box.checked;
+    renderLegend(legend);
+    repaint();
+  });
+  const text = document.createElement("span");
+  text.textContent = t("natives.toggle");
+  label.append(box, text);
+  const help = document.createElement("p");
+  help.id = "natives-help";
+  help.className = "help";
+  help.textContent = t("natives.help");
+  // Shown only in the place-of-birth / citizenship modes (renderLegend updates it).
+  const wrap = document.createElement("div");
+  wrap.id = "natives-wrap";
+  wrap.hidden = !hasNonNativeView(currentMode);
+  wrap.append(label, help);
+  panel.append(wrap);
 }
 
 function buildThresholdControl(panel: HTMLElement, legend: HTMLElement): void {
@@ -310,14 +344,38 @@ function renderLegend(legend: HTMLElement): void {
     d.append(s);
     legend.append(d);
   };
-  row(t("legend.majority"));
+  const toggle = document.getElementById("natives-wrap");
+  if (toggle) toggle.hidden = !hasNonNativeView(currentMode);
+  const nonNative = nonNativeActive();
+  row(t(nonNative ? "legend.nonnative.colour" : "legend.majority"));
   for (const [label, color] of familiesFor(currentMode.key)) {
     const sw = document.createElement("span");
     sw.className = "swatch";
     sw.style.background = color;
     row(label, sw);
   }
-  row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
+  if (nonNative) {
+    row(t("legend.nonnative.shade"));
+    const shades = document.createElement("div");
+    shades.className = "legend-ramp";
+    for (const share of [0, 0.05, 0.1, 0.2, NON_NATIVE_RAMP.full_share]) {
+      const wrap = document.createElement("figure");
+      const sw = document.createElement("span");
+      sw.className = "swatch";
+      sw.style.background = mix(NON_NATIVE_RAMP.low_color, "#3f6fb5", rampPosition(share));
+      const cap = document.createElement("figcaption");
+      cap.textContent = share >= NON_NATIVE_RAMP.full_share ? `≥${formatPercent(share)}` : formatPercent(share);
+      wrap.append(sw, cap);
+      shades.append(wrap);
+    }
+    legend.append(shades);
+    const allNative = document.createElement("span");
+    allNative.className = "swatch";
+    allNative.style.background = NON_NATIVE_RAMP.all_native_color;
+    row(t("legend.nonnative.allnative"), allNative);
+    row(t("legend.nonnative.foreignonly"));
+  }
+  row(t(nonNative ? "legend.nonnative.hatch" : "legend.hatch").replace("{share}", formatPercent(threshold)));
   const ramp = document.createElement("div");
   ramp.className = "legend-ramp";
   for (const step of hatchSteps(threshold)) {

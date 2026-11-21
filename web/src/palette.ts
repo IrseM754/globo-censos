@@ -11,9 +11,17 @@ interface ModePalette {
   residual: string[];
 }
 
+export interface NonNativeRamp {
+  low_color: string;
+  full_share: number;
+  gamma: number;
+  all_native_color: string;
+}
+
 interface Palette {
   families: Record<string, { color: string; label: string }>;
   modes: Record<string, ModePalette>;
+  non_native: NonNativeRamp;
 }
 
 const PALETTE = palette as Palette;
@@ -40,3 +48,12 @@ export function familiesFor(modeKey: string | undefined): [string, string][] {
   const ids = [...new Set(Object.values(m.family))].sort();
   return ids.map((id) => [PALETTE.families[id].label, PALETTE.families[id].color]);
 }
+
+/** Family colour of a category (the base hue of its family); category colour when it has no family. */
+export function familyColorFor(modeKey: string | undefined, category: string): string {
+  const fam = modeKey ? PALETTE.modes[modeKey]?.family[category] : undefined;
+  return fam ? PALETTE.families[fam].color : colorFor(modeKey, category);
+}
+
+/** Shade ramp of the non-native view (config/palette.yaml `non_native`). */
+export const NON_NATIVE_RAMP: NonNativeRamp = PALETTE.non_native;

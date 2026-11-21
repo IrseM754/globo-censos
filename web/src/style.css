@@ -127,3 +127,4 @@ html, body {
   #modes input[type="range"] { min-height: 32px; }
 }
 .about-link { display: block; margin-top: 10px; padding-top: 8px; border-top: 1px solid #33485c; color: #79b8ff; }
+.natives-toggle { display: flex; gap: 6px; align-items: center; margin: 8px 0 2px; cursor: pointer; }

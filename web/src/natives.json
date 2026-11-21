@@ -1,0 +1,261 @@
+{
+ "canada/census2021_profile": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Canadian citizens"
+   ],
+   "neutral": []
+  },
+  "immigrant_place_of_birth": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": []
+  }
+ },
+ "crna_gora/monstat_census2023": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Državljanstvo Crne Gore",
+    "Državljanstvo Crne Gore i strane države"
+   ],
+   "neutral": []
+  }
+ },
+ "eeuu/acs5_2024": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "U.S. citizen, born in the United States",
+    "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
+    "U.S. citizen, born abroad of American parent(s)",
+    "U.S. citizen by naturalization"
+   ],
+   "neutral": []
+  },
+  "foreign_born_place_of_birth": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": []
+  }
+ },
+ "eire/cso_saps2022": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Ireland"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Ireland"
+   ],
+   "neutral": []
+  }
+ },
+ "estonia/stat_census2021": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Eesti kodakondsus"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Eesti"
+   ],
+   "neutral": []
+  }
+ },
+ "europa/eurostat_cens_21cob_r3": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": []
+  }
+ },
+ "europa/eurostat_cens_21ctz_r3": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": []
+  }
+ },
+ "hrvatska/dzs_census2021": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Hrvatsko, svega"
+   ],
+   "neutral": []
+  }
+ },
+ "kosovo/kas_census2024": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Kosovë",
+    "Shtetesi Kosovare dhe tjetër"
+   ],
+   "neutral": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm",
+    "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm",
+    "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm"
+   ],
+   "neutral": []
+  }
+ },
+ "latvija/csp_register": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Latvijas pilsoņi"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Latvija"
+   ],
+   "neutral": []
+  }
+ },
+ "romania/ins_census2021": {
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Localitatea de recenzare",
+    "Alta localitate din judetul de recenzare: Rural",
+    "Alta localitate din judetul de recenzare: Urban",
+    "Alt judet: Rural",
+    "Alt judet: Urban"
+   ],
+   "neutral": []
+  }
+ },
+ "severna_makedonija/makstat_census2021": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Државјани на Република Северна Македонија",
+    "Државјани на Република Северна Македонија и друга држава"
+   ],
+   "neutral": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Вкупно родени во РС Македонија"
+   ],
+   "neutral": []
+  }
+ },
+ "srbija/rzs_census2022": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Држављанство Републике Србије",
+    "Држављанство Републике Србије и друге државе"
+   ],
+   "neutral": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Рођени у Републици Србији"
+   ],
+   "neutral": []
+  }
+ },
+ "suomi/statfi_vaerak": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Finland"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Finland"
+   ],
+   "neutral": []
+  }
+ },
+ "switzerland/bfs_statpop": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Switzerland"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "In Switzerland"
+   ],
+   "neutral": []
+  }
+ },
+ "uk/nisra_census2021": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Europe: United Kingdom: England",
+    "Europe: United Kingdom: Northern Ireland",
+    "Europe: United Kingdom: Scotland",
+    "Europe: United Kingdom: Wales"
+   ],
+   "neutral": []
+  },
+  "passports_held": {
+   "foreign_only": false,
+   "native": [
+    "United Kingdom only",
+    "United Kingdom and Ireland only",
+    "United Kingdom and other (not Ireland)",
+    "United Kingdom, Ireland and other",
+    "Ireland only",
+    "Ireland and other (not United Kingdom)"
+   ],
+   "neutral": [
+    "No passport"
+   ]
+  }
+ },
+ "uk/ons_census2021_ew": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Europe: United Kingdom"
+   ],
+   "neutral": []
+  },
+  "passports_held": {
+   "foreign_only": false,
+   "native": [
+    "Europe: United Kingdom",
+    "British Overseas Territories"
+   ],
+   "neutral": [
+    "No passport held"
+   ]
+  }
+ }
+}

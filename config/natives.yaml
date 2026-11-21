@@ -1,0 +1,103 @@
+# Native / national categories of the place-of-birth and citizenship modes (task R2).
+# Read by pipeline/build_palette.py -> web/src/natives.json. COLOURING ONLY: the detail panel always
+# lists every category exactly as the census publishes it; nothing here aggregates data.
+#
+# In these modes the map paints the population that is NOT native (born abroad / foreign citizens):
+#   colour  = family of the largest non-native category (config/palette.yaml),
+#   shade   = share of non-natives in the region (ramp in palette.yaml `non_native`),
+#   hatch   = second non-native category, threshold computed over the non-natives.
+# The "Include natives" switch goes back to the majority rule.
+#
+# Per source_id (data/raw/<source_id>/SOURCE.md) and census variable:
+#   native:  categories (as published) counted as native: born in the reporting country (any
+#            locality of it), or holding its citizenship / passport, dual citizens included.
+#   neutral: categories that are neither (left out of the non-native share and ranking).
+#   foreign_only: true -> the variable only covers the foreign-born population (no natives in the
+#            table): the shade cannot be computed and is drawn at full strength.
+# Everything else that is not residual (palette.yaml) is non-native: foreign countries, "abroad",
+# stateless people and non-citizens (e.g. Latvia's non-citizens).
+# A test (tests/test_natives.py) checks that every listed category exists in the processed data
+# and that every source of these variables is listed.
+
+sources:
+  europa/eurostat_cens_21cob_r3:
+    country_of_birth: {native: ["Reporting country"]}
+  europa/eurostat_cens_21ctz_r3:
+    citizenship_country: {native: ["Reporting country"]}
+
+  eeuu/acs5_2024:
+    foreign_born_place_of_birth: {foreign_only: true}
+    citizenship:
+      native:
+        - "U.S. citizen, born in the United States"
+        - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
+        - "U.S. citizen, born abroad of American parent(s)"
+        - "U.S. citizen by naturalization"
+  canada/census2021_profile:
+    immigrant_place_of_birth: {foreign_only: true}
+    citizenship: {native: ["Canadian citizens"]}
+
+  uk/ons_census2021_ew:
+    country_of_birth: {native: ["Europe: United Kingdom"]}
+    passports_held:
+      native: ["Europe: United Kingdom", "British Overseas Territories"]   # both are British passports
+      neutral: ["No passport held"]
+  uk/nisra_census2021:
+    country_of_birth:
+      native:
+        - "Europe: United Kingdom: England"
+        - "Europe: United Kingdom: Northern Ireland"
+        - "Europe: United Kingdom: Scotland"
+        - "Europe: United Kingdom: Wales"
+    passports_held:
+      # Northern Ireland: people born there may hold British, Irish or both passports (Good Friday
+      # Agreement), so Irish passports count as national here. Provisional, see QUESTIONS.md Q31.
+      native:
+        - "United Kingdom only"
+        - "United Kingdom and Ireland only"
+        - "United Kingdom and other (not Ireland)"
+        - "United Kingdom, Ireland and other"
+        - "Ireland only"
+        - "Ireland and other (not United Kingdom)"
+      neutral: ["No passport"]
+
+  eire/cso_saps2022:
+    country_of_birth: {native: ["Ireland"]}
+    citizenship_country: {native: ["Ireland"]}
+  estonia/stat_census2021:
+    country_of_birth: {native: ["Eesti"]}
+    citizenship: {native: ["Eesti kodakondsus"]}
+  latvija/csp_register:
+    country_of_birth: {native: ["Latvija"]}
+    citizenship: {native: ["Latvijas pilsoņi"]}
+  suomi/statfi_vaerak:
+    country_of_birth: {native: ["Finland"]}
+    citizenship_country: {native: ["Finland"]}
+  switzerland/bfs_statpop:
+    country_of_birth: {native: ["In Switzerland"]}
+    citizenship_country: {native: ["Switzerland"]}
+  romania/ins_census2021:
+    place_of_birth:
+      native:
+        - "Localitatea de recenzare"
+        - "Alta localitate din judetul de recenzare: Rural"
+        - "Alta localitate din judetul de recenzare: Urban"
+        - "Alt judet: Rural"
+        - "Alt judet: Urban"
+  hrvatska/dzs_census2021:
+    citizenship: {native: ["Hrvatsko, svega"]}
+  crna_gora/monstat_census2023:
+    citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
+  srbija/rzs_census2022:
+    citizenship: {native: ["Држављанство Републике Србије", "Држављанство Републике Србије и друге државе"]}
+    place_of_birth: {native: ["Рођени у Републици Србији"]}
+  severna_makedonija/makstat_census2021:
+    citizenship: {native: ["Државјани на Република Северна Македонија", "Државјани на Република Северна Македонија и друга држава"]}
+    place_of_birth: {native: ["Вкупно родени во РС Македонија"]}
+  kosovo/kas_census2024:
+    citizenship: {native: ["Kosovë", "Shtetesi Kosovare dhe tjetër"]}
+    place_of_birth:
+      native:
+        - "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm"
+        - "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm"
+        - "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm"
