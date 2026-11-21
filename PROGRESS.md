@@ -415,3 +415,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - El usuario vio la web en local (servidor `web-dev`). Diagnosticado: (1) mosaico beige = la mayoritaria en todas las regiones europeas es "Reporting country"; (2) huecos en Portugal, Turingia, Holanda, Noruega, Riga, Tampere = datos de Eurostat en NUTS 2021 sobre geometría NUTS 2024; (3) fronteras rectangulares = NUTS a 1:20M.
 - Decisiones nuevas en CLAUDE.md: mapamundi Mercator único sin selector de áreas; Europa = continente (límites de Turquía y Rusia, Georgia/Armenia/Chipre/Groenlandia dentro, Vaticano/Azerbaiyán/Kazajistán fuera).
 - Tareas R1–R7 en la Fase 0b (prioridad máxima). Q30 (Escocia) sigue abierta. Docker sigue sin arrancar.
+
+### 2026-11-21 23:35 → 2026-11-22 00:40 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 sigue ABIERTA). Docker funciona.
+- **Fase 0 · tippecanoe**: imagen local `tippecanoe:2.79.0` construida desde la etiqueta fija de felt/tippecanoe; probada con un GeoJSON real → PMTiles; documentada en CLAUDE.md (`702f49d`).
+- **Fase 0b · R1**: Eurostat (país de nacimiento, ciudadanía) sobre GISCO NUTS 2021 1:1M sin recodificar; solo quedan sin datos Mayotte y Svalbard/Jan Mayen (Eurostat no publica población); la web elige la geometría según el modo (`c4939ea`).
+- **Fase 0b · R2**: vista de no nativos en los modos de nacimiento/ciudadanía con interruptor «Include natives» (`9349207`). Pregunta nueva **Q31** (no bloquea, avisada por notify.ps1).
+- Commits: `702f49d`, `c4939ea`, `9349207` y este registro. pytest 143/143, tests web 48/48, `vite build` OK, validador verde (hook).
+- Problemas: **vista previa denegada** → R1 y R2 sin verificación visual (revisar con `npm --prefix web run dev`: modo país de nacimiento en Portugal/Turingia y la nueva leyenda). Un `cat > "$TMPDIR/patch_bp.py"` sin entrada se quedó colgado y dejó un fichero **vacío** en `C:\Users\VJ\AppData\Local\Temp\patch_bp.py` (fuera del proyecto); borrarlo se denegó por permisos, se puede eliminar a mano. Una edición de PROGRESS.md al principio usó `python` global en vez de `.venv` (solo texto, sin instalar nada). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: R3 (fronteras 1:1M), R4 (mapamundi Mercator), R5, R6, R7, prueba de punta a punta (Fase 1), Reino Unido (Fase 5, falta integrar Escocia).
