@@ -386,3 +386,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `3b81dcb` (paleta) y este registro. pytest 139/139, tests web 38/38, build OK, validador verde (hook).
 - Problemas: un `python -c` entre comillas dobles con comillas invertidas hizo que bash ejecutara `config/palette.yaml` como script; solo dio «command not found» (comprobado: sin ficheros nuevos y el YAML sin tocar) y la línea de PROGRESS.md afectada se rehízo. Un test nuevo perdió una barra invertida al escribirlo con heredoc (corregido con cadena raw). **Sin verificación visual** de los colores (vista previa no arrancada): revisar con `npm --prefix web run dev`. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
 - Estado: no queda ninguna `[ ]` libre. Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
+
+### 2026-11-21 05:35 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q30 siguen ABIERTAS). Docker sigue sin arrancar (`docker info`: no existe la tubería `dockerDesktopLinuxEngine`).
+- No se hizo ninguna tarea: no queda ninguna `[ ]` libre.
+- Commits: solo este registro.
+- Problemas: ninguno. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
+- Estado: no queda ninguna `[ ]` libre. Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
