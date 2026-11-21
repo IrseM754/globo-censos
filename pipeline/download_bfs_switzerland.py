@@ -60,7 +60,8 @@ SOURCE_MD = """# FSO — Population and Households Statistics (STATPOP): permane
 - **Geography**: the region dimension mixes Switzerland (`8100`), cantons (two-letter code), districts (`>>`) and
   communes (`......<FSO number>`), in the commune state of the latest year in the table. GISCO LAU 2024 uses
   `CH_CH<FSO number zero-padded to 4>`; communes changed by mutations since 1 January 2024 (`mutations.csv`) do not
-  match their LAU 2024 polygon and are left without data.
+  match their LAU 2024 polygon; they are mapped on derived polygons (dissolved LAU 2024 communes of each mutation,
+  boundary version CHMERGE2025, `pipeline/transform_boundaries_switzerland_mergers.py`).
 - **Files**:
 {files}
 - Transform: `pipeline/transform_bfs_switzerland.py`.

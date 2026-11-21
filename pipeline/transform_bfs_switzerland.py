@@ -11,8 +11,10 @@ English edition; the German edition is kept in the raw metadata).
 Geography: commune rows (`......<FSO number> <name>`) -> GISCO LAU 2024 `CH_CH<number zero-padded to 4>`, name
 checked. The table uses the commune state of its latest year; communes touched by a mutation since 1 January 2024
 (mergers, absorptions, territory exchanges: every initial and terminal commune of `mutations.csv`) no longer match
-their LAU 2024 polygon and are left as 'no data', as are the LAU 2024 units without residents (lakes, communal
-forests); communes created after 2024 have no LAU 2024 polygon and are not written. Communes are checked to add up
+their LAU 2024 polygon and are left as 'no data' there, as are the LAU 2024 units without residents (lakes,
+communal forests). Instead they go to the derived boundary CHMERGE2025 (QUESTIONS.md Q26.1 = A; built by
+transform_boundaries_switzerland_mergers.py from the same mutation list): each derived unit holds one current
+commune (a merger) or two (a territory exchange, data summed), name checked against the table. Communes are checked to add up
 to their canton and to Switzerland. Only the LAU level is written: at NUTS 0/2/3 Eurostat's census 2021 tables
 (cens_21cob_r3 / cens_21ctz_r3) already fill these modes.
 
@@ -37,6 +39,8 @@ SOURCE_ID = "switzerland/bfs_statpop"
 RAW = schema.RAW_DIR / "switzerland" / "bfs_statpop"
 OUT = schema.PROCESSED_DIR / "switzerland_bfs_statpop.parquet"
 MUTATIONS = RAW / "mutations.csv"
+DERIVED_VERSION = "CHMERGE2025"
+DERIVED_GEOJSON = schema.BOUNDARIES_DIR / f"{DERIVED_VERSION}.geojson"
 REGION_DIM = "Kanton (-) / Bezirk (>>) / Gemeinde (......)"
 TOTAL = "-99999"
 SWITZERLAND = "8100"
@@ -93,10 +97,21 @@ def mutated_communes() -> set[str]:
     return {c.zfill(4) for c in out if c}
 
 
+def derived_units() -> list[tuple[str, list[str], str]]:
+    """[(CHMERGE2025 region_id, [FSO numbers of its current communes], name)] from the derived geometry."""
+    fc = json.loads(DERIVED_GEOJSON.read_text(encoding="utf-8"))
+    return [(f["properties"]["region_id"], [c[-4:] for c in f["properties"]["communes"]], f["properties"]["name"])
+            for f in fc["features"]]
+
+
 def transform() -> pd.DataFrame:
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     lau_names = dict(zip(lau["region_id"], lau["name"]))
     mutated = mutated_communes()
+    derived = derived_units()
+    in_derived = {n for _, nums, _ in derived for n in nums}
+    if not in_derived <= mutated:
+        raise ValueError(f"derived units hold communes outside the mutation list: {sorted(in_derived - mutated)}")
     rows = []
     for variable, (name, cat_dim) in TABLES.items():
         values, regions, cats = read_extract(name, cat_dim)
@@ -139,6 +154,18 @@ def transform() -> pd.DataFrame:
                 raise ValueError(f"{variable} {rid}: partition {sum(vals.values())} != total {total}")
             rows += [dict(region_id=rid, level="LAU", boundary_version="LAU2024", year=YEAR, layer="culture",
                           variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
+                     for c, v in vals.items() if v]
+        for rid, nums, uname in derived:
+            missing = [n for n in nums if n not in communes]
+            if missing or " + ".join(communes[n] for n in nums) != uname:
+                raise ValueError(f"{variable} {rid}: communes {nums} / {uname!r} not in the table as such")
+            total = sum(values[(code_of[n], TOTAL)] for n in nums)
+            vals = {cats[c]: sum(values[(code_of[n], c)] for n in nums) for c in items}
+            if sum(vals.values()) != total or total <= 0:
+                raise ValueError(f"{variable} {rid}: partition {sum(vals.values())} != total {total}")
+            rows += [dict(region_id=rid, level="LAU", boundary_version=DERIVED_VERSION, year=YEAR,
+                          layer="culture", variable=variable, category=c, value=v, share=v / total,
+                          source_id=SOURCE_ID)
                      for c, v in vals.items() if v]
     covered = {(r["variable"], r["region_id"]) for r in rows}
     gaps = [dict(region_id=rid, level="LAU", boundary_version="LAU2024", year=YEAR, layer="culture",

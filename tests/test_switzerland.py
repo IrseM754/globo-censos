@@ -29,6 +29,7 @@ def test_transform_partitions_and_gaps():
     df = ch.transform()
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(d["level"]) == {"LAU"} and d["region_id"].str.startswith("CH_CH").all()
+    assert set(d["boundary_version"]) == {"LAU2024", "CHMERGE2025"}
     assert ((d.groupby(["variable", "region_id"])["share"].sum() - 1).abs() < 1e-9).all()
     n = d.groupby("variable")["region_id"].nunique()
     assert n["citizenship_country"] == n["country_of_birth"] > 2000
@@ -37,6 +38,23 @@ def test_transform_partitions_and_gaps():
     assert set(d[d["variable"] == "country_of_birth"]["category"]) == {"In Switzerland", "Abroad"}
     zh = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "CH_CH0261")].set_index("category")
     assert zh.loc["Switzerland", "value"] > zh.loc["Germany", "value"] > 0   # City of Zurich
+
+
+@needs_raw
+def test_derived_merger_units():
+    import transform_boundaries_switzerland_mergers as mg
+    fc, catalog = mg.build()
+    assert len(catalog) == 16 and sum(len(f["properties"]["components"]) for f in fc["features"]) == 39
+    units = {f["properties"]["region_id"]: f["properties"] for f in fc["features"]}
+    assert units["CH_CH4021M"]["components"] == ["CH_CH4021", "CH_CH4042"]   # Baden + Turgi
+    assert units["CH_CH0062M"]["name"] == "Kloten + Nürensdorf"               # territory exchange
+    df = ch.transform()
+    d = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["variable"] == "country_of_birth")]
+    m = d[d["boundary_version"] == "CHMERGE2025"]
+    assert set(m["region_id"]) == set(units)
+    # every resident of Switzerland is on exactly one polygon (LAU 2024 or derived)
+    v, _, _ = ch.read_extract("birthplace", "Geburtsort")
+    assert d["value"].sum() == v[(ch.SWITZERLAND, ch.TOTAL)]
 
 
 # ---------------------------------------------------------------- Structural Survey (languages, religion)

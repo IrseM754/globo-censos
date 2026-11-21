@@ -12956,33 +12956,33 @@ switzerland/bfs_structural_survey:
     original: Türkisch
     status: ok
   religion:
-  - en: ''
+  - en: Other religious communities
     original: Andere Religionsgemeinschaften
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Other Christian communities
     original: Andere christliche Glaubensgemeinschaften
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Swiss Reformed (Protestant)
     original: Evangelisch-reformiert
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Islamic communities
     original: Islamische Glaubensgemeinschaften
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Jewish communities
     original: Jüdische Glaubensgemeinschaften
-    status: needs_review
+    status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
-  - en: ''
+  - en: No religious affiliation
     original: Ohne Religionszugehörigkeit
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Religious affiliation unknown
     original: Religionszugehörigkeit unbekannt
-    status: needs_review
-  - en: ''
+    status: ok
+  - en: Roman Catholic
     original: Römisch-katholisch
-    status: needs_review
+    status: ok
 uk/nisra_census2021:
   country_of_birth:
   - en: Africa

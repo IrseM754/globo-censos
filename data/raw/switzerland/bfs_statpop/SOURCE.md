@@ -18,7 +18,8 @@
 - **Geography**: the region dimension mixes Switzerland (`8100`), cantons (two-letter code), districts (`>>`) and
   communes (`......<FSO number>`), in the commune state of the latest year in the table. GISCO LAU 2024 uses
   `CH_CH<FSO number zero-padded to 4>`; communes changed by mutations since 1 January 2024 (`mutations.csv`) do not
-  match their LAU 2024 polygon and are left without data.
+  match their LAU 2024 polygon; they are mapped on derived polygons (dissolved LAU 2024 communes of each mutation,
+  boundary version CHMERGE2025, `pipeline/transform_boundaries_switzerland_mergers.py`).
 - **Files**:
   - `px-x-0102010000_104.meta.en.json` (75076 bytes, SHA-256 f0ac153f597d95d861c9618096e30c29940d004063ae9902e0079ddc0bdfaeea)
   - `px-x-0102010000_104.meta.de.json` (75184 bytes, SHA-256 c93a1b627fdc2a97cc83a9554a2e0c411365f368ef4f9adc052ac7708bef33f0)
