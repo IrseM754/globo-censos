@@ -49,6 +49,9 @@ sources:
       url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/datasets.json
     - kind: http
       url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326.geojson
+  europa/gisco_nuts2021:   # NUTS 2021 1:1M geometry of the Eurostat Census 2021 hub tables (R1)
+    - kind: http
+      url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326.geojson
   europa/gisco_lau:
     - kind: hash    # list of LAU releases
       url: https://gisco-services.ec.europa.eu/distribution/v2/lau/datasets.json
@@ -181,6 +184,9 @@ sources:
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b12.xlsx"}
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"}
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a20.xlsx"}
+  uk/nrs_census2022:
+    - kind: manual
+      reason: tables come from the interactive NRS Flexible Table Builder (guest session, Q30); Scotland's Census 2022 outputs are final; re-export by hand only if NRS announces a correction
   eire/cso_saps2022:
     - kind: links
       url: https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/

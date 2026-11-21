@@ -21,6 +21,12 @@ country) get their own mode key "<layer>__<variable>__national": they come from 
 sources and years, so they are separate map modes (Paradox style), never merged with the
 Eurostat ones.
 
+The Eurostat hub tables use NUTS 2021 (their own classification, never recoded: R1) while the
+national sources use NUTS 2024, so the European NUTS levels carry both geometries. Those
+alternatives overlap: the collection gets `default_version` and `mode_versions`
+({mode key: boundary_version}) and the web draws only the features of the current mode's
+version (web/src/versions.ts). A mode with data in both versions of a level is an error.
+
 The municipal level only keeps the municipalities that have data in some mode (Europe has
 ~98 000 LAU), and geometries are simplified (~100 m) and rounded to 3 decimals: this is for
 development only, the real tiles come from build_tiles.py.
@@ -73,9 +79,9 @@ AREAS: dict[str, dict] = {
     "europe": {
         "files": lambda p: not p.name.startswith(NON_EUROPE),
         "levels": {
-            "NUTS0": [("NUTS2024.geojson", None)],
-            "NUTS2": [("NUTS2024.geojson", None)],
-            "NUTS3": [("NUTS2024.geojson", None)],
+            "NUTS0": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
+            "NUTS2": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
+            "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
             "LAU": [
                 ("LAU2024.geojson", "LAU2024"),
                 ("LVMERGE2025.geojson", "LVMERGE2025"),
@@ -88,6 +94,12 @@ AREAS: dict[str, dict] = {
 }
 # Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}}
+# Levels whose geometry files are alternative versions of the same regions (they overlap):
+# every feature is kept and the web picks one version per mode. In the other multi-file
+# levels the files are complementary and regions without data are dropped.
+OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
+# Countries drawn by another area (GISCO NUTS 2021 still includes the United Kingdom).
+EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}}
 
 
 def _round(coords, nd=3):
@@ -150,12 +162,25 @@ def regions_with_data(df: pd.DataFrame) -> set[tuple[str, str]]:
     return set(zip(real["boundary_version"].astype(str), real["region_id"].astype(str)))
 
 
+def mode_versions(df: pd.DataFrame) -> dict[str, str]:
+    """{mode key: boundary_version with data}; error if a mode has data in two versions."""
+    real = df[df["category"] != schema.NO_DATA_CATEGORY]
+    out: dict[str, str] = {}
+    for (layer, var), g in real.groupby(["layer", "variable"], observed=True):
+        versions = sorted(set(g["boundary_version"].astype(str)))
+        if len(versions) > 1:
+            raise ValueError(f"mode {layer}__{var} has data in several boundary versions: {versions}")
+        out[f"{layer}__{var}"] = versions[0]
+    return out
+
+
 def build_level(area: str, level: str) -> Path:
     data = load_level_data(area, level)
     geoms = AREAS[area]["levels"][level]
     multi = len(geoms) > 1
+    overlapping = (area, level) in OVERLAPPING
     keep = None
-    if multi:
+    if multi and not overlapping:
         # Drop the (many) regions without data in any mode before merging: they are not drawn.
         keep = regions_with_data(data)
         pairs = pd.Series(list(zip(data["boundary_version"].astype(str), data["region_id"].astype(str))), index=data.index)
@@ -168,13 +193,22 @@ def build_level(area: str, level: str) -> Path:
         part = data
         if version is not None:
             part = data[data["boundary_version"].astype(str) == version]
-            feats = [f for f in feats if (version, str(f["properties"]["region_id"])) in keep]
+            if keep is not None:
+                feats = [f for f in feats if (version, str(f["properties"]["region_id"])) in keep]
+            excluded = EXCLUDED_COUNTRIES.get((area, version), set())
+            feats = [f for f in feats if f["properties"].get("country") not in excluded]
+            if overlapping:
+                for f in feats:
+                    f["properties"]["boundary_version"] = version
         for f in feats:
             if multi:
                 _simplify(f, 0.001)
             f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
         features += build_geojson({"type": "FeatureCollection", "features": feats}, part)["features"]
     gj = {"type": "FeatureCollection", "features": features}
+    if overlapping:
+        gj["default_version"] = geoms[0][1]
+        gj["mode_versions"] = mode_versions(data)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

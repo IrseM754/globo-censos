@@ -1,11 +1,14 @@
-"""GISCO NUTS boundaries (raw) -> geometry + region catalog (data/boundaries/).
+r"""GISCO NUTS boundaries (raw) -> geometry + region catalog (data/boundaries/).
 
-Usage:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_gisco.py
+Usage:  .venv\Scripts\python.exe pipeline/transform_boundaries_gisco.py [2024|2021]
 
-Reads:  data/raw/europa/gisco/NUTS_RG_20M_2024_4326.geojson
+Reads:  the file written by download_boundaries_gisco.py for that year
 Writes:
-  data/boundaries/NUTS2024.geojson        (region_id, level, name -> for build_tiles.py)
-  data/boundaries/NUTS2024.regions.csv    (boundary_version, level, region_id -> for validate.py)
+  data/boundaries/NUTS<year>.geojson        (region_id, level, name -> for build_tiles.py)
+  data/boundaries/NUTS<year>.regions.csv    (boundary_version, level, region_id -> for validate.py)
+
+NUTS2021 (1:1M) coordinates are rounded to 5 decimals (~1 m) to keep the file manageable;
+that geometry is not versioned (regenerate with the two scripts).
 """
 from __future__ import annotations
 
@@ -15,9 +18,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_PATH = ROOT / "data" / "raw" / "europa" / "gisco" / "NUTS_RG_20M_2024_4326.geojson"
 BOUNDARIES_DIR = ROOT / "data" / "boundaries"
-BOUNDARY_VERSION = "NUTS2024"
 LEVEL_BY_CODE = {0: "NUTS0", 1: "NUTS1", 2: "NUTS2", 3: "NUTS3"}
 
 
@@ -35,9 +36,25 @@ def load_english_labels() -> dict[str, str]:
     return labels
 
 
-def main() -> int:
+def _round(coords, nd: int):
+    if isinstance(coords[0], (int, float)):
+        return [round(c, nd) for c in coords]
+    return [_round(c, nd) for c in coords]
+
+
+def main(argv: list[str]) -> int:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from download_boundaries_gisco import VERSIONS, raw_path
+
+    year = argv[0] if argv else "2024"
+    if year not in VERSIONS:
+        print(__doc__)
+        return 2
+    RAW_PATH = raw_path(year)
+    BOUNDARY_VERSION = f"NUTS{year}"
+    digits = 5 if year == "2021" else None
     if not RAW_PATH.is_file():
-        print(f"Missing {RAW_PATH}; run pipeline/download_boundaries_gisco.py first")
+        print(f"Missing {RAW_PATH}; run pipeline/download_boundaries_gisco.py {year} first")
         return 1
 
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
@@ -55,7 +72,8 @@ def main() -> int:
         name_en = en if en and en != name else ""  # only when it differs from the official name
         out_features.append({
             "type": "Feature",
-            "geometry": f["geometry"],
+            "geometry": f["geometry"] if digits is None else {
+                "type": f["geometry"]["type"], "coordinates": _round(f["geometry"]["coordinates"], digits)},
             "properties": {
                 "region_id": region_id,
                 "level": level,
@@ -85,4 +103,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

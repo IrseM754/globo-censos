@@ -45,3 +45,15 @@ def test_every_area_level_has_geometry_files():
         for level, geoms in cfg["levels"].items():
             for file, _ in geoms:
                 assert (bd.BOUNDARIES / file).exists() or file.startswith("LAU2024"), (area, level, file)
+
+
+def test_mode_versions_one_version_per_mode():
+    a = pd.DataFrame(_rows("x/a", "AT111", [("A", 1, 1.0)]))
+    b = pd.DataFrame(_rows("x/b", "AT111", [("A", 1, 1.0)])).assign(
+        boundary_version="NUTS2021", variable="country_of_birth")
+    nd = pd.DataFrame(_rows("x/c", "PT191", [("no data", None, None)])).assign(boundary_version="NUTS2021")
+    assert bd.mode_versions(pd.concat([a, b, nd])) == {
+        "culture__ethnicity": "NUTS2024", "culture__country_of_birth": "NUTS2021"}
+    clash = b.assign(variable="ethnicity")
+    with pytest.raises(ValueError):
+        bd.mode_versions(pd.concat([a, clash]))

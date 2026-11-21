@@ -5,7 +5,8 @@ Layer culture; variable `country_of_birth` or `citizenship_country`. Partition u
   + published residuals (*_OTH without EU_OTH, OTH, UNK).
 Aggregates (TOTAL, FOR, NEU, EU_OTH, continents...) are excluded. share = value / sum of the partition
 (Eurostat figures carry statistical perturbation and do not sum exactly to TOTAL).
-Levels: NUTS0/NUTS2/NUTS3 with codes present in NUTS2024; geometry regions without data -> 'no data'.
+Levels: NUTS0/NUTS2/NUTS3 of NUTS 2021 (the classification Eurostat publishes these tables in; GISCO NUTS2021
+geometry, codes never recoded); geometry regions without data -> 'no data'.
 """
 from __future__ import annotations
 
@@ -27,7 +28,7 @@ CFG = {
 }
 DIM, VARIABLE, RESIDUALS = CFG[DATASET]
 SOURCE_ID = "europa/eurostat_" + DATASET
-VERSION = "NUTS2024"
+VERSION = "NUTS2021"  # the classification of the cens_21*_r3 tables (R1): codes used as published, never recoded
 LEVELS = ("NUTS0", "NUTS2", "NUTS3")
 
 
@@ -49,7 +50,7 @@ def transform() -> pd.DataFrame:
         return vals.get(str(cb_idx[cb] * n_geo + geo_idx[geo]))
 
     leaves = ["NAT"] + [k for k in labels if len(k) == 2] + RESIDUALS
-    regions = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
+    regions = pd.read_csv(schema.BOUNDARIES_DIR / (VERSION + ".regions.csv"), dtype=str)
     regions = regions[regions["level"].isin(LEVELS)]
     rows = []
     for rid, lvl in zip(regions["region_id"], regions["level"]):

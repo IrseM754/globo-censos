@@ -18,6 +18,7 @@ import { familiesFor } from "./palette";
 import { AREAS, type Area } from "./areas";
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
+import { visibleFeatures } from "./versions";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -97,6 +98,9 @@ let threshold = DEFAULT_THRESHOLD;
 interface DevCollection {
   type: "FeatureCollection";
   features: { type: "Feature"; geometry: unknown; properties: Record<string, unknown> }[];
+  /** Overlapping boundary versions (European NUTS: 2021 for Eurostat, 2024 national); see versions.ts. */
+  default_version?: string;
+  mode_versions?: Record<string, string>;
 }
 let geojson: DevCollection | null = null;
 const registered = new Set<string>();
@@ -110,7 +114,8 @@ function ensurePattern(id: string, color: string, level: number): void {
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
   if (!geojson) return;
-  for (const f of geojson.features) {
+  const features = visibleFeatures(geojson, currentMode.key);
+  for (const f of features) {
     const p = paintFor(f.properties?.[currentMode.key], threshold, currentMode.key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     Object.assign(f.properties!, {
@@ -119,7 +124,7 @@ function repaint(): void {
       hatchOpacity: p.hatchOpacity,
     });
   }
-  (map.getSource(SOURCE_ID) as GeoJSONSource).setData(geojson);
+  (map.getSource(SOURCE_ID) as GeoJSONSource).setData({ type: "FeatureCollection", features } as Parameters<GeoJSONSource["setData"]>[0]);
 }
 
 // Performance: dragging the threshold slider fires many input events; repaint (which re-sends the whole

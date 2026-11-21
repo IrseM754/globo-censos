@@ -304,7 +304,7 @@
     "2021"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2021"
    ]
   },
   {
@@ -327,7 +327,7 @@
     "2021"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2021"
    ]
   },
   {
@@ -805,10 +805,26 @@
    "raw_versioned": false
   },
   {
+   "source_id": "europa/gisco_nuts2021",
+   "title": "GISCO — NUTS boundaries (2021)",
+   "downloaded": "2026-11-21",
+   "licence": "Eurostat/GISCO — free reuse with acknowledgement of the source (https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics).",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326.geojson",
+   "raw_versioned": false
+  },
+  {
    "source_id": "kosovo/geoboundaries_adm2",
    "title": "Kosovo municipalities — geoBoundaries gbOpen XKX ADM2",
    "downloaded": "2026-11-20",
    "licence": "Creative Commons Attribution-ShareAlike 2.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). The geometry is derived from OpenStreetMap: attribution \"© OpenStreetMap contributors, via geoBoundaries\" is required and derived geometry is shared under the same terms.",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "uk/nrs_census2022",
+   "title": "National Records of Scotland — Scotland's Census 2022, Flexible Table Builder (council areas)",
+   "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: National Records of Scotland, Scotland's Census 2022\". Crown copyright.",
+   "downloaded": "2026-11-21 by Claude (agent), through the table builder running in the Claude desktop app's built-in browser. Each table was built as rows = Council Area 2019 (all 32, \"Select all at level\") × columns = the variable below (all categories), counting Individuals (default summation), then \"Download Table\" → \"Comma Separated Value (.csv)\".",
+   "reference": "Census day, 20 March 2022.",
    "raw_versioned": true
   },
   {
