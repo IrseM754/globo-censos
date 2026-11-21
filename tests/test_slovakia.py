@@ -47,3 +47,19 @@ def test_nuts2_aggregated_from_kraje():
         pd.testing.assert_series_equal(val.xs(n2, level="region_id").sort_index(), summed.sort_index(),
                                        check_names=False, check_dtype=False)
     assert d[d["level"] == "NUTS2"].groupby("region_id")["value"].sum().sum() == d[d["region_id"] == "SK"]["value"].sum()
+
+
+@needs_raw
+def test_second_ethnicity_mode():
+    df, labels = sk.transform()
+    d = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["variable"] == "second_ethnicity")]
+    assert set(d["layer"]) == {"culture"}
+    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 4, "NUTS3": 8, "LAU": 2866}
+    assert ((d.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
+    sk0 = d[d["region_id"] == "SK"].set_index("category")["value"]
+    # published total = persons with a second ethnicity recorded, not the population
+    assert sk0.sum() == 306175 and sk0["rómska"] == 88985
+    assert labels["second_ethnicity"]["rómska"] == "Romani"
+    gaps = df[(df["variable"] == "second_ethnicity") & (df["level"] == "LAU")
+              & (df["category"] == schema.NO_DATA_CATEGORY)]
+    assert gaps["region_id"].str.startswith("SK_").sum() == 2927 - 2866

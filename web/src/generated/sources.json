@@ -572,14 +572,15 @@
   },
   {
    "source_id": "slovensko/susr_census2021",
-   "title": "ŠÚ SR — Population and Housing Census 2021 (SODB 2021): ethnicity, mother tongue, religious belief (Statistical Office of the Slovak Republic)",
-   "downloaded": "2026-11-19",
+   "title": "ŠÚ SR — Population and Housing Census 2021 (SODB 2021): ethnicity, second ethnicity, mother tongue, religious belief (Statistical Office of the Slovak Republic)",
+   "downloaded": "2026-11-19, 2026-11-21 (per file below)",
    "licence": "https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (Statistical Office of the Slovak Republic open data: \"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). www.scitanie.sk itself shows no separate licence notice. Source to cite: Statistical Office of the Slovak Republic, Population and Housing Census 2021. Raw files not versioned because of their size (~600 MB); regenerate with the script.",
    "reference": "2021 (census reference moment 1 January 2021; population with permanent residence).",
    "url": "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_SR.json?v=10",
    "raw_versioned": false,
    "variables": [
     "culture/ethnicity",
+    "culture/second_ethnicity",
     "language/mother_tongue",
     "religion/religion"
    ],
@@ -701,7 +702,7 @@
    "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: NISRA, Census 2021\".",
    "reference": "2021 (census day 21 March 2021; usual residents; main language: usual residents aged 3+).",
    "url": "https://www.nisra.gov.uk/statistics/2021-census/results/main-statistics",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth",
     "culture/ethnicity",

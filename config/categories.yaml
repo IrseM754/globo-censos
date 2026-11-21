@@ -10577,6 +10577,100 @@ slovensko/susr_census2021:
   - en: Jewish community in Slovakia (Jewish)
     original: Židovská obec na Slovensku (židovské)
     status: ok
+  second_ethnicity:
+  - en: Albanian
+    original: albánska
+    status: ok
+  - en: English
+    original: anglická
+    status: ok
+  - en: Bulgarian
+    original: bulharská
+    status: ok
+  - en: Croatian
+    original: chorvátska
+    status: ok
+  - en: French
+    original: francúzska
+    status: ok
+  - en: Greek
+    original: grécka
+    status: ok
+  - en: other
+    original: iná
+    status: ok
+  - en: Iranian
+    original: iránska
+    status: ok
+  - en: Canadian
+    original: kanadská
+    status: ok
+  - en: Korean
+    original: kórejská
+    status: ok
+  - en: Hungarian
+    original: maďarská
+    status: ok
+  - en: Moravian
+    original: moravská
+    status: ok
+  - en: German
+    original: nemecká
+    status: ok
+  - en: not found out
+    original: nezistená
+    status: ok
+  - en: Polish
+    original: poľská
+    status: ok
+  - en: Austrian
+    original: rakúska
+    status: ok
+  - en: Romanian
+    original: rumunská
+    status: ok
+  - en: Russian
+    original: ruská
+    status: ok
+  - en: Ruthenian
+    original: rusínska
+    status: ok
+  - en: Romani
+    original: rómska
+    status: ok
+  - en: Silesian
+    original: sliezska
+    status: ok
+  - en: Slovak
+    original: slovenská
+    status: ok
+  - en: Serbian
+    original: srbská
+    status: ok
+  - en: Italian
+    original: talianska
+    status: ok
+  - en: Turkish
+    original: turecká
+    status: ok
+  - en: Ukrainian
+    original: ukrajinská
+    status: ok
+  - en: Vietnamese
+    original: vietnamská
+    status: ok
+  - en: Irish
+    original: írska
+    status: ok
+  - en: Czech
+    original: česká
+    status: ok
+  - en: Chinese
+    original: čínska
+    status: ok
+  - en: Jewish
+    original: židovská
+    status: ok
 srbija/rzs_census2022:
   citizenship:
   - en: Without citizenship

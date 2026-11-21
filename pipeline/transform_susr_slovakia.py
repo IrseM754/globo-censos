@@ -2,11 +2,15 @@
 
 Files: see data/raw/slovensko/susr_census2021/SOURCE.md.
   Z01_11_* ethnicity        -> culture/ethnicity
+  Z01_12_* another ethnicity -> culture/second_ethnicity (own map mode, QUESTIONS.md Q23.2; its published total is
+                               the persons with a second ethnicity recorded, so shares are of those persons)
   Z01_14_* mother tongue    -> language/mother_tongue
   Z01_15_* religious belief -> religion/religion
 Each file of a unit level (SR country, KR regions, OB municipalities) lists every published category for every
 territory; the categories (one answer per person, including "iná"/other and "nezistená"/not ascertained)
-must add up exactly to the published total (checked), share = value / total. Zeros are not written.
+must add up exactly to the published total (checked), share = value / total. Zeros are not written. A territory
+whose total is 0 (no permanent residents; for the second ethnicity also no one with a second ethnicity) stays
+'no data'.
 
 `category` = Slovak label as published; the English label published in the same file (`name_en`) goes to the
 .labels_en.json sidecar read by build_categories.py.
@@ -39,6 +43,7 @@ OUT = schema.PROCESSED_DIR / "slovensko_susr_census2021.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "slovensko_susr_census2021.labels_en.json"
 YEAR = 2021
 INDICATORS = {"11": ("culture", "ethnicity", "Number of population by ethnicity"),
+              "12": ("culture", "second_ethnicity", "Number of population by another ethnicity"),
               "14": ("language", "mother_tongue", "Number of population by mother tongue"),
               "15": ("religion", "religion", "Number of population by religious belief")}
 UNITS = ("SR", "KR", "OB")
@@ -94,7 +99,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             raise ValueError(f"NUTS2 {code} missing from the NUTS2024 catalog")
     rows, labels = [], {}
     for ind, (layer, variable, _) in INDICATORS.items():
-        sums = {}
+        sums, empty = {}, []
         for unit in UNITS:
             table = load(ind, unit)
             cats = {k: v for k, v in table["names"].items() if k != "total"}
@@ -115,9 +120,9 @@ def transform() -> tuple[pd.DataFrame, dict]:
                 vals = {cats[k]["name"]: v["value"] for k, v in types.items() if k != "total"}
                 if any(not isinstance(v, int) or v < 0 for v in vals.values()) or sum(vals.values()) != total:
                     raise ValueError(f"{variable} {code}: partition {sum(vals.values())} != total {total}")
-                if total <= 0:          # municipality without permanent residents -> stays 'no data'
+                if total <= 0:          # nobody counted (see docstring) -> stays 'no data'
                     target(unit, code, r["name"], names, lau_to_nuts3)
-                    print(f"{variable}: {code} {r['name']} has no population")
+                    empty.append(code)
                     continue
                 for c, v in vals.items():
                     per_cat[c] = per_cat.get(c, 0) + v
@@ -137,6 +142,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
                               variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                          for c, v in agg.items() if v]
             sums[unit] = per_cat
+        if empty:
+            print(f"{variable}: {len(empty)} territories with total 0, e.g. {empty[:3]}")
         if not sums["SR"] == sums["KR"] == sums["OB"]:
             raise ValueError(f"{variable}: regions or municipalities do not add up to the country")
     covered = {(r["variable"], r["region_id"]) for r in rows}

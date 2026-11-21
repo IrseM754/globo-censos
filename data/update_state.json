@@ -318,17 +318,22 @@
   },
   "slovensko/susr_census2021": {
     "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_KR.json": {
-      "checked": "2026-11-20T01:43:03Z",
+      "checked": "2026-11-21T00:39:04Z",
       "fingerprint": "sha256:51514c105f9e7263",
       "since": "2026-11-20T01:43:03Z"
     },
+    "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_12_SR_SK0_KR.json": {
+      "checked": "2026-11-21T00:39:04Z",
+      "fingerprint": "sha256:cff69aa290b8d1e8",
+      "since": "2026-11-21T00:39:04Z"
+    },
     "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json": {
-      "checked": "2026-11-20T01:43:03Z",
+      "checked": "2026-11-21T00:39:04Z",
       "fingerprint": "sha256:7fab75602cf0b13f",
       "since": "2026-11-20T01:43:03Z"
     },
     "hash:https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json": {
-      "checked": "2026-11-20T01:43:03Z",
+      "checked": "2026-11-21T00:39:04Z",
       "fingerprint": "sha256:20f5c89c75aeedf9",
       "since": "2026-11-20T01:43:03Z"
     },

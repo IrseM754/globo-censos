@@ -156,6 +156,7 @@ sources:
     - {kind: http, url: "https://csu.gov.cz/docs/107508/4250766c-69e6-3845-0eb4-580f7a692558/sldb2021_vira.csv?version=2.0"}
   slovensko/susr_census2021:   # load-balanced servers give different ETag/Last-Modified for the same file -> content hash
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_11_SR_SK0_KR.json"}
+    - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_12_SR_SK0_KR.json"}
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json"}
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json"}
   magyarorszag/ksh_census2022:
