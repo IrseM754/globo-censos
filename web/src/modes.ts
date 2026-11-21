@@ -34,10 +34,47 @@ export const US_MODES: MapMode[] = [
   { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020", note: "note.usrc2020" },
 ];
 
-/** Modes available for Europe (Eurostat Census 2021 hub, NUTS regions). */
+/**
+ * Modes available for Europe: the Eurostat Census 2021 hub (NUTS regions) and the national
+ * censuses and registers (each country where it publishes the variable, `no data` elsewhere).
+ * National country of birth / citizenship by country are their own modes ("__national"),
+ * never merged with the Eurostat ones. The exact variable and source of each region are in
+ * the detail panel (source notes).
+ */
 export const EUROPE_MODES: MapMode[] = [
   { key: "culture__country_of_birth", kind: "birthplace", label: "mode.eu.birthplace", variableLabel: "variable.cens_21cob_r3" },
+  { key: "culture__country_of_birth__national", kind: "birthplace", label: "mode.eu.nat.country_of_birth", variableLabel: "variable.eu.nat.country_of_birth" },
+  { key: "culture__place_of_birth", kind: "birthplace", label: "mode.eu.nat.place_of_birth", variableLabel: "variable.eu.nat.place_of_birth" },
+  { key: "culture__ethnicity", kind: "ethnicity", label: "mode.eu.nat.ethnicity", variableLabel: "variable.eu.nat.ethnicity" },
+  { key: "culture__second_ethnicity", kind: "ethnicity", label: "mode.eu.nat.second_ethnicity", variableLabel: "variable.eu.nat.second_ethnicity" },
   { key: "culture__citizenship_country", kind: "nationality", label: "mode.eu.citizenship", variableLabel: "variable.cens_21ctz_r3" },
+  { key: "culture__citizenship_country__national", kind: "nationality", label: "mode.eu.nat.citizenship_country", variableLabel: "variable.eu.nat.citizenship_country" },
+  { key: "culture__citizenship", kind: "nationality", label: "mode.eu.nat.citizenship", variableLabel: "variable.eu.nat.citizenship" },
+  { key: "language__mother_tongue", kind: "language", label: "mode.eu.nat.mother_tongue", variableLabel: "variable.eu.nat.mother_tongue" },
+  { key: "language__language_at_home", kind: "language", label: "mode.eu.nat.language_at_home", variableLabel: "variable.eu.nat.language_at_home" },
+  { key: "language__language_usually_spoken", kind: "language", label: "mode.eu.nat.language_usually_spoken", variableLabel: "variable.eu.nat.language_usually_spoken" },
+  { key: "language__main_language", kind: "language", label: "mode.eu.nat.main_language", variableLabel: "variable.eu.nat.main_language" },
+  { key: "language__registered_language", kind: "language", label: "mode.eu.nat.registered_language", variableLabel: "variable.eu.nat.registered_language" },
+  { key: "religion__religion", kind: "religion", label: "mode.eu.nat.religion", variableLabel: "variable.eu.nat.religion" },
+];
+
+/** Canada (Census 2021, Census Profile by census division). */
+export const CANADA_MODES: MapMode[] = [
+  { key: "culture__immigrant_place_of_birth", kind: "birthplace", label: "mode.ca.immigrant_place_of_birth", variableLabel: "variable.ca.immigrant_place_of_birth" },
+  { key: "culture__ethnic_origin", kind: "ethnicity", label: "mode.ca.ethnic_origin", variableLabel: "variable.ca.ethnic_origin" },
+  { key: "culture__visible_minority", kind: "ethnicity", label: "mode.ca.visible_minority", variableLabel: "variable.ca.visible_minority" },
+  { key: "culture__citizenship", kind: "nationality", label: "mode.ca.citizenship", variableLabel: "variable.ca.citizenship" },
+  { key: "language__mother_tongue", kind: "language", label: "mode.ca.mother_tongue", variableLabel: "variable.ca.mother_tongue" },
+  { key: "religion__religion", kind: "religion", label: "mode.ca.religion", variableLabel: "variable.ca.religion" },
+];
+
+/** United Kingdom (Census 2021: ONS England & Wales, NISRA Northern Ireland; Scotland pending, Q30). */
+export const UK_MODES: MapMode[] = [
+  { key: "culture__country_of_birth", kind: "birthplace", label: "mode.uk.country_of_birth", variableLabel: "variable.uk.country_of_birth" },
+  { key: "culture__ethnicity", kind: "ethnicity", label: "mode.uk.ethnicity", variableLabel: "variable.uk.ethnicity" },
+  { key: "culture__passports_held", kind: "nationality", label: "mode.uk.passports_held", variableLabel: "variable.uk.passports_held" },
+  { key: "language__main_language", kind: "language", label: "mode.uk.main_language", variableLabel: "variable.uk.main_language" },
+  { key: "religion__religion", kind: "religion", label: "mode.uk.religion", variableLabel: "variable.uk.religion" },
 ];
 
 export interface PaintProps {

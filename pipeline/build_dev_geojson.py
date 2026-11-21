@@ -1,13 +1,32 @@
 r"""Build the development GeoJSON used by the web UI while PMTiles are unavailable.
 
-Joins the geometry of an area's level (US counties/states, Europe NUTS0/2/3) with every
-mode of that level from data/processed/ and writes web/public/dev/<area>_<level>.geojson
-(git-ignored; regenerate with this script).
-Coordinates are rounded to 3 decimals (~100 m) to keep the county file small; this is
-for development only, the real tiles come from build_tiles.py.
+Joins the geometry of an area's level with every mode of that level from data/processed/
+and writes web/public/dev/<area>_<level>.geojson (git-ignored; regenerate with this script).
+
+Areas (see web/src/areas.ts):
+  us       counties / states (ACS, ASARB)
+  canada   census divisions (StatCan Census Profile 2021)
+  uk       local authorities (LAD April 2023) / ITL1 regions (ONS England & Wales, NISRA)
+  europe   NUTS3 / NUTS2 / country (Eurostat Census 2021 hub + national censuses and
+           registers) and municipalities (LAU 2024 plus the derived boundaries of merged
+           municipalities and the Kosovo municipalities)
+
+Every national source file covers the whole geometry and marks the regions outside its
+country as `no data`. Several national sources are merged into one property per mode:
+for each region the source with data wins; two sources with data for the same region and
+mode is an error (nothing is ever mixed or estimated).
+
+National variables that also exist in the Eurostat hub (country of birth, citizenship by
+country) get their own mode key "<layer>__<variable>__national": they come from different
+sources and years, so they are separate map modes (Paradox style), never merged with the
+Eurostat ones.
+
+The municipal level only keeps the municipalities that have data in some mode (Europe has
+~98 000 LAU), and geometries are simplified (~100 m) and rounded to 3 decimals: this is for
+development only, the real tiles come from build_tiles.py.
 
 Usage:
-  .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_state us_county europe_NUTS0 europe_NUTS2 europe_NUTS3 ...]
+  .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU ...]
 """
 from __future__ import annotations
 
@@ -22,16 +41,53 @@ import schema  # noqa: E402
 from build_tiles import build_geojson  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+PROCESSED = ROOT / "data" / "processed"
+BOUNDARIES = ROOT / "data" / "boundaries"
 OUT_DIR = ROOT / "web" / "public" / "dev"
 
-# area -> (glob of processed files, level -> geometry file)
-AREAS = {
-    "us": ("eeuu_*", {"state": "CB2024_state.geojson", "county": "CB2024_county.geojson"}),
-    "europe": (
-        "europa_eurostat_*",
-        {"NUTS0": "NUTS2024.geojson", "NUTS2": "NUTS2024.geojson", "NUTS3": "NUTS2024.geojson"},
-    ),
+NON_EUROPE = ("eeuu_", "canada_", "uk_")
+EUROSTAT_PREFIX = "europa_eurostat_"
+# Variables published both by the Eurostat hub and by national sources.
+EUROSTAT_VARIABLES = {"country_of_birth", "citizenship_country"}
+NATIONAL_SUFFIX = "__national"
+
+# area -> level -> list of (geometry file, boundary_version or None = any).
+# A level with several geometry files (municipalities) keeps, from each file, only the
+# features whose boundary version has data.
+AREAS: dict[str, dict] = {
+    "us": {
+        "files": lambda p: p.name.startswith("eeuu_"),
+        "levels": {"county": [("CB2024_county.geojson", None)], "state": [("CB2024_state.geojson", None)]},
+    },
+    "canada": {
+        "files": lambda p: p.name.startswith("canada_"),
+        "levels": {"census_division": [("CA2021_census_division.geojson", None)]},
+    },
+    "uk": {
+        "files": lambda p: p.name.startswith("uk_"),
+        "levels": {
+            "local_authority": [("UKLAD2023.geojson", None)],
+            "ITL1": [("UKITL2021.geojson", None)],
+        },
+    },
+    "europe": {
+        "files": lambda p: not p.name.startswith(NON_EUROPE),
+        "levels": {
+            "NUTS0": [("NUTS2024.geojson", None)],
+            "NUTS2": [("NUTS2024.geojson", None)],
+            "NUTS3": [("NUTS2024.geojson", None)],
+            "LAU": [
+                ("LAU2024.geojson", "LAU2024"),
+                ("LVMERGE2025.geojson", "LVMERGE2025"),
+                ("FIMERGE2026.geojson", "FIMERGE2026"),
+                ("CHMERGE2025.geojson", "CHMERGE2025"),
+                ("XKMUN2017.geojson", "XKMUN2017"),
+            ],
+        },
+    },
 }
+# Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU).
+LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}}
 
 
 def _round(coords, nd=3):
@@ -40,28 +96,94 @@ def _round(coords, nd=3):
     return [_round(c, nd) for c in coords]
 
 
-def build_level(area: str, level: str) -> Path:
-    pattern, geoms = AREAS[area]
+def load_level_data(area: str, level: str) -> pd.DataFrame:
+    """All rows of an area's sources at a level, with national/Eurostat keys separated."""
+    levels = LEVEL_ALIASES.get((area, level), {level})
     frames = []
-    for path in sorted((ROOT / "data" / "processed").glob(pattern)):
+    for path in sorted(PROCESSED.glob("*")):
+        if path.suffix not in (".csv", ".parquet") or not AREAS[area]["files"](path):
+            continue
         df = schema.coerce(schema.read_table(path))
-        frames.append(df[df["level"] == level])
-    data = pd.concat(frames, ignore_index=True)
-    geometry = json.loads((ROOT / "data" / "boundaries" / geoms[level]).read_text(encoding="utf-8"))
-    # Single-file geometries (NUTS) hold every level: keep only this one.
-    geometry["features"] = [f for f in geometry["features"] if f["properties"].get("level", level) == level]
-    for f in geometry["features"]:
-        f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
-    gj = build_geojson(geometry, data)
+        df = df[df["level"].isin(levels)].copy()
+        if df.empty:
+            continue
+        if area == "europe" and not path.name.startswith(EUROSTAT_PREFIX):
+            clash = df["variable"].isin(EUROSTAT_VARIABLES)
+            df.loc[clash, "variable"] = df.loc[clash, "variable"] + NATIONAL_SUFFIX
+        frames.append(df)
+    return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=schema.COLUMNS)
+
+
+def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
+    """One source per (boundary, region, layer, variable): drop `no data` rows when another
+    source has data for that region and mode; fail if two sources have data."""
+    if df.empty:
+        return df
+    keys = ["boundary_version", "region_id", "layer", "variable"]
+    df = df.copy()
+    df["_nodata"] = df["category"] == schema.NO_DATA_CATEGORY
+    per_source = df.groupby(keys + ["source_id"], observed=True)["_nodata"].all().reset_index()
+    with_data = per_source[~per_source["_nodata"]]
+    dup = with_data.groupby(keys, observed=True)["source_id"].nunique()
+    dup = dup[dup > 1]
+    if not dup.empty:
+        raise ValueError(f"several sources with data for the same region and mode: {dup.head(10).to_dict()}")
+    has_data = with_data[keys].drop_duplicates().assign(_has=True)
+    df = df.merge(has_data, on=keys, how="left")
+    df["_has"] = df["_has"].eq(True)
+    df = df[~(df["_has"] & df["_nodata"])]
+    # Several sources all without data: keep a single `no data` marker.
+    df = df.drop_duplicates(subset=keys + ["category"], keep="first")
+    return df.drop(columns=["_nodata", "_has"])
+
+
+def _simplify(feature: dict, tolerance: float) -> None:
+    from shapely.geometry import mapping, shape
+
+    geom = shape(feature["geometry"]).simplify(tolerance, preserve_topology=True)
+    if not geom.is_empty:
+        feature["geometry"] = mapping(geom)
+
+
+def regions_with_data(df: pd.DataFrame) -> set[tuple[str, str]]:
+    real = df[df["category"] != schema.NO_DATA_CATEGORY]
+    return set(zip(real["boundary_version"].astype(str), real["region_id"].astype(str)))
+
+
+def build_level(area: str, level: str) -> Path:
+    data = load_level_data(area, level)
+    geoms = AREAS[area]["levels"][level]
+    multi = len(geoms) > 1
+    keep = None
+    if multi:
+        # Drop the (many) regions without data in any mode before merging: they are not drawn.
+        keep = regions_with_data(data)
+        pairs = pd.Series(list(zip(data["boundary_version"].astype(str), data["region_id"].astype(str))), index=data.index)
+        data = data[pairs.isin(keep)]
+    data = merge_sources(data)
+    features = []
+    for file, version in geoms:
+        geometry = json.loads((BOUNDARIES / file).read_text(encoding="utf-8"))
+        feats = [f for f in geometry["features"] if f["properties"].get("level", level) in LEVEL_ALIASES.get((area, level), {level})]
+        part = data
+        if version is not None:
+            part = data[data["boundary_version"].astype(str) == version]
+            feats = [f for f in feats if (version, str(f["properties"]["region_id"])) in keep]
+        for f in feats:
+            if multi:
+                _simplify(f, 0.001)
+            f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
+        features += build_geojson({"type": "FeatureCollection", "features": feats}, part)["features"]
+    gj = {"type": "FeatureCollection", "features": features}
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{out} ({len(gj['features'])} features, {out.stat().st_size / 1e6:.1f} MB)")
+    print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB)")
     return out
 
 
 def main(argv: list[str]) -> int:
-    targets = argv or [f"{a}_{lvl}" for a, (_, geoms) in AREAS.items() for lvl in geoms]
+    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]]
     for target in targets:
         area, level = target.split("_", 1)
         build_level(area, level)

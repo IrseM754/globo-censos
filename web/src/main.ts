@@ -16,6 +16,8 @@ import { dataConfig, devGeojsonUrl } from "./data-urls";
 import { MODE_KINDS, paintFor, type MapMode } from "./modes";
 import { familiesFor } from "./palette";
 import { AREAS, type Area } from "./areas";
+import { categoryLabel, modeVariable } from "./categories";
+import { notesFor } from "./source-notes";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -328,7 +330,8 @@ function renderLegend(legend: HTMLElement): void {
 
 function showDetail(props: Record<string, unknown>): void {
   const box = detailBox;
-  const model = panelModel(props[currentMode.key]);
+  const variable = modeVariable(currentMode.key);
+  const model = panelModel(props[currentMode.key], (sid, c) => categoryLabel(sid, variable, c));
   const el = (tag: string, text?: string): HTMLElement => {
     const e = document.createElement(tag);
     if (text !== undefined) e.textContent = text;
@@ -345,7 +348,9 @@ function showDetail(props: Record<string, unknown>): void {
   if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
   if (model.sourceId) add(t("panel.source"), model.sourceId);
   box.append(dl);
-  if (currentMode.note) box.append(el("p", t(currentMode.note)));
+  const notes = notesFor(model.sourceId, variable, currentLevel.id, String(props.region_id ?? ""));
+  if (currentMode.note && !notes.includes(currentMode.note)) notes.unshift(currentMode.note);
+  for (const note of notes) box.append(el("p", t(note)));
   if (model.noData) {
     box.append(el("p", t("panel.nodata")));
   } else {

@@ -22,7 +22,11 @@ export function formatShare(share: number): string {
   return `${(share * 100).toFixed(1)} %`;
 }
 
-export function panelModel(raw: unknown): PanelModel {
+/**
+ * `label` turns a published category into its display name (English, see categories.ts);
+ * the order and the values are never changed.
+ */
+export function panelModel(raw: unknown, label: (sourceId: string, category: string) => string = (_s, c) => c): PanelModel {
   const p = parsePayload(raw);
   if (!p || p.nodata || !p.cats) {
     return { year: p?.year ?? null, sourceId: p?.source_id ?? null, noData: true, rows: [] };
@@ -32,7 +36,7 @@ export function panelModel(raw: unknown): PanelModel {
     sourceId: p.source_id,
     noData: false,
     rows: p.cats.map(([category, share, value]) => ({
-      category,
+      category: label(p.source_id, category),
       share: formatShare(share),
       value: Math.round(value).toLocaleString("en-US"),
     })),

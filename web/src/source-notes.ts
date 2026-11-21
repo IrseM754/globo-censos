@@ -1,0 +1,84 @@
+/**
+ * Caveats shown in the detail panel for the source of the clicked region. Modes pool the
+ * national sources of several countries (e.g. "Ethnicity" in Europe), so the note depends
+ * on the region's source, variable and level rather than on the mode alone.
+ * Design table, easy to edit: texts live in i18n/en.json.
+ */
+import type { MessageKey } from "./i18n";
+
+export interface SourceNote {
+  source: string;
+  /** Census variable (without the "__national" suffix); all variables when absent. */
+  variable?: string;
+  /** Geographic level id (as in levels.ts); all levels when absent. */
+  level?: string;
+  /** Only for regions whose id starts with this prefix. */
+  regionPrefix?: string;
+  note: MessageKey;
+}
+
+export const SOURCE_NOTES: SourceNote[] = [
+  { source: "eeuu/asarb_usrc2020", note: "note.usrc2020" },
+  { source: "severna_makedonija/makstat_census2021", level: "NUTS3", note: "note.makstat2021_nuts3" },
+  { source: "eslovenia/surs_census2002", level: "NUTS3", note: "note.surs2002_regions" },
+  { source: "eslovenia/surs_census2002", level: "NUTS3", note: "note.surs2002_nuts3" },
+  { source: "bih/bhas_census2013", note: "note.bhas2013" },
+  { source: "albania/instat_census2023", note: "note.instat2023" },
+  { source: "balgariya/nsi_census2021", note: "note.nsi2021" },
+  { source: "latvija/csp_census2011", note: "note.csp2011_language" },
+  { source: "latvija/csp_register", regionPrefix: "LV_0038001", note: "note.lvmerge2025" },
+  { source: "romania/ins_census2021", note: "note.ins2021" },
+  { source: "kosovo/kas_census2024", note: "note.kas2024" },
+  { source: "canada/census2021_profile", variable: "ethnic_origin", note: "note.statcan2021_ethnic_origin" },
+  { source: "canada/census2021_profile", variable: "visible_minority", note: "note.statcan2021_visible_minority" },
+  { source: "canada/census2021_profile", variable: "mother_tongue", note: "note.statcan2021_mother_tongue" },
+  { source: "canada/census2021_profile", variable: "religion", note: "note.statcan2021_religion" },
+  { source: "canada/census2021_profile", variable: "citizenship", note: "note.statcan2021_citizenship" },
+  { source: "canada/census2021_profile", variable: "immigrant_place_of_birth", note: "note.statcan2021_immigrant_place_of_birth" },
+  { source: "polska/gus_census2021", variable: "ethnicity", note: "note.gus2021_ethnicity" },
+  { source: "polska/gus_census2021", variable: "language_at_home", note: "note.gus2021_language_at_home" },
+  { source: "polska/gus_census2021", variable: "religion", note: "note.gus2021_religion" },
+  { source: "cesko/czso_census2021", variable: "ethnicity", note: "note.czso2021_ethnicity" },
+  { source: "cesko/czso_census2021", variable: "mother_tongue", note: "note.czso2021_mother_tongue" },
+  { source: "cesko/czso_census2021", variable: "religion", note: "note.czso2021_religion" },
+  { source: "slovensko/susr_census2021", note: "note.susr2021" },
+  { source: "slovensko/susr_census2021", variable: "second_ethnicity", note: "note.susr2021_second_ethnicity" },
+  { source: "slovensko/susr_census2021", level: "NUTS2", note: "note.susr2021_nuts2" },
+  { source: "magyarorszag/ksh_census2022", variable: "ethnicity", note: "note.ksh2022_ethnicity" },
+  { source: "magyarorszag/ksh_census2022", variable: "mother_tongue", note: "note.ksh2022_mother_tongue" },
+  { source: "magyarorszag/ksh_census2022", variable: "language_at_home", note: "note.ksh2022_language_at_home" },
+  { source: "magyarorszag/ksh_census2022", variable: "religion", note: "note.ksh2022_religion" },
+  { source: "eire/cso_saps2022", note: "note.cso2022_saps" },
+  { source: "switzerland/bfs_statpop", note: "note.bfs_statpop" },
+  { source: "switzerland/bfs_structural_survey", variable: "main_language", note: "note.bfs_se_main_language" },
+  { source: "switzerland/bfs_structural_survey", variable: "religion", note: "note.bfs_se_religion" },
+  { source: "lietuva/lsd_census2021", note: "note.lsd2021" },
+  { source: "suomi/statfi_vaerak", variable: "registered_language", note: "note.statfi_language" },
+  { source: "suomi/statfi_vaerak", variable: "citizenship_country", note: "note.statfi_municipal" },
+  { source: "suomi/statfi_vaerak", variable: "country_of_birth", note: "note.statfi_municipal" },
+  { source: "suomi/statfi_vaerak", variable: "religion", note: "note.statfi_religion" },
+  { source: "uk/ons_census2021_ew", note: "note.ons2021_ew" },
+  { source: "uk/ons_census2021_ew", variable: "main_language", note: "note.ons2021_ew_main_language" },
+  { source: "uk/ons_census2021_ew", variable: "passports_held", note: "note.ons2021_ew_passports_held" },
+  { source: "uk/nisra_census2021", note: "note.nisra2021" },
+  { source: "uk/nisra_census2021", variable: "passports_held", note: "note.nisra2021_passports_held" },
+];
+
+/** Note keys that apply to a region's payload, in table order, without repeats. */
+export function notesFor(
+  sourceId: string | null | undefined,
+  variable: string,
+  level: string,
+  regionId = "",
+): MessageKey[] {
+  if (!sourceId) return [];
+  const out: MessageKey[] = [];
+  for (const n of SOURCE_NOTES) {
+    if (n.source !== sourceId) continue;
+    if (n.variable && n.variable !== variable) continue;
+    if (n.level && n.level !== level) continue;
+    if (n.regionPrefix && !regionId.startsWith(n.regionPrefix)) continue;
+    if (!out.includes(n.note)) out.push(n.note);
+  }
+  return out;
+}

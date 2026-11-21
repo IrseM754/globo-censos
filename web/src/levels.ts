@@ -26,6 +26,19 @@ export const EUROPE_LEVELS: GeoLevel[] = [
   { id: "NUTS3", label: "level.eu.nuts3", priority: true, file: "europe_NUTS3" },
   { id: "NUTS2", label: "level.eu.nuts2", priority: false, file: "europe_NUTS2" },
   { id: "NUTS0", label: "level.eu.nuts0", priority: false, file: "europe_NUTS0" },
+  /** Municipalities (LAU 2024, merged-municipality boundaries, Kosovo municipalities) of the national sources. */
+  { id: "LAU", label: "level.eu.lau", priority: false, file: "europe_LAU" },
+];
+
+/** Canada: census divisions (the Census Profile used has no province rows). */
+export const CANADA_LEVELS: GeoLevel[] = [
+  { id: "census_division", label: "level.ca.census_division", priority: true, file: "canada_census_division" },
+];
+
+/** United Kingdom (Q25 = A): local authorities (April 2023) as priority, ITL1 regions. */
+export const UK_LEVELS: GeoLevel[] = [
+  { id: "local_authority", label: "level.uk.local_authority", priority: true, file: "uk_local_authority" },
+  { id: "ITL1", label: "level.uk.itl1", priority: false, file: "uk_ITL1" },
 ];
 
 export function defaultLevel(levels: GeoLevel[]): GeoLevel {

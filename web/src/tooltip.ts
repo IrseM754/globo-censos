@@ -9,6 +9,7 @@ import { classifyRegion } from "./styling.ts";
 import { parsePayload, type MapMode } from "./modes.ts";
 import { residualFor } from "./palette.ts";
 import { formatShare } from "./panel.ts";
+import { categoryLabel, modeVariable } from "./categories.ts";
 
 /** "census 2021", "population register, 1 Jan 2026"... for a source and year. */
 export function sourceKind(sourceId: string | null | undefined, year: number | null | undefined): string {
@@ -33,6 +34,6 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const style = classifyRegion(payload, 0.1, residualFor(mode.key));
   const detail = style.kind === "nodata"
     ? t("legend.nodata")
-    : `${t("tooltip.largest")}: ${style.primary} ${formatShare(style.primaryShare)}`;
+    : `${t("tooltip.largest")}: ${categoryLabel(payload?.source_id, modeVariable(mode.key), style.primary)} ${formatShare(style.primaryShare)}`;
   return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail };
 }
