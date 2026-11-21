@@ -371,3 +371,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `901ddc4` (check-updates), `28e4049` (despliegue) y este registro. Validador verde (hook), tests web 33/33.
 - Problemas: ninguno serio (en Git Bash `VITE_BASE=/globe/` se convierte en ruta de Windows; con `MSYS_NO_PATHCONV=1` sale bien, no afecta a PowerShell ni a Cloudflare). `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
 - Estado: queda `[ ]` libre: «Interfaz de los países de la Fase 5» (Fase 4). Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Q30), publicar el despliegue (usuario).
+
+### 2026-11-21 03:35 — turno nocturno (tarea programada) · 1 tarea
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q30 siguen ABIERTAS).
+- **Fase 4 · Interfaz de los países de la Fase 5**: áreas Canadá y Reino Unido; Europa con 12 modos nacionales además de los 2 de Eurostat (país de nacimiento y ciudadanía por país nacionales como modos `__national` propios) y nivel «Municipality» (21 064 municipios con datos). `build_dev_geojson.py` fusiona las fuentes nacionales por modo (sin conflictos). Nombres ingleses de categorías en panel/tooltip y notas por fuente de la región clicada. Tests web 38/38, pytest 137/137, build OK, validador verde (hook).
+- Tarea nueva `[ ]`: paleta por familias de los países de la Fase 5 (decisión de diseño, para la próxima sesión).
+- Commits: `4773da1` (interfaz) y este registro.
+- Problemas: el arranque de la vista previa se denegó otra vez → **sin verificación visual** (revisar con `npm --prefix web run dev` tras regenerar `pipeline/build_dev_geojson.py`). La primera generación del GeoJSON municipal pasaba de 10 min; se optimizó descartando antes los municipios sin datos (6 min). `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual). No se empezó otra tarea para no solaparse con la sesión de las 04:30.
+- Estado: queda `[ ]` libre: «Paleta por familias de los países de la Fase 5» (Fase 4). Bloqueadas: prueba de punta a punta (Docker), Reino Unido (Q30), publicar el despliegue (usuario).
