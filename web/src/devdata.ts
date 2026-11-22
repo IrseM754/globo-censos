@@ -1,0 +1,125 @@
+/**
+ * Development GeoJSON on the map without re-sending it on every repaint (Phase 0b, R6). Pure module.
+ *
+ * Before: every repaint (mode change, threshold drag, level switch) called `setData` with the whole
+ * collection: geometry plus one JSON string per mode and region (the full census breakdown), so tens
+ * of MB were structured-cloned to the MapLibre worker and re-tiled each time.
+ *
+ * Now:
+ *  - `splitCollection` keeps the breakdowns on the main thread (`payloads[i]`) and gives MapLibre a
+ *    slim copy once per level: geometry, a numeric feature id and only the paint properties.
+ *  - `paintDiff` compares the new paint of every feature with what the worker already has and returns
+ *    only the changed features as a `GeoJSONSource.updateData` diff (no geometry).
+ *  - Overlapping boundary versions (European NUTS 2021/2024, versions.ts) are all in the slim copy;
+ *    the property `v` (1 = drawn in the current mode) is part of the paint and the layers filter on it.
+ *  - `PayloadCache` parses each breakdown string at most once.
+ */
+import type { ModePayload } from "./styling.ts";
+
+export interface FeaturePaint {
+  fill: string;
+  pattern: string;
+  hatchOpacity: number;
+  /** 1 when the feature is drawn in the current mode (its boundary version), else 0. */
+  v: number;
+}
+
+export interface SlimFeature {
+  type: "Feature";
+  id: number;
+  geometry: unknown;
+  properties: FeaturePaint;
+}
+
+export interface SourceFeature {
+  type: "Feature";
+  geometry: unknown;
+  properties: Record<string, unknown>;
+}
+
+export interface SplitCollection {
+  /** What MapLibre gets (sent once per level). */
+  slim: { type: "FeatureCollection"; features: SlimFeature[] };
+  /** Full properties (names, ids, mode breakdowns) by feature id, kept on the main thread. */
+  payloads: Record<string, unknown>[];
+}
+
+export const EMPTY_PAINT: FeaturePaint = { fill: "rgba(0,0,0,0)", pattern: "", hatchOpacity: 0, v: 0 };
+
+export function splitCollection(features: SourceFeature[]): SplitCollection {
+  const slim: SlimFeature[] = [];
+  const payloads: Record<string, unknown>[] = [];
+  features.forEach((f, i) => {
+    slim.push({ type: "Feature", id: i, geometry: f.geometry, properties: { ...EMPTY_PAINT } });
+    payloads.push(f.properties);
+  });
+  return { slim: { type: "FeatureCollection", features: slim }, payloads };
+}
+
+export interface PropertyDiff {
+  id: number;
+  addOrUpdateProperties: { key: keyof FeaturePaint; value: string | number }[];
+}
+
+const KEYS: (keyof FeaturePaint)[] = ["fill", "pattern", "hatchOpacity", "v"];
+
+/**
+ * Changed properties of every feature whose paint differs from `current`; updates `current` in place
+ * so it keeps mirroring what the worker holds.
+ */
+export function paintDiff(current: FeaturePaint[], next: FeaturePaint[]): PropertyDiff[] {
+  const out: PropertyDiff[] = [];
+  for (let i = 0; i < next.length; i++) {
+    const a = current[i];
+    const b = next[i];
+    const changed = KEYS.filter((k) => a[k] !== b[k]).map((k) => ({ key: k, value: b[k] }));
+    if (changed.length) {
+      out.push({ id: i, addOrUpdateProperties: changed });
+      current[i] = { ...b };
+    }
+  }
+  return out;
+}
+
+/** Parsed mode breakdowns, one parse per (feature, mode). */
+export class PayloadCache {
+  private cache = new Map<string, ModePayload | null>();
+
+  get(featureId: number, modeKey: string, raw: unknown): ModePayload | null {
+    const key = `${featureId}|${modeKey}`;
+    let hit = this.cache.get(key);
+    if (hit === undefined) {
+      hit = parse(raw);
+      this.cache.set(key, hit);
+    }
+    return hit;
+  }
+}
+
+/**
+ * Paint of every feature of a collection for one mode. `version` = boundary version drawn in this
+ * mode (null when the collection has a single geometry); `paint` turns a parsed breakdown (or null)
+ * into fill / pattern / hatch opacity.
+ */
+export function computePaint(
+  payloads: Record<string, unknown>[],
+  cache: PayloadCache,
+  modeKey: string,
+  version: string | null,
+  paint: (payload: ModePayload | null) => Omit<FeaturePaint, "v">,
+): FeaturePaint[] {
+  return payloads.map((props, i) => {
+    if (version !== null && props.boundary_version !== version) return { ...EMPTY_PAINT };
+    return { ...paint(cache.get(i, modeKey, props[modeKey])), v: 1 };
+  });
+}
+
+function parse(raw: unknown): ModePayload | null {
+  if (raw == null) return null;
+  if (typeof raw !== "string") return raw as ModePayload;
+  try {
+    return JSON.parse(raw) as ModePayload;
+  } catch {
+    return null;
+  }
+}

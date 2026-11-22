@@ -28,7 +28,8 @@ import {
 } from "./world";
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
-import { visibleFeatures } from "./versions";
+import { versionFor } from "./versions";
+import { PayloadCache, computePaint, paintDiff, splitCollection, type FeaturePaint, type SplitCollection } from "./devdata";
 import { hasNonNativeView, mix, nonNativePaint, rampPosition } from "./nonnative";
 import { NON_NATIVE_RAMP } from "./palette";
 import {
@@ -124,22 +125,37 @@ interface DevCollection {
   default_version?: string;
   mode_versions?: Record<string, string>;
 }
+/** A loaded development GeoJSON: version info, slim copy for MapLibre, breakdowns kept here (R6, devdata.ts). */
+interface LoadedCollection {
+  meta: { default_version?: string; mode_versions?: Record<string, string>; features: [] };
+  split: SplitCollection;
+  cache: PayloadCache;
+}
 /** Development GeoJSON per file stem, loaded once and kept (switching back is instant). */
-const collections = new Map<string, Promise<DevCollection>>();
-function loadCollection(file: string): Promise<DevCollection> {
+const collections = new Map<string, Promise<LoadedCollection>>();
+function loadCollection(file: string): Promise<LoadedCollection> {
   let p = collections.get(file);
   if (!p) {
-    p = fetch(devGeojsonUrl(file, DATA)).then((r) => r.json() as Promise<DevCollection>);
+    p = fetch(devGeojsonUrl(file, DATA))
+      .then((r) => r.json() as Promise<DevCollection>)
+      .then((col) => ({
+        meta: { default_version: col.default_version, mode_versions: col.mode_versions, features: [] },
+        split: splitCollection(col.features),
+        cache: new PayloadCache(),
+      }));
     collections.set(file, p);
   }
   return p;
 }
-/** A layer on the map: MapLibre source id (also the prefix of its layer ids), spec and loaded data. */
+/** A layer on the map: MapLibre source id (also the prefix of its layer ids), spec, data and the paint the worker holds. */
 interface DrawnLayer {
   id: string;
   spec: LayerSpec;
-  data: DevCollection;
+  data: LoadedCollection;
+  state: FeaturePaint[];
 }
+// R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
+const PERF = new URLSearchParams(location.search).has("perf");
 let drawn: DrawnLayer[] = [];
 const registered = new Set<string>();
 
@@ -151,24 +167,25 @@ function ensurePattern(id: string, color: string, level: number): void {
 
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
+  const t0 = performance.now();
+  const key = currentMode.key;
+  const nonNative = nonNativeActive();
+  let changed = 0;
   for (const d of drawn) {
-    const features = visibleFeatures(d.data, currentMode.key);
-    for (const f of features) {
-      const raw = f.properties?.[currentMode.key];
-      const p = (nonNativeActive() && nonNativePaint(raw, threshold, currentMode.key)) || paintFor(raw, threshold, currentMode.key);
+    const next = computePaint(d.data.split.payloads, d.data.cache, key, versionFor(d.data.meta, key), (payload) => {
+      const p = (nonNative && nonNativePaint(payload, threshold, key)) || paintFor(payload, threshold, key);
       if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
-      Object.assign(f.properties!, {
-        fill: p.fill,
-        pattern: p.pattern,
-        hatchOpacity: p.hatchOpacity,
-      });
-    }
-    (map.getSource(d.id) as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features } as Parameters<GeoJSONSource["setData"]>[0]);
+      return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity };
+    });
+    // Only the changed paint properties go to the worker; the geometry was sent once (addRegionLayers).
+    const update = paintDiff(d.state, next);
+    changed += update.length;
+    if (update.length) void (map.getSource(d.id) as GeoJSONSource | undefined)?.updateData({ update });
   }
+  if (PERF) console.info(`[perf] repaint ${key}: ${changed} features changed, ${(performance.now() - t0).toFixed(1)} ms`);
 }
 
-// Performance: dragging the threshold slider fires many input events; repaint (which re-sends the whole
-// GeoJSON to the worker) at most once per animation frame.
+// Performance: dragging the threshold slider fires many input events; repaint at most once per animation frame.
 let repaintQueued = false;
 function scheduleRepaint(): void {
   if (repaintQueued) return;
@@ -194,17 +211,20 @@ function labelledGroup(titleText: string, titleClass: string, titleTag = "div"):
   return group;
 }
 
-function addRegionLayers(id: string): void {
-  map.addSource(id, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-  map.addLayer({ id: `${id}-fill`, type: "fill", source: id, paint: { "fill-color": ["get", "fill"] } });
+function addRegionLayers(d: DrawnLayer): void {
+  const id = d.id;
+  // Geometry goes to the worker once per level; later repaints only send property diffs (R6).
+  map.addSource(id, { type: "geojson", data: d.data.split.slim as Parameters<GeoJSONSource["setData"]>[0] });
+  const shown: ExpressionSpecification = ["==", ["get", "v"], 1];
+  map.addLayer({ id: `${id}-fill`, type: "fill", source: id, filter: shown, paint: { "fill-color": ["get", "fill"] } });
   map.addLayer({
     id: `${id}-hatch`,
     type: "fill",
     source: id,
-    filter: ["!=", ["get", "pattern"], ""],
+    filter: ["all", shown, ["!=", ["get", "pattern"], ""]],
     paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
   });
-  map.addLayer({ id: `${id}-outline`, type: "line", source: id, paint: { "line-color": "#0a1a2a", "line-width": 0.5 } });
+  map.addLayer({ id: `${id}-outline`, type: "line", source: id, filter: shown, paint: { "line-color": "#0a1a2a", "line-width": 0.5 } });
 }
 
 function removeRegionLayers(id: string): void {
@@ -217,13 +237,25 @@ let levelSeq = 0;
 async function loadLevel(level: WorldLevel): Promise<void> {
   currentLevel = level;
   const seq = ++levelSeq;
+  const t0 = performance.now();
   const specs = layersFor(level);
   const datas = await Promise.all(specs.map((s) => loadCollection(s.level.file)));
   if (seq !== levelSeq) return; // a later click won
+  const t1 = performance.now();
   for (const d of drawn) removeRegionLayers(d.id);
-  drawn = specs.map((spec, i) => ({ id: `regions-${spec.area}-${spec.level.id}`, spec, data: datas[i] }));
-  for (const d of drawn) addRegionLayers(d.id);
+  drawn = specs.map((spec, i) => ({
+    id: `regions-${spec.area}-${spec.level.id}`,
+    spec,
+    data: datas[i],
+    state: datas[i].split.slim.features.map((f) => ({ ...f.properties })),
+  }));
+  for (const d of drawn) addRegionLayers(d);
   repaint();
+  if (PERF) {
+    map.once("idle", () =>
+      console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
+    );
+  }
 }
 
 function buildLevelSelector(panel: HTMLElement): void {
@@ -493,11 +525,14 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer): void {
 }
 
 /** Topmost data region under a point (Europe's municipalities above NUTS 3), with its layer. */
-function regionAt(point: { x: number; y: number }): { feature: MapGeoJSONFeature; layer: DrawnLayer } | null {
+function regionAt(point: { x: number; y: number }): { id: number; props: Record<string, unknown>; layer: DrawnLayer } | null {
   const ids = drawn.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
   const hit = ids.length ? map.queryRenderedFeatures([point.x, point.y], { layers: ids })[0] : undefined;
   const layer = hit && drawn.find((d) => hit.layer.id === `${d.id}-fill`);
-  return hit && layer ? { feature: hit, layer } : null;
+  if (!hit || !layer || typeof hit.id !== "number") return null;
+  // Full properties (names, breakdowns) stay on the main thread (R6).
+  const props = layer.data.split.payloads[hit.id];
+  return props ? { id: hit.id, props, layer } : null;
 }
 
 function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
@@ -528,7 +563,7 @@ map.on("load", async () => {
   map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: { "line-color": "#0a1a2a", "line-width": 0.6 } });
   map.on("click", (e) => {
     const hit = regionAt(e.point);
-    if (hit?.feature.properties) showDetail(hit.feature.properties, hit.layer);
+    if (hit) showDetail(hit.props, hit.layer);
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
@@ -546,7 +581,7 @@ map.on("load", async () => {
   map.on("mousemove", (e) => {
     const hit = regionAt(e.point);
     const world = hit ? undefined : worldAt(e.point);
-    const props = hit?.feature.properties ?? world?.properties;
+    const props = hit?.props ?? world?.properties;
     map.getCanvas().style.cursor = hit ? "pointer" : "";
     if (!props) {
       hoverKey = "";
@@ -554,7 +589,7 @@ map.on("load", async () => {
       return;
     }
     const key = hit
-      ? `${hit.layer.id}|${String(props.region_id)}|${currentMode.key}|${threshold}`
+      ? `${hit.layer.id}|${hit.id}|${currentMode.key}|${threshold}`
       : `world|${String(props.adm0)}`;
     if (key === hoverKey && hover.isOpen()) {
       hover.setLngLat(e.lngLat);
@@ -575,4 +610,22 @@ map.on("load", async () => {
   });
   buildModeSelector();
   await loadLevel(currentLevel);
+  if (PERF) {
+    // Frames per second while panning 60 degrees east for 3 s (R6 measurement).
+    (window as unknown as { measureFps: () => Promise<number> }).measureFps = () =>
+      new Promise((resolve) => {
+        let frames = 0;
+        const count = (): void => void frames++;
+        map.on("render", count);
+        const start = map.getCenter();
+        map.easeTo({ center: [start.lng + 60, start.lat], duration: 3000, easing: (x) => x });
+        map.once("moveend", () => {
+          map.off("render", count);
+          const fps = frames / 3;
+          console.info(`[perf] ${fps.toFixed(1)} fps while panning`);
+          map.jumpTo({ center: start });
+          resolve(fps);
+        });
+      });
+  }
 });
