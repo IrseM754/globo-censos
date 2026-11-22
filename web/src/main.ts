@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type GeoJSONSource, type ExpressionSpecification, type MapGeoJSONFeature, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -11,11 +11,21 @@ import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
-import { defaultLevel, type GeoLevel } from "./levels";
 import { dataConfig, devGeojsonUrl } from "./data-urls";
-import { MODE_KINDS, paintFor, type MapMode } from "./modes";
+import { MODE_KINDS, paintFor } from "./modes";
 import { familiesFor } from "./palette";
-import { AREAS, type Area } from "./areas";
+import { AREAS } from "./areas";
+import {
+  INITIAL_VIEW,
+  WORLD_LEVELS,
+  defaultWorldLevel,
+  layersFor,
+  modeForArea,
+  worldModes,
+  type LayerSpec,
+  type WorldLevel,
+  type WorldMode,
+} from "./world";
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { visibleFeatures } from "./versions";
@@ -26,8 +36,11 @@ import {
   NODATA_HATCH_COLOR,
   NODATA_HATCH_LEVEL,
   NODATA_PATTERN_ID,
+  NOT_COVERED_BASE_COLOR,
+  NOT_COVERED_PATTERN_ID,
   drawHatch,
   drawNoDataHatch,
+  drawNotCoveredHatch,
 } from "./hatch";
 import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 
@@ -79,23 +92,27 @@ addProtocol("pmtiles", protocol.tile);
 
 // Until a real PMTiles exists (Docker/tippecanoe, see PROGRESS.md) the data comes from a
 // development GeoJSON built by pipeline/build_dev_geojson.py (git-ignored).
-const SOURCE_ID = "regions";
+// R4: one Mercator world map. The world background (Natural Earth admin-0: "not covered" and covered
+// countries without a data layer yet) sits below one source per drawn (area, level) layer.
+const WORLD_SOURCE = "world";
+const WORLD_FILE = "world_admin0";
 // Data locations (data-urls.ts). DATA.tilesBase (VITE_TILES_URL) is set in deployment builds; the
 // switch from the development GeoJSON to those PMTiles is the pending Phase 4 tiles task.
 const DATA = dataConfig(import.meta.env);
 
 const style: StyleSpecification = {
   version: 8,
-  projection: { type: "globe" },
+  projection: { type: "mercator" },
   sources: {},
   layers: [{ id: "background", type: "background", paint: { "background-color": "#0a1a2a" } }],
 };
 
-const map = new MapLibreMap({ container: "map", style, center: [-98, 38], zoom: 1.5, minZoom: 0 });
+const map = new MapLibreMap({ container: "map", style, center: INITIAL_VIEW.center, zoom: INITIAL_VIEW.zoom, minZoom: 0 });
 
-let currentArea: Area = AREAS[0];
-let currentLevel: GeoLevel = defaultLevel(currentArea.levels);
-let currentMode: MapMode = currentArea.modes[1] ?? currentArea.modes[0];
+const MODES: WorldMode[] = worldModes();
+let currentLevel: WorldLevel = defaultWorldLevel();
+// First listed mode: Eurostat country of birth (Europe), with the U.S./Canada/UK birthplace modes beside it.
+let currentMode: WorldMode = MODES[0];
 let threshold = DEFAULT_THRESHOLD;
 /** R2: place-of-birth / citizenship modes show the non-native population unless this is on. */
 let includeNatives = false;
@@ -107,7 +124,23 @@ interface DevCollection {
   default_version?: string;
   mode_versions?: Record<string, string>;
 }
-let geojson: DevCollection | null = null;
+/** Development GeoJSON per file stem, loaded once and kept (switching back is instant). */
+const collections = new Map<string, Promise<DevCollection>>();
+function loadCollection(file: string): Promise<DevCollection> {
+  let p = collections.get(file);
+  if (!p) {
+    p = fetch(devGeojsonUrl(file, DATA)).then((r) => r.json() as Promise<DevCollection>);
+    collections.set(file, p);
+  }
+  return p;
+}
+/** A layer on the map: MapLibre source id (also the prefix of its layer ids), spec and loaded data. */
+interface DrawnLayer {
+  id: string;
+  spec: LayerSpec;
+  data: DevCollection;
+}
+let drawn: DrawnLayer[] = [];
 const registered = new Set<string>();
 
 function ensurePattern(id: string, color: string, level: number): void {
@@ -118,19 +151,20 @@ function ensurePattern(id: string, color: string, level: number): void {
 
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
-  if (!geojson) return;
-  const features = visibleFeatures(geojson, currentMode.key);
-  for (const f of features) {
-    const raw = f.properties?.[currentMode.key];
-    const p = (nonNativeActive() && nonNativePaint(raw, threshold, currentMode.key)) || paintFor(raw, threshold, currentMode.key);
-    if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
-    Object.assign(f.properties!, {
-      fill: p.fill,
-      pattern: p.pattern,
-      hatchOpacity: p.hatchOpacity,
-    });
+  for (const d of drawn) {
+    const features = visibleFeatures(d.data, currentMode.key);
+    for (const f of features) {
+      const raw = f.properties?.[currentMode.key];
+      const p = (nonNativeActive() && nonNativePaint(raw, threshold, currentMode.key)) || paintFor(raw, threshold, currentMode.key);
+      if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
+      Object.assign(f.properties!, {
+        fill: p.fill,
+        pattern: p.pattern,
+        hatchOpacity: p.hatchOpacity,
+      });
+    }
+    (map.getSource(d.id) as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features } as Parameters<GeoJSONSource["setData"]>[0]);
   }
-  (map.getSource(SOURCE_ID) as GeoJSONSource).setData({ type: "FeatureCollection", features } as Parameters<GeoJSONSource["setData"]>[0]);
 }
 
 // Performance: dragging the threshold slider fires many input events; repaint (which re-sends the whole
@@ -160,15 +194,41 @@ function labelledGroup(titleText: string, titleClass: string, titleTag = "div"):
   return group;
 }
 
-async function loadLevel(level: GeoLevel): Promise<void> {
+function addRegionLayers(id: string): void {
+  map.addSource(id, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({ id: `${id}-fill`, type: "fill", source: id, paint: { "fill-color": ["get", "fill"] } });
+  map.addLayer({
+    id: `${id}-hatch`,
+    type: "fill",
+    source: id,
+    filter: ["!=", ["get", "pattern"], ""],
+    paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
+  });
+  map.addLayer({ id: `${id}-outline`, type: "line", source: id, paint: { "line-color": "#0a1a2a", "line-width": 0.5 } });
+}
+
+function removeRegionLayers(id: string): void {
+  for (const suffix of ["outline", "hatch", "fill"]) if (map.getLayer(`${id}-${suffix}`)) map.removeLayer(`${id}-${suffix}`);
+  if (map.getSource(id)) map.removeSource(id);
+}
+
+/** Draw every area at the equivalent level(s) of a world level (R4), replacing the previous layers. */
+let levelSeq = 0;
+async function loadLevel(level: WorldLevel): Promise<void> {
   currentLevel = level;
-  geojson = await (await fetch(devGeojsonUrl(level.file, DATA))).json();
+  const seq = ++levelSeq;
+  const specs = layersFor(level);
+  const datas = await Promise.all(specs.map((s) => loadCollection(s.level.file)));
+  if (seq !== levelSeq) return; // a later click won
+  for (const d of drawn) removeRegionLayers(d.id);
+  drawn = specs.map((spec, i) => ({ id: `regions-${spec.area}-${spec.level.id}`, spec, data: datas[i] }));
+  for (const d of drawn) addRegionLayers(d.id);
   repaint();
 }
 
 function buildLevelSelector(panel: HTMLElement): void {
   const group = labelledGroup(t("levels.heading"), "group-heading", "h2");
-  for (const level of currentArea.levels) {
+  for (const level of WORLD_LEVELS) {
     const b = document.createElement("button");
     b.textContent = level.priority ? `${t(level.label)} ${t("levels.priority")}` : t(level.label);
     b.dataset.level = level.id;
@@ -181,42 +241,31 @@ function buildLevelSelector(panel: HTMLElement): void {
     });
     group.append(b);
   }
+  const help = document.createElement("p");
+  help.id = "levels-help";
+  help.className = "help";
+  help.textContent = t("levels.help");
+  group.setAttribute("aria-describedby", help.id);
+  group.append(help);
   panel.append(group);
 }
 
-async function switchArea(area: Area): Promise<void> {
-  currentArea = area;
-  currentLevel = defaultLevel(area.levels);
-  currentMode = area.modes[0];
-  closeDetail();
-  map.jumpTo({ center: area.center, zoom: area.zoom });
-  buildModeSelector();
-  await loadLevel(currentLevel);
-}
-
-function buildAreaSelector(panel: HTMLElement): void {
-  const group = labelledGroup(t("area.heading"), "group-heading", "h2");
-  for (const area of AREAS) {
-    const b = document.createElement("button");
-    b.textContent = t(area.label);
-    b.setAttribute("aria-pressed", String(area.id === currentArea.id));
-    b.addEventListener("click", () => void switchArea(area));
-    group.append(b);
-  }
-  panel.append(group);
+/** Button tooltip: the exact census variable of each area that publishes the mode. */
+function modeTitle(mode: WorldMode): string {
+  const lines = AREAS.filter((a) => mode.byArea[a.id]).map((a) => `${t(a.label)}: ${t(mode.byArea[a.id]!.variableLabel)}`);
+  return [t("mode.variables"), ...lines].join("\n");
 }
 
 function buildModeSelector(): void {
   const panel = document.getElementById("modes")!;
   panel.replaceChildren();
-  buildAreaSelector(panel);
   buildLevelSelector(panel);
   const heading = document.createElement("h2");
   heading.textContent = t("modes.heading");
   panel.append(heading);
   for (const kind of MODE_KINDS) {
     const group = labelledGroup(t(`kind.${kind}`), "mode-kind");
-    const modes = currentArea.modes.filter((m) => m.kind === kind);
+    const modes = MODES.filter((m) => m.kind === kind);
     if (modes.length === 0) {
       // No official data for this variable in the loaded country: shown disabled.
       const none = document.createElement("button");
@@ -227,7 +276,7 @@ function buildModeSelector(): void {
     for (const mode of modes) {
       const b = document.createElement("button");
       b.textContent = t(mode.label);
-      b.title = t(mode.variableLabel);
+      b.title = modeTitle(mode);
       b.dataset.mode = mode.key;
       b.setAttribute("aria-pressed", String(mode.key === currentMode.key));
       b.addEventListener("click", () => {
@@ -389,10 +438,12 @@ function renderLegend(legend: HTMLElement): void {
   }
   legend.append(ramp);
   row(t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
+  row(t("legend.notcovered"), swatch(drawNotCoveredHatch(), NOT_COVERED_BASE_COLOR));
 }
 
-function showDetail(props: Record<string, unknown>): void {
+function showDetail(props: Record<string, unknown>, layer: DrawnLayer): void {
   const box = detailBox;
+  const mode = modeForArea(currentMode, layer.spec.area);
   const variable = modeVariable(currentMode.key);
   const model = panelModel(props[currentMode.key], (sid, c) => categoryLabel(sid, variable, c));
   const el = (tag: string, text?: string): HTMLElement => {
@@ -407,12 +458,12 @@ function showDetail(props: Record<string, unknown>): void {
   box.append(close, el("h2", name));
   const dl = el("dl");
   const add = (k: string, v: string): void => void dl.append(el("dt", k + ":"), el("dd", v));
-  add(t("panel.variable"), `${t(currentMode.label)} — ${t(currentMode.variableLabel)}`);
+  add(t("panel.variable"), `${t(mode.label)} — ${t(mode.variableLabel)}`);
   if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
   if (model.sourceId) add(t("panel.source"), model.sourceId);
   box.append(dl);
-  const notes = notesFor(model.sourceId, variable, currentLevel.id, String(props.region_id ?? ""));
-  if (currentMode.note && !notes.includes(currentMode.note)) notes.unshift(currentMode.note);
+  const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
+  if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
   for (const note of notes) box.append(el("p", t(note)));
   if (model.noData) {
     box.append(el("p", t("panel.nodata")));
@@ -441,63 +492,87 @@ function showDetail(props: Record<string, unknown>): void {
   box.focus({ preventScroll: true });
 }
 
+/** Topmost data region under a point (Europe's municipalities above NUTS 3), with its layer. */
+function regionAt(point: { x: number; y: number }): { feature: MapGeoJSONFeature; layer: DrawnLayer } | null {
+  const ids = drawn.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
+  const hit = ids.length ? map.queryRenderedFeatures([point.x, point.y], { layers: ids })[0] : undefined;
+  const layer = hit && drawn.find((d) => hit.layer.id === `${d.id}-fill`);
+  return hit && layer ? { feature: hit, layer } : null;
+}
+
+function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
+  return map.queryRenderedFeatures([point.x, point.y], { layers: ["world-fill"] })[0];
+}
+
 map.on("load", async () => {
   map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
   registered.add(NODATA_PATTERN_ID);
+  map.addImage(NOT_COVERED_PATTERN_ID, drawNotCoveredHatch());
+  registered.add(NOT_COVERED_PATTERN_ID);
   ensurePattern(`hatch:${NODATA_HATCH_COLOR}:${NODATA_HATCH_LEVEL}`, NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
-  geojson = await (await fetch(devGeojsonUrl(currentLevel.file, DATA))).json();
-  map.addSource(SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  // World background: "no data" for covered countries without a data layer, "not covered" elsewhere.
+  map.addSource(WORLD_SOURCE, { type: "geojson", data: devGeojsonUrl(WORLD_FILE, DATA) });
+  const covered: ExpressionSpecification = ["==", ["get", "coverage"], "no_data"];
   map.addLayer({
-    id: "regions-fill",
+    id: "world-fill",
     type: "fill",
-    source: SOURCE_ID,
-    paint: { "fill-color": ["get", "fill"] },
+    source: WORLD_SOURCE,
+    paint: { "fill-color": ["case", covered, NODATA_BASE_COLOR, NOT_COVERED_BASE_COLOR] },
   });
   map.addLayer({
-    id: "regions-hatch",
+    id: "world-hatch",
     type: "fill",
-    source: SOURCE_ID,
-    filter: ["!=", ["get", "pattern"], ""],
-    paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
+    source: WORLD_SOURCE,
+    paint: { "fill-pattern": ["case", covered, NODATA_PATTERN_ID, NOT_COVERED_PATTERN_ID] },
   });
-  map.addLayer({
-    id: "regions-outline",
-    type: "line",
-    source: SOURCE_ID,
-    paint: { "line-color": "#0a1a2a", "line-width": 0.5 },
-  });
-  map.on("click", "regions-fill", (e) => {
-    const f = e.features?.[0];
-    if (f?.properties) showDetail(f.properties);
+  map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: { "line-color": "#0a1a2a", "line-width": 0.6 } });
+  map.on("click", (e) => {
+    const hit = regionAt(e.point);
+    if (hit?.feature.properties) showDetail(hit.feature.properties, hit.layer);
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
   let hoverKey = "";
-  map.on("mousemove", "regions-fill", (e) => {
-    const f = e.features?.[0];
-    if (!f?.properties) return;
-    const key = `${String(f.properties.region_id)}|${currentMode.key}|${threshold}`;
-    if (key === hoverKey && hover.isOpen()) {
-      hover.setLngLat(e.lngLat);
-      return;
-    }
-    hoverKey = key;
-    const m = tooltipModel(f.properties, currentMode);
+  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0]): void => {
     const box = document.createElement("div");
-    for (const [cls, text] of [["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail]]) {
+    for (const [cls, text] of lines) {
       const line = document.createElement("div");
       line.className = cls;
       line.textContent = text;
       box.append(line);
     }
-    hover.setLngLat(e.lngLat).setDOMContent(box).addTo(map);
+    hover.setLngLat(at).setDOMContent(box).addTo(map);
+  };
+  map.on("mousemove", (e) => {
+    const hit = regionAt(e.point);
+    const world = hit ? undefined : worldAt(e.point);
+    const props = hit?.feature.properties ?? world?.properties;
+    map.getCanvas().style.cursor = hit ? "pointer" : "";
+    if (!props) {
+      hoverKey = "";
+      hover.remove();
+      return;
+    }
+    const key = hit
+      ? `${hit.layer.id}|${String(props.region_id)}|${currentMode.key}|${threshold}`
+      : `world|${String(props.adm0)}`;
+    if (key === hoverKey && hover.isOpen()) {
+      hover.setLngLat(e.lngLat);
+      return;
+    }
+    hoverKey = key;
+    if (hit) {
+      const m = tooltipModel(props, modeForArea(currentMode, hit.layer.spec.area));
+      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail]], e.lngLat);
+    } else {
+      const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
+      showTooltip([["tt-region", String(props.name ?? "")], ["tt-detail", status]], e.lngLat);
+    }
   });
-  map.on("mouseenter", "regions-fill", () => (map.getCanvas().style.cursor = "pointer"));
-  map.on("mouseleave", "regions-fill", () => {
-    map.getCanvas().style.cursor = "";
+  map.on("mouseout", () => {
     hoverKey = "";
     hover.remove();
   });
   buildModeSelector();
-  repaint();
+  await loadLevel(currentLevel);
 });

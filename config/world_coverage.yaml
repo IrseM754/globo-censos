@@ -1,0 +1,47 @@
+# World background of the single Mercator map (Phase 0b, R4; CLAUDE.md "Cobertura geográfica").
+# Read by pipeline/build_dev_geojson.py (target `world_admin0`), with the Natural Earth admin-0
+# countries (data/raw/world/natural_earth_admin0, public domain). Codes are Natural Earth `ADM0_A3`.
+#
+# Every Natural Earth country gets one class:
+#   drawn        covered and drawn by a data layer (NUTS countries, United States, Canada, United
+#                Kingdom): left out of the background, the data layer draws it with its own borders.
+#   no_data      covered but no data layer draws it yet (e.g. Belarus, Ukraine, Moldova, Georgia,
+#                Armenia, Greenland, Andorra, San Marino, Faroe Islands): grey hatched "no data".
+#   not_covered  everything else: grey hatched "not covered", a different grey from "no data".
+#
+# Covered = Natural Earth CONTINENT "Europe" + `extra_covered` - `excluded` - `partial`.
+
+# Natural Earth puts these in Asia / North America, but CLAUDE.md includes them.
+extra_covered:
+  - USA   # United States
+  - CAN   # Canada
+  - GRL   # Greenland
+  - CYP   # Cyprus
+  - CYN   # Northern Cyprus (inside the island; NUTS CY0 draws the whole island)
+  - CNM   # Cyprus UN buffer zone
+  - ESB   # Dhekelia Sovereign Base Area (Cyprus)
+  - WSB   # Akrotiri Sovereign Base Area (Cyprus)
+  - GEO   # Georgia
+  - ARM   # Armenia
+
+# Explicitly outside the map (CLAUDE.md): drawn as not covered.
+excluded:
+  - VAT   # Vatican City
+  - AZE   # Azerbaijan
+  - KAZ   # Kazakhstan
+  - KAB   # Baikonur Cosmodrome (Kazakhstan)
+
+# Countries only partly covered. Until their covered part has its own geometry (R5: Russia up to the
+# Urals by whole federal subjects; Turkey only Eastern Thrace) the background draws them as not
+# covered; a data layer on top (Turkey is in NUTS) still draws its regions.
+partial:
+  - RUS
+  - TUR
+
+# Eurostat NUTS country codes that differ from ISO 3166-1 alpha-2 (Natural Earth ISO_A2_EH).
+nuts_to_iso2:
+  EL: GR
+  UK: GB
+
+# Countries drawn by the non-NUTS data layers (ISO alpha-2).
+drawn_iso2: [US, CA, GB]

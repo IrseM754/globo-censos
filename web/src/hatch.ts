@@ -51,3 +51,16 @@ export const NODATA_PATTERN_ID = patternId(NODATA_HATCH_COLOR, NODATA_HATCH_LEVE
 export function patternId(color: string, level: number): string {
   return `hatch:${color}:${level}`;
 }
+
+/**
+ * "Not covered" (outside the United States, Canada and Europe, R4): a darker grey with finer,
+ * fainter stripes, so it never reads as the "no data" of a covered region.
+ */
+export const NOT_COVERED_BASE_COLOR = "#262b31";
+export const NOT_COVERED_HATCH_COLOR = "#4a5058";
+export const NOT_COVERED_HATCH_LEVEL = 1;
+export const NOT_COVERED_PATTERN_ID = patternId(NOT_COVERED_HATCH_COLOR, NOT_COVERED_HATCH_LEVEL);
+
+export function drawNotCoveredHatch(size = PATTERN_SIZE): ImageData {
+  return drawHatch(NOT_COVERED_HATCH_COLOR, NOT_COVERED_HATCH_LEVEL, size);
+}

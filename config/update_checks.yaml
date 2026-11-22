@@ -52,6 +52,9 @@ sources:
   europa/gisco_nuts2021:   # NUTS 2021 1:1M geometry of the Eurostat Census 2021 hub tables (R1)
     - kind: http
       url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326.geojson
+  world/natural_earth_admin0:   # world background of the Mercator map (R4), no figures
+    - kind: http
+      url: https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip
   europa/gisco_lau:
     - kind: hash    # list of LAU releases
       url: https://gisco-services.ec.europa.eu/distribution/v2/lau/datasets.json

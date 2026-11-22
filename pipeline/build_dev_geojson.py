@@ -33,8 +33,12 @@ their borders with no slivers (pipeline/simplify.py; R3), and rounded to 3 decim
 vertices round identically, so no gaps open). This is for development only: the real tiles
 come from build_tiles.py, simplified per zoom level by tippecanoe.
 
+World background (target `world_admin0`, R4): the Natural Earth admin-0 countries that no data
+layer draws, each with `coverage` = "not_covered" (outside the United States, Canada and Europe)
+or "no_data" (covered, no data layer yet), following config/world_coverage.yaml.
+
 Usage:
-  .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU ...]
+  .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU world_admin0 ...]
 """
 from __future__ import annotations
 
@@ -226,9 +230,69 @@ def build_level(area: str, level: str) -> Path:
     return out
 
 
+NATURAL_EARTH_ZIP = ROOT / "data" / "raw" / "world" / "natural_earth_admin0" / "ne_10m_admin_0_countries.zip"
+WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
+# The background is coarser (~1 km) and drops islets below ~1 km2: it only frames the covered area.
+WORLD_TOLERANCE = 0.01
+WORLD_MIN_PART_AREA = 1e-4
+
+
+def drawn_iso2(cfg: dict) -> set[str]:
+    """ISO alpha-2 codes of the countries drawn by a data layer (NUTS countries + drawn_iso2)."""
+    codes = set(cfg.get("drawn_iso2", []))
+    rename = cfg.get("nuts_to_iso2", {})
+    for version in ("NUTS2024", "NUTS2021"):
+        cat = pd.read_csv(BOUNDARIES / f"{version}.regions.csv", dtype=str)
+        for rid in cat.loc[cat["level"] == "NUTS0", "region_id"]:
+            codes.add(rename.get(rid, rid))
+    return codes
+
+
+def coverage_class(adm0: str, iso2: str, continent: str, cfg: dict, drawn: set[str]) -> str:
+    """"drawn", "no_data" or "not_covered" for one Natural Earth country (see world_coverage.yaml)."""
+    if adm0 in cfg.get("excluded", []) or adm0 in cfg.get("partial", []):
+        return "not_covered"
+    covered = continent == "Europe" or adm0 in cfg.get("extra_covered", [])
+    if not covered:
+        return "not_covered"
+    return "drawn" if iso2 in drawn else "no_data"
+
+
+def build_world() -> Path:
+    import geopandas as gpd
+    import yaml
+
+    cfg = yaml.safe_load(WORLD_COVERAGE.read_text(encoding="utf-8"))
+    drawn = drawn_iso2(cfg)
+    ne = gpd.read_file(NATURAL_EARTH_ZIP)
+    features = []
+    for row in ne.itertuples():
+        cls = coverage_class(row.ADM0_A3, row.ISO_A2_EH, row.CONTINENT, cfg, drawn)
+        if cls == "drawn":
+            continue
+        features.append({
+            "type": "Feature",
+            "geometry": row.geometry.__geo_interface__,
+            "properties": {"adm0": row.ADM0_A3, "name": row.NAME_EN, "coverage": cls},
+        })
+    simplify_features(features, WORLD_TOLERANCE, WORLD_MIN_PART_AREA)
+    for f in features:
+        f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
+    gj = {"type": "FeatureCollection", "features": features}
+    out = OUT_DIR / "world_admin0.geojson"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    n_nodata = sum(f["properties"]["coverage"] == "no_data" for f in features)
+    print(f"{out} ({len(features)} countries, {n_nodata} covered without data, {out.stat().st_size / 1e6:.1f} MB)")
+    return out
+
+
 def main(argv: list[str]) -> int:
-    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]]
+    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]] + ["world_admin0"]
     for target in targets:
+        if target == "world_admin0":
+            build_world()
+            continue
         area, level = target.split("_", 1)
         build_level(area, level)
     return 0
