@@ -28,8 +28,10 @@ alternatives overlap: the collection gets `default_version` and `mode_versions`
 version (web/src/versions.ts). A mode with data in both versions of a level is an error.
 
 The municipal level only keeps the municipalities that have data in some mode (Europe has
-~98 000 LAU), and geometries are simplified (~100 m) and rounded to 3 decimals: this is for
-development only, the real tiles come from build_tiles.py.
+~98 000 LAU). Every level is simplified (~100 m) as a coverage, so neighbours keep sharing
+their borders with no slivers (pipeline/simplify.py; R3), and rounded to 3 decimals (shared
+vertices round identically, so no gaps open). This is for development only: the real tiles
+come from build_tiles.py, simplified per zoom level by tippecanoe.
 
 Usage:
   .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU ...]
@@ -45,6 +47,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from build_tiles import build_geojson  # noqa: E402
+from simplify import simplify_features  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
@@ -102,6 +105,13 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}}
 
 
+# Coverage simplification tolerance in degrees (~100 m); coarser for country-sized regions.
+DEV_TOLERANCE = 0.001
+DEV_TOLERANCE_BY_LEVEL = {"NUTS0": 0.003, "state": 0.002, "census_division": 0.003}
+# Islets smaller than this (square degrees, ~0.03 km2 at 60 N) are not drawn in development.
+DEV_MIN_PART_AREA = 1e-5
+
+
 def _round(coords, nd=3):
     if isinstance(coords[0], (int, float)):
         return [round(c, nd) for c in coords]
@@ -149,14 +159,6 @@ def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
     return df.drop(columns=["_nodata", "_has"])
 
 
-def _simplify(feature: dict, tolerance: float) -> None:
-    from shapely.geometry import mapping, shape
-
-    geom = shape(feature["geometry"]).simplify(tolerance, preserve_topology=True)
-    if not geom.is_empty:
-        feature["geometry"] = mapping(geom)
-
-
 def regions_with_data(df: pd.DataFrame) -> set[tuple[str, str]]:
     real = df[df["category"] != schema.NO_DATA_CATEGORY]
     return set(zip(real["boundary_version"].astype(str), real["region_id"].astype(str)))
@@ -186,7 +188,7 @@ def build_level(area: str, level: str) -> Path:
         pairs = pd.Series(list(zip(data["boundary_version"].astype(str), data["region_id"].astype(str))), index=data.index)
         data = data[pairs.isin(keep)]
     data = merge_sources(data)
-    features = []
+    parts = []  # (features of one geometry file, its data rows)
     for file, version in geoms:
         geometry = json.loads((BOUNDARIES / file).read_text(encoding="utf-8"))
         feats = [f for f in geometry["features"] if f["properties"].get("level", level) in LEVEL_ALIASES.get((area, level), {level})]
@@ -200,9 +202,17 @@ def build_level(area: str, level: str) -> Path:
             if overlapping:
                 for f in feats:
                     f["properties"]["boundary_version"] = version
+        parts.append((feats, part))
+    # One coverage per simplification: each version of an overlapping level on its own; the
+    # complementary files of a level (LAU + merged municipalities + Kosovo) together, so their
+    # common borders are simplified once.
+    tolerance = DEV_TOLERANCE_BY_LEVEL.get(level, DEV_TOLERANCE)
+    groups = [feats for feats, _ in parts] if overlapping else [[f for feats, _ in parts for f in feats]]
+    for group in groups:
+        simplify_features(group, tolerance, DEV_MIN_PART_AREA)
+    features = []
+    for feats, part in parts:
         for f in feats:
-            if multi:
-                _simplify(f, 0.001)
             f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
         features += build_geojson({"type": "FeatureCollection", "features": feats}, part)["features"]
     gj = {"type": "FeatureCollection", "features": features}

@@ -14,8 +14,9 @@ Writes:
 region_id = ONS GSS code (E06/E07/E08/E09 England, W06 Wales, S12 Scotland, N09 Northern Ireland;
 TLC..TLN for ITL1). name = ONS English name (LAD23NM / ITL121NM, as published); name_en left empty (the ONS
 name is already English); the Welsh name (LAD23NMW) is kept as property name_cy in the GeoJSON.
-Checks: 361 LADs (318 E+W, 32 S, 11 N), 12 ITL1, every LAD in exactly one ITL1. Geometry is simplified for
-web display (BGC is already generalised to 20 m) and rounded.
+Checks: 361 LADs (318 E+W, 32 S, 11 N), 12 ITL1, every LAD in exactly one ITL1. Each level is cleaned into an
+exact coverage and simplified preserving shared borders (pipeline/simplify.py; BGC is already generalised to
+20 m, the extra ~50 m step only drops redundant vertices), then rounded.
 """
 from __future__ import annotations
 
@@ -24,10 +25,12 @@ import json
 import sys
 from pathlib import Path
 
+import shapely
 from shapely.geometry import mapping, shape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+from simplify import clean_coverage, simplify_coverage  # noqa: E402
 
 RAW = schema.RAW_DIR / "uk" / "ons_geography"
 LAD_GEO = RAW / "LAD_MAY_2023_UK_BGC.geojson"
@@ -64,9 +67,19 @@ def lad_to_itl1(lookup: dict) -> dict[str, str]:
 
 
 def feature(geom: dict, props: dict) -> dict:
-    g = mapping(shape(geom).simplify(SIMPLIFY_DEG, preserve_topology=True))
-    return {"type": "Feature", "properties": props,
-            "geometry": {"type": g["type"], "coordinates": round_coords(g["coordinates"])}}
+    return {"type": "Feature", "properties": props, "geometry": geom}
+
+
+def simplify_level(features: list[dict]) -> None:
+    """In place: snap to the output grid, clean into an exact coverage and simplify it as a whole.
+
+    Snapping comes first: simplification only drops vertices, so the result stays on the grid and
+    the final rounding (which only normalises the float text) cannot break the coverage."""
+    snapped = shapely.set_precision([shape(f["geometry"]) for f in features], 10 ** -COORD_DECIMALS)
+    geoms = clean_coverage(snapped)
+    for f, g in zip(features, simplify_coverage(geoms, SIMPLIFY_DEG)):
+        m = mapping(g)
+        f["geometry"] = {"type": m["type"], "coordinates": round_coords(m["coordinates"])}
 
 
 def write(version: str, features: list[dict], catalog: list[tuple]) -> None:
@@ -109,6 +122,7 @@ def main() -> int:
             "region_id": rid, "level": LAD_LEVEL, "boundary_version": LAD_VERSION, "name": name,
             "name_en": "", "name_cy": clean(p.get("LAD23NMW")), "country": COUNTRY, "itl1": l2i[rid]}))
         cat.append((LAD_VERSION, LAD_LEVEL, rid, name, "", COUNTRY))
+    simplify_level(feats)
     write(LAD_VERSION, feats, cat)
 
     feats, cat = [], []
@@ -119,6 +133,7 @@ def main() -> int:
             "region_id": rid, "level": ITL_LEVEL, "boundary_version": ITL_VERSION, "name": name,
             "name_en": "", "country": COUNTRY}))
         cat.append((ITL_VERSION, ITL_LEVEL, rid, name, "", COUNTRY))
+    simplify_level(feats)
     write(ITL_VERSION, feats, cat)
 
     corr = schema.BOUNDARIES_DIR / f"{LAD_VERSION}.itl2021.csv"

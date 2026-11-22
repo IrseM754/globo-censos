@@ -2,9 +2,13 @@ r"""Download the GISCO (Eurostat) NUTS boundaries as published, untransformed.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_boundaries_gisco.py [2024|2021]
 
-  2024 (default) -> data/raw/europa/gisco/NUTS_RG_20M_2024_4326.geojson         (1:20M)
+  2024 (default) -> data/raw/europa/gisco/NUTS_RG_01M_2024_4326.geojson         (1:1M, not versioned)
   2021           -> data/raw/europa/gisco_nuts2021/NUTS_RG_01M_2021_4326.geojson (1:1M, ~72 MB,
                     not versioned; the classification of the Eurostat Census 2021 hub tables)
+
+Both use the 1:1M scale (the most detailed GISCO publishes): the map must show detailed borders,
+and generalisation happens later, per zoom level and preserving shared borders (simplify.py,
+tippecanoe --detect-shared-borders).
 
 Each folder also gets its SOURCE.md.
 """
@@ -21,7 +25,7 @@ BASE_URL = "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/"
 
 # year -> (folder, scale code, human scale, version note)
 VERSIONS = {
-    "2024": ("gisco", "20M", "1:20 million (`20M`), simplified geometries suitable for a full world map",
+    "2024": ("gisco", "01M", "1:1 million (`01M`), the most detailed scale GISCO publishes",
              "2024 (`NUTS2024`, in force in the EU since 1 January 2024)"),
     "2021": ("gisco_nuts2021", "01M", "1:1 million (`01M`), the most detailed scale GISCO publishes",
              "2021 (`NUTS2021`, in force in the EU from 1 January 2021 to 31 December 2023; the "

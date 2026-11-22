@@ -7,8 +7,8 @@ Writes:
   data/boundaries/NUTS<year>.geojson        (region_id, level, name -> for build_tiles.py)
   data/boundaries/NUTS<year>.regions.csv    (boundary_version, level, region_id -> for validate.py)
 
-NUTS2021 (1:1M) coordinates are rounded to 5 decimals (~1 m) to keep the file manageable;
-that geometry is not versioned (regenerate with the two scripts).
+Both versions are 1:1M; coordinates are rounded to 5 decimals (~1 m) to keep the files
+manageable. The geometries are not versioned (regenerate with the two scripts); the catalogs are.
 """
 from __future__ import annotations
 
@@ -42,6 +42,17 @@ def _round(coords, nd: int):
     return [_round(c, nd) for c in coords]
 
 
+def _snap(geometry: dict, nd: int) -> dict:
+    """Snap to a 10**-nd grid keeping the polygon valid (plain rounding can collapse small rings
+    into invalid ones, which breaks the coverage simplification of pipeline/simplify.py)."""
+    import shapely
+    from shapely.geometry import mapping, shape
+
+    g = shapely.set_precision(shape(geometry), 10 ** -nd)
+    m = mapping(g)
+    return {"type": m["type"], "coordinates": _round(m["coordinates"], nd)}
+
+
 def main(argv: list[str]) -> int:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from download_boundaries_gisco import VERSIONS, raw_path
@@ -52,7 +63,7 @@ def main(argv: list[str]) -> int:
         return 2
     RAW_PATH = raw_path(year)
     BOUNDARY_VERSION = f"NUTS{year}"
-    digits = 5 if year == "2021" else None
+    digits = 5
     if not RAW_PATH.is_file():
         print(f"Missing {RAW_PATH}; run pipeline/download_boundaries_gisco.py {year} first")
         return 1
@@ -72,8 +83,7 @@ def main(argv: list[str]) -> int:
         name_en = en if en and en != name else ""  # only when it differs from the official name
         out_features.append({
             "type": "Feature",
-            "geometry": f["geometry"] if digits is None else {
-                "type": f["geometry"]["type"], "coordinates": _round(f["geometry"]["coordinates"], digits)},
+            "geometry": _snap(f["geometry"], digits),
             "properties": {
                 "region_id": region_id,
                 "level": level,

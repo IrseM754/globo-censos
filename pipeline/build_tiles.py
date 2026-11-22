@@ -56,6 +56,12 @@ def build_geojson(geometry: dict, df: pd.DataFrame, id_field: str = "region_id")
     return {"type": "FeatureCollection", "features": feats}
 
 
+# tippecanoe options. --detect-shared-borders simplifies each border shared by two regions
+# once, identically for both, at every zoom level, so no slivers open between neighbours (R3).
+TIPPECANOE_OPTIONS = ["-zg", "--force", "--detect-shared-borders",
+                      "--drop-densest-as-needed", "--coalesce-densest-as-needed"]
+
+
 def run_tippecanoe(geojson: Path, out: Path, layer_name: str = "regions") -> None:
     """Run tippecanoe through the `tippecanoe` Docker image (see CLAUDE.md)."""
     probe = subprocess.run(["docker", "info"], capture_output=True)
@@ -63,8 +69,7 @@ def run_tippecanoe(geojson: Path, out: Path, layer_name: str = "regions") -> Non
         raise RuntimeError("Docker is not available (docker info fails); see PROGRESS.md Phase 0")
     work = geojson.parent.resolve()
     cmd = ["docker", "run", "--rm", "-v", f"{work}:/work", "tippecanoe", "tippecanoe",
-           "-o", f"/work/{out.name}", "-l", layer_name, "-zg", "--force",
-           "--drop-densest-as-needed", "--coalesce-densest-as-needed",
+           "-o", f"/work/{out.name}", "-l", layer_name, *TIPPECANOE_OPTIONS,
            f"/work/{geojson.name}"]
     subprocess.run(cmd, check=True)
     if out.parent.resolve() != work:

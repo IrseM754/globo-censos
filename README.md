@@ -86,7 +86,7 @@ Each source has its own `SOURCE.md` with the exact URL, download date, licence a
 - U.S. Census Bureau, ACS 5-year Table-Based Summary File: [`data/raw/eeuu/acs5_2024`](data/raw/eeuu/acs5_2024/SOURCE.md)
 - ASARB, 2020 U.S. Religion Census (figures shown citing ASARB; raw workbooks not redistributed): [`data/raw/eeuu/asarb_usrc2020`](data/raw/eeuu/asarb_usrc2020/SOURCE.md)
 - U.S. Census Bureau, cartographic boundary files: [`data/raw/eeuu/census_cb`](data/raw/eeuu/census_cb/SOURCE.md)
-- Statistics Canada, 2021 digital boundary files: [`data/raw/canada/statcan_dbf2021`](data/raw/canada/statcan_dbf2021/SOURCE.md)
+- Statistics Canada, 2021 cartographic boundary files: [`data/raw/canada/statcan_cbf2021`](data/raw/canada/statcan_cbf2021/SOURCE.md)
 - Eurostat, 2021 Census country of birth (`cens_21cob_r3`): [`data/raw/europa/eurostat_cens_21cob_r3`](data/raw/europa/eurostat_cens_21cob_r3/SOURCE.md)
 - Eurostat, 2021 Census citizenship (`cens_21ctz_r3`): [`data/raw/europa/eurostat_cens_21ctz_r3`](data/raw/europa/eurostat_cens_21ctz_r3/SOURCE.md)
 - GISCO, NUTS boundaries: [`data/raw/europa/gisco`](data/raw/europa/gisco/SOURCE.md)

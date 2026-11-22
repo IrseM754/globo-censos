@@ -5,7 +5,7 @@ Usage:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_kosovo_municipa
 Reads:
   data/raw/kosovo/geoboundaries_adm2/geoBoundaries-XKX-ADM2.geojson   (38 municipalities, OSM-derived)
   data/raw/kosovo/kas_census2024/census2024_05.{sq,en}.json           (KAS municipality items and labels)
-  data/boundaries/NUTS2024.geojson                                     (GISCO NUTS 2024, 1:20M)
+  data/boundaries/NUTS2024.geojson                                     (GISCO NUTS 2024, 1:1M)
 Writes:
   data/boundaries/XKMUN2017.geojson        (region_id, level, boundary_version, name, name_en, country, nuts3)
   data/boundaries/XKMUN2017.regions.csv    (catalog for validate.py)
@@ -24,7 +24,7 @@ NUTS3: Eurostat publishes no municipality -> NUTS3 correspondence and no NUTS3 p
 municipality is assigned to the NUTS 2024 region its polygon overlaps most (equal-area EPSG:3035). Checked:
 every municipality has >= MIN_OVERLAP of its area in one region, each of the 7 regions gets at least one
 municipality, and the union of each region's municipalities covers >= MIN_COVER of the region's area (the
-NUTS geometry is 1:20M, hence the tolerances). Geometry is simplified for web display and rounded.
+tolerances kept from the 1:20M era; 1:1M fits them better). Geometry is simplified for web display and rounded.
 """
 from __future__ import annotations
 
