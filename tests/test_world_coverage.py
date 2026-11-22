@@ -33,3 +33,18 @@ def test_classes():
     for adm0, iso2, cont in [("VAT", "VA", "Europe"), ("AZE", "AZ", "Asia"), ("KAZ", "KZ", "Asia"),
                              ("RUS", "RU", "Europe"), ("TUR", "TR", "Asia")]:
         assert c(adm0, iso2, cont) == "not_covered", adm0
+
+
+def test_turkey_only_thrace_and_istanbul_without_figures():
+    import pandas as pd
+
+    from build_dev_geojson import apply_nuts_partial, nuts_partial
+
+    def feat(rid):
+        return {"properties": {"region_id": rid, "country": rid[:2]}}
+
+    feats = [feat(r) for r in ("TR", "TR21", "TR211", "TR212", "TR213", "TR100", "TR310", "TR42", "EL301")]
+    data = pd.DataFrame({"region_id": ["TR211", "TR100", "EL301"], "category": ["x", "y", "z"]})
+    kept, data = apply_nuts_partial(feats, data, nuts_partial())
+    assert [f["properties"]["region_id"] for f in kept] == ["TR21", "TR211", "TR212", "TR213", "TR100", "EL301"]
+    assert list(data["region_id"]) == ["TR211", "EL301"]  # Istanbul: never province-wide figures

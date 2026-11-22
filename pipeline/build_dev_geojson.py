@@ -37,6 +37,11 @@ World background (target `world_admin0`, R4): the Natural Earth admin-0 countrie
 layer draws, each with `coverage` = "not_covered" (outside the United States, Canada and Europe)
 or "no_data" (covered, no data layer yet), following config/world_coverage.yaml.
 
+Europe is the continent, not the EU (R5): of the NUTS countries only partly in Europe (Turkey) only
+the regions listed in config/world_coverage.yaml `nuts_partial` are drawn (Eastern Thrace; Istanbul as
+"no data"). The Vatican, San Marino and Andorra are holes in the NUTS geometry and come from the world
+background (not covered / no data).
+
 Usage:
   .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU world_admin0 ...]
 """
@@ -107,6 +112,31 @@ LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}}
 OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # Countries drawn by another area (GISCO NUTS 2021 still includes the United Kingdom).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}}
+WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
+
+
+def nuts_partial() -> dict[str, dict]:
+    """Countries only partly in Europe (R5): {NUTS country: {"keep": [...], "force_no_data": [...]}}."""
+    import yaml
+
+    return yaml.safe_load(WORLD_COVERAGE.read_text(encoding="utf-8")).get("nuts_partial", {}) or {}
+
+
+def apply_nuts_partial(feats: list[dict], data: pd.DataFrame, partial: dict[str, dict]) -> tuple[list[dict], pd.DataFrame]:
+    """Drop the NUTS regions of partly covered countries outside `keep`, and the data of `force_no_data`
+    regions (drawn as "no data": figures for a whole province are never shown on part of it)."""
+    keep = {c: set(v.get("keep", [])) for c, v in partial.items()}
+    out = []
+    for f in feats:
+        props = f["properties"]
+        country = props.get("country") or str(props["region_id"])[:2]
+        if country in keep and str(props["region_id"]) not in keep[country]:
+            continue
+        out.append(f)
+    forced = {r for v in partial.values() for r in v.get("force_no_data", [])}
+    if forced:
+        data = data[~data["region_id"].astype(str).isin(forced)]
+    return out, data
 
 
 # Coverage simplification tolerance in degrees (~100 m); coarser for country-sized regions.
@@ -203,6 +233,8 @@ def build_level(area: str, level: str) -> Path:
                 feats = [f for f in feats if (version, str(f["properties"]["region_id"])) in keep]
             excluded = EXCLUDED_COUNTRIES.get((area, version), set())
             feats = [f for f in feats if f["properties"].get("country") not in excluded]
+            if version.startswith("NUTS"):
+                feats, part = apply_nuts_partial(feats, part, nuts_partial())
             if overlapping:
                 for f in feats:
                     f["properties"]["boundary_version"] = version
@@ -231,7 +263,6 @@ def build_level(area: str, level: str) -> Path:
 
 
 NATURAL_EARTH_ZIP = ROOT / "data" / "raw" / "world" / "natural_earth_admin0" / "ne_10m_admin_0_countries.zip"
-WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 # The background is coarser (~1 km) and drops islets below ~1 km2: it only frames the covered area.
 WORLD_TOLERANCE = 0.01
 WORLD_MIN_PART_AREA = 1e-4
