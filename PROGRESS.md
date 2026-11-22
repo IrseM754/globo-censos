@@ -424,3 +424,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `702f49d`, `c4939ea`, `9349207` y este registro. pytest 143/143, tests web 48/48, `vite build` OK, validador verde (hook).
 - Problemas: **vista previa denegada** → R1 y R2 sin verificación visual (revisar con `npm --prefix web run dev`: modo país de nacimiento en Portugal/Turingia y la nueva leyenda). Un `cat > "$TMPDIR/patch_bp.py"` sin entrada se quedó colgado y dejó un fichero **vacío** en `C:\Users\VJ\AppData\Local\Temp\patch_bp.py` (fuera del proyecto); borrarlo se denegó por permisos, se puede eliminar a mano. Una edición de PROGRESS.md al principio usó `python` global en vez de `.venv` (solo texto, sin instalar nada). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: R3 (fronteras 1:1M), R4 (mapamundi Mercator), R5, R6, R7, prueba de punta a punta (Fase 1), Reino Unido (Fase 5, falta integrar Escocia).
+
+### 2026-11-22 00:35 → 01:25 — turno nocturno (tarea programada) · 1 tarea
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q31 siguen ABIERTAS). Docker funciona.
+- **Fase 0b · R3**: fronteras detalladas — NUTS 2024 a GISCO 1:1M, Canadá con los ficheros cartográficos (recortados a la costa) a ~50 m, simplificación de cobertura (`pipeline/simplify.py`, sin rendijas entre vecinos) en el GeoJSON de desarrollo y `--detect-shared-borders` en tippecanoe (probado en Docker) (`fccb897`).
+- Commits: `fccb897` y este registro. pytest 149/149 (6 nuevos), validador verde (hook).
+- Solo una tarea: R3 tardó ~45 min (la limpieza de cobertura de Canadá tarda ~8 min) y la siguiente sesión programada empieza a las 01:30; R4 es grande y se deja entero para ella para no solaparse.
+- Problemas: borrar `tiles/r3test/` (GeoJSON de prueba de tippecanoe, no versionado) se denegó por permisos; se puede eliminar a mano. **Sin verificación visual** (vista previa no lanzada). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: R4 (mapamundi Mercator), R5, R6, R7, prueba de punta a punta (Fase 1), Reino Unido (Fase 5, falta integrar Escocia).
