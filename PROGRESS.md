@@ -479,3 +479,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `7ba26cd`, `918b668` y este registro. tsc OK, tests web 58/58, pytest 165/165, `vite build` OK, validador verde (hook).
 - Problemas: límites de peticiones (servidor del censo ucraniano → `/dberror.html`, Internet Archive y PxWeb de Moldavia → 429). **Sin verificación visual** (turno desatendido). `.claude/launch.json` y `tiles/` siguen sin versionar (no son de esta sesión).
 - Estado: quedan `[ ]` libres: Moldavia (con notas), Georgia, Armenia, Chipre, Groenlandia, Turquía-Tracia, Andorra, San Marino, territorios pequeños.
+
+### 2026-11-23 23:34 → 2026-11-24 00:25 — turno nocturno (tarea programada) · 2 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q31, Q32 siguen ABIERTAS). Docker Desktop en marcha (daemon 29.9.3).
+- **Fase 1 · Prueba de punta a punta** (`[x]`): `pipeline/e2e_smoke.py` (Eslovenia NUTS3: validador → GeoJSON → tippecanoe → PMTiles → `tippecanoe-decode`, todo coincide) + `web/scripts/check-pmtiles.ts` (lectura con la librería `pmtiles` del frontend) + página solo de desarrollo `web/tiles-check.html`; `build_tiles.py` pasa a `[x]`; `tiles/` entero en `.gitignore` (`5d6fc8e`).
+- **Fase 5 · Moldavia** (`[x]`): censo 2014 de la BNS por raion, 4 modos, Transnistria y Bender «no data»; pregunta **Q33** (no bloquea, avisada). Arreglado de paso el test de `update_checks.yaml` que fallaba desde el commit de Rusia (`612a9dc`).
+- Commits: `5d6fc8e`, `612a9dc` y este registro. pytest 172/172 (con el arreglo), tests web 58/58, tsc y `vite build` OK, validador verde (hook).
+- Problemas: la vista previa (`preview_start`) se denegó → **sin verificación visual** del render de PMTiles en MapLibre ni de Moldavia. `build_dev_geojson.py` completo tarda > 10 min. No empecé una tercera tarea para no solaparme con la sesión de las 00:30. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: Georgia (la siguiente), Armenia, Chipre, Groenlandia, Turquía-Tracia, Andorra, San Marino, territorios pequeños.
