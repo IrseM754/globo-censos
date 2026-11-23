@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PMTiles check (development only)</title>
+    <style>html, body, #map { margin: 0; height: 100%; }</style>
+  </head>
+  <body>
+    <!-- Development-only page (not a build input): renders one .pmtiles file from public/dev/ with
+         MapLibre + the pmtiles:// protocol. Usage: /tiles-check.html?file=si_NUTS3 (Phase 1, e2e). -->
+    <div id="map"></div>
+    <script type="module" src="/src/tiles-check.ts"></script>
+  </body>
+</html>
