@@ -317,3 +317,13 @@ C) Usar los nombres ucranianos originales (habría que descargar también la edi
 Y para la lengua materna: ¿mapear cada «lengua de su nacionalidad» a una lengua con nombre (Polish, Crimean Tatar, Romani…)? Sería una interpretación, por eso no lo he hecho.
 Recomendación: A, sin mapear nacionalidades a lenguas.
 Respuesta:
+
+## Q33 — Moldavia: recuentos derivados de porcentajes, «no declaró», nombres sensibles (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Moldavia (censo 2014 de la BNS, por raion) ya está en el mapa con cuatro modos: etnia, lengua materna, lengua habitual de comunicación y religión. La religión viene en recuentos. Para etnia y lenguas la BNS solo publica por raion **el porcentaje** de 8 grupos sobre la población que declaró el dato (y esa población en recuentos). Los porcentajes están guardados en el XLS a precisión completa, así que `% × declarados / 100` devuelve recuentos enteros exactos (error < 1e-9 en todas las celdas y suman exactamente el total; el script falla si no). No es una estimación, pero sí una cifra derivada.
+Además: (1) «no declaró» = población enumerada (hoja de religión) − declarados; la BNS solo publica esa categoría para religión, así que para etnia/lenguas la he nombrado igual («Populația care nu a declarat etnia», etc.). (2) Etiquetas inglesas = las de la propia BNS, salvo «Gypsies» → **Roma** (precedente de Bielorrusia/Rumanía/Ucrania), «Gagauzs/Gagauzian» → Gagauz; la lengua «Moldovenească» se muestra como **Moldavian** (inglés de la BNS), separada de «Romanian», como la publica el censo. (3) Transnistria y Bender (no censadas) en gris «no data»; nombres: los de la nota de la BNS («Raioanele de Est», «Municipiul Bender») y en inglés el de geoBoundaries («Transnistria», «Bender»).
+Opciones:
+A) Dejarlo así (lo aplicado).
+B) No usar los porcentajes: Moldavia solo con religión (etnia y lenguas en «no data»).
+C) Como A, pero con otro nombre inglés para la lengua («Moldovan») o para la región oriental («Left Bank of the Dniester»).
+Recomendación: A.
+Respuesta:

@@ -27,7 +27,7 @@ def test_classes():
     assert c("MEX", "MX", "North America") == "not_covered"
     assert c("BLR", "BY", "Europe") == "drawn"  # Belstat 2019 oblasts (Europe level ADM1)
     assert c("UKR", "UA", "Europe") == "drawn"  # Ukrstat 2001 oblasts (Europe level ADM1)
-    assert c("MDA", "MD", "Europe") == "no_data"
+    assert c("MDA", "MD", "Europe") == "drawn"  # BNS 2014 raioane (Europe level ADM1)
     assert c("GRL", "GL", "North America") == "no_data"
     assert c("GEO", "GE", "Asia") == "no_data"
     assert c("ARM", "AM", "Asia") == "no_data"

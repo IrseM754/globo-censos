@@ -511,6 +511,29 @@
    ]
   },
   {
+   "source_id": "moldova/bns_census2014",
+   "title": "BNS Moldova — Population and Housing Census 2014: ethnicity, languages and religion by raion",
+   "reference": "12 May 2014 (census day). Enumerated population, without the eastern raioane (Left Bank of the Dniester) and Bender municipality, which the census did not cover (BNS footnote to table 1).",
+   "downloaded": "2026-11-23",
+   "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\"; the map shows derived counts (see below), which is stated as a modification.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/language_usually_spoken",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "raion"
+   ],
+   "years": [
+    "2014"
+   ],
+   "boundary_versions": [
+    "MDRAI2020"
+   ]
+  },
+  {
    "source_id": "polska/gus_census2021",
    "title": "GUS — National Population and Housing Census 2021 (NSP 2021): national-ethnic identity, language used at home, religious denomination (Statistics Poland)",
    "downloaded": "2026-11-19",
@@ -896,6 +919,20 @@
    "raw_versioned": true
   },
   {
+   "source_id": "moldova/geoboundaries_adm1",
+   "title": "Moldova raioane and municipalities — geoBoundaries gbOpen MDA ADM1",
+   "downloaded": "2026-11-23",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO) as stated by geoBoundaries (licence source: data.humdata.org/dataset/moldova-administrative-level-0-1-boundaries). Attribution \"geoBoundaries (UNHCR, OCHA)\" is required.",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "russia/geoboundaries_adm1",
+   "title": "Russia federal subjects — geoBoundaries gbOpen RUS ADM1; Natural Earth geography regions",
+   "downloaded": "2026-11-23",
+   "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Attribution \"geoBoundaries (OpenStreetMap contributors)\" is required. Natural Earth: public domain.",
+   "raw_versioned": true
+  },
+  {
    "source_id": "uk/ons_geography",
    "title": "UK boundaries — ONS Open Geography Portal",
    "downloaded": "2026-11-20",
@@ -908,7 +945,7 @@
    "title": "Ukraine oblasts, Crimea, Kyiv and Sevastopol — geoBoundaries gbOpen UKR ADM1",
    "downloaded": "2026-11-23",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Attribution \"geoBoundaries (OpenStreetMap contributors)\" is required.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "wikidata/nuts_labels",

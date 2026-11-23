@@ -119,6 +119,19 @@ sources:
       url: https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/
       fields: [boundaryID, buildDate, admUnitCount]
       note: new geoBoundaries release of the Ukraine oblasts
+  moldova/bns_census2014:
+    - kind: manual
+      reason: The 2014 census tables are final. Moldova held its next census in 2024; check whether the BNS has published its results by raion (ethnicity, languages, religion) and switch the source when it does.
+  moldova/geoboundaries_adm1:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/
+      fields: [boundaryID, buildDate, admUnitCount]
+      note: new geoBoundaries release of the Moldova raioane
+  russia/geoboundaries_adm1:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/
+      fields: [boundaryID, buildDate, admUnitCount]
+      note: new geoBoundaries release of the Russian federal subjects
   kosovo/geoboundaries_adm2:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/

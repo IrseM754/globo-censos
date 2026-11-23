@@ -7510,6 +7510,137 @@ magyarorszag/ksh_census2022:
   - en: Not belong to any church, denomination
     original: Vallási közösséghez, felekezethez nem tartozó
     status: ok
+moldova/bns_census2014:
+  ethnicity:
+  - en: Other ethnicities
+    original: Alte etnii
+    status: ok
+  - en: Bulgarians
+    original: Bulgari
+    status: ok
+  - en: Gagauz
+    original: Găgăuzi
+    status: ok
+  - en: Moldovans
+    original: Moldoveni
+    status: ok
+  - en: Did not declare ethnicity
+    original: Populația care nu a declarat etnia
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Romanians
+    original: Români
+    status: ok
+  - en: Russians
+    original: Ruși
+    status: ok
+  - en: Ukrainians
+    original: Ucraineni
+    status: ok
+  language_usually_spoken:
+  - en: Other languages
+    original: Alte limbi
+    status: ok
+  - en: Bulgarian
+    original: Bulgară
+    status: ok
+  - en: Gagauz
+    original: Găgăuză
+    status: ok
+  - en: Moldavian
+    original: Moldovenească
+    status: ok
+  - en: Did not declare the language usually spoken
+    original: Populația care nu a declarat limba vorbită de obicei
+    status: ok
+  - en: Romani
+    original: Romani
+    status: ok
+  - en: Romanian
+    original: Română
+    status: ok
+  - en: Russian
+    original: Rusă
+    status: ok
+  - en: Ukrainian
+    original: Ucraineană
+    status: ok
+  mother_tongue:
+  - en: Other languages
+    original: Alte limbi
+    status: ok
+  - en: Bulgarian
+    original: Bulgară
+    status: ok
+  - en: Gagauz
+    original: Găgăuză
+    status: ok
+  - en: Moldavian
+    original: Moldovenească
+    status: ok
+  - en: Did not declare mother tongue
+    original: Populația care nu a declarat limba maternă
+    status: ok
+  - en: Romani
+    original: Romani
+    status: ok
+  - en: Romanian
+    original: Română
+    status: ok
+  - en: Russian
+    original: Rusă
+    status: ok
+  - en: Ukrainian
+    original: Ucraineană
+    status: ok
+  religion:
+  - en: Seventh-day Adventist
+    original: Adventistă de Ziua a șaptea
+    status: ok
+  - en: Agnostic
+    original: Agnostic
+    status: ok
+  - en: Other religious groups
+    original: Alte grupări religioase
+    status: ok
+  - en: Atheist
+    original: Ateu
+    status: ok
+  - en: Catholic
+    original: Catolică
+    status: ok
+  - en: Evangelical Christian Baptist
+    original: Creștină Evanghelic Baptistă
+    status: ok
+  - en: Old Rite Christian
+    original: Creștină de rit vechi
+    status: ok
+  - en: Evangelical Christian
+    original: Creștină după Evanghelie
+    status: ok
+  - en: Evangelical Lutheran (Augsburg Confession)
+    original: Evanghelică de Confesiune Augustană (Luterană)
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: Judaism
+    original: Iudaism
+    status: ok
+  - en: Jehovah's Witnesses
+    original: Martorii lui Iehova
+    status: ok
+  - en: Orthodox
+    original: Ortodoxă
+    status: ok
+  - en: Pentecostal (Apostolic Church of God)
+    original: Penticostală (Biserica lui Dumnezeu Apostolică)
+    status: ok
+  - en: Did not declare religion
+    original: Populația care nu a declarat religia
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

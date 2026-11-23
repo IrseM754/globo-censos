@@ -101,14 +101,16 @@ AREAS: dict[str, dict] = {
                 ("CHMERGE2025.geojson", "CHMERGE2025"),
                 ("XKMUN2017.geojson", "XKMUN2017"),
             ],
-            # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, geoBoundaries).
-            "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017")],
+            # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane;
+            # geoBoundaries).
+            "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
+                     ("MDRAI2020.geojson", "MDRAI2020")],
         },
     },
 }
 # Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU; Belarus and Ukraine
-# oblasts form the ADM1 level, drawn under every Detail option because those countries have no other level).
-LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}, ("europe", "ADM1"): {"ADM1", "oblast"}}
+# oblasts and Moldova raioane form the ADM1 level, drawn under every Detail option because those countries have no other level).
+LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}, ("europe", "ADM1"): {"ADM1", "oblast", "raion"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
@@ -116,6 +118,9 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
+# Boundary versions whose explicit `no data` regions are drawn (first-level units of countries drawn only by the
+# ADM1 level: Moldova's Left Bank of the Dniester and Bender, not enumerated by the 2014 census).
+KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020"}
 WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 
 
@@ -198,7 +203,11 @@ def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def regions_with_data(df: pd.DataFrame) -> set[tuple[str, str]]:
-    real = df[df["category"] != schema.NO_DATA_CATEGORY]
+    """Regions kept in a multi-file level: those with data in some mode, plus every region of the
+    KEEP_NO_DATA_VERSIONS (whose country the world background no longer draws, so an explicit
+    `no data` region such as Transnistria must stay as a grey hatched feature)."""
+    real = df[(df["category"] != schema.NO_DATA_CATEGORY)
+              | df["boundary_version"].astype(str).isin(KEEP_NO_DATA_VERSIONS)]
     return set(zip(real["boundary_version"].astype(str), real["region_id"].astype(str)))
 
 
