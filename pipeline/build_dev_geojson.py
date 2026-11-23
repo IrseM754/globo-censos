@@ -101,16 +101,17 @@ AREAS: dict[str, dict] = {
                 ("CHMERGE2025.geojson", "CHMERGE2025"),
                 ("XKMUN2017.geojson", "XKMUN2017"),
             ],
-            # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane;
-            # geoBoundaries).
+            # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
+            # geoBoundaries; Georgia regions: Geostat via OCHA COD-AB).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
-                     ("MDRAI2020.geojson", "MDRAI2020")],
+                     ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019")],
         },
     },
 }
 # Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU; Belarus and Ukraine
-# oblasts and Moldova raioane form the ADM1 level, drawn under every Detail option because those countries have no other level).
-LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}, ("europe", "ADM1"): {"ADM1", "oblast", "raion"}}
+# oblasts, Moldova raioane and Georgia regions form the ADM1 level, drawn under every Detail option because those countries
+# have no other level).
+LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}, ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
@@ -119,8 +120,9 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
 # Boundary versions whose explicit `no data` regions are drawn (first-level units of countries drawn only by the
-# ADM1 level: Moldova's Left Bank of the Dniester and Bender, not enumerated by the 2014 census).
-KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020"}
+# ADM1 level: Moldova's Left Bank of the Dniester and Bender, Georgia's Abkhazia and Tskhinvali region, not enumerated
+# by their 2014 censuses).
+KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020", "GEADM2019"}
 WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 
 

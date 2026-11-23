@@ -353,6 +353,29 @@
    ]
   },
   {
+   "source_id": "georgia/geostat_census2014",
+   "title": "Geostat — 2014 General Population Census of Georgia: ethnicity, native language and religion by region",
+   "reference": "5 November 2014 (census day). Permanent population of the territory covered by the census: Abkhazia (Autonomous Republic of Abkhazia) and the Tskhinvali region (South Ossetia) were not enumerated.",
+   "downloaded": "2026-11-24",
+   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): Geostat allows downloading, using, adapting, modifying, creating derivative works of and sharing its statistical data for any purpose without prior permission; users should indicate Geostat as the source. Files versioned.",
+   "url": "https://www.geostat.ge/en/modules/categories/568/2014-general-population-census",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "region"
+   ],
+   "years": [
+    "2014"
+   ],
+   "boundary_versions": [
+    "GEADM2019"
+   ]
+  },
+  {
    "source_id": "hrvatska/dzs_census2021",
    "title": "DZS — Census of Population, Households and Dwellings 2021: population by towns/municipalities (Croatian Bureau of Statistics)",
    "downloaded": "2026-11-18",
@@ -516,7 +539,7 @@
    "reference": "12 May 2014 (census day). Enumerated population, without the eastern raioane (Left Bank of the Dniester) and Bender municipality, which the census did not cover (BNS footnote to table 1).",
    "downloaded": "2026-11-23",
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\"; the map shows derived counts (see below), which is stated as a modification.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/language_usually_spoken",
@@ -912,6 +935,13 @@
    "raw_versioned": false
   },
   {
+   "source_id": "georgia/ocha_cod_ab",
+   "title": "Georgia regions — OCHA COD-AB (source: Geostat)",
+   "downloaded": "2026-11-24",
+   "licence": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO) as stated on HDX. Attribution \"Geostat, via OCHA COD-AB\" is required.",
+   "raw_versioned": false
+  },
+  {
    "source_id": "kosovo/geoboundaries_adm2",
    "title": "Kosovo municipalities — geoBoundaries gbOpen XKX ADM2",
    "downloaded": "2026-11-20",
@@ -923,7 +953,7 @@
    "title": "Moldova raioane and municipalities — geoBoundaries gbOpen MDA ADM1",
    "downloaded": "2026-11-23",
    "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO) as stated by geoBoundaries (licence source: data.humdata.org/dataset/moldova-administrative-level-0-1-boundaries). Attribution \"geoBoundaries (UNHCR, OCHA)\" is required.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "russia/geoboundaries_adm1",

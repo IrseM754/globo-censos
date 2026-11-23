@@ -327,3 +327,12 @@ B) No usar los porcentajes: Moldavia solo con religión (etnia y lenguas en «no
 C) Como A, pero con otro nombre inglés para la lengua («Moldovan») o para la región oriental («Left Bank of the Dniester»).
 Recomendación: A.
 Respuesta:
+
+## Q34 — Georgia: nombres de Abjasia y del «Provisional Administration», etiquetas inglesas y nivel municipal (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Georgia (censo 2014 de Geostat, API PxWeb abierta, licencia libre citando a Geostat) ya está en el mapa con tres modos por región (9 mkhare + Tbilisi + Adjara): etnia (tabla 17), lengua materna (tabla 20) y religión (tabla 22). Geometría oficial de Geostat vía OCHA COD-AB (CC BY-IGO), 13 unidades. Tres cosas:
+1) **Territorios no censados**: Abjasia y la región de Tsjinvali (Osetia del Sur) no se censaron → gris «no data». Nombres mostrados: los de COD-AB/Geostat, «Autonomous Republic of Abkhazia» y **«Provisional Administration»** (unidad administrativa georgiana creada para la antigua óblast autónoma de Osetia del Sur; en georgiano «დროებითი ადმინისტრაცია»). El nombre inglés es poco claro para un lector extranjero. Opciones: A) Dejarlo tal cual (nombre oficial georgiano). B) «Tskhinvali Region (South Ossetia)», la forma descriptiva habitual en inglés (Geostat y la ONU usan «Tskhinvali region»). C) «South Ossetia».
+2) **Etiquetas inglesas**: las de la edición inglesa de Geostat, con retoques mínimos: «Azerbaijanians/Azerbaijanian» → **Azerbaijanis/Azerbaijani**, «Armenian apostolic» → «Armenian Apostolic», apóstrofo recto en «Jehovah's Witnesses». Se mantienen «Yezidis» (etnia), «Yazidis» (religión), «Kists», «Refusal», «Not stated». Celdas de ≤10 personas: Geostat las publica como «...»; su suma va a la residual «Not published (10 or fewer persons)» (regla de Q16 = B; máximo 26 personas por región).
+3) **Nivel municipal**: la PxWeb solo publica estas tres variables por región; el censo tiene tablas por municipio en las publicaciones de census.ge (web con certificado TLS caducado: no accesible). Quedan solo regiones.
+Opciones globales: A) Aceptar como está (1A, 2 y 3). B) Cambiar el nombre del punto 1 (indica B o C).
+Recomendación: 1B (más comprensible y neutral; es un cambio de una línea en `transform_boundaries_georgia_regions.py`), el resto como está.
+Respuesta:

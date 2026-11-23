@@ -1,0 +1,44 @@
+{
+ "ethnicity": {
+  "Not published (10 or fewer persons)": "Not published (10 or fewer persons)",
+  "აზერბაიჯანელი": "Azerbaijanis",
+  "არ არის მითითებული": "Not stated",
+  "ასირიელი": "Assyrians",
+  "ბერძენი": "Greeks",
+  "იეზიდი": "Yezidis",
+  "ოსი": "Ossetians",
+  "რუსი": "Russians",
+  "სომეხი": "Armenians",
+  "სხვა": "Other",
+  "უარი პასუხზე": "Refusal",
+  "უკრაინელი": "Ukrainians",
+  "ქართველი": "Georgians",
+  "ქისტი": "Kists"
+ },
+ "mother_tongue": {
+  "Not published (10 or fewer persons)": "Not published (10 or fewer persons)",
+  "აზერბაიჯანული": "Azerbaijani",
+  "არ არის მითითებული": "Not stated",
+  "აფხაზური": "Abkhazian",
+  "ოსური": "Ossetian",
+  "რუსული": "Russian",
+  "სომხური": "Armenian",
+  "სხვა": "Other",
+  "ქართული": "Georgian"
+ },
+ "religion": {
+  "Not published (10 or fewer persons)": "Not published (10 or fewer persons)",
+  "არ არის მითითებული": "Not stated",
+  "არცერთი": "None",
+  "იეზიდური": "Yazidis",
+  "იეჰოვას მოწმე": "Jehovah's Witnesses",
+  "იუდეური": "Judaism",
+  "კათოლიკური": "Catholic",
+  "მართლმადიდებელი": "Orthodox",
+  "მუსლიმური": "Muslim",
+  "პროტესტანტული": "Protestant",
+  "სომხური-სამოციქულო": "Armenian Apostolic",
+  "სხვა": "Other",
+  "უარი პასუხზე": "Refusal"
+ }
+}

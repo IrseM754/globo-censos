@@ -6614,6 +6614,118 @@ europa/eurostat_cens_21ctz_r3:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+georgia/geostat_census2014:
+  ethnicity:
+  - en: Not published (10 or fewer persons)
+    original: Not published (10 or fewer persons)
+    status: ok
+  - en: Azerbaijanis
+    original: აზერბაიჯანელი
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: Assyrians
+    original: ასირიელი
+    status: ok
+  - en: Greeks
+    original: ბერძენი
+    status: ok
+  - en: Yezidis
+    original: იეზიდი
+    status: ok
+  - en: Ossetians
+    original: ოსი
+    status: ok
+  - en: Russians
+    original: რუსი
+    status: ok
+  - en: Armenians
+    original: სომეხი
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Refusal
+    original: უარი პასუხზე
+    status: ok
+  - en: Ukrainians
+    original: უკრაინელი
+    status: ok
+  - en: Georgians
+    original: ქართველი
+    status: ok
+  - en: Kists
+    original: ქისტი
+    status: ok
+  mother_tongue:
+  - en: Not published (10 or fewer persons)
+    original: Not published (10 or fewer persons)
+    status: ok
+  - en: Azerbaijani
+    original: აზერბაიჯანული
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: Abkhazian
+    original: აფხაზური
+    status: ok
+  - en: Ossetian
+    original: ოსური
+    status: ok
+  - en: Russian
+    original: რუსული
+    status: ok
+  - en: Armenian
+    original: სომხური
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Georgian
+    original: ქართული
+    status: ok
+  religion:
+  - en: Not published (10 or fewer persons)
+    original: Not published (10 or fewer persons)
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: None
+    original: არცერთი
+    status: ok
+  - en: Yazidis
+    original: იეზიდური
+    status: ok
+  - en: Jehovah's Witnesses
+    original: იეჰოვას მოწმე
+    status: ok
+  - en: Judaism
+    original: იუდეური
+    status: ok
+  - en: Catholic
+    original: კათოლიკური
+    status: ok
+  - en: Orthodox
+    original: მართლმადიდებელი
+    status: ok
+  - en: Muslim
+    original: მუსლიმური
+    status: ok
+  - en: Protestant
+    original: პროტესტანტული
+    status: ok
+  - en: Armenian Apostolic
+    original: სომხური-სამოციქულო
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Refusal
+    original: უარი პასუხზე
+    status: ok
 hrvatska/dzs_census2021:
   citizenship:
   - en: Stateless

@@ -29,7 +29,7 @@ def test_classes():
     assert c("UKR", "UA", "Europe") == "drawn"  # Ukrstat 2001 oblasts (Europe level ADM1)
     assert c("MDA", "MD", "Europe") == "drawn"  # BNS 2014 raioane (Europe level ADM1)
     assert c("GRL", "GL", "North America") == "no_data"
-    assert c("GEO", "GE", "Asia") == "no_data"
+    assert c("GEO", "GE", "Asia") == "drawn"  # Geostat 2014 regions (Europe level ADM1)
     assert c("ARM", "AM", "Asia") == "no_data"
     # CLAUDE.md: Vatican, Azerbaijan, Kazakhstan are outside; Russia/Turkey wait for R5.
     for adm0, iso2, cont in [("VAT", "VA", "Europe"), ("AZE", "AZ", "Asia"), ("KAZ", "KZ", "Asia"),
