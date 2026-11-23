@@ -8,7 +8,13 @@ import { WORLD_LEVELS, defaultWorldLevel, layersFor, modeForArea, worldModes } f
 test("one global detail selector; 'Regions' is every area's priority level", () => {
   assert.deepEqual(WORLD_LEVELS.map((l) => l.id), ["municipalities", "regions", "large_regions", "countries"]);
   assert.equal(defaultWorldLevel().id, "regions");
-  for (const spec of layersFor(defaultWorldLevel())) assert.ok(spec.level.priority, `${spec.area} ${spec.level.id}`);
+  for (const spec of layersFor(defaultWorldLevel())) {
+    assert.ok(spec.level.priority || spec.level.always, `${spec.area} ${spec.level.id}`);
+  }
+  // "Always" levels (the only level of their countries) are drawn under every option.
+  for (const l of WORLD_LEVELS) {
+    for (const a of AREAS) for (const lv of a.levels.filter((x) => x.always)) assert.ok(l.layers[a.id].includes(lv.id), `${l.id} ${lv.id}`);
+  }
   for (const l of WORLD_LEVELS) assert.ok(tMaybe(l.label), l.label);
 });
 
@@ -19,7 +25,7 @@ test("every level of every area is reachable from the global selector (Q3)", () 
 
 test("European municipalities are drawn on top of NUTS 3", () => {
   const europe = layersFor(WORLD_LEVELS[0]).filter((s) => s.area === "europe").map((s) => s.level.id);
-  assert.deepEqual(europe, ["NUTS3", "LAU"]);
+  assert.deepEqual(europe, ["ADM1", "NUTS3", "LAU"]);
 });
 
 test("world modes: every area mode listed once, grouped by kind, with each area's own variable", () => {

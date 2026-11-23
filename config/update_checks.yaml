@@ -103,6 +103,14 @@ sources:
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_22}
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: census2024_21}
     - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census population/1_Demographic_Characteristics", table: tab11census}
+  belarus/belstat_census2019:
+    - kind: manual
+      reason: Belstat resets every connection from this machine (2026-11-23); the 2019 census bulletins are final and are fetched from the Internet Archive copy of the official URL, verified by its SHA-1 digest (pipeline/download_belstat_belarus.py). The next census is due in 2029.
+  belarus/geoboundaries_adm1:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/
+      fields: [boundaryID, buildDate, admUnitCount]
+      note: new geoBoundaries release of the Belarus oblasts
   kosovo/geoboundaries_adm2:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/

@@ -29,6 +29,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "latvija/csp_register", regionPrefix: "LV_0038001", note: "note.lvmerge2025" },
   { source: "romania/ins_census2021", note: "note.ins2021" },
   { source: "kosovo/kas_census2024", note: "note.kas2024" },
+  { source: "belarus/belstat_census2019", note: "note.belstat2019" },
   { source: "canada/census2021_profile", variable: "ethnic_origin", note: "note.statcan2021_ethnic_origin" },
   { source: "canada/census2021_profile", variable: "visible_minority", note: "note.statcan2021_visible_minority" },
   { source: "canada/census2021_profile", variable: "mother_tongue", note: "note.statcan2021_mother_tongue" },

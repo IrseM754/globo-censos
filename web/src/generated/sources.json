@@ -51,6 +51,28 @@
    ]
   },
   {
+   "source_id": "belarus/belstat_census2019",
+   "title": "Belstat — Population Census of the Republic of Belarus 2019: nationality and language by oblast",
+   "downloaded": "2026-11-23",
+   "licence": "the Belstat site states «Информация, размещенная на сайте, является общедоступной. При ее использовании ссылка на источник обязательна» (publicly available information; citing the source is mandatory). Shown citing \"Belstat, Population Census of the Republic of Belarus 2019\". PDFs not versioned (regenerate with pipeline/download_belstat_belarus.py).",
+   "reference": "4 October 2019 (census day); permanently resident population.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/language_at_home",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "oblast"
+   ],
+   "years": [
+    "2019"
+   ],
+   "boundary_versions": [
+    "BYOBL2005"
+   ]
+  },
+  {
    "source_id": "bih/bhas_census2013",
    "title": "BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue)",
    "downloaded": "2026-11-19",
@@ -779,6 +801,13 @@
   }
  ],
  "reference_sources": [
+  {
+   "source_id": "belarus/geoboundaries_adm1",
+   "title": "Belarus oblasts and Minsk city — geoBoundaries gbOpen BLR ADM1",
+   "downloaded": "2026-11-23",
+   "licence": "Creative Commons Attribution 3.0 License as stated by geoBoundaries (licence source: creativecommons.org/licenses/by/3.0/). Attribution \"geoBoundaries (CIESIN)\" is required.",
+   "raw_versioned": false
+  },
   {
    "source_id": "canada/statcan_cbf2021",
    "title": "Statistics Canada — 2021 Census Cartographic Boundary Files (census divisions, provinces/territories)",

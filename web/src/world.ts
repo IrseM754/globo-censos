@@ -6,7 +6,8 @@
  *
  *  - WORLD_LEVELS: the global "Detail" selector. Each option applies to every area its equivalent
  *    level(s), drawn bottom to top (Europe's municipalities sit on top of NUTS 3, which shows
- *    through where a country has no municipal data). Every official level stays reachable by hand
+ *    through where a country has no municipal data; the first-level regions of countries outside NUTS, such
+ *    as the Belarus oblasts, are their only level and are drawn under every option). Every official level stays reachable by hand
  *    (Q3); "Regions" = the priority level of every area.
  *  - worldModes(): every map mode of every area, listed once per mode key. A key shared by several
  *    areas (e.g. "religion__religion") is one button: each region keeps its own census variable,
@@ -33,25 +34,25 @@ export const WORLD_LEVELS: WorldLevel[] = [
     id: "municipalities",
     label: "level.world.municipalities",
     priority: false,
-    layers: { us: ["county"], canada: ["census_division"], europe: ["NUTS3", "LAU"], uk: ["local_authority"] },
+    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3", "LAU"], uk: ["local_authority"] },
   },
   {
     id: "regions",
     label: "level.world.regions",
     priority: true,
-    layers: { us: ["county"], canada: ["census_division"], europe: ["NUTS3"], uk: ["local_authority"] },
+    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3"], uk: ["local_authority"] },
   },
   {
     id: "large_regions",
     label: "level.world.large_regions",
     priority: false,
-    layers: { us: ["state"], canada: ["census_division"], europe: ["NUTS2"], uk: ["ITL1"] },
+    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS2"], uk: ["ITL1"] },
   },
   {
     id: "countries",
     label: "level.world.countries",
     priority: false,
-    layers: { us: ["state"], canada: ["census_division"], europe: ["NUTS0"], uk: ["ITL1"] },
+    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS0"], uk: ["ITL1"] },
   },
 ];
 
