@@ -189,18 +189,24 @@ function ensurePattern(id: string, color: string, level: number): void {
   registered.add(id);
 }
 
+/** Paint of every feature of one layer for the current mode and threshold. */
+function paintLayer(d: DrawnLayer): FeaturePaint[] {
+  const key = currentMode.key;
+  const nonNative = nonNativeActive();
+  return computePaint(d.data.split.payloads, d.data.cache, key, versionFor(d.data.meta, key), (payload) => {
+    const p = (nonNative && nonNativePaint(payload, threshold, key)) || paintFor(payload, threshold, key);
+    if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
+    return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity };
+  });
+}
+
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
   const t0 = performance.now();
   const key = currentMode.key;
-  const nonNative = nonNativeActive();
   let changed = 0;
   for (const d of drawn) {
-    const next = computePaint(d.data.split.payloads, d.data.cache, key, versionFor(d.data.meta, key), (payload) => {
-      const p = (nonNative && nonNativePaint(payload, threshold, key)) || paintFor(payload, threshold, key);
-      if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
-      return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity };
-    });
+    const next = paintLayer(d);
     // Only the changed paint properties go to the worker; the geometry was sent once (addRegionLayers).
     const update = paintDiff(d.state, next);
     changed += update.length;
@@ -222,8 +228,12 @@ function scheduleRepaint(): void {
 
 function addRegionLayers(d: DrawnLayer): void {
   const id = d.id;
-  // Geometry goes to the worker once per level; later repaints only send property diffs (R6).
-  map.addSource(id, { type: "geojson", data: d.data.split.slim as Parameters<GeoJSONSource["setData"]>[0] });
+  // Geometry goes to the worker once per level, already carrying the current paint (d.state): an
+  // updateData sent right after addSource can be lost before the worker has loaded the data, which left
+  // every covered region blank until the first mode change. Later repaints only send property diffs (R6).
+  const slim = d.data.split.slim;
+  const data = { ...slim, features: slim.features.map((f, i) => ({ ...f, properties: { ...d.state[i] } })) };
+  map.addSource(id, { type: "geojson", data: data as Parameters<GeoJSONSource["setData"]>[0] });
   const shown: ExpressionSpecification = ["==", ["get", "v"], 1];
   map.addLayer({ id: `${id}-fill`, type: "fill", source: id, filter: shown, paint: { "fill-color": ["get", "fill"] } });
   map.addLayer({
@@ -256,10 +266,12 @@ async function loadLevel(level: WorldLevel): Promise<void> {
     id: `regions-${spec.area}-${spec.level.id}`,
     spec,
     data: datas[i],
-    state: datas[i].split.slim.features.map((f) => ({ ...f.properties })),
+    state: [] as FeaturePaint[],
   }));
-  for (const d of drawn) addRegionLayers(d);
-  repaint();
+  for (const d of drawn) {
+    d.state = paintLayer(d);
+    addRegionLayers(d);
+  }
   if (PERF) {
     map.once("idle", () =>
       console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
@@ -329,6 +341,7 @@ function setFlyout(kind: ModeKind | null): void {
   );
   flyout.hidden = kind === null;
   if (kind) renderFlyout(kind);
+  if (cardsOverlap()) setLegendOpen(false); // the card the user just opened wins
 }
 
 /** Areas that publish a mode, for the subtitle of its button. */
@@ -412,7 +425,23 @@ legendBox.id = "legend";
 function setLegendOpen(open: boolean): void {
   legendCard.classList.toggle("collapsed", !open);
   legendCard.querySelector(".card-toggle")?.setAttribute("aria-expanded", String(open));
+  fitLegend();
 }
+
+/** Desktop: keep the open legend below the mode rail (its body scrolls) instead of growing over it. */
+function fitLegend(): void {
+  if (SMALL_SCREEN.matches) {
+    legendCard.style.maxHeight = "";
+    return;
+  }
+  const rail = modesBox.querySelector(".rail");
+  if (!rail) return;
+  const gap = 12;
+  const card = legendCard.getBoundingClientRect();
+  const room = card.bottom - rail.getBoundingClientRect().bottom - gap;
+  legendCard.style.maxHeight = `${Math.max(120, Math.floor(room))}px`;
+}
+window.addEventListener("resize", fitLegend);
 
 function buildLegendCard(): void {
   legendCard.replaceChildren();
@@ -421,7 +450,10 @@ function buildLegendCard(): void {
   toggle.type = "button";
   toggle.setAttribute("aria-controls", "legend-body");
   toggle.append(icon("legend", 18), el("span", t("legend.toggle")), icon("chevron", 16));
-  toggle.addEventListener("click", () => setLegendOpen(legendCard.classList.contains("collapsed")));
+  toggle.addEventListener("click", () => {
+    setLegendOpen(legendCard.classList.contains("collapsed"));
+    if (cardsOverlap()) setFlyout(null); // the card the user just opened wins
+  });
   const body = el("div", undefined, "card-body");
   body.id = "legend-body";
   const settings = el("div", undefined, "settings");
@@ -432,6 +464,16 @@ function buildLegendCard(): void {
   legendCard.append(toggle, body);
   renderLegend(legendBox);
   setLegendOpen(!SMALL_SCREEN.matches);
+  // On short windows the open legend grows over the mode flyout: start with the mode list readable.
+  if (cardsOverlap()) setLegendOpen(false);
+}
+
+/** True when the mode flyout and the open legend card cover each other (short windows). */
+function cardsOverlap(): boolean {
+  if (flyout.hidden || legendCard.classList.contains("collapsed")) return false;
+  const a = flyout.getBoundingClientRect();
+  const b = legendCard.getBoundingClientRect();
+  return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
 }
 
 function swatch(image: ImageData, base: string): HTMLCanvasElement {
