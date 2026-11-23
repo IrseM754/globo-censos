@@ -111,6 +111,14 @@ sources:
       url: https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/
       fields: [boundaryID, buildDate, admUnitCount]
       note: new geoBoundaries release of the Belarus oblasts
+  ukraine/ukrstat_census2001:
+    - kind: manual
+      reason: The 2001 All-Ukrainian census is final and the only one held so far (the next census has not taken place); its tables on 2001.ukrcensus.gov.ua do not change. Check for a new census announcement by Ukrstat.
+  ukraine/geoboundaries_adm1:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/
+      fields: [boundaryID, buildDate, admUnitCount]
+      note: new geoBoundaries release of the Ukraine oblasts
   kosovo/geoboundaries_adm2:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/

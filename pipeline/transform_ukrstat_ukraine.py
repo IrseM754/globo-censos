@@ -1,0 +1,174 @@
+"""Ukraine 2001 census (Ukrstat, table "distribution of the population by nationality and mother tongue") ->
+common format, by first-level unit (24 oblasts, the Autonomous Republic of Crimea, Kyiv city, Sevastopol).
+
+Files: see data/raw/ukraine/ukrstat_census2001/SOURCE.md (paged HTML, 25 nationalities per page, one set of
+pages per territory code `k_t`; 00 = Ukraine, used only as a check).
+
+Each table row is a nationality with five figures (permanent population, both sexes, total population):
+  total | mother tongue: language of their nationality | Ukrainian | Russian | other language
+The first row is "Total population" (all nationalities), then "including: Ukrainian", the other nationalities of
+the census list, "other nationality" and "not specified". For Ukrainians the Ukrainian column is "x" (it is their
+own language), and likewise Russian for Russians; "-" is zero.
+
+Modes (rule 3: categories as published, gaps never estimated):
+  - culture/ethnicity (nationality, «національність»): every nationality row with a non-zero total, labels as
+    published in the English edition ("including: " dropped). Checked: the rows add up to "Total population".
+  - language/mother_tongue («рідна мова»): the table cross-tabulates mother tongue by nationality, so every
+    category is a published cell or a sum of published cells, never a mapping of nationalities to languages:
+      "Ukrainian" = Ukrainians whose mother tongue is the language of their nationality + "Total population",
+                    Ukrainian column (persons of the other nationalities with Ukrainian mother tongue);
+      "Russian"   = likewise with Russians and the Russian column;
+      "language of their nationality: <nationality>" = for each other nationality, its own-language cell
+                    (e.g. Crimean Tatars whose mother tongue is Crimean Tatar);
+      "other language" = "Total population", other-language column;
+      "not stated (total minus the published mother tongues)" = the rest of the published total (persons whose
+                    mother tongue was not recorded; a difference of official figures, as for Belarus, Q16 = B).
+    Checked: "Total population" own-language cell = the sum of the nationalities' own-language cells, and each
+    column of the territory rows adds up to the Ukraine row.
+`category` = the English label as published by Ukrstat on its English census site (the table heading
+"Rusianian" is written "Russian").
+
+Geography: territory code (KOATUU first two digits) -> ISO 3166-2 code of data/boundaries/UAOBL2017.
+Year 2001 (census day 5 December 2001).
+
+Writes data/processed/ukraine_ukrstat_census2001.csv.
+"""
+from __future__ import annotations
+
+import html
+import re
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+
+SOURCE_ID = "ukraine/ukrstat_census2001"
+RAW = schema.RAW_DIR / "ukraine" / "ukrstat_census2001"
+OUT = schema.PROCESSED_DIR / "ukraine_ukrstat_census2001.csv"
+BOUNDARY_VERSION = "UAOBL2017"
+LEVEL = "oblast"
+YEAR = 2001
+# Ukrstat territory code (k_t) -> ISO 3166-2 (geoBoundaries shapeISO).
+TERRITORY_ISO = {
+    "01": "UA-43", "05": "UA-05", "07": "UA-07", "12": "UA-12", "14": "UA-14", "18": "UA-18", "21": "UA-21",
+    "23": "UA-23", "26": "UA-26", "32": "UA-32", "35": "UA-35", "44": "UA-09", "46": "UA-46", "48": "UA-48",
+    "51": "UA-51", "53": "UA-53", "56": "UA-56", "59": "UA-59", "61": "UA-61", "63": "UA-63", "65": "UA-65",
+    "68": "UA-68", "71": "UA-71", "73": "UA-77", "74": "UA-74", "80": "UA-30", "85": "UA-40",
+}
+TOTAL_ROW = "Total population"
+UKRAINIAN_ROW = "Ukrainian"
+RUSSIAN_ROW = "Russians"
+UKRAINIAN = "Ukrainian"
+RUSSIAN = "Russian"
+OWN_LANGUAGE = "language of their nationality: {}"
+OTHER_LANGUAGE = "other language"
+NOT_STATED = "not stated (total minus the published mother tongues)"
+
+
+def cell(text: str) -> int | None:
+    """Published figure: '-' = 0, 'x' = not applicable (None)."""
+    if text == "x":
+        return None
+    if text == "-":
+        return 0
+    if not re.fullmatch(r"\d+", text):
+        raise ValueError(f"unexpected cell {text!r}")
+    return int(text)
+
+
+def parse_territory(code: str) -> dict[str, list[int | None]]:
+    """{row label: [total, own language, Ukrainian, Russian, other]} for one territory, in published order."""
+    pages = sorted(RAW.glob(f"nationality_language_{code}_p*.html"))
+    if not pages:
+        raise FileNotFoundError(f"no pages for territory {code}; run pipeline/download_ukrstat_ukraine.py")
+    rows: dict[str, list[int | None]] = {}
+    expected = None
+    for page in pages:
+        text = page.read_bytes().decode("cp1251")
+        m = re.search(r"Page\s*<b>\d*</b>.*?<b>(\d+)</b>", text)  # page number blank after the first page
+        if not m:
+            raise ValueError(f"{page.name}: not a table page")
+        expected = int(m.group(1))
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", text, flags=re.S | re.I):
+            cells = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+                     for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)]
+            if len(cells) != 6 or not re.fullmatch(r"[\dx-]+", cells[1]):
+                continue
+            label = re.sub(r"^including:\s*", "", cells[0])
+            if label in rows:
+                raise ValueError(f"territory {code}: duplicate row {label!r}")
+            rows[label] = [cell(c) for c in cells[1:]]
+    if len(pages) != expected:
+        raise ValueError(f"territory {code}: {len(pages)} pages saved, {expected} published")
+    if next(iter(rows)) != TOTAL_ROW:
+        raise ValueError(f"territory {code}: first row is not {TOTAL_ROW!r}")
+    return rows
+
+
+def check(code: str, rows: dict[str, list[int | None]]) -> None:
+    total = rows[TOTAL_ROW]
+    nats = {k: v for k, v in rows.items() if k != TOTAL_ROW}
+    if sum(v[0] for v in nats.values()) != total[0]:
+        raise ValueError(f"territory {code}: nationalities do not add up to the total")
+    if sum(v[1] or 0 for v in nats.values()) != total[1]:
+        raise ValueError(f"territory {code}: own-language cells do not add up to the total row")
+    if rows[UKRAINIAN_ROW][2] is not None or rows[RUSSIAN_ROW][3] is not None:
+        raise ValueError(f"territory {code}: expected 'x' in the own-language column of Ukrainians/Russians")
+    if sum(total[1:]) > total[0]:
+        raise ValueError(f"territory {code}: mother tongues exceed the total")
+
+
+def mother_tongue(rows: dict[str, list[int | None]]) -> list[tuple[str, int]]:
+    total = rows[TOTAL_ROW]
+    items = [(UKRAINIAN, rows[UKRAINIAN_ROW][1] + total[2]), (RUSSIAN, rows[RUSSIAN_ROW][1] + total[3])]
+    for label, v in rows.items():
+        if label not in (TOTAL_ROW, UKRAINIAN_ROW, RUSSIAN_ROW) and v[1]:
+            items.append((OWN_LANGUAGE.format(label), v[1]))
+    items.append((OTHER_LANGUAGE, total[4]))
+    listed = sum(v for _, v in items)
+    items.append((NOT_STATED, total[0] - listed))
+    return items
+
+
+def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int) -> list[dict]:
+    if sum(v for _, v in items) != total:
+        raise ValueError(f"{rid} {variable}: items do not add up to the total")
+    return [{"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+             "layer": layer, "variable": variable, "category": cat, "value": float(v),
+             "share": v / total, "source_id": SOURCE_ID} for cat, v in items if v > 0]
+
+
+def main() -> int:
+    if not RAW.is_dir():
+        print(f"Missing {RAW}; run pipeline/download_ukrstat_ukraine.py first")
+        return 1
+    ukraine = parse_territory("00")
+    check("00", ukraine)
+    out, sums = [], None
+    for code, rid in TERRITORY_ISO.items():
+        rows = parse_territory(code)
+        check(code, rows)
+        if list(rows) != list(ukraine):
+            raise ValueError(f"territory {code}: rows differ from the Ukraine table")
+        sums = [[(a or 0) + (b or 0) for a, b in zip(sv, rv)] for sv, rv in zip(sums, rows.values())] if sums else \
+            [[c or 0 for c in v] for v in rows.values()]
+        total = rows[TOTAL_ROW][0]
+        nat = [(label, v[0]) for label, v in rows.items() if label != TOTAL_ROW]
+        out += frame(rid, "culture", "ethnicity", nat, total)
+        out += frame(rid, "language", "mother_tongue", mother_tongue(rows), total)
+    if sums != [[c or 0 for c in v] for v in ukraine.values()]:
+        raise ValueError("the 27 territories do not add up to the Ukraine table")
+    df = pd.DataFrame(out, columns=schema.COLUMNS)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(OUT, index=False)
+    print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions); Ukraine total {ukraine[TOTAL_ROW][0]}")
+    ns = df[df["category"] == NOT_STATED]
+    print("mother tongue not stated, share min/max:", round(ns["share"].min(), 4), round(ns["share"].max(), 4))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

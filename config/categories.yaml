@@ -13986,3 +13986,804 @@ uk/ons_census2021_ew:
   - en: Sikh
     original: Sikh
     status: ok
+ukraine/ukrstat_census2001:
+  ethnicity:
+  - en: Abazins
+    original: Abazins
+    status: ok
+  - en: Abkhazians
+    original: Abkhazians
+    status: ok
+  - en: Adygeis
+    original: Adygeis
+    status: ok
+  - en: Afghans
+    original: Afghans
+    status: ok
+  - en: Aguls
+    original: Aguls
+    status: ok
+  - en: Albanians
+    original: Albanians
+    status: ok
+  - en: Aleutians
+    original: Aleutians
+    status: ok
+  - en: Altaians
+    original: Altaians
+    status: ok
+  - en: Americans
+    original: Americans
+    status: ok
+  - en: Arabs
+    original: Arabians
+    status: ok
+  - en: Armenians
+    original: Armenians
+    status: ok
+  - en: Assyrians
+    original: Assyrians
+    status: ok
+  - en: Austrians
+    original: Austrians
+    status: ok
+  - en: Avars
+    original: Avars
+    status: ok
+  - en: Azerbaijanis
+    original: Azerbaijanians
+    status: ok
+  - en: Balkars
+    original: Balkars
+    status: ok
+  - en: Bashkirs
+    original: Bashkirs
+    status: ok
+  - en: Belarusians
+    original: Belarussians
+    status: ok
+  - en: Belugians
+    original: Belugians
+    status: ok
+  - en: Bulgarians
+    original: Bulgarians
+    status: ok
+  - en: Buryats
+    original: Buriats
+    status: ok
+  - en: Tsakhurs
+    original: Cakhuries
+    status: ok
+  - en: Canadians
+    original: Canadians
+    status: ok
+  - en: Chechens
+    original: Chechens
+    status: ok
+  - en: Chileans
+    original: Chileans
+    status: ok
+  - en: Chinese
+    original: Chineses
+    status: ok
+  - en: Chukchi
+    original: Chukchi
+    status: ok
+  - en: Chuvans
+    original: Chuvans
+    status: ok
+  - en: Chuvash
+    original: Chuvashs
+    status: ok
+  - en: Circassians
+    original: Circassians
+    status: ok
+  - en: Krymchaks
+    original: Crimchaki
+    status: ok
+  - en: Crimean Tatars
+    original: Crimean Tatars
+    status: ok
+  - en: Croats
+    original: Croatians
+    status: ok
+  - en: Cubans
+    original: Cubans
+    status: ok
+  - en: Czechs
+    original: Czechs
+    status: ok
+  - en: Dargins
+    original: Darghins
+    status: ok
+  - en: Dutch
+    original: Datch
+    status: ok
+  - en: Dolgans
+    original: Dolgans
+    status: ok
+  - en: Dungans
+    original: Dungans
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Enets
+    original: Ents
+    status: ok
+  - en: Eskimos
+    original: Eskimos
+    status: ok
+  - en: Estonians
+    original: Estonians
+    status: ok
+  - en: Evenks
+    original: Evenks
+    status: ok
+  - en: Evens
+    original: Evens
+    status: ok
+  - en: Finns
+    original: Finns
+    status: ok
+  - en: French
+    original: Frenchs
+    status: ok
+  - en: Gagauz
+    original: Gagauzs
+    status: ok
+  - en: Georgian Jews
+    original: Georgian Jews
+    status: ok
+  - en: Georgians
+    original: Georgians
+    status: ok
+  - en: Germans
+    original: Germans
+    status: ok
+  - en: Greeks
+    original: Greeks
+    status: ok
+  - en: Roma
+    original: Gypsies
+    status: ok
+  - en: Hungarians
+    original: Hungarians
+    status: ok
+  - en: Ingush
+    original: Ingushes
+    status: ok
+  - en: Italians
+    original: Italians
+    status: ok
+  - en: Itelmens
+    original: Itelmens
+    status: ok
+  - en: Izhors
+    original: Izhors
+    status: ok
+  - en: Japanese
+    original: Japanese
+    status: ok
+  - en: Jews
+    original: Jews
+    status: ok
+  - en: Central Asian Jews
+    original: Jews of Asia Middle
+    status: ok
+  - en: Kabardians
+    original: Kabardinians
+    status: ok
+  - en: Kalmyks
+    original: Kalmyks
+    status: ok
+  - en: Karakalpaks
+    original: Kara-Kalpaks
+    status: ok
+  - en: Karachais
+    original: Karachais
+    status: ok
+  - en: Karaites
+    original: Karaites
+    status: ok
+  - en: Karelians
+    original: Karelians
+    status: ok
+  - en: Kazakhs
+    original: Kazahs
+    status: ok
+  - en: Kets
+    original: Kets
+    status: ok
+  - en: Khakases
+    original: Khakases
+    status: ok
+  - en: Khalhas
+    original: Khalhas
+    status: ok
+  - en: Khanties
+    original: Khanties
+    status: ok
+  - en: Kyrgyz
+    original: Kirghizs
+    status: ok
+  - en: Komi-Permyaks
+    original: Komi permians
+    status: ok
+  - en: Komi
+    original: Komis
+    status: ok
+  - en: Koreans
+    original: Koreans
+    status: ok
+  - en: Koryaks
+    original: Koryaks
+    status: ok
+  - en: Kumyks
+    original: Kumyks
+    status: ok
+  - en: Kurds
+    original: Kurds
+    status: ok
+  - en: Laks
+    original: Laks
+    status: ok
+  - en: Sami
+    original: Lapps
+    status: ok
+  - en: Latvians
+    original: Latvians
+    status: ok
+  - en: Lezghians
+    original: Lezghians
+    status: ok
+  - en: Lithuanians
+    original: Lithuanians
+    status: ok
+  - en: Livs
+    original: Livs
+    status: ok
+  - en: Mansis
+    original: Mansis
+    status: ok
+  - en: Maris
+    original: Maris
+    status: ok
+  - en: Moldavians
+    original: Moldavians
+    status: ok
+  - en: Mordvins
+    original: Mordvinians
+    status: ok
+  - en: Mountain Jews
+    original: Mountain Jews
+    status: ok
+  - en: Nanais
+    original: Nanais
+    status: ok
+  - en: Nants
+    original: Nants
+    status: ok
+  - en: Negidals
+    original: Negidals
+    status: ok
+  - en: Nganasans
+    original: Nganasans
+    status: ok
+  - en: Nivkhs
+    original: Nivkhs
+    status: ok
+  - en: Nogays
+    original: Nogays
+    status: ok
+  - en: Orochis
+    original: Orochis
+    status: ok
+  - en: Oroks
+    original: Orocks
+    status: ok
+  - en: Ossets
+    original: Ossets
+    status: ok
+  - en: Persians
+    original: Persians
+    status: ok
+  - en: Poles
+    original: Poles
+    status: ok
+  - en: Romanians
+    original: Romanians
+    status: ok
+  - en: Russians
+    original: Russians
+    status: ok
+  - en: Rutuls
+    original: Ruthulians
+    status: ok
+  - en: Selkups
+    original: Selkups
+    status: ok
+  - en: Serbs
+    original: Serbians
+    status: ok
+  - en: Shors
+    original: Shors
+    status: ok
+  - en: Slovaks
+    original: Slovaks
+    status: ok
+  - en: Spaniards
+    original: Spaniards
+    status: ok
+  - en: Swedes
+    original: Swedes
+    status: ok
+  - en: Tabasarans
+    original: Tabasarans
+    status: ok
+  - en: Tajiks
+    original: Tadjiks
+    status: ok
+  - en: Talysh
+    original: Talishes
+    status: ok
+  - en: Tatars
+    original: Tatars
+    status: ok
+  - en: Tats
+    original: Tats
+    status: ok
+  - en: Tofalars
+    original: Tofalars
+    status: ok
+  - en: Turkmens
+    original: Turkmens
+    status: ok
+  - en: Turks
+    original: Turks
+    status: ok
+  - en: Meskhetian Turks
+    original: Turks meskhetians
+    status: ok
+  - en: Tuvans
+    original: Tuvinian
+    status: ok
+  - en: Udins
+    original: Udins
+    status: ok
+  - en: Udmurts
+    original: Udmurts
+    status: ok
+  - en: Udege
+    original: Udygeis
+    status: ok
+  - en: Uyghurs
+    original: Uigurs
+    status: ok
+  - en: Ukrainians
+    original: Ukrainian
+    status: ok
+  - en: Ulchis
+    original: Ulchis
+    status: ok
+  - en: Uzbeks
+    original: Uzbeks
+    status: ok
+  - en: Vepses
+    original: Vepses
+    status: ok
+  - en: Vietnamese
+    original: Vietnameses
+    status: ok
+  - en: Yakuts
+    original: Yakuts
+    status: ok
+  - en: Yucagiris
+    original: Yucagiris
+    status: ok
+  - en: Not specified
+    original: not specified
+    status: ok
+  - en: Other nationality
+    original: other nationality
+    status: ok
+  - en: Peoples of India and Pakistan
+    original: the nations of India and Pakistan
+    status: ok
+  mother_tongue:
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Ukrainian
+    original: Ukrainian
+    status: ok
+  - en: 'Language of own nationality: Abazins'
+    original: 'language of their nationality: Abazins'
+    status: ok
+  - en: 'Language of own nationality: Abkhazians'
+    original: 'language of their nationality: Abkhazians'
+    status: ok
+  - en: 'Language of own nationality: Adygeis'
+    original: 'language of their nationality: Adygeis'
+    status: ok
+  - en: 'Language of own nationality: Afghans'
+    original: 'language of their nationality: Afghans'
+    status: ok
+  - en: 'Language of own nationality: Aguls'
+    original: 'language of their nationality: Aguls'
+    status: ok
+  - en: 'Language of own nationality: Albanians'
+    original: 'language of their nationality: Albanians'
+    status: ok
+  - en: 'Language of own nationality: Altaians'
+    original: 'language of their nationality: Altaians'
+    status: ok
+  - en: 'Language of own nationality: Americans'
+    original: 'language of their nationality: Americans'
+    status: ok
+  - en: 'Language of own nationality: Arabs'
+    original: 'language of their nationality: Arabians'
+    status: ok
+  - en: 'Language of own nationality: Armenians'
+    original: 'language of their nationality: Armenians'
+    status: ok
+  - en: 'Language of own nationality: Assyrians'
+    original: 'language of their nationality: Assyrians'
+    status: ok
+  - en: 'Language of own nationality: Austrians'
+    original: 'language of their nationality: Austrians'
+    status: ok
+  - en: 'Language of own nationality: Avars'
+    original: 'language of their nationality: Avars'
+    status: ok
+  - en: 'Language of own nationality: Azerbaijanis'
+    original: 'language of their nationality: Azerbaijanians'
+    status: ok
+  - en: 'Language of own nationality: Balkars'
+    original: 'language of their nationality: Balkars'
+    status: ok
+  - en: 'Language of own nationality: Bashkirs'
+    original: 'language of their nationality: Bashkirs'
+    status: ok
+  - en: 'Language of own nationality: Belarusians'
+    original: 'language of their nationality: Belarussians'
+    status: ok
+  - en: 'Language of own nationality: Belugians'
+    original: 'language of their nationality: Belugians'
+    status: ok
+  - en: 'Language of own nationality: Bulgarians'
+    original: 'language of their nationality: Bulgarians'
+    status: ok
+  - en: 'Language of own nationality: Buryats'
+    original: 'language of their nationality: Buriats'
+    status: ok
+  - en: 'Language of own nationality: Tsakhurs'
+    original: 'language of their nationality: Cakhuries'
+    status: ok
+  - en: 'Language of own nationality: Canadians'
+    original: 'language of their nationality: Canadians'
+    status: ok
+  - en: 'Language of own nationality: Chechens'
+    original: 'language of their nationality: Chechens'
+    status: ok
+  - en: 'Language of own nationality: Chileans'
+    original: 'language of their nationality: Chileans'
+    status: ok
+  - en: 'Language of own nationality: Chinese'
+    original: 'language of their nationality: Chineses'
+    status: ok
+  - en: 'Language of own nationality: Chukchi'
+    original: 'language of their nationality: Chukchi'
+    status: ok
+  - en: 'Language of own nationality: Chuvans'
+    original: 'language of their nationality: Chuvans'
+    status: ok
+  - en: 'Language of own nationality: Chuvash'
+    original: 'language of their nationality: Chuvashs'
+    status: ok
+  - en: 'Language of own nationality: Circassians'
+    original: 'language of their nationality: Circassians'
+    status: ok
+  - en: 'Language of own nationality: Krymchaks'
+    original: 'language of their nationality: Crimchaki'
+    status: ok
+  - en: 'Language of own nationality: Crimean Tatars'
+    original: 'language of their nationality: Crimean Tatars'
+    status: ok
+  - en: 'Language of own nationality: Croats'
+    original: 'language of their nationality: Croatians'
+    status: ok
+  - en: 'Language of own nationality: Cubans'
+    original: 'language of their nationality: Cubans'
+    status: ok
+  - en: 'Language of own nationality: Czechs'
+    original: 'language of their nationality: Czechs'
+    status: ok
+  - en: 'Language of own nationality: Dargins'
+    original: 'language of their nationality: Darghins'
+    status: ok
+  - en: 'Language of own nationality: Dutch'
+    original: 'language of their nationality: Datch'
+    status: ok
+  - en: 'Language of own nationality: Dolgans'
+    original: 'language of their nationality: Dolgans'
+    status: ok
+  - en: 'Language of own nationality: Dungans'
+    original: 'language of their nationality: Dungans'
+    status: ok
+  - en: 'Language of own nationality: English'
+    original: 'language of their nationality: English'
+    status: ok
+  - en: 'Language of own nationality: Enets'
+    original: 'language of their nationality: Ents'
+    status: ok
+  - en: 'Language of own nationality: Eskimos'
+    original: 'language of their nationality: Eskimos'
+    status: ok
+  - en: 'Language of own nationality: Estonians'
+    original: 'language of their nationality: Estonians'
+    status: ok
+  - en: 'Language of own nationality: Evenks'
+    original: 'language of their nationality: Evenks'
+    status: ok
+  - en: 'Language of own nationality: Evens'
+    original: 'language of their nationality: Evens'
+    status: ok
+  - en: 'Language of own nationality: Finns'
+    original: 'language of their nationality: Finns'
+    status: ok
+  - en: 'Language of own nationality: French'
+    original: 'language of their nationality: Frenchs'
+    status: ok
+  - en: 'Language of own nationality: Gagauz'
+    original: 'language of their nationality: Gagauzs'
+    status: ok
+  - en: 'Language of own nationality: Georgian Jews'
+    original: 'language of their nationality: Georgian Jews'
+    status: ok
+  - en: 'Language of own nationality: Georgians'
+    original: 'language of their nationality: Georgians'
+    status: ok
+  - en: 'Language of own nationality: Germans'
+    original: 'language of their nationality: Germans'
+    status: ok
+  - en: 'Language of own nationality: Greeks'
+    original: 'language of their nationality: Greeks'
+    status: ok
+  - en: 'Language of own nationality: Roma'
+    original: 'language of their nationality: Gypsies'
+    status: ok
+  - en: 'Language of own nationality: Hungarians'
+    original: 'language of their nationality: Hungarians'
+    status: ok
+  - en: 'Language of own nationality: Ingush'
+    original: 'language of their nationality: Ingushes'
+    status: ok
+  - en: 'Language of own nationality: Italians'
+    original: 'language of their nationality: Italians'
+    status: ok
+  - en: 'Language of own nationality: Itelmens'
+    original: 'language of their nationality: Itelmens'
+    status: ok
+  - en: 'Language of own nationality: Izhors'
+    original: 'language of their nationality: Izhors'
+    status: ok
+  - en: 'Language of own nationality: Japanese'
+    original: 'language of their nationality: Japanese'
+    status: ok
+  - en: 'Language of own nationality: Jews'
+    original: 'language of their nationality: Jews'
+    status: ok
+  - en: 'Language of own nationality: Kabardians'
+    original: 'language of their nationality: Kabardinians'
+    status: ok
+  - en: 'Language of own nationality: Kalmyks'
+    original: 'language of their nationality: Kalmyks'
+    status: ok
+  - en: 'Language of own nationality: Karakalpaks'
+    original: 'language of their nationality: Kara-Kalpaks'
+    status: ok
+  - en: 'Language of own nationality: Karachais'
+    original: 'language of their nationality: Karachais'
+    status: ok
+  - en: 'Language of own nationality: Karaites'
+    original: 'language of their nationality: Karaites'
+    status: ok
+  - en: 'Language of own nationality: Karelians'
+    original: 'language of their nationality: Karelians'
+    status: ok
+  - en: 'Language of own nationality: Kazakhs'
+    original: 'language of their nationality: Kazahs'
+    status: ok
+  - en: 'Language of own nationality: Kets'
+    original: 'language of their nationality: Kets'
+    status: ok
+  - en: 'Language of own nationality: Khakases'
+    original: 'language of their nationality: Khakases'
+    status: ok
+  - en: 'Language of own nationality: Khalhas'
+    original: 'language of their nationality: Khalhas'
+    status: ok
+  - en: 'Language of own nationality: Khanties'
+    original: 'language of their nationality: Khanties'
+    status: ok
+  - en: 'Language of own nationality: Kyrgyz'
+    original: 'language of their nationality: Kirghizs'
+    status: ok
+  - en: 'Language of own nationality: Komi-Permyaks'
+    original: 'language of their nationality: Komi permians'
+    status: ok
+  - en: 'Language of own nationality: Komi'
+    original: 'language of their nationality: Komis'
+    status: ok
+  - en: 'Language of own nationality: Koreans'
+    original: 'language of their nationality: Koreans'
+    status: ok
+  - en: 'Language of own nationality: Koryaks'
+    original: 'language of their nationality: Koryaks'
+    status: ok
+  - en: 'Language of own nationality: Kumyks'
+    original: 'language of their nationality: Kumyks'
+    status: ok
+  - en: 'Language of own nationality: Kurds'
+    original: 'language of their nationality: Kurds'
+    status: ok
+  - en: 'Language of own nationality: Laks'
+    original: 'language of their nationality: Laks'
+    status: ok
+  - en: 'Language of own nationality: Sami'
+    original: 'language of their nationality: Lapps'
+    status: ok
+  - en: 'Language of own nationality: Latvians'
+    original: 'language of their nationality: Latvians'
+    status: ok
+  - en: 'Language of own nationality: Lezghians'
+    original: 'language of their nationality: Lezghians'
+    status: ok
+  - en: 'Language of own nationality: Lithuanians'
+    original: 'language of their nationality: Lithuanians'
+    status: ok
+  - en: 'Language of own nationality: Livs'
+    original: 'language of their nationality: Livs'
+    status: ok
+  - en: 'Language of own nationality: Mansis'
+    original: 'language of their nationality: Mansis'
+    status: ok
+  - en: 'Language of own nationality: Maris'
+    original: 'language of their nationality: Maris'
+    status: ok
+  - en: 'Language of own nationality: Moldavians'
+    original: 'language of their nationality: Moldavians'
+    status: ok
+  - en: 'Language of own nationality: Mordvins'
+    original: 'language of their nationality: Mordvinians'
+    status: ok
+  - en: 'Language of own nationality: Mountain Jews'
+    original: 'language of their nationality: Mountain Jews'
+    status: ok
+  - en: 'Language of own nationality: Nanais'
+    original: 'language of their nationality: Nanais'
+    status: ok
+  - en: 'Language of own nationality: Nants'
+    original: 'language of their nationality: Nants'
+    status: ok
+  - en: 'Language of own nationality: Negidals'
+    original: 'language of their nationality: Negidals'
+    status: ok
+  - en: 'Language of own nationality: Nganasans'
+    original: 'language of their nationality: Nganasans'
+    status: ok
+  - en: 'Language of own nationality: Nivkhs'
+    original: 'language of their nationality: Nivkhs'
+    status: ok
+  - en: 'Language of own nationality: Nogays'
+    original: 'language of their nationality: Nogays'
+    status: ok
+  - en: 'Language of own nationality: Orochis'
+    original: 'language of their nationality: Orochis'
+    status: ok
+  - en: 'Language of own nationality: Oroks'
+    original: 'language of their nationality: Orocks'
+    status: ok
+  - en: 'Language of own nationality: Ossets'
+    original: 'language of their nationality: Ossets'
+    status: ok
+  - en: 'Language of own nationality: Persians'
+    original: 'language of their nationality: Persians'
+    status: ok
+  - en: 'Language of own nationality: Poles'
+    original: 'language of their nationality: Poles'
+    status: ok
+  - en: 'Language of own nationality: Romanians'
+    original: 'language of their nationality: Romanians'
+    status: ok
+  - en: 'Language of own nationality: Rutuls'
+    original: 'language of their nationality: Ruthulians'
+    status: ok
+  - en: 'Language of own nationality: Selkups'
+    original: 'language of their nationality: Selkups'
+    status: ok
+  - en: 'Language of own nationality: Serbs'
+    original: 'language of their nationality: Serbians'
+    status: ok
+  - en: 'Language of own nationality: Shors'
+    original: 'language of their nationality: Shors'
+    status: ok
+  - en: 'Language of own nationality: Slovaks'
+    original: 'language of their nationality: Slovaks'
+    status: ok
+  - en: 'Language of own nationality: Spaniards'
+    original: 'language of their nationality: Spaniards'
+    status: ok
+  - en: 'Language of own nationality: Swedes'
+    original: 'language of their nationality: Swedes'
+    status: ok
+  - en: 'Language of own nationality: Tabasarans'
+    original: 'language of their nationality: Tabasarans'
+    status: ok
+  - en: 'Language of own nationality: Tajiks'
+    original: 'language of their nationality: Tadjiks'
+    status: ok
+  - en: 'Language of own nationality: Talysh'
+    original: 'language of their nationality: Talishes'
+    status: ok
+  - en: 'Language of own nationality: Tatars'
+    original: 'language of their nationality: Tatars'
+    status: ok
+  - en: 'Language of own nationality: Tats'
+    original: 'language of their nationality: Tats'
+    status: ok
+  - en: 'Language of own nationality: Turkmens'
+    original: 'language of their nationality: Turkmens'
+    status: ok
+  - en: 'Language of own nationality: Turks'
+    original: 'language of their nationality: Turks'
+    status: ok
+  - en: 'Language of own nationality: Meskhetian Turks'
+    original: 'language of their nationality: Turks meskhetians'
+    status: ok
+  - en: 'Language of own nationality: Tuvans'
+    original: 'language of their nationality: Tuvinian'
+    status: ok
+  - en: 'Language of own nationality: Udins'
+    original: 'language of their nationality: Udins'
+    status: ok
+  - en: 'Language of own nationality: Udmurts'
+    original: 'language of their nationality: Udmurts'
+    status: ok
+  - en: 'Language of own nationality: Udege'
+    original: 'language of their nationality: Udygeis'
+    status: ok
+  - en: 'Language of own nationality: Uyghurs'
+    original: 'language of their nationality: Uigurs'
+    status: ok
+  - en: 'Language of own nationality: Ulchis'
+    original: 'language of their nationality: Ulchis'
+    status: ok
+  - en: 'Language of own nationality: Uzbeks'
+    original: 'language of their nationality: Uzbeks'
+    status: ok
+  - en: 'Language of own nationality: Vepses'
+    original: 'language of their nationality: Vepses'
+    status: ok
+  - en: 'Language of own nationality: Vietnamese'
+    original: 'language of their nationality: Vietnameses'
+    status: ok
+  - en: 'Language of own nationality: Yakuts'
+    original: 'language of their nationality: Yakuts'
+    status: ok
+  - en: 'Language of own nationality: Yucagiris'
+    original: 'language of their nationality: Yucagiris'
+    status: ok
+  - en: 'Language of own nationality: Other nationality'
+    original: 'language of their nationality: other nationality'
+    status: ok
+  - en: 'Language of own nationality: Peoples of India and Pakistan'
+    original: 'language of their nationality: the nations of India and Pakistan'
+    status: ok
+  - en: Not stated (total minus the published mother tongues)
+    original: not stated (total minus the published mother tongues)
+    status: ok
+  - en: Other language
+    original: other language
+    status: ok

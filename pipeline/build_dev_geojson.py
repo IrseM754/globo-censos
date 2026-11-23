@@ -101,20 +101,21 @@ AREAS: dict[str, dict] = {
                 ("CHMERGE2025.geojson", "CHMERGE2025"),
                 ("XKMUN2017.geojson", "XKMUN2017"),
             ],
-            # First-level regions of European countries outside NUTS (Belarus oblasts, geoBoundaries).
-            "ADM1": [("BYOBL2005.geojson", "BYOBL2005")],
+            # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, geoBoundaries).
+            "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017")],
         },
     },
 }
-# Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU; Belarus oblasts
-# form the ADM1 level, drawn under every Detail option because Belarus has no other level).
+# Data levels shown together with a geometry level (Kosovo municipalities sit with the LAU; Belarus and Ukraine
+# oblasts form the ADM1 level, drawn under every Detail option because those countries have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality"}, ("europe", "ADM1"): {"ADM1", "oblast"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
 OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
-# Countries drawn by another area (GISCO NUTS 2021 still includes the United Kingdom).
-EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}}
+# Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
+# Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
+EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
 WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 
 

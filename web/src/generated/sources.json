@@ -798,6 +798,27 @@
     "UKITL2021",
     "UKLAD2023"
    ]
+  },
+  {
+   "source_id": "ukraine/ukrstat_census2001",
+   "title": "Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue by region",
+   "reference": "5 December 2001 (census day); permanent population.",
+   "downloaded": "2026-11-23",
+   "licence": "no reuse licence is stated on the census website (footer \"© 2003-2004, State Statistics Committee of Ukraine\"). Shown citing \"State Statistics Committee of Ukraine, All-Ukrainian Population Census 2001\"; the raw pages are not versioned (CLAUDE.md: sources without a clear licence); regenerate them with pipeline/download_ukrstat_ukraine.py.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "oblast"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "UAOBL2017"
+   ]
   }
  ],
  "reference_sources": [
@@ -806,7 +827,7 @@
    "title": "Belarus oblasts and Minsk city — geoBoundaries gbOpen BLR ADM1",
    "downloaded": "2026-11-23",
    "licence": "Creative Commons Attribution 3.0 License as stated by geoBoundaries (licence source: creativecommons.org/licenses/by/3.0/). Attribution \"geoBoundaries (CIESIN)\" is required.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "canada/statcan_cbf2021",
@@ -881,6 +902,13 @@
    "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026.\" (Northern Ireland LGD geometry: also © Crown copyright, LPS/OSNI, reproduced by ONS under the same terms.)",
    "url": "https://geoportal.statistics.gov.uk/",
    "raw_versioned": true
+  },
+  {
+   "source_id": "ukraine/geoboundaries_adm1",
+   "title": "Ukraine oblasts, Crimea, Kyiv and Sevastopol — geoBoundaries gbOpen UKR ADM1",
+   "downloaded": "2026-11-23",
+   "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Attribution \"geoBoundaries (OpenStreetMap contributors)\" is required.",
+   "raw_versioned": false
   },
   {
    "source_id": "wikidata/nuts_labels",

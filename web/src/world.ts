@@ -7,7 +7,7 @@
  *  - WORLD_LEVELS: the global "Detail" selector. Each option applies to every area its equivalent
  *    level(s), drawn bottom to top (Europe's municipalities sit on top of NUTS 3, which shows
  *    through where a country has no municipal data; the first-level regions of countries outside NUTS, such
- *    as the Belarus oblasts, are their only level and are drawn under every option). Every official level stays reachable by hand
+ *    as the Belarus and Ukraine oblasts, are their only level and are drawn under every option). Every official level stays reachable by hand
  *    (Q3); "Regions" = the priority level of every area.
  *  - worldModes(): every map mode of every area, listed once per mode key. A key shared by several
  *    areas (e.g. "religion__religion") is one button: each region keeps its own census variable,

@@ -306,3 +306,14 @@ C) Sacar el modo de pasaportes de NISRA de la vista de no nativos (siempre la re
 Además: «No passport» / «No passport held» se dejan fuera del cálculo (ni nativos ni no nativos).
 Recomendación: A (refleja el estatus legal de doble identidad; B pintaría como «extranjeros» a buena parte de la población nativa).
 Respuesta:
+
+## Q32 — Ucrania: etiquetas inglesas de las nacionalidades del censo 2001 y modo de lengua materna (no bloquea) · ABIERTA · 2026-11-23
+Contexto: Ucrania (censo 2001 de Ukrstat, por óblast) ya está en el mapa. La fuente es la **edición inglesa oficial** de la web del censo, así que `category` guarda el nombre inglés tal como lo publica Ukrstat, que tiene muchas erratas y exónimos antiguos. En `config/categories.yaml` (columna `en`, solo lo que se muestra) he corregido erratas obvias (Frenchs→French, Chineses→Chinese, Datch→Dutch, Kazahs→Kazakhs, Belarussians→Belarusians, Tadjiks→Tajiks…) y, siguiendo el precedente de Bielorrusia/Rumanía, **Gypsies→Roma**; además **Lapps→Sami**, Arabians→Arabs, Serbians→Serbs, Croatians→Croats. Se dejan tal cual: **Eskimos**, «Belugians», «Nants» (no está claro a qué pueblo se refieren).
+Lengua materna: Ukrstat no publica por óblast una tabla de lenguas, sino nacionalidad × lengua materna (la de su nacionalidad / ucraniano / ruso / otra). El modo muestra «Ukrainian» y «Russian» completos, «Language of own nationality: <nacionalidad>» para el resto (sin traducir nacionalidades a lenguas, p. ej. no se convierte «tártaros de Crimea» en «tártaro de Crimea»), «Other language» y el resto hasta el total como «Not stated».
+Opciones:
+A) Dejarlo así (lo aplicado).
+B) Mostrar los nombres exactamente como los publica Ukrstat, sin corregir nada.
+C) Usar los nombres ucranianos originales (habría que descargar también la edición ucraniana) con traducción propia.
+Y para la lengua materna: ¿mapear cada «lengua de su nacionalidad» a una lengua con nombre (Polish, Crimean Tatar, Romani…)? Sería una interpretación, por eso no lo he hecho.
+Recomendación: A, sin mapear nacionalidades a lenguas.
+Respuesta:
