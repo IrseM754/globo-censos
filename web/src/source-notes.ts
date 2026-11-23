@@ -62,6 +62,9 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "uk/ons_census2021_ew", variable: "passports_held", note: "note.ons2021_ew_passports_held" },
   { source: "uk/nisra_census2021", note: "note.nisra2021" },
   { source: "uk/nisra_census2021", variable: "passports_held", note: "note.nisra2021_passports_held" },
+  { source: "uk/nrs_census2022", note: "note.nrs2022" },
+  { source: "uk/nrs_census2022", variable: "main_language", note: "note.nrs2022_main_language" },
+  { source: "uk/nrs_census2022", variable: "passports_held", note: "note.nrs2022_passports_held" },
 ];
 
 /** Note keys that apply to a region's payload, in table order, without repeats. */

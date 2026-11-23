@@ -13169,6 +13169,228 @@ uk/nisra_census2021:
   - en: Religion not stated
     original: Religion not stated
     status: ok
+uk/nrs_census2022:
+  country_of_birth:
+  - en: 'Africa: Central and Western Africa'
+    original: 'Africa: Central and Western Africa'
+    status: ok
+  - en: 'Africa: North Africa'
+    original: 'Africa: North Africa'
+    status: ok
+  - en: 'Africa: South and Eastern Africa'
+    original: 'Africa: South and Eastern Africa'
+    status: ok
+  - en: Antarctica and Oceania
+    original: Antarctica and Oceania
+    status: ok
+  - en: 'Europe: Channel Islands and Isle of Man'
+    original: 'Europe: Channel Islands and Isle of Man'
+    status: ok
+  - en: 'Europe: Other Europe: EU Countries: Other EU accession countries March 2022'
+    original: 'Europe: Other Europe: EU Countries: Other EU accession countries March 2022'
+    status: ok
+  - en: 'Europe: Other Europe: EU Countries: Other member countries in March 2022'
+    original: 'Europe: Other Europe: EU Countries: Other member countries in March 2022'
+    status: ok
+  - en: 'Europe: Other Europe: EU Countries: Republic of Ireland'
+    original: 'Europe: Other Europe: EU Countries: Republic of Ireland'
+    status: ok
+  - en: 'Europe: Other Europe: Non-EU countries'
+    original: 'Europe: Other Europe: Non-EU countries'
+    status: ok
+  - en: 'Europe: United Kingdom: England'
+    original: 'Europe: United Kingdom: England'
+    status: ok
+  - en: 'Europe: United Kingdom: Northern Ireland'
+    original: 'Europe: United Kingdom: Northern Ireland'
+    status: ok
+  - en: 'Europe: United Kingdom: Scotland'
+    original: 'Europe: United Kingdom: Scotland'
+    status: ok
+  - en: 'Europe: United Kingdom: UK part not specified'
+    original: 'Europe: United Kingdom: UK part not specified'
+    status: ok
+  - en: 'Europe: United Kingdom: Wales'
+    original: 'Europe: United Kingdom: Wales'
+    status: ok
+  - en: 'Middle East and Asia: Central Asia'
+    original: 'Middle East and Asia: Central Asia'
+    status: ok
+  - en: 'Middle East and Asia: Eastern Asia'
+    original: 'Middle East and Asia: Eastern Asia'
+    status: ok
+  - en: 'Middle East and Asia: Middle East'
+    original: 'Middle East and Asia: Middle East'
+    status: ok
+  - en: 'Middle East and Asia: South-East Asia'
+    original: 'Middle East and Asia: South-East Asia'
+    status: ok
+  - en: 'Middle East and Asia: Southern Asia'
+    original: 'Middle East and Asia: Southern Asia'
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: 'The Americas and the Caribbean: Central America'
+    original: 'The Americas and the Caribbean: Central America'
+    status: ok
+  - en: 'The Americas and the Caribbean: North America'
+    original: 'The Americas and the Caribbean: North America'
+    status: ok
+  - en: 'The Americas and the Caribbean: South America'
+    original: 'The Americas and the Caribbean: South America'
+    status: ok
+  - en: 'The Americas and the Caribbean: The Caribbean'
+    original: 'The Americas and the Caribbean: The Caribbean'
+    status: ok
+  ethnicity:
+  - en: 'African: African, African Scottish or African British'
+    original: 'African: African, African Scottish or African British'
+    status: ok
+  - en: 'African: Other African'
+    original: 'African: Other African'
+    status: ok
+  - en: 'Asian, Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British'
+    original: 'Asian, Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British'
+    status: ok
+  - en: 'Asian, Asian Scottish or Asian British: Chinese, Chinese Scottish or Chinese British'
+    original: 'Asian, Asian Scottish or Asian British: Chinese, Chinese Scottish or Chinese British'
+    status: ok
+  - en: 'Asian, Asian Scottish or Asian British: Indian, Indian Scottish or Indian British'
+    original: 'Asian, Asian Scottish or Asian British: Indian, Indian Scottish or Indian British'
+    status: ok
+  - en: 'Asian, Asian Scottish or Asian British: Other Asian'
+    original: 'Asian, Asian Scottish or Asian British: Other Asian'
+    status: ok
+  - en: 'Asian, Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British'
+    original: 'Asian, Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British'
+    status: ok
+  - en: 'Caribbean or Black: Black, Black Scottish or Black British'
+    original: 'Caribbean or Black: Black, Black Scottish or Black British'
+    status: ok
+  - en: 'Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British'
+    original: 'Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British'
+    status: ok
+  - en: 'Caribbean or Black: Other Caribbean or Black'
+    original: 'Caribbean or Black: Other Caribbean or Black'
+    status: ok
+  - en: Mixed or multiple ethnic group
+    original: Mixed or multiple ethnic group
+    status: ok
+  - en: Other White
+    original: Other White
+    status: ok
+  - en: 'Other ethnic groups: Arab, Arab Scottish or Arab British'
+    original: 'Other ethnic groups: Arab, Arab Scottish or Arab British'
+    status: ok
+  - en: 'Other ethnic groups: Other ethnic group'
+    original: 'Other ethnic groups: Other ethnic group'
+    status: ok
+  - en: 'White: Gypsy/ Traveller'
+    original: 'White: Gypsy/ Traveller'
+    status: ok
+  - en: 'White: Other White British'
+    original: 'White: Other White British'
+    status: ok
+  - en: 'White: White Irish'
+    original: 'White: White Irish'
+    status: ok
+  - en: 'White: White Polish'
+    original: 'White: White Polish'
+    status: ok
+  - en: 'White: White Scottish'
+    original: 'White: White Scottish'
+    status: ok
+  main_language:
+  - en: BSL
+    original: BSL
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Gaelic
+    original: Gaelic
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Other Sign Language
+    original: Other Sign Language
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Scots
+    original: Scots
+    status: ok
+  passports_held:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: Asia
+    original: Asia
+    status: ok
+  - en: Europe - EU
+    original: Europe - EU
+    status: ok
+  - en: Europe - Non-EU
+    original: Europe - Non-EU
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: No Passport
+    original: No Passport
+    status: ok
+  - en: North America
+    original: North America
+    status: ok
+  - en: Oceania
+    original: Oceania
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: UK
+    original: UK
+    status: ok
+  religion:
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Church of Scotland
+    original: Church of Scotland
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Other Christian
+    original: Other Christian
+    status: ok
+  - en: Other religion
+    original: Other religion
+    status: ok
+  - en: Pagan
+    original: Pagan
+    status: ok
+  - en: Religion not stated
+    original: Religion not stated
+    status: ok
+  - en: Roman Catholic
+    original: Roman Catholic
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
 uk/ons_census2021_ew:
   country_of_birth:
   - en: Africa

@@ -42,6 +42,17 @@ sources:
     passports_held:
       native: ["Europe: United Kingdom", "British Overseas Territories"]   # both are British passports
       neutral: ["No passport held"]
+  uk/nrs_census2022:
+    country_of_birth:
+      native:
+        - "Europe: United Kingdom: England"
+        - "Europe: United Kingdom: Northern Ireland"
+        - "Europe: United Kingdom: Scotland"
+        - "Europe: United Kingdom: Wales"
+        - "Europe: United Kingdom: UK part not specified"
+    passports_held:
+      native: ["UK"]
+      neutral: ["No Passport"]
   uk/nisra_census2021:
     country_of_birth:
       native:
