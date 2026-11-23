@@ -3,13 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1118" />
+    <!-- R7: Inter from Google Fonts; the UI falls back to the system sans-serif if it does not load. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
     <title>Census Globe</title>
   </head>
   <body>
     <div id="map"></div>
-    <div id="modes"></div>
-    <div id="detail" hidden></div>
+    <header id="topbar"></header>
+    <nav id="modes"></nav>
+    <section id="legend-card"></section>
+    <aside id="detail" hidden></aside>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

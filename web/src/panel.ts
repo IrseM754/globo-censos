@@ -8,6 +8,8 @@ export interface PanelRow {
   category: string;
   /** Percentage string, e.g. "12.3 %". */
   share: string;
+  /** Raw share (0-1), for the bar drawn behind the percentage (R7). */
+  fraction: number;
   value: string;
 }
 
@@ -38,6 +40,7 @@ export function panelModel(raw: unknown, label: (sourceId: string, category: str
     rows: p.cats.map(([category, share, value]) => ({
       category: label(p.source_id, category),
       share: formatShare(share),
+      fraction: share,
       value: Math.round(value).toLocaleString("en-US"),
     })),
   };
