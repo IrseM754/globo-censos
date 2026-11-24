@@ -503,3 +503,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `950f2da` y este registro. pytest 179/179, tests web 58/58, tsc y `vite build` OK, validador verde (hook).
 - Problemas: un comando Bash con comillas inversas dentro de comillas dobles hizo que bash intentara ejecutar los .py como scripts de shell (fallaron todas las líneas, sin efectos; la línea de PROGRESS se reescribió desde un script). Los heredocs dobles de Git Bash siguen fallando (usar ficheros de script). **Sin verificación visual** (turno desatendido). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: Chipre (con notas), Groenlandia (la siguiente sin empezar), Turquía-Tracia, Andorra, San Marino, territorios pequeños.
+
+### 2026-11-24 02:34 → 03:30 — turno nocturno (tarea programada) · 2 tareas hechas
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q31–Q35 siguen ABIERTAS).
+- **Fase 5 · Chipre** (`[x]`): la web de CYSTAT da bucle de redirecciones, pero su PxWeb `cystatdb.cystat.gov.cy` responde; censo 2021 por distrito: país de nacimiento, ciudadanía y lengua que mejor habla; geometría derivada `CYDIST2021` (unión de LAU 2024 por distrito + unidad «no data» para las comunidades sin cifras), con el nivel LAU; pregunta **Q36** (no bloquea) (`4fff19a`).
+- **Fase 5 · Groenlandia** (`[x]`): Statbank de Statistics Greenland, lugar de nacimiento por municipio (registro, 1 ene 2026); geometría geoBoundaries `GLMUN2018` en el ADM1 europeo; Groenlandia deja de ser fondo «no data»; pregunta **Q37** (no bloquea) (`15f1b6e`).
+- Commits: `4fff19a`, `15f1b6e` y este registro. pytest 187/187, tests web 58/58, tsc OK, validador verde (hook); `build_dev_geojson.py` regenerado (Chipre en `europe_LAU`, Groenlandia en `europe_ADM1`).
+- Problemas: el hook de pre-commit valida todo `data/processed/`, así que el CSV de Groenlandia (aún sin categorías) hizo fallar el primer intento de commit de Chipre; se apartó un momento al scratchpad y se restauró. Un patrón YAML con `\*` entre comillas dobles rompió `palette.yaml` (corregido). **Sin verificación visual** (turno desatendido). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: Turquía-Tracia (la siguiente), Andorra, San Marino, territorios pequeños.
