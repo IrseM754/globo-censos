@@ -39,6 +39,7 @@ ENGLISH_SOURCES = {
     "uk/nrs_census2022",                    # NRS Scotland's Census 2022 table builder: English labels
     "ukraine/ukrstat_census2001",           # Ukrstat 2001 census: English edition of the census website
     "greenland/statgl_bexst8g",             # Statistics Greenland Statbank: English edition of the PxWeb table
+    "turkey/tuik_adnks_t4",                 # TurkStat data browser: English edition of the ADNKS table
 }
 
 

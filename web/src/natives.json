@@ -238,6 +238,16 @@
    "neutral": []
   }
  },
+ "turkey/tuik_adnks_t4": {
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Born in the province of residence",
+    "Born in a different province"
+   ],
+   "neutral": []
+  }
+ },
  "uk/nisra_census2021": {
   "country_of_birth": {
    "foreign_only": false,

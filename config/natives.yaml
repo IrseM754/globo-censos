@@ -110,6 +110,8 @@ sources:
   severna_makedonija/makstat_census2021:
     citizenship: {native: ["Државјани на Република Северна Македонија", "Државјани на Република Северна Македонија и друга држава"]}
     place_of_birth: {native: ["Вкупно родени во РС Македонија"]}
+  turkey/tuik_adnks_t4:
+    place_of_birth: {native: ["Born in the province of residence", "Born in a different province"]}
   kosovo/kas_census2024:
     citizenship: {native: ["Kosovë", "Shtetesi Kosovare dhe tjetër"]}
     place_of_birth:

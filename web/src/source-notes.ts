@@ -36,6 +36,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "armenia/armstat_census2022", note: "note.armstat2022" },
   { source: "cyprus/cystat_census2021", note: "note.cystat2021" },
   { source: "greenland/statgl_bexst8g", note: "note.statgl_bexst8g" },
+  { source: "turkey/tuik_adnks_t4", note: "note.tuik_adnks_t4" },
   { source: "canada/census2021_profile", variable: "ethnic_origin", note: "note.statcan2021_ethnic_origin" },
   { source: "canada/census2021_profile", variable: "visible_minority", note: "note.statcan2021_visible_minority" },
   { source: "canada/census2021_profile", variable: "mother_tongue", note: "note.statcan2021_mother_tongue" },

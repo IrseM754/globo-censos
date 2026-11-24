@@ -442,9 +442,13 @@ modes:
     rules: *religion_rules
     default: rel_other
 
-  culture__place_of_birth:   # Kosovo, Romania, North Macedonia, Serbia (place, not country)
-    sources: [kosovo/kas_census2024, romania/ins_census2021, severna_makedonija/makstat_census2021, srbija/rzs_census2022]
+  culture__place_of_birth:   # Kosovo, Romania, North Macedonia, Serbia, Turkey (Thrace) (place, not country)
+    sources: [kosovo/kas_census2024, romania/ins_census2021, severna_makedonija/makstat_census2021, srbija/rzs_census2022, turkey/tuik_adnks_t4]
+    residual: ["Birthplace unknown"]   # TurkStat ADNKS
     rules:
+      - ["Born in the province of residence", home]   # TurkStat ADNKS place of birth status
+      - ["Born in a different province", home_elsewhere]
+      - ["Born abroad", status_foreign]
       - ["Born in the Republic of Serbia|Total population born in the Republic of North Macedonia|Locality of enumeration|Same municipality.*", home]
       - ["Another locality.*|Another county.*|Different municipality.*", home_elsewhere]
       - ["Born in the countries that comprised SFRY.*|Another country: other EU country", europe]

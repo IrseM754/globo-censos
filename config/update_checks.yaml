@@ -146,6 +146,11 @@ sources:
   cyprus/cystat_census2021:
     - {kind: pxweb, url: "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Census%20of%20Population%20and%20Housing%202021/Population/Population%20-%20Country%20of%20Citizenship,%20Country%20of%20Birth/", table: 1891210E, note: revision of the 2021 census tables}
     - {kind: pxweb, url: "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Census%20of%20Population%20and%20Housing%202021/Population/Population%20-%20Language,%20Religion,%20Ethnic%20Religious%20Group/", table: 1891616E, note: revision of the 2021 census tables}
+  turkey/tuik_adnks_t4:
+    - kind: manual
+      reason: the TurkStat data browser answers data queries by POST only and the Data Portal metadata API refuses
+        scripted clients (403); check the yearly ADNKS release (Data Portal, dataflow DF_ADNKS_T4) by hand and re-run
+        pipeline/download_tuik_turkey.py.
   greenland/statgl_bexst8g:
     - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0125/", table: BEXST8G, note: yearly register update (1 January)}
   greenland/geoboundaries_adm1:

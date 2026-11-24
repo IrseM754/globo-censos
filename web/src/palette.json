@@ -5033,18 +5033,21 @@
   "culture__place_of_birth": {
    "colors": {
     "Alt judet: Rural": "#849650",
-    "Alt judet: Urban": "#98ab61",
-    "Alta localitate din judetul de recenzare: Rural": "#a8b87a",
-    "Alta localitate din judetul de recenzare: Urban": "#b8c593",
+    "Alt judet: Urban": "#94a85c",
+    "Alta localitate din judetul de recenzare: Rural": "#a1b370",
+    "Alta localitate din judetul de recenzare: Urban": "#afbd84",
     "Alta tara: Alta tara UE": "#2b4c7c",
     "Alta tara: Alta tara din afara UE": "#7e2c28",
-    "Jashtë vendit": "#a53934",
-    "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm": "#c3a96d",
+    "Born abroad": "#9b3631",
+    "Born in a different province": "#bcc898",
+    "Born in the province of residence": "#c3a96d",
+    "Jashtë vendit": "#b8403a",
+    "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm": "#ccb683",
     "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm": "#c9d3ac",
-    "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm": "#ceb988",
-    "Localitatea de recenzare": "#d9c9a3",
-    "Вкупно родени во РС Македонија": "#e4d9be",
-    "Родени во друга држава": "#c54d47",
+    "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm": "#d5c398",
+    "Localitatea de recenzare": "#ddcfae",
+    "Вкупно родени во РС Македонија": "#e6dcc3",
+    "Родени во друга држава": "#c85650",
     "Рођени у Републици Србији": "#e9dfc9",
     "Рођени у државама које су биле у саставу СФРЈ, након проглашења самосталности": "#3f6fb5",
     "Рођени у државама које су биле у саставу СФРЈ, пре проглашења самосталности": "#7298ce",
@@ -5057,6 +5060,9 @@
     "Alta localitate din judetul de recenzare: Urban": "home_elsewhere",
     "Alta tara: Alta tara UE": "europe",
     "Alta tara: Alta tara din afara UE": "status_foreign",
+    "Born abroad": "status_foreign",
+    "Born in a different province": "home_elsewhere",
+    "Born in the province of residence": "home",
     "Jashtë vendit": "status_foreign",
     "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm": "home",
     "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm": "home_elsewhere",
@@ -5070,6 +5076,7 @@
     "Рођени у осталим државама": "status_foreign"
    },
    "residual": [
+    "Birthplace unknown",
     "Not published (confidential)",
     "Непознато"
    ]

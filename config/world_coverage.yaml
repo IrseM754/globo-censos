@@ -52,9 +52,9 @@ drawn_iso2: [US, CA, GB, BY, UA, MD, GE, AM, GL]   # BY, UA: oblasts (Belstat 20
 nuts_partial:
   TR:
     # Eastern Thrace: TR21 Trakya = TR211 Tekirdağ + TR212 Edirne + TR213 Kırklareli.
-    # Istanbul (TR10 = TR100): TurkStat publishes no district-level data used here, and there is no
-    # district geometry yet, so the whole province is drawn as "no data" (grey), never with
-    # province-wide figures; its Asian districts are included only because the province is drawn as one
-    # polygon (to revisit in the Phase 5 Turkey-Thrace task).
+    # Data: TurkStat ADNKS place of birth status by province (pipeline/transform_tuik_turkey.py).
+    # Istanbul (TR10 = TR100): that table is by province only (no district breakdown), so the whole
+    # province is drawn as "no data" (grey), never with province-wide figures; its Asian districts are
+    # included only because the province is drawn as one polygon.
     keep: [TR21, TR211, TR212, TR213, TR10, TR100]
     force_no_data: [TR10, TR100]

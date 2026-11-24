@@ -364,3 +364,13 @@ Contexto: Groenlandia ya está en el mapa con un modo, **lugar de nacimiento** p
 Opciones: A) Aceptar como está. B) Pintar «Outside municipalities» como «no data» (para no atribuir Pituffik al Parque). C) Buscar otra geometría (indica cuál).
 Recomendación: A.
 Respuesta:
+
+## Q38 — Turquía-Tracia: solo «estado de lugar de nacimiento» por provincia, Estambul sin datos, licencia (no bloquea) · ABIERTA · 2026-11-24
+Contexto: la Tracia turca ya tiene un modo, **lugar de nacimiento** (modo «Place of birth» compartido con Kosovo, Rumanía, Macedonia del Norte y Serbia), de la tabla DF_ADNKS_T4 de TurkStat («Population by province of residence and place of birth status», registro de población ADNKS, **2025**, edición inglesa del Data Portal): «Born in the province of residence», «Born in a different province», «Born abroad», «Birthplace unknown». Tekirdağ, Edirne y Kırklareli (NUTS3 TR211–TR213); cada provincia suma exactamente su total (1 208 441 / 422 438 / 379 595, iguales a los de la tabla por provincia de nacimiento). El tooltip y el panel dicen «address-based population register 2025». En las tablas del Data Portal no he visto etnia, lengua ni religión por provincia. Cuatro cosas:
+1) **Estambul** solo se publica para la provincia entera (incluida la orilla asiática) → sigue gris «no data», según la regla de CLAUDE.md. No hay datos por distrito en estas tablas.
+2) **Detalle por provincia de nacimiento**: TurkStat publica también DF_ADNKS_T05 (población por provincia de residencia × cada una de las 81 provincias de nacimiento + extranjero + desconocido). Es la misma variable más detallada; no la he usado (81 categorías que el mapa pintaría casi igual). ¿Añadirla como desglose aparte?
+3) **Sin nivel NUTS2 TR21**: no se publica como unidad; sumar las tres provincias sería una agregación hecha por nosotros → TR21 queda sin datos en el nivel NUTS2.
+4) **Licencia**: no encontré declaración de licencia en el Data Portal → crudo sin versionar (lo regenera `pipeline/download_tuik_turkey.py`), citado como fuente. El servicio SDMX oficial (nsiws.tuik.gov.tr) pide autenticación; se usa el visor público de datos (databrowser2.tuik.gov.tr), que no la pide.
+Opciones: A) Aceptar como está. B) Añadir además el modo de provincia de nacimiento (DF_ADNKS_T05) como modo independiente. C) Otra cosa (indícala).
+Recomendación: A.
+Respuesta:
