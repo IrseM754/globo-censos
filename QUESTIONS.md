@@ -384,3 +384,12 @@ Contexto: Andorra ya está en el mapa con dos modos por **parròquia** (7), de l
 Opciones: A) Aceptar como está. B) Buscar la geometría oficial del geoportal de Andorra y sustituir geoBoundaries. C) Otra cosa (indícala).
 Recomendación: A (y B cuando haya tiempo).
 Respuesta:
+
+## Q40 — San Marino: la ciudadanía solo existe para todo el país, no por castello (BLOQUEA San Marino) · ABIERTA · 2026-11-24
+Contexto: el Ufficio di Statistica (statistica.sm → Dati statistici → Popolazione → Struttura demografica) publica dos Excel mensuales del registro: «Popolazione presente per cittadinanza» (**solo nacional**: Sammarinesi / Italiani / Altri, por sexo, población con residencia anagráfica, hasta dic. 2025/2026) y «Popolazione residente per castello» (los 9 castelli, **solo totales por sexo**, sin ciudadanía ni lugar de nacimiento). No he encontrado en el portal tablas del censo (el último, 2010) por castello. Es decir, no hay ninguna variable de las nuestras por castello.
+Opciones:
+A) Dibujar San Marino como **una sola unidad** (el país entero) con el modo ciudadanía (3 categorías tal como se publican, último dato anual), geometría de país (Natural Earth o geoBoundaries ADM0).
+B) Dejar San Marino en gris «no data» hasta encontrar datos por castello (p. ej. el censo de 2010, si se publica por castello en alguna publicación).
+C) Otra cosa (indícala).
+Recomendación: A (es la única cifra oficial disponible y el país es diminuto; se vería en el panel con su año y «population register»).
+Respuesta:
