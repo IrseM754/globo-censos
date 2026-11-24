@@ -24,3 +24,8 @@ test("no data and missing payloads give an empty no-data model", () => {
 test("formatShare", () => {
   assert.equal(formatShare(0.1234), "12.3 %");
 });
+
+test("a no-data region shows no year or source (it may come from another country's padding)", () => {
+  const m = panelModel(JSON.stringify({ year: 2021, source_id: "balgariya/nsi_census2021", nodata: true }));
+  assert.deepEqual([m.noData, m.year, m.sourceId], [true, null, null]);
+});

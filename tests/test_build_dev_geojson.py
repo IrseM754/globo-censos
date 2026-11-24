@@ -1,6 +1,7 @@
 """Tests for pipeline/build_dev_geojson.py (merging national sources per mode)."""
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -57,3 +58,25 @@ def test_mode_versions_one_version_per_mode():
     clash = b.assign(variable="ethnicity")
     with pytest.raises(ValueError):
         bd.mode_versions(pd.concat([a, clash]))
+
+
+def test_encode_mode_stores_names_and_sources_once():
+    a = json.dumps({"year": 2021, "source_id": "s1", "cats": [["X", 0.75, 3], ["Y", 0.25, 1]]})
+    b = json.dumps({"year": 2021, "source_id": "s1", "cats": [["Y", 1.0, 5]]})
+    c = json.dumps({"year": 2011, "source_id": "s2", "nodata": True})
+    enc = bd.encode_mode([a, None, b, c])
+    assert enc["names"] == ["X", "Y"]
+    assert enc["sources"] == ["s1", "s2"]
+    assert enc["rows"] == [[2021, 0, 0, [0, 0.75, 3, 1, 0.25, 1]], None, [2021, 0, 0, [1, 1.0, 5]], [2011, 1, 1, []]]
+
+
+def test_write_mode_files_moves_breakdowns_out_of_features(tmp_path):
+    feats = [{"properties": {"region_id": "A", "culture__x": json.dumps({"year": 1, "source_id": "s", "cats": []})}},
+             {"properties": {"region_id": "B"}}]
+    (tmp_path / "stale.json").write_text("{}", encoding="utf-8")
+    keys = bd.write_mode_files(feats, tmp_path)
+    assert keys == ["culture__x"]
+    assert all("culture__x" not in f["properties"] for f in feats)
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["culture__x.json"]
+    rows = json.loads((tmp_path / "culture__x.json").read_text(encoding="utf-8"))["rows"]
+    assert rows == [[1, 0, 0, []], None]

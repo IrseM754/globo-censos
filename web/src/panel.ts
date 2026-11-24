@@ -31,7 +31,9 @@ export function formatShare(share: number): string {
 export function panelModel(raw: unknown, label: (sourceId: string, category: string) => string = (_s, c) => c): PanelModel {
   const p = parsePayload(raw);
   if (!p || p.nodata || !p.cats) {
-    return { year: p?.year ?? null, sourceId: p?.source_id ?? null, noData: true, rows: [] };
+    // Every source pads the whole continent with "no data" rows, so the source of a no-data payload is
+    // often another country's census: never show its year, source or notes.
+    return { year: null, sourceId: null, noData: true, rows: [] };
   }
   return {
     year: p.year,

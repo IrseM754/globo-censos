@@ -62,6 +62,10 @@ sources:
     - kind: links
       url: https://ec.europa.eu/eurostat/web/nuts/local-administrative-units
       pattern: '\.xlsx'
+  isle_of_man/census2021:
+    - kind: manual
+      reason: gov.im rejects scripted clients ("Request Rejected"); the 2021 census reports were saved by hand and are
+        verified by SHA-256 (SOURCE.md). The next Isle of Man census is due in 2026; check the Statistics Isle of Man page by hand.
   wikidata/nuts_labels:
     - kind: manual
       reason: Wikidata labels change continuously; refresh them only with a new NUTS version (europa/gisco).

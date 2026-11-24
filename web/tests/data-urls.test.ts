@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { dataConfig, devGeojsonUrl, tilesUrl, tilesUrlProblem } from "../src/data-urls.ts";
+import { dataConfig, devGeojsonUrl, devModeUrl, tilesUrl, tilesUrlProblem } from "../src/data-urls.ts";
 import { EUROPE_LEVELS, US_LEVELS } from "../src/levels.ts";
 
 test("without VITE_TILES_URL there is no tiles URL and dev GeoJSON uses the base path", () => {
@@ -32,4 +32,8 @@ test("every level has a distinct file stem", () => {
   const files = [...US_LEVELS, ...EUROPE_LEVELS].map((l) => l.file);
   assert.equal(new Set(files).size, files.length);
   for (const f of files) assert.match(f, /^[a-z]+_[A-Za-z0-9]+$/);
+});
+
+test("each mode of a level has its own breakdown file next to the GeoJSON", () => {
+  assert.equal(devModeUrl("us_county", "culture__ancestry", dataConfig({})), "/dev/us_county/culture__ancestry.json");
 });

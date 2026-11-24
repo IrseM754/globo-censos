@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { EMPTY_PAINT, PayloadCache, computePaint, paintDiff, splitCollection } from "../src/devdata.ts";
+import { EMPTY_PAINT, PayloadCache, computePaint, decodeMode, paintDiff, splitCollection } from "../src/devdata.ts";
 
 const feats = [
   { type: "Feature" as const, geometry: { type: "Point", coordinates: [0, 0] }, properties: { region_id: "A", boundary_version: "V1", m: '{"cats":[["x",1,10]]}' } },
@@ -37,4 +37,17 @@ test("each breakdown string is parsed once", () => {
   assert.equal(cache.get(0, "m", "ignored"), a);
   assert.equal(cache.get(1, "m", undefined), null);
   assert.equal(cache.get(2, "m", "{bad"), null);
+});
+
+test("decodeMode restores the breakdown payloads written by the pipeline", () => {
+  const out = decodeMode({
+    names: ["X", "Y"],
+    sources: ["s1", "s2"],
+    rows: [[2021, 0, 0, [0, 0.75, 3, 1, 0.25, 1]], null, [2011, 1, 1, []]],
+  });
+  assert.deepEqual(out, [
+    { year: 2021, source_id: "s1", cats: [["X", 0.75, 3], ["Y", 0.25, 1]] },
+    null,
+    { year: 2011, source_id: "s2", nodata: true },
+  ]);
 });

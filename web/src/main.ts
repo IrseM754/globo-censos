@@ -11,7 +11,7 @@ import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
-import { dataConfig, devGeojsonUrl } from "./data-urls";
+import { dataConfig, devGeojsonUrl, devModeUrl } from "./data-urls";
 import { MODE_KINDS, paintFor } from "./modes";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
@@ -29,7 +29,7 @@ import {
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
-import { PayloadCache, computePaint, paintDiff, splitCollection, type FeaturePaint, type SplitCollection } from "./devdata";
+import { PayloadCache, computePaint, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
 import { hasNonNativeView, mix, nonNativePaint, rampPosition } from "./nonnative";
 import { NON_NATIVE_RAMP } from "./palette";
 import {
@@ -148,12 +148,18 @@ interface DevCollection {
   /** Overlapping boundary versions (European NUTS: 2021 for Eurostat, 2024 national); see versions.ts. */
   default_version?: string;
   mode_versions?: Record<string, string>;
+  /** Modes whose breakdowns live in `<file>/<mode>.json`, loaded on demand (R6). */
+  modes?: string[];
 }
 /** A loaded development GeoJSON: version info, slim copy for MapLibre, breakdowns kept here (R6, devdata.ts). */
 interface LoadedCollection {
+  file: string;
   meta: { default_version?: string; mode_versions?: Record<string, string>; features: [] };
   split: SplitCollection;
   cache: PayloadCache;
+  /** Modes with a breakdown file, and the ones already fetched into `split.payloads`. */
+  modes: Set<string>;
+  loadedModes: Map<string, Promise<void>>;
 }
 /** Development GeoJSON per file stem, loaded once and kept (switching back is instant). */
 const collections = new Map<string, Promise<LoadedCollection>>();
@@ -163,11 +169,31 @@ function loadCollection(file: string): Promise<LoadedCollection> {
     p = fetch(devGeojsonUrl(file, DATA))
       .then((r) => r.json() as Promise<DevCollection>)
       .then((col) => ({
+        file,
         meta: { default_version: col.default_version, mode_versions: col.mode_versions, features: [] },
         split: splitCollection(col.features),
         cache: new PayloadCache(),
+        modes: new Set(col.modes ?? []),
+        loadedModes: new Map(),
       }));
     collections.set(file, p);
+  }
+  return p;
+}
+
+/** Fetch one mode's breakdowns of a collection (once) into its payloads, before painting that mode. */
+function ensureMode(col: LoadedCollection, key: string): Promise<void> {
+  if (!col.modes.has(key)) return Promise.resolve();
+  let p = col.loadedModes.get(key);
+  if (!p) {
+    p = fetch(devModeUrl(col.file, key, DATA))
+      .then((r) => r.json() as Promise<EncodedMode>)
+      .then((enc) => {
+        decodeMode(enc).forEach((payload, i) => {
+          if (payload) col.split.payloads[i][key] = payload;
+        });
+      });
+    col.loadedModes.set(key, p);
   }
   return p;
 }
@@ -260,6 +286,13 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   const specs = layersFor(level);
   const datas = await Promise.all(specs.map((s) => loadCollection(s.level.file)));
   if (seq !== levelSeq) return; // a later click won
+  let modeKey = "";
+  while (modeKey !== currentMode.key) {
+    // Only the current mode's breakdowns are needed to draw; re-check if the mode changed meanwhile.
+    modeKey = currentMode.key;
+    await Promise.all(datas.map((d) => ensureMode(d, modeKey)));
+    if (seq !== levelSeq) return;
+  }
   const t1 = performance.now();
   for (const d of drawn) removeRegionLayers(d.id);
   drawn = specs.map((spec, i) => ({
@@ -387,8 +420,12 @@ function selectMode(mode: WorldMode): void {
     x.classList.toggle("active", x.dataset.kind === mode.kind),
   );
   if (currentModeLabel) currentModeLabel.textContent = t(mode.label);
-  repaint();
   renderLegend(legendBox);
+  // The mode's breakdowns are fetched on first use; repaint once they are in (a later click wins).
+  const layers = drawn;
+  void Promise.all(layers.map((d) => ensureMode(d.data, mode.key))).then(() => {
+    if (currentMode === mode && drawn === layers) repaint();
+  });
 }
 
 /** Button hint: the exact census variable of each area that publishes the mode. */

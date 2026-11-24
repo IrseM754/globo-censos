@@ -29,5 +29,6 @@ test("English exonym wins over the official name; no-data regions say so", () =>
   const m = tooltipModel({ name: "Bayern", name_en: "Bavaria", culture__race_hispanic_origin: JSON.stringify({ year: 2024, source_id: "eeuu/acs5_2024", nodata: true }) }, race);
   assert.equal(m.region, "Bavaria");
   assert.equal(m.detail, "No official data");
-  assert.match(m.mode, /\(ACS 5-year estimates, 2020–2024\)$/);
+  // No year: a no-data payload often carries another country's source (each source pads the continent).
+  assert.equal(m.mode, "Ethnicity: Race and Hispanic origin");
 });

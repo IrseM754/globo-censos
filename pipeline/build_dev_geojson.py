@@ -278,9 +278,51 @@ def build_level(area: str, level: str) -> Path:
         gj["mode_versions"] = mode_versions(data)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
+    gj["modes"] = write_mode_files(features, OUT_DIR / f"{area}_{level}")
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB)")
+    print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB + {len(gj['modes'])} mode files)")
     return out
+
+
+def is_mode_key(key: str) -> bool:
+    return "__" in key
+
+
+def encode_mode(payloads: list[str | None]) -> dict:
+    """Compact form of one mode's breakdowns, aligned with the features (R6).
+
+    Category names and source ids are stored once in `names` / `sources`; each row is null (no
+    breakdown) or [year, source index, nodata flag, [name index, share, value, ...]]. The web app
+    (devdata.ts, decodeMode) turns it back into the same payloads build_tiles.mode_properties makes,
+    so no figure changes: shares are rounded to 6 decimals only for transport.
+    """
+    names: dict[str, int] = {}
+    sources: dict[str, int] = {}
+    rows: list = []
+    for raw in payloads:
+        if raw is None:
+            rows.append(None)
+            continue
+        p = json.loads(raw)
+        src = sources.setdefault(p["source_id"], len(sources))
+        flat: list = []
+        for cat, share, value in p.get("cats", []):
+            flat += [names.setdefault(cat, len(names)), round(share, 6), value]
+        rows.append([p["year"], src, 1 if p.get("nodata") else 0, flat])
+    return {"names": list(names), "sources": list(sources), "rows": rows}
+
+
+def write_mode_files(features: list[dict], folder: Path) -> list[str]:
+    """Move every mode breakdown out of the features into `<folder>/<mode>.json` (loaded on demand)."""
+    keys = sorted({k for f in features for k in f["properties"] if is_mode_key(k)})
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.json"):
+        old.unlink()
+    for key in keys:
+        payloads = [f["properties"].pop(key, None) for f in features]
+        (folder / f"{key}.json").write_text(
+            json.dumps(encode_mode(payloads), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return keys
 
 
 NATURAL_EARTH_ZIP = ROOT / "data" / "raw" / "world" / "natural_earth_admin0" / "ne_10m_admin_0_countries.zip"

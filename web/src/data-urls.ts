@@ -59,3 +59,8 @@ export function devGeojsonUrl(file: string, cfg: DataConfig): string {
 export function tilesUrl(file: string, cfg: DataConfig): string | null {
   return cfg.tilesBase ? `pmtiles://${cfg.tilesBase}/${file}.pmtiles` : null;
 }
+
+/** Development breakdowns of one map mode of a level (`<file>/<mode key>.json`, loaded on first use). */
+export function devModeUrl(file: string, key: string, cfg: DataConfig): string {
+  return `${cfg.appBase}dev/${file}/${encodeURIComponent(key)}.json`;
+}

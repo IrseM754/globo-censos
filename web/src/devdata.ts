@@ -81,6 +81,33 @@ export function paintDiff(current: FeaturePaint[], next: FeaturePaint[]): Proper
   return out;
 }
 
+/**
+ * One mode's breakdowns as written by pipeline/build_dev_geojson.py (`<file>/<mode>.json`): names and
+ * source ids once, then per feature null or [year, source index, nodata flag, [name, share, value, ...]].
+ */
+export interface EncodedMode {
+  names: string[];
+  sources: string[];
+  rows: ([number, number, number, number[]] | null)[];
+}
+
+/** Back to one ModePayload (or null) per feature, the same shape the breakdown strings had. */
+export function decodeMode(enc: EncodedMode): (ModePayload | null)[] {
+  return enc.rows.map((row) => {
+    if (!row) return null;
+    const [year, src, nodata, flat] = row;
+    const payload: ModePayload = { year, source_id: enc.sources[src] };
+    if (nodata) {
+      payload.nodata = true;
+      return payload;
+    }
+    const cats: [string, number, number][] = [];
+    for (let i = 0; i < flat.length; i += 3) cats.push([enc.names[flat[i]], flat[i + 1], flat[i + 2]]);
+    payload.cats = cats as ModePayload["cats"];
+    return payload;
+  });
+}
+
 /** Parsed mode breakdowns, one parse per (feature, mode). */
 export class PayloadCache {
   private cache = new Map<string, ModePayload | null>();

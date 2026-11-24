@@ -30,7 +30,8 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const region = String(props.name_en || props.name || props.region_id || "");
   const payload = parsePayload(props[mode.key]);
   const kind = t(`kind.${mode.kind}` as const);
-  const when = payload ? ` (${sourceKind(payload.source_id, payload.year)})` : "";
+  // No year for "no data": its source is often just another country's padding (see panelModel).
+  const when = payload && !payload.nodata ? ` (${sourceKind(payload.source_id, payload.year)})` : "";
   const style = classifyRegion(payload, 0.1, residualFor(mode.key));
   const detail = style.kind === "nodata"
     ? t("legend.nodata")
