@@ -12,7 +12,8 @@ import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl } from "./data-urls";
-import { MODE_KINDS, paintFor } from "./modes";
+import { MODE_KINDS, paintFor, type MapMode } from "./modes";
+import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
 import {
@@ -20,7 +21,6 @@ import {
   WORLD_LEVELS,
   defaultWorldLevel,
   layersFor,
-  modeForArea,
   worldModes,
   type LayerSpec,
   type WorldLevel,
@@ -29,7 +29,8 @@ import {
 import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
-import { PayloadCache, computePaint, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
+import { resolveKeys } from "./unified";
+import { EMPTY_PAINT, PayloadCache, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
 import { regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
@@ -140,11 +141,15 @@ const map = new MapLibreMap({ container: "map", style, center: INITIAL_VIEW.cent
 const MODES: WorldMode[] = worldModes();
 let currentLevel: WorldLevel = defaultWorldLevel();
 // First listed mode: Eurostat country of birth (Europe), with the U.S./Canada/UK birthplace modes beside it.
-let currentMode: WorldMode = MODES[0];
+// One map mode per variable (Q47): the mode is a kind; `variants` holds the variable picked inside it
+// (null = each country's main variable, unified-modes.json).
+let currentKind: ModeKind = MODE_KINDS[0];
+const variants: Partial<Record<ModeKind, string | null>> = {};
+const currentVariant = (): string | null => variants[currentKind] ?? null;
 let threshold = DEFAULT_THRESHOLD;
 /** R2: place-of-birth / citizenship modes show the non-native population unless this is on. */
 let includeNatives = false;
-const nonNativeActive = (): boolean => !includeNatives && hasNonNativeView(currentMode);
+const nonNativeActive = (): boolean => !includeNatives && hasNonNativeView({ kind: currentKind });
 interface DevCollection {
   type: "FeatureCollection";
   features: { type: "Feature"; geometry: unknown; properties: Record<string, unknown> }[];
@@ -206,6 +211,8 @@ interface DrawnLayer {
   spec: LayerSpec;
   data: LoadedCollection;
   state: FeaturePaint[];
+  /** Mode key drawn by each feature in the current mode (null = not drawn), see unified.ts. */
+  keys: (string | null)[];
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
@@ -221,19 +228,38 @@ function ensurePattern(id: string, color: string, level: number): void {
 
 /** Paint of every feature of one layer for the current mode and threshold. */
 function paintLayer(d: DrawnLayer): FeaturePaint[] {
-  const key = currentMode.key;
   const nonNative = nonNativeActive();
-  return computePaint(d.data.split.payloads, d.data.cache, key, versionFor(d.data.meta, key), (payload) => {
+  const { payloads } = d.data.split;
+  const cache = d.data.cache;
+  const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
+  d.keys = resolveKeys({
+    props: payloads,
+    keys: candidateKeys(currentKind, d.spec.area, currentVariant()),
+    hasData: (key, i) => {
+      const p = payloadOf(key, i);
+      return !!p && !p.nodata;
+    },
+    hasPayload: (key, i) => payloadOf(key, i) !== null,
+    versionOf: (key) => versionFor(d.data.meta, key),
+  });
+  return d.keys.map((key, i) => {
+    if (key === null) return { ...EMPTY_PAINT };
+    const payload = payloadOf(key, i);
     const p = (nonNative && nonNativePaint(payload, threshold, key)) || paintFor(payload, threshold, key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
-    return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity };
+    return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });
+}
+
+/** Fetch the breakdowns of every variable the current mode may draw in these layers (R6, Q47). */
+function ensureKind(layers: { data: LoadedCollection; area: LayerSpec["area"] }[], kind: ModeKind): Promise<unknown> {
+  return Promise.all(layers.flatMap((l) => kindKeys(kind, l.area).map((key) => ensureMode(l.data, key))));
 }
 
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
   const t0 = performance.now();
-  const key = currentMode.key;
+  const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
   for (const d of drawn) {
     const next = paintLayer(d);
@@ -290,11 +316,11 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   const specs = layersFor(level);
   const datas = await Promise.all(specs.map((s) => loadCollection(s.level.file)));
   if (seq !== levelSeq) return; // a later click won
-  let modeKey = "";
-  while (modeKey !== currentMode.key) {
+  let kind: ModeKind | null = null;
+  while (kind !== currentKind) {
     // Only the current mode's breakdowns are needed to draw; re-check if the mode changed meanwhile.
-    modeKey = currentMode.key;
-    await Promise.all(datas.map((d) => ensureMode(d, modeKey)));
+    kind = currentKind;
+    await ensureKind(datas.map((data, i) => ({ data, area: specs[i].area })), kind);
     if (seq !== levelSeq) return;
   }
   const t1 = performance.now();
@@ -304,6 +330,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
     spec,
     data: datas[i],
     state: [] as FeaturePaint[],
+    keys: [] as (string | null)[],
   }));
   for (const d of drawn) {
     d.state = paintLayer(d);
@@ -329,7 +356,7 @@ function buildTopBar(): void {
   const current = el("div", undefined, "current-mode");
   current.setAttribute("aria-live", "polite");
   current.append(el("span", t("controls.current"), "current-label"));
-  currentModeLabel = el("strong", t(currentMode.label));
+  currentModeLabel = el("strong", modeLabel());
   current.append(currentModeLabel);
 
   const levels = el("div", undefined, "segmented");
@@ -399,36 +426,78 @@ function renderFlyout(kind: ModeKind): void {
   list.setAttribute("aria-labelledby", title.id);
   const modes = MODES_BY_KIND.get(kind) ?? [];
   if (modes.length === 0) list.append(el("p", t("kind.none"), "help"));
+  // First button: each country's main variable (Q47); then every exact variable as a variant.
+  const variant = variants[kind] ?? null;
+  const main = el("button", undefined, "mode-btn");
+  main.type = "button";
+  main.dataset.mode = "";
+  main.title = mainTitle(kind);
+  main.setAttribute("aria-pressed", String(kind === currentKind && variant === null));
+  main.append(el("span", t("mode.main"), "mode-name"), el("span", t("mode.main.help"), "mode-areas"));
+  main.addEventListener("click", () => selectVariant(kind, null));
+  if (modes.length) list.append(main, el("p", t("mode.variants"), "help variants-label"));
   for (const mode of modes) {
     const b = el("button", undefined, "mode-btn");
     b.type = "button";
     b.title = modeTitle(mode);
     b.dataset.mode = mode.key;
-    b.setAttribute("aria-pressed", String(mode.key === currentMode.key));
+    b.setAttribute("aria-pressed", String(kind === currentKind && mode.key === variant));
     b.append(el("span", t(mode.label), "mode-name"), el("span", modeAreas(mode), "mode-areas"));
-    b.addEventListener("click", () => {
-      selectMode(mode);
-      if (SMALL_SCREEN.matches) setFlyout(null);
-    });
+    b.addEventListener("click", () => selectVariant(kind, mode.key));
     list.append(b);
   }
   flyout.append(head, list);
 }
 
-function selectMode(mode: WorldMode): void {
-  currentMode = mode;
-  modesBox.querySelectorAll<HTMLButtonElement>("button[data-mode]").forEach((x) =>
-    x.setAttribute("aria-pressed", String(x.dataset.mode === mode.key)),
-  );
+/** Top-bar text: the mode, plus the variant when one is picked. */
+function modeLabel(): string {
+  const v = currentVariant();
+  const mode = v ? MODES.find((m) => m.key === v) : undefined;
+  return mode ? `${t(`kind.${currentKind}`)} · ${t(mode.label)}` : t(`kind.${currentKind}`);
+}
+
+/** Hint of the main-variable button: the variable each area draws first. */
+function mainTitle(kind: ModeKind): string {
+  const lines = AREAS.filter((a) => kindKeys(kind, a.id).length).map((a) => {
+    const m = areaMode(a.id, kindKeys(kind, a.id)[0]);
+    return `${t(a.label)}: ${m ? t(m.variableLabel) : ""}`;
+  });
+  return [t("mode.variables"), ...lines].join("\n");
+}
+
+/** Stand-in when a region has no variable for the current mode: labelled with the mode itself. */
+function fallbackMode(): MapMode {
+  const first = MODES.find((m) => m.kind === currentKind);
+  return { key: "", kind: currentKind, label: `kind.${currentKind}`, variableLabel: first?.byArea ? Object.values(first.byArea)[0]!.variableLabel : `kind.${currentKind}` };
+}
+
+/** An area's own definition of a mode key (label, exact variable, note). */
+function areaMode(area: LayerSpec["area"], key: string | null): MapMode | undefined {
+  return key ? AREAS.find((a) => a.id === area)?.modes.find((m) => m.key === key) : undefined;
+}
+
+function selectVariant(kind: ModeKind, variant: string | null): void {
+  variants[kind] = variant;
+  selectKind(kind);
+  if (SMALL_SCREEN.matches) setFlyout(null);
+}
+
+let selectSeq = 0;
+function selectKind(kind: ModeKind): void {
+  currentKind = kind;
+  const variant = currentVariant();
+  const seq = ++selectSeq;
   modesBox.querySelectorAll<HTMLButtonElement>("button[data-kind]").forEach((x) =>
-    x.classList.toggle("active", x.dataset.kind === mode.kind),
+    x.classList.toggle("active", x.dataset.kind === kind),
   );
-  if (currentModeLabel) currentModeLabel.textContent = t(mode.label);
-  renderLegend(legendBox);
+  if (openKind === kind) renderFlyout(kind);
+  if (currentModeLabel) currentModeLabel.textContent = modeLabel();
   // The mode's breakdowns are fetched on first use; repaint once they are in (a later click wins).
   const layers = drawn;
-  void Promise.all(layers.map((d) => ensureMode(d.data, mode.key))).then(() => {
-    if (currentMode === mode && drawn === layers) repaint();
+  void ensureKind(layers.map((d) => ({ data: d.data, area: d.spec.area })), kind).then(() => {
+    if (seq !== selectSeq || drawn !== layers || currentVariant() !== variant) return;
+    repaint();
+    renderLegend(legendBox);
   });
 }
 
@@ -449,15 +518,21 @@ function buildModeRail(): void {
     b.dataset.kind = kind;
     b.setAttribute("aria-controls", flyout.id);
     b.setAttribute("aria-expanded", "false");
-    b.classList.toggle("active", kind === currentMode.kind);
+    b.classList.toggle("active", kind === currentKind);
     if ((MODES_BY_KIND.get(kind) ?? []).length === 0) b.classList.add("empty");
     b.append(icon(kind as IconName, 22), el("span", t(`kind.${kind}`), "rail-label"));
-    b.addEventListener("click", () => setFlyout(openKind === kind ? null : kind));
+    b.addEventListener("click", () => {
+      // Paradox style: the icon switches the map mode at once; its panel lists the variants.
+      if (kind !== currentKind) {
+        selectKind(kind);
+        setFlyout(SMALL_SCREEN.matches ? null : kind);
+      } else setFlyout(openKind === kind ? null : kind);
+    });
     rail.append(b);
   }
   modesBox.append(rail, flyout);
   // Desktop: the flyout of the current mode starts open; small screens start with the map clear.
-  setFlyout(SMALL_SCREEN.matches ? null : currentMode.kind);
+  setFlyout(SMALL_SCREEN.matches ? null : currentKind);
 }
 
 /** Bottom-left card: legend plus the settings that change it (natives toggle, hatch threshold). */
@@ -551,7 +626,7 @@ function buildNativesToggle(parent: HTMLElement): void {
   // Shown only in the place-of-birth / citizenship modes (renderLegend updates it).
   const wrap = el("div");
   wrap.id = "natives-wrap";
-  wrap.hidden = !hasNonNativeView(currentMode);
+  wrap.hidden = !hasNonNativeView({ kind: currentKind });
   wrap.append(label, help);
   parent.append(wrap);
 }
@@ -583,6 +658,16 @@ function buildThresholdControl(parent: HTMLElement): void {
   parent.append(heading, label, help);
 }
 
+/** Colour families of every variable drawn now (one mode mixes several census variables, Q47). */
+function legendFamilies(): [string, string][] {
+  const used = new Set<string>();
+  for (const d of drawn) for (const k of d.keys) if (k) used.add(k);
+  if (used.size === 0) for (const a of AREAS) kindKeys(currentKind, a.id).forEach((k) => used.add(k));
+  const seen = new Map<string, string>();
+  for (const k of used) for (const [label, color] of familiesFor(k)) if (!seen.has(label)) seen.set(label, color);
+  return [...seen.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+
 function renderLegend(legend: HTMLElement): void {
   legend.replaceChildren();
   legend.append(el("h2", t("legend.heading")));
@@ -592,11 +677,11 @@ function renderLegend(legend: HTMLElement): void {
     legend.append(d);
   };
   const toggle = document.getElementById("natives-wrap");
-  if (toggle) toggle.hidden = !hasNonNativeView(currentMode);
+  if (toggle) toggle.hidden = !hasNonNativeView({ kind: currentKind });
   const nonNative = nonNativeActive();
   row(t(nonNative ? "legend.nonnative.colour" : "legend.majority"));
   const families = el("div", undefined, "legend-families");
-  for (const [label, color] of familiesFor(currentMode.key)) {
+  for (const [label, color] of legendFamilies()) {
     const d = el("div", undefined, "legend-row");
     const sw = el("span", undefined, "swatch");
     sw.style.background = color;
@@ -662,11 +747,12 @@ function buildDetailHandle(): HTMLButtonElement {
   return handle;
 }
 
-function showDetail(props: Record<string, unknown>, layer: DrawnLayer): void {
+function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number): void {
   const box = detailBox;
-  const mode = modeForArea(currentMode, layer.spec.area);
-  const variable = modeVariable(currentMode.key);
-  const model = panelModel(props[currentMode.key], (sid, c) => categoryLabel(sid, variable, c));
+  const key = layer.keys[id] ?? kindKeys(currentKind, layer.spec.area)[0] ?? "";
+  const mode = areaMode(layer.spec.area, key) ?? fallbackMode();
+  const variable = modeVariable(key);
+  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c));
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -770,7 +856,7 @@ map.on("load", async () => {
   map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: worldOutlinePaint() });
   map.on("click", (e) => {
     const hit = regionAt(e.point);
-    if (hit) showDetail(hit.props, hit.layer);
+    if (hit) showDetail(hit.props, hit.layer, hit.id);
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
@@ -796,7 +882,7 @@ map.on("load", async () => {
       return;
     }
     const key = hit
-      ? `${hit.layer.id}|${hit.id}|${currentMode.key}|${threshold}`
+      ? `${hit.layer.id}|${hit.id}|${hit.layer.keys[hit.id]}|${threshold}`
       : `world|${String(props.adm0)}`;
     if (key === hoverKey && hover.isOpen()) {
       hover.setLngLat(e.lngLat);
@@ -804,7 +890,7 @@ map.on("load", async () => {
     }
     hoverKey = key;
     if (hit) {
-      const m = tooltipModel(props, modeForArea(currentMode, hit.layer.spec.area));
+      const m = tooltipModel(props, areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode());
       showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail]], e.lngLat);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");

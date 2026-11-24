@@ -1,0 +1,75 @@
+/**
+ * One map mode per variable (Q47, pure module).
+ *
+ * Each of the five modes (country of birth, ethnicity, nationality, language, religion) draws every
+ * covered country at once. For each mode and area, unified-modes.json lists the exact census or register
+ * variables (mode keys) in priority order; each country draws the first one it publishes data for, in
+ * that variable's boundary version (so NUTS 2021 and NUTS 2024 never overlap). The other variables are
+ * variants: picking one draws it in every country that has it, the rest keep their main variable.
+ * Figures of different variables are never merged; panel and tooltip name the exact variable.
+ */
+import config from "./unified-modes.json" with { type: "json" };
+import type { ModeKind } from "./modes.ts";
+
+export type AreaKey = "us" | "canada" | "europe" | "uk";
+
+const CONFIG = config as unknown as Record<ModeKind, Partial<Record<AreaKey, string[]>>>;
+
+/** Mode keys of a mode in an area, in priority order (empty when the area has none). */
+export function kindKeys(kind: ModeKind, area: AreaKey): string[] {
+  return CONFIG[kind]?.[area] ?? [];
+}
+
+/** Every mode key a mode can draw, in area order, once each (the variants of the mode). */
+export function allKindKeys(kind: ModeKind, areas: readonly AreaKey[]): string[] {
+  return [...new Set(areas.flatMap((a) => kindKeys(kind, a)))];
+}
+
+/** Candidate keys of an area for the current variant (null = main variable of each country). */
+export function candidateKeys(kind: ModeKind, area: AreaKey, variant: string | null): string[] {
+  const keys = kindKeys(kind, area);
+  if (variant === null || !keys.includes(variant)) return keys;
+  return [variant, ...keys.filter((k) => k !== variant)];
+}
+
+export interface ResolveInput {
+  /** Feature properties: `country` groups features (one group when absent), `boundary_version` filters. */
+  props: Record<string, unknown>[];
+  /** Candidate keys in priority order (the variant first when one is picked). */
+  keys: string[];
+  /** True when feature i has a real breakdown (not "no data") for key. */
+  hasData: (key: string, i: number) => boolean;
+  /** True when feature i has any payload (data or "no data") for key. */
+  hasPayload: (key: string, i: number) => boolean;
+  /** Boundary version drawn for a key, or null when the collection has a single geometry. */
+  versionOf: (key: string) => string | null;
+}
+
+/**
+ * Key drawn by each feature, or null when the feature is not drawn (another boundary version of its
+ * country, or no candidate key at all).
+ */
+export function resolveKeys(input: ResolveInput): (string | null)[] {
+  const { props, keys, hasData, hasPayload, versionOf } = input;
+  const out: (string | null)[] = props.map(() => null);
+  if (keys.length === 0) return out;
+  const groups = new Map<string, number[]>();
+  props.forEach((p, i) => {
+    const g = String(p.country ?? "");
+    const list = groups.get(g);
+    if (list) list.push(i);
+    else groups.set(g, [i]);
+  });
+  const inVersion = (key: string, i: number): boolean => {
+    const v = versionOf(key);
+    return v === null || props[i].boundary_version === v;
+  };
+  for (const members of groups.values()) {
+    const chosen =
+      keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
+      keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??
+      keys[0];
+    for (const i of members) if (inVersion(chosen, i)) out[i] = chosen;
+  }
+  return out;
+}

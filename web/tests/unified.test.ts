@@ -1,0 +1,47 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { allKindKeys, candidateKeys, kindKeys, resolveKeys } from "../src/unified.ts";
+import { AREAS } from "../src/areas.ts";
+
+const props = [
+  { country: "LV", boundary_version: "NUTS2021" }, // 0
+  { country: "LV", boundary_version: "NUTS2024" }, // 1
+  { country: "FR", boundary_version: "NUTS2021" }, // 2
+  { country: "FR", boundary_version: "NUTS2024" }, // 3
+  { country: "UA", boundary_version: "NUTS2024" }, // 4
+];
+const versions: Record<string, string> = { national: "NUTS2024", eurostat: "NUTS2021" };
+const data: Record<string, number[]> = { national: [1], eurostat: [0, 2] };
+const payload: Record<string, number[]> = { national: [1, 3, 4], eurostat: [0, 2] };
+const input = (keys: string[]) => ({
+  props,
+  keys,
+  hasData: (k: string, i: number) => (data[k] ?? []).includes(i),
+  hasPayload: (k: string, i: number) => (payload[k] ?? []).includes(i),
+  versionOf: (k: string) => versions[k] ?? null,
+});
+
+test("each country draws its first variable with data, in that variable's boundary version only", () => {
+  assert.deepEqual(resolveKeys(input(["national", "eurostat"])), [null, "national", "eurostat", null, "national"]);
+});
+
+test("a picked variant wins only where it has data", () => {
+  assert.deepEqual(resolveKeys(input(["eurostat", "national"])), ["eurostat", null, "eurostat", null, "national"]);
+});
+
+test("candidate keys put the variant first and ignore variants of other areas", () => {
+  assert.deepEqual(candidateKeys("ethnicity", "us", "culture__ancestry"), ["culture__ancestry", "culture__race_hispanic_origin"]);
+  assert.deepEqual(candidateKeys("ethnicity", "us", "culture__visible_minority"), kindKeys("ethnicity", "us"));
+});
+
+test("every configured key is a mode of its area, and every area mode is in its unified mode", () => {
+  for (const a of AREAS) {
+    const own = new Set(a.modes.map((m) => m.key));
+    for (const m of a.modes) {
+      const keys = kindKeys(m.kind, a.id);
+      assert.ok(keys.includes(m.key), `${a.id}: ${m.key} missing from unified mode ${m.kind}`);
+      for (const k of keys) assert.ok(own.has(k), `${a.id}: ${k} is not a mode of the area`);
+    }
+  }
+  assert.equal(allKindKeys("religion", ["europe", "us"]).length, 2);
+});

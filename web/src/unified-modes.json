@@ -1,0 +1,33 @@
+{
+  "_comment": "One map mode per variable (Q47). For each mode and area: the census/register variables (mode keys) in priority order. Each country draws the first one it has data for (newest and most specific first, Q48); the others are variants the user can pick inside the mode. Design decision, easy to change.",
+  "birthplace": {
+    "europe": ["culture__country_of_birth__national", "culture__country_of_birth", "culture__place_of_birth"],
+    "uk": ["culture__country_of_birth"],
+    "canada": ["culture__immigrant_place_of_birth"],
+    "us": ["culture__foreign_born_place_of_birth"]
+  },
+  "ethnicity": {
+    "europe": ["culture__ethnicity", "culture__second_ethnicity"],
+    "uk": ["culture__ethnicity"],
+    "canada": ["culture__ethnic_origin", "culture__visible_minority"],
+    "us": ["culture__race_hispanic_origin", "culture__ancestry"]
+  },
+  "nationality": {
+    "europe": ["culture__citizenship_country__national", "culture__citizenship_country", "culture__citizenship"],
+    "uk": ["culture__passports_held"],
+    "canada": ["culture__citizenship"],
+    "us": ["culture__citizenship"]
+  },
+  "language": {
+    "europe": ["language__mother_tongue", "language__language_at_home", "language__language_usually_spoken", "language__main_language", "language__registered_language"],
+    "uk": ["language__main_language"],
+    "canada": ["language__mother_tongue"],
+    "us": ["language__language_at_home"]
+  },
+  "religion": {
+    "europe": ["religion__religion"],
+    "uk": ["religion__religion"],
+    "canada": ["religion__religion"],
+    "us": ["religion__religious_adherents"]
+  }
+}
