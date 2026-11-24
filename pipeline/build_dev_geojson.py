@@ -130,6 +130,10 @@ EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"
 # by their 2014 censuses; Cyprus's areas without 2021 census figures, drawn over the NUTS 3 region).
 KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020", "GEADM2019", "CYDIST2021"}
 WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
+# Countries without regions at a level, shown there with their next coarser level (geometry and data of that level,
+# never split): Bosnia and Herzegovina has no NUTS 3, so its three entities (NUTS 2, BHAS 2013) also fill the NUTS 3
+# level, under which the municipalities level draws too (U4).
+FILL_DOWN = {("europe", "NUTS3"): [("NUTS2", {"BA"})]}
 
 
 def nuts_partial() -> dict[str, dict]:
@@ -231,8 +235,21 @@ def mode_versions(df: pd.DataFrame) -> dict[str, str]:
     return out
 
 
+def fill_down(area: str, level: str) -> tuple[pd.DataFrame, list[tuple[str, set[str]]]]:
+    """Data rows of the coarser levels shown at this level (FILL_DOWN), and the (level, countries) pairs."""
+    rules = FILL_DOWN.get((area, level), [])
+    frames = []
+    for src_level, countries in rules:
+        df = load_level_data(area, src_level)
+        frames.append(df[df["region_id"].astype(str).str[:2].isin(countries)])
+    return (pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=schema.COLUMNS)), rules
+
+
 def build_level(area: str, level: str) -> Path:
     data = load_level_data(area, level)
+    extra, fill_rules = fill_down(area, level)
+    if not extra.empty:
+        data = pd.concat([data, extra], ignore_index=True)
     geoms = AREAS[area]["levels"][level]
     multi = len(geoms) > 1
     overlapping = (area, level) in OVERLAPPING
@@ -246,7 +263,12 @@ def build_level(area: str, level: str) -> Path:
     parts = []  # (features of one geometry file, its data rows)
     for file, version in geoms:
         geometry = json.loads((BOUNDARIES / file).read_text(encoding="utf-8"))
-        feats = [f for f in geometry["features"] if f["properties"].get("level", level) in LEVEL_ALIASES.get((area, level), {level})]
+        levels = LEVEL_ALIASES.get((area, level), {level})
+        feats = [
+            f for f in geometry["features"]
+            if f["properties"].get("level", level) in levels
+            or any(f["properties"].get("level") == src and f["properties"].get("country") in cc for src, cc in fill_rules)
+        ]
         part = data
         if version is not None:
             part = data[data["boundary_version"].astype(str) == version]

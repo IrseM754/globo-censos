@@ -234,7 +234,7 @@
   "level.world.regions": "Regions",
   "level.world.large_regions": "Large regions",
   "level.world.countries": "Countries",
-  "levels.help": "Applied to each country at its closest official level: municipalities (local administrative units, U.S. counties, Canadian census divisions, UK local authorities), regions (NUTS 3), large regions (NUTS 2, U.S. states, UK nations and regions) or whole countries. Where a European country has no municipal data, its NUTS 3 regions are shown. Belarus and Ukraine are shown by oblast, Moldova by raion, Georgia by region, Armenia by marz and Greenland by municipality at every level of detail. Cyprus's national census figures are by district, shown with the municipalities.",
+  "levels.help": "Applied to each country at its closest official level: municipalities (local administrative units, U.S. counties, Canadian census divisions, UK local authorities), regions (NUTS 3), large regions (NUTS 2, U.S. states, UK nations and regions) or whole countries. Where a European country has no municipal data, its NUTS 3 regions are shown. Belarus and Ukraine are shown by oblast, Moldova by raion, Georgia by region, Armenia by marz and Greenland by municipality at every level of detail. Cyprus's national census figures are by district, shown with the municipalities. Bosnia and Herzegovina has no smaller statistical regions: its three entities are also shown at the finer levels.",
   "legend.notcovered": "Not covered (outside the United States, Canada and Europe)",
   "tooltip.notcovered": "Not covered by this map",
   "mode.variables": "Census variable by country",

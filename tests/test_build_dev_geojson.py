@@ -80,3 +80,11 @@ def test_write_mode_files_moves_breakdowns_out_of_features(tmp_path):
     assert sorted(p.name for p in tmp_path.iterdir()) == ["culture__x.json"]
     rows = json.loads((tmp_path / "culture__x.json").read_text(encoding="utf-8"))["rows"]
     assert rows == [[1, 0, 0, []], None]
+
+
+def test_bosnia_entities_fill_the_nuts3_level():
+    extra, rules = bd.fill_down("europe", "NUTS3")
+    assert rules == [("NUTS2", {"BA"})]
+    assert set(extra["region_id"].astype(str)) <= {"BA01", "BA02", "BA03"}
+    assert not extra.empty
+    assert bd.fill_down("europe", "NUTS2")[0].empty
