@@ -404,3 +404,12 @@ C) Dibujar las Feroe como **una sola unidad** con los totales nacionales del cen
 D) Otra cosa (indícala).
 Recomendación: A (conserva cinco regiones tal cual y el detalle por variable; la suma de dos unidades es exacta, sin estimar). Si prefieres no agregar nada, C con el registro (nacimiento y ciudadanía, año reciente).
 Respuesta:
+
+## Q42 — Mónaco: solo nacionalidad nacional, con doble recuento, y condiciones de uso que prohíben redistribuir (BLOQUEA Mónaco) · ABIERTA · 2026-11-24
+Contexto: monacostatistics.mc redirige ahora a `imsee.mc`. La página «Population census» del IMSEE dice que desde 2023 el censo es **de registro**, actualizado cada año, y publica el «2025 Census Report» (PDF, no leído) y un Excel «2025 Census Nationalities distribution» (`IMSEE-2025 Census_Nationalities.xlsx`): **solo para todo el país**, 144 nacionalidades; nota del propio fichero: quien tiene varias nacionalidades se cuenta en cada una (salvo los monegascos, contados solo como «Monegasque»), nacionalidades de menos de 10 residentes no detalladas, y las cifras **no son enteras** (p. ej. 9 332,99 monegascos), así que no suman la población. No he encontrado datos por quartier ni nacimiento, lengua o religión. Además, el «Legal Notices & Terms of Use» de imsee.mc solo permite uso personal y considera infracción distribuir o usar el contenido con fines comerciales **o no comerciales** → no lo he descargado al repositorio.
+Opciones:
+A) Dejar Mónaco en gris «no data» y meterlo en la lista de permisos de la Fase 7 (pedir autorización al Gobierno/IMSEE).
+B) Dibujarlo como **una sola unidad** con la nacionalidad 2025 (respuesta múltiple: share sobre la población residente, avisando de que no suma 100 %), citando la fuente, sin versionar el crudo — choca con sus condiciones de uso.
+C) Otra cosa (indícala).
+Recomendación: A.
+Respuesta:
