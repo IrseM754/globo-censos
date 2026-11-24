@@ -114,10 +114,10 @@ AREAS: dict[str, dict] = {
     },
 }
 # Data levels shown together with a geometry level (Kosovo municipalities and Cyprus districts sit with the LAU; Belarus and Ukraine
-# oblasts, Moldova raioane, Georgia regions and Armenia marzes form the ADM1 level, drawn under every Detail option because those countries
+# oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities and Andorra parishes form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
-                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune"}}
+                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
