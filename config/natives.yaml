@@ -87,6 +87,8 @@ sources:
   andorra/estadistica_poblacio:
     country_of_birth: {native: ["ANDORRA"]}
     citizenship_country: {native: ["ANDORRANS"]}
+  san_marino/statistica_cittadinanza:
+    citizenship_country: {native: ["Sammarinesi"]}
   greenland/statgl_bexst8g:
     country_of_birth: {native: ["Greenland"]}
   cyprus/cystat_census2021:

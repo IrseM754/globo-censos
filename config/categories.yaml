@@ -11116,6 +11116,17 @@ romania/ins_census2021:
   - en: Unitarian (Hungarian Unitarian Church)
     original: Unitariana (Biserica Unitariana Maghiara)
     status: ok
+san_marino/statistica_cittadinanza:
+  citizenship_country:
+  - en: Other
+    original: Altri
+    status: ok
+  - en: Italian
+    original: Italiani
+    status: ok
+  - en: Sammarinese
+    original: Sammarinesi
+    status: ok
 severna_makedonija/makstat_census2021:
   citizenship:
   - en: Only Republic of North Macedonia

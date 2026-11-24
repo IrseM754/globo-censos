@@ -188,6 +188,15 @@
    "neutral": []
   }
  },
+ "san_marino/statistica_cittadinanza": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Sammarinesi"
+   ],
+   "neutral": []
+  }
+ },
  "severna_makedonija/makstat_census2021": {
   "citizenship": {
    "foreign_only": false,

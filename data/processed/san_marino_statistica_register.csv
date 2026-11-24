@@ -1,0 +1,4 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+SM,country,SMADM2017,2025,culture,citizenship_country,Sammarinesi,28154.0,0.8238909048343673,san_marino/statistica_cittadinanza
+SM,country,SMADM2017,2025,culture,citizenship_country,Italiani,5179.0,0.15155683015334193,san_marino/statistica_cittadinanza
+SM,country,SMADM2017,2025,culture,citizenship_country,Altri,839.0,0.024552265012290766,san_marino/statistica_cittadinanza

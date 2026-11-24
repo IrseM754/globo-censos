@@ -175,6 +175,18 @@ sources:
     - kind: hash   # the API answer changes when the Departament adds a year or revises the table
       url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
       note: new yearly population figures (division 798; 1094 and 1137 are updated with it)
+  san_marino/statistica_cittadinanza:
+    - kind: http   # the workbook is replaced every month (new monthly column; a new yearly column each January)
+      url: "https://www.statistica.sm/pub1/StatisticaSM/dam/jcr:b2d2abbf-304e-47f0-a0c8-6e4d083471d3/popolazione_presente_per_cittadinanza.xlsx"
+      note: new monthly figures; a new yearly column (December) is what changes the map
+    - kind: links   # the link carries a repository id that may change when the file is replaced
+      url: https://www.statistica.sm/pub1/StatisticaSM/Dati-statistici/Popolazione/Struttura-Demografica.html
+      pattern: 'popolazione_presente_per_cittadinanza\.xlsx$'
+  san_marino/geoboundaries_adm0:
+    - kind: json
+      url: https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM0/
+      fields: [buildDate, boundaryID]
+      note: new geoBoundaries release of the San Marino outline
   andorra/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/
