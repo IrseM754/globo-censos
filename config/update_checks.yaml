@@ -151,6 +151,15 @@ sources:
       reason: the TurkStat data browser answers data queries by POST only and the Data Portal metadata API refuses
         scripted clients (403); check the yearly ADNKS release (Data Portal, dataflow DF_ADNKS_T4) by hand and re-run
         pipeline/download_tuik_turkey.py.
+  andorra/estadistica_poblacio:
+    - kind: hash   # the API answer changes when the Departament adds a year or revises the table
+      url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
+      note: new yearly population figures (division 798; 1094 and 1137 are updated with it)
+  andorra/geoboundaries_adm1:
+    - kind: json   # geoBoundaries API record of the current gbOpen release
+      url: https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/
+      fields: [buildDate, boundaryID]
+      note: new geoBoundaries release of the Andorra parishes
   greenland/statgl_bexst8g:
     - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0125/", table: BEXST8G, note: yearly register update (1 January)}
   greenland/geoboundaries_adm1:

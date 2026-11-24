@@ -1,0 +1,28 @@
+{
+ "citizenship_country": {
+  "ALEMANYS": "German",
+  "ALTRES NACIONALITATS": "Other nationalities",
+  "ANDORRANS": "Andorran",
+  "ARGENTINS": "Argentinian",
+  "BELGUES": "Belgian",
+  "BRITANICS": "British",
+  "ESPANYOLS": "Spanish",
+  "FILIPINS": "Filipino",
+  "FRANCESOS": "French",
+  "HOLANDESOS": "Dutch",
+  "INDIS": "Indian",
+  "ITALIANS": "Italian",
+  "MARROQUINS": "Moroccan",
+  "NORD-AMERICANS": "American",
+  "PORTUGUESOS": "Portuguese",
+  "URUGUAIANS": "Uruguayan",
+  "XILENS": "Chilean"
+ },
+ "country_of_birth": {
+  "ALTRES": "Others",
+  "ANDORRA": "Andorra",
+  "ESPANYA": "Spain",
+  "FRANÇA": "France",
+  "PORTUGAL": "Portugal"
+ }
+}

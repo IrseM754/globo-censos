@@ -1,4 +1,20 @@
 {
+ "andorra/estadistica_poblacio": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "ANDORRANS"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "ANDORRA"
+   ],
+   "neutral": []
+  }
+ },
  "canada/census2021_profile": {
   "citizenship": {
    "foreign_only": false,

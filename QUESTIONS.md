@@ -374,3 +374,13 @@ Contexto: la Tracia turca ya tiene un modo, **lugar de nacimiento** (modo «Plac
 Opciones: A) Aceptar como está. B) Añadir además el modo de provincia de nacimiento (DF_ADNKS_T05) como modo independiente. C) Otra cosa (indícala).
 Recomendación: A.
 Respuesta:
+
+## Q39 — Andorra: estadística de población anual (no censo), etiquetas en mayúsculas, geometría y licencia (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Andorra ya está en el mapa con dos modos por **parròquia** (7), de la API pública documentada del Departament d'Estadística (`sig.govern.ad/.../estadistiquesdades/api/data`, GET, JSON-stat): **nacionalidad** (tabla 1094 «Població per nacionalitat i parròquia»: 16 nacionalidades + «Altres nacionalitats») y **lugar de nacimiento** (tabla 1137: Andorra, Espanya, Portugal, França, Altres), año **2025**. Cada parròquia suma exactamente su población de la tabla 798 «Població per parròquia», y las dos variables dan la misma población. Andorra deja de ser fondo «no data». Cuatro cosas:
+1) **Qué es la cifra**: son las estadísticas anuales de población del Departament; en las páginas leídas no he confirmado si salen del registro de población ni la fecha exacta. Tooltip/panel: «population statistics 2025». ¿Prefieres otra etiqueta?
+2) **Etiquetas**: `category` guarda el catalán tal como se publica, en MAYÚSCULAS («ANDORRANS», «ESPANYOLS»); el inglés viene de la edición inglesa de la misma API, puesto en minúsculas normales («Spanish», «Other nationalities»). Lengua: solo hay encuestas de usos lingüísticos a nivel nacional → sin modo.
+3) **Geometría**: geoBoundaries AND ADM1 (de Wikimedia Commons, **dominio público**), no la oficial; no he buscado todavía una capa de parròquies descargable en el geoportal del Govern.
+4) **Licencia de los datos**: no encontré declaración de licencia (no leí el aviso legal) → crudo sin versionar, citado como fuente.
+Opciones: A) Aceptar como está. B) Buscar la geometría oficial del geoportal de Andorra y sustituir geoBoundaries. C) Otra cosa (indícala).
+Recomendación: A (y B cuando haya tiempo).
+Respuesta:

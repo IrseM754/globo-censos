@@ -229,7 +229,12 @@ _religion_rules: &religion_rules
 # National country of birth / citizenship and Canada's immigrants: statuses and country-name
 # variants of the national sources, tried before the Eurostat country lists.
 _birthplace_national_rules: &birthplace_national_rules
-  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland", home]
+  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland|Andorra|Andorran", home]
+  - ["Spanish|French|Portuguese|German|British|Belgian|Dutch|Italian", europe]   # Andorra: nationalities (demonyms)
+  - ["Argentinian|American|Uruguayan|Chilean", americas]
+  - ["Indian|Filipino", asia]
+  - ["Moroccan", africa]
+  - ["Other nationalities|Others", status_foreign]
   - ["Faroe Islands|Nordics|Rest of Europe", europe]   # Statistics Greenland place-of-birth groups
   - ["Africa", africa]
   - ["America", americas]
@@ -483,16 +488,16 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland
-    sources: [cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
+  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra
+    sources: [andorra/estadistica_poblacio, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
     residual: ["Country of birth unknown", "Not stated"]
     rules:
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus
-    sources: [cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
+  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus, Andorra
+    sources: [andorra/estadistica_poblacio, cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
     residual: ["Not stated", "No indication"]
     rules:
       - *birthplace_national_rules

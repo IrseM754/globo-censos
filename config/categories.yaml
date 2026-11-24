@@ -92,6 +92,75 @@ albania/instat_census2023:
   - en: Other religion or faith
     original: Tjetër besim fetar
     status: ok
+andorra/estadistica_poblacio:
+  citizenship_country:
+  - en: German
+    original: ALEMANYS
+    status: ok
+  - en: Other nationalities
+    original: ALTRES NACIONALITATS
+    status: ok
+  - en: Andorran
+    original: ANDORRANS
+    status: ok
+  - en: Argentinian
+    original: ARGENTINS
+    status: ok
+  - en: Belgian
+    original: BELGUES
+    status: ok
+  - en: British
+    original: BRITANICS
+    status: ok
+  - en: Spanish
+    original: ESPANYOLS
+    status: ok
+  - en: Filipino
+    original: FILIPINS
+    status: ok
+  - en: French
+    original: FRANCESOS
+    status: ok
+  - en: Dutch
+    original: HOLANDESOS
+    status: ok
+  - en: Indian
+    original: INDIS
+    status: ok
+  - en: Italian
+    original: ITALIANS
+    status: ok
+  - en: Moroccan
+    original: MARROQUINS
+    status: ok
+  - en: American
+    original: NORD-AMERICANS
+    status: ok
+  - en: Portuguese
+    original: PORTUGUESOS
+    status: ok
+  - en: Uruguayan
+    original: URUGUAIANS
+    status: ok
+  - en: Chilean
+    original: XILENS
+    status: ok
+  country_of_birth:
+  - en: Others
+    original: ALTRES
+    status: ok
+  - en: Andorra
+    original: ANDORRA
+    status: ok
+  - en: Spain
+    original: ESPANYA
+    status: ok
+  - en: France
+    original: FRANÇA
+    status: ok
+  - en: Portugal
+    original: PORTUGAL
+    status: ok
 armenia/armstat_census2022:
   ethnicity:
   - en: Other
