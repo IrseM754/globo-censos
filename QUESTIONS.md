@@ -124,13 +124,13 @@ Opciones: A) Aprobar tal cual. B) Aprobar con cambios (indícalos). C) Sin agrup
 Recomendación: A para B03002, C16001 y B05006 (agrupaciones ya publicadas por el Census); B para ascendencia: la asignación concreta de las 106 categorías a familias se propondrá en `data/palette/ancestry_families.csv` para que la revises.
 Respuesta: A (aprobada). REGLA GENERAL NUEVA (ver CLAUDE.md, "Decisiones de diseño"): las decisiones de diseño fáciles de revertir (paletas, colores, familias de color de cada país, detalles visuales, textos de la interfaz) NO se preguntan: el agente elige la opción más sensata, la documenta y el usuario la revisa al final en la vista del proyecto.
 
-## Q9 — Título público de la web (en inglés) · ABIERTA · 2026-11-17
+## Q9 — Título público de la web (en inglés) · RESPONDIDA · 2026-11-17
 Contexto: con la decisión de publicar en inglés, la web necesita un título visible (pestaña del navegador, cabecera,
 README). El nombre interno del repo es `globo-censos`. No bloquea nada: se usa un título provisional desde
 `web/src/i18n/en.json` (clave `app.title`) y cambiarlo es editar una línea.
 Opciones: A) "Census Globe" (provisional). B) "Atlas of Origins". C) Otro (indícalo).
 Recomendación: A como provisional hasta que decidas.
-Respuesta: Le gusta un nombre en latín o de la historia española (p. ej. "Padrón Real"); pide más opciones de ese estilo (propuestas en la conversación del 2026-11-18). Mientras tanto, título provisional "Census Globe". No bloquea.
+Respuesta: **Orbis Gentium** (2026-11-24). Sustituir «Census Globe» en la interfaz (en.json, `<title>`), README y documentación pública. (Antes: le gustaba un nombre en latín o de la historia española; título provisional «Census Globe».)
 
 ## Q10 — Estonia: nivel geográfico y geometría · RESPONDIDA · 2026-11-17
 Contexto: Statistics Estonia publica el censo 2021 por API PxWeb abierta y sin Cloudflare (`andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/...`) con las cinco variables: etnicidad (RL21429, "ethnic nationality"), lengua materna (RL21434), religión (RL21452, solo ≥15 años), ciudadanía (RL21422) y país de nacimiento (RL21423, solo condado). Las tablas "administrative unit" traen una jerarquía mezclada en la dimensión `Elukoht` (condados, municipios/parroquias con códigos EHAK, ciudades, aldeas), no un nivel limpio. Los NUTS3 de Estonia son solo 5 regiones (muy gruesos) y no coinciden con los 15 condados; la geometría que tenemos (NUTS2024) no incluye condados ni municipios.
@@ -297,7 +297,7 @@ C) Escocia solo a nivel ITL1 (TLM) con las tablas «Scotland» si son accesibles
 Recomendación: A (son las cifras publicadas al nivel que queremos); B si prefieres no aceptar términos.
 Respuesta: **A** (2026-11-21). Condiciones leídas (https://www.scotlandscensus.gov.uk/webapi/jsf/terms.xhtml, acceso como invitado, sin cuenta): no intentar identificar personas, hogares u organizaciones; no usar la información de forma que pueda dañar a alguien; avisar al NRS de posibles revelaciones de datos; usar los resultados según la **Open Government Licence** (se pueden copiar, publicar y redistribuir citando al NRS); seguir las indicaciones y límites del sistema; el uso puede monitorizarse; el NRS no se hace responsable. Compatibles con el proyecto (crudos versionables bajo OGL). El usuario autorizó aceptar las condiciones de invitado (2026-11-21); las cinco tablas se descargaron ese día desde el navegador integrado de la app (el generador es una aplicación JSF interactiva; no hay script de descarga) a `data/raw/uk/nrs_census2022/`.
 
-## Q31 — Irlanda del Norte: ¿los pasaportes irlandeses cuentan como «nacionales» en la vista de no nativos? (no bloquea) · ABIERTA · 2026-11-22
+## Q31 — Irlanda del Norte: ¿los pasaportes irlandeses cuentan como «nacionales» en la vista de no nativos? (no bloquea) · RESPONDIDA · 2026-11-22
 Contexto: R2 (hecha): en los modos de nacimiento y ciudadanía el mapa pinta por defecto la población **no nativa** (nacidos fuera / extranjeros) y el panel sigue mostrando todo el desglose. Qué categorías cuentan como «nativas» está en `config/natives.yaml`, fuente a fuente. Caso delicado: el modo **Passports held** de NISRA (Irlanda del Norte). Por el Acuerdo de Viernes Santo, las personas nacidas allí pueden ser británicas, irlandesas o ambas, y una gran parte de la población nativa solo tiene pasaporte irlandés.
 Opciones:
 A) Pasaporte irlandés (solo o combinado) = nacional en Irlanda del Norte (lo aplicado provisionalmente). En Inglaterra y Gales (ONS) «Europe: Ireland» sigue contando como extranjero.
@@ -305,9 +305,9 @@ B) Solo los pasaportes británicos (solos o con otro) son nacionales; «Ireland 
 C) Sacar el modo de pasaportes de NISRA de la vista de no nativos (siempre la regla de la mayoritaria).
 Además: «No passport» / «No passport held» se dejan fuera del cálculo (ni nativos ni no nativos).
 Recomendación: A (refleja el estatus legal de doble identidad; B pintaría como «extranjeros» a buena parte de la población nativa).
-Respuesta:
+Respuesta: Sí, el pasaporte irlandés cuenta como nacional, **pero solo si se puede distinguir** a los irlandeses nativos de Irlanda del Norte (nacidos allí / identidad irlandesa o norirlandesa) de los que tienen pasaporte irlandés sin serlo: buscar en NISRA una tabla cruzada pasaporte × país de nacimiento (o identidad nacional) por LGD. **Si esa tabla no existe por LGD → opción C**: sacar el modo de pasaportes de NISRA de la vista de no nativos (regla de la mayoritaria). (2026-11-24)
 
-## Q32 — Ucrania: etiquetas inglesas de las nacionalidades del censo 2001 y modo de lengua materna (no bloquea) · ABIERTA · 2026-11-23
+## Q32 — Ucrania: etiquetas inglesas de las nacionalidades del censo 2001 y modo de lengua materna (no bloquea) · RESPONDIDA · 2026-11-23
 Contexto: Ucrania (censo 2001 de Ukrstat, por óblast) ya está en el mapa. La fuente es la **edición inglesa oficial** de la web del censo, así que `category` guarda el nombre inglés tal como lo publica Ukrstat, que tiene muchas erratas y exónimos antiguos. En `config/categories.yaml` (columna `en`, solo lo que se muestra) he corregido erratas obvias (Frenchs→French, Chineses→Chinese, Datch→Dutch, Kazahs→Kazakhs, Belarussians→Belarusians, Tadjiks→Tajiks…) y, siguiendo el precedente de Bielorrusia/Rumanía, **Gypsies→Roma**; además **Lapps→Sami**, Arabians→Arabs, Serbians→Serbs, Croatians→Croats. Se dejan tal cual: **Eskimos**, «Belugians», «Nants» (no está claro a qué pueblo se refieren).
 Lengua materna: Ukrstat no publica por óblast una tabla de lenguas, sino nacionalidad × lengua materna (la de su nacionalidad / ucraniano / ruso / otra). El modo muestra «Ukrainian» y «Russian» completos, «Language of own nationality: <nacionalidad>» para el resto (sin traducir nacionalidades a lenguas, p. ej. no se convierte «tártaros de Crimea» en «tártaro de Crimea»), «Other language» y el resto hasta el total como «Not stated».
 Opciones:
@@ -316,9 +316,9 @@ B) Mostrar los nombres exactamente como los publica Ukrstat, sin corregir nada.
 C) Usar los nombres ucranianos originales (habría que descargar también la edición ucraniana) con traducción propia.
 Y para la lengua materna: ¿mapear cada «lengua de su nacionalidad» a una lengua con nombre (Polish, Crimean Tatar, Romani…)? Sería una interpretación, por eso no lo he hecho.
 Recomendación: A, sin mapear nacionalidades a lenguas.
-Respuesta:
+Respuesta: A, sin mapear nacionalidades a lenguas. (2026-11-24)
 
-## Q33 — Moldavia: recuentos derivados de porcentajes, «no declaró», nombres sensibles (no bloquea) · ABIERTA · 2026-11-24
+## Q33 — Moldavia: recuentos derivados de porcentajes, «no declaró», nombres sensibles (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Moldavia (censo 2014 de la BNS, por raion) ya está en el mapa con cuatro modos: etnia, lengua materna, lengua habitual de comunicación y religión. La religión viene en recuentos. Para etnia y lenguas la BNS solo publica por raion **el porcentaje** de 8 grupos sobre la población que declaró el dato (y esa población en recuentos). Los porcentajes están guardados en el XLS a precisión completa, así que `% × declarados / 100` devuelve recuentos enteros exactos (error < 1e-9 en todas las celdas y suman exactamente el total; el script falla si no). No es una estimación, pero sí una cifra derivada.
 Además: (1) «no declaró» = población enumerada (hoja de religión) − declarados; la BNS solo publica esa categoría para religión, así que para etnia/lenguas la he nombrado igual («Populația care nu a declarat etnia», etc.). (2) Etiquetas inglesas = las de la propia BNS, salvo «Gypsies» → **Roma** (precedente de Bielorrusia/Rumanía/Ucrania), «Gagauzs/Gagauzian» → Gagauz; la lengua «Moldovenească» se muestra como **Moldavian** (inglés de la BNS), separada de «Romanian», como la publica el censo. (3) Transnistria y Bender (no censadas) en gris «no data»; nombres: los de la nota de la BNS («Raioanele de Est», «Municipiul Bender») y en inglés el de geoBoundaries («Transnistria», «Bender»).
 Opciones:
@@ -326,27 +326,27 @@ A) Dejarlo así (lo aplicado).
 B) No usar los porcentajes: Moldavia solo con religión (etnia y lenguas en «no data»).
 C) Como A, pero con otro nombre inglés para la lengua («Moldovan») o para la región oriental («Left Bank of the Dniester»).
 Recomendación: A.
-Respuesta:
+Respuesta: A. (2026-11-24)
 
-## Q34 — Georgia: nombres de Abjasia y del «Provisional Administration», etiquetas inglesas y nivel municipal (no bloquea) · ABIERTA · 2026-11-24
+## Q34 — Georgia: nombres de Abjasia y del «Provisional Administration», etiquetas inglesas y nivel municipal (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Georgia (censo 2014 de Geostat, API PxWeb abierta, licencia libre citando a Geostat) ya está en el mapa con tres modos por región (9 mkhare + Tbilisi + Adjara): etnia (tabla 17), lengua materna (tabla 20) y religión (tabla 22). Geometría oficial de Geostat vía OCHA COD-AB (CC BY-IGO), 13 unidades. Tres cosas:
 1) **Territorios no censados**: Abjasia y la región de Tsjinvali (Osetia del Sur) no se censaron → gris «no data». Nombres mostrados: los de COD-AB/Geostat, «Autonomous Republic of Abkhazia» y **«Provisional Administration»** (unidad administrativa georgiana creada para la antigua óblast autónoma de Osetia del Sur; en georgiano «დროებითი ადმინისტრაცია»). El nombre inglés es poco claro para un lector extranjero. Opciones: A) Dejarlo tal cual (nombre oficial georgiano). B) «Tskhinvali Region (South Ossetia)», la forma descriptiva habitual en inglés (Geostat y la ONU usan «Tskhinvali region»). C) «South Ossetia».
 2) **Etiquetas inglesas**: las de la edición inglesa de Geostat, con retoques mínimos: «Azerbaijanians/Azerbaijanian» → **Azerbaijanis/Azerbaijani**, «Armenian apostolic» → «Armenian Apostolic», apóstrofo recto en «Jehovah's Witnesses». Se mantienen «Yezidis» (etnia), «Yazidis» (religión), «Kists», «Refusal», «Not stated». Celdas de ≤10 personas: Geostat las publica como «...»; su suma va a la residual «Not published (10 or fewer persons)» (regla de Q16 = B; máximo 26 personas por región).
 3) **Nivel municipal**: la PxWeb solo publica estas tres variables por región; el censo tiene tablas por municipio en las publicaciones de census.ge (web con certificado TLS caducado: no accesible). Quedan solo regiones.
 Opciones globales: A) Aceptar como está (1A, 2 y 3). B) Cambiar el nombre del punto 1 (indica B o C).
 Recomendación: 1B (más comprensible y neutral; es un cambio de una línea en `transform_boundaries_georgia_regions.py`), el resto como está.
-Respuesta:
+Respuesta: 1B: «Tskhinvali Region (South Ossetia)»; el resto (2 y 3) como está. (2026-11-24)
 
-## Q35 — Armenia: licencia «todos los derechos reservados», etiquetas inglesas y sin modo de lengua (no bloquea) · ABIERTA · 2026-11-24
+## Q35 — Armenia: licencia «todos los derechos reservados», etiquetas inglesas y sin modo de lengua (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Armenia (censo 2022 de Armstat) ya está en el mapa con dos modos por marz (10 marz + Ereván): etnia (tabla 5.1) y religión (tabla 5.5). Las tablas por marz solo están en las páginas **en armenio** de armstat.am (las inglesas no enlazan ficheros); un .7z por sección. Geometría oficial vía OCHA COD-AB (CC BY-IGO). Los 11 territorios suman exactamente el total nacional (2 932 731) en ambas tablas. Tres cosas:
 1) **Licencia**: la web dice «By using the website, please refer to Statistical Committee RA» y «All rights reserved». Aplicado el criterio de MONSTAT/ASARB: se muestran citando a Armstat y **los .7z no se versionan** (se regeneran con `download_armstat_armenia.py`); los datos procesados sí. Pedir permiso queda para la Fase 7.
 2) **Etiquetas**: categoría = etiqueta armenia publicada; inglés = la de la edición inglesa de las tablas nacionales de Armstat (misma fila/columna), con retoques mínimos: «Molokai» → **Molokan** (errata: «Մոլոկան» = molokanos), «Armenian apostolic» → «Armenian Apostolic», «Jehovah's witness» → «Jehovah's Witness». Se mantienen «Kurd», «Yezidi», «Shar-fadinian» (fe yazidí), «Other religious groups», «Refused to answer», «No religion». Dos grupos que solo salen en tablas de marz (en la nacional van dentro de «Other») no tienen inglés de Armstat; traducción literal: «Բողոքական» → **Protestant**, «Տրանսցենդետալ մեդիտացիա» → **Transcendental Meditation**. En Ararat la página enlaza dos versiones de la sección 5 (difieren en 2 personas de una celda); se usa la subida más reciente.
 3) **Lengua**: por marz, Armstat solo publica la lengua materna como «lengua de su etnia / otra lengua / no contesta» (tabla 5.2), que no es una lengua → no hay modo de lengua para Armenia.
 Opciones: A) Aceptar como está. B) Cambiar alguna etiqueta (indica cuál). C) Añadir la tabla 5.2 como modo propio («mother tongue: own ethnicity's language vs other»).
 Recomendación: A.
-Respuesta:
+Respuesta: A. (2026-11-24)
 
-## Q36 — Chipre: distritos derivados de las LAU, zona sin cifras, licencia y etiquetas (no bloquea) · ABIERTA · 2026-11-24
+## Q36 — Chipre: distritos derivados de las LAU, zona sin cifras, licencia y etiquetas (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Chipre (censo 2021 de CYSTAT) ya está en el mapa por **distrito** con tres modos: país de nacimiento (tabla 1891210E), país de ciudadanía (1891221E) y lengua que mejor habla (1891616E), sacados de la base PxWeb de CYSTAT (`cystatdb.cystat.gov.cy`, que sí responde aunque la web principal da un bucle de redirecciones). Los 5 distritos suman exactamente el total nacional (923 381) en las tres tablas. Religión y grupo étnico/religioso solo se publican para todo el país → sin modo. Cuatro cosas:
 1) **Geometría**: GISCO no tiene capa de distritos. Cada distrito = unión de las comunidades LAU 2024 (GISCO) que CYSTAT lista en ese distrito en la tabla 1891213E (sus códigos son los de las LAU). Las 219 comunidades que el censo **no lista** (la zona no controlada por el Gobierno de la República y unas pocas aldeas deshabitadas de la zona controlada, p. ej. en Pafos) forman una unidad «Areas without 2021 census figures» pintada como «no data»; nunca reciben las cifras de su distrito. Se ve en el nivel «Municipality»; en «Regions» sigue el dato de Eurostat para CY000 (todo Chipre).
 2) **Nombre de esa unidad**: «Areas without 2021 census figures» (neutral; no nombra el norte).
@@ -354,18 +354,18 @@ Contexto: Chipre (censo 2021 de CYSTAT) ya está en el mapa por **distrito** con
 4) **Etiquetas**: la categoría es la etiqueta inglesa publicada tal cual («CYPRUS», «CYPRIOTS *», «NOT STATED»…); al mostrar solo se normalizan mayúsculas y el asterisco («Cypriots») y dos erratas: «Ukranian» → **Ukrainian**, «Moldovian» → **Moldovan**. Se mantienen «Indian», «Filipino», «Sri Lankan», «Yugoslavian» como lenguas tal como las publica CYSTAT.
 Opciones: A) Aceptar como está. B) Pintar las aldeas deshabitadas de la zona controlada con su distrito (sin cifras propias no cambia nada salvo el dibujo). C) Otro nombre para la unidad sin cifras (indica cuál).
 Recomendación: A.
-Respuesta:
+Respuesta: A. (2026-11-24)
 
-## Q37 — Groenlandia: registro (no censo), «Outside municipalities», licencias (no bloquea) · ABIERTA · 2026-11-24
+## Q37 — Groenlandia: registro (no censo), «Outside municipalities», licencias (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Groenlandia ya está en el mapa con un modo, **lugar de nacimiento** por municipio, de la tabla BEXST8G del Statbank de Statistics Greenland (PxWeb, edición inglesa): población a **1 de enero de 2026** según el registro de población (Groenlandia no hace censos; el año y «population register» se ven en tooltip y panel). Categorías tal como se publican: Greenland, Faroe Islands, Denmark, Nordics, Rest of Europe, Africa, America, Asia, Oceania. Las 6 unidades suman exactamente el total (56 740). La ciudadanía solo existe para todo el país → sin modo. Tres cosas:
 1) **«Outside municipalities»** (68 personas: Parque Nacional y Pituffik) se dibuja sobre el polígono del **Parque Nacional del Noreste**; Pituffik (enclave dentro de Avannaata) no tiene polígono propio en geoBoundaries, así que su superficie se pinta con Avannaata.
 2) **Geometría**: geoBoundaries GRL ADM1 (procede de mapas de Wikipedia, **CC BY-SA 3.0**: obliga a compartir igual la geometría derivada). No hay geometría oficial descargable. Crudo no versionado.
 3) **Licencia de los datos**: no encontré declaración de licencia en el Statbank ni en las páginas «About» de stat.gl → criterio de licencia dudosa: crudo sin versionar, citado como fuente.
 Opciones: A) Aceptar como está. B) Pintar «Outside municipalities» como «no data» (para no atribuir Pituffik al Parque). C) Buscar otra geometría (indica cuál).
 Recomendación: A.
-Respuesta:
+Respuesta: A. (2026-11-24)
 
-## Q38 — Turquía-Tracia: solo «estado de lugar de nacimiento» por provincia, Estambul sin datos, licencia (no bloquea) · ABIERTA · 2026-11-24
+## Q38 — Turquía-Tracia: solo «estado de lugar de nacimiento» por provincia, Estambul sin datos, licencia (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: la Tracia turca ya tiene un modo, **lugar de nacimiento** (modo «Place of birth» compartido con Kosovo, Rumanía, Macedonia del Norte y Serbia), de la tabla DF_ADNKS_T4 de TurkStat («Population by province of residence and place of birth status», registro de población ADNKS, **2025**, edición inglesa del Data Portal): «Born in the province of residence», «Born in a different province», «Born abroad», «Birthplace unknown». Tekirdağ, Edirne y Kırklareli (NUTS3 TR211–TR213); cada provincia suma exactamente su total (1 208 441 / 422 438 / 379 595, iguales a los de la tabla por provincia de nacimiento). El tooltip y el panel dicen «address-based population register 2025». En las tablas del Data Portal no he visto etnia, lengua ni religión por provincia. Cuatro cosas:
 1) **Estambul** solo se publica para la provincia entera (incluida la orilla asiática) → sigue gris «no data», según la regla de CLAUDE.md. No hay datos por distrito en estas tablas.
 2) **Detalle por provincia de nacimiento**: TurkStat publica también DF_ADNKS_T05 (población por provincia de residencia × cada una de las 81 provincias de nacimiento + extranjero + desconocido). Es la misma variable más detallada; no la he usado (81 categorías que el mapa pintaría casi igual). ¿Añadirla como desglose aparte?
@@ -373,9 +373,9 @@ Contexto: la Tracia turca ya tiene un modo, **lugar de nacimiento** (modo «Plac
 4) **Licencia**: no encontré declaración de licencia en el Data Portal → crudo sin versionar (lo regenera `pipeline/download_tuik_turkey.py`), citado como fuente. El servicio SDMX oficial (nsiws.tuik.gov.tr) pide autenticación; se usa el visor público de datos (databrowser2.tuik.gov.tr), que no la pide.
 Opciones: A) Aceptar como está. B) Añadir además el modo de provincia de nacimiento (DF_ADNKS_T05) como modo independiente. C) Otra cosa (indícala).
 Recomendación: A.
-Respuesta:
+Respuesta: A. (2026-11-24)
 
-## Q39 — Andorra: estadística de población anual (no censo), etiquetas en mayúsculas, geometría y licencia (no bloquea) · ABIERTA · 2026-11-24
+## Q39 — Andorra: estadística de población anual (no censo), etiquetas en mayúsculas, geometría y licencia (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: Andorra ya está en el mapa con dos modos por **parròquia** (7), de la API pública documentada del Departament d'Estadística (`sig.govern.ad/.../estadistiquesdades/api/data`, GET, JSON-stat): **nacionalidad** (tabla 1094 «Població per nacionalitat i parròquia»: 16 nacionalidades + «Altres nacionalitats») y **lugar de nacimiento** (tabla 1137: Andorra, Espanya, Portugal, França, Altres), año **2025**. Cada parròquia suma exactamente su población de la tabla 798 «Població per parròquia», y las dos variables dan la misma población. Andorra deja de ser fondo «no data». Cuatro cosas:
 1) **Qué es la cifra**: son las estadísticas anuales de población del Departament; en las páginas leídas no he confirmado si salen del registro de población ni la fecha exacta. Tooltip/panel: «population statistics 2025». ¿Prefieres otra etiqueta?
 2) **Etiquetas**: `category` guarda el catalán tal como se publica, en MAYÚSCULAS («ANDORRANS», «ESPANYOLS»); el inglés viene de la edición inglesa de la misma API, puesto en minúsculas normales («Spanish», «Other nationalities»). Lengua: solo hay encuestas de usos lingüísticos a nivel nacional → sin modo.
@@ -383,18 +383,18 @@ Contexto: Andorra ya está en el mapa con dos modos por **parròquia** (7), de l
 4) **Licencia de los datos**: no encontré declaración de licencia (no leí el aviso legal) → crudo sin versionar, citado como fuente.
 Opciones: A) Aceptar como está. B) Buscar la geometría oficial del geoportal de Andorra y sustituir geoBoundaries. C) Otra cosa (indícala).
 Recomendación: A (y B cuando haya tiempo).
-Respuesta:
+Respuesta: **B ya**: buscar la geometría oficial de las parròquies en el geoportal del Govern d'Andorra y sustituir geoBoundaries (con SOURCE.md y licencia); el resto como está. (2026-11-24)
 
-## Q40 — San Marino: la ciudadanía solo existe para todo el país, no por castello (BLOQUEA San Marino) · ABIERTA · 2026-11-24
+## Q40 — San Marino: la ciudadanía solo existe para todo el país, no por castello (BLOQUEA San Marino) · RESPONDIDA · 2026-11-24
 Contexto: el Ufficio di Statistica (statistica.sm → Dati statistici → Popolazione → Struttura demografica) publica dos Excel mensuales del registro: «Popolazione presente per cittadinanza» (**solo nacional**: Sammarinesi / Italiani / Altri, por sexo, población con residencia anagráfica, hasta dic. 2025/2026) y «Popolazione residente per castello» (los 9 castelli, **solo totales por sexo**, sin ciudadanía ni lugar de nacimiento). No he encontrado en el portal tablas del censo (el último, 2010) por castello. Es decir, no hay ninguna variable de las nuestras por castello.
 Opciones:
 A) Dibujar San Marino como **una sola unidad** (el país entero) con el modo ciudadanía (3 categorías tal como se publican, último dato anual), geometría de país (Natural Earth o geoBoundaries ADM0).
 B) Dejar San Marino en gris «no data» hasta encontrar datos por castello (p. ej. el censo de 2010, si se publica por castello en alguna publicación).
 C) Otra cosa (indícala).
 Recomendación: A (es la única cifra oficial disponible y el país es diminuto; se vería en el panel con su año y «population register»).
-Respuesta:
+Respuesta: A: San Marino como una sola unidad (país entero) con el modo ciudadanía, último dato anual del registro. (2026-11-24)
 
-## Q41 — Islas Feroe: el censo 2011 usa 7 «lugares de residencia» sin geometría oficial (BLOQUEA las Feroe) · ABIERTA · 2026-11-24
+## Q41 — Islas Feroe: el censo 2011 usa 7 «lugares de residencia» sin geometría oficial (BLOQUEA las Feroe) · RESPONDIDA · 2026-11-24
 Contexto: Hagstova Føroya (PxWeb `statbank.hagstova.fo`, sin clave) publica nacimiento (IB01041) y ciudadanía (IB01051) del **registro** solo para todo el país. Por debajo del nivel nacional solo está el **censo 2011** (11-11-2011), con cuatro variables nuestras por **7 lugares de residencia habitual**: Norðoyar, Eysturoy, **N-streymoy**, **S-streymoy**, Vágar, Sandoy, Suðuroy — tablas MT27 (país de nacimiento, 15 categorías: Faroe Islands, Denmark, Greenland, Other Nordic countries, Other EU-countries…), MT35 (ciudadanía, 17: Faroese/Danish, … , Dual Faroese/Danish and other…), MT16 (primera lengua, 10: Faroese, Danish, … , Sign language, No language) y MT321 (religión, población de 15+ años: Christianity, Islam, … , No religous belief, Did not state relgion, Not queried). Ya están descargadas con su SOURCE.md (`pipeline/download_hagstova_faroe.py`, `data/raw/faroe/hagstova_census2011/`; licencia no verificada → crudos sin versionar). Las 7 unidades suman 48 346 habitantes.
 El problema es la **geometría**: geoBoundaries solo tiene el país (ADM0), Natural Earth admin-1 trata las Feroe como una sola unidad y no he encontrado capa oficial de estas 7 regiones. OpenStreetMap (ODbL) tiene las **6 sýslur** (Streymoy entera) y los **29 municipios**; no he encontrado una definición publicada por Hagstova de qué municipios/pueblos forman N-streymoy y S-streymoy (y el municipio de Sunda tiene pueblos en Streymoy y en Eysturoy).
 Opciones:
@@ -403,18 +403,18 @@ B) Construir las **7 regiones** a partir de municipios/pueblos de OSM, pero solo
 C) Dibujar las Feroe como **una sola unidad** con los totales nacionales del censo 2011 (o del registro, más reciente, para nacimiento y ciudadanía).
 D) Otra cosa (indícala).
 Recomendación: A (conserva cinco regiones tal cual y el detalle por variable; la suma de dos unidades es exacta, sin estimar). Si prefieres no agregar nada, C con el registro (nacimiento y ciudadanía, año reciente).
-Respuesta:
+Respuesta: A: geometría OSM de las 6 sýslur; Streymoy = N-streymoy + S-streymoy (suma exacta, anotada como agregada); las otras cinco tal cual. (2026-11-24)
 
-## Q42 — Mónaco: solo nacionalidad nacional, con doble recuento, y condiciones de uso que prohíben redistribuir (BLOQUEA Mónaco) · ABIERTA · 2026-11-24
+## Q42 — Mónaco: solo nacionalidad nacional, con doble recuento, y condiciones de uso que prohíben redistribuir (BLOQUEA Mónaco) · RESPONDIDA · 2026-11-24
 Contexto: monacostatistics.mc redirige ahora a `imsee.mc`. La página «Population census» del IMSEE dice que desde 2023 el censo es **de registro**, actualizado cada año, y publica el «2025 Census Report» (PDF, no leído) y un Excel «2025 Census Nationalities distribution» (`IMSEE-2025 Census_Nationalities.xlsx`): **solo para todo el país**, 144 nacionalidades; nota del propio fichero: quien tiene varias nacionalidades se cuenta en cada una (salvo los monegascos, contados solo como «Monegasque»), nacionalidades de menos de 10 residentes no detalladas, y las cifras **no son enteras** (p. ej. 9 332,99 monegascos), así que no suman la población. No he encontrado datos por quartier ni nacimiento, lengua o religión. Además, el «Legal Notices & Terms of Use» de imsee.mc solo permite uso personal y considera infracción distribuir o usar el contenido con fines comerciales **o no comerciales** → no lo he descargado al repositorio.
 Opciones:
 A) Dejar Mónaco en gris «no data» y meterlo en la lista de permisos de la Fase 7 (pedir autorización al Gobierno/IMSEE).
 B) Dibujarlo como **una sola unidad** con la nacionalidad 2025 (respuesta múltiple: share sobre la población residente, avisando de que no suma 100 %), citando la fuente, sin versionar el crudo — choca con sus condiciones de uso.
 C) Otra cosa (indícala).
 Recomendación: A.
-Respuesta:
+Respuesta: **B**: usarlo igualmente — Mónaco como una sola unidad con la nacionalidad 2025 (respuesta múltiple: share sobre la población residente y aviso en el panel de que no suma 100 %), citando a IMSEE, **crudo sin versionar**; anotar en la lista de permisos de la Fase 7 que sus condiciones de uso prohíben redistribuir. Decisión expresa del usuario. (2026-11-24)
 
-## Q43 — Gibraltar: censo 2022 solo en PDF, nuestras variables casi solo a nivel de todo Gibraltar (BLOQUEA Gibraltar) · ABIERTA · 2026-11-24
+## Q43 — Gibraltar: censo 2022 solo en PDF, nuestras variables casi solo a nivel de todo Gibraltar (BLOQUEA Gibraltar) · RESPONDIDA · 2026-11-24
 Contexto: el último censo es el de **2022** (14-11-2022), publicado solo como informe PDF de 18 MB (`pipeline/download_gibraltar_census2022.py` → `data/raw/gibraltar/census2022/`, con SOURCE.md; licencia: Crown Copyright con «Reproduction is authorised, provided that the material is used accurately»). Sus tablas dan grupo de nacionalidad (T2/T3), nacionalidad detallada (T23), país de nacimiento (T12), religión (T40) y lengua principal (figura 11) **para todo Gibraltar**. La única tabla nuestra por zona es la **T13: país de nacimiento detallado × 8 «Major Residential Areas»** (Eastside, North District, Reclamation Area, Town Area, Upper Town, Sandpits Area, South District e «Institutions», que no es un lugar). Problemas: no he encontrado geometría oficial de esas zonas, «Institutions» no se puede dibujar, y la T13 sale del PDF con columnas mal alineadas (extraerla sería frágil; habría que comprobar fila a fila contra los totales).
 Opciones:
 A) Dibujar Gibraltar como **una sola unidad** (geometría de país, Natural Earth) con los modos nacionales del censo 2022: nacionalidad, país de nacimiento, religión y lengua principal (si las tablas cuadran con sus totales).
@@ -422,9 +422,9 @@ B) Intentar las Major Residential Areas con la T13 (solo país de nacimiento), s
 C) Dejar Gibraltar en «no data».
 D) Otra cosa (indícala).
 Recomendación: A (Gibraltar mide ~7 km²; una unidad con cuatro modos es lo más útil y fiable).
-Respuesta:
+Respuesta: A: Gibraltar como una sola unidad con nacionalidad, país de nacimiento, religión y lengua principal del censo 2022 (solo las tablas que cuadren con sus totales). (2026-11-24)
 
-## Q44 — Jersey: datos del censo 2021 por parroquia listos, pero sin geometría de las 12 parroquias (BLOQUEA Jersey) · ABIERTA · 2026-11-24
+## Q44 — Jersey: datos del censo 2021 por parroquia listos, pero sin geometría de las 12 parroquias (BLOQUEA Jersey) · RESPONDIDA · 2026-11-24
 Contexto: Statistics Jersey (licencia **CC BY 4.0**) publica un «Parish Profile» del censo 2021 (21-03-2021) para cada una de las **12 parroquias**, con **lugar de nacimiento** (tabla 2.1: Jersey, British Isles, Portugal / Madeira, Poland, Ireland (Republic), France, Other European country, Elsewhere in the world) y **etnia** (tabla 2.2). Ya están descargados (`pipeline/download_statsjersey_census2021.py`, SOURCE.md; PDF sin versionar por tamaño) y extraídos con comprobación de totales (`pipeline/parse_statsjersey_census2021.py` → `data/raw/jersey/statsjersey_census2021/parish_tables.csv`, versionado): cada parroquia cuadra en las dos tablas y las 12 suman **103 267**, la población oficial. El censo no preguntó religión, lengua ni nacionalidad.
 Detalle de la etnia: las parroquias grandes publican 10 filas (White: Jersey, British, Irish, French, Polish, Portuguese / Madeiran, Other; Asian; Black; Mixed); **St John, St Lawrence, St Mary, St Ouen y Trinity** juntan Asian/Black/Mixed en un segundo «Other» («Includes Black, Asian and Mixed ethnicities») y **St Mary** no tiene fila «French» (va dentro de «White: Other»). Las guardo tal cual; en el mapa, cada parroquia mostraría sus filas (el color mayoritario sería «Jersey» o «British» en todas, así que no afecta al dibujo).
 El problema es la **geometría**: geoBoundaries no tiene Jersey (ni ADM0), Natural Earth admin-1 trata Jersey como una sola unidad, y el portal oficial `opendata.gov.je` (donde el Gobierno publica límites de parroquia) **corta la conexión** tanto a curl como al navegador integrado. OpenStreetMap (ODbL, la misma licencia que ya usamos vía geoBoundaries en Rusia/Kosovo) probablemente tiene las 12 parroquias, pero no he podido comprobarlo (Overpass no respondió).
@@ -434,18 +434,18 @@ B) Límites **oficiales** de opendata.gov.je: los bajas tú desde un navegador (
 C) Jersey como **una sola unidad** (polígono de Natural Earth) con la suma de las 12 parroquias (lugar de nacimiento exacto; etnia solo con las filas comunes a todas, lo que obligaría a agregar → no recomendado) o con las tablas de toda la isla del informe del censo.
 D) Otra cosa (indícala).
 Recomendación: A (12 parroquias con dos modos, «Place of birth» y «Ethnicity», sin agregar nada).
-Respuesta:
+Respuesta: **C**: Jersey como una sola unidad (polígono de Natural Earth) con las **tablas de toda la isla** del informe del censo 2021 (no sumar parroquias ni agregar filas de etnia). (2026-11-24)
 
-## Q45 — Guernsey: país de nacimiento solo para toda la isla (registro, 31-03-2023), nada por parroquia (BLOQUEA Guernsey) · ABIERTA · 2026-11-24
+## Q45 — Guernsey: país de nacimiento solo para toda la isla (registro, 31-03-2023), nada por parroquia (BLOQUEA Guernsey) · RESPONDIDA · 2026-11-24
 Contexto: Guernsey no hace censo tradicional desde 2001; publica un «Electronic Census» anual a partir de registros administrativos. La hoja de datos suplementaria del último boletín (`pipeline/download_gov_guernsey_ecensus.py` → `data/raw/guernsey/ecensus/`, SOURCE.md; sin licencia encontrada → crudo sin versionar) trae **país de nacimiento** detallado (Guernsey, Alderney, Isle of Man, Jersey, Sark, ~25 países europeos, «Other Europe», resto del mundo… y «Place of birth unknown»; el informe dice que la cobertura del país de nacimiento es del 79 % en la inmigración reciente) **solo para Guernsey entera** (islas de Guernsey, Herm, Jethou y Lihou), a 31 de marzo de 2014…2023 (primeras estimaciones, no revisadas). Por parroquia solo hay totales de población (10 parroquias + Herm y Jethou + «Address unknown»). El informe del censo de 2001 tampoco tiene nacimiento por parroquia. No hay nacionalidad, etnia, lengua ni religión. Alderney y Sark no entran en estas cifras.
 Opciones:
 A) Dibujar Guernsey (isla de Guernsey + Herm/Jethou/Lihou) como **una sola unidad** con el país de nacimiento del registro a 31-03-2023, modo «Country of birth» (nacional), con «Place of birth unknown» como categoría publicada; Alderney y Sark siguen «no data». Geometría: habría que separar Guernsey de Alderney/Sark (Natural Earth admin-1 tiene una unidad «Sark» y otras; lo comprobaría).
 B) Dejar Guernsey en «no data».
 C) Otra cosa (indícala).
 Recomendación: A (es una fuente oficial y reciente, sin agregaciones; la unidad es pequeña y el panel diría «population register, 31 Mar 2023»).
-Respuesta:
+Respuesta: A: Guernsey (isla + Herm/Jethou/Lihou) como una sola unidad con país de nacimiento del registro a 31-03-2023; Alderney y Sark en «no data». (2026-11-24)
 
-## Q46 — Isla de Man: gov.im rechaza las descargas por script; ¿bajas tú los PDF del censo 2021? (BLOQUEA la Isla de Man) · ABIERTA · 2026-11-24
+## Q46 — Isla de Man: gov.im rechaza las descargas por script; ¿bajas tú los PDF del censo 2021? (BLOQUEA la Isla de Man) · RESPONDIDA · 2026-11-24
 Contexto: el último censo es el de **2021** (noche del 30 al 31 de mayo; población residente 84 069), publicado en dos informes PDF en la página «Census and population» de Statistics Isle of Man:
 - «2021 Isle of Man Census Report part 1»: `https://www.gov.im/media/documents/cabinet-office/statistics-isle-of-man/2021-01-27-census-report-part-i-final-2.pdf` (1 691 173 bytes, SHA-256 `b47688130db7e44157f371719506f4267f9b38dd792dd68951807c64e98ba6c5`);
 - «2021 Isle of Man Census Report part 2»: `https://www.gov.im/media/documents/cabinet-office/statistics-isle-of-man/2021-isle-of-man-census-report-part-ii11052022.pdf` (482 408 bytes, SHA-256 `1f2b2d5f760b1c26984c80580c8a37267f8df7ca737f46d682829c988f0123f4`).
@@ -455,4 +455,4 @@ A) Bajas tú los dos PDF desde un navegador normal y los dejas en `data/raw/isle
 B) Dejar la Isla de Man en «no data» por ahora (y anotarla para la Fase 7, pidiendo a Statistics Isle of Man una vía de descarga).
 C) Otra cosa (indícala).
 Recomendación: A.
-Respuesta:
+Respuesta: A: el usuario guarda los dos PDF desde el navegador integrado (diálogo «Guardar»); se copian a `data/raw/isle_of_man/census2021/` comprobando el SHA-256. (2026-11-24)
