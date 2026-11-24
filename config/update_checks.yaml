@@ -151,6 +151,10 @@ sources:
       reason: the TurkStat data browser answers data queries by POST only and the Data Portal metadata API refuses
         scripted clients (403); check the yearly ADNKS release (Data Portal, dataflow DF_ADNKS_T4) by hand and re-run
         pipeline/download_tuik_turkey.py.
+  gibraltar/census2022:
+    - kind: hash   # list of census reports: a new census or revised report would appear here
+      url: "https://www.gibraltar.gov.gi/statistics/census/census-reports"
+      note: new census report (2022 is the latest)
   faroe/hagstova_census2011:
     - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
       url: "https://statbank.hagstova.fo/api/v1/en/H2/"

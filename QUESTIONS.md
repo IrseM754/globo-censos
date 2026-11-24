@@ -413,3 +413,13 @@ B) Dibujarlo como **una sola unidad** con la nacionalidad 2025 (respuesta múlti
 C) Otra cosa (indícala).
 Recomendación: A.
 Respuesta:
+
+## Q43 — Gibraltar: censo 2022 solo en PDF, nuestras variables casi solo a nivel de todo Gibraltar (BLOQUEA Gibraltar) · ABIERTA · 2026-11-24
+Contexto: el último censo es el de **2022** (14-11-2022), publicado solo como informe PDF de 18 MB (`pipeline/download_gibraltar_census2022.py` → `data/raw/gibraltar/census2022/`, con SOURCE.md; licencia: Crown Copyright con «Reproduction is authorised, provided that the material is used accurately»). Sus tablas dan grupo de nacionalidad (T2/T3), nacionalidad detallada (T23), país de nacimiento (T12), religión (T40) y lengua principal (figura 11) **para todo Gibraltar**. La única tabla nuestra por zona es la **T13: país de nacimiento detallado × 8 «Major Residential Areas»** (Eastside, North District, Reclamation Area, Town Area, Upper Town, Sandpits Area, South District e «Institutions», que no es un lugar). Problemas: no he encontrado geometría oficial de esas zonas, «Institutions» no se puede dibujar, y la T13 sale del PDF con columnas mal alineadas (extraerla sería frágil; habría que comprobar fila a fila contra los totales).
+Opciones:
+A) Dibujar Gibraltar como **una sola unidad** (geometría de país, Natural Earth) con los modos nacionales del censo 2022: nacionalidad, país de nacimiento, religión y lengua principal (si las tablas cuadran con sus totales).
+B) Intentar las Major Residential Areas con la T13 (solo país de nacimiento), si existe alguna geometría de esas zonas; «Institutions» quedaría solo en el panel.
+C) Dejar Gibraltar en «no data».
+D) Otra cosa (indícala).
+Recomendación: A (Gibraltar mide ~7 km²; una unidad con cuatro modos es lo más útil y fiable).
+Respuesta:
