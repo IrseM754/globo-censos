@@ -456,3 +456,20 @@ B) Dejar la Isla de Man en «no data» por ahora (y anotarla para la Fase 7, pid
 C) Otra cosa (indícala).
 Recomendación: A.
 Respuesta: A: el usuario guarda los dos PDF desde el navegador integrado (diálogo «Guardar»); se copian a `data/raw/isle_of_man/census2021/` comprobando el SHA-256. (2026-11-24)
+
+## Q47 — Un único modo por variable (revisión de la web del usuario, prioridad A) — RESPONDIDA
+Contexto: el usuario pide un solo modo por variable (país de nacimiento, etnicidad, nacionalidad, idioma, religión) que pinte a la vez todos los países cubiertos, en vez de un modo por variable exacta del censo. Algunos países publican varias variables del mismo tipo (EE. UU.: raza/origen hispano y ascendencia; Canadá: origen étnico y minoría visible; lengua materna frente a lengua en casa).
+Opciones: A) una variable principal por país y modo + un selector de variantes dentro del modo; B) solo una por país; C) el agente elige y documenta.
+Respuesta: A — una principal por país + variantes. Sustituye a la regla anterior de CLAUDE.md («cada una es su propio modo independiente»). (2026-11-24)
+
+## Q48 — Datos más recientes que el censo (prioridad B) — RESPONDIDA
+Contexto: la ronda censal de 2021 es la última en casi toda Europa (la siguiente, 2031); muchos países publican cada año datos de registro de población.
+Respuesta: usar el dato oficial más reciente: registro anual donde exista y sea más nuevo que el censo, con el año y «registro» siempre visibles; censo donde no haya registro. (2026-11-24)
+
+## Q49 — Rusia: Rosstat inaccesible desde fuera — RESPONDIDA
+Contexto: los servidores de Rosstat cortan las conexiones extranjeras y usan un certificado de una CA rusa no reconocida; el Internet Archive devolvía 429.
+Respuesta: el turno nocturno reintenta la copia del Internet Archive (verificada por hash) en días distintos. No se usan VPN ni se salta la verificación TLS. (2026-11-24)
+
+## Q50 — Punto 9 de la revisión (inmigrantes de Canadá) — RESPONDIDA
+Respuesta: ignorarlo; queda cubierto por el modo único de país de nacimiento (Q47). (2026-11-24)
+

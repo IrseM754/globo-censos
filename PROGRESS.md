@@ -124,6 +124,15 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - [ ] Andorra: sustituir la geometría de geoBoundaries por la oficial de las parròquies del geoportal del Govern (Q39 = B, 2026-11-24), con SOURCE.md y licencia.
 - [x] Título público **Orbis Gentium** (Q9, 2026-11-24): `web/src/i18n/en.json`, `<title>` de `web/index.html` y `web/sources.html`, README (también «globe» → mapa Mercator), `docs/deploy.md` y las cartas de `docs/permission-requests/` — hecho en la sesión interactiva del 2026-11-24.
 
+## Fase 5d — Revisión de la web del usuario (2026-11-24)
+- [ ] **U1 — Un único modo por variable (Q47, prioridad A)**: 5 modos (país de nacimiento, etnicidad, nacionalidad, idioma, religión) que pintan a la vez todos los países; una variable principal por país y modo en `config/` y selector de variantes dentro del modo. Sustituye a los modos por variable exacta («Place of birth», «Second ethnicity», «Country of birth (national sources)»… pasan a variantes). Panel y tooltip siguen nombrando la variable exacta de cada región.
+- [ ] **U2 — Datos más recientes (Q48, prioridad B)**: por país, buscar el dato oficial más reciente (registro anual de población, ACS más nuevo, censos posteriores a 2021) para cada variable y sustituir el censo cuando sea más nuevo; año y tipo visibles.
+- [ ] **U3 — Huecos de cobertura**: país de nacimiento en Balcanes, Tracia turca, Moldavia, Ucrania, Bielorrusia, Georgia y Armenia (buscar si sus censos lo publican); etnicidad donde se pregunte (en Europa occidental la mayoría de censos no la recogen: anotarlo en la página de metodología).
+- [ ] **U4 — Bosnia vacía en «Regions»**: solo hay datos de país y entidades (NUTS 2); mostrarlos en los niveles más finos, como Bielorrusia/Ucrania.
+- [ ] **U5 — Rumanía «Informatie nedisponibila»** (13 % nacional, hasta 43 % en municipios): categoría publicada por el INS, se mantiene (regla 3); explicarla en una nota de fuente.
+- [ ] **U6 — Revisar las señales visuales de proporción** (sombreado y rayado) tras U1.
+- [ ] Rusia: reintentar la copia del Internet Archive del Tomo 5 en días distintos (Q49).
+
 ## Fase 5c — Europa occidental: fuentes nacionales (decisión del usuario 2026-11-24)
 Hoy estos países solo tienen país de nacimiento y ciudadanía de Eurostat (censo 2021, NUTS 3). Para cada uno, investigar en la oficina estadística nacional (censo desde 2001 o registro) qué variables de las nuestras publica **más allá de Eurostat** (religión, lengua, etnia/origen, identidad nacional) y/o **a nivel más fino** (municipio/LAU, p. ej. nacionalidad o país de nacimiento por municipio), descargar con script + SOURCE.md y transformar al formato común como en la Fase 5. Si el país no publica nada nuevo, anotarlo y marcar la tarea como hecha («sin fuentes adicionales»). Las decisiones de fuente/año/nivel/agregación van a QUESTIONS.md (no bloquean al resto de países). Orden por población:
 - [ ] Alemania

@@ -9,7 +9,7 @@ Web con un mapamundi interactivo plano (estilo Zoom Earth 2D, proyección Mercat
 - **Idioma** (materna o hablada en casa, la que exista)
 - **Religión**
 
-El panel indica siempre qué variable exacta del censo es. Si un país publica **más de una variable del mismo tipo** (p. ej. EE. UU.: raza/etnia *y* ascendencia, ambas "etnicidad" en sentidos distintos), **cada una es su propio modo independiente**, nunca se fusionan ni se anidan bajo un mismo botón con jerarquía/fallback. Un modo aparece solo donde haya datos oficiales para esa variable; donde no, la región se pinta **gris rayado**. **Nada de riqueza ni economía** por ahora.
+El panel indica siempre qué variable exacta del censo es. **Un único modo por variable (decisión del usuario 2026-11-24, Q47, sustituye a la regla anterior)**: cada uno de los cinco modos (país de nacimiento, etnicidad, nacionalidad, idioma, religión) pinta a la vez todos los países cubiertos. Cada país aporta a cada modo **una variable principal** (configurable); si publica más de una del mismo tipo (p. ej. EE. UU.: raza/origen hispano *y* ascendencia), las demás se ven con un **selector de variantes** dentro del modo, nunca se fusionan sus cifras. **Datos más recientes (Q48)**: el dato oficial más reciente gana — registro anual donde exista y sea más nuevo que el censo, con año y tipo siempre visibles. Un modo aparece solo donde haya datos oficiales para esa variable; donde no, la región se pinta **gris rayado**. **Nada de riqueza ni economía** por ahora.
 
 **Nivel geográfico**: se estudia país por país. Cuando un país tenga datos oficiales a más de un nivel, ambos son seleccionables manualmente (no solo por zoom), con uno marcado como prioritario. Ejemplo estándar: EE. UU. con condado (prioridad) y estado.
 
