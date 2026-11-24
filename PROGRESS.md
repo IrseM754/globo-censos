@@ -547,3 +547,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `256adf4`, `9d21bc3`, `d293cfa` y este registro. Validador verde (hook); pytest de Jersey y `check_updates` 12/12. Sin cambios en la web ni en `data/processed/`.
 - Problemas: opendata.gov.je corta la conexión TLS a curl y el navegador integrado no llegó a abrirlo. Al intentar abrir un PDF de gov.im en el navegador integrado apareció un **diálogo de descarga** en el panel (no se reintentó; el usuario puede cerrarlo). Overpass (OSM) no respondió a una consulta de las parroquias de Jersey. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: **no queda ninguna `[ ]` libre**. Bloqueadas: Jersey (Q44), Guernsey (Q45), Isla de Man (Q46), Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), publicar el despliegue (usuario).
+
+### 2026-11-24 06:34 → 06:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q9 y Q31–Q46 siguen ABIERTAS).
+- No se hizo ninguna tarea: no queda ninguna `[ ]` libre (revisadas todas las fases).
+- Commits: solo este registro. Resumen de la noche enviado por notify.ps1 (son más de las 06:00).
+- Problemas: ninguno. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
+- Estado: **no queda ninguna `[ ]` libre**. Bloqueadas: Jersey (Q44), Guernsey (Q45), Isla de Man (Q46), Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), publicar el despliegue (usuario).
