@@ -122,7 +122,26 @@ Orden: Balcanes, bálticos, Europa central y del este, Reino Unido, Irlanda, Sui
 - [ ] Irlanda del Norte, pasaportes en la vista de no nativos (Q31, 2026-11-24): buscar en NISRA una tabla cruzada pasaporte × país de nacimiento (o identidad nacional) por LGD; si existe, el pasaporte irlandés cuenta como nacional solo para los nativos; si no existe por LGD, sacar el modo `passports_held` de NISRA de la vista de no nativos (`config/natives.yaml`).
 - [ ] Georgia: renombrar la unidad «Provisional Administration» a «Tskhinvali Region (South Ossetia)» (Q34 = 1B, 2026-11-24; `transform_boundaries_georgia_regions.py`).
 - [ ] Andorra: sustituir la geometría de geoBoundaries por la oficial de las parròquies del geoportal del Govern (Q39 = B, 2026-11-24), con SOURCE.md y licencia.
-- [ ] Título público **Orbis Gentium** (Q9, 2026-11-24): `web/src/i18n/en.json`, `<title>` de `web/index.html`, README y documentación pública.
+- [x] Título público **Orbis Gentium** (Q9, 2026-11-24): `web/src/i18n/en.json`, `<title>` de `web/index.html` y `web/sources.html`, README (también «globe» → mapa Mercator), `docs/deploy.md` y las cartas de `docs/permission-requests/` — hecho en la sesión interactiva del 2026-11-24.
+
+## Fase 5c — Europa occidental: fuentes nacionales (decisión del usuario 2026-11-24)
+Hoy estos países solo tienen país de nacimiento y ciudadanía de Eurostat (censo 2021, NUTS 3). Para cada uno, investigar en la oficina estadística nacional (censo desde 2001 o registro) qué variables de las nuestras publica **más allá de Eurostat** (religión, lengua, etnia/origen, identidad nacional) y/o **a nivel más fino** (municipio/LAU, p. ej. nacionalidad o país de nacimiento por municipio), descargar con script + SOURCE.md y transformar al formato común como en la Fase 5. Si el país no publica nada nuevo, anotarlo y marcar la tarea como hecha («sin fuentes adicionales»). Las decisiones de fuente/año/nivel/agregación van a QUESTIONS.md (no bloquean al resto de países). Orden por población:
+- [ ] Alemania
+- [ ] Francia
+- [ ] España
+- [ ] Italia
+- [ ] Países Bajos
+- [ ] Bélgica
+- [ ] Portugal
+- [ ] Grecia
+- [ ] Suecia
+- [ ] Austria
+- [ ] Dinamarca
+- [ ] Noruega
+- [ ] Luxemburgo
+- [ ] Malta
+- [ ] Islandia
+- [ ] Liechtenstein
 
 ## Fase 5b — Seguimiento de las respuestas Q19–Q27 (2026-11-20)
 - [x] Canadá: modo propio "Visible minority" (respuesta única, 13 categorías) del mismo perfil 98-401-X2021004 (Q19) — ya estaba hecho antes de anotarse la tarea: commit 1031e7c (2026-11-19), variable `visible_minority` en `canada_statcan_census2021.parquet` (293 divisiones, 13 categorías) con `note.statcan2021_visible_minority`; comprobado 2026-11-21. Falta solo el botón en la interfaz, como el resto de Canadá.

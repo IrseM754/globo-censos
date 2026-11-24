@@ -4,7 +4,7 @@
 Publishing waits for the vector tiles (tippecanoe in Docker, Phase 4), for the reuse permissions
 of some sources (`docs/permission-requests/`) and for the public title of the site.
 
-The site is static: `web/` builds to plain files in `web/dist/` (the globe and the
+The site is static: `web/` builds to plain files in `web/dist/` (the map and the
 "Sources & methodology" page). The only large files are the PMTiles tile sets, which MapLibre
 reads with HTTP range requests straight from a file host; no tile server is needed. So any
 host works as long as:
@@ -27,7 +27,7 @@ One file per geographic level, named after the level's `file` stem in `web/src/l
 They are not versioned in git (`tiles/*.pmtiles`).
 
 > The web app still reads the development GeoJSON; switching it to the PMTiles sources is the
-> pending tiles task of Phase 4. Until that lands, a deployment build shows an empty globe.
+> pending tiles task of Phase 4. Until that lands, a deployment build shows an empty map.
 
 ## 2. Build the site
 

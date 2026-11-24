@@ -1,6 +1,6 @@
-# Census Globe (working title)
+# Orbis Gentium
 
-An interactive globe, in the style of Paradox grand-strategy map modes, that shows official census
+An interactive flat world map (Mercator), in the style of Paradox grand-strategy map modes, that shows official census
 data for Europe, the United States and Canada. The user switches between **map modes** with buttons;
 there is no automatic hierarchy or hidden fallback between variables.
 
@@ -14,7 +14,7 @@ Each region is coloured by its largest category and hatched with the colour of t
 an activation threshold (10 % by default), with hatching that grows progressively with its share. Clicking a
 region opens a panel with the full breakdown exactly as published, the reference year and the source.
 
-> Status: work in progress. The data pipeline and the globe skeleton exist; the map-mode interface is not built yet.
+> Status: work in progress. The data pipeline, the world map and the map-mode interface exist; vector tiles (PMTiles) and deployment are pending.
 
 ## Core rule: no hand-typed numbers
 
@@ -33,7 +33,7 @@ config/categories.yaml         original and English names of every category
 pipeline/                      download_*.py, transform_*.py, validate.py, build_tiles.py
 tests/                         pytest suite
 tiles/                         generated PMTiles (not versioned)
-web/                           Vite + TypeScript + MapLibre GL (globe projection)
+web/                           Vite + TypeScript + MapLibre GL (Mercator projection)
 scripts/                       Windows helper scripts
 ```
 

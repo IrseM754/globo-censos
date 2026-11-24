@@ -12,7 +12,7 @@
 
 Dear Sir or Madam,
 
-I am developing [PROJECT NAME — working title "Census Globe"], an interactive web map (a globe) that shows
+I am developing [PROJECT NAME — working title "Orbis Gentium"], an interactive web map (a flat world map) that shows
 official census and population-register data on ethnicity, nationality, place of birth, language and religion
 for countries in Europe and North America. Each region is coloured by its largest category, and clicking on it
 shows the full breakdown exactly as published, with the reference year and the source.
