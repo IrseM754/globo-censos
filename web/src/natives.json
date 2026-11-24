@@ -192,6 +192,15 @@
    "neutral": []
   }
  },
+ "monaco/imsee_census2025": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Monégasque"
+   ],
+   "neutral": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

@@ -229,11 +229,18 @@ _religion_rules: &religion_rules
 # National country of birth / citizenship and Canada's immigrants: statuses and country-name
 # variants of the national sources, tried before the Eurostat country lists.
 _birthplace_national_rules: &birthplace_national_rules
-  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland|Andorra|Andorran|Sammarinese", home]
+  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland|Andorra|Andorran|Sammarinese|Monegasque", home]
   - ["Spanish|French|Portuguese|German|British|Belgian|Dutch|Italian", europe]   # Andorra: nationalities (demonyms)
   - ["Argentinian|American|Uruguayan|Chilean", americas]
   - ["Indian|Filipino", asia]
   - ["Moroccan", africa]
+  # IMSEE 2025 (Monaco): nationalities (English demonyms of config/categories.yaml)
+  - ["Swiss|Russian|Greek|Ukrainian|Swedish|Danish|Romanian|Austrian|Cypriot|Irish|Polish|Maltese|Finnish|Bulgarian|Latvian|Lithuanian|Croatian|Norwegian|Luxembourgish|Czech|Hungarian|Serbian|Slovak|Estonian|Slovenian|Belarusian|Moldovan|Georgian|Armenian|Montenegrin|Albanian|Bosnian|Macedonian|Liechtensteiner|Kosovar|Icelandic", europe]
+  - ["Canadian|Brazilian|Mexican|Colombian|Venezuelan|Peruvian|Ecuadorian|Cuban|Kittitian and Nevisian|Dominican .*|Antiguan and Barbudan|Grenadian|Saint Lucian|Belizean|Guatemalan|Paraguayan|Bahamian|Honduran|Salvadoran|Costa Rican|Haitian|Guyanese|Jamaican|Panamanian|Barbadian", americas]
+  - ["Lebanese|Israeli|Turkish|Japanese|Iranian|Saudi|Chinese|Thai|Sri Lankan|Kuwaiti|Jordanian|Vietnamese|Syrian|South Korean|Azerbaijani|Indonesian|Malaysian|Iraqi|Pakistani|Emirati|Singaporean|Bahraini|Uzbek|Bangladeshi|Mongolian|Cambodian|Kazakh|Tajik|Turkmen", asia]
+  - ["South African|Mauritian|Tunisian|Algerian|Egyptian|Senegalese|Ivorian|Cameroonian|Nigerian|Libyan|Cape Verdean|Gabonese|Malagasy|Togolese|Ghanaian|Congolese .*|Tanzanian|Seychellois|Beninese|Burkinabe|Sierra Leonean|Guinean|Mozambican|Ugandan|Somali|Zimbabwean|Angolan|Ethiopian|Gambian|Kenyan", africa]
+  - ["Australian|New Zealander|Ni-Vanuatu|Fijian", oceania]
+  - ["Stateless", status_other]
   - ["Other nationalities|Others|Other", status_foreign]   # "Other": San Marino (Altri)
   - ["Faroese/Danish|Dual Faroese/Danish and other", home]   # Hagstova 2011 (Faroe Islands): citizenship groups
   - ["Dual Other than Faroese/Danish", status_foreign]
@@ -512,8 +519,8 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands
-    sources: [andorra/estadistica_poblacio, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
+  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco
+    sources: [andorra/estadistica_poblacio, monaco/imsee_census2025, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
     residual: ["Not stated", "No indication"]
     rules:
       - *birthplace_national_rules

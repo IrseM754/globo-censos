@@ -40,6 +40,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "andorra/estadistica_poblacio", note: "note.estadistica_poblacio" },
   { source: "san_marino/statistica_cittadinanza", note: "note.statistica_sanmarino" },
   { source: "faroe/hagstova_census2011", note: "note.hagstova2011" },
+  { source: "monaco/imsee_census2025", note: "note.imsee2025" },
   { source: "canada/census2021_profile", variable: "ethnic_origin", note: "note.statcan2021_ethnic_origin" },
   { source: "canada/census2021_profile", variable: "visible_minority", note: "note.statcan2021_visible_minority" },
   { source: "canada/census2021_profile", variable: "mother_tongue", note: "note.statcan2021_mother_tongue" },

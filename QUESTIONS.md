@@ -481,3 +481,11 @@ A) Usar la religión con **share sobre la suma de las categorías publicadas** (
 B) Dejar la religión de las Feroe fuera (gris «no data» en el modo religión) hasta aclararlo con Hagstova.
 Recomendación: B por ahora (no se publica nada que no cuadre); A si prefieres verlo con el aviso.
 Respuesta:
+
+## Q52 — Mónaco: base de las proporciones de la nacionalidad (no bloquea) · ABIERTA · 2026-11-25
+Contexto: en Q42 elegiste B con «share sobre la población residente y aviso de que no suma 100 %». Al implementarlo hay dos problemas: (1) el **validador obligatorio** (CLAUDE.md) exige que las proporciones de cada región sumen 1, y con el doble recuento de IMSEE (los plurinacionales cuentan en cada nacionalidad) sumarían más; (2) el Excel **no trae la población residente total** (habría que sacarla del informe PDF del censo 2025). Mientras tanto lo he dejado como las demás variables de respuesta múltiple (Hungría, Q24): **share sobre la suma de nacionalidades declaradas** (41 564), con una nota en el panel que explica el doble recuento, las nacionalidades «<10» omitidas y las cifras estimadas.
+Opciones:
+A) Dejarlo así (share sobre la suma de nacionalidades declaradas; suma 100 %; coherente con el resto del mapa).
+B) Share sobre la población residente del informe PDF (no suma 100 %): exige una excepción en el validador para variables de respuesta múltiple marcadas como tales, y que el panel lo explique.
+Recomendación: A (no cambia el color del mapa —Monégasque es la mayor en ambos casos— y no abre excepciones en el validador).
+Respuesta:

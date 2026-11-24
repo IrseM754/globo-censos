@@ -89,6 +89,8 @@ sources:
     citizenship_country: {native: ["ANDORRANS"]}
   san_marino/statistica_cittadinanza:
     citizenship_country: {native: ["Sammarinesi"]}
+  monaco/imsee_census2025:
+    citizenship_country: {native: ["Monégasque"]}
   faroe/hagstova_census2011:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Faroese/Danish", "Dual Faroese/Danish and other"]}

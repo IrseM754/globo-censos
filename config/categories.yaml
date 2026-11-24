@@ -8564,6 +8564,266 @@ moldova/bns_census2014:
   - en: Did not declare religion
     original: Populația care nu a declarat religia
     status: ok
+monaco/imsee_census2025:
+  citizenship_country:
+  - en: Albanian
+    original: Albanais(e)
+    status: ok
+  - en: Algerian
+    original: Algérien(ne)
+    status: ok
+  - en: German
+    original: Allemand(e)
+    status: ok
+  - en: American
+    original: Américain(e)
+    status: ok
+  - en: Antiguan and Barbudan
+    original: Antiguayen(ne)
+    status: ok
+  - en: Stateless
+    original: Apatride
+    status: ok
+  - en: Argentinian
+    original: Argentin(e)
+    status: ok
+  - en: Armenian
+    original: Arménien(ne)
+    status: ok
+  - en: Australian
+    original: Australien(ne)
+    status: ok
+  - en: Austrian
+    original: Autrichien(ne)
+    status: ok
+  - en: Azerbaijani
+    original: Azerbaïdjanais(e)
+    status: ok
+  - en: Belgian
+    original: Belge
+    status: ok
+  - en: Belarusian
+    original: Biélorusse
+    status: ok
+  - en: British
+    original: Britannique
+    status: ok
+  - en: Brazilian
+    original: Brésilien(ne)
+    status: ok
+  - en: Bulgarian
+    original: Bulgare
+    status: ok
+  - en: Cameroonian
+    original: Camerounais(e)
+    status: ok
+  - en: Canadian
+    original: Canadien(ne)
+    status: ok
+  - en: Chilean
+    original: Chilien(ne)
+    status: ok
+  - en: Chinese
+    original: Chinois(e)
+    status: ok
+  - en: Cypriot
+    original: Chypriote
+    status: ok
+  - en: Colombian
+    original: Colombien(ne)
+    status: ok
+  - en: Croatian
+    original: Croate
+    status: ok
+  - en: Danish
+    original: Danois(e)
+    status: ok
+  - en: Dominican (Dominica)
+    original: Dominiquais(e)
+    status: ok
+  - en: Spanish
+    original: Espagnol(e)
+    status: ok
+  - en: Estonian
+    original: Estonien(ne)
+    status: ok
+  - en: Finnish
+    original: Finlandais(e)
+    status: ok
+  - en: French
+    original: Français(e)
+    status: ok
+  - en: Greek
+    original: Grec(que)
+    status: ok
+  - en: Grenadian
+    original: Grenadien(ne)
+    status: ok
+  - en: Georgian
+    original: Géorgien(ne)
+    status: ok
+  - en: Hungarian
+    original: Hongrois(e)
+    status: ok
+  - en: Indian
+    original: Indien(ne)
+    status: ok
+  - en: Iranian
+    original: Iranien(ne)
+    status: ok
+  - en: Irish
+    original: Irlandais(e)
+    status: ok
+  - en: Israeli
+    original: Israélien(ne)
+    status: ok
+  - en: Italian
+    original: Italien(ne)
+    status: ok
+  - en: Ivorian
+    original: Ivoirien(ne)
+    status: ok
+  - en: Japanese
+    original: Japonais(e)
+    status: ok
+  - en: Jordanian
+    original: Jordanien(ne)
+    status: ok
+  - en: Kazakh
+    original: Kazakh
+    status: ok
+  - en: Kittitian and Nevisian
+    original: Kittitien(ne)
+    status: ok
+  - en: Kuwaiti
+    original: Koweïtien(ne)
+    status: ok
+  - en: Latvian
+    original: Letton(e)
+    status: ok
+  - en: Lebanese
+    original: Libanais(e)
+    status: ok
+  - en: Lithuanian
+    original: Lituanien(ne)
+    status: ok
+  - en: Luxembourgish
+    original: Luxembourgeois(e)
+    status: ok
+  - en: Maltese
+    original: Maltais(e)
+    status: ok
+  - en: Moroccan
+    original: Marocain(e)
+    status: ok
+  - en: Mauritian
+    original: Mauricien(ne)
+    status: ok
+  - en: Mexican
+    original: Mexicain(e)
+    status: ok
+  - en: Moldovan
+    original: Moldave
+    status: ok
+  - en: Montenegrin
+    original: Monténégrin(e)
+    status: ok
+  - en: Monegasque
+    original: Monégasque
+    status: ok
+  - en: Nigerian
+    original: Nigérian(e)
+    status: ok
+  - en: Norwegian
+    original: Norvégien(ne)
+    status: ok
+  - en: Dutch
+    original: Néerlandais(e)
+    status: ok
+  - en: New Zealander
+    original: Néo-Zélandais(e)
+    status: ok
+  - en: Filipino
+    original: Philippin(e)
+    status: ok
+  - en: Polish
+    original: Polonais(e)
+    status: ok
+  - en: Portuguese
+    original: Portugais(e)
+    status: ok
+  - en: Peruvian
+    original: Péruvien(ne)
+    status: ok
+  - en: Romanian
+    original: Roumain(e)
+    status: ok
+  - en: Russian
+    original: Russe
+    status: ok
+  - en: Saudi
+    original: Saoudien(ne)
+    status: ok
+  - en: Serbian
+    original: Serbe
+    status: ok
+  - en: Slovak
+    original: Slovaque
+    status: ok
+  - en: Slovenian
+    original: Slovène
+    status: ok
+  - en: Sri Lankan
+    original: Srilankais(e)
+    status: ok
+  - en: South African
+    original: Sud Africain(e)
+    status: ok
+  - en: South Korean
+    original: Sud-Coréen(ne)
+    status: ok
+  - en: Swiss
+    original: Suisse
+    status: ok
+  - en: Swedish
+    original: Suédois(e)
+    status: ok
+  - en: Syrian
+    original: Syrien(ne)
+    status: ok
+  - en: Senegalese
+    original: Sénégalais(e)
+    status: ok
+  - en: Czech
+    original: Tchèque
+    status: ok
+  - en: Thai
+    original: Thaïlandais(e)
+    status: ok
+  - en: Tunisian
+    original: Tunisien(ne)
+    status: ok
+  - en: Turkish
+    original: Turc(que)
+    status: ok
+  - en: Ukrainian
+    original: Ukrainien(ne)
+    status: ok
+  - en: Uruguayan
+    original: Uruguayen(ne)
+    status: ok
+  - en: Vietnamese
+    original: Vietnamien(ne)
+    status: ok
+  - en: Venezuelan
+    original: Vénézuélien(ne)
+    status: ok
+  - en: Egyptian
+    original: Égyptien(ne)
+    status: ok
+  - en: Ecuadorian
+    original: Équatorien(ne)
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

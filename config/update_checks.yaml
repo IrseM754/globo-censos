@@ -163,6 +163,16 @@ sources:
     - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
       url: "https://statbank.hagstova.fo/api/v1/en/H2/"
       note: new census tables (Census 2011 is static; register tables are national only)
+  monaco/imsee_census2025:
+    - kind: links   # the census page links each year's workbook (new release = new link id/version)
+      url: https://imsee.mc/thematiques/population/recensement-de-la-population
+      pattern: 'R%C3%A9partition%20nationalit%C3%A9s\.xlsx'
+      note: new yearly census (register-based since 2023)
+  monaco/geoboundaries_adm0:
+    - kind: json
+      url: https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM0/
+      fields: [buildDate, boundaryID]
+      note: new geoBoundaries release of the Monaco outline
   faroe/osm_sysla:
     - kind: manual
       reason: OpenStreetMap relations change with every edit (a fingerprint would always differ); the six sýslur are

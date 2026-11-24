@@ -39,8 +39,8 @@ or "no_data" (covered, no data layer yet), following config/world_coverage.yaml.
 
 Europe is the continent, not the EU (R5): of the NUTS countries only partly in Europe (Turkey) only
 the regions listed in config/world_coverage.yaml `nuts_partial` are drawn (Eastern Thrace; Istanbul as
-"no data"). The Vatican, San Marino and Andorra are holes in the NUTS geometry: the Vatican comes from the world
-background (not covered); Andorra (parishes) and San Marino (one unit) are drawn by the ADM1 level.
+"no data"). The Vatican, San Marino, Andorra and Monaco are holes in the NUTS geometry: the Vatican comes from the world
+background (not covered); Andorra (parishes), San Marino and Monaco (one unit each) are drawn by the ADM1 level.
 
 Usage:
   .venv\Scripts\python.exe pipeline/build_dev_geojson.py [us_county canada_census_division uk_ITL1 europe_LAU world_admin0 ...]
@@ -105,12 +105,12 @@ AREAS: dict[str, dict] = {
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
-            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap).
+            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
                      ("AMADM2023.geojson", "AMADM2023"), ("GLMUN2018.geojson", "GLMUN2018"),
                      ("ADPAR2007.geojson", "ADPAR2007"), ("SMADM2017.geojson", "SMADM2017"),
-                     ("FOSYS2026.geojson", "FOSYS2026")],
+                     ("FOSYS2026.geojson", "FOSYS2026"), ("MCADM2017.geojson", "MCADM2017")],
         },
     },
 }
