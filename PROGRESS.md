@@ -538,3 +538,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `d6a4d8a`, `52c9751`, `2d75a4c` y este registro. Validador verde (hook); tests de `check_updates` 9/9. Sin cambios en la web ni en `data/processed/`.
 - Problemas: ninguno de permisos. geoBoundaries no tiene ADM1/ADM2 de Feroe. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: Jersey (la siguiente), Guernsey, Isla de Man. Bloqueadas: Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
+
+### 2026-11-24 05:34 → 05:55 — turno nocturno (tarea programada) · 3 tareas (las 3 bloqueadas por pregunta)
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q31–Q43 siguen ABIERTAS).
+- **Fase 5 · Jersey** (**BLOQUEADA**, Q44, avisada): los 12 «Parish Profiles» del censo 2021 (Statistics Jersey, CC BY 4.0) **descargados y extraídos** (lugar de nacimiento y etnia por parroquia; suman 103 267 = población oficial; `parish_tables.csv` versionado, tests `tests/test_jersey.py`); falta geometría de las parroquias (geoBoundaries no tiene Jersey, Natural Earth = una unidad, opendata.gov.je corta la conexión) (`256adf4`).
+- **Fase 5 · Guernsey** (**BLOQUEADA**, Q45, avisada): el Electronic Census (registro) solo da país de nacimiento para toda la isla (31-03-2023); por parroquia solo totales; hoja suplementaria descargada con SOURCE.md (sin versionar) (`9d21bc3`).
+- **Fase 5 · Isla de Man** (**BLOQUEADA**, Q46, avisada): gov.im rechaza curl/Python también en los PDF del censo 2021; el navegador integrado los lee (hash anotado) pero no puede guardarlos; se propone que el usuario los baje (`d293cfa`).
+- Commits: `256adf4`, `9d21bc3`, `d293cfa` y este registro. Validador verde (hook); pytest de Jersey y `check_updates` 12/12. Sin cambios en la web ni en `data/processed/`.
+- Problemas: opendata.gov.je corta la conexión TLS a curl y el navegador integrado no llegó a abrirlo. Al intentar abrir un PDF de gov.im en el navegador integrado apareció un **diálogo de descarga** en el panel (no se reintentó; el usuario puede cerrarlo). Overpass (OSM) no respondió a una consulta de las parroquias de Jersey. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: **no queda ninguna `[ ]` libre**. Bloqueadas: Jersey (Q44), Guernsey (Q45), Isla de Man (Q46), Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), publicar el despliegue (usuario).
