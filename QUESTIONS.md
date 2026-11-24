@@ -336,3 +336,12 @@ Contexto: Georgia (censo 2014 de Geostat, API PxWeb abierta, licencia libre cita
 Opciones globales: A) Aceptar como está (1A, 2 y 3). B) Cambiar el nombre del punto 1 (indica B o C).
 Recomendación: 1B (más comprensible y neutral; es un cambio de una línea en `transform_boundaries_georgia_regions.py`), el resto como está.
 Respuesta:
+
+## Q35 — Armenia: licencia «todos los derechos reservados», etiquetas inglesas y sin modo de lengua (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Armenia (censo 2022 de Armstat) ya está en el mapa con dos modos por marz (10 marz + Ereván): etnia (tabla 5.1) y religión (tabla 5.5). Las tablas por marz solo están en las páginas **en armenio** de armstat.am (las inglesas no enlazan ficheros); un .7z por sección. Geometría oficial vía OCHA COD-AB (CC BY-IGO). Los 11 territorios suman exactamente el total nacional (2 932 731) en ambas tablas. Tres cosas:
+1) **Licencia**: la web dice «By using the website, please refer to Statistical Committee RA» y «All rights reserved». Aplicado el criterio de MONSTAT/ASARB: se muestran citando a Armstat y **los .7z no se versionan** (se regeneran con `download_armstat_armenia.py`); los datos procesados sí. Pedir permiso queda para la Fase 7.
+2) **Etiquetas**: categoría = etiqueta armenia publicada; inglés = la de la edición inglesa de las tablas nacionales de Armstat (misma fila/columna), con retoques mínimos: «Molokai» → **Molokan** (errata: «Մոլոկան» = molokanos), «Armenian apostolic» → «Armenian Apostolic», «Jehovah's witness» → «Jehovah's Witness». Se mantienen «Kurd», «Yezidi», «Shar-fadinian» (fe yazidí), «Other religious groups», «Refused to answer», «No religion». Dos grupos que solo salen en tablas de marz (en la nacional van dentro de «Other») no tienen inglés de Armstat; traducción literal: «Բողոքական» → **Protestant**, «Տրանսցենդետալ մեդիտացիա» → **Transcendental Meditation**. En Ararat la página enlaza dos versiones de la sección 5 (difieren en 2 personas de una celda); se usa la subida más reciente.
+3) **Lengua**: por marz, Armstat solo publica la lengua materna como «lengua de su etnia / otra lengua / no contesta» (tabla 5.2), que no es una lengua → no hay modo de lengua para Armenia.
+Opciones: A) Aceptar como está. B) Cambiar alguna etiqueta (indica cuál). C) Añadir la tabla 5.2 como modo propio («mother tongue: own ethnicity's language vs other»).
+Recomendación: A.
+Respuesta:

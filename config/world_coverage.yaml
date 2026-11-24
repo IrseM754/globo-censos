@@ -6,7 +6,7 @@
 #   drawn        covered and drawn by a data layer (NUTS countries, United States, Canada, United
 #                Kingdom): left out of the background, the data layer draws it with its own borders.
 #   no_data      covered but no data layer draws it yet (e.g.
-#                Armenia, Greenland, Andorra, San Marino, Faroe Islands): grey hatched "no data".
+#                Greenland, Andorra, San Marino, Faroe Islands): grey hatched "no data".
 #   not_covered  everything else: grey hatched "not covered", a different grey from "no data".
 #
 # Covered = Natural Earth CONTINENT "Europe" + `extra_covered` - `excluded` - `partial`.
@@ -44,7 +44,7 @@ nuts_to_iso2:
   UK: GB
 
 # Countries drawn by the non-NUTS data layers (ISO alpha-2).
-drawn_iso2: [US, CA, GB, BY, UA, MD, GE]   # BY, UA: oblasts (Belstat 2019, Ukrstat 2001); MD: raioane (BNS 2014); GE: regions (Geostat 2014); Europe level ADM1
+drawn_iso2: [US, CA, GB, BY, UA, MD, GE, AM]   # BY, UA: oblasts (Belstat 2019, Ukrstat 2001); MD: raioane (BNS 2014); GE: regions (Geostat 2014); AM: marzes (Armstat 2022); Europe level ADM1
 
 # NUTS countries only partly inside Europe as a continent (R5): only these NUTS regions are drawn, at
 # any level; the rest of the country (and its NUTS 0 country polygon, whose figures would cover the

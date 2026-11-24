@@ -24,6 +24,26 @@
    ]
   },
   {
+   "source_id": "armenia/armstat_census2022",
+   "title": "Armstat — 2022 Population Census of Armenia: ethnicity and religion by marz",
+   "downloaded": "2026-11-24",
+   "licence": "no open licence. The website states \"By using the website, please refer to Statistical Committee RA\" and \"All rights reserved\". The figures are shown citing Armstat; these files are not versioned (CLAUDE.md: sources without a clear licence), regenerate them with pipeline/download_armstat_armenia.py. Asking Armstat for permission is left to Phase 7.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "religion/religion"
+   ],
+   "levels": [
+    "marz"
+   ],
+   "years": [
+    "2022"
+   ],
+   "boundary_versions": [
+    "AMADM2023"
+   ]
+  },
+  {
    "source_id": "balgariya/nsi_census2021",
    "title": "NSI — Census 2021: ethnocultural characteristics (National Statistical Institute, Bulgaria)",
    "downloaded": "2026-11-19",
@@ -359,7 +379,7 @@
    "downloaded": "2026-11-24",
    "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): Geostat allows downloading, using, adapting, modifying, creating derivative works of and sharing its statistical data for any purpose without prior permission; users should indicate Geostat as the source. Files versioned.",
    "url": "https://www.geostat.ge/en/modules/categories/568/2014-general-population-census",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue",
@@ -869,6 +889,13 @@
  ],
  "reference_sources": [
   {
+   "source_id": "armenia/ocha_cod_ab",
+   "title": "Armenia marzes — OCHA COD-AB (source: Government of Armenia)",
+   "downloaded": "2026-11-24",
+   "licence": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO) as stated on HDX. Attribution \"Government of Armenia, via OCHA COD-AB\" is required.",
+   "raw_versioned": false
+  },
+  {
    "source_id": "belarus/geoboundaries_adm1",
    "title": "Belarus oblasts and Minsk city — geoBoundaries gbOpen BLR ADM1",
    "downloaded": "2026-11-23",
@@ -939,7 +966,7 @@
    "title": "Georgia regions — OCHA COD-AB (source: Geostat)",
    "downloaded": "2026-11-24",
    "licence": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO) as stated on HDX. Attribution \"Geostat, via OCHA COD-AB\" is required.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "kosovo/geoboundaries_adm2",

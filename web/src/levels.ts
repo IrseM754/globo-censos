@@ -15,7 +15,7 @@ export interface GeoLevel {
    */
   file: string;
   /**
-   * The only level of the countries it covers (first-level regions outside NUTS, e.g. Belarus and Ukraine oblasts, Moldova raioane, Georgia regions): drawn
+   * The only level of the countries it covers (first-level regions outside NUTS, e.g. Belarus and Ukraine oblasts, Moldova raioane, Georgia regions, Armenia marzes): drawn
    * under every option of the global Detail selector, and never the area's priority level.
    */
   always?: boolean;
@@ -33,7 +33,7 @@ export const EUROPE_LEVELS: GeoLevel[] = [
   { id: "NUTS0", label: "level.eu.nuts0", priority: false, file: "europe_NUTS0" },
   /** Municipalities (LAU 2024, merged-municipality boundaries, Kosovo municipalities) of the national sources. */
   { id: "LAU", label: "level.eu.lau", priority: false, file: "europe_LAU" },
-  /** First-level regions of countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane, Georgia regions): drawn under every Detail option. */
+  /** First-level regions of countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane, Georgia regions, Armenia marzes): drawn under every Detail option. */
   { id: "ADM1", label: "level.eu.adm1", priority: false, file: "europe_ADM1", always: true },
 ];
 

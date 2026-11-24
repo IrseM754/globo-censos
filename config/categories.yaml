@@ -92,6 +92,96 @@ albania/instat_census2023:
   - en: Other religion or faith
     original: Tjetër besim fetar
     status: ok
+armenia/armstat_census2022:
+  ethnicity:
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Assyrian
+    original: Ասորի
+    status: ok
+  - en: Yezidi
+    original: Եզդի
+    status: ok
+  - en: Armenian
+    original: Հայ
+    status: ok
+  - en: Indian
+    original: Հնդիկ
+    status: ok
+  - en: Greek
+    original: Հույն
+    status: ok
+  - en: Refused to answer
+    original: Հրաժարվել են պատասխանել
+    status: ok
+  - en: Ukrainian
+    original: Ուկրաինացի
+    status: ok
+  - en: Persian
+    original: Պարսիկ
+    status: ok
+  - en: Russian
+    original: Ռուս
+    status: ok
+  - en: Georgian
+    original: Վրացի
+    status: ok
+  - en: Kurd
+    original: Քուրդ
+    status: ok
+  religion:
+  - en: Other religious groups
+    original: Այլ
+    status: ok
+  - en: Evangelical
+    original: Ավետարանական
+    status: ok
+  - en: Protestant
+    original: Բողոքական
+    status: ok
+  - en: Jehovah's Witness
+    original: Եհովայի վկա
+    status: ok
+  - en: Catholic
+    original: Կաթոլիկ
+    status: ok
+  - en: Krishna consciousness or Hare Krishna
+    original: Կրիշնյա գիտակցության կամ Հարե կրիշնյա
+    status: ok
+  - en: Armenian Apostolic
+    original: Հայ առաքելական
+    status: ok
+  - en: Pagan
+    original: Հեթանոսական
+    status: ok
+  - en: Judaism
+    original: Հուդայական
+    status: ok
+  - en: Refused to answer
+    original: Հրաժարվել են պատասխանել
+    status: ok
+  - en: Islam
+    original: Մահմեդական
+    status: ok
+  - en: Molokan
+    original: Մոլոկան
+    status: ok
+  - en: Nestorian
+    original: Նեստորական
+    status: ok
+  - en: Shar-fadinian
+    original: Շարֆադինական
+    status: ok
+  - en: Orthodox
+    original: Ուղղափառ
+    status: ok
+  - en: No religion
+    original: Չունեն կրոնական դավանանք
+    status: ok
+  - en: Transcendental Meditation
+    original: Տրանսցենդետալ մեդիտացիա
+    status: ok
 balgariya/nsi_census2021:
   ethnicity:
   - en: English

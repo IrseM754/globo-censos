@@ -135,6 +135,14 @@ sources:
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-geo
       fields: [result.last_modified]
       note: new OCHA COD-AB release of the Georgia administrative units
+  armenia/armstat_census2022:
+    - kind: manual
+      reason: The 2022 census tables by marz are final. Check whether Armstat publishes a new census or an English edition of the marz tables (https://www.armstat.am/am/?nid=945 to 957).
+  armenia/ocha_cod_ab:
+    - kind: json   # HDX CKAN record of the COD-AB dataset (Government of Armenia administrative units)
+      url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-arm
+      fields: [result.last_modified]
+      note: new OCHA COD-AB release of the Armenia administrative units
   russia/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/
