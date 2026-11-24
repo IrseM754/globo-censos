@@ -511,3 +511,14 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: `4fff19a`, `15f1b6e` y este registro. pytest 187/187, tests web 58/58, tsc OK, validador verde (hook); `build_dev_geojson.py` regenerado (Chipre en `europe_LAU`, Groenlandia en `europe_ADM1`).
 - Problemas: el hook de pre-commit valida todo `data/processed/`, así que el CSV de Groenlandia (aún sin categorías) hizo fallar el primer intento de commit de Chipre; se apartó un momento al scratchpad y se restauró. Un patrón YAML con `\*` entre comillas dobles rompió `palette.yaml` (corregido). **Sin verificación visual** (turno desatendido). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: Turquía-Tracia (la siguiente), Andorra, San Marino, territorios pequeños.
+
+### 2026-11-24 03:34 → 04:20 — turno nocturno (tarea programada) · 3 tareas (2 hechas, 1 bloqueada)
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q31–Q37 siguen ABIERTAS).
+- **Fase 5 · Turquía-Tracia** (`[x]`): TurkStat ADNKS 2025, estado del lugar de nacimiento por provincia (Tekirdağ, Edirne, Kırklareli) en el modo «Place of birth»; Estambul sigue «no data» (solo hay dato provincial); datos del visor público databrowser2.tuik.gov.tr (el SDMX pide autenticación); pregunta **Q38** (no bloquea, avisada) (`49e92ce`).
+- **Fase 5 · Andorra** (`[x]`): API pública del Departament d'Estadística, 2025, nacionalidad y lugar de nacimiento por parròquia; geometría geoBoundaries `ADPAR2007` en el ADM1 europeo; Andorra deja de ser fondo «no data»; pregunta **Q39** (no bloquea, avisada) (`abe347a`).
+- **Fase 5 · San Marino** (**BLOQUEADA**, Q40, avisada): la ciudadanía solo se publica a nivel nacional; por castello solo hay totales (`52ff1a6`).
+- Arreglo: `build_dev_geojson.py` no reconocía el nivel `parish` en el ADM1 europeo (alias añadido; comprobado: 7 parròquies con sus modos en `europe_ADM1.geojson`).
+- Commits: `49e92ce`, `abe347a`, `52ff1a6`, el arreglo del alias y este registro. pytest 193/193, tests web 58/58, tsc OK, validador verde (hook); `build_dev_geojson.py` regenerado.
+- Problemas: el POST a la API de búsqueda del Data Portal de TurkStat se **denegó por permisos** (no se insistió; se usó el visor público, cuyo POST de datos sí respondió). La API de metadatos del Data Portal devuelve 403 a curl (se leyó en el navegador integrado). Los xlsx de San Marino no abren con openpyxl (docProps con fecha mal formada). **Sin verificación visual** en la web (turno desatendido). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: territorios europeos pequeños (Feroe, Mónaco, Gibraltar, Jersey, Guernsey, Isla de Man). Bloqueadas: San Marino (Q40), Rusia (ATASCADA), prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
+
