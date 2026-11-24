@@ -105,11 +105,12 @@ AREAS: dict[str, dict] = {
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
-            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0).
+            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
                      ("AMADM2023.geojson", "AMADM2023"), ("GLMUN2018.geojson", "GLMUN2018"),
-                     ("ADPAR2007.geojson", "ADPAR2007"), ("SMADM2017.geojson", "SMADM2017")],
+                     ("ADPAR2007.geojson", "ADPAR2007"), ("SMADM2017.geojson", "SMADM2017"),
+                     ("FOSYS2026.geojson", "FOSYS2026")],
         },
     },
 }

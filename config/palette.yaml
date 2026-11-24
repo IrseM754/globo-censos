@@ -235,6 +235,12 @@ _birthplace_national_rules: &birthplace_national_rules
   - ["Indian|Filipino", asia]
   - ["Moroccan", africa]
   - ["Other nationalities|Others|Other", status_foreign]   # "Other": San Marino (Altri)
+  - ["Faroese/Danish|Dual Faroese/Danish and other", home]   # Hagstova 2011 (Faroe Islands): citizenship groups
+  - ["Dual Other than Faroese/Danish", status_foreign]
+  - ["Other Nordic countries|Other EU-countries|Other European countries", europe]
+  - ["Central Amerika|Central America|South America|Canada", americas]
+  - ["Middle East|Philippines|Thailand|Other Asian countries", asia]
+  - ["Australia and New Zealand|Other countries in Oceania", oceania]
   - ["Faroe Islands|Nordics|Rest of Europe", europe]   # Statistics Greenland place-of-birth groups
   - ["Africa", africa]
   - ["America", americas]
@@ -433,6 +439,16 @@ modes:
     rules: *ethno_rules
     default: eth_other
 
+  language__first_language:   # Hagstova 2011 (Faroe Islands)
+    sources: [faroe/hagstova_census2011]
+    match: search
+    residual: *ethno_residual
+    rules:
+      - ["Other Nordic languages", eth_germanic]
+      - ["Middle East/North African languages", eth_mena]
+      - *ethno_rules
+    default: eth_other
+
   language__registered_language:   # Finland (population register)
     sources: [suomi/statfi_vaerak]
     match: search
@@ -488,16 +504,16 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra
-    sources: [andorra/estadistica_poblacio, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
+  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands
+    sources: [andorra/estadistica_poblacio, faroe/hagstova_census2011, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
     residual: ["Country of birth unknown", "Not stated"]
     rules:
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino
-    sources: [andorra/estadistica_poblacio, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
+  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands
+    sources: [andorra/estadistica_poblacio, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
     residual: ["Not stated", "No indication"]
     rules:
       - *birthplace_national_rules

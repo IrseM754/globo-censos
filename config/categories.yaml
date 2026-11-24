@@ -7269,6 +7269,133 @@ europa/eurostat_cens_21ctz_r3:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+faroe/hagstova_census2011:
+  citizenship_country:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: Australia and New Zealand
+    original: Australia and New Zealand
+    status: ok
+  - en: Central America
+    original: Central America
+    status: ok
+  - en: Dual Faroese/Danish and other
+    original: Dual Faroese/Danish and other
+    status: ok
+  - en: Dual Other than Faroese/Danish
+    original: Dual Other than Faroese/Danish
+    status: ok
+  - en: Faroese/Danish
+    original: Faroese/Danish
+    status: ok
+  - en: Middle East
+    original: Middle East
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Other Asian countries
+    original: Other Asian countries
+    status: ok
+  - en: Other EU-countries
+    original: Other EU-countries
+    status: ok
+  - en: Other European countries
+    original: Other European countries
+    status: ok
+  - en: Other Nordic countries
+    original: Other Nordic countries
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: USA
+    original: USA
+    status: ok
+  country_of_birth:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: Australia and New Zealand
+    original: Australia and New Zealand
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Central Amerika
+    original: Central Amerika
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Faroe Islands
+    original: Faroe Islands
+    status: ok
+  - en: Greenland
+    original: Greenland
+    status: ok
+  - en: Middle East
+    original: Middle East
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Other Asian countries
+    original: Other Asian countries
+    status: ok
+  - en: Other EU-countries
+    original: Other EU-countries
+    status: ok
+  - en: Other European countries
+    original: Other European countries
+    status: ok
+  - en: Other Nordic countries
+    original: Other Nordic countries
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: USA
+    original: USA
+    status: ok
+  first_language:
+  - en: Asian languages
+    original: Asian languages
+    status: ok
+  - en: Danish
+    original: Danish
+    status: ok
+  - en: Faroese
+    original: Faroese
+    status: ok
+  - en: Middle East/North African languages
+    original: Middle East/North African languages
+    status: ok
+  - en: No language
+    original: No language
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Other African languages
+    original: Other African languages
+    status: ok
+  - en: Other European languages
+    original: Other European languages
+    status: ok
+  - en: Other Nordic languages
+    original: Other Nordic languages
+    status: ok
+  - en: Sign language
+    original: Sign language
+    status: ok
 georgia/geostat_census2014:
   ethnicity:
   - en: Not published (10 or fewer persons)

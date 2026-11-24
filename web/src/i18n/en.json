@@ -200,6 +200,8 @@
   "variable.eu.nat.mother_tongue": "Mother tongue as asked by each national census",
   "mode.eu.nat.language_at_home": "Language spoken at home",
   "variable.eu.nat.language_at_home": "Language spoken at home (or with family) as asked by each national census",
+  "mode.eu.nat.first_language": "First language",
+  "variable.eu.nat.first_language": "First language, as asked by the census",
   "mode.eu.nat.language_usually_spoken": "Language usually spoken",
   "variable.eu.nat.language_usually_spoken": "Language usually spoken, as asked by the census",
   "mode.eu.nat.main_language": "Main language",
@@ -261,5 +263,7 @@
   "sourcekind.andorra/estadistica_poblacio": "population statistics {year}",
   "note.estadistica_poblacio": "Population of the parish as published by the Departament d'Estadística del Govern d'Andorra (yearly population statistics), by nationality (16 nationalities and \"other nationalities\") and by place of birth (Andorra, Spain, Portugal, France, others). Categories as published (Catalan); each parish adds up to its published population. Boundaries: geoBoundaries (Wikimedia Commons, public domain). Source: Departament d'Estadística, tables \"Població per nacionalitat i parròquia\" and \"Població per parròquia i lloc de naixement\".",
   "sourcekind.san_marino/statistica_cittadinanza": "population register, Dec {year}",
-  "note.statistica_sanmarino": "Population with residence in the civil register of San Marino at the end of the year, by citizenship as published by the Ufficio Nazionale di Statistica: Sammarinese, Italian, other. Published for the whole country only, so San Marino is drawn as one unit; holders of a stay permit (not residents) are left out. Boundaries: geoBoundaries (OpenStreetMap contributors, ODbL). Source: Ufficio Nazionale di Statistica della Repubblica di San Marino, \"Popolazione presente per cittadinanza\"."
+  "note.statistica_sanmarino": "Population with residence in the civil register of San Marino at the end of the year, by citizenship as published by the Ufficio Nazionale di Statistica: Sammarinese, Italian, other. Published for the whole country only, so San Marino is drawn as one unit; holders of a stay permit (not residents) are left out. Boundaries: geoBoundaries (OpenStreetMap contributors, ODbL). Source: Ufficio Nazionale di Statistica della Repubblica di San Marino, \"Popolazione presente per cittadinanza\".",
+  "sourcekind.faroe/hagstova_census2011": "census {year}",
+  "note.hagstova2011": "Census of 11 November 2011 (Manntal 2011) by place of usual residence, as published by Hagstova Føroya: country of birth, country of citizenship and first language. The census uses seven places of residence; Streymoy is the sum of its two census units, N-streymoy and S-streymoy (aggregated), and the six units are drawn on the OpenStreetMap sýslur, whose limits may not follow the census units exactly. Small cells suppressed by Hagstova are shown together as \"Not published (confidential)\". Newer figures (population register) exist only for the whole country. Boundaries: © OpenStreetMap contributors (ODbL). Source: Hagstova Føroya, Statbank tables MT27, MT35 and MT16."
 }

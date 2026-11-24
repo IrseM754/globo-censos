@@ -122,6 +122,23 @@
    "neutral": []
   }
  },
+ "faroe/hagstova_census2011": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Faroese/Danish",
+    "Dual Faroese/Danish and other"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Faroe Islands"
+   ],
+   "neutral": []
+  }
+ },
  "greenland/statgl_bexst8g": {
   "country_of_birth": {
    "foreign_only": false,

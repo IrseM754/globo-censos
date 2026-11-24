@@ -163,6 +163,11 @@ sources:
     - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
       url: "https://statbank.hagstova.fo/api/v1/en/H2/"
       note: new census tables (Census 2011 is static; register tables are national only)
+  faroe/osm_sysla:
+    - kind: manual
+      reason: OpenStreetMap relations change with every edit (a fingerprint would always differ); the six sýslur are
+        stable administrative units. Re-run pipeline/download_boundaries_faroe_regions.py when the census geography
+        changes (next Faroese census) or if Hagstova publishes an official geometry.
   jersey/statsjersey_census2021:
     - kind: hash   # the Statistics Jersey census topic page: a new census or revised profiles would appear here
       url: "https://stats.je/statistic/about-the-census/"

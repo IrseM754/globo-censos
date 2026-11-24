@@ -52,6 +52,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "culture__citizenship", kind: "nationality", label: "mode.eu.nat.citizenship", variableLabel: "variable.eu.nat.citizenship" },
   { key: "language__mother_tongue", kind: "language", label: "mode.eu.nat.mother_tongue", variableLabel: "variable.eu.nat.mother_tongue" },
   { key: "language__language_at_home", kind: "language", label: "mode.eu.nat.language_at_home", variableLabel: "variable.eu.nat.language_at_home" },
+  { key: "language__first_language", kind: "language", label: "mode.eu.nat.first_language", variableLabel: "variable.eu.nat.first_language" },
   { key: "language__language_usually_spoken", kind: "language", label: "mode.eu.nat.language_usually_spoken", variableLabel: "variable.eu.nat.language_usually_spoken" },
   { key: "language__main_language", kind: "language", label: "mode.eu.nat.main_language", variableLabel: "variable.eu.nat.main_language" },
   { key: "language__registered_language", kind: "language", label: "mode.eu.nat.registered_language", variableLabel: "variable.eu.nat.registered_language" },

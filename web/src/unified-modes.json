@@ -19,7 +19,7 @@
     "us": ["culture__citizenship"]
   },
   "language": {
-    "europe": ["language__mother_tongue", "language__language_at_home", "language__language_usually_spoken", "language__main_language", "language__registered_language"],
+    "europe": ["language__mother_tongue", "language__first_language", "language__language_at_home", "language__language_usually_spoken", "language__main_language", "language__registered_language"],
     "uk": ["language__main_language"],
     "canada": ["language__mother_tongue"],
     "us": ["language__language_at_home"]

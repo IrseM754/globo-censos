@@ -473,3 +473,11 @@ Respuesta: el turno nocturno reintenta la copia del Internet Archive (verificada
 ## Q50 — Punto 9 de la revisión (inmigrantes de Canadá) — RESPONDIDA
 Respuesta: ignorarlo; queda cubierto por el modo único de país de nacimiento (Q47). (2026-11-24)
 
+
+## Q51 — Islas Feroe: la tabla de religión del censo 2011 no es una partición (no bloquea) · ABIERTA · 2026-11-24
+Contexto: las Feroe ya están en el mapa (6 sýslur de OSM, Streymoy = N + S, Q41 = A) con país de nacimiento, ciudadanía y primera lengua del censo 2011. Falta la religión (tabla MT321 de Hagstova, población de **15 años o más**, 37 965 personas). Sus filas son: «Total number of persons», Christianity, Islam, Hindu, Buddism, Judaism, Bahá'i, Sikh, Other belief, «More than one religous belief», «No religous belief», **«Responses»**, «Did not state relgion», «Not queried». El total cuadra exactamente con Responses + Did not state + Not queried (34 595 + 2 210 + 1 160 = 37 965), pero **las categorías de religión suman más que «Responses»** (34 773 frente a 34 595 en todo el país, y también en cada región, aunque allí Islam, Hindu, Buddism, Judaism, Bahá'i y Sikh están suprimidos «...»). No he encontrado en los metadatos la explicación (¿respuestas múltiples contadas en cada religión además de en «More than one»?).
+Opciones:
+A) Usar la religión con **share sobre la suma de las categorías publicadas** (Christianity … No religous belief + Did not state + Not queried), como la respuesta múltiple de Hungría (Q24), sin residual para las celdas suprimidas, y avisar en la nota de que es población de 15+ y de que las cifras no cuadran exactamente con el total.
+B) Dejar la religión de las Feroe fuera (gris «no data» en el modo religión) hasta aclararlo con Hagstova.
+Recomendación: B por ahora (no se publica nada que no cuadre); A si prefieres verlo con el aviso.
+Respuesta:
