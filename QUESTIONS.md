@@ -435,3 +435,12 @@ C) Jersey como **una sola unidad** (polígono de Natural Earth) con la suma de l
 D) Otra cosa (indícala).
 Recomendación: A (12 parroquias con dos modos, «Place of birth» y «Ethnicity», sin agregar nada).
 Respuesta:
+
+## Q45 — Guernsey: país de nacimiento solo para toda la isla (registro, 31-03-2023), nada por parroquia (BLOQUEA Guernsey) · ABIERTA · 2026-11-24
+Contexto: Guernsey no hace censo tradicional desde 2001; publica un «Electronic Census» anual a partir de registros administrativos. La hoja de datos suplementaria del último boletín (`pipeline/download_gov_guernsey_ecensus.py` → `data/raw/guernsey/ecensus/`, SOURCE.md; sin licencia encontrada → crudo sin versionar) trae **país de nacimiento** detallado (Guernsey, Alderney, Isle of Man, Jersey, Sark, ~25 países europeos, «Other Europe», resto del mundo… y «Place of birth unknown»; el informe dice que la cobertura del país de nacimiento es del 79 % en la inmigración reciente) **solo para Guernsey entera** (islas de Guernsey, Herm, Jethou y Lihou), a 31 de marzo de 2014…2023 (primeras estimaciones, no revisadas). Por parroquia solo hay totales de población (10 parroquias + Herm y Jethou + «Address unknown»). El informe del censo de 2001 tampoco tiene nacimiento por parroquia. No hay nacionalidad, etnia, lengua ni religión. Alderney y Sark no entran en estas cifras.
+Opciones:
+A) Dibujar Guernsey (isla de Guernsey + Herm/Jethou/Lihou) como **una sola unidad** con el país de nacimiento del registro a 31-03-2023, modo «Country of birth» (nacional), con «Place of birth unknown» como categoría publicada; Alderney y Sark siguen «no data». Geometría: habría que separar Guernsey de Alderney/Sark (Natural Earth admin-1 tiene una unidad «Sark» y otras; lo comprobaría).
+B) Dejar Guernsey en «no data».
+C) Otra cosa (indícala).
+Recomendación: A (es una fuente oficial y reciente, sin agregaciones; la unidad es pequeña y el panel diría «population register, 31 Mar 2023»).
+Respuesta:

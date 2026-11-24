@@ -163,6 +163,10 @@ sources:
     - kind: hash   # the Statistics Jersey census topic page: a new census or revised profiles would appear here
       url: "https://stats.je/statistic/about-the-census/"
       note: new census (2021 is the latest; next planned 2031)
+  guernsey/ecensus:
+    - kind: hash   # the population page links the latest bulletin and its supplementary spreadsheet
+      url: "https://www.gov.gg/population"
+      note: new Electronic Census report / supplementary data (latest used 31 March 2023)
   andorra/estadistica_poblacio:
     - kind: hash   # the API answer changes when the Departament adds a year or revises the table
       url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
