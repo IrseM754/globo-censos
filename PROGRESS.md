@@ -587,3 +587,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits: solo este registro. Resumen de la noche enviado por notify.ps1 (son más de las 06:00).
 - Problemas: ninguno. `.claude/launch.json` sigue sin versionar (no es de esta sesión; se deja tal cual).
 - Estado: **no queda ninguna `[ ]` libre**. Bloqueadas: Jersey (Q44), Guernsey (Q45), Isla de Man (Q46), Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), publicar el despliegue (usuario).
+
+### 2026-11-24 23:34 → 2026-11-25 00:20 — turno nocturno (tarea programada) · 3 tareas
+- Respuestas aplicadas: Q40 (San Marino = A), Q41 (Feroe = A), Q42 (Mónaco = B); las demás RESPONDIDAS ya estaban aplicadas o tienen su tarea.
+- **Fase 5 · San Marino** (hecha, `c9c54fb`): una unidad (geoBoundaries ADM0, OSM) con la ciudadanía de la población residente del registro a dic. 2025 (Ufficio Nazionale di Statistica; licencia en el propio Excel → crudo versionado).
+- **Fase 5 · Islas Feroe** (hecha, `eb33590`): 6 sýslur de OSM (API principal; Overpass saturado) con país de nacimiento, ciudadanía y primera lengua (modo nuevo `language__first_language`) del censo 2011; Streymoy = N + S. Religión fuera → **Q51** (avisada).
+- **Fase 5 · Mónaco** (hecha, `9ac3a66`): una unidad con la nacionalidad del censo de registro 2025 de IMSEE (crudo sin versionar); share sobre la suma de nacionalidades declaradas por el validador → **Q52** (avisada). Tarea nueva en la Fase 7: pedir permiso a IMSEE.
+- Validador verde (hook) en los tres commits; pytest 204 + tests nuevos (la única falla de la batería completa fue `test_natives`, provocada por el CSV provisional de Mónaco mientras corría; pasa tras integrarlo); web 65/65 y `tsc` limpio.
+- Problemas: la vista previa (`web-dev`) fue denegada → nada verificado en el navegador. Pytest completo tardó ~6 min (antes 2). Se mezclaron temporalmente cambios de Mónaco y Feroe sin commit; se separaron antes de cada commit (un commit por tarea). Parar el pytest colgado con Stop-Process se denegó por permisos (terminó solo). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: Gibraltar (Q43 = A, la siguiente), Jersey (Q44 = C), Guernsey (Q45 = A), Isla de Man (PDF ya guardados), Irlanda del Norte (pasaportes, Q31), Georgia (renombrar, Q34), Andorra (geometría oficial, Q39), U2, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
