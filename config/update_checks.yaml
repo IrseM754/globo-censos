@@ -159,6 +159,11 @@ sources:
     - kind: hash   # list of census reports: a new census or revised report would appear here
       url: "https://www.gibraltar.gov.gi/statistics/census/census-reports"
       note: new census report (2022 is the latest)
+  gibraltar/geoboundaries_adm0:
+    - kind: json
+      url: https://www.geoboundaries.org/api/current/gbOpen/GIB/ADM0/
+      fields: [buildDate, boundaryID]
+      note: new geoBoundaries release of the Gibraltar outline
   faroe/hagstova_census2011:
     - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
       url: "https://statbank.hagstova.fo/api/v1/en/H2/"

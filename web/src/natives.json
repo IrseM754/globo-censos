@@ -139,6 +139,22 @@
    "neutral": []
   }
  },
+ "gibraltar/census2022": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Gibraltarian"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Gibraltar"
+   ],
+   "neutral": []
+  }
+ },
  "greenland/statgl_bexst8g": {
   "country_of_birth": {
    "foreign_only": false,

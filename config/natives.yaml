@@ -91,6 +91,9 @@ sources:
     citizenship_country: {native: ["Sammarinesi"]}
   monaco/imsee_census2025:
     citizenship_country: {native: ["Monégasque"]}
+  gibraltar/census2022:
+    country_of_birth: {native: ["Gibraltar"]}
+    citizenship_country: {native: ["Gibraltarian"]}
   faroe/hagstova_census2011:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Faroese/Danish", "Dual Faroese/Danish and other"]}

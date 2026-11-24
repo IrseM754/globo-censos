@@ -1,0 +1,25 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GI,country,GIADM2021,2022,culture,citizenship_country,Gibraltarian,29072.0,0.766343315056938,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,citizenship_country,Other British,5511.0,0.14527098270771827,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,citizenship_country,Moroccan,252.0,0.006642766765078027,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,citizenship_country,Spanish,944.0,0.02488401518346689,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,citizenship_country,Other EU,1338.0,0.03526992830029523,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,citizenship_country,Other,819.0,0.021588991986503586,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,Gibraltar,23877.0,0.6294021509911429,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,UK,6704.0,0.17671868409953606,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,Morocco,1353.0,0.03566533108393083,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,Spain,2237.0,0.05896773513285534,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,Other EU,1587.0,0.041833614508646144,gibraltar/census2022
+GI,country,GIADM2021,2022,culture,country_of_birth,Other,2178.0,0.057412484183888654,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Roman Catholic,24098.0,0.6352277520033741,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Church of England,2541.0,0.0669812315478701,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Other Christian,1503.0,0.0396193589202868,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Muslim,1909.0,0.05032159426402362,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Jewish,1070.0,0.028205398566005905,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Hindu,693.0,0.01826760860396457,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,No Religion,5343.0,0.14084247153099957,gibraltar/census2022
+GI,country,GIADM2021,2022,religion,religion,Other/Not stated,779.0,0.020534584563475327,gibraltar/census2022
+GI,country,GIADM2021,2022,language,main_language,English,27984.0,0.8756492896927217,gibraltar/census2022
+GI,country,GIADM2021,2022,language,main_language,Spanish,1784.0,0.055823268039301585,gibraltar/census2022
+GI,country,GIADM2021,2022,language,main_language,Arabic,806.0,0.025220602040177734,gibraltar/census2022
+GI,country,GIADM2021,2022,language,main_language,Other,1384.0,0.04330684022779899,gibraltar/census2022

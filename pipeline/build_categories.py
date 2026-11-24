@@ -41,6 +41,7 @@ ENGLISH_SOURCES = {
     "greenland/statgl_bexst8g",             # Statistics Greenland Statbank: English edition of the PxWeb table
     "turkey/tuik_adnks_t4",                 # TurkStat data browser: English edition of the ADNKS table
     "faroe/hagstova_census2011",            # Hagstova Føroya Statbank: English edition of the PxWeb tables
+    "gibraltar/census2022",                 # Census of Gibraltar 2022 report: published in English
 }
 
 
