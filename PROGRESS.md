@@ -528,3 +528,13 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Problemas: el POST a la API de búsqueda del Data Portal de TurkStat se **denegó por permisos** (no se insistió; se usó el visor público, cuyo POST de datos sí respondió). La API de metadatos del Data Portal devuelve 403 a curl (se leyó en el navegador integrado). Los xlsx de San Marino no abren con openpyxl (docProps con fecha mal formada). **Sin verificación visual** en la web (turno desatendido). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: territorios europeos pequeños (Feroe, Mónaco, Gibraltar, Jersey, Guernsey, Isla de Man). Bloqueadas: San Marino (Q40), Rusia (ATASCADA), prueba de punta a punta (Docker), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
 
+
+### 2026-11-24 04:34 → 04:50 — turno nocturno (tarea programada) · 3 tareas (las 3 bloqueadas por pregunta)
+- Sin respuestas nuevas en QUESTIONS.md (Q9, Q31–Q40 siguen ABIERTAS).
+- La tarea «Territorios europeos pequeños» se divide en una `[ ]` por territorio (Feroe, Mónaco, Gibraltar, Jersey, Guernsey, Isla de Man).
+- **Fase 5 · Islas Feroe** (**BLOQUEADA**, Q41, avisada): registro solo nacional; censo 2011 con nacimiento, ciudadanía, primera lengua y religión por 7 lugares de residencia **descargado** (`download_hagstova_faroe.py`, SOURCE.md, crudos sin versionar); falta geometría de las 7 unidades (Streymoy partida en N/S; OSM solo tiene 6 sýslur y 29 municipios) (`d6a4d8a`).
+- **Fase 5 · Mónaco** (**BLOQUEADA**, Q42, avisada): `imsee.mc` solo publica nacionalidad nacional 2025 (doble recuento, cifras no enteras) y sus condiciones de uso prohíben distribuir; nada descargado (`52c9751`).
+- **Fase 5 · Gibraltar** (**BLOQUEADA**, Q43, avisada): censo 2022 solo en PDF (descargado con script y SOURCE.md, sin versionar por tamaño); variables nacionales salvo país de nacimiento × 8 Major Residential Areas sin geometría (`2d75a4c`).
+- Commits: `d6a4d8a`, `52c9751`, `2d75a4c` y este registro. Validador verde (hook); tests de `check_updates` 9/9. Sin cambios en la web ni en `data/processed/`.
+- Problemas: ninguno de permisos. geoBoundaries no tiene ADM1/ADM2 de Feroe. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: Jersey (la siguiente), Guernsey, Isla de Man. Bloqueadas: Feroe (Q41), Mónaco (Q42), Gibraltar (Q43), San Marino (Q40), Rusia (ATASCADA), Reino Unido (Escocia, Q30), publicar el despliegue (usuario).
