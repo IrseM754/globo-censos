@@ -444,3 +444,15 @@ B) Dejar Guernsey en «no data».
 C) Otra cosa (indícala).
 Recomendación: A (es una fuente oficial y reciente, sin agregaciones; la unidad es pequeña y el panel diría «population register, 31 Mar 2023»).
 Respuesta:
+
+## Q46 — Isla de Man: gov.im rechaza las descargas por script; ¿bajas tú los PDF del censo 2021? (BLOQUEA la Isla de Man) · ABIERTA · 2026-11-24
+Contexto: el último censo es el de **2021** (noche del 30 al 31 de mayo; población residente 84 069), publicado en dos informes PDF en la página «Census and population» de Statistics Isle of Man:
+- «2021 Isle of Man Census Report part 1»: `https://www.gov.im/media/documents/cabinet-office/statistics-isle-of-man/2021-01-27-census-report-part-i-final-2.pdf` (1 691 173 bytes, SHA-256 `b47688130db7e44157f371719506f4267f9b38dd792dd68951807c64e98ba6c5`);
+- «2021 Isle of Man Census Report part 2»: `https://www.gov.im/media/documents/cabinet-office/statistics-isle-of-man/2021-isle-of-man-census-report-part-ii11052022.pdf` (482 408 bytes, SHA-256 `1f2b2d5f760b1c26984c80580c8a37267f8df7ca737f46d682829c988f0123f4`).
+El cortafuegos de gov.im devuelve «Request Rejected» a curl/Python (también a los PDF); el navegador integrado sí ve la página y puede leer los bytes (de ahí el tamaño y el hash), pero no guardarlos en disco (al intentarlo te habrá salido un diálogo de descarga en el panel del navegador: puedes cerrarlo). Los PDF no están en el Internet Archive. Así que **todavía no sé qué variables nuestras vienen por zona** (lo habitual en este censo: lugar de nacimiento —y quizá identidad nacional/manés— por área de autoridad local o por «Sheading»). Geometría: geoBoundaries solo tiene el país (ADM0), así que si hay datos por zona también habría que decidir geometría.
+Opciones:
+A) Bajas tú los dos PDF desde un navegador normal y los dejas en `data/raw/isle_of_man/census2021/` (el script comprobará el SHA-256 de arriba o anotará la versión nueva); luego extraigo las tablas y, si hay datos por zona, te pregunto la geometría. La actualización automática de esta fuente quedaría manual.
+B) Dejar la Isla de Man en «no data» por ahora (y anotarla para la Fase 7, pidiendo a Statistics Isle of Man una vía de descarga).
+C) Otra cosa (indícala).
+Recomendación: A.
+Respuesta:
