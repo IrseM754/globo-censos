@@ -345,3 +345,13 @@ Contexto: Armenia (censo 2022 de Armstat) ya está en el mapa con dos modos por 
 Opciones: A) Aceptar como está. B) Cambiar alguna etiqueta (indica cuál). C) Añadir la tabla 5.2 como modo propio («mother tongue: own ethnicity's language vs other»).
 Recomendación: A.
 Respuesta:
+
+## Q36 — Chipre: distritos derivados de las LAU, zona sin cifras, licencia y etiquetas (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Chipre (censo 2021 de CYSTAT) ya está en el mapa por **distrito** con tres modos: país de nacimiento (tabla 1891210E), país de ciudadanía (1891221E) y lengua que mejor habla (1891616E), sacados de la base PxWeb de CYSTAT (`cystatdb.cystat.gov.cy`, que sí responde aunque la web principal da un bucle de redirecciones). Los 5 distritos suman exactamente el total nacional (923 381) en las tres tablas. Religión y grupo étnico/religioso solo se publican para todo el país → sin modo. Cuatro cosas:
+1) **Geometría**: GISCO no tiene capa de distritos. Cada distrito = unión de las comunidades LAU 2024 (GISCO) que CYSTAT lista en ese distrito en la tabla 1891213E (sus códigos son los de las LAU). Las 219 comunidades que el censo **no lista** (la zona no controlada por el Gobierno de la República y unas pocas aldeas deshabitadas de la zona controlada, p. ej. en Pafos) forman una unidad «Areas without 2021 census figures» pintada como «no data»; nunca reciben las cifras de su distrito. Se ve en el nivel «Municipality»; en «Regions» sigue el dato de Eurostat para CY000 (todo Chipre).
+2) **Nombre de esa unidad**: «Areas without 2021 census figures» (neutral; no nombra el norte).
+3) **Licencia**: la PxWeb no declara licencia y la página de condiciones de CYSTAT no carga desde aquí → criterio de licencia dudosa: **crudos sin versionar** (se regeneran con `download_cystat_cyprus.py`), procesados sí, citando a CYSTAT.
+4) **Etiquetas**: la categoría es la etiqueta inglesa publicada tal cual («CYPRUS», «CYPRIOTS *», «NOT STATED»…); al mostrar solo se normalizan mayúsculas y el asterisco («Cypriots») y dos erratas: «Ukranian» → **Ukrainian**, «Moldovian» → **Moldovan**. Se mantienen «Indian», «Filipino», «Sri Lankan», «Yugoslavian» como lenguas tal como las publica CYSTAT.
+Opciones: A) Aceptar como está. B) Pintar las aldeas deshabitadas de la zona controlada con su distrito (sin cifras propias no cambia nada salvo el dibujo). C) Otro nombre para la unidad sin cifras (indica cuál).
+Recomendación: A.
+Respuesta:

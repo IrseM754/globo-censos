@@ -1,0 +1,823 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,CYPRUS,276291.0,0.7893239247503822,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Greece,15580.0,0.04450983473081263,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Romania,7675.0,0.02192637879069236,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Bulgaria,4343.0,0.012407330695501878,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Germany,506.0,0.0014455697287414117,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Poland,495.0,0.0014141442998557288,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Latvia,188.0,0.0005370891482280344,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Italy,309.0,0.0008827688659705458,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Lithuania,153.0,0.00043709914722813434,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,France,374.0,0.0010684645821132173,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Slovakia,144.0,0.0004113874326853029,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Sweden,110.0,0.0003142542888568286,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Hungary,145.0,0.0004142442898567286,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Netherlands,86.0,0.00024568971674261144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Czechia,114.0,0.00032568171754253144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Ireland,77.0,0.00021997800219978003,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Spain,104.0,0.0002971131458282743,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Austria,57.0,0.00016284085877126572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Belgium,69.0,0.0001971231448283743,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Finland,34.0,9.71331438284743e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Estonia,36.0,0.00010284685817132572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Portugal,50.0,0.00014284285857128572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Denmark,24.0,6.856457211421716e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Croatia,30.0,8.570571514277144e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Slovenia,12.0,3.428228605710858e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Malta,9.0,2.571171454283143e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Luxembourg,3.0,8.570571514277144e-06,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,United Kingdom,3574.0,0.010210407530675505,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Russia,2273.0,0.006493636350650649,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Syria,3192.0,0.00911908809119088,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Georgia,2911.0,0.008316311226020254,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Philippines,4862.0,0.013890039567471825,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,India,3168.0,0.009050523519076663,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Nepal,2433.0,0.006950733498078764,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Sri Lanka,3504.0,0.010010427528675704,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Ukraine,1007.0,0.0028768551716256948,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Egypt,1442.0,0.0041195880411958805,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Lebanon,906.0,0.0025883125973116972,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Vietnam,975.0,0.002785435742140072,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,South Africa,676.0,0.0019312354478837831,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,China (including Hong Kong),594.0,0.0016969731598268744,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Moldova,606.0,0.001731255445883983,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Bangladesh,674.0,0.0019255217335409317,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,United States,630.0,0.0017998200179982,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Iran,246.0,0.0007027868641707258,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Cameroon,597.0,0.0017055437313411516,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Australia,377.0,0.0010770351536274945,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Pakistan,850.0,0.0024283285957118574,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Belarus,289.0,0.0008256317225420315,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Israel,223.0,0.0006370791492279344,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Armenia,487.0,0.001391289442484323,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Nigeria,389.0,0.0011113174396846029,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Iraq,156.0,0.0004456697187424115,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Serbia,184.0,0.0005256617195423315,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Canada,276.0,0.0007884925793134973,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Palestinian territory,181.0,0.0005170911480280543,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Jordan,169.0,0.0004828088619709458,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Congo,171.0,0.0004885225763137972,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Somalia,154.0,0.00043995600439956006,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Albania,206.0,0.0005885125773136972,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Democratic Republic of the Congo,207.0,0.0005913694344851229,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Turkey,147.0,0.00041995800419958003,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Kazakhstan,83.0,0.0002371191452283343,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Sierra Leone,134.0,0.00038281886097104575,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Zimbabwe,101.0,0.00028854257431399716,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Switzerland,50.0,0.00014284285857128572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,Other Countries,1610.0,0.0045995400459954,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,country_of_birth,NOT STATED,2303.0,0.00657934206579342,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,CYPRUS,40015.0,0.7366802901432306,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Greece,1742.0,0.032070400235649325,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Romania,1034.0,0.019036046982584043,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Bulgaria,3253.0,0.05988806657093413,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Germany,105.0,0.0019330608638020545,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Poland,241.0,0.004436834935012335,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Latvia,76.0,0.001399167863323392,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Italy,62.0,0.0011414264148164512,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Lithuania,100.0,0.0018410103464781473,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,France,22.0,0.0004050222762251924,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Slovakia,151.0,0.0027799256231820025,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Sweden,112.0,0.0020619315880555248,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Hungary,58.0,0.0010677860009573254,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Netherlands,30.0,0.0005523031039434442,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Czechia,38.0,0.000699583931661696,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Ireland,59.0,0.0010861961044221068,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Spain,14.0,0.0002577414485069406,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Austria,22.0,0.0004050222762251924,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Belgium,17.0,0.000312971758901285,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Finland,20.0,0.00036820206929562944,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Estonia,7.0,0.0001288707242534703,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Portugal,17.0,0.000312971758901285,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Denmark,18.0,0.00033138186236606647,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Croatia,4.0,7.364041385912589e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Slovenia,1.0,1.8410103464781473e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Luxembourg,1.0,1.8410103464781473e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,United Kingdom,2963.0,0.0545491365661475,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Russia,360.0,0.00662763724732133,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Syria,76.0,0.001399167863323392,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Georgia,172.0,0.003166537795942413,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Philippines,302.0,0.005559851246364005,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,India,443.0,0.008155675834898192,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Nepal,510.0,0.00938915276703855,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Sri Lanka,215.0,0.0039581722449280165,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Ukraine,176.0,0.0032401782098015392,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Egypt,479.0,0.008818439559630326,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Lebanon,77.0,0.0014175779667881733,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Vietnam,100.0,0.0018410103464781473,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,South Africa,59.0,0.0010861961044221068,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,China (including Hong Kong),33.0,0.0006075334143377885,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Moldova,191.0,0.003516329761773261,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Bangladesh,43.0,0.0007916344489856033,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,United States,39.0,0.0007179940351264774,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Iran,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Cameroon,25.0,0.0004602525866195368,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Australia,39.0,0.0007179940351264774,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Pakistan,45.0,0.0008284546559151662,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Belarus,30.0,0.0005523031039434442,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Israel,10.0,0.00018410103464781472,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Armenia,18.0,0.00033138186236606647,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Nigeria,22.0,0.0004050222762251924,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Iraq,12.0,0.00022092124157737766,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Serbia,32.0,0.0005891233108730071,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Canada,28.0,0.0005154828970138812,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Palestinian territory,7.0,0.0001288707242534703,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Jordan,30.0,0.0005523031039434442,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Congo,38.0,0.000699583931661696,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Somalia,4.0,7.364041385912589e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Albania,28.0,0.0005154828970138812,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Democratic Republic of the Congo,25.0,0.0004602525866195368,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Turkey,12.0,0.00022092124157737766,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Kazakhstan,10.0,0.00018410103464781472,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Sierra Leone,2.0,3.6820206929562945e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Zimbabwe,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Switzerland,29.0,0.0005338930004786627,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,Other Countries,116.0,0.002135572001914651,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,country_of_birth,NOT STATED,287.0,0.005283699694392283,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,CYPRUS,118418.0,0.7602349693448464,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Greece,5387.0,0.03458414919911405,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Romania,3246.0,0.020839084518344944,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Bulgaria,2591.0,0.016634032035438,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Germany,690.0,0.004429749943825635,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Poland,359.0,0.002304753956280294,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Latvia,161.0,0.0010336083202259815,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Italy,187.0,0.0012005264340512953,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Lithuania,120.0,0.0007703912945783713,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,France,110.0,0.0007061920200301736,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Slovakia,177.0,0.0011363271595030977,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Sweden,215.0,0.0013802844027862484,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Hungary,121.0,0.0007768112220331911,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Netherlands,72.0,0.0004622347767470228,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Czechia,110.0,0.0007061920200301736,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Ireland,82.0,0.0005264340512952203,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Spain,80.0,0.0005135941963855809,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Austria,71.0,0.000455814849292203,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Belgium,20.0,0.00012839854909639522,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Finland,36.0,0.0002311173883735114,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Estonia,31.0,0.00019901775109941257,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Portugal,21.0,0.00013481847655121498,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Denmark,62.0,0.00039803550219882515,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Croatia,15.0,9.629891182229641e-05,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Slovenia,8.0,5.135941963855808e-05,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Malta,18.0,0.0001155586941867557,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Luxembourg,1.0,6.41992745481976e-06,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,United Kingdom,5819.0,0.037357557859596185,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Russia,1670.0,0.010721278849549,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Syria,634.0,0.004070234006355728,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Georgia,949.0,0.006092511154623953,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Philippines,1123.0,0.007209578531762591,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,India,2276.0,0.014611754887169775,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Nepal,592.0,0.003800597053253298,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Sri Lanka,921.0,0.005912753185888999,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Ukraine,876.0,0.00562385645042211,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Egypt,609.0,0.003909735819985234,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Lebanon,842.0,0.005405578916958239,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Vietnam,284.0,0.001823259397168812,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,South Africa,330.0,0.002118576060090521,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,China (including Hong Kong),218.0,0.0013995441851507079,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Moldova,568.0,0.003646518794337624,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Bangladesh,225.0,0.0014444836773344462,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,United States,320.0,0.0020543767855423236,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Iran,399.0,0.0025615510544730845,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Cameroon,310.0,0.0019901775109941256,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Australia,282.0,0.0018104195422591724,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Pakistan,87.0,0.0005585336885693191,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Belarus,155.0,0.0009950887554970628,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Israel,135.0,0.0008666902064006676,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Armenia,64.0,0.00041087535710846465,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Nigeria,170.0,0.0010913876673193594,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Iraq,442.0,0.002837607935030334,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Serbia,87.0,0.0005585336885693191,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Canada,86.0,0.0005521137611144995,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Palestinian territory,268.0,0.0017205405578916957,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Jordan,129.0,0.0008281706416717491,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Congo,267.0,0.001714120630436876,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Somalia,193.0,0.0012390459987802137,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Albania,91.0,0.0005842133983885982,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Democratic Republic of the Congo,162.0,0.0010400282476808011,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Turkey,93.0,0.0005970532532982377,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Kazakhstan,41.0,0.00026321702564761017,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Sierra Leone,110.0,0.0007061920200301736,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Zimbabwe,35.0,0.0002246974609186916,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Switzerland,32.0,0.00020543767855423233,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,Other Countries,886.0,0.005688055724970308,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,country_of_birth,NOT STATED,576.0,0.003697878213976182,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,CYPRUS,194500.0,0.7419218254709964,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Greece,8882.0,0.03388046094515882,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Romania,5347.0,0.02039617481127721,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Bulgaria,3442.0,0.013129536880571566,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Germany,684.0,0.002609123540473838,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Poland,906.0,0.003455944338697803,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Latvia,535.0,0.0020407618335577535,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Italy,317.0,0.0012091990677342204,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Lithuania,356.0,0.0013579648836384304,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,France,262.0,0.000999401122228283,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Slovakia,233.0,0.0008887803873251525,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Sweden,180.0,0.0006866114580194311,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Hungary,187.0,0.0007133130147201868,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Netherlands,154.0,0.0005874342474166244,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Czechia,141.0,0.000537845642115221,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Ireland,107.0,0.0004081523667115507,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Spain,121.0,0.00046155548011306204,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Austria,56.0,0.00021361245360604524,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Belgium,76.0,0.00028990261560820425,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Finland,119.0,0.00045392646391284613,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Estonia,122.0,0.00046536998821316997,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Portugal,96.0,0.00036619277761036325,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Denmark,49.0,0.00018691089690528958,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Croatia,56.0,0.00021361245360604524,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Slovenia,56.0,0.00021361245360604524,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Malta,28.0,0.00010680622680302262,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Luxembourg,2.0,7.6290162002159015e-06,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,United Kingdom,5768.0,0.02200208272142266,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Russia,9010.0,0.034368717981972635,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Syria,4608.0,0.017577253325297436,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Georgia,1254.0,0.00478339315753537,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Philippines,2236.0,0.008529240111841377,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,India,1885.0,0.007190347768703487,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Nepal,2575.0,0.009822358357777972,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Sri Lanka,1734.0,0.006614357045587186,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Ukraine,2519.0,0.009608745904171927,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Egypt,921.0,0.0035131619601994225,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Lebanon,744.0,0.0028379940264803153,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Vietnam,1012.0,0.003860282197309246,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,South Africa,546.0,0.002082721422658941,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,China (including Hong Kong),620.0,0.0023649950220669294,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Moldova,684.0,0.002609123540473838,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Bangladesh,537.0,0.0020483908497579695,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,United States,415.0,0.0015830208615447996,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Iran,501.0,0.0019110685581540832,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Cameroon,116.0,0.0004424829396125223,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Australia,395.0,0.0015067306995426406,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Pakistan,190.0,0.0007247565390205106,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Belarus,622.0,0.0023726240382671454,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Israel,635.0,0.0024222126435685487,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Armenia,217.0,0.0008277482577234253,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Nigeria,215.0,0.0008201192415232093,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Iraq,108.0,0.00041196687481165865,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Serbia,406.0,0.001548690288643828,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Canada,237.0,0.0009040384197255843,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Palestinian territory,161.0,0.00061413580411738,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Jordan,179.0,0.0006827969499193232,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Congo,22.0,8.391917820237492e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Somalia,31.0,0.00011824975110334647,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Albania,108.0,0.00041196687481165865,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Democratic Republic of the Congo,49.0,0.00018691089690528958,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Turkey,118.0,0.00045011195581273815,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Kazakhstan,143.0,0.0005454746583154369,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Sierra Leone,15.0,5.721762150161926e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Zimbabwe,25.0,9.536270250269877e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Switzerland,48.0,0.00018309638880518162,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,Other Countries,1168.0,0.004455345460926087,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,country_of_birth,NOT STATED,2366.0,0.00902512616485541,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,CYPRUS,59620.0,0.5896781595553182,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Greece,3908.0,0.0386525033133543,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Romania,2412.0,0.023856150970268827,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Bulgaria,2602.0,0.025735366842719522,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Germany,798.0,0.00789270666429292,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Poland,421.0,0.004163946748956541,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Latvia,100.0,0.000989060985500366,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Italy,95.0,0.0009396079362253476,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Lithuania,121.0,0.0011967637924554428,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,France,76.0,0.0007516863489802782,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Slovakia,131.0,0.0012956698910054794,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Sweden,118.0,0.0011670919628904318,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Hungary,174.0,0.0017209661147706368,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Netherlands,137.0,0.0013550135501355014,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Czechia,60.0,0.0005934365913002195,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Ireland,134.0,0.0013253417205704903,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Spain,34.0,0.0003362807350701244,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Austria,60.0,0.0005934365913002195,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Belgium,55.0,0.0005439835420252013,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Finland,23.0,0.00022748402666508417,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Estonia,24.0,0.00023737463652008783,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Portugal,23.0,0.00022748402666508417,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Denmark,41.0,0.00040551500405515005,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Croatia,14.0,0.00013846853797005123,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Slovenia,9.0,8.901548869503294e-05,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Malta,19.0,0.00018792158724506954,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Luxembourg,1.0,9.890609855003659e-06,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,United Kingdom,9862.0,0.09754119439004609,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Russia,3099.0,0.03065099994065634,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Syria,3485.0,0.03446877534468775,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Georgia,4459.0,0.044102229343461315,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Philippines,392.0,0.0038771190631614345,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,India,393.0,0.003887009673016438,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Nepal,867.0,0.008575158744288172,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Sri Lanka,418.0,0.004134274919391529,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Ukraine,1072.0,0.010602733764563922,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Egypt,206.0,0.002037465630130754,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Lebanon,172.0,0.0017011848950606295,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Vietnam,319.0,0.0031551045437461676,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,South Africa,908.0,0.008980673748343323,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,China (including Hong Kong),789.0,0.0078036911755978875,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Moldova,149.0,0.0014737008683955452,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Bangladesh,155.0,0.0015330445275255672,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,United States,146.0,0.0014440290388305344,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Iran,156.0,0.001542935137380571,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Cameroon,222.0,0.0021957153878108125,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Australia,155.0,0.0015330445275255672,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Pakistan,74.0,0.0007319051292702708,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Belarus,96.0,0.0009494985460803513,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Israel,133.0,0.0013154511107154867,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Armenia,147.0,0.001453919648685538,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Nigeria,123.0,0.0012165450121654502,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Iraq,68.0,0.0006725614701402488,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Serbia,77.0,0.0007615769588352818,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Canada,79.0,0.0007813581785452891,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Palestinian territory,37.0,0.0003659525646351354,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Jordan,117.0,0.0011572013530354282,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Congo,125.0,0.0012363262318754575,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Somalia,158.0,0.0015627163570905783,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Albania,62.0,0.0006132178110102269,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Democratic Republic of the Congo,28.0,0.00027693707594010245,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Turkey,18.0,0.00017803097739006588,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Kazakhstan,54.0,0.0005340929321701976,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Sierra Leone,23.0,0.00022748402666508417,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Zimbabwe,52.0,0.0005143117124601903,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Switzerland,58.0,0.0005736553715902122,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,Other Countries,478.0,0.004727711510691749,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,country_of_birth,NOT STATED,465.0,0.004599133582576701,cyprus/cystat_census2021
+CY_DX,district,CYDIST2021,2021,culture,country_of_birth,no data,,,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,CYPRIOTS *,288377.0,0.8238519005242333,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Greece,17224.0,0.04920650792063651,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Romania,7784.0,0.022237776222377763,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Bulgaria,4127.0,0.011790249546473924,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Poland,472.0,0.0013484365849129373,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Germany,265.0,0.0007570671504278144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Latvia,179.0,0.0005113774336852029,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Italy,327.0,0.0009341922950562087,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,France,368.0,0.001051323439084663,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Slovakia,143.0,0.00040853057551387716,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Lithuania,138.0,0.0003942462896567486,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Sweden,72.0,0.00020569371634265144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Hungary,86.0,0.00024568971674261144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Netherlands,89.0,0.0002542602882568886,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Ireland,69.0,0.0001971231448283743,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Spain,102.0,0.0002913994314854229,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Czechia,50.0,0.00014284285857128572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Austria,43.0,0.00012284485837130572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Portugal,58.0,0.00016569771594269144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Estonia,33.0,9.427628665704858e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Belgium,48.0,0.0001371291442284343,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Denmark,17.0,4.856657191423715e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Finland,29.0,8.284885797134572e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Croatia,28.0,7.999200079992e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Slovenia,11.0,3.142542888568286e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Malta,7.0,1.999800019998e-05,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Luxembourg,3.0,8.570571514277144e-06,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,United Kingdom,939.0,0.002682588883968746,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Syria,3418.0,0.009764737811933093,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Russia,1190.0,0.0033996600339966003,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Philippines,4535.0,0.012955847272415616,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,India,3126.0,0.008930535517876783,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Nepal,2425.0,0.006927878640707358,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Sri Lanka,3460.0,0.009884725813132973,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Ukraine,547.0,0.001562700872769866,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Egypt,911.0,0.002602596883168826,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Vietnam,944.0,0.0026968731698258745,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Georgia,515.0,0.001471281443284243,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,China (including Hong Kong),487.0,0.001391289442484323,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Lebanon,557.0,0.001591269444484123,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Bangladesh,684.0,0.0019540903052551887,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Cameroon,591.0,0.0016884025883125973,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Pakistan,840.0,0.0023997600239976003,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Iran,180.0,0.0005142342908566286,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Israel,164.0,0.0004685245761138172,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Moldova,238.0,0.0006799320067993201,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Nigeria,339.0,0.0009684745811133173,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Belarus,129.0,0.00036853457511391716,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Palestinian territory,159.0,0.0004542402902566886,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Somalia,255.0,0.0007284985787135572,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Iraq,110.0,0.0003142542888568286,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,United States,191.0,0.0005456597197423115,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Congo,119.0,0.00033996600339966003,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Jordan,148.0,0.00042281486137100575,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,South Africa,72.0,0.00020569371634265144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Serbia,72.0,0.00020569371634265144,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Armenia,174.0,0.0004970931478280743,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Turkey,112.0,0.00031996800319968,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Democratic Republic of the Congo,127.0,0.0003628208607710657,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Canada,81.0,0.00023140543088548288,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,Other Countries,959.0,0.0027397260273972603,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,culture,citizenship_country,NOT STATED,1088.0,0.0031082606025111775,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,CYPRIOTS *,41254.0,0.7594904083360948,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Greece,1863.0,0.034298022754887886,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Romania,1082.0,0.019919731948893554,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Bulgaria,3356.0,0.06178430722780662,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Poland,225.0,0.004142273279575831,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Germany,75.0,0.0013807577598586103,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Latvia,71.0,0.0013071173459994845,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Italy,60.0,0.0011046062078868884,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,France,21.0,0.0003866121727604109,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Slovakia,155.0,0.002853566037041128,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Lithuania,102.0,0.00187783055340771,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Sweden,98.0,0.0018041901395485843,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Hungary,62.0,0.0011414264148164512,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Netherlands,26.0,0.0004786626900843183,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Ireland,53.0,0.0009757354836334181,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Spain,11.0,0.0002025111381125962,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Czechia,28.0,0.0005154828970138812,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Austria,21.0,0.0003866121727604109,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Portugal,17.0,0.000312971758901285,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Estonia,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Belgium,13.0,0.00023933134504215914,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Denmark,16.0,0.00029456165543650356,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Finland,16.0,0.00029456165543650356,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Croatia,3.0,5.5230310394344414e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Slovenia,2.0,3.6820206929562945e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Malta,1.0,1.8410103464781473e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Luxembourg,1.0,1.8410103464781473e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,United Kingdom,2425.0,0.04464450090209507,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Syria,72.0,0.0013255274494642659,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Russia,223.0,0.004105453072646269,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Philippines,262.0,0.004823447107772745,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,India,436.0,0.008026805110644722,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Nepal,514.0,0.009462793180897676,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Sri Lanka,211.0,0.0038845318310688904,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Ukraine,93.0,0.0017121396222246768,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Egypt,443.0,0.008155675834898192,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Vietnam,98.0,0.0018041901395485843,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Georgia,42.0,0.0007732243455208218,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,China (including Hong Kong),28.0,0.0005154828970138812,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Lebanon,53.0,0.0009757354836334181,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Bangladesh,42.0,0.0007732243455208218,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Cameroon,25.0,0.0004602525866195368,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Pakistan,48.0,0.0008836849663095106,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Iran,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Israel,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Moldova,100.0,0.0018410103464781473,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Nigeria,18.0,0.00033138186236606647,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Belarus,16.0,0.00029456165543650356,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Palestinian territory,10.0,0.00018410103464781472,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Somalia,1.0,1.8410103464781473e-05,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Iraq,11.0,0.0002025111381125962,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,United States,9.0,0.00016569093118303324,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Congo,33.0,0.0006075334143377885,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Jordan,27.0,0.0004970727935490998,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,South Africa,13.0,0.00023933134504215914,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Serbia,16.0,0.00029456165543650356,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Armenia,8.0,0.00014728082771825178,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Turkey,11.0,0.0002025111381125962,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Democratic Republic of the Congo,26.0,0.0004786626900843183,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Canada,10.0,0.00018410103464781472,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,Other Countries,113.0,0.002080341691520306,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,culture,citizenship_country,NOT STATED,231.0,0.00425273390036452,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,CYPRIOTS *,125442.0,0.8053285397875004,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Greece,6069.0,0.038962539723301125,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Romania,3403.0,0.021847013128751647,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Bulgaria,2530.0,0.016242416460693992,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Poland,345.0,0.0022148749719128175,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Germany,552.0,0.003543799955060508,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Latvia,182.0,0.0011684267967771965,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Italy,204.0,0.0013096652007832312,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,France,149.0,0.0009565691907681443,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Slovakia,186.0,0.0011941065065964754,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Lithuania,114.0,0.0007318717298494527,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Sweden,187.0,0.0012005264340512953,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Hungary,114.0,0.0007318717298494527,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Netherlands,65.0,0.00041729528456328443,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Ireland,80.0,0.0005135941963855809,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Spain,85.0,0.0005456938336596797,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Czechia,64.0,0.00041087535710846465,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Austria,73.0,0.0004686547042018425,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Portugal,26.0,0.00016691811382531376,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Estonia,31.0,0.00019901775109941257,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Belgium,18.0,0.0001155586941867557,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Denmark,63.0,0.0004044554296536449,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Finland,26.0,0.00016691811382531376,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Croatia,18.0,0.0001155586941867557,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Slovenia,9.0,5.777934709337785e-05,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Malta,18.0,0.0001155586941867557,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Luxembourg,2.0,1.283985490963952e-05,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,United Kingdom,2644.0,0.016974288190543446,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Syria,553.0,0.0035502198825153276,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Russia,971.0,0.006233749558629987,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Philippines,981.0,0.006297948833178185,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,India,2283.0,0.014656694379353514,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Nepal,587.0,0.0037684974159791994,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Sri Lanka,886.0,0.005688055724970308,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Ukraine,533.0,0.0034218213334189325,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Egypt,515.0,0.0033062626392321767,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Vietnam,274.0,0.0017590601226206144,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Georgia,147.0,0.0009437293358585048,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,China (including Hong Kong),188.0,0.001206946361506115,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Lebanon,588.0,0.003774917343434019,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Bangladesh,223.0,0.0014316438224248067,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Cameroon,298.0,0.0019131383815362887,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Pakistan,81.0,0.0005200141238404006,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Iran,348.0,0.0022341347542772765,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Israel,141.0,0.0009052097711295862,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Moldova,271.0,0.0017398003402561552,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Nigeria,176.0,0.0011299072320482778,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Belarus,76.0,0.0004879144865663018,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Palestinian territory,403.0,0.0025872307642923636,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Somalia,210.0,0.0013481847655121496,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Iraq,343.0,0.0022020351170031777,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,United States,101.0,0.0006484126729367958,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Congo,246.0,0.001579302153885661,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Jordan,102.0,0.0006548326003916156,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,South Africa,67.0,0.00043013513947292393,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Serbia,46.0,0.00029531666292170896,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Armenia,17.0,0.00010913876673193593,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Turkey,82.0,0.0005264340512952203,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Democratic Republic of the Congo,143.0,0.0009180496260392258,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Canada,36.0,0.0002311173883735114,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,Other Countries,731.0,0.0046929669694732445,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,culture,citizenship_country,NOT STATED,419.0,0.0026899496035694796,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,CYPRIOTS *,203718.0,0.7770839611377914,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Greece,9135.0,0.03484553149448613,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Romania,5507.0,0.021006496107294485,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Bulgaria,3420.0,0.013045617702369191,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Poland,879.0,0.0033529526199948885,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Germany,544.0,0.002075092406458725,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Latvia,544.0,0.002075092406458725,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Italy,305.0,0.001163424970532925,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,France,264.0,0.001007030138428499,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Slovakia,225.0,0.0008582643225242889,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Lithuania,358.0,0.0013655938998386463,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Sweden,157.0,0.0005988777717169482,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Hungary,172.0,0.0006560953932185675,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Netherlands,161.0,0.00061413580411738,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Ireland,92.0,0.0003509347452099314,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Spain,115.0,0.0004386684315124143,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Czechia,93.0,0.0003547492533100394,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Austria,59.0,0.00022505597790636907,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Portugal,104.0,0.0003967088424112269,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Estonia,123.0,0.0004691844963132779,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Belgium,67.0,0.0002555720427072327,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Denmark,45.0,0.00017165286450485779,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Finland,87.0,0.0003318622047093917,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Croatia,45.0,0.00017165286450485779,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Slovenia,59.0,0.00022505597790636907,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Malta,25.0,9.536270250269877e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Luxembourg,3.0,1.1443524300323851e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,United Kingdom,3626.0,0.01383140637099143,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Syria,4860.0,0.01853850936652464,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Russia,7689.0,0.029329752781730032,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Philippines,1980.0,0.007552726038213742,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,India,1855.0,0.007075912525700248,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Nepal,2554.0,0.009742253687675706,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Sri Lanka,1691.0,0.006450333197282544,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Ukraine,1988.0,0.007583242103014606,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Egypt,624.0,0.0023802530544673613,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Vietnam,985.0,0.003757290478606331,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Georgia,513.0,0.0019568426553553788,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,China (including Hong Kong),578.0,0.0022047856818623954,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Lebanon,435.0,0.0016593110235469586,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Bangladesh,517.0,0.0019721006877558103,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Cameroon,117.0,0.0004462974477126302,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Pakistan,174.0,0.0006637244094187834,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Iran,439.0,0.0016745690559473903,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Israel,630.0,0.0024031401030680088,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Moldova,366.0,0.00139610996463951,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Nigeria,188.0,0.0007171275228202947,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Belarus,488.0,0.0018614799528526799,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Palestinian territory,139.0,0.0005302166259150052,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Somalia,14.0,5.340311340151131e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Iraq,90.0,0.00034330572900971557,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,United States,169.0,0.0006446518689182437,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Congo,5.0,1.907254050053975e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Jordan,139.0,0.0005302166259150052,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,South Africa,79.0,0.0003013461399085281,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Serbia,237.0,0.0009040384197255843,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Armenia,102.0,0.000389079826211011,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Turkey,121.0,0.00046155548011306204,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Democratic Republic of the Congo,4.0,1.5258032400431803e-05,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Canada,63.0,0.0002403140103068009,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,Other Countries,901.0,0.0034368717981972633,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,culture,citizenship_country,NOT STATED,1491.0,0.005687431577260954,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,CYPRIOTS *,60461.0,0.5979961624433763,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Greece,9147.0,0.09046940834371847,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Romania,2599.0,0.025705695013154513,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Bulgaria,2753.0,0.027228848930825073,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Poland,458.0,0.0045298993135916765,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Germany,731.0,0.007230035804007675,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Latvia,113.0,0.0011176389136154136,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Italy,100.0,0.000989060985500366,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,France,69.0,0.0006824520799952526,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Slovakia,144.0,0.001424247819120527,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Lithuania,130.0,0.0012857792811504756,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Sweden,116.0,0.0011473107431804244,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Hungary,180.0,0.0017803097739006587,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Netherlands,130.0,0.0012857792811504756,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Ireland,149.0,0.0014737008683955452,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Spain,35.0,0.0003461713449251281,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Czechia,53.0,0.0005242023223151939,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Austria,61.0,0.0006033272011552232,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Portugal,31.0,0.0003066089055051134,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Estonia,25.0,0.0002472652463750915,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Belgium,50.0,0.000494530492750183,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Denmark,43.0,0.00042529622376515737,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Finland,18.0,0.00017803097739006588,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Croatia,12.0,0.00011868731826004391,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Slovenia,8.0,7.912487884002927e-05,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Malta,25.0,0.0002472652463750915,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Luxembourg,3.0,2.9671829565010978e-05,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,United Kingdom,9284.0,0.09182442189385398,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Syria,4193.0,0.041471327122030346,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Russia,2177.0,0.021531857654342967,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Philippines,346.0,0.003422151009831266,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,India,385.0,0.0038078847941764088,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Nepal,869.0,0.008594939963998181,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Sri Lanka,406.0,0.004015587601131486,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Ukraine,816.0,0.008070737641682986,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Egypt,164.0,0.0016220600162206002,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Vietnam,318.0,0.0031452139338911636,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Georgia,1006.0,0.009949953514133681,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,China (including Hong Kong),753.0,0.0074476292208177555,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Lebanon,115.0,0.001137420133325421,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Bangladesh,167.0,0.001651731845785611,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Cameroon,235.0,0.00232429331592586,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Pakistan,69.0,0.0006824520799952526,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Iran,147.0,0.001453919648685538,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Israel,125.0,0.0012363262318754575,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Moldova,80.0,0.0007912487884002928,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Nigeria,128.0,0.0012659980614404683,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Belarus,71.0,0.0007022332997052599,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Palestinian territory,42.0,0.0004154056139101537,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Somalia,156.0,0.001542935137380571,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Iraq,76.0,0.0007516863489802782,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,United States,94.0,0.000929717326370344,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Congo,123.0,0.0012165450121654502,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Jordan,87.0,0.0008604830573853184,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,South Africa,219.0,0.0021660435582458015,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Serbia,50.0,0.000494530492750183,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Armenia,72.0,0.0007121239095602635,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Turkey,8.0,7.912487884002927e-05,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Democratic Republic of the Congo,12.0,0.00011868731826004391,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Canada,35.0,0.0003461713449251281,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,Other Countries,442.0,0.004371649555911617,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,culture,citizenship_country,NOT STATED,192.0,0.0018989970921607026,cyprus/cystat_census2021
+CY_DX,district,CYDIST2021,2021,culture,citizenship_country,no data,,,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Greek,296151.0,0.8460611081748968,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,English,9921.0,0.028342879997714513,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Russian,3363.0,0.009607610667504677,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Arabic,5371.0,0.015344179867727513,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Romanian,7003.0,0.02000657077149428,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Bulgarian,3684.0,0.010524661819532332,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Indian,2879.0,0.008224891796534631,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Filipino,4033.0,0.011521704972359907,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Sri Lankan,3046.0,0.008701986944162727,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Ukranian,626.0,0.0017883925893124972,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Georgian,1348.0,0.0038510434670818634,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Nepalese,1327.0,0.0037910494664819233,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,French,997.0,0.0028482865999114376,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Vietnamese,878.0,0.0025083205965117776,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,German,331.0,0.0009456197237419115,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Chinese,514.0,0.0014684245861128172,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Polish,393.0,0.0011227448683703057,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Turkish,334.0,0.0009541902952561887,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Persian,211.0,0.0006027968631708258,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Armenian,617.0,0.001762680874769666,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Hebrew,159.0,0.0004542402902566886,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Italian,256.0,0.0007313554358849829,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Latvian,117.0,0.0003342522890568086,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Slovakian,102.0,0.0002913994314854229,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Moldovian,141.0,0.0004028168611710258,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Bengali,256.0,0.0007313554358849829,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Spanish,222.0,0.0006342222920565087,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Swedish,74.0,0.00021140743068550288,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Hungarian,101.0,0.00028854257431399716,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Urdu,381.0,0.0010884625823131973,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Yugoslavian,68.0,0.0001942662876569486,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Dutch,80.0,0.00022854857371405716,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Other languages,1078.0,0.0030796920307969203,cyprus/cystat_census2021
+CY_D1,district,CYDIST2021,2021,language,main_language,Not stated,3973.0,0.011350293542074364,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Greek,42270.0,0.7781950734563128,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,English,3236.0,0.059575094812032846,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Russian,500.0,0.009205051732390735,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Arabic,648.0,0.011929747045178393,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Romanian,1105.0,0.020343164328583525,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Bulgarian,3165.0,0.058267977466033356,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Indian,453.0,0.008339776869546007,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Filipino,265.0,0.00487867741816709,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Sri Lankan,203.0,0.003737251003350639,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Ukranian,138.0,0.002540594278139843,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Georgian,58.0,0.0010677860009573254,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Nepalese,357.0,0.006572406936926986,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,French,122.0,0.0022460326227033396,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Vietnamese,97.0,0.0017857800360838029,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,German,97.0,0.0017857800360838029,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Chinese,25.0,0.0004602525866195368,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Polish,208.0,0.0038293015206745462,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Turkish,44.0,0.0008100445524503848,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Persian,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Armenian,15.0,0.0002761515519717221,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Hebrew,6.0,0.00011046062078868883,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Italian,55.0,0.001012555690562981,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Latvian,55.0,0.001012555690562981,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Slovakian,141.0,0.0025958245885341876,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Moldovian,17.0,0.000312971758901285,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Bengali,29.0,0.0005338930004786627,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Spanish,17.0,0.000312971758901285,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Swedish,100.0,0.0018410103464781473,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Hungarian,53.0,0.0009757354836334181,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Urdu,22.0,0.0004050222762251924,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Yugoslavian,10.0,0.00018410103464781472,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Dutch,21.0,0.0003866121727604109,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Other languages,268.0,0.004933907728561435,cyprus/cystat_census2021
+CY_D3,district,CYDIST2021,2021,language,main_language,Not stated,512.0,0.009425972973968114,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Greek,125559.0,0.8060796712997144,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,English,7949.0,0.051032003338362275,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Russian,2422.0,0.01554906429557346,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Arabic,2547.0,0.01635155522742593,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Romanian,3252.0,0.02087760408307386,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Bulgarian,2376.0,0.01525374763265175,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Indian,2111.0,0.013552466857124515,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Filipino,952.0,0.006111770936988412,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Sri Lankan,838.0,0.005379899207138959,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Ukranian,527.0,0.003383301768690014,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Georgian,259.0,0.001662761210798318,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Nepalese,263.0,0.001688440920617597,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,French,750.0,0.0048149455911148204,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Vietnamese,267.0,0.001714120630436876,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,German,623.0,0.003999614804352711,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Chinese,209.0,0.00134176483805733,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Polish,305.0,0.001958077873720027,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Turkish,736.0,0.004725066606747343,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Persian,350.0,0.0022469746091869163,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Armenian,128.0,0.0008217507142169293,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Hebrew,121.0,0.0007768112220331911,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Italian,170.0,0.0010913876673193594,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Latvian,113.0,0.000725451802394633,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Slovakian,158.0,0.0010143485378615222,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Moldovian,82.0,0.0005264340512952203,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Bengali,113.0,0.000725451802394633,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Spanish,128.0,0.0008217507142169293,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Swedish,185.0,0.0011876865791416557,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Hungarian,116.0,0.0007447115847590922,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Urdu,31.0,0.00019901775109941257,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Yugoslavian,28.0,0.0001797579687349533,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Dutch,54.0,0.0003466760825602671,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Other languages,687.0,0.004410490161461176,cyprus/cystat_census2021
+CY_D4,district,CYDIST2021,2021,language,main_language,Not stated,1356.0,0.008705421628735594,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Greek,202364.0,0.7719191171702453,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,English,10212.0,0.03895375671830239,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Russian,11176.0,0.04263094252680646,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Arabic,6913.0,0.026369694496046262,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Romanian,5246.0,0.02001090949316631,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Bulgarian,3265.0,0.012454368946852458,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Indian,2413.0,0.009204408045560485,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Filipino,2036.0,0.007766338491819787,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Sri Lankan,1620.0,0.00617950312217488,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Ukranian,2124.0,0.008102015204629286,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Georgian,726.0,0.002769332880678372,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Nepalese,1272.0,0.004852054303337313,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,French,393.0,0.0014991016833424246,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Vietnamese,949.0,0.003619968187002445,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,German,547.0,0.002086535930759049,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Chinese,633.0,0.0024145836273683327,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Polish,771.0,0.00294098574518323,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Turkish,340.0,0.0012969327540367033,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Persian,435.0,0.0016593110235469586,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Armenian,226.0,0.0008620788306243968,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Hebrew,499.0,0.0019034395419538672,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Italian,278.0,0.0010604332518300104,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Latvian,383.0,0.001460956602341345,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Slovakian,195.0,0.0007438290795210503,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Moldovian,369.0,0.0014075534889398337,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Bengali,230.0,0.0008773368630248286,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Spanish,240.0,0.0009154819440259081,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Swedish,136.0,0.0005187731016146812,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Hungarian,149.0,0.0005683617069160847,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Urdu,55.0,0.00020979794550593728,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Yugoslavian,283.0,0.00107950579233055,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Dutch,142.0,0.000541660150215329,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Other languages,1176.0,0.00448586152572695,cyprus/cystat_census2021
+CY_D5,district,CYDIST2021,2021,language,main_language,Not stated,4361.0,0.01663506982457077,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Greek,67388.0,0.6665084169089867,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,English,13164.0,0.13019998813126818,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Russian,4181.0,0.041352639803770304,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Arabic,4184.0,0.04138231163333531,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Romanian,2085.0,0.02062192154768263,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Bulgarian,2188.0,0.021640654362748007,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Indian,514.0,0.005083773465471881,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Filipino,268.0,0.0026506834411409805,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Sri Lankan,353.0,0.0034913852788162917,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Ukranian,675.0,0.00667616165212747,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Georgian,1054.0,0.010424702787173857,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Nepalese,202.0,0.0019979031907107394,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,French,284.0,0.0028089331988210395,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Vietnamese,309.0,0.003056198445196131,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,German,683.0,0.006755286530967499,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Chinese,798.0,0.00789270666429292,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Polish,336.0,0.0033232449112812297,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Turkish,97.0,0.000959389155935355,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Persian,164.0,0.0016220600162206002,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Armenian,81.0,0.0008011393982552964,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Hebrew,100.0,0.000989060985500366,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Italian,87.0,0.0008604830573853184,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Latvian,65.0,0.0006428896405752378,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Slovakian,107.0,0.0010582952544853916,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Moldovian,69.0,0.0006824520799952526,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Bengali,29.0,0.0002868276857951061,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Spanish,50.0,0.000494530492750183,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Swedish,110.0,0.0010879670840504025,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Hungarian,140.0,0.0013846853797005124,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Urdu,3.0,2.9671829565010978e-05,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Yugoslavian,41.0,0.00040551500405515005,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Dutch,106.0,0.0010484046446303879,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Other languages,282.0,0.002789151979111032,cyprus/cystat_census2021
+CY_D6,district,CYDIST2021,2021,language,main_language,Not stated,909.0,0.008990564358198326,cyprus/cystat_census2021
+CY_DX,district,CYDIST2021,2021,language,main_language,no data,,,cyprus/cystat_census2021

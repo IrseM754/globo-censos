@@ -84,6 +84,9 @@ sources:
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}
+  cyprus/cystat_census2021:
+    country_of_birth: {native: ["CYPRUS"]}
+    citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
   switzerland/bfs_statpop:
     country_of_birth: {native: ["In Switzerland"]}
     citizenship_country: {native: ["Switzerland"]}

@@ -229,7 +229,7 @@ _religion_rules: &religion_rules
 # National country of birth / citizenship and Canada's immigrants: statuses and country-name
 # variants of the national sources, tried before the Eurostat country lists.
 _birthplace_national_rules: &birthplace_national_rules
-  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland", home]
+  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots", home]
   - ["Abroad|Other foreign country|Rest of world|Other countries.*|Born in another country|Born in other countries|Foreign|Another country|Other citizenship|Citizenship of (another|foreign) country|Not Canadian citizens", status_foreign]
   - ["EU-27.*|Other EU27.*|Citizens of European Union.*|CIS|UK|Russian Federation|Russia|Russian citizenship|Moldova, Republic of|Czech Republic|Slovak Republic|Macedonia|Kosovo|Serbia and Montenegro|Yugoslavia|Soviet Union|Czechoslovakia|Vatican City|Former .*", europe]
   - ["Without citizenship", status_other]
@@ -416,8 +416,8 @@ modes:
       - *ethno_rules
     default: eth_other
 
-  language__main_language:   # ONS, NISRA, Swiss Structural Survey
-    sources: [switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022]
+  language__main_language:   # ONS, NISRA, Swiss Structural Survey, CYSTAT (language spoken best)
+    sources: [cyprus/cystat_census2021, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022]
     match: search
     residual: *ethno_residual
     rules: *ethno_rules
@@ -474,16 +474,16 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland
-    sources: [eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, switzerland/bfs_statpop]
+  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus
+    sources: [cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, switzerland/bfs_statpop]
     residual: ["Country of birth unknown", "Not stated"]
     rules:
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Ireland, Finland, Switzerland
-    sources: [eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
+  culture__citizenship_country__national:   # Ireland, Finland, Switzerland, Cyprus
+    sources: [cyprus/cystat_census2021, eire/cso_saps2022, suomi/statfi_vaerak, switzerland/bfs_statpop]
     residual: ["Not stated", "No indication"]
     rules:
       - *birthplace_national_rules

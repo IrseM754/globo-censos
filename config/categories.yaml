@@ -3376,6 +3376,502 @@ crna_gora/monstat_census2023:
   - en: Other
     original: Ostalo
     status: ok
+cyprus/cystat_census2021:
+  citizenship_country:
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Cypriots
+    original: CYPRIOTS *
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China (including Hong Kong)
+    original: China (including Hong Kong)
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Czechia
+    original: Czechia
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Democratic Republic of the Congo
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jordan
+    original: Jordan
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Moldova
+    original: Moldova
+    status: ok
+  - en: Not stated
+    original: NOT STATED
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Other Countries
+    original: Other Countries
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Palestinian territory
+    original: Palestinian territory
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Slovenia
+    original: Slovenia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  country_of_birth:
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Cyprus
+    original: CYPRUS
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China (including Hong Kong)
+    original: China (including Hong Kong)
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Czechia
+    original: Czechia
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Democratic Republic of the Congo
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jordan
+    original: Jordan
+    status: ok
+  - en: Kazakhstan
+    original: Kazakhstan
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Moldova
+    original: Moldova
+    status: ok
+  - en: Not stated
+    original: NOT STATED
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Other Countries
+    original: Other Countries
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Palestinian territory
+    original: Palestinian territory
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Slovenia
+    original: Slovenia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  main_language:
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Bengali
+    original: Bengali
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Dutch
+    original: Dutch
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: Georgian
+    original: Georgian
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Greek
+    original: Greek
+    status: ok
+  - en: Hebrew
+    original: Hebrew
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Moldovan
+    original: Moldovian
+    status: ok
+  - en: Nepalese
+    original: Nepalese
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Other languages
+    original: Other languages
+    status: ok
+  - en: Persian
+    original: Persian
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Slovakian
+    original: Slovakian
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Sri Lankan
+    original: Sri Lankan
+    status: ok
+  - en: Swedish
+    original: Swedish
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Ukrainian
+    original: Ukranian
+    status: ok
+  - en: Urdu
+    original: Urdu
+    status: ok
+  - en: Vietnamese
+    original: Vietnamese
+    status: ok
+  - en: Yugoslavian
+    original: Yugoslavian
+    status: ok
 eeuu/acs5_2024:
   ancestry:
   - en: Afghan

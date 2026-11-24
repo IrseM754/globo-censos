@@ -143,6 +143,9 @@ sources:
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-arm
       fields: [result.last_modified]
       note: new OCHA COD-AB release of the Armenia administrative units
+  cyprus/cystat_census2021:
+    - {kind: pxweb, url: "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Census%20of%20Population%20and%20Housing%202021/Population/Population%20-%20Country%20of%20Citizenship,%20Country%20of%20Birth/", table: 1891210E, note: revision of the 2021 census tables}
+    - {kind: pxweb, url: "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Census%20of%20Population%20and%20Housing%202021/Population/Population%20-%20Language,%20Religion,%20Ethnic%20Religious%20Group/", table: 1891616E, note: revision of the 2021 census tables}
   russia/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/

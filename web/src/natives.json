@@ -23,6 +23,22 @@
    "neutral": []
   }
  },
+ "cyprus/cystat_census2021": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "CYPRIOTS *"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "CYPRUS"
+   ],
+   "neutral": []
+  }
+ },
  "eeuu/acs5_2024": {
   "citizenship": {
    "foreign_only": false,

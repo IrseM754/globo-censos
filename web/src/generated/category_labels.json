@@ -553,6 +553,20 @@
    "Ostalo": "Other"
   }
  },
+ "cyprus/cystat_census2021": {
+  "citizenship_country": {
+   "CYPRIOTS *": "Cypriots",
+   "NOT STATED": "Not stated"
+  },
+  "country_of_birth": {
+   "CYPRUS": "Cyprus",
+   "NOT STATED": "Not stated"
+  },
+  "main_language": {
+   "Moldovian": "Moldovan",
+   "Ukranian": "Ukrainian"
+  }
+ },
  "eslovenia/surs_census2002": {
   "ethnicity": {
    "Albanci": "Albanians",
