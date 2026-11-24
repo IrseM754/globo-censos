@@ -423,3 +423,15 @@ C) Dejar Gibraltar en «no data».
 D) Otra cosa (indícala).
 Recomendación: A (Gibraltar mide ~7 km²; una unidad con cuatro modos es lo más útil y fiable).
 Respuesta:
+
+## Q44 — Jersey: datos del censo 2021 por parroquia listos, pero sin geometría de las 12 parroquias (BLOQUEA Jersey) · ABIERTA · 2026-11-24
+Contexto: Statistics Jersey (licencia **CC BY 4.0**) publica un «Parish Profile» del censo 2021 (21-03-2021) para cada una de las **12 parroquias**, con **lugar de nacimiento** (tabla 2.1: Jersey, British Isles, Portugal / Madeira, Poland, Ireland (Republic), France, Other European country, Elsewhere in the world) y **etnia** (tabla 2.2). Ya están descargados (`pipeline/download_statsjersey_census2021.py`, SOURCE.md; PDF sin versionar por tamaño) y extraídos con comprobación de totales (`pipeline/parse_statsjersey_census2021.py` → `data/raw/jersey/statsjersey_census2021/parish_tables.csv`, versionado): cada parroquia cuadra en las dos tablas y las 12 suman **103 267**, la población oficial. El censo no preguntó religión, lengua ni nacionalidad.
+Detalle de la etnia: las parroquias grandes publican 10 filas (White: Jersey, British, Irish, French, Polish, Portuguese / Madeiran, Other; Asian; Black; Mixed); **St John, St Lawrence, St Mary, St Ouen y Trinity** juntan Asian/Black/Mixed en un segundo «Other» («Includes Black, Asian and Mixed ethnicities») y **St Mary** no tiene fila «French» (va dentro de «White: Other»). Las guardo tal cual; en el mapa, cada parroquia mostraría sus filas (el color mayoritario sería «Jersey» o «British» en todas, así que no afecta al dibujo).
+El problema es la **geometría**: geoBoundaries no tiene Jersey (ni ADM0), Natural Earth admin-1 trata Jersey como una sola unidad, y el portal oficial `opendata.gov.je` (donde el Gobierno publica límites de parroquia) **corta la conexión** tanto a curl como al navegador integrado. OpenStreetMap (ODbL, la misma licencia que ya usamos vía geoBoundaries en Rusia/Kosovo) probablemente tiene las 12 parroquias, pero no he podido comprobarlo (Overpass no respondió).
+Opciones:
+A) Geometría de las 12 parroquias de **OpenStreetMap** (ODbL, «© OpenStreetMap contributors»), descargada con script y SOURCE.md.
+B) Límites **oficiales** de opendata.gov.je: los bajas tú desde un navegador (no responde a scripts) y los dejo en `data/raw/jersey/`; licencia por confirmar.
+C) Jersey como **una sola unidad** (polígono de Natural Earth) con la suma de las 12 parroquias (lugar de nacimiento exacto; etnia solo con las filas comunes a todas, lo que obligaría a agregar → no recomendado) o con las tablas de toda la isla del informe del censo.
+D) Otra cosa (indícala).
+Recomendación: A (12 parroquias con dos modos, «Place of birth» y «Ethnicity», sin agregar nada).
+Respuesta:

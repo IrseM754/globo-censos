@@ -159,6 +159,10 @@ sources:
     - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
       url: "https://statbank.hagstova.fo/api/v1/en/H2/"
       note: new census tables (Census 2011 is static; register tables are national only)
+  jersey/statsjersey_census2021:
+    - kind: hash   # the Statistics Jersey census topic page: a new census or revised profiles would appear here
+      url: "https://stats.je/statistic/about-the-census/"
+      note: new census (2021 is the latest; next planned 2031)
   andorra/estadistica_poblacio:
     - kind: hash   # the API answer changes when the Departament adds a year or revises the table
       url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
