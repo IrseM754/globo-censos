@@ -104,10 +104,11 @@ AREAS: dict[str, dict] = {
                 ("CYDIST2021.geojson", "CYDIST2021"),
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
-            # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB).
+            # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
+            # geoBoundaries).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
-                     ("AMADM2023.geojson", "AMADM2023")],
+                     ("AMADM2023.geojson", "AMADM2023"), ("GLMUN2018.geojson", "GLMUN2018")],
         },
     },
 }
@@ -115,7 +116,7 @@ AREAS: dict[str, dict] = {
 # oblasts, Moldova raioane, Georgia regions and Armenia marzes form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
-                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz"}}
+                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.

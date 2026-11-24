@@ -7312,6 +7312,35 @@ georgia/geostat_census2014:
   - en: Refusal
     original: უარი პასუხზე
     status: ok
+greenland/statgl_bexst8g:
+  country_of_birth:
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: America
+    original: America
+    status: ok
+  - en: Asia
+    original: Asia
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Faroe Islands
+    original: Faroe Islands
+    status: ok
+  - en: Greenland
+    original: Greenland
+    status: ok
+  - en: Nordics
+    original: Nordics
+    status: ok
+  - en: Oceania
+    original: Oceania
+    status: ok
+  - en: Rest of Europe
+    original: Rest of Europe
+    status: ok
 hrvatska/dzs_census2021:
   citizenship:
   - en: Stateless

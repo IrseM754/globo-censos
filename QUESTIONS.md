@@ -355,3 +355,12 @@ Contexto: Chipre (censo 2021 de CYSTAT) ya está en el mapa por **distrito** con
 Opciones: A) Aceptar como está. B) Pintar las aldeas deshabitadas de la zona controlada con su distrito (sin cifras propias no cambia nada salvo el dibujo). C) Otro nombre para la unidad sin cifras (indica cuál).
 Recomendación: A.
 Respuesta:
+
+## Q37 — Groenlandia: registro (no censo), «Outside municipalities», licencias (no bloquea) · ABIERTA · 2026-11-24
+Contexto: Groenlandia ya está en el mapa con un modo, **lugar de nacimiento** por municipio, de la tabla BEXST8G del Statbank de Statistics Greenland (PxWeb, edición inglesa): población a **1 de enero de 2026** según el registro de población (Groenlandia no hace censos; el año y «population register» se ven en tooltip y panel). Categorías tal como se publican: Greenland, Faroe Islands, Denmark, Nordics, Rest of Europe, Africa, America, Asia, Oceania. Las 6 unidades suman exactamente el total (56 740). La ciudadanía solo existe para todo el país → sin modo. Tres cosas:
+1) **«Outside municipalities»** (68 personas: Parque Nacional y Pituffik) se dibuja sobre el polígono del **Parque Nacional del Noreste**; Pituffik (enclave dentro de Avannaata) no tiene polígono propio en geoBoundaries, así que su superficie se pinta con Avannaata.
+2) **Geometría**: geoBoundaries GRL ADM1 (procede de mapas de Wikipedia, **CC BY-SA 3.0**: obliga a compartir igual la geometría derivada). No hay geometría oficial descargable. Crudo no versionado.
+3) **Licencia de los datos**: no encontré declaración de licencia en el Statbank ni en las páginas «About» de stat.gl → criterio de licencia dudosa: crudo sin versionar, citado como fuente.
+Opciones: A) Aceptar como está. B) Pintar «Outside municipalities» como «no data» (para no atribuir Pituffik al Parque). C) Buscar otra geometría (indica cuál).
+Recomendación: A.
+Respuesta:

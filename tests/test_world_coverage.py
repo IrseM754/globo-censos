@@ -28,7 +28,7 @@ def test_classes():
     assert c("BLR", "BY", "Europe") == "drawn"  # Belstat 2019 oblasts (Europe level ADM1)
     assert c("UKR", "UA", "Europe") == "drawn"  # Ukrstat 2001 oblasts (Europe level ADM1)
     assert c("MDA", "MD", "Europe") == "drawn"  # BNS 2014 raioane (Europe level ADM1)
-    assert c("GRL", "GL", "North America") == "no_data"
+    assert c("GRL", "GL", "North America") == "drawn"  # Statistics Greenland municipalities (Europe level ADM1)
     assert c("GEO", "GE", "Asia") == "drawn"  # Geostat 2014 regions (Europe level ADM1)
     assert c("ARM", "AM", "Asia") == "drawn"  # Armstat 2022 marzes (Europe level ADM1)
     # CLAUDE.md: Vatican, Azerbaijan, Kazakhstan are outside; Russia/Turkey wait for R5.

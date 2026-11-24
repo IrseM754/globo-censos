@@ -106,6 +106,15 @@
    "neutral": []
   }
  },
+ "greenland/statgl_bexst8g": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Greenland"
+   ],
+   "neutral": []
+  }
+ },
  "hrvatska/dzs_census2021": {
   "citizenship": {
    "foreign_only": false,
