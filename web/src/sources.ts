@@ -4,7 +4,7 @@ import { t, type MessageKey } from "./i18n";
 import { DEFAULT_THRESHOLD, FULL_INTENSITY_SHARE } from "./styling";
 import { THRESHOLD_MAX, THRESHOLD_MIN, formatPercent } from "./legend";
 import sourcesData from "./generated/sources.json" with { type: "json" };
-import { fill, linkify, sourceLink, variableLabel, type SourceEntry, type SourcesFile } from "./sources-model";
+import { fill, linkify, sourceAnchor, sourceLink, variableLabel, type SourceEntry, type SourcesFile } from "./sources-model";
 
 const sources = sourcesData as SourcesFile;
 document.title = `${t("about.title")} · ${t("app.title")}`;
@@ -49,7 +49,7 @@ function field(dl: HTMLDListElement, label: MessageKey, value: string | Node | u
 
 function sourceCard(entry: SourceEntry): HTMLElement {
   const card = el("article", undefined, "source");
-  card.id = `src-${entry.source_id.replace(/[^a-z0-9]+/gi, "-")}`;
+  card.id = sourceAnchor(entry.source_id);
   card.append(el("h3", entry.title));
   const dl = el("dl");
   if (entry.variables) field(dl, "about.field.variables", entry.variables.map(variableLabel).join(", "));

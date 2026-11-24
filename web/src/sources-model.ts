@@ -57,6 +57,11 @@ export function sourceLink(entry: SourceEntry): string | undefined {
   return entry.url && !/[<>{}|]/.test(entry.url) ? entry.url : undefined;
 }
 
+/** Element id of a source's card on the sources page (the map's region panel links to it). */
+export function sourceAnchor(sourceId: string): string {
+  return `src-${sourceId.replace(/[^a-z0-9]+/gi, "-")}`;
+}
+
 /** Fill "{name}" placeholders. */
 export function fill(template: string, values: Record<string, string>): string {
   return template.replace(/\{(\w+)\}/g, (all, name: string) => values[name] ?? all);

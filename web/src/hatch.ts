@@ -38,7 +38,8 @@ export function drawHatch(color: string, level: number, size = PATTERN_SIZE): Im
 
 /** "No data" regions: grey base with grey diagonal hatching (never estimated). */
 export const NODATA_BASE_COLOR = "#4a4f55";
-export const NODATA_HATCH_COLOR = "#9aa0a6";
+// Toned down in the 2026-11-24 visual review: brighter stripes drew the eye more than the data.
+export const NODATA_HATCH_COLOR = "#7c8288";
 export const NODATA_HATCH_LEVEL = 2;
 
 export function drawNoDataHatch(size = PATTERN_SIZE): ImageData {

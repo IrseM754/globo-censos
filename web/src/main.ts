@@ -30,6 +30,9 @@ import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { PayloadCache, computePaint, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
+import { regionOutlinePaint, worldOutlinePaint } from "./outline";
+import sourcesData from "./generated/sources.json" with { type: "json" };
+import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { hasNonNativeView, mix, nonNativePaint, rampPosition } from "./nonnative";
 import { NON_NATIVE_RAMP } from "./palette";
 import {
@@ -206,6 +209,7 @@ interface DrawnLayer {
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
+const SOURCE_TITLES = new Map((sourcesData as SourcesFile).data_sources.map((s) => [s.source_id, s.title]));
 let drawn: DrawnLayer[] = [];
 const registered = new Set<string>();
 
@@ -269,7 +273,7 @@ function addRegionLayers(d: DrawnLayer): void {
     filter: ["all", shown, ["!=", ["get", "pattern"], ""]],
     paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
   });
-  map.addLayer({ id: `${id}-outline`, type: "line", source: id, filter: shown, paint: { "line-color": "#0a1a2a", "line-width": 0.5 } });
+  map.addLayer({ id: `${id}-outline`, type: "line", source: id, filter: shown, paint: regionOutlinePaint() });
 }
 
 function removeRegionLayers(id: string): void {
@@ -677,11 +681,18 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer): void {
   const add = (k: string, v: string): void => void dl.append(el("dt", k), el("dd", v));
   add(t("panel.variable"), t(mode.variableLabel));
   if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
-  if (model.sourceId) add(t("panel.source"), model.sourceId);
+  if (model.sourceId) {
+    // Readable title linked to the source's card on the sources page (the id stays in the link).
+    const link = el("a", SOURCE_TITLES.get(model.sourceId) ?? model.sourceId);
+    link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(model.sourceId)}`);
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener");
+    dl.append(el("dt", t("panel.source")), el("dd"));
+    (dl.lastElementChild as HTMLElement).append(link);
+  }
   scroll.append(dl);
   const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
   if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
-  for (const note of notes) scroll.append(el("p", t(note), "note"));
   if (model.noData) {
     scroll.append(el("p", t("panel.nodata"), "note"));
   } else {
@@ -702,6 +713,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer): void {
       table.append(tr);
     }
     scroll.append(table);
+  }
+  // Source notes after the breakdown, folded, so the figures come first (visual review 2026-11-24).
+  if (notes.length) {
+    const about = el("details", undefined, "about");
+    about.append(el("summary", t("panel.about")));
+    for (const note of notes) about.append(el("p", t(note), "note"));
+    scroll.append(about);
   }
   box.append(scroll);
   if (sheetState === "closed") {
@@ -749,7 +767,7 @@ map.on("load", async () => {
     source: WORLD_SOURCE,
     paint: { "fill-pattern": ["case", covered, NODATA_PATTERN_ID, NOT_COVERED_PATTERN_ID] },
   });
-  map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: { "line-color": "#0a1a2a", "line-width": 0.6 } });
+  map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: worldOutlinePaint() });
   map.on("click", (e) => {
     const hit = regionAt(e.point);
     if (hit) showDetail(hit.props, hit.layer);
