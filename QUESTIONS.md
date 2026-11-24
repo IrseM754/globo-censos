@@ -393,3 +393,14 @@ B) Dejar San Marino en gris «no data» hasta encontrar datos por castello (p. e
 C) Otra cosa (indícala).
 Recomendación: A (es la única cifra oficial disponible y el país es diminuto; se vería en el panel con su año y «population register»).
 Respuesta:
+
+## Q41 — Islas Feroe: el censo 2011 usa 7 «lugares de residencia» sin geometría oficial (BLOQUEA las Feroe) · ABIERTA · 2026-11-24
+Contexto: Hagstova Føroya (PxWeb `statbank.hagstova.fo`, sin clave) publica nacimiento (IB01041) y ciudadanía (IB01051) del **registro** solo para todo el país. Por debajo del nivel nacional solo está el **censo 2011** (11-11-2011), con cuatro variables nuestras por **7 lugares de residencia habitual**: Norðoyar, Eysturoy, **N-streymoy**, **S-streymoy**, Vágar, Sandoy, Suðuroy — tablas MT27 (país de nacimiento, 15 categorías: Faroe Islands, Denmark, Greenland, Other Nordic countries, Other EU-countries…), MT35 (ciudadanía, 17: Faroese/Danish, … , Dual Faroese/Danish and other…), MT16 (primera lengua, 10: Faroese, Danish, … , Sign language, No language) y MT321 (religión, población de 15+ años: Christianity, Islam, … , No religous belief, Did not state relgion, Not queried). Ya están descargadas con su SOURCE.md (`pipeline/download_hagstova_faroe.py`, `data/raw/faroe/hagstova_census2011/`; licencia no verificada → crudos sin versionar). Las 7 unidades suman 48 346 habitantes.
+El problema es la **geometría**: geoBoundaries solo tiene el país (ADM0), Natural Earth admin-1 trata las Feroe como una sola unidad y no he encontrado capa oficial de estas 7 regiones. OpenStreetMap (ODbL) tiene las **6 sýslur** (Streymoy entera) y los **29 municipios**; no he encontrado una definición publicada por Hagstova de qué municipios/pueblos forman N-streymoy y S-streymoy (y el municipio de Sunda tiene pueblos en Streymoy y en Eysturoy).
+Opciones:
+A) Geometría OSM de las **6 sýslur** y **sumar N-streymoy + S-streymoy** en «Streymoy» (agregación de dos unidades del censo hecha por nosotros, anotada como «aggregated»); las otras cinco, tal cual.
+B) Construir las **7 regiones** a partir de municipios/pueblos de OSM, pero solo si encuentro (o me das) la definición oficial de Hagstova de N-/S-streymoy; mientras tanto, bloqueado.
+C) Dibujar las Feroe como **una sola unidad** con los totales nacionales del censo 2011 (o del registro, más reciente, para nacimiento y ciudadanía).
+D) Otra cosa (indícala).
+Recomendación: A (conserva cinco regiones tal cual y el detalle por variable; la suma de dos unidades es exacta, sin estimar). Si prefieres no agregar nada, C con el registro (nacimiento y ciudadanía, año reciente).
+Respuesta:

@@ -151,6 +151,10 @@ sources:
       reason: the TurkStat data browser answers data queries by POST only and the Data Portal metadata API refuses
         scripted clients (403); check the yearly ADNKS release (Data Portal, dataflow DF_ADNKS_T4) by hand and re-run
         pipeline/download_tuik_turkey.py.
+  faroe/hagstova_census2011:
+    - kind: hash   # root listing of the Hagstova statbank: a new census folder would appear here
+      url: "https://statbank.hagstova.fo/api/v1/en/H2/"
+      note: new census tables (Census 2011 is static; register tables are national only)
   andorra/estadistica_poblacio:
     - kind: hash   # the API answer changes when the Departament adds a year or revises the table
       url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
