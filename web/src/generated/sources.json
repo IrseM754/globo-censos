@@ -202,6 +202,7 @@
    "raw_versioned": false,
    "variables": [
     "culture/citizenship",
+    "culture/citizenship_country",
     "culture/ethnicity",
     "language/language_usually_spoken",
     "language/mother_tongue",

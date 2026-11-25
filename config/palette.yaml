@@ -553,10 +553,17 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania
-    sources: [albania/instat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021]
-    residual: ["Not stated", "No indication", "Data not available"]
+  culture__citizenship_country__national:   # Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
+    sources: [albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021]
+    residual: ["Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response"]
     rules:
+      # MONSTAT 2023 (Montenegro): release III Table 1 with its foreign category broken down by Table 4 (before the
+      # shared lists, which would colour "Montenegro" as Europe)
+      - - ["Citizenship of Montenegro", home]
+        - ["Citizenship of Montenegro and foreign country", status_dual]
+        - ["Citizenship of (Russian Federation|Serbia|Bosnia and Herzegovina|Kosovo|Ukraine|Country of the European Union|Albania|Belarus)", europe]
+        - ["Citizenship of Turkey", asia]
+        - ["Citizenship of Other countries", status_foreign]
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other

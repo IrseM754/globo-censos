@@ -46,3 +46,36 @@ def test_columns_table_prefixes_group_label():
     assert total == 10
     assert vals == {"Hrišćanstvo, Pravoslavna": 6, "Hrišćanstvo, Katolička": 1, "Islamska": 3}
     assert labels["religion"]["Hrišćanstvo, Pravoslavna"] == "Christianity, Orthodox"
+
+
+def test_foreign_by_country_nested_into_citizenship():
+    nan = None
+    cg = pd.DataFrame([
+        ["t", nan, nan, nan, nan, nan, nan, nan, nan],
+        ["Opštine", "Ukupno", "u %", "Državljanstvo", nan, nan, nan, nan, nan],
+        [nan, nan, nan, "Srbije", "%", "Ostalih država", "%", "Bez odgovora", "%"],
+        ["Crna Gora", 7, 100, 4, 57, 2, 29, 1, 14],
+    ])
+    en = pd.DataFrame([
+        ["t", nan, nan, nan, nan, nan, nan, nan, nan],
+        ["Municipalities", "Total", "in %", "Citizenship of", nan, nan, nan, nan, nan],
+        [nan, nan, nan, "Serbia", "%", "Other countries", "%", "No response", "%"],
+        ["Montenegro", 7, 100, 4, 57, 2, 29, 1, 14],
+    ])
+    labels: dict = {"citizenship": {"Državljanstvo Crne Gore": "Citizenship of Montenegro",
+                                    "Bez odgovora": "No response"}}
+    ftotal, foreign = me.foreign_by_country(cg, en, labels)
+    assert ftotal == 7
+    assert foreign == {"Državljanstvo Srbije": 4, "Državljanstvo Ostalih država": 2,
+                       "Državljanstvo strane države – bez odgovora": 1}
+    cit = {"Državljanstvo Crne Gore": 90, me.FOREIGN: 7, "Bez odgovora": 3}
+    total, vals = me.nest_foreign(100, cit, ftotal, foreign, labels)
+    assert total == 100 and sum(vals.values()) == 100 and me.FOREIGN not in vals
+    assert labels["citizenship_country"]["Državljanstvo Srbije"] == "Citizenship of Serbia"
+    assert labels["citizenship_country"]["Bez odgovora"] == "No response"
+    try:
+        me.nest_foreign(100, {**cit, me.FOREIGN: 8}, ftotal, foreign, labels)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("mismatched Table 4 total must fail")

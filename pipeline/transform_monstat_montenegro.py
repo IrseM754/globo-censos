@@ -6,6 +6,15 @@ Reads the column "Montenegro" / "Crna Gora" (whole country) of:
               Table 3  mother tongue            (rows)                  -> language/mother_tongue
               Table 4  language usually spoken  (rows)                  -> language/language_usually_spoken
   release III Table 1  citizenship              (columns)               -> culture/citizenship
+              Table 4  foreign citizens by country                      -> culture/citizenship_country
+
+citizenship_country = Table 1 with its category "Državljanstvo strane države" (foreign citizenship)
+replaced by the countries of Table 4, which break down exactly that category (same published total,
+46 878; checked). It is the official nested breakdown, not an estimate or a grouping. Table 4 headers
+read "Državljanstvo" / "Citizenship of" over the country, so the category is that header joined to
+the country ("Državljanstvo Srbije" / "Citizenship of Serbia"); its "Bez odgovora" column (foreign
+citizens who did not state the country) becomes "Državljanstvo strane države – bez odgovora" so it
+cannot be confused with the "Bez odgovora" of Table 1 (citizenship not stated).
 
 `category` = label of the Montenegrin edition (_CG); English label = same cell of the _ENG edition
 (both editions must carry the same figures, checked). Rows "od toga ..." ("of which ...") are
@@ -40,6 +49,7 @@ REGIONS = {"ME": "NUTS0", "ME00": "NUTS2", "ME000": "NUTS3"}
 VARIABLES = {
     "ethnicity": "culture",
     "citizenship": "culture",
+    "citizenship_country": "culture",
     "religion": "religion",
     "mother_tongue": "language",
     "language_usually_spoken": "language",
@@ -109,6 +119,50 @@ def columns_table(cg: pd.DataFrame, en: pd.DataFrame, variable: str, labels: dic
     return total, vals
 
 
+FOREIGN = "Državljanstvo strane države"
+
+
+def foreign_by_country(cg: pd.DataFrame, en: pd.DataFrame, labels: dict) -> tuple[int, dict]:
+    """Table 4 (foreign citizens by country): 'Crna Gora' row, country headers in row 2."""
+    r = next(i for i in range(len(cg)) if clean(cg.iat[i, 0]) == "Crna Gora")
+    total = num(cg.iat[r, 1])
+    head_cg, head_en = clean(cg.iat[1, 3]), clean(en.iat[1, 3])
+    if (head_cg, head_en) != ("Državljanstvo", "Citizenship of"):
+        raise ValueError(f"citizenship_country: unexpected Table 4 header {head_cg!r} / {head_en!r}")
+    vals = {}
+    for j in range(3, cg.shape[1], 2):
+        if pd.isna(cg.iat[2, j]):
+            continue
+        sub, sub_en = clean(cg.iat[2, j]), clean(en.iat[2, j])
+        if sub == "Bez odgovora":
+            lab, lab_en = f"{FOREIGN} – bez odgovora", "Citizenship of foreign country – no response"
+        else:
+            lab, lab_en = f"{head_cg} {sub}", f"{head_en} {sub_en}"
+        if num(cg.iat[r, j]) != num(en.iat[r, j]):
+            raise ValueError(f"citizenship_country: CG and ENG editions differ at column {j}")
+        vals[lab] = num(cg.iat[r, j])
+        labels.setdefault("citizenship_country", {})[lab] = lab_en
+    if sum(vals.values()) != total:
+        raise ValueError(f"citizenship_country: Table 4 partition {sum(vals.values())} != {total}")
+    return total, vals
+
+
+def nest_foreign(cit_total: int, cit: dict, foreign_total: int, foreign: dict,
+                 labels: dict) -> tuple[int, dict]:
+    """Replace the foreign-citizenship category of Table 1 by its Table 4 breakdown."""
+    if cit.get(FOREIGN) != foreign_total:
+        raise ValueError(f"citizenship_country: Table 4 total {foreign_total} != "
+                         f"Table 1 '{FOREIGN}' {cit.get(FOREIGN)}")
+    out = {}
+    for c, v in cit.items():
+        if c == FOREIGN:
+            out.update(foreign)
+        else:
+            out[c] = v
+            labels.setdefault("citizenship_country", {})[c] = labels["citizenship"][c]
+    return cit_total, out
+
+
 def to_rows(variable: str, total: int, vals: dict) -> list[dict]:
     if sum(vals.values()) != total:
         raise ValueError(f"{variable}: partition {sum(vals.values())} != total {total}")
@@ -128,7 +182,10 @@ def transform() -> tuple[pd.DataFrame, dict]:
     rows += to_rows("mother_tongue", *rows_table(cg2[2], en2[2], "mother_tongue", labels))
     rows += to_rows("language_usually_spoken",
                     *rows_table(cg2[3], en2[3], "language_usually_spoken", labels))
-    rows += to_rows("citizenship", *columns_table(cg3[0], en3[0], "citizenship", labels))
+    cit_total, cit = columns_table(cg3[0], en3[0], "citizenship", labels)
+    rows += to_rows("citizenship", cit_total, cit)
+    rows += to_rows("citizenship_country",
+                    *nest_foreign(cit_total, cit, *foreign_by_country(cg3[3], en3[3], labels), labels))
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
     gaps = []
     for variable, layer in VARIABLES.items():

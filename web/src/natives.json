@@ -60,6 +60,15 @@
    ],
    "neutral": [],
    "partly_native": []
+  },
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Državljanstvo Crne Gore",
+    "Državljanstvo Crne Gore i strane države"
+   ],
+   "neutral": [],
+   "partly_native": []
   }
  },
  "cyprus/cystat_census2021": {

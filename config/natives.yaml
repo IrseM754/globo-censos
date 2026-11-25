@@ -144,6 +144,7 @@ sources:
     citizenship: {native: ["Hrvatsko, svega"]}
   crna_gora/monstat_census2023:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
+    citizenship_country: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
   srbija/rzs_census2022:
     citizenship: {native: ["Држављанство Републике Србије", "Држављанство Републике Србије и друге државе"]}
     place_of_birth: {native: ["Рођени у Републици Србији"]}

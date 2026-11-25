@@ -20,7 +20,10 @@
   - Release II, Table 3: mother tongue -> `mother_tongue`
   - Release II, Table 4: language usually spoken -> `language_usually_spoken` (sub-row "of which Bokeljski" excluded)
   - Release III, Table 1: citizenship (Montenegrin / Montenegrin and foreign / foreign / stateless / no response) -> `citizenship`
-  - Release III, Table 4 (foreign citizens by country) is not used: it covers only foreign citizens.
+  - Release III, Table 4: foreign citizens by country -> `citizenship_country` = Table 1 with its category
+    "Citizenship of foreign country" replaced by the Table 4 countries, which add up exactly to it (46 878;
+    checked by the transform). Table 4's "No response" (country of foreign citizenship not stated) is kept
+    as "Državljanstvo strane države – bez odgovora" / "Citizenship of foreign country – no response".
 - **Labels**: `category` keeps the Montenegrin label of the _CG edition; the English label comes from the same
   cell of the _ENG edition (rows/columns are identical in both editions; checked by the transform).
 - **Geography**: Montenegro is a single region at every NUTS level (NUTS2024 ME, ME00, ME000), so the national

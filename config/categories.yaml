@@ -3218,6 +3218,52 @@ crna_gora/monstat_census2023:
   - en: Citizenship of foreign country
     original: Državljanstvo strane države
     status: ok
+  citizenship_country:
+  - en: Stateless
+    original: Bez državljanstva
+    status: ok
+  - en: No response
+    original: Bez odgovora
+    status: ok
+  - en: Citizenship of Albania
+    original: Državljanstvo Albanije
+    status: ok
+  - en: Citizenship of Belarus
+    original: Državljanstvo Bjelorusije
+    status: ok
+  - en: Citizenship of Bosnia and Herzegovina
+    original: Državljanstvo Bosne i Hercegovine
+    status: ok
+  - en: Citizenship of Montenegro
+    original: Državljanstvo Crne Gore
+    status: ok
+  - en: Citizenship of Montenegro and foreign country
+    original: Državljanstvo Crne Gore i strane države
+    status: ok
+  - en: Citizenship of Country of the European Union
+    original: Državljanstvo Država Evropske unije
+    status: ok
+  - en: Citizenship of Kosovo
+    original: Državljanstvo Kosova
+    status: ok
+  - en: Citizenship of Other countries
+    original: Državljanstvo Ostalih država
+    status: ok
+  - en: Citizenship of Russian Federation
+    original: Državljanstvo Ruske Federacije
+    status: ok
+  - en: Citizenship of Serbia
+    original: Državljanstvo Srbije
+    status: ok
+  - en: Citizenship of Turkey
+    original: Državljanstvo Turske
+    status: ok
+  - en: Citizenship of Ukraine
+    original: Državljanstvo Ukrajine
+    status: ok
+  - en: Citizenship of foreign country – no response
+    original: Državljanstvo strane države – bez odgovora
+    status: ok
   ethnicity:
   - en: Albanians
     original: Albanci
