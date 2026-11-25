@@ -131,9 +131,10 @@ sources:
       url: https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/
       fields: [boundaryID, buildDate, admUnitCount]
       note: new geoBoundaries release of the Moldova raioane
-  georgia/geostat_census2014:
-    - kind: manual
-      reason: The 2014 census tables are final. Georgia held its next census in 2024; check whether Geostat has published its results by region (ethnicity, mother tongue, religion; census2024.geostat.ge) and switch the source when it does.
+  georgia/geostat_census2024:
+    - kind: links   # data-file links of the census results page (a new or corrected table appears here)
+      url: https://www.geostat.ge/en/modules/categories/910/demographic-and-social-characteristics
+      pattern: '[.]xlsx$'
   georgia/ocha_cod_ab:
     - kind: json   # HDX CKAN record of the COD-AB dataset (Geostat administrative units)
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-geo

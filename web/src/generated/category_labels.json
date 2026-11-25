@@ -906,26 +906,26 @@
    "valgevenelased": "Belorussians"
   }
  },
- "georgia/geostat_census2014": {
+ "georgia/geostat_census2024": {
   "ethnicity": {
    "აზერბაიჯანელი": "Azerbaijanis",
    "არ არის მითითებული": "Not stated",
-   "ასირიელი": "Assyrians",
-   "ბერძენი": "Greeks",
-   "იეზიდი": "Yezidis",
+   "არაბი": "Arabs",
+   "აფხაზი": "Abkhazians",
+   "ბელორუსი": "Belarusians",
+   "ინდოელი": "Indians",
    "ოსი": "Ossetians",
    "რუსი": "Russians",
    "სომეხი": "Armenians",
    "სხვა": "Other",
    "უარი პასუხზე": "Refusal",
    "უკრაინელი": "Ukrainians",
-   "ქართველი": "Georgians",
-   "ქისტი": "Kists"
+   "ქართველი": "Georgians"
   },
   "mother_tongue": {
    "აზერბაიჯანული": "Azerbaijani",
    "არ არის მითითებული": "Not stated",
-   "აფხაზური": "Abkhazian",
+   "აფხაზური": "Abkhaz",
    "ოსური": "Ossetian",
    "რუსული": "Russian",
    "სომხური": "Armenian",
@@ -935,13 +935,11 @@
   "religion": {
    "არ არის მითითებული": "Not stated",
    "არცერთი": "None",
-   "იეზიდური": "Yazidis",
-   "იეჰოვას მოწმე": "Jehovah's Witnesses",
+   "იეჰოვას მოწმეები": "Jehovah's Witnesses",
    "იუდეური": "Judaism",
    "კათოლიკური": "Catholic",
-   "მართლმადიდებელი": "Orthodox",
+   "მართლმადიდებლური": "Orthodox",
    "მუსლიმური": "Muslim",
-   "პროტესტანტული": "Protestant",
    "სომხური-სამოციქულო": "Armenian Apostolic",
    "სხვა": "Other",
    "უარი პასუხზე": "Refusal"

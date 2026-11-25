@@ -7949,25 +7949,25 @@ faroe/hagstova_census2011:
   - en: Sign language
     original: Sign language
     status: ok
-georgia/geostat_census2014:
+georgia/geostat_census2024:
   ethnicity:
-  - en: Not published (10 or fewer persons)
-    original: Not published (10 or fewer persons)
-    status: ok
   - en: Azerbaijanis
     original: აზერბაიჯანელი
     status: ok
   - en: Not stated
     original: არ არის მითითებული
     status: ok
-  - en: Assyrians
-    original: ასირიელი
+  - en: Arabs
+    original: არაბი
     status: ok
-  - en: Greeks
-    original: ბერძენი
+  - en: Abkhazians
+    original: აფხაზი
     status: ok
-  - en: Yezidis
-    original: იეზიდი
+  - en: Belarusians
+    original: ბელორუსი
+    status: ok
+  - en: Indians
+    original: ინდოელი
     status: ok
   - en: Ossetians
     original: ოსი
@@ -7990,20 +7990,14 @@ georgia/geostat_census2014:
   - en: Georgians
     original: ქართველი
     status: ok
-  - en: Kists
-    original: ქისტი
-    status: ok
   mother_tongue:
-  - en: Not published (10 or fewer persons)
-    original: Not published (10 or fewer persons)
-    status: ok
   - en: Azerbaijani
     original: აზერბაიჯანული
     status: ok
   - en: Not stated
     original: არ არის მითითებული
     status: ok
-  - en: Abkhazian
+  - en: Abkhaz
     original: აფხაზური
     status: ok
   - en: Ossetian
@@ -8022,20 +8016,14 @@ georgia/geostat_census2014:
     original: ქართული
     status: ok
   religion:
-  - en: Not published (10 or fewer persons)
-    original: Not published (10 or fewer persons)
-    status: ok
   - en: Not stated
     original: არ არის მითითებული
     status: ok
   - en: None
     original: არცერთი
     status: ok
-  - en: Yazidis
-    original: იეზიდური
-    status: ok
   - en: Jehovah's Witnesses
-    original: იეჰოვას მოწმე
+    original: იეჰოვას მოწმეები
     status: ok
   - en: Judaism
     original: იუდეური
@@ -8044,13 +8032,10 @@ georgia/geostat_census2014:
     original: კათოლიკური
     status: ok
   - en: Orthodox
-    original: მართლმადიდებელი
+    original: მართლმადიდებლური
     status: ok
   - en: Muslim
     original: მუსლიმური
-    status: ok
-  - en: Protestant
-    original: პროტესტანტული
     status: ok
   - en: Armenian Apostolic
     original: სომხური-სამოციქულო
