@@ -145,6 +145,22 @@ sources:
   crna_gora/monstat_census2023:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
     citizenship_country: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
+  bih/bhas_census2013:
+    place_of_birth:   # mother's residence at birth: every place in Bosnia and Herzegovina
+      native:
+        - "Republika Srpska"
+        - "Brčko Distrikt BiH"
+        - "Unsko-sanski kanton"
+        - "Posavski kanton"
+        - "Tuzlanski kanton"
+        - "Zeničko-dobojski kanton"
+        - "Bosansko-podrinjski kanton"
+        - "Srednjobosanski kanton"
+        - "Hercegovačko-neretvanski kanton"
+        - "Zapadnohercegovački kanton"
+        - "Kanton Sarajevo"
+        - "Kanton 10"
+        - "BiH - nepoznata općina/naselje"
   srbija/rzs_census2022:
     citizenship: {native: ["Држављанство Републике Србије", "Држављанство Републике Србије и друге државе"]}
     place_of_birth: {native: ["Рођени у Републици Србији"]}

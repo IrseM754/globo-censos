@@ -504,9 +504,9 @@ modes:
     rules: *religion_rules
     default: rel_other
 
-  culture__place_of_birth:   # Kosovo, Romania, North Macedonia, Serbia, Turkey (Thrace) (place, not country)
-    sources: [kosovo/kas_census2024, romania/ins_census2021, severna_makedonija/makstat_census2021, srbija/rzs_census2022, turkey/tuik_adnks_t4]
-    residual: ["Birthplace unknown"]   # TurkStat ADNKS
+  culture__place_of_birth:   # Bosnia and Herzegovina, Kosovo, Romania, North Macedonia, Serbia, Turkey (Thrace) (place, not country)
+    sources: [bih/bhas_census2013, kosovo/kas_census2024, romania/ins_census2021, severna_makedonija/makstat_census2021, srbija/rzs_census2022, turkey/tuik_adnks_t4]
+    residual: ["Birthplace unknown", "Unknown"]   # TurkStat ADNKS; BHAS 2013
     rules:
       - ["Born in the province of residence", home]   # TurkStat ADNKS place of birth status
       - ["Born in a different province", home_elsewhere]
@@ -515,6 +515,10 @@ modes:
       - ["Another locality.*|Another county.*|Different municipality.*", home_elsewhere]
       - ["Born in the countries that comprised SFRY.*|Another country: other EU country", europe]
       - ["Abroad|Another country: country outside the EU|Born in another country|Born in other countries", status_foreign]
+      # BHAS 2013 (Bosnia and Herzegovina): mother's residence at birth, by entity / canton of the Federation. Every place in
+      # the country is "home" (one colour family; the entity of residence is not a published category of its own)
+      - ["Republika Srpska|Brčko District B&H|.* Canton|Canton 10|B&H - Unknown Municipality/Settlement", home]
+      - ["Other Country", status_foreign]
 
   culture__passports_held:   # ONS, NISRA (passports, not citizenship)
     sources: [uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022]

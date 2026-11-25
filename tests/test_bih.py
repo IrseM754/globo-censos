@@ -29,6 +29,16 @@ def test_transform_regions_and_partitions():
     data = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(data["region_id"]) == {"BA", "BA01", "BA02", "BA03"}
     sums = data.groupby(["region_id", "variable"])["share"].sum()
-    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 12
+    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 16
     assert labels["ethnicity"]["Bošnjak/Bošnjakinja"] == "Bosniak"
     assert labels["mother_tongue"]["Bosanski"] == "Bosnian"
+
+
+@needs_raw
+def test_birthplace_cantons_without_federation_subtotal():
+    df, labels = bih.transform()
+    pob = df[(df["variable"] == "place_of_birth") & (df["category"] != schema.NO_DATA_CATEGORY)]
+    cats = set(pob["category"])
+    assert "Svega" not in cats and len([c for c in cats if "anton" in c]) == 10
+    assert {"Republika Srpska", "Brčko Distrikt BiH", "Druga država", "Nepoznato"} <= cats
+    assert labels["place_of_birth"]["Kanton Sarajevo"] == "Sarajevo Canton"

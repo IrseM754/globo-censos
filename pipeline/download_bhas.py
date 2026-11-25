@@ -1,6 +1,7 @@
-"""Download Census 2013 Book 2 tables of Bosnia and Herzegovina (BHAS, popis.gov.ba, no key).
+"""Download Census 2013 Book 2 and Book 8 tables of Bosnia and Herzegovina (BHAS, popis.gov.ba, no key).
 
-Bosnian/English edition of the ethnicity, religion and mother tongue tables, saved as-is to
+Bosnian/English edition of the ethnicity, religion and mother tongue tables (Book 2) and of the
+place-of-birth table (Book 8, Migrations), saved as-is to
 data/raw/bih/bhas_census2013/ with a SOURCE.md. The licence is not stated, so the workbooks are
 not versioned (.gitignore; CLAUDE.md "Año y procedencia"); their SHA-256 are recorded in SOURCE.md.
 
@@ -18,7 +19,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
-BASE = "https://www.popis.gov.ba/popis2013/doc/Knjiga2/BOS/"
+BASE = "https://www.popis.gov.ba/popis2013/doc/Knjiga{book}/BOS/"
 PAGE = "https://www.popis.gov.ba/popis2013/knjige.php?id=2"
 OUT_DIR = schema.RAW_DIR / "bih" / "bhas_census2013"
 TABLES = {
@@ -29,11 +30,13 @@ TABLES = {
     "K2_T5-1_B": "religion, by municipality",
     "K2_T6_B": "mother tongue and sex, by entity and canton",
     "K2_T6-1_B": "mother tongue, by municipality",
+    "K8_T5_B": "population by mother's residence at the time of the person's birth and sex, by entity "
+               "(Book 8, Migrations)",
 }
 
-SOURCE_MD = """# BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue)
+SOURCE_MD = """# BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue) and Book 8 (migrations)
 
-- **URL**: {base}<table>.xlsx (Bosnian/English edition; listed at {page})
+- **URL**: {base}<table>.xlsx, where N is the book (2 or 8) (Bosnian/English edition; listed at {page})
 - **Download date**: {date}
 - **Licence**: not stated on the download page (Agency for Statistics of Bosnia and Herzegovina, BHAS).
   Shown citing the source; permission to be requested before launch (Phase 7).
@@ -48,7 +51,12 @@ SOURCE_MD = """# BHAS — Census of Population, Households and Dwellings in Bosn
 - **Geography**: BiH (NUTS0 BA), entities and Brčko District (NUTS2 BA01 Federation of BiH, BA02 Republika Srpska,
   BA03 Brčko District), cantons of the Federation and municipalities (not used yet: no geometry).
 - **Use**: `pipeline/transform_bhas_bih.py` -> `data/processed/bih_bhas_census2013.csv` (rows "Total" of the
-  entity/canton tables T2, T5, T6).
+  entity/canton tables K2_T2, K2_T5, K2_T6 and of the entity table K8_T5).
+- **Place of birth (K8_T5)**: the census defines the place of birth as the mother's place of residence at the time
+  of the person's birth. Categories as published: Republika Srpska, Brčko District, the ten cantons of the
+  Federation (its "Total" column is a subtotal and is not used), "B&H - unknown municipality/settlement", "Other
+  country" and "Unknown". Book 8 Table 10 (foreign citizens by citizenship) is not used: it covers only foreign
+  citizens (30 408), and the census tables give no count of citizens of Bosnia and Herzegovina to set it against.
 """
 
 
@@ -56,7 +64,8 @@ def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     lines = []
     for table, desc in TABLES.items():
-        r = requests.get(BASE + table + ".xlsx", headers={"User-Agent": "census-globe-pipeline"}, timeout=300)
+        r = requests.get(BASE.format(book=table[1]) + table + ".xlsx",
+                         headers={"User-Agent": "census-globe-pipeline"}, timeout=300)
         r.raise_for_status()
         if not r.content.startswith(b"PK"):
             raise ValueError(f"{table}: response is not an xlsx file")
@@ -65,7 +74,7 @@ def main() -> int:
         lines.append(f"  - `{table}.xlsx`: {desc} ({len(r.content)} bytes, SHA-256 {sha})")
         print(table, len(r.content), "bytes", sha)
     (OUT_DIR / "SOURCE.md").write_text(
-        SOURCE_MD.format(base=BASE, page=PAGE, date=dt.date.today().isoformat(), tables="\n".join(lines)),
+        SOURCE_MD.format(base=BASE.format(book="N"), page=PAGE, date=dt.date.today().isoformat(), tables="\n".join(lines)),
         encoding="utf-8")
     return 0
 

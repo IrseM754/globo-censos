@@ -117,14 +117,15 @@
   },
   {
    "source_id": "bih/bhas_census2013",
-   "title": "BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue)",
-   "downloaded": "2026-11-19",
+   "title": "BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue) and Book 8 (migrations)",
+   "downloaded": "2026-11-26",
    "licence": "not stated on the download page (Agency for Statistics of Bosnia and Herzegovina, BHAS). Shown citing the source; permission to be requested before launch (Phase 7).",
    "reference": "2013 (census reference date 15 October 2013; results published 30 June 2016). The Republika Srpska authorities did not accept the methodology used to process the published results.",
    "url": "https://www.popis.gov.ba/popis2013/knjige.php?id=2",
    "raw_versioned": false,
    "variables": [
     "culture/ethnicity",
+    "culture/place_of_birth",
     "language/mother_tongue",
     "religion/religion"
    ],

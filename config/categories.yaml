@@ -651,6 +651,52 @@ bih/bhas_census2013:
   - en: Ukrainian
     original: Ukrajinski
     status: ok
+  place_of_birth:
+  - en: B&H - Unknown Municipality/Settlement
+    original: BiH - nepoznata općina/naselje
+    status: ok
+  - en: Bosnian-Podrinje Canton
+    original: Bosansko-podrinjski kanton
+    status: ok
+  - en: Brčko District B&H
+    original: Brčko Distrikt BiH
+    status: ok
+  - en: Other Country
+    original: Druga država
+    status: ok
+  - en: Herzegovina-Neretva Canton
+    original: Hercegovačko-neretvanski kanton
+    status: ok
+  - en: Canton 10
+    original: Kanton 10
+    status: ok
+  - en: Sarajevo Canton
+    original: Kanton Sarajevo
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Posavina Canton
+    original: Posavski kanton
+    status: ok
+  - en: Republika Srpska
+    original: Republika Srpska
+    status: ok
+  - en: Central Bosnia Canton
+    original: Srednjobosanski kanton
+    status: ok
+  - en: Tuzla Canton
+    original: Tuzlanski kanton
+    status: ok
+  - en: Una-Sana Canton
+    original: Unsko-sanski kanton
+    status: ok
+  - en: West Herzegovina Canton
+    original: Zapadnohercegovački kanton
+    status: ok
+  - en: Zenica-Doboj Canton
+    original: Zeničko-dobojski kanton
+    status: ok
   religion:
   - en: Adventist
     original: Adventistička

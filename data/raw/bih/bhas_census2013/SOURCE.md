@@ -1,7 +1,7 @@
-# BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue)
+# BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue) and Book 8 (migrations)
 
-- **URL**: https://www.popis.gov.ba/popis2013/doc/Knjiga2/BOS/<table>.xlsx (Bosnian/English edition; listed at https://www.popis.gov.ba/popis2013/knjige.php?id=2)
-- **Download date**: 2026-11-19
+- **URL**: https://www.popis.gov.ba/popis2013/doc/KnjigaN/BOS/<table>.xlsx, where N is the book (2 or 8) (Bosnian/English edition; listed at https://www.popis.gov.ba/popis2013/knjige.php?id=2)
+- **Download date**: 2026-11-26
 - **Licence**: not stated on the download page (Agency for Statistics of Bosnia and Herzegovina, BHAS).
   Shown citing the source; permission to be requested before launch (Phase 7).
 - **Raw files not versioned** (licence not stated; CLAUDE.md "Año y procedencia"): regenerate with
@@ -16,9 +16,15 @@
   - `K2_T5-1_B.xlsx`: religion, by municipality (73653 bytes, SHA-256 01b0494eaa9dcd4dac35117138ba1e0d9f54496f4848629c00c384221e8e4733)
   - `K2_T6_B.xlsx`: mother tongue and sex, by entity and canton (15103 bytes, SHA-256 e754637edde99c44f47f0018b402885d0e1a00a1a06142b9eeeec6bfaf2e77f6)
   - `K2_T6-1_B.xlsx`: mother tongue, by municipality (67321 bytes, SHA-256 bdc541c9302ac8152ed5029729bf5df7ac714a213cb1a7f8b8c15e55ea29f3ce)
+  - `K8_T5_B.xlsx`: population by mother's residence at the time of the person's birth and sex, by entity (Book 8, Migrations) (16007 bytes, SHA-256 4c9741a559b485056ef72ca2113f6d147e82951c718bdf1b392f13095b65001f)
 - **Labels**: bilingual as published (Bosnian, then English). The census was also published in Croatian and
   Serbian editions with the same English labels; `category` keeps the Bosnian-edition label (Q13).
 - **Geography**: BiH (NUTS0 BA), entities and Brčko District (NUTS2 BA01 Federation of BiH, BA02 Republika Srpska,
   BA03 Brčko District), cantons of the Federation and municipalities (not used yet: no geometry).
 - **Use**: `pipeline/transform_bhas_bih.py` -> `data/processed/bih_bhas_census2013.csv` (rows "Total" of the
-  entity/canton tables T2, T5, T6).
+  entity/canton tables K2_T2, K2_T5, K2_T6 and of the entity table K8_T5).
+- **Place of birth (K8_T5)**: the census defines the place of birth as the mother's place of residence at the time
+  of the person's birth. Categories as published: Republika Srpska, Brčko District, the ten cantons of the
+  Federation (its "Total" column is a subtotal and is not used), "B&H - unknown municipality/settlement", "Other
+  country" and "Unknown". Book 8 Table 10 (foreign citizens by citizenship) is not used: it covers only foreign
+  citizens (30 408), and the census tables give no count of citizens of Bosnia and Herzegovina to set it against.

@@ -38,6 +38,23 @@
   "Turski": "Turkish",
   "Ukrajinski": "Ukrainian"
  },
+ "place_of_birth": {
+  "BiH - nepoznata općina/naselje": "B&H - Unknown Municipality/Settlement",
+  "Bosansko-podrinjski kanton": "Bosnian-Podrinje Canton",
+  "Brčko Distrikt BiH": "Brčko District B&H",
+  "Druga država": "Other Country",
+  "Hercegovačko-neretvanski kanton": "Herzegovina-Neretva Canton",
+  "Kanton 10": "Canton 10",
+  "Kanton Sarajevo": "Sarajevo Canton",
+  "Nepoznato": "Unknown",
+  "Posavski kanton": "Posavina Canton",
+  "Republika Srpska": "Republika Srpska",
+  "Srednjobosanski kanton": "Central Bosnia Canton",
+  "Tuzlanski kanton": "Tuzla Canton",
+  "Unsko-sanski kanton": "Una-Sana Canton",
+  "Zapadnohercegovački kanton": "West Herzegovina Canton",
+  "Zeničko-dobojski kanton": "Zenica-Doboj Canton"
+ },
  "religion": {
   "Adventistička": "Adventist",
   "Agnostik": "Agnostic",

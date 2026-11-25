@@ -35,6 +35,28 @@
    "partly_native": []
   }
  },
+ "bih/bhas_census2013": {
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Republika Srpska",
+    "Brčko Distrikt BiH",
+    "Unsko-sanski kanton",
+    "Posavski kanton",
+    "Tuzlanski kanton",
+    "Zeničko-dobojski kanton",
+    "Bosansko-podrinjski kanton",
+    "Srednjobosanski kanton",
+    "Hercegovačko-neretvanski kanton",
+    "Zapadnohercegovački kanton",
+    "Kanton Sarajevo",
+    "Kanton 10",
+    "BiH - nepoznata općina/naselje"
+   ],
+   "neutral": [],
+   "partly_native": []
+  }
+ },
  "canada/census2021_profile": {
   "citizenship": {
    "foreign_only": false,
