@@ -682,3 +682,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **U5 · Rumanía**: intentada, sigue `[ ]` (insse.ro corta la conexión; no se escribe la explicación sin la fuente oficial).
 - Problemas: arrancar la vista previa (`web-dev`) se denegó → Eslovaquia no verificada en el navegador. `.claude/launch.json` sin versionar (lo creó el usuario; se deja tal cual).
 - Estado: quedan `[ ]` libres (U3 huecos de cobertura, U5 Rumanía, U6 señales visuales, reintento de Rusia, países de la Fase 5c). Bloqueadas: Chequia (Q55), Andorra geometría y Rusia (ATASCADAS), despliegue (usuario).
+
+### 2026-11-25 23:30 – 2026-11-26 00:45 · turno nocturno
+- Sin respuestas nuevas que aplicar en QUESTIONS.md.
+- **Fase 5d · U3** dividida en una tarea por país (`99c9adb`); **Moldavia**: ni el RPL 2024 ni el censo 2014 publican país de nacimiento o ciudadanía por raion (solo nacional) → sin cambios en el mapa.
+- **U3 · Montenegro** (`e93e520`): el censo 2023 no publica país de nacimiento (solo el «país de origen» de los inmigrantes); tarea nueva `[ ]`: desglosar la ciudadanía extranjera nacional con la Tabla 4 del release III (suma exacta).
+- **U3 · Albania** (`c55ce62`): país de nacimiento y ciudadanía por prefectura y país (INSTAT PX-Web, censo 2023), modos nacionales, nativos, paleta, test.
+- Problemas: ninguno con las fuentes. `build_dev_geojson.py` tarda más de 10 min (GeoJSON de desarrollo, no versionado). **Sin verificación visual** (turno desatendido).
+- Estado: quedan `[ ]` libres: U3 Bosnia (la siguiente), Ucrania, Bielorrusia, Georgia, Armenia, metodología de etnicidad; Montenegro (ciudadanía extranjera), U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE. Bloqueadas: Chequia (Q55), Andorra geometría y Rusia (ATASCADAS), despliegue (usuario).
