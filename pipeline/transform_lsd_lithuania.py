@@ -2,7 +2,8 @@
 
 Dataflows (year 2021 only; see data/raw/lietuva/lsd_census2021/SOURCE.md):
   S3R778_GBS010301   ethnicity by territory, age, sex  -> culture/ethnicity (sex = total, age = total)
-  S3R778_GBS010503   ethnicity, country, extended list -> culture/ethnicity for the country (finest partition)
+  (S3R778_GBS010503  ethnicity, country, extended list: not used since the newer register gives the country's
+                     ethnicity, transform_lsd_lithuania_register.py; QUESTIONS.md Q48. NUTS 0 LT ethnicity = 'no data' here.)
   S3R778_GBS010509   mother tongue by territory         -> language/mother_tongue
   S3R778_GBS010306_1 religion by territory              -> religion/religion
 
@@ -49,7 +50,9 @@ XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 TABLES = {
     "S3R778_GBS010301": ("GBS010301", "culture", "ethnicity", "GBS_TAUTYBE2_0301",
                          {"Lytis": "0", "GBS_amzius_GBS010301": TOTAL}, "subnational"),
-    "S3R778_GBS010503": ("GBS010503", "culture", "ethnicity", "GBS_tautybe_05", {}, "country"),
+    # S3R778_GBS010503 (ethnicity of the whole country, extended nomenclature) is downloaded but no longer used:
+    # the country's ethnicity comes from the newer population register (transform_lsd_lithuania_register.py,
+    # QUESTIONS.md Q48), so the census ethnicity is written for NUTS 2, the counties and the municipalities only.
     "S3R778_GBS010509": ("GBS010509", "language", "mother_tongue", "GBS_kalbos_09", {}, "all"),
     "S3R778_GBS010306_1": ("GBS010306_1", "religion", "religion", "GBS_religija_06", {}, "all"),
 }

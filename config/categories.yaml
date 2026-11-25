@@ -8905,6 +8905,298 @@ lietuva/lsd_census2021:
   - en: Orthodox
     original: Stačiatikių (ortodoksų)
     status: ok
+lietuva/lsd_register:
+  citizenship_country:
+  - en: Afghanistan
+    original: Afganistanas
+    status: ok
+  - en: Armenia
+    original: Armėnija
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaidžanas
+    status: ok
+  - en: Belarus
+    original: Baltarusija
+    status: ok
+  - en: Stateless
+    original: Be pilietybės
+    status: ok
+  - en: Denmark
+    original: Danija
+    status: ok
+  - en: Estonia
+    original: Estija
+    status: ok
+  - en: Philippines
+    original: Filipinai
+    status: ok
+  - en: Population with more than one citizenship
+    original: Gyventojai, turintys daugiau nei vieną pilietybę
+    status: ok
+  - en: India
+    original: Indija
+    status: ok
+  - en: Spain
+    original: Ispanija
+    status: ok
+  - en: Israel
+    original: Izraelis
+    status: ok
+  - en: Japan
+    original: Japonija
+    status: ok
+  - en: United Kingdom
+    original: Jungtinė Karalystė
+    status: ok
+  - en: United States
+    original: Jungtinės Valstijos
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstanas
+    status: ok
+  - en: China
+    original: Kinija
+    status: ok
+  - en: Kyrgyz Republic
+    original: Kirgizijos Respublika
+    status: ok
+  - en: Other countries
+    original: Kitos šalys
+    status: ok
+  - en: Latvia
+    original: Latvija
+    status: ok
+  - en: Poland
+    original: Lenkija
+    status: ok
+  - en: Lithuania
+    original: Lietuva
+    status: ok
+  - en: Moldova, Republic of
+    original: Moldovos Respublika
+    status: ok
+  - en: Nigeria
+    original: Nigerija
+    status: ok
+  - en: France
+    original: Prancūzija
+    status: ok
+  - en: Russia
+    original: Rusija
+    status: ok
+  - en: Georgia
+    original: Sakartvelas
+    status: ok
+  - en: Syria
+    original: Sirija
+    status: ok
+  - en: Finland
+    original: Suomija
+    status: ok
+  - en: Tajikistan
+    original: Tadžikistanas
+    status: ok
+  - en: Turkey
+    original: Turkija
+    status: ok
+  - en: Ukraine
+    original: Ukraina
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistanas
+    status: ok
+  - en: Venezuela
+    original: Venesuela
+    status: ok
+  - en: Viet Nam
+    original: Vietnamas
+    status: ok
+  - en: Germany
+    original: Vokietija
+    status: ok
+  - en: Sweden
+    original: Švedija
+    status: ok
+  country_of_birth:
+  - en: Ireland
+    original: Airija
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Armėnija
+    status: ok
+  - en: Austria
+    original: Austrija
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaidžanas
+    status: ok
+  - en: Belarus
+    original: Baltarusija
+    status: ok
+  - en: Belgium
+    original: Belgija
+    status: ok
+  - en: Brazil
+    original: Brazilija
+    status: ok
+  - en: Bulgaria
+    original: Bulgarija
+    status: ok
+  - en: Denmark
+    original: Danija
+    status: ok
+  - en: Estonia
+    original: Estija
+    status: ok
+  - en: India
+    original: Indija
+    status: ok
+  - en: Iran
+    original: Iranas
+    status: ok
+  - en: Iceland
+    original: Islandija
+    status: ok
+  - en: Spain
+    original: Ispanija
+    status: ok
+  - en: Italy
+    original: Italija
+    status: ok
+  - en: Israel
+    original: Izraelis
+    status: ok
+  - en: United Kingdom
+    original: Jungtinė Karalystė
+    status: ok
+  - en: United States
+    original: Jungtinės Valstijos
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstanas
+    status: ok
+  - en: China
+    original: Kinija
+    status: ok
+  - en: Kyrgyz Republic
+    original: Kirgizijos Respublika
+    status: ok
+  - en: Latvia
+    original: Latvija
+    status: ok
+  - en: Poland
+    original: Lenkija
+    status: ok
+  - en: Lithuania
+    original: Lietuva
+    status: ok
+  - en: Moldova, Republic of
+    original: Moldovos Respublika
+    status: ok
+  - en: Norway
+    original: Norvegija
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Netherlands
+    original: Nyderlandai
+    status: ok
+  - en: France
+    original: Prancūzija
+    status: ok
+  - en: Romania
+    original: Rumunija
+    status: ok
+  - en: Russia
+    original: Rusija
+    status: ok
+  - en: Georgia
+    original: Sakartvelas
+    status: ok
+  - en: Syria
+    original: Sirija
+    status: ok
+  - en: Finland
+    original: Suomija
+    status: ok
+  - en: Tajikistan
+    original: Tadžikistanas
+    status: ok
+  - en: Turkey
+    original: Turkija
+    status: ok
+  - en: Turkmenistan
+    original: Turkmėnija
+    status: ok
+  - en: Ukraine
+    original: Ukraina
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistanas
+    status: ok
+  - en: Hungary
+    original: Vengrija
+    status: ok
+  - en: Germany
+    original: Vokietija
+    status: ok
+  - en: Czech Republic
+    original: Čekija
+    status: ok
+  - en: Sweden
+    original: Švedija
+    status: ok
+  - en: Switzerland
+    original: Šveicarija
+    status: ok
+  ethnicity:
+  - en: Belarusians
+    original: Baltarusiai
+    status: ok
+  - en: Other ethnicities
+    original: Kitos tautybės
+    status: ok
+  - en: Latvians
+    original: Latviai
+    status: ok
+  - en: Poles
+    original: Lenkai
+    status: ok
+  - en: Lithuanians
+    original: Lietuviai
+    status: ok
+  - en: Not indicated
+    original: Nenurodyta
+    status: ok
+  - en: Roma
+    original: Romai
+    status: ok
+  - en: Russians
+    original: Rusai
+    status: ok
+  - en: Tatars
+    original: Totoriai
+    status: ok
+  - en: Ukrainians
+    original: Ukrainiečiai
+    status: ok
+  - en: Germans
+    original: Vokiečiai
+    status: ok
+  - en: Jews
+    original: Žydai
+    status: ok
 magyarorszag/ksh_census2022:
   ethnicity:
   - en: Bulgarian

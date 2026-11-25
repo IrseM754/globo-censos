@@ -70,6 +70,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "switzerland/bfs_structural_survey", variable: "main_language", note: "note.bfs_se_main_language" },
   { source: "switzerland/bfs_structural_survey", variable: "religion", note: "note.bfs_se_religion" },
   { source: "lietuva/lsd_census2021", note: "note.lsd2021" },
+  { source: "lietuva/lsd_register", note: "note.lsd_register" },
   { source: "suomi/statfi_vaerak", variable: "registered_language", note: "note.statfi_language" },
   { source: "suomi/statfi_vaerak", variable: "citizenship_country", note: "note.statfi_municipal" },
   { source: "suomi/statfi_vaerak", variable: "country_of_birth", note: "note.statfi_municipal" },

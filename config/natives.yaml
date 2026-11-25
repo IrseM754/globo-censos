@@ -87,6 +87,12 @@ sources:
   latvija/csp_register:
     country_of_birth: {native: ["Latvija"]}
     citizenship: {native: ["Latvijas pilsoņi"]}
+  lietuva/lsd_register:
+    country_of_birth: {native: ["Lietuva"]}
+    citizenship_country:
+      native: ["Lietuva"]
+      # The register does not say which other citizenships these people hold (Lithuanian or not): neither.
+      neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}

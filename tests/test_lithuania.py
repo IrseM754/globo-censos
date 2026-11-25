@@ -46,12 +46,12 @@ def test_transform_levels_and_partitions():
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     lvl = d.groupby(["variable", "level"])["region_id"].nunique().to_dict()
     for var in ("ethnicity", "mother_tongue", "religion"):
-        assert lvl[(var, "LAU")] == 60 and lvl[(var, "NUTS3")] == 10
-        assert lvl[(var, "NUTS2")] == 2 and lvl[(var, "NUTS0")] == 1
+        assert lvl[(var, "LAU")] == 60 and lvl[(var, "NUTS3")] == 10 and lvl[(var, "NUTS2")] == 2
+    assert lvl[("mother_tongue", "NUTS0")] == 1 and lvl[("religion", "NUTS0")] == 1
+    # The country's ethnicity comes from the newer population register (Q48), not from the census.
+    assert ("ethnicity", "NUTS0") not in lvl
     sums = d.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
-    country = d[(d["region_id"] == "LT") & (d["variable"] == "ethnicity")]
-    assert len(country) > 50  # extended nomenclature at country level
-    assert labels["ethnicity"]["Romai"] == "Roma" and labels["ethnicity"]["Totoriai"] == "Tatars"
+    assert labels["ethnicity"]["Lenkai"] == "Poles"
     assert not d.duplicated(["region_id", "layer", "variable", "year", "category"]).any()
     assert isinstance(df, pd.DataFrame)

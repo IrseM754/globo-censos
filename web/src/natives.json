@@ -271,6 +271,26 @@
    "partly_native": []
   }
  },
+ "lietuva/lsd_register": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Lietuva"
+   ],
+   "neutral": [
+    "Gyventojai, turintys daugiau nei vieną pilietybę"
+   ],
+   "partly_native": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Lietuva"
+   ],
+   "neutral": [],
+   "partly_native": []
+  }
+ },
  "monaco/imsee_census2025": {
   "citizenship_country": {
    "foreign_only": false,
