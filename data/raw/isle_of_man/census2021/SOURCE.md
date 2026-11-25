@@ -16,3 +16,6 @@
   "Statistics Isle of Man, 2021 Isle of Man Census".
 - **Refreshing**: no download script is possible (gov.im rejects scripted downloads); repeat the manual
   download and check the hashes.
+- **Transform**: `pipeline/transform_isle_of_man_census2021.py` (part 1, Tables 2.6, 2.7, 2.10, 2.11 and 2.12; the
+  Isle of Man is drawn as one unit, because these tables exist only for the whole island) ->
+  `data/processed/isle_of_man_census2021.csv`. Part 2 (methodology and questionnaire) is kept for reference.

@@ -95,6 +95,9 @@ sources:
     country_of_birth: {native: ["Jersey"]}
   guernsey/ecensus:
     country_of_birth: {native: ["Guernsey"]}
+  isle_of_man/census2021:
+    country_of_birth: {native: ["Isle of Man"]}
+    citizenship_country: {native: ["Manx"]}
   gibraltar/census2022:
     country_of_birth: {native: ["Gibraltar"]}
     citizenship_country: {native: ["Gibraltarian"]}

@@ -1,0 +1,85 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+IM,country,IMADM2021,2021,culture,country_of_birth,Isle of Man,41658.0,0.4955215358812404,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,United Kingdom,32153.0,0.3824596462429671,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Republic of Ireland,1630.0,0.019388835361429303,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Channel Islands,160.0,0.001903198563085085,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Northern Europe,241.0,0.002866692835646909,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Eastern Europe,1600.0,0.01903198563085085,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Southern Europe,622.0,0.007398684413993268,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Western Europe,596.0,0.007089414647491941,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Northern Africa,69.0,0.0008207543803304428,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Eastern Africa,444.0,0.00528137601256111,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Southern Africa,1235.0,0.014690313908812999,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Western Africa,141.0,0.001677193733718731,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Middle Africa,18.0,0.00021410983834707205,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,North America,441.0,0.0052456910395032655,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Caribbean,97.0,0.0011538141288703328,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,South America,136.0,0.0016177187786223222,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Central America,31.0,0.0003687447215977352,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Eastern Asia,446.0,0.005305165994599674,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,South-eastern Asia,1388.0,0.01651024753476311,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Southern Asia,469.0,0.005578750788043155,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Western Asia,182.0,0.002164888365509284,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Central Asia,16.0,0.0001903198563085085,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Australia & New Zealand,279.0,0.003318702494379617,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,country_of_birth,Melanesia,17.0,0.00020221484732779027,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Manx,41424.0,0.4927381079827285,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,British,34985.0,0.41614626080957307,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Irish,1968.0,0.023409342325946544,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Northern European,245.0,0.002914272799724036,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Eastern European,1523.0,0.018116071322366152,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Southern European,647.0,0.007696059189475312,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Western Europe,386.0,0.004591466533442767,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Northern African,19.0,0.00022600482936635383,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Eastern African,66.0,0.0007850694072725975,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Southern African,722.0,0.008588183515921445,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Western African,71.0,0.0008445443623690065,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Middle African,7.0,8.326493713497247e-05,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,North American,339.0,0.004032401955536524,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Caribbean,26.0,0.0003092697665013263,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,South American,71.0,0.0008445443623690065,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Central American,23.0,0.00027358479344348095,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Eastern Asian,214.0,0.002545528078126301,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,South-eastern Asian,647.0,0.007696059189475312,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Southern Asian,208.0,0.0024741581320106105,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Western Asian,70.0,0.0008326493713497246,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Central Asian,5.0,5.94749550964089e-05,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Australian & New Zealander,187.0,0.002224363320605693,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Melanesian,4.0,4.7579964077127124e-05,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,citizenship_country,Data not available,212.0,0.0025217380960877375,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,White - Manx,40555.0,0.4824013607869726,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,White - British,32319.0,0.3844342147521679,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,White - Irish,2272.0,0.027025419595808207,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,White - Irish Traveller,21.0,0.0002497948114049174,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,White: Other Ethnic Group,4461.0,0.05306355493701602,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Asian - Bangladeshi, Bangladeshi Manx, or Bangladeshi British",33.0,0.00039253470363629874,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Asian - Chinese, Chinese Manx, or Chinese British",557.0,0.006625509997739951,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Asian - Indian, Indian Manx, or Indian British",496.0,0.005899915545563763,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Asian - Pakistani, Pakistani Manx, or Pakistani British",135.0,0.0016058237876030404,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Asian, Asian Manx, Asian British: Other Ethnic Group",1397.0,0.016617302453936646,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Black - African, African Manx, or African British",359.0,0.004270301775922159,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Black - Black, Black Manx, or Black British",57.0,0.0006780144880990615,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Black - Caribbean, Caribbean Manx, or Caribbean British",59.0,0.000701804470137625,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Black, Black Manx, Black British: Other Ethnic Group",8.0,9.515992815425425e-05,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,Mixed or Multiple Ethnic Groups,836.0,0.009944212492119568,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,"Other - Arabic, Arabic Manx, or Arabic British",71.0,0.0008445443623690065,isle_of_man/census2021
+IM,country,IMADM2021,2021,culture,ethnicity,Other ethnic group: Other Ethnic Group,433.0,0.005150531111349011,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,English,80781.0,0.9608892695286015,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Polish,504.0,0.005995075473718017,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Filipino,435.0,0.0051743210933875745,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Bulgarian,376.0,0.004472516623249949,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Chinese,349.0,0.004151351865729342,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Afrikaans,99.0,0.0011776041109088963,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Hungarian,77.0,0.0009159143084846971,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Portuguese,125.0,0.0014868738774102225,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Romanian,96.0,0.001141919137851051,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Spanish,79.0,0.0009397042905232607,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Italian,72.0,0.0008564393533882882,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Other,1035.0,0.012311315704956643,isle_of_man/census2021
+IM,country,IMADM2021,2021,language,language_at_home,Data unavailable,41.0,0.000487694631790553,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,Buddhism,390.0,0.005235812960650852,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,Christianity,40725.0,0.546739699544887,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,Hinduism,263.0,0.0035308174580799333,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,Islam,393.0,0.00527608844496355,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,Judaism,113.0,0.0015170432424449903,isle_of_man/census2021
+IM,country,IMADM2021,2021,religion,religion,No Religion,32603.0,0.43770053834897366,isle_of_man/census2021

@@ -44,6 +44,7 @@ ENGLISH_SOURCES = {
     "gibraltar/census2022",                 # Census of Gibraltar 2022 report: published in English
     "jersey/statsjersey_census2021_report", # Statistics Jersey census 2021 report: published in English
     "guernsey/ecensus",                     # States of Guernsey Electronic Census spreadsheet: English labels
+    "isle_of_man/census2021",               # 2021 Isle of Man Census report: published in English
 }
 
 

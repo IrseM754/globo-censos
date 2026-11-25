@@ -182,6 +182,22 @@
    "neutral": []
   }
  },
+ "isle_of_man/census2021": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Manx"
+   ],
+   "neutral": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Isle of Man"
+   ],
+   "neutral": []
+  }
+ },
  "jersey/statsjersey_census2021_report": {
   "country_of_birth": {
    "foreign_only": false,

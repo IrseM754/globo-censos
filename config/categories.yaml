@@ -8038,6 +8038,264 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+isle_of_man/census2021:
+  citizenship_country:
+  - en: Australian & New Zealander
+    original: Australian & New Zealander
+    status: ok
+  - en: British
+    original: British
+    status: ok
+  - en: Caribbean
+    original: Caribbean
+    status: ok
+  - en: Central American
+    original: Central American
+    status: ok
+  - en: Central Asian
+    original: Central Asian
+    status: ok
+  - en: Data not available
+    original: Data not available
+    status: ok
+  - en: Eastern African
+    original: Eastern African
+    status: ok
+  - en: Eastern Asian
+    original: Eastern Asian
+    status: ok
+  - en: Eastern European
+    original: Eastern European
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Manx
+    original: Manx
+    status: ok
+  - en: Melanesian
+    original: Melanesian
+    status: ok
+  - en: Middle African
+    original: Middle African
+    status: ok
+  - en: North American
+    original: North American
+    status: ok
+  - en: Northern African
+    original: Northern African
+    status: ok
+  - en: Northern European
+    original: Northern European
+    status: ok
+  - en: South American
+    original: South American
+    status: ok
+  - en: South-eastern Asian
+    original: South-eastern Asian
+    status: ok
+  - en: Southern African
+    original: Southern African
+    status: ok
+  - en: Southern Asian
+    original: Southern Asian
+    status: ok
+  - en: Southern European
+    original: Southern European
+    status: ok
+  - en: Western African
+    original: Western African
+    status: ok
+  - en: Western Asian
+    original: Western Asian
+    status: ok
+  - en: Western Europe
+    original: Western Europe
+    status: ok
+  country_of_birth:
+  - en: Australia & New Zealand
+    original: Australia & New Zealand
+    status: ok
+  - en: Caribbean
+    original: Caribbean
+    status: ok
+  - en: Central America
+    original: Central America
+    status: ok
+  - en: Central Asia
+    original: Central Asia
+    status: ok
+  - en: Channel Islands
+    original: Channel Islands
+    status: ok
+  - en: Eastern Africa
+    original: Eastern Africa
+    status: ok
+  - en: Eastern Asia
+    original: Eastern Asia
+    status: ok
+  - en: Eastern Europe
+    original: Eastern Europe
+    status: ok
+  - en: Isle of Man
+    original: Isle of Man
+    status: ok
+  - en: Melanesia
+    original: Melanesia
+    status: ok
+  - en: Middle Africa
+    original: Middle Africa
+    status: ok
+  - en: North America
+    original: North America
+    status: ok
+  - en: Northern Africa
+    original: Northern Africa
+    status: ok
+  - en: Northern Europe
+    original: Northern Europe
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: South-eastern Asia
+    original: South-eastern Asia
+    status: ok
+  - en: Southern Africa
+    original: Southern Africa
+    status: ok
+  - en: Southern Asia
+    original: Southern Asia
+    status: ok
+  - en: Southern Europe
+    original: Southern Europe
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: Western Africa
+    original: Western Africa
+    status: ok
+  - en: Western Asia
+    original: Western Asia
+    status: ok
+  - en: Western Europe
+    original: Western Europe
+    status: ok
+  ethnicity:
+  - en: Asian - Bangladeshi, Bangladeshi Manx, or Bangladeshi British
+    original: Asian - Bangladeshi, Bangladeshi Manx, or Bangladeshi British
+    status: ok
+  - en: Asian - Chinese, Chinese Manx, or Chinese British
+    original: Asian - Chinese, Chinese Manx, or Chinese British
+    status: ok
+  - en: Asian - Indian, Indian Manx, or Indian British
+    original: Asian - Indian, Indian Manx, or Indian British
+    status: ok
+  - en: Asian - Pakistani, Pakistani Manx, or Pakistani British
+    original: Asian - Pakistani, Pakistani Manx, or Pakistani British
+    status: ok
+  - en: 'Asian, Asian Manx, Asian British: Other Ethnic Group'
+    original: 'Asian, Asian Manx, Asian British: Other Ethnic Group'
+    status: ok
+  - en: Black - African, African Manx, or African British
+    original: Black - African, African Manx, or African British
+    status: ok
+  - en: Black - Black, Black Manx, or Black British
+    original: Black - Black, Black Manx, or Black British
+    status: ok
+  - en: Black - Caribbean, Caribbean Manx, or Caribbean British
+    original: Black - Caribbean, Caribbean Manx, or Caribbean British
+    status: ok
+  - en: 'Black, Black Manx, Black British: Other Ethnic Group'
+    original: 'Black, Black Manx, Black British: Other Ethnic Group'
+    status: ok
+  - en: Mixed or Multiple Ethnic Groups
+    original: Mixed or Multiple Ethnic Groups
+    status: ok
+  - en: Other - Arabic, Arabic Manx, or Arabic British
+    original: Other - Arabic, Arabic Manx, or Arabic British
+    status: ok
+  - en: 'Other ethnic group: Other Ethnic Group'
+    original: 'Other ethnic group: Other Ethnic Group'
+    status: ok
+  - en: White - British
+    original: White - British
+    status: ok
+  - en: White - Irish
+    original: White - Irish
+    status: ok
+  - en: White - Irish Traveller
+    original: White - Irish Traveller
+    status: ok
+  - en: White - Manx
+    original: White - Manx
+    status: ok
+  - en: 'White: Other Ethnic Group'
+    original: 'White: Other Ethnic Group'
+    status: ok
+  language_at_home:
+  - en: Afrikaans
+    original: Afrikaans
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Data unavailable
+    original: Data unavailable
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  religion:
+  - en: Buddhism
+    original: Buddhism
+    status: ok
+  - en: Christianity
+    original: Christianity
+    status: ok
+  - en: Hinduism
+    original: Hinduism
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: Judaism
+    original: Judaism
+    status: ok
+  - en: No Religion
+    original: No Religion
+    status: ok
 jersey/statsjersey_census2021_report:
   country_of_birth:
   - en: British Isles

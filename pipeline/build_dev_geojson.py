@@ -113,7 +113,7 @@ AREAS: dict[str, dict] = {
                      ("FOSYS2026.geojson", "FOSYS2026"), ("MCADM2017.geojson", "MCADM2017"),
                      ("GIADM2021.geojson", "GIADM2021"),
                      ("JENE511.geojson", "JENE511"),
-                     ("GGISL2021.geojson", "GGISL2021")],
+                     ("GGISL2021.geojson", "GGISL2021"), ("IMADM2021.geojson", "IMADM2021")],
         },
     },
 }

@@ -44,6 +44,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "gibraltar/census2022", note: "note.gibraltar2022" },
   { source: "jersey/statsjersey_census2021_report", note: "note.statsjersey2021" },
   { source: "guernsey/ecensus", note: "note.guernsey_ecensus" },
+  { source: "isle_of_man/census2021", note: "note.isle_of_man2021" },
   { source: "canada/census2021_profile", variable: "ethnic_origin", note: "note.statcan2021_ethnic_origin" },
   { source: "canada/census2021_profile", variable: "visible_minority", note: "note.statcan2021_visible_minority" },
   { source: "canada/census2021_profile", variable: "mother_tongue", note: "note.statcan2021_mother_tongue" },

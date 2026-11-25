@@ -553,6 +553,29 @@
    ]
   },
   {
+   "source_id": "isle_of_man/census2021",
+   "title": "Statistics Isle of Man — 2021 Isle of Man Census reports (PDF)",
+   "reference": "Census night 30/31 May 2021 (resident population 84,069).",
+   "licence": "not yet verified. Until it is, the PDFs are not versioned (see .gitignore); cite \"Statistics Isle of Man, 2021 Isle of Man Census\".",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "language/language_at_home",
+    "religion/religion"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "IMADM2021"
+   ]
+  },
+  {
    "source_id": "jersey/statsjersey_census2021_report",
    "title": "Statistics Jersey — Census 2021 report",
    "reference": "census day 21 March 2021 (Jersey residents, including those absent on census day).",
@@ -1214,13 +1237,13 @@
    "title": "Guernsey (country outline) — geoBoundaries gbOpen GGY ADM0",
    "downloaded": "2026-11-25",
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice). Cited as \"geoBoundaries (OpenStreetMap contributors, ODbL)\".",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
-   "source_id": "isle_of_man/census2021",
-   "title": "Statistics Isle of Man — 2021 Isle of Man Census reports (PDF)",
-   "reference": "Census night 30/31 May 2021 (resident population 84,069).",
-   "licence": "not yet verified. Until it is, the PDFs are not versioned (see .gitignore); cite \"Statistics Isle of Man, 2021 Isle of Man Census\".",
+   "source_id": "isle_of_man/geoboundaries_adm0",
+   "title": "Isle of Man (country outline) — geoBoundaries gbOpen IMN ADM0",
+   "downloaded": "2026-11-25",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice). Cited as \"geoBoundaries (Sentinel-2 land cover, CC BY 4.0)\".",
    "raw_versioned": false
   },
   {
