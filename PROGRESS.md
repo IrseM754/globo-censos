@@ -654,3 +654,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Validador verde (hook) en los commits; pytest 231/231; web `npm test` 66/66; `europe_ADM1` de desarrollo regenerado.
 - Problemas: ninguno serio. openpyxl en modo `read_only` se colgaba con el xlsx de la BNS (dimensiones de hoja infladas) → se lee en modo normal. No se empezó una tercera tarea para no solaparse con la sesión de las 05:30. Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: U2 Georgia municipios (la siguiente), Feroe, Chequia/Eslovaquia, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
+
+### 2026-11-25 05:34 → 06:10 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q51–Q54 siguen ABIERTAS; nueva **Q55**, avisada por notify.ps1).
+- **Fase 5d · U2 Georgia municipios** (hecha, `fe56244`): geometría municipal `GEMUN2019` (COD-AB admin 2; las 7 antiguas ciudades fusionadas en 2017 se disuelven en su municipio → 63 unidades = filas del censo) y filas municipales del censo 2024 (etnia, lengua materna, religión), comprobado que suman exactamente su región en cada categoría; se dibujan con el nivel LAU sobre las regiones.
+- **Fase 5d · U2 Feroe** (comprobada, `c86e6c1`): Hagstova no tiene censo 2021 y el registro de nacimiento/ciudadanía es solo nacional → sigue el censo 2011.
+- **Fase 5d · U2 Chequia** (investigada, `00de717`): ČSÚ 290038, extranjeros por ciudadanía y okres a 31-12-2024 (sin ciudadanos checos) → **Q55**; implementación BLOQUEADA. Eslovaquia separada en su propia tarea (API del DATAcube corta la conexión; portal nuevo STATdata).
+- Validador verde (hook) en los commits; pytest 232/232; `europe_LAU` de desarrollo regenerado (63 municipios georgianos).
+- Problemas: ninguno serio. Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: U2 Eslovaquia (la siguiente), U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE. Bloqueadas nuevas: U2 Chequia (Q55).
