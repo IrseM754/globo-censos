@@ -634,3 +634,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Validador verde (hook) en los commits; pytest 225/225; web `npm test` 66/66 y `tsc` limpio; capas dev regeneradas.
 - Problemas: los condados de Estonia (EHAK2017) no tienen capa en `build_dev_geojson.py`, así que el cambio por condado no se ve en la vista de desarrollo (sí en país/NUTS2). Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: U2 Lituania (la siguiente), U2 Eslovenia, Moldavia, Georgia, Feroe, Chequia/Eslovaquia, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
+
+### 2026-11-25 03:34 → 04:05 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q51, Q52 siguen ABIERTAS; nueva Q53).
+- **Fase 5d · U2 Lituania** (hecha, `3afaf83`): el registro anual de Statistics Lithuania (S3R167) solo existe para todo el país → etnia, ciudadanía por país y país de nacimiento a 1 ene 2026 en NUTS0 LT (`lietuva/lsd_register`); la etnia del censo 2021 deja de escribirse para el país (Q48) y sigue en NUTS2, condados y municipios.
+- **Fase 5d · U2 Eslovenia** (hecha en parte, `a05d069`): ciudadanía por país del registro de SURS a 1 ene 2025 (05E1008S) en NUTS0 SI (`eslovenia/surs_register`). No hay ciudadanía ni nacimiento anuales por municipio; por región solo «extranjeros por grupos» → **Q53** (no bloquea, avisada por notify.ps1). El país de nacimiento regional de SURS es de 2021 (no más nuevo que Eurostat).
+- **Fase 5d · U2 Moldavia** (investigada, sigue `[ ]`, `a6a46b6`): la BNS ya publicó (20-10-2025) los resultados etnoculturales del RPL 2024 por raion en recuentos (etnia, lengua materna, lengua habitual, religión); notas de arranque detalladas en la tarea. No se implementó para no solaparse con la sesión de las 04:30.
+- Validador verde (hook) en los commits; pytest 228/228 (tras Lituania) + tests nuevos de Eslovenia; web `npm test` 66/66; `europe_NUTS0` de desarrollo regenerado (LT y SI aparecen en sus modos).
+- Problemas: ninguno serio. Las erratas inglesas del codelist lituano («Sakartwell», «Populationwith…») se corrigen en el transform. Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: U2 Moldavia (implementar el RPL 2024, la siguiente), U2 Georgia, Feroe, Chequia/Eslovaquia, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
