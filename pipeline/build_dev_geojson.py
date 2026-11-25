@@ -102,6 +102,9 @@ AREAS: dict[str, dict] = {
                 ("XKMUN2017.geojson", "XKMUN2017"),
                 # Cyprus districts of the 2021 census (CYSTAT), dissolved from the LAU 2024 communities.
                 ("CYDIST2021.geojson", "CYDIST2021"),
+                # Georgia self-governed cities and municipalities of the 2024 census (OCHA COD-AB admin 2, 2017 mergers
+                # dissolved), drawn over the Georgia regions of the ADM1 level.
+                ("GEMUN2019.geojson", "GEMUN2019"),
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
@@ -117,7 +120,7 @@ AREAS: dict[str, dict] = {
         },
     },
 }
-# Data levels shown together with a geometry level (Kosovo municipalities and Cyprus districts sit with the LAU; Belarus and Ukraine
+# Data levels shown together with a geometry level (Kosovo and Georgia municipalities and Cyprus districts sit with the LAU; Belarus and Ukraine
 # oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities, Andorra parishes and the Guernsey islands form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},

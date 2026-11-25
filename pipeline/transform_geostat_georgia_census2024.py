@@ -1,4 +1,5 @@
-"""Georgia 2024 census (Geostat) -> common format, by first-level unit (9 regions, Tbilisi, Adjara).
+"""Georgia 2024 census (Geostat) -> common format, by first-level unit (9 regions, Tbilisi, Adjara) and by
+self-governed unit (cities and municipalities).
 
 Files: see data/raw/georgia/geostat_census2024/SOURCE.md (three workbooks, English `.en` and Georgian `.ka`
 editions). Population as of 14 November 2024. The census supersedes the 2014 census (Q48: the most recent official
@@ -17,11 +18,17 @@ left out, as for the other censuses.
 goes to the labels_en.json sidecar for build_categories.py, lightly normalised as for 2014 (EN_FIXES, Q34). Both
 editions must carry the same figures (checked).
 
-Geography: the workbooks list regions followed by their self-governed units (cities and municipalities); only the
-first-level rows are used here, matched by their English label to the COD-AB P-codes of data/boundaries/GEADM2019
-(transform_boundaries_georgia_regions.CENSUS_NAMES; the 2024 tables write "Adjara A.R."). Abkhazia and the
-Tskhinvali region (not enumerated: "occupied territories" in the table notes) get an explicit "no data" row in every
-mode. Year 2024. The municipal rows need a municipal geometry (COD-AB admin 2), a separate task.
+Geography: the workbooks list regions followed by their self-governed units (cities and municipalities).
+  - First-level rows: matched by their English label to the COD-AB P-codes of data/boundaries/GEADM2019
+    (transform_boundaries_georgia_regions.CENSUS_NAMES; the 2024 tables write "Adjara A.R."). Abkhazia and the
+    Tskhinvali region (not enumerated: "occupied territories" in the table notes) get an explicit "no data" row in
+    every mode.
+  - Self-governed units (the rows after each region; Tbilisi has none): matched by their English label ("C. Batumi",
+    "Keda Municipality" -> "Batumi", "Keda"; MUNI_FIXES for spelling) to the 63 units of data/boundaries/GEMUN2019
+    (transform_boundaries_georgia_municipalities), level municipality; each unit must belong to the region it is
+    listed under, every unit of the geometry must appear once, and the units of each region must add up exactly to
+    the region in every category.
+Year 2024.
 
 Writes data/processed/georgia_geostat_census2024.csv and georgia_geostat_census2024.labels_en.json.
 """
@@ -38,6 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_georgia_regions import (  # noqa: E402
     BOUNDARY_VERSION, CENSUS_NAMES, LEVEL, NOT_ENUMERATED)
+import transform_boundaries_georgia_municipalities as tbm  # noqa: E402
 
 RAW = schema.RAW_DIR / "georgia" / "geostat_census2024"
 OUT = schema.PROCESSED_DIR / "georgia_geostat_census2024.csv"
@@ -50,6 +58,9 @@ TOTAL_COL = 2                     # 1-based column of the unit total
 # English region label of the 2024 tables -> P-code
 REGION_LABELS = {**{name: code for code, name in CENSUS_NAMES.items()}, "Adjara A.R.": "GE15"}
 del REGION_LABELS["Autonomous Republic of Adjara"]
+# census spelling of a self-governed unit -> COD-AB English name
+MUNI_FIXES = {"Sighnagi": "Sighnaghi"}
+MUNI_CATALOG = schema.BOUNDARIES_DIR / f"{tbm.BOUNDARY_VERSION}.geojson"
 # Geostat English label -> display label (spelling only; QUESTIONS.md Q34, as for 2014).
 EN_FIXES = {
     "Azerbaijanians": "Azerbaijanis",
@@ -87,15 +98,61 @@ def read(stem: str, lang: str, ncat: int) -> tuple[list[str], dict[str, list[int
     return cats, rows
 
 
-def row(rid: str, layer: str, variable: str, category: str, value, share) -> dict:
-    return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR, "layer": layer,
+def row(rid: str, layer: str, variable: str, category: str, value, share,
+        level: str = LEVEL, version: str = BOUNDARY_VERSION) -> dict:
+    return {"region_id": rid, "level": level, "boundary_version": version, "year": YEAR, "layer": layer,
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
+
+
+def muni_name(label: str) -> str:
+    """English census label of a self-governed unit -> COD-AB English name."""
+    name = label.removeprefix("C. ").removesuffix(" Municipality")
+    return MUNI_FIXES.get(name, name)
+
+
+def municipal_units() -> dict[str, tuple[str, str]]:
+    """{COD-AB English name: (P-code, region P-code)} of data/boundaries/GEMUN2019."""
+    feats = json.loads(MUNI_CATALOG.read_text(encoding="utf-8"))["features"]
+    out = {f["properties"]["name_en"]: (f["properties"]["region_id"], f["properties"]["region"]) for f in feats}
+    if len(out) != len(feats):
+        raise ValueError(f"{MUNI_CATALOG.name}: duplicate English names")
+    return out
+
+
+def split_municipalities(stem: str, rows: dict[str, list[int]], units: dict[str, tuple[str, str]]) -> dict[str, list[int]]:
+    """{unit P-code: [total, categories...]} of the rows listed after each region; checked against the regions."""
+    out: dict[str, list[int]] = {}
+    by_region: dict[str, list[list[int]]] = {}
+    region = None
+    for name, vals in rows.items():
+        if name == COUNTRY_LABEL:
+            continue
+        if name in REGION_LABELS:
+            region = REGION_LABELS[name]
+            continue
+        if region is None or muni_name(name) not in units:
+            raise ValueError(f"{stem}: unknown self-governed unit {name!r}")
+        code, parent = units[muni_name(name)]
+        if parent != region or code in out:
+            raise ValueError(f"{stem}: {name!r} listed under {region}, geometry says {parent} (or repeated)")
+        out[code] = vals
+        by_region.setdefault(region, []).append(vals)
+    if set(out) != {c for c, _ in units.values()}:
+        raise ValueError(f"{stem}: units without census row: {sorted({c for c, _ in units.values()} - set(out))}")
+    for name, code in REGION_LABELS.items():
+        if code in by_region and [sum(col) for col in zip(*by_region[code])] != rows[name]:
+            raise ValueError(f"{stem}: the units of {name} do not add up to the region")
+    return out
 
 
 def main() -> int:
     if not all((RAW / f"{s}.{lang}.xlsx").is_file() for s in TABLES for lang in ("en", "ka")):
         print(f"Missing workbooks in {RAW}; run pipeline/download_geostat_georgia_census2024.py first")
         return 1
+    if not MUNI_CATALOG.is_file():
+        print(f"Missing {MUNI_CATALOG}; run pipeline/transform_boundaries_georgia_municipalities.py first")
+        return 1
+    units = municipal_units()
     out: list[dict] = []
     sidecar: dict[str, dict[str, str]] = {}
     for stem, (layer, variable, ncat) in TABLES.items():
@@ -118,7 +175,11 @@ def main() -> int:
             out += [row(REGION_LABELS[name], layer, variable, cat, float(v), v / total)
                     for cat, v in zip(cats_ka, vals[1:]) if v > 0]
         out += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None) for code in sorted(NOT_ENUMERATED)]
-        print(f"{stem} ({variable}): Georgia {country[0]}, {ncat} categories")
+        munis = split_municipalities(stem, rows_en, units)
+        for code, vals in munis.items():
+            out += [row(code, layer, variable, cat, float(v), v / vals[0], tbm.LEVEL, tbm.BOUNDARY_VERSION)
+                    for cat, v in zip(cats_ka, vals[1:]) if v > 0]
+        print(f"{stem} ({variable}): Georgia {country[0]}, {ncat} categories, {len(munis)} self-governed units")
 
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
