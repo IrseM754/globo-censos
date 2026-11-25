@@ -354,6 +354,24 @@
    "partly_native": []
   }
  },
+ "slovensko/susr_register": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Slovenská republika"
+   ],
+   "neutral": [],
+   "partly_native": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Slovenská republika"
+   ],
+   "neutral": [],
+   "partly_native": []
+  }
+ },
  "srbija/rzs_census2022": {
   "citizenship": {
    "foreign_only": false,

@@ -95,6 +95,9 @@ sources:
       native: ["Lietuva"]
       # The register does not say which other citizenships these people hold (Lithuanian or not): neither.
       neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]
+  slovensko/susr_register:
+    country_of_birth: {native: ["Slovenská republika"]}
+    citizenship_country: {native: ["Slovenská republika"]}
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}

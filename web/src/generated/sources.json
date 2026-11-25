@@ -495,13 +495,15 @@
     "religion/religion"
    ],
    "levels": [
+    "municipality",
     "region"
    ],
    "years": [
     "2024"
    ],
    "boundary_versions": [
-    "GEADM2019"
+    "GEADM2019",
+    "GEMUN2019"
    ]
   },
   {
@@ -963,6 +965,30 @@
    ],
    "boundary_versions": [
     "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "slovensko/susr_register",
+   "title": "Statistical Office of the Slovak Republic — population balance by citizenship and by country of birth, 31 December 2025",
+   "downloaded": "2026-11-25",
+   "licence": "open data of the Statistical Office of the Slovak Republic, Creative Commons Attribution 4.0 (CC BY 4.0) — https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (\"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). Source to cite: Statistical Office of the Slovak Republic, STATdata.",
+   "reference": "31 December 2025 (annual population balance, from the register-based population statistics). Shown as \"population register, 31 Dec 2025\" (QUESTIONS.md Q11, Q48), never as a census.",
+   "url": "https://statdata.statistics.sk/public/api/dc",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
     "NUTS2024"
    ]
   },

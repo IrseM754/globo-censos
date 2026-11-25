@@ -515,3 +515,11 @@ B) Añadir una **variante** del modo de nacionalidad, «Foreign residents by cit
 C) Como B, pero por okres (habría que añadir la geometría de los 77 okresy = LAU 1, que hoy no está en el mapa).
 Recomendación: B (dato oficial y reciente, sin estimar nada; la base distinta queda explícita). Si prefieres no mezclar bases distintas en el mismo modo, A. La respuesta valdría también para Eslovenia (Q53, que es parecida).
 Respuesta:
+
+## Q56 — Eslovaquia (registro 2025): nombres ingleses oficiales largos de los países (no bloquea) · ABIERTA · 2026-11-25
+Contexto: la ciudadanía y el país de nacimiento del registro eslovaco (31-12-2025, por kraj) ya están en el mapa. Como en Lituania y Eslovenia, el nombre inglés es el que publica la propia oficina (edición inglesa de STATdata), y aquí son los **nombres oficiales largos**: «Federal Republic of Germany», «Republic of Italy», «United Kingdom of Great Britain and Northern Ireland», «Socialist Republic of Viet Nam», «Hellenic Republic (NUTS 2006)»…, y para Palestina **«Occupied Palestinian Territory»** (original eslovaco «Palestínska národná samospráva», literalmente «Autoridad Nacional Palestina»). El panel muestra también el original eslovaco.
+Opciones:
+A) Dejarlos tal como los publica la oficina (coherente con la regla de usar el inglés publicado por la fuente).
+B) Mostrar nombres cortos habituales (Germany, Italy, United Kingdom, Viet Nam, Greece…) tomados de una fuente citada (p. ej. las etiquetas de Eurostat/ISO 3166 por el código de país que trae el propio cubo), y para Palestina el nombre que prefieras.
+Recomendación: B con los nombres cortos de Eurostat por código ISO (más legibles y coherentes con el resto de Europa), manteniendo el original eslovaco en el panel; A si prefieres no tocar lo publicado.
+Respuesta:

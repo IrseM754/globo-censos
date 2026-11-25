@@ -250,6 +250,9 @@ sources:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2210S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2207S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2211S}
+  slovensko/susr_register:   # STATdata cube metadata: date of the last data change
+    - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7003rr/info", pattern: '"lastDataChange":"[^"]+"'}
+    - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7001rr/info", pattern: '"lastDataChange":"[^"]+"'}
   eslovenia/surs_register:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1008S}
   balgariya/nsi_census2021:

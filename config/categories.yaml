@@ -13563,6 +13563,1080 @@ slovensko/susr_census2021:
   - en: Jewish
     original: židovská
     status: ok
+slovensko/susr_register:
+  citizenship_country:
+  - en: Islamic Republic of Afghanistan
+    original: Afganská islamská republika
+    status: ok
+  - en: Republic of Albania
+    original: Albánska republika
+    status: ok
+  - en: People`s Democratic Republic of Algeria
+    original: Alžírska demokratická ľudová republika
+    status: ok
+  - en: Principality of Andorra
+    original: Andorrské kniežatstvo
+    status: ok
+  - en: Republic of Angola
+    original: Angolská republika
+    status: ok
+  - en: Argentine Republic
+    original: Argentínska republika
+    status: ok
+  - en: Republic of Armenia
+    original: Arménska republika
+    status: ok
+  - en: Australia
+    original: Austrália
+    status: ok
+  - en: Republic of Azerbaijan
+    original: Azerbajdžanská republika
+    status: ok
+  - en: Kingdom of Bahrain
+    original: Bahrajnské kráľovstvo
+    status: ok
+  - en: People`s Republic of Bangladesh
+    original: Bangladéšska ľudová republika
+    status: ok
+  - en: Kingdom of Belgium
+    original: Belgické kráľovstvo
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Republic of Benin
+    original: Beninská republika
+    status: ok
+  - en: Republic of Belarus
+    original: Bieloruská republika
+    status: ok
+  - en: Plurinational State of Bolivia
+    original: Bolívijský mnohonárodný štát
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosna a Hercegovina
+    status: ok
+  - en: Republic of Botswana
+    original: Botswanská republika
+    status: ok
+  - en: Federative Republic of Brazil
+    original: Brazílska federatívna republika
+    status: ok
+  - en: Republic of Bulgaria
+    original: Bulharská republika
+    status: ok
+  - en: Republic of Burundi
+    original: Burundská republika
+    status: ok
+  - en: Republic of Croatia
+    original: Chorvátska republika
+    status: ok
+  - en: Republic of Cyprus
+    original: Cyperská republika
+    status: ok
+  - en: Commonwealth of Dominica
+    original: Dominické spoločenstvo
+    status: ok
+  - en: Dominican Republic
+    original: Dominikánska republika
+    status: ok
+  - en: Kingdom of Denmark
+    original: Dánske kráľovstvo
+    status: ok
+  - en: Arab Republic of Egypt
+    original: Egyptská arabská republika
+    status: ok
+  - en: Republic of Ecuador
+    original: Ekvádorská republika
+    status: ok
+  - en: Eritrea
+    original: Eritrejský štát
+    status: ok
+  - en: Republic of Estonia
+    original: Estónska republika
+    status: ok
+  - en: Federal Democratic Republic of Ethiopia
+    original: Etiópska federatívna demokratická republika
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Federácia Svätého Krištofa a Nevisu
+    status: ok
+  - en: Republic of Fiji
+    original: Fidžijská republika
+    status: ok
+  - en: Republic of the Philippines
+    original: Filipínska republika
+    status: ok
+  - en: French Republic
+    original: Francúzska republika
+    status: ok
+  - en: Republic of Finland
+    original: Fínska republika
+    status: ok
+  - en: Republic of the Gambia
+    original: Gambijská republika
+    status: ok
+  - en: Republic of Ghana
+    original: Ghanská republika
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Georgia
+    original: Gruzínsko
+    status: ok
+  - en: Hellenic Republic (NUTS 2006)
+    original: Grécka republika (NUTS 2006)
+    status: ok
+  - en: Republic of Guatemala
+    original: Guatemalská republika
+    status: ok
+  - en: Republic of Guinea
+    original: Guinejská republika
+    status: ok
+  - en: Republic of Haiti
+    original: Haitská republika
+    status: ok
+  - en: Kingdom of the Netherlands
+    original: Holandské kráľovstvo
+    status: ok
+  - en: Republic of Honduras
+    original: Honduraská republika
+    status: ok
+  - en: Hong Kong Special Administrative Region of China
+    original: Hongkong
+    status: ok
+  - en: Republic of India
+    original: Indická republika
+    status: ok
+  - en: Republic of Indonesia
+    original: Indonézska republika
+    status: ok
+  - en: Republic of Iraq
+    original: Iracká republika
+    status: ok
+  - en: Islamic Republic of Iran
+    original: Iránska islamská republika
+    status: ok
+  - en: Republic of Iceland
+    original: Islandská republika
+    status: ok
+  - en: State of Israel
+    original: Izraelský štát
+    status: ok
+  - en: Jamaica
+    original: Jamajka
+    status: ok
+  - en: Japan
+    original: Japonsko
+    status: ok
+  - en: Republic of Yemen
+    original: Jemenská republika
+    status: ok
+  - en: Hashemite Kingdom of Jordan
+    original: Jordánske hášimovské kráľovstvo
+    status: ok
+  - en: Republic of South Africa
+    original: Juhoafrická republika
+    status: ok
+  - en: Republic of South Sudan
+    original: Juhosudánska republika
+    status: ok
+  - en: Kingdom of Cambodia
+    original: Kambodžské kráľovstvo
+    status: ok
+  - en: Republic of Cameroon
+    original: Kamerunská republika
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Republic of Cape Verde
+    original: Kapverdská republika
+    status: ok
+  - en: Republic of Kazakhstan
+    original: Kazašská republika
+    status: ok
+  - en: Republic of Kenya
+    original: Kenská republika
+    status: ok
+  - en: Kyrgyz Republic
+    original: Kirgizská republika
+    status: ok
+  - en: Republic of Kiribati
+    original: Kiribatská republika
+    status: ok
+  - en: Republic of Colombia
+    original: Kolumbijská republika
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Konžská demokratická republika
+    status: ok
+  - en: Republic of the Congo
+    original: Konžská republika
+    status: ok
+  - en: Republic of Costa Rica
+    original: Kostarická republika
+    status: ok
+  - en: Republic of Cuba
+    original: Kubánska republika
+    status: ok
+  - en: State of Kuwait
+    original: Kuvajtský štát
+    status: ok
+  - en: Republic of Korea
+    original: Kórejská republika
+    status: ok
+  - en: Democratic Peoples Republic of Korea
+    original: Kórejská ľudovodemokratická republika
+    status: ok
+  - en: Lao People's Democratic Republic
+    original: Laoská ľudovodemokratická republika
+    status: ok
+  - en: Kingdom of Lesotho
+    original: Lesothské kráľovstvo
+    status: ok
+  - en: Lebanese Republic
+    original: Libanonská republika
+    status: ok
+  - en: Principality of Liechtenstein
+    original: Lichtenštajnské kniežatstvo
+    status: ok
+  - en: Republic of Lithuania
+    original: Litovská republika
+    status: ok
+  - en: Republic of Latvia
+    original: Lotyšská republika
+    status: ok
+  - en: Grand Duchy of Luxembourg
+    original: Luxemburské veľkovojvodstvo
+    status: ok
+  - en: Libya
+    original: Líbya
+    status: ok
+  - en: Republic of Madagascar
+    original: Madagaskarská republika
+    status: ok
+  - en: Malaysia
+    original: Malajzia
+    status: ok
+  - en: Republic of Malawi
+    original: Malawijská republika
+    status: ok
+  - en: Republic of Maldives
+    original: Maldivská republika
+    status: ok
+  - en: Republic of Malta
+    original: Maltská republika
+    status: ok
+  - en: Kingdom of Morocco
+    original: Marocké kráľovstvo
+    status: ok
+  - en: Islamic Republic of Mauritania
+    original: Mauritánska islamská republika
+    status: ok
+  - en: Republic of Mauritius
+    original: Maurícijská republika
+    status: ok
+  - en: Hungary
+    original: Maďarsko
+    status: ok
+  - en: Republic of Moldova
+    original: Moldavská republika
+    status: ok
+  - en: Mongolia
+    original: Mongolsko
+    status: ok
+  - en: Republic of Namibia
+    original: Namíbijská republika
+    status: ok
+  - en: Federal Republic of Germany
+    original: Nemecká spolková republika
+    status: ok
+  - en: Federal Democratic Republic of Nepal
+    original: Nepálská federatívna demokratická republika
+    status: ok
+  - en: Unknown
+    original: Nezistené
+    status: ok
+  - en: Not specified in relation to stateless persons
+    original: Nešpecifikované v súvislosti s osobami bez štátnej príslušnosti
+    status: ok
+  - en: Republic of the Niger
+    original: Nigerská republika
+    status: ok
+  - en: Federal Republic of Nigeria
+    original: Nigérijská federatívna republika
+    status: ok
+  - en: Republic of Nicaragua
+    original: Nikaragujská republika
+    status: ok
+  - en: New Zealand
+    original: Nový Zéland
+    status: ok
+  - en: Kingdom of Norway
+    original: Nórske kráľovstvo
+    status: ok
+  - en: Islamic Republic of Pakistan
+    original: Pakistanská islamská republika
+    status: ok
+  - en: Occupied Palestinian Territory
+    original: Palestínska národná samospráva
+    status: ok
+  - en: Republic of Panama
+    original: Panamská republika
+    status: ok
+  - en: Republic of Paraguay
+    original: Paraguajská republika
+    status: ok
+  - en: Republic of Peru
+    original: Peruánska republika
+    status: ok
+  - en: Portuguese Republic
+    original: Portugalská republika
+    status: ok
+  - en: Republic of Poland
+    original: Poľská republika
+    status: ok
+  - en: Republic of Austria
+    original: Rakúska republika
+    status: ok
+  - en: Republic of Côte d'Ivoire
+    original: Republika Pobrežia slonoviny
+    status: ok
+  - en: Republic of Trinidad and Tobago
+    original: Republika Trinidadu a Tobaga
+    status: ok
+  - en: Romania
+    original: Rumunsko
+    status: ok
+  - en: Russian Federation
+    original: Ruská federácia
+    status: ok
+  - en: Republic of Rwanda
+    original: Rwandská republika
+    status: ok
+  - en: Republic of El Salvador
+    original: Salvádorská republika
+    status: ok
+  - en: Kingdom of Saudi Arabia
+    original: Saudskoarabské kráľovstvo
+    status: ok
+  - en: Republic of Senegal
+    original: Senegalská republika
+    status: ok
+  - en: North Macedonia
+    original: Severné Macedónsko
+    status: ok
+  - en: Republic of Seychelles
+    original: Seychelská republika
+    status: ok
+  - en: Republic of Singapore
+    original: Singapurská republika
+    status: ok
+  - en: Slovak Republic
+    original: Slovenská republika
+    status: ok
+  - en: Republic of Slovenia
+    original: Slovinská republika
+    status: ok
+  - en: Somali Republic
+    original: Somálska republika
+    status: ok
+  - en: United Arab Emirates
+    original: Spojené arabské emiráty
+    status: ok
+  - en: United Kingdom of Great Britain and Northern Ireland
+    original: Spojené kráľovstvo Veľkej Británie a Severného Írska
+    status: ok
+  - en: United States of America
+    original: Spojené štáty americké
+    status: ok
+  - en: United Mexican States
+    original: Spojené štáty mexické
+    status: ok
+  - en: Republic of Serbia
+    original: Srbská republika
+    status: ok
+  - en: Democratic Socialist Republic of Sri Lanka
+    original: Srílanská demokratická socialistická republika
+    status: ok
+  - en: Republic of the Sudan
+    original: Sudánska republika
+    status: ok
+  - en: Republic of Suriname
+    original: Surinamská republika
+    status: ok
+  - en: Saint Lucia
+    original: Svätá Lucia
+    status: ok
+  - en: Syrian Arab Republic
+    original: Sýrska arabská republika
+    status: ok
+  - en: Republic of Tajikistan
+    original: Tadžická republika
+    status: ok
+  - en: Taiwan
+    original: Tajwan
+    status: ok
+  - en: Republic of Italy
+    original: Talianska republika
+    status: ok
+  - en: United Republic of Tanzania
+    original: Tanzánijská zjednotená republika
+    status: ok
+  - en: Kingdom of Thailand
+    original: Thajské kráľovstvo
+    status: ok
+  - en: Republic of Tunisia
+    original: Tuniská republika
+    status: ok
+  - en: Republic of Turkey
+    original: Turecká republika
+    status: ok
+  - en: Turkmenistan
+    original: Turkménsko
+    status: ok
+  - en: Republic of Uganda
+    original: Ugandská republika
+    status: ok
+  - en: Ukraine
+    original: Ukrajina
+    status: ok
+  - en: Eastern Republic of Uruguay
+    original: Uruguajská východná republika
+    status: ok
+  - en: Republic of Uzbekistan
+    original: Uzbecká republika
+    status: ok
+  - en: Republic of Vanuatu
+    original: Vanuatská republika
+    status: ok
+  - en: Bolivarian Republic of Venezuela
+    original: Venezuelská bolívarovská republika
+    status: ok
+  - en: Socialist Republic of Viet Nam
+    original: Vietnamská socialistická republika
+    status: ok
+  - en: Republic of Zambia
+    original: Zambijská republika
+    status: ok
+  - en: Republic of Zimbabwe
+    original: Zimbabwianska republika
+    status: ok
+  - en: Western Sahara
+    original: Západná Sahara
+    status: ok
+  - en: Ireland
+    original: Írsko
+    status: ok
+  - en: Czech Republic
+    original: Česká republika
+    status: ok
+  - en: Montenegro
+    original: Čierna Hora
+    status: ok
+  - en: Republic of Chile
+    original: Čilská republika
+    status: ok
+  - en: People's Republic of China
+    original: Čínska ľudová republika
+    status: ok
+  - en: Kingdom of Spain
+    original: Španielske kráľovstvo
+    status: ok
+  - en: Swiss Confederation
+    original: Švajčiarska konfederácia
+    status: ok
+  - en: Kingdom of Sweden
+    original: Švédske kráľovstvo
+    status: ok
+  country_of_birth:
+  - en: Islamic Republic of Afghanistan
+    original: Afganská islamská republika
+    status: ok
+  - en: Republic of Albania
+    original: Albánska republika
+    status: ok
+  - en: People`s Democratic Republic of Algeria
+    original: Alžírska demokratická ľudová republika
+    status: ok
+  - en: Principality of Andorra
+    original: Andorrské kniežatstvo
+    status: ok
+  - en: Republic of Angola
+    original: Angolská republika
+    status: ok
+  - en: Argentine Republic
+    original: Argentínska republika
+    status: ok
+  - en: Republic of Armenia
+    original: Arménska republika
+    status: ok
+  - en: Aruba
+    original: Aruba
+    status: ok
+  - en: Australia
+    original: Austrália
+    status: ok
+  - en: Republic of Azerbaijan
+    original: Azerbajdžanská republika
+    status: ok
+  - en: Kingdom of Bahrain
+    original: Bahrajnské kráľovstvo
+    status: ok
+  - en: People`s Republic of Bangladesh
+    original: Bangladéšska ľudová republika
+    status: ok
+  - en: Barbados
+    original: Barbados
+    status: ok
+  - en: Kingdom of Belgium
+    original: Belgické kráľovstvo
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Republic of Benin
+    original: Beninská republika
+    status: ok
+  - en: Bermuda
+    original: Bermudy
+    status: ok
+  - en: Kingdom of Bhutan
+    original: Bhutánske kráľovstvo
+    status: ok
+  - en: Republic of Belarus
+    original: Bieloruská republika
+    status: ok
+  - en: Plurinational State of Bolivia
+    original: Bolívijský mnohonárodný štát
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosna a Hercegovina
+    status: ok
+  - en: Republic of Botswana
+    original: Botswanská republika
+    status: ok
+  - en: Federative Republic of Brazil
+    original: Brazílska federatívna republika
+    status: ok
+  - en: British Virgin Islands
+    original: Britské Panenské ostrovy
+    status: ok
+  - en: Republic of Bulgaria
+    original: Bulharská republika
+    status: ok
+  - en: Republic of Burundi
+    original: Burundská republika
+    status: ok
+  - en: Republic of Croatia
+    original: Chorvátska republika
+    status: ok
+  - en: Curaçao
+    original: Curaçao
+    status: ok
+  - en: Republic of Cyprus
+    original: Cyperská republika
+    status: ok
+  - en: Democratic Republic of Sao Tome and Principe
+    original: Demokratická republika Svätého Tomáša a Princovho ostrova
+    status: ok
+  - en: Dominican Republic
+    original: Dominikánska republika
+    status: ok
+  - en: Kingdom of Denmark
+    original: Dánske kráľovstvo
+    status: ok
+  - en: Republic of Djibouti
+    original: Džibutská republika
+    status: ok
+  - en: Arab Republic of Egypt
+    original: Egyptská arabská republika
+    status: ok
+  - en: Republic of Ecuador
+    original: Ekvádorská republika
+    status: ok
+  - en: Eritrea
+    original: Eritrejský štát
+    status: ok
+  - en: Republic of Estonia
+    original: Estónska republika
+    status: ok
+  - en: Federal Democratic Republic of Ethiopia
+    original: Etiópska federatívna demokratická republika
+    status: ok
+  - en: Republic of Fiji
+    original: Fidžijská republika
+    status: ok
+  - en: Republic of the Philippines
+    original: Filipínska republika
+    status: ok
+  - en: French Polynesia
+    original: Francúzska Polynézia
+    status: ok
+  - en: French Republic
+    original: Francúzska republika
+    status: ok
+  - en: French Southern Territories
+    original: Francúzske južné a antarktické územia
+    status: ok
+  - en: Republic of Finland
+    original: Fínska republika
+    status: ok
+  - en: Gabonese Republic
+    original: Gabonská republika
+    status: ok
+  - en: Republic of the Gambia
+    original: Gambijská republika
+    status: ok
+  - en: Republic of Ghana
+    original: Ghanská republika
+    status: ok
+  - en: Gibraltar
+    original: Gibraltár
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Georgia
+    original: Gruzínsko
+    status: ok
+  - en: Hellenic Republic (NUTS 2006)
+    original: Grécka republika (NUTS 2006)
+    status: ok
+  - en: Republic of Guatemala
+    original: Guatemalská republika
+    status: ok
+  - en: Republic of Guinea
+    original: Guinejská republika
+    status: ok
+  - en: Republic of Haiti
+    original: Haitská republika
+    status: ok
+  - en: Kingdom of the Netherlands
+    original: Holandské kráľovstvo
+    status: ok
+  - en: Republic of Honduras
+    original: Honduraská republika
+    status: ok
+  - en: Hong Kong Special Administrative Region of China
+    original: Hongkong
+    status: ok
+  - en: Republic of India
+    original: Indická republika
+    status: ok
+  - en: Republic of Indonesia
+    original: Indonézska republika
+    status: ok
+  - en: Republic of Iraq
+    original: Iracká republika
+    status: ok
+  - en: Islamic Republic of Iran
+    original: Iránska islamská republika
+    status: ok
+  - en: Republic of Iceland
+    original: Islandská republika
+    status: ok
+  - en: State of Israel
+    original: Izraelský štát
+    status: ok
+  - en: Jamaica
+    original: Jamajka
+    status: ok
+  - en: Japan
+    original: Japonsko
+    status: ok
+  - en: Republic of Yemen
+    original: Jemenská republika
+    status: ok
+  - en: Jersey
+    original: Jersey
+    status: ok
+  - en: Hashemite Kingdom of Jordan
+    original: Jordánske hášimovské kráľovstvo
+    status: ok
+  - en: Republic of South Africa
+    original: Juhoafrická republika
+    status: ok
+  - en: Republic of South Sudan
+    original: Juhosudánska republika
+    status: ok
+  - en: Cayman Islands
+    original: Kajmanie ostrovy
+    status: ok
+  - en: Kingdom of Cambodia
+    original: Kambodžské kráľovstvo
+    status: ok
+  - en: Republic of Cameroon
+    original: Kamerunská republika
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Republic of Cape Verde
+    original: Kapverdská republika
+    status: ok
+  - en: State of Qatar
+    original: Katarský štát
+    status: ok
+  - en: Republic of Kazakhstan
+    original: Kazašská republika
+    status: ok
+  - en: Republic of Kenya
+    original: Kenská republika
+    status: ok
+  - en: Kyrgyz Republic
+    original: Kirgizská republika
+    status: ok
+  - en: Republic of Colombia
+    original: Kolumbijská republika
+    status: ok
+  - en: Union of the Comoros
+    original: Komorský zväz
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Konžská demokratická republika
+    status: ok
+  - en: Republic of the Congo
+    original: Konžská republika
+    status: ok
+  - en: Republic of Costa Rica
+    original: Kostarická republika
+    status: ok
+  - en: Republic of Cuba
+    original: Kubánska republika
+    status: ok
+  - en: State of Kuwait
+    original: Kuvajtský štát
+    status: ok
+  - en: Republic of Korea
+    original: Kórejská republika
+    status: ok
+  - en: Democratic Peoples Republic of Korea
+    original: Kórejská ľudovodemokratická republika
+    status: ok
+  - en: Lao People's Democratic Republic
+    original: Laoská ľudovodemokratická republika
+    status: ok
+  - en: Kingdom of Lesotho
+    original: Lesothské kráľovstvo
+    status: ok
+  - en: Lebanese Republic
+    original: Libanonská republika
+    status: ok
+  - en: Republic of Liberia
+    original: Libérijská republika
+    status: ok
+  - en: Principality of Liechtenstein
+    original: Lichtenštajnské kniežatstvo
+    status: ok
+  - en: Republic of Lithuania
+    original: Litovská republika
+    status: ok
+  - en: Republic of Latvia
+    original: Lotyšská republika
+    status: ok
+  - en: Grand Duchy of Luxembourg
+    original: Luxemburské veľkovojvodstvo
+    status: ok
+  - en: Libya
+    original: Líbya
+    status: ok
+  - en: Macao Special Administrative Region of China
+    original: Macao
+    status: ok
+  - en: Republic of Madagascar
+    original: Madagaskarská republika
+    status: ok
+  - en: Malaysia
+    original: Malajzia
+    status: ok
+  - en: Republic of Malawi
+    original: Malawijská republika
+    status: ok
+  - en: Republic of Maldives
+    original: Maldivská republika
+    status: ok
+  - en: Republic of Mali
+    original: Malijská republika
+    status: ok
+  - en: Republic of Malta
+    original: Maltská republika
+    status: ok
+  - en: Kingdom of Morocco
+    original: Marocké kráľovstvo
+    status: ok
+  - en: Martinique
+    original: Martinik
+    status: ok
+  - en: Islamic Republic of Mauritania
+    original: Mauritánska islamská republika
+    status: ok
+  - en: Republic of Mauritius
+    original: Maurícijská republika
+    status: ok
+  - en: Hungary
+    original: Maďarsko
+    status: ok
+  - en: Federated States of Micronesia
+    original: Mikronézske federatívne štáty
+    status: ok
+  - en: Republic of the Union of Myanmar
+    original: Mjanmarský zväzová republika
+    status: ok
+  - en: Republic of Moldova
+    original: Moldavská republika
+    status: ok
+  - en: Principality of Monaco
+    original: Monacké kniežatstvo
+    status: ok
+  - en: Mongolia
+    original: Mongolsko
+    status: ok
+  - en: Republic of Mozambique
+    original: Mozambická republika
+    status: ok
+  - en: Republic of Namibia
+    original: Namíbijská republika
+    status: ok
+  - en: Republic of Nauru
+    original: Nauruská republika
+    status: ok
+  - en: Federal Republic of Germany
+    original: Nemecká spolková republika
+    status: ok
+  - en: Federal Democratic Republic of Nepal
+    original: Nepálská federatívna demokratická republika
+    status: ok
+  - en: Unknown
+    original: Nezistené
+    status: ok
+  - en: Republic of the Niger
+    original: Nigerská republika
+    status: ok
+  - en: Federal Republic of Nigeria
+    original: Nigérijská federatívna republika
+    status: ok
+  - en: Republic of Nicaragua
+    original: Nikaragujská republika
+    status: ok
+  - en: New Caledonia
+    original: Nová Kaledónia
+    status: ok
+  - en: New Zealand
+    original: Nový Zéland
+    status: ok
+  - en: Kingdom of Norway
+    original: Nórske kráľovstvo
+    status: ok
+  - en: Sultanate of Oman
+    original: Ománsky sultanát
+    status: ok
+  - en: Isle of Man, Dependency of the Crown
+    original: Ostrov Man, korunná dependencia
+    status: ok
+  - en: Islamic Republic of Pakistan
+    original: Pakistanská islamská republika
+    status: ok
+  - en: Occupied Palestinian Territory
+    original: Palestínska národná samospráva
+    status: ok
+  - en: Republic of Panama
+    original: Panamská republika
+    status: ok
+  - en: Papua New Guinea
+    original: Papua-Nová Guinea
+    status: ok
+  - en: Republic of Paraguay
+    original: Paraguajská republika
+    status: ok
+  - en: Republic of Peru
+    original: Peruánska republika
+    status: ok
+  - en: Puerto Rico
+    original: Portorické spoločenstvo
+    status: ok
+  - en: Portuguese Republic
+    original: Portugalská republika
+    status: ok
+  - en: Republic of Poland
+    original: Poľská republika
+    status: ok
+  - en: Republic of Austria
+    original: Rakúska republika
+    status: ok
+  - en: Republic of Côte d'Ivoire
+    original: Republika Pobrežia slonoviny
+    status: ok
+  - en: Republic of Trinidad and Tobago
+    original: Republika Trinidadu a Tobaga
+    status: ok
+  - en: Romania
+    original: Rumunsko
+    status: ok
+  - en: Russian Federation
+    original: Ruská federácia
+    status: ok
+  - en: Republic of Rwanda
+    original: Rwandská republika
+    status: ok
+  - en: Réunion
+    original: Réunion
+    status: ok
+  - en: Republic of El Salvador
+    original: Salvádorská republika
+    status: ok
+  - en: Independent State of Samoa
+    original: Samojský nezávislý štát
+    status: ok
+  - en: Republic of San Marino
+    original: Sanmarínska republika
+    status: ok
+  - en: Kingdom of Saudi Arabia
+    original: Saudskoarabské kráľovstvo
+    status: ok
+  - en: Republic of Senegal
+    original: Senegalská republika
+    status: ok
+  - en: North Macedonia
+    original: Severné Macedónsko
+    status: ok
+  - en: Republic of Seychelles
+    original: Seychelská republika
+    status: ok
+  - en: Republic of Sierra Leone
+    original: Sierraleonská republika
+    status: ok
+  - en: Republic of Singapore
+    original: Singapurská republika
+    status: ok
+  - en: Slovak Republic
+    original: Slovenská republika
+    status: ok
+  - en: Republic of Slovenia
+    original: Slovinská republika
+    status: ok
+  - en: Somali Republic
+    original: Somálska republika
+    status: ok
+  - en: United Arab Emirates
+    original: Spojené arabské emiráty
+    status: ok
+  - en: United Kingdom of Great Britain and Northern Ireland
+    original: Spojené kráľovstvo Veľkej Británie a Severného Írska
+    status: ok
+  - en: United States of America
+    original: Spojené štáty americké
+    status: ok
+  - en: United Mexican States
+    original: Spojené štáty mexické
+    status: ok
+  - en: Republic of Serbia
+    original: Srbská republika
+    status: ok
+  - en: Democratic Socialist Republic of Sri Lanka
+    original: Srílanská demokratická socialistická republika
+    status: ok
+  - en: Central African Republic
+    original: Stredoafrická republika
+    status: ok
+  - en: Republic of the Sudan
+    original: Sudánska republika
+    status: ok
+  - en: Republic of Suriname
+    original: Surinamská republika
+    status: ok
+  - en: Syrian Arab Republic
+    original: Sýrska arabská republika
+    status: ok
+  - en: Republic of Tajikistan
+    original: Tadžická republika
+    status: ok
+  - en: Taiwan
+    original: Tajwan
+    status: ok
+  - en: Republic of Italy
+    original: Talianska republika
+    status: ok
+  - en: United Republic of Tanzania
+    original: Tanzánijská zjednotená republika
+    status: ok
+  - en: Territory of American Samoa
+    original: Teritórium Americkej Samoy
+    status: ok
+  - en: Kingdom of Thailand
+    original: Thajské kráľovstvo
+    status: ok
+  - en: Republic of Tunisia
+    original: Tuniská republika
+    status: ok
+  - en: Republic of Turkey
+    original: Turecká republika
+    status: ok
+  - en: Turkmenistan
+    original: Turkménsko
+    status: ok
+  - en: Republic of Uganda
+    original: Ugandská republika
+    status: ok
+  - en: Ukraine
+    original: Ukrajina
+    status: ok
+  - en: Eastern Republic of Uruguay
+    original: Uruguajská východná republika
+    status: ok
+  - en: Republic of Uzbekistan
+    original: Uzbecká republika
+    status: ok
+  - en: Republic of Vanuatu
+    original: Vanuatská republika
+    status: ok
+  - en: Bolivarian Republic of Venezuela
+    original: Venezuelská bolívarovská republika
+    status: ok
+  - en: Socialist Republic of Viet Nam
+    original: Vietnamská socialistická republika
+    status: ok
+  - en: Republic of Zambia
+    original: Zambijská republika
+    status: ok
+  - en: Republic of Zimbabwe
+    original: Zimbabwianska republika
+    status: ok
+  - en: Western Sahara
+    original: Západná Sahara
+    status: ok
+  - en: Ireland
+    original: Írsko
+    status: ok
+  - en: Republic of Chad
+    original: Čadská republika
+    status: ok
+  - en: Czech Republic
+    original: Česká republika
+    status: ok
+  - en: Montenegro
+    original: Čierna Hora
+    status: ok
+  - en: Republic of Chile
+    original: Čilská republika
+    status: ok
+  - en: People's Republic of China
+    original: Čínska ľudová republika
+    status: ok
+  - en: Solomon Islands
+    original: Šalamúnove ostrovy
+    status: ok
+  - en: Kingdom of Spain
+    original: Španielske kráľovstvo
+    status: ok
+  - en: Swiss Confederation
+    original: Švajčiarska konfederácia
+    status: ok
+  - en: Kingdom of Sweden
+    original: Švédske kráľovstvo
+    status: ok
 srbija/rzs_census2022:
   citizenship:
   - en: Without citizenship
