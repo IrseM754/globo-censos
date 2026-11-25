@@ -173,6 +173,15 @@
    "neutral": []
   }
  },
+ "jersey/statsjersey_census2021_report": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Jersey"
+   ],
+   "neutral": []
+  }
+ },
  "kosovo/kas_census2024": {
   "citizenship": {
    "foreign_only": false,

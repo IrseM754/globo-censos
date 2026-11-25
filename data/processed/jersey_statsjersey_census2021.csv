@@ -1,0 +1,28 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+JE,country,JENE511,2021,culture,country_of_birth,Jersey,51274.0,0.49651873299311494,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,British Isles,29598.0,0.2866162472038502,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,Portugal / Madeira,8280.0,0.08018050296803432,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,Poland,2808.0,0.027191648832637725,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,Ireland (Republic),1642.0,0.015900529694868642,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,France,733.0,0.007098104912508352,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,Other European country,3493.0,0.03382493923518646,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,country_of_birth,Elsewhere in the world,5439.0,0.05266929415979935,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Jersey,45849.0,0.4439850097320538,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: British,31534.0,0.3053637657722215,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Irish,2199.0,0.021294314737525057,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: French,692.0,0.006701075851917844,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Polish,3080.0,0.029825597722408902,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Portuguese / Madeiran,9739.0,0.09430892734368192,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Romanian,1427.0,0.013818548035674514,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: South African,716.0,0.006933483106897654,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,White: Other,3737.0,0.03618774632748119,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Asian: Indian,632.0,0.00612005771446832,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Asian: Thai,267.0,0.0025855307116503822,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Asian: Chinese,190.0,0.0018398907685901595,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Asian: Other,853.0,0.0082601411874074,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Black: African,764.0,0.007398297616857273,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Black: Caribbean,145.0,0.0014041271655030165,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Black: Other,66.0,0.0006391199511944764,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Mixed: Black and White,449.0,0.004347952395247272,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Mixed: White and Asian,503.0,0.004870868718951843,jersey/statsjersey_census2021_report
+JE,country,JENE511,2021,culture,ethnicity,Mixed: Other,425.0,0.004115545140267462,jersey/statsjersey_census2021_report

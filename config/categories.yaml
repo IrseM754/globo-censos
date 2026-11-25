@@ -7832,6 +7832,90 @@ hrvatska/dzs_census2021:
   - en: Jews
     original: Židovi
     status: ok
+jersey/statsjersey_census2021_report:
+  country_of_birth:
+  - en: British Isles
+    original: British Isles
+    status: ok
+  - en: Elsewhere in the world
+    original: Elsewhere in the world
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Ireland (Republic)
+    original: Ireland (Republic)
+    status: ok
+  - en: Jersey
+    original: Jersey
+    status: ok
+  - en: Other European country
+    original: Other European country
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal / Madeira
+    original: Portugal / Madeira
+    status: ok
+  ethnicity:
+  - en: 'Asian: Chinese'
+    original: 'Asian: Chinese'
+    status: ok
+  - en: 'Asian: Indian'
+    original: 'Asian: Indian'
+    status: ok
+  - en: 'Asian: Other'
+    original: 'Asian: Other'
+    status: ok
+  - en: 'Asian: Thai'
+    original: 'Asian: Thai'
+    status: ok
+  - en: 'Black: African'
+    original: 'Black: African'
+    status: ok
+  - en: 'Black: Caribbean'
+    original: 'Black: Caribbean'
+    status: ok
+  - en: 'Black: Other'
+    original: 'Black: Other'
+    status: ok
+  - en: 'Mixed: Black and White'
+    original: 'Mixed: Black and White'
+    status: ok
+  - en: 'Mixed: Other'
+    original: 'Mixed: Other'
+    status: ok
+  - en: 'Mixed: White and Asian'
+    original: 'Mixed: White and Asian'
+    status: ok
+  - en: 'White: British'
+    original: 'White: British'
+    status: ok
+  - en: 'White: French'
+    original: 'White: French'
+    status: ok
+  - en: 'White: Irish'
+    original: 'White: Irish'
+    status: ok
+  - en: 'White: Jersey'
+    original: 'White: Jersey'
+    status: ok
+  - en: 'White: Other'
+    original: 'White: Other'
+    status: ok
+  - en: 'White: Polish'
+    original: 'White: Polish'
+    status: ok
+  - en: 'White: Portuguese / Madeiran'
+    original: 'White: Portuguese / Madeiran'
+    status: ok
+  - en: 'White: Romanian'
+    original: 'White: Romanian'
+    status: ok
+  - en: 'White: South African'
+    original: 'White: South African'
+    status: ok
 kosovo/kas_census2024:
   citizenship:
   - en: Bosnia and Herzegovina

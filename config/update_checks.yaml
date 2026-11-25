@@ -187,6 +187,11 @@ sources:
     - kind: hash   # the Statistics Jersey census topic page: a new census or revised profiles would appear here
       url: "https://stats.je/statistic/about-the-census/"
       note: new census (2021 is the latest; next planned 2031)
+  jersey/statsjersey_census2021_report:
+    - kind: links   # the population-characteristics page links the census report (a revised report = new link)
+      url: https://stats.je/statistic/population-characteristics-census-2021/
+      pattern: 'CensusFinalReport[^"]*\.pdf'
+      note: revised or new census report
   guernsey/ecensus:
     - kind: hash   # the population page links the latest bulletin and its supplementary spreadsheet
       url: "https://www.gov.gg/population"
