@@ -505,3 +505,13 @@ A) Dejarlo así («Roma» / «Romani», sin «Gypsies»).
 B) Traducción literal completa: «Roma/Gypsies» y «Romani (Gypsy)».
 Recomendación: A (es el uso de la propia BNS en inglés en 2014 y el habitual en estadística europea; el original rumano sigue visible).
 Respuesta:
+
+## Q55 — Chequia: extranjeros por ciudadanía y okres a 31-12-2024 (ČSÚ), sin cifra de ciudadanos checos (BLOQUEA solo la variante checa del registro) · ABIERTA · 2026-11-25
+Contexto: para U2 (Q48) he buscado datos de ciudadanía más nuevos que el censo 2021 en Chequia (hoy las regiones muestran Eurostat 2021 y el censo checo 2021). El catálogo de datos abiertos del ČSÚ publica cada año el conjunto **290038 «Cizinci podle státního občanství, věku a pohlaví»** (último: **2024, stav k 31. 12. 2024**; fichero `https://csu.gov.cz/docs/107508/5af1c8d3-dd12-132f-e37c-22664e865ef1/290038-25data2024.zip`, CSV de 20 MB; condiciones: sin derechos de autor ni de base de datos → versionable). Trae los **extranjeros** (registro del Ministerio del Interior: residencia temporal, de larga duración, permanente y visado de larga duración; **sin** asilados) por **país de ciudadanía** (código ČSÚ 3228), sexo y edad, para los **77 okresy** (con su kraj) y el total del país. **No incluye a los ciudadanos checos**: es un desglose solo de los extranjeros (≈ 1 de cada 10 habitantes; Ucrania es la primera en casi todas partes).
+Restar los extranjeros de la población de cada okres para obtener «ciudadanos checos» mezclaría dos estadísticas con definiciones distintas (la población oficial no cuenta igual los visados de larga duración ni excluye a los asilados), así que no lo propongo (sería una estimación, regla 3).
+Opciones:
+A) No usarlo: la ciudadanía de Chequia sigue siendo la del censo 2021 (con su año visible).
+B) Añadir una **variante** del modo de nacionalidad, «Foreign residents by citizenship (Ministry of the Interior register, 31 Dec 2024)», con proporciones **sobre el total de extranjeros** (no sobre la población), por kraj (= suma exacta de sus okresy; NUTS 3 2024) y para todo el país; el modo principal sigue siendo el del censo 2021. El panel y el tooltip dirían claramente que la base son solo los extranjeros.
+C) Como B, pero por okres (habría que añadir la geometría de los 77 okresy = LAU 1, que hoy no está en el mapa).
+Recomendación: B (dato oficial y reciente, sin estimar nada; la base distinta queda explícita). Si prefieres no mezclar bases distintas en el mismo modo, A. La respuesta valdría también para Eslovenia (Q53, que es parecida).
+Respuesta:
