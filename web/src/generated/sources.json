@@ -3,11 +3,13 @@
   {
    "source_id": "albania/instat_census2023",
    "title": "INSTAT — Population and Housing Census 2023, tables by prefecture (Institute of Statistics, Albania)",
-   "downloaded": "2026-11-19",
+   "downloaded": "2026-11-25",
    "licence": "not clear. A 2026 INSTAT answer to a user request (https://www.instat.gov.al/media/iamnky2f/pergjigjet-prill-2026.docx; see also the dissemination policy guideline, https://www.instat.gov.al/media/nvfpwhqj/dissemination-policy-guideline.pdf) says its statistics may be used and shared free of charge with the source cited (\"Source: INSTAT – Institute of Statistics, <title>, <year>\"), but several INSTAT publications carry a notice requiring prior written permission for reproduction. Shown citing the source; raw files not versioned (CLAUDE.md; regenerate with pipeline/download_instat_albania.py); permission to be requested before launch (Phase 7). Source: INSTAT, Population and Housing Census 2023.",
-   "reference": "2023 (census reference date 15 September 2023; results published 2024). Ethnicity, religion and language were voluntary questions; the published tables include the categories for no answer / not available.",
+   "reference": "2023 (census reference date 15 September 2023; results published 2024). Ethnicity, religion and language were voluntary questions; the published tables include the categories for no answer / not available. Country of birth and citizenship are published for a short list of countries plus \"Other country\" (and \"Stateless\" for citizenship).",
    "raw_versioned": false,
    "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
     "culture/ethnicity",
     "language/language_at_home",
     "religion/religion"
@@ -975,7 +977,7 @@
    "licence": "open data of the Statistical Office of the Slovak Republic, Creative Commons Attribution 4.0 (CC BY 4.0) — https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (\"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). Source to cite: Statistical Office of the Slovak Republic, STATdata.",
    "reference": "31 December 2025 (annual population balance, from the register-based population statistics). Shown as \"population register, 31 Dec 2025\" (QUESTIONS.md Q11, Q48), never as a census.",
    "url": "https://statdata.statistics.sk/public/api/dc",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"

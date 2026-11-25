@@ -4,7 +4,7 @@
   https://databaza.instat.gov.al:8083/pxweb/en/DST/START__Census2023__<folder>/<table>/
   (the PX-Web JSON API is disabled; the tables are downloaded through the web form, all values selected,
   as JSON-stat: `pipeline/download_instat_albania.py`)
-- **Download date**: 2026-11-19
+- **Download date**: 2026-11-25
 - **Licence**: not clear. A 2026 INSTAT answer to a user request (https://www.instat.gov.al/media/iamnky2f/pergjigjet-prill-2026.docx; see also the dissemination
   policy guideline, https://www.instat.gov.al/media/nvfpwhqj/dissemination-policy-guideline.pdf) says its statistics may be used and shared free of charge with the source cited
   ("Source: INSTAT – Institute of Statistics, <title>, <year>"), but several INSTAT publications
@@ -13,20 +13,29 @@
   permission to be requested before launch (Phase 7). Source: INSTAT, Population and Housing Census 2023.
 - **Reference year**: 2023 (census reference date 15 September 2023; results published 2024).
   Ethnicity, religion and language were voluntary questions; the published tables include the
-  categories for no answer / not available.
+  categories for no answer / not available. Country of birth and citizenship are published for a short
+  list of countries plus "Other country" (and "Stateless" for citizenship).
 - **Tables**:
-  - `CENS_12.en.json`: 1.12 Resident population by ethnicity (ethnic and cultural affiliation) and sex, by prefecture (3802 bytes, SHA-256 743069a4c9628e715bb800d527ce406760b2a417ed0660e8d025d0af7576f7c8)
-  - `CENS_12.sq.json`: 1.12 Resident population by ethnicity (ethnic and cultural affiliation) and sex, by prefecture (3848 bytes, SHA-256 b63b930a3a452607cec3692cdca88c1f0a373e54419f8f0ef86d6b2267637d0b)
-  - `CENS_13.en.json`: 1.13 Resident population by religion and sex, by prefecture (3543 bytes, SHA-256 205195651f380e2c0271d8f641ae2f199e6f5250ca5d671de5e2d6b1751061fd)
-  - `CENS_13.sq.json`: 1.13 Resident population by religion and sex, by prefecture (3575 bytes, SHA-256 5ad67feb3f4862494c3db84da8ef9996457b03eaaaa1055c62170f69e8d3ef2a)
-  - `CENS_14.en.json`: 1.14 Resident population by language usually spoken at home and sex, by prefecture (2442 bytes, SHA-256 078b48a301bfd30e5d6d8f48083a603c33929bbdcc94077ecb855ee65b6e49bd)
-  - `CENS_14.sq.json`: 1.14 Resident population by language usually spoken at home and sex, by prefecture (2470 bytes, SHA-256 bf7af1513c9af8c97ae89434126a479d37abb8ca6a0311ff006d23bcfddaca5d)
-  - `CE14.en.json`: Resident population by ethnicity and sex, Albania (1438 bytes, SHA-256 e09731fe3caf82f3d7dc550be5cbb898c3d6c5889d4f059fb48e978c34b77ec4)
-  - `CE14.sq.json`: Resident population by ethnicity and sex, Albania (1517 bytes, SHA-256 e5e0b6c0dc871bca6cc1869f0846af0e78936eb676e196ffb04d09f394cd3ac6)
-  - `CE15.en.json`: Resident population by religion and sex, Albania (1399 bytes, SHA-256 79e484b6177dee93ba53239bbd6ed6dcccdb3dcc74064d3af255b22b02d226ba)
-  - `CE15.sq.json`: Resident population by religion and sex, Albania (1441 bytes, SHA-256 decd49f36fde9dfb241d91dffa6047f9a52ec0547a755f5ebcfa6bd2448517b0)
-  - `CE16.en.json`: Resident population by language usually spoken at home and sex, Albania (1073 bytes, SHA-256 fecf944f0fde45e04353b39685b26912001bd0d267a229c86676b747e8b2f415)
-  - `CE16.sq.json`: Resident population by language usually spoken at home and sex, Albania (1111 bytes, SHA-256 6195fb80b2311fcf15f273e5f88f47e179228e4380cdfd62db95b10398c22f74)
+  - `CENS_12.en.json`: 1.12 Resident population by ethnicity (ethnic and cultural affiliation) and sex, by prefecture (3802 bytes, SHA-256 ede0f0d9a6d28e07c641d9f683118344a27a8fd06f91f0980a2e850ed293d051)
+  - `CENS_12.sq.json`: 1.12 Resident population by ethnicity (ethnic and cultural affiliation) and sex, by prefecture (3848 bytes, SHA-256 e8566ba66c5338e36e51f5418fce4748d9b17ec19ae48b604147de3db042f8c6)
+  - `CENS_13.en.json`: 1.13 Resident population by religion and sex, by prefecture (3543 bytes, SHA-256 d640b58be99f815118e5d1f5a2b1dcb66e4f796ef08af7dec30c7e844e4f9242)
+  - `CENS_13.sq.json`: 1.13 Resident population by religion and sex, by prefecture (3575 bytes, SHA-256 886af7fb92862e276cac0cbaa7ce86f09c31d5af39dace575a7d5c691a00de58)
+  - `CENS_14.en.json`: 1.14 Resident population by language usually spoken at home and sex, by prefecture (2442 bytes, SHA-256 43360086a51b8509692399e765e64449406ab2479eeeea78c3491a8ed39555cd)
+  - `CENS_14.sq.json`: 1.14 Resident population by language usually spoken at home and sex, by prefecture (2470 bytes, SHA-256 3153ad76297b7e0f75822d639993f4ce3abdab47f9ae9b779441490918352353)
+  - `CENS_9.en.json`: 1.9 Resident population by country of birth and sex, by prefecture (2910 bytes, SHA-256 b90b12d28bc00804e902136938764990ac1c5e83fb42f26c89aec1918c3173a4)
+  - `CENS_9.sq.json`: 1.9 Resident population by country of birth and sex, by prefecture (2940 bytes, SHA-256 b072083aa9044f34ece2e83919883009fcdf8f9fe7a9272e41934e3fb2c94fd4)
+  - `CENS_5.en.json`: 1.5 Resident population by citizenship and sex, by prefecture (2931 bytes, SHA-256 e4926b9deeb5c7074e1135027f7f1c7f7e157ceb919e2e3c6edec3838cb09542)
+  - `CENS_5.sq.json`: 1.5 Resident population by citizenship and sex, by prefecture (2986 bytes, SHA-256 41797e024652df8b2f44f75feb8216a403f627a3725c077e465cb58626ed4d2b)
+  - `CE14.en.json`: Resident population by ethnicity and sex, Albania (1438 bytes, SHA-256 4fc026bc09b73e27bd7aedfe298a33867840b7f2dd0afa094fa82d2fb7e0619d)
+  - `CE14.sq.json`: Resident population by ethnicity and sex, Albania (1517 bytes, SHA-256 48ce4bbe0a54df950c185c93984bc4ce06e4c98a73a14b1aacdb6d8157f6cd3c)
+  - `CE15.en.json`: Resident population by religion and sex, Albania (1399 bytes, SHA-256 5b9ae65fd3df7b8410b47943155537be0095cce49a3835d2b243d47224eac55e)
+  - `CE15.sq.json`: Resident population by religion and sex, Albania (1441 bytes, SHA-256 6cf8eface6019fdf324e549d1a55618c1a41c440b2a6e0d2cee9064673401af0)
+  - `CE16.en.json`: Resident population by language usually spoken at home and sex, Albania (1073 bytes, SHA-256 cecbe64b5a05489abd41c17723a5516b3b97cad6face32718043eb6210c9f43e)
+  - `CE16.sq.json`: Resident population by language usually spoken at home and sex, Albania (1111 bytes, SHA-256 6a66c18b3ef14f6c666fc291506e721fa4c017fdea96570524a43e53a6fa4a13)
+  - `CE11.en.json`: Resident population by country of birth and sex, Albania (1215 bytes, SHA-256 3da7e044fb313afa6b3ade1986b1adb4c5b2ed6bc2366ed7a124f949dde8d997)
+  - `CE11.sq.json`: Resident population by country of birth and sex, Albania (1258 bytes, SHA-256 f8c49be03ec84aaa4c2382f7427634ae99dc73a818b4efd3c68da6b78a864578)
+  - `CE5.en.json`: Resident population by country of citizenship and sex, Albania (1268 bytes, SHA-256 655c4010adfbd06dbf20a83721008ed49bcf244352c9ac9821dec919f52ad9b7)
+  - `CE5.sq.json`: Resident population by country of citizenship and sex, Albania (1313 bytes, SHA-256 1eaaebfffe5b6d466dca56a78c876f1455d8369ad8a506bd6ee36e520d2cb39d)
 - **Geography**: Albania and its 12 prefectures (qarqe) = NUTS 3 (NUTS2024 AL011–AL035); country = NUTS 0 (AL).
 - **Files**: `<table>.<lang>.json` (JSON-stat, `en` English labels, `sq` Albanian labels; same codes).
 - **Use**: `pipeline/transform_instat_albania.py` -> `data/processed/shqiperia_instat_census2023.csv`

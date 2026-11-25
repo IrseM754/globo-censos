@@ -34,9 +34,23 @@ def test_transform_partitions_and_national_consistency():
     assert not skipped
     assert set(data["region_id"]) == {"AL"} | set(al.prefecture_codes().values())
     sums = data.groupby(["region_id", "variable"])["share"].sum()
-    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 39
+    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 13 * len(al.TABLES)
     # The 12 prefectures add up to the national table, category by category.
     pref = data[data["level"] == "NUTS3"].groupby(["variable", "category"])["value"].sum()
     nat = data[data["level"] == "NUTS0"].set_index(["variable", "category"])["value"]
     assert (pref.reindex(nat.index).fillna(0) == nat).all()
     assert labels["ethnicity"]["Shqiptare"] == "Albanian"
+
+
+@needs_raw
+def test_country_of_birth_and_citizenship():
+    df, labels, _ = al.transform()
+    data = df[df["category"] != schema.NO_DATA_CATEGORY]
+    for variable in ("country_of_birth", "citizenship_country"):
+        d = data[data["variable"] == variable]
+        assert set(d["level"]) == {"NUTS0", "NUTS3"} and d["region_id"].nunique() == 13
+        assert labels[variable]["Shqipëri"] == "Albania"
+        # Albania-born / Albanian citizens are the large majority everywhere.
+        native = d[d["category"] == "Shqipëri"].set_index("region_id")["share"]
+        assert len(native) == 13 and (native > 0.9).all()
+    assert labels["citizenship_country"]["Pa shtetësi"] == "Stateless"

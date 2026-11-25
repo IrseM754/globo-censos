@@ -1,4 +1,69 @@
 albania/instat_census2023:
+  citizenship_country:
+  - en: France
+    original: Francë
+    status: ok
+  - en: Germany
+    original: Gjermani
+    status: ok
+  - en: Greece
+    original: Greqi
+    status: ok
+  - en: Italy
+    original: Itali
+    status: ok
+  - en: Kosovo
+    original: Kosovë
+    status: ok
+  - en: North Macedonia
+    original: Maqedoni e Veriut
+    status: ok
+  - en: United Kingdom
+    original: Mbretëri e Bashkuar
+    status: ok
+  - en: Stateless
+    original: Pa shtetësi
+    status: ok
+  - en: Albania
+    original: Shqipëri
+    status: ok
+  - en: Other country
+    original: Shtet tjetër
+    status: ok
+  - en: United States of America
+    original: Shtetet e Bashkuara të Amerikës
+    status: ok
+  country_of_birth:
+  - en: France
+    original: Francë
+    status: ok
+  - en: Germany
+    original: Gjermani
+    status: ok
+  - en: Greece
+    original: Greqi
+    status: ok
+  - en: Italy
+    original: Itali
+    status: ok
+  - en: Kosovo
+    original: Kosovë
+    status: ok
+  - en: North Macedonia
+    original: Maqedoni e Veriut
+    status: ok
+  - en: United Kingdom
+    original: Mbretëri e Bashkuar
+    status: ok
+  - en: Albania
+    original: Shqipëri
+    status: ok
+  - en: Other country
+    original: Shtet tjetër
+    status: ok
+  - en: United States of America
+    original: Shtetet e Bashkuara të Amerikës
+    status: ok
   ethnicity:
   - en: Aromanian
     original: Aromune

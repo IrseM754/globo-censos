@@ -1,8 +1,10 @@
 """Albanian Census 2023 (INSTAT PX-Web, JSON-stat) -> common format.
 
-Tables by prefecture (CENS_12 ethnicity, CENS_13 religion, CENS_14 language usually spoken at home)
-give the 12 prefectures = NUTS3 (NUTS2024 AL011-AL035, matched by name ignoring diacritics); the
-national tables (CE14-CE16) give Albania = NUTS0 (AL). Only sex "Total" is used. The partition of
+Tables by prefecture (CENS_12 ethnicity, CENS_13 religion, CENS_14 language usually spoken at home,
+CENS_9 country of birth, CENS_5 citizenship) give the 12 prefectures = NUTS3 (NUTS2024 AL011-AL035,
+matched by name ignoring diacritics); the national tables (CE14-CE16, CE11, CE5) give Albania = NUTS0 (AL).
+Country of birth and citizenship share their variable names with the Eurostat census hub (which has no
+Albanian data), so build_dev_geojson.py gives them the "__national" suffix (own modes). Only sex "Total" is used. The partition of
 published categories (everything except "Total") must add up exactly to the published Total
 (checked); share = value / Total. Cells flagged '..' would leave a partition incomplete -> 'no data'
 (none occur in the sex-total cells). `category` keeps the Albanian label; the English label of the
@@ -33,6 +35,8 @@ TABLES = {
     "ethnicity": ("culture", "CENS_12", "CE14"),
     "religion": ("religion", "CENS_13", "CE15"),
     "language_at_home": ("language", "CENS_14", "CE16"),
+    "country_of_birth": ("culture", "CENS_9", "CE11"),
+    "citizenship_country": ("culture", "CENS_5", "CE5"),
 }
 PREFECTURE_DIM = "Qarku"
 SEX_DIM, SEX_TOTAL = "Sex", "1"

@@ -1,4 +1,29 @@
 {
+ "citizenship_country": {
+  "Francë": "France",
+  "Gjermani": "Germany",
+  "Greqi": "Greece",
+  "Itali": "Italy",
+  "Kosovë": "Kosovo",
+  "Maqedoni e Veriut": "North Macedonia",
+  "Mbretëri e Bashkuar": "United Kingdom",
+  "Pa shtetësi": "Stateless",
+  "Shqipëri": "Albania",
+  "Shtet tjetër": "Other country",
+  "Shtetet e Bashkuara të Amerikës": "United States of America"
+ },
+ "country_of_birth": {
+  "Francë": "France",
+  "Gjermani": "Germany",
+  "Greqi": "Greece",
+  "Itali": "Italy",
+  "Kosovë": "Kosovo",
+  "Maqedoni e Veriut": "North Macedonia",
+  "Mbretëri e Bashkuar": "United Kingdom",
+  "Shqipëri": "Albania",
+  "Shtet tjetër": "Other country",
+  "Shtetet e Bashkuara të Amerikës": "United States of America"
+ },
  "ethnicity": {
   "Aromune": "Aromanian",
   "Asnjë": "None",

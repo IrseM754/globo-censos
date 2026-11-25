@@ -1,4 +1,22 @@
 {
+ "albania/instat_census2023": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Shqipëri"
+   ],
+   "neutral": [],
+   "partly_native": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Shqipëri"
+   ],
+   "neutral": [],
+   "partly_native": []
+  }
+ },
  "andorra/estadistica_poblacio": {
   "citizenship_country": {
    "foreign_only": false,

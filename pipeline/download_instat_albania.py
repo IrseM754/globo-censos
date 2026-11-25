@@ -31,9 +31,13 @@ TABLES = {
     "CENS_12": ("Census_Qark", "1.12 Resident population by ethnicity (ethnic and cultural affiliation) and sex, by prefecture"),
     "CENS_13": ("Census_Qark", "1.13 Resident population by religion and sex, by prefecture"),
     "CENS_14": ("Census_Qark", "1.14 Resident population by language usually spoken at home and sex, by prefecture"),
+    "CENS_9": ("Census_Qark", "1.9 Resident population by country of birth and sex, by prefecture"),
+    "CENS_5": ("Census_Qark", "1.5 Resident population by citizenship and sex, by prefecture"),
     "CE14": ("Cens", "Resident population by ethnicity and sex, Albania"),
     "CE15": ("Cens", "Resident population by religion and sex, Albania"),
     "CE16": ("Cens", "Resident population by language usually spoken at home and sex, Albania"),
+    "CE11": ("Cens", "Resident population by country of birth and sex, Albania"),
+    "CE5": ("Cens", "Resident population by country of citizenship and sex, Albania"),
 }
 LANGS = ("en", "sq")
 SHOW_TABLE = "ctl00$ContentPlaceHolderMain$VariableSelector1$VariableSelector1$ButtonViewTable"
@@ -53,7 +57,8 @@ SOURCE_MD = """# INSTAT — Population and Housing Census 2023, tables by prefec
   permission to be requested before launch (Phase 7). Source: INSTAT, Population and Housing Census 2023.
 - **Reference year**: 2023 (census reference date 15 September 2023; results published 2024).
   Ethnicity, religion and language were voluntary questions; the published tables include the
-  categories for no answer / not available.
+  categories for no answer / not available. Country of birth and citizenship are published for a short
+  list of countries plus "Other country" (and "Stateless" for citizenship).
 - **Tables**:
 {tables}
 - **Geography**: Albania and its 12 prefectures (qarqe) = NUTS 3 (NUTS2024 AL011–AL035); country = NUTS 0 (AL).

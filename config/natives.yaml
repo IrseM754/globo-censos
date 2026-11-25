@@ -101,6 +101,9 @@ sources:
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}
+  albania/instat_census2023:
+    country_of_birth: {native: ["Shqipëri"]}
+    citizenship_country: {native: ["Shqipëri"]}
   andorra/estadistica_poblacio:
     country_of_birth: {native: ["ANDORRA"]}
     citizenship_country: {native: ["ANDORRANS"]}
