@@ -164,6 +164,15 @@
    "neutral": []
   }
  },
+ "guernsey/ecensus": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Guernsey"
+   ],
+   "neutral": []
+  }
+ },
  "hrvatska/dzs_census2021": {
   "citizenship": {
    "foreign_only": false,

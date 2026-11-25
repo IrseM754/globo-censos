@@ -39,7 +39,7 @@ or "no_data" (covered, no data layer yet), following config/world_coverage.yaml.
 
 Europe is the continent, not the EU (R5): of the NUTS countries only partly in Europe (Turkey) only
 the regions listed in config/world_coverage.yaml `nuts_partial` are drawn (Eastern Thrace; Istanbul as
-"no data"). The Vatican, San Marino, Andorra and Monaco are holes in the NUTS geometry (Gibraltar and Jersey are outside NUTS): the Vatican comes from the world
+"no data"). The Vatican, San Marino, Andorra and Monaco are holes in the NUTS geometry (Gibraltar, Jersey and Guernsey are outside NUTS): the Vatican comes from the world
 background (not covered); Andorra (parishes), San Marino, Monaco, Gibraltar and Jersey (one unit each) are drawn by the ADM1 level.
 
 Usage:
@@ -105,22 +105,23 @@ AREAS: dict[str, dict] = {
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
-            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth).
+            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth; Bailiwick of Guernsey split into Guernsey, Alderney and Sark: geoBoundaries ADM0).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
                      ("AMADM2023.geojson", "AMADM2023"), ("GLMUN2018.geojson", "GLMUN2018"),
                      ("ADPAR2007.geojson", "ADPAR2007"), ("SMADM2017.geojson", "SMADM2017"),
                      ("FOSYS2026.geojson", "FOSYS2026"), ("MCADM2017.geojson", "MCADM2017"),
                      ("GIADM2021.geojson", "GIADM2021"),
-                     ("JENE511.geojson", "JENE511")],
+                     ("JENE511.geojson", "JENE511"),
+                     ("GGISL2021.geojson", "GGISL2021")],
         },
     },
 }
 # Data levels shown together with a geometry level (Kosovo municipalities and Cyprus districts sit with the LAU; Belarus and Ukraine
-# oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities and Andorra parishes form the ADM1 level, drawn under every Detail option because those countries
+# oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities, Andorra parishes and the Guernsey islands form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
-                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish", "country"}}
+                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish", "country", "island"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
@@ -130,8 +131,9 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
 # Boundary versions whose explicit `no data` regions are drawn (first-level units of countries drawn only by the
 # ADM1 level: Moldova's Left Bank of the Dniester and Bender, Georgia's Abkhazia and Tskhinvali region, not enumerated
-# by their 2014 censuses; Cyprus's areas without 2021 census figures, drawn over the NUTS 3 region).
-KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020", "GEADM2019", "CYDIST2021"}
+# by their 2014 censuses; Cyprus's areas without 2021 census figures, drawn over the NUTS 3 region; Alderney and Sark,
+# outside the Guernsey Electronic Census figures).
+KEEP_NO_DATA_VERSIONS = {"BYOBL2005", "UAOBL2017", "MDRAI2020", "GEADM2019", "CYDIST2021", "GGISL2021"}
 WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 # Countries without regions at a level, shown there with their next coarser level (geometry and data of that level,
 # never split): Bosnia and Herzegovina has no NUTS 3, so its three entities (NUTS 2, BHAS 2013) also fill the NUTS 3

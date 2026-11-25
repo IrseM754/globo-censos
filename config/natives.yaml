@@ -93,6 +93,8 @@ sources:
     citizenship_country: {native: ["Monégasque"]}
   jersey/statsjersey_census2021_report:
     country_of_birth: {native: ["Jersey"]}
+  guernsey/ecensus:
+    country_of_birth: {native: ["Guernsey"]}
   gibraltar/census2022:
     country_of_birth: {native: ["Gibraltar"]}
     citizenship_country: {native: ["Gibraltarian"]}

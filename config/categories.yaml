@@ -7614,6 +7614,212 @@ greenland/statgl_bexst8g:
   - en: Rest of Europe
     original: Rest of Europe
     status: ok
+guernsey/ecensus:
+  country_of_birth:
+  - en: Alderney
+    original: Alderney
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Brazil
+    original: Brazil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Country of birth unknown
+    original: Country of birth unknown
+    status: ok
+  - en: Czech Republic
+    original: Czech Republic
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: England
+    original: England
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Guernsey
+    original: Guernsey
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Isle of Man
+    original: Isle of Man
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Jersey
+    original: Jersey
+    status: ok
+  - en: Kenya
+    original: Kenya
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Malaysia
+    original: Malaysia
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: New Zealand
+    original: New Zealand
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: Other Africa
+    original: Other Africa
+    status: ok
+  - en: Other Asia
+    original: Other Asia
+    status: ok
+  - en: Other Australasia
+    original: Other Australasia
+    status: ok
+  - en: Other Europe
+    original: Other Europe
+    status: ok
+  - en: Other North America
+    original: Other North America
+    status: ok
+  - en: Other South America
+    original: Other South America
+    status: ok
+  - en: Other United Kingdom British Overseas Territories
+    original: Other United Kingdom British Overseas Territories
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Sark
+    original: Sark
+    status: ok
+  - en: Scotland
+    original: Scotland
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Singapore
+    original: Singapore
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Uganda
+    original: Uganda
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom (not specified)
+    original: United Kingdom (not specified)
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Wales
+    original: Wales
+    status: ok
+  - en: Zambia
+    original: Zambia
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
 hrvatska/dzs_census2021:
   citizenship:
   - en: Stateless

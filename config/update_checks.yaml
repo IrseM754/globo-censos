@@ -192,6 +192,11 @@ sources:
       url: https://stats.je/statistic/population-characteristics-census-2021/
       pattern: 'CensusFinalReport[^"]*\.pdf'
       note: revised or new census report
+  guernsey/geoboundaries_adm0:
+    - kind: json
+      url: https://www.geoboundaries.org/api/current/gbOpen/GGY/ADM0/
+      fields: [buildDate, boundaryID]
+      note: new geoBoundaries release of the Bailiwick of Guernsey outline
   guernsey/ecensus:
     - kind: hash   # the population page links the latest bulletin and its supplementary spreadsheet
       url: "https://www.gov.gg/population"

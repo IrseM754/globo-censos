@@ -43,6 +43,7 @@ ENGLISH_SOURCES = {
     "faroe/hagstova_census2011",            # Hagstova Føroya Statbank: English edition of the PxWeb tables
     "gibraltar/census2022",                 # Census of Gibraltar 2022 report: published in English
     "jersey/statsjersey_census2021_report", # Statistics Jersey census 2021 report: published in English
+    "guernsey/ecensus",                     # States of Guernsey Electronic Census spreadsheet: English labels
 }
 
 

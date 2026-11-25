@@ -229,11 +229,18 @@ _religion_rules: &religion_rules
 # National country of birth / citizenship and Canada's immigrants: statuses and country-name
 # variants of the national sources, tried before the Eurostat country lists.
 _birthplace_national_rules: &birthplace_national_rules
-  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland|Andorra|Andorran|Sammarinese|Monegasque|Gibraltar|Gibraltarian|Jersey", home]
+  - ["Estonia|Latvia|Ireland|Finland|In Switzerland|Switzerland|Cyprus|Cypriots|Greenland|Andorra|Andorran|Sammarinese|Monegasque|Gibraltar|Gibraltarian|Jersey|Guernsey", home]
   - ["Spanish|French|Portuguese|German|British|Belgian|Dutch|Italian", europe]   # Andorra: nationalities (demonyms)
   - ["Other British|Other EU|UK", europe]   # Census of Gibraltar 2022: nationality groups / countries of birth
   - ["British Isles|Portugal / Madeira|Ireland \\(Republic\\)|Other European country", europe]   # Jersey census 2021 (Table 3.1)
   - ["Elsewhere in the world", status_foreign]
+  # Guernsey Electronic Census (country of birth): other islands of the Bailiwick, UK nations, residual areas
+  - ["Alderney|Sark", home_elsewhere]
+  - ["England|Scotland|Wales|Northern Ireland|United Kingdom \\(not specified\\)|Republic of Ireland|Czech Republic|Russian Federation|Other Europe", europe]
+  - ["Other Africa", africa]
+  - ["Other Asia", asia]
+  - ["Other Australasia", oceania]
+  - ["Other North America|Other South America", americas]
   - ["Argentinian|American|Uruguayan|Chilean", americas]
   - ["Indian|Filipino", asia]
   - ["Moroccan", africa]
@@ -516,8 +523,8 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey
-    sources: [andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
+  culture__country_of_birth__national:   # Estonia, Latvia, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey
+    sources: [andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop]
     residual: ["Country of birth unknown", "Not stated"]
     rules:
       - *birthplace_national_rules
