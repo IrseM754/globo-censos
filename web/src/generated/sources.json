@@ -1244,7 +1244,7 @@
    "title": "Isle of Man (country outline) — geoBoundaries gbOpen IMN ADM0",
    "downloaded": "2026-11-25",
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice). Cited as \"geoBoundaries (Sentinel-2 land cover, CC BY 4.0)\".",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "jersey/statsjersey_census2021",
@@ -1289,6 +1289,14 @@
    "downloaded": "2026-11-24",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Cited as \"geoBoundaries (OpenStreetMap contributors, ODbL)\".",
    "raw_versioned": true
+  },
+  {
+   "source_id": "uk/nisra_dt0021",
+   "title": "NISRA Census 2021 — DT-0021 Country of Birth (12 Categories) by Passports Held (18 Categories)",
+   "downloaded": "2026-11-25",
+   "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright). Attribution: \"Source: NISRA, Census 2021\".",
+   "url": "https://build.nisra.gov.uk/en/standard/DT-0021",
+   "raw_versioned": false
   },
   {
    "source_id": "uk/ons_geography",

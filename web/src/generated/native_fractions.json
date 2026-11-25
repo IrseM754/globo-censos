@@ -1,0 +1,54 @@
+{
+ "uk/nisra_census2021": {
+  "passports_held": {
+   "N09000001": {
+    "Ireland and other (not United Kingdom)": 0.335294,
+    "Ireland only": 0.932433
+   },
+   "N09000002": {
+    "Ireland and other (not United Kingdom)": 0.440729,
+    "Ireland only": 0.917324
+   },
+   "N09000003": {
+    "Ireland and other (not United Kingdom)": 0.311938,
+    "Ireland only": 0.921328
+   },
+   "N09000004": {
+    "Ireland and other (not United Kingdom)": 0.314815,
+    "Ireland only": 0.924901
+   },
+   "N09000005": {
+    "Ireland and other (not United Kingdom)": 0.381988,
+    "Ireland only": 0.902996
+   },
+   "N09000006": {
+    "Ireland and other (not United Kingdom)": 0.346154,
+    "Ireland only": 0.865572
+   },
+   "N09000007": {
+    "Ireland and other (not United Kingdom)": 0.302158,
+    "Ireland only": 0.902745
+   },
+   "N09000008": {
+    "Ireland and other (not United Kingdom)": 0.330769,
+    "Ireland only": 0.921841
+   },
+   "N09000009": {
+    "Ireland and other (not United Kingdom)": 0.443787,
+    "Ireland only": 0.938866
+   },
+   "N09000010": {
+    "Ireland and other (not United Kingdom)": 0.376471,
+    "Ireland only": 0.902847
+   },
+   "N09000011": {
+    "Ireland and other (not United Kingdom)": 0.254808,
+    "Ireland only": 0.8628
+   },
+   "TLN": {
+    "Ireland and other (not United Kingdom)": 0.352957,
+    "Ireland only": 0.910714
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { hasNonNativeView, mix, nonNativePaint, rampPosition, summarize } from "../src/nonnative.ts";
+import { hasNonNativeView, mix, nativeFraction, nonNativePaint, rampPosition, summarize } from "../src/nonnative.ts";
 import { colorFor, familyColorFor, NON_NATIVE_RAMP } from "../src/palette.ts";
 import { NODATA_PATTERN_ID } from "../src/hatch.ts";
 
@@ -63,4 +63,18 @@ test("dual citizens count as nationals, stateless people as non-nationals", () =
   const s = summarize(raw, "culture__citizenship")!;
   assert.ok(Math.abs(s.foreignShare - 0.01) < 1e-9);
   assert.deepEqual(s.groups.map((g) => g[0]), ["Без држављанства"]);
+});
+
+test("NISRA passports: Irish passports are national only for the part born in Northern Ireland (Q31)", () => {
+  const key = "culture__passports_held";
+  const raw = JSON.stringify({ year: 2021, source_id: "uk/nisra_census2021", cats: [
+    ["United Kingdom only", 0.6, 60], ["Ireland only", 0.3, 30], ["Other only (not United Kingdom or Ireland)", 0.05, 5],
+    ["No passport", 0.05, 5]] });
+  // Antrim and Newtownabbey: the part of "Ireland only" held by people born in Northern Ireland is native
+  const f = nativeFraction("uk/nisra_census2021", key, "N09000001", "Ireland only");
+  assert.ok(f > 0.5 && f < 1);
+  const s = summarize(raw, key, "N09000001")!;
+  assert.ok(Math.abs(s.foreignShare - (0.3 * (1 - f) + 0.05) / 0.95) < 1e-9); // "No passport" is neutral
+  // without a region (or outside the cross-table) the whole category is non-native
+  assert.ok(Math.abs(summarize(raw, key)!.foreignShare - 0.35 / 0.95) < 1e-9);
 });

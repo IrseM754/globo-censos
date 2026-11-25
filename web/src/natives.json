@@ -5,14 +5,16 @@
    "native": [
     "ANDORRANS"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "ANDORRA"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "canada/census2021_profile": {
@@ -21,12 +23,14 @@
    "native": [
     "Canadian citizens"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "immigrant_place_of_birth": {
    "foreign_only": true,
    "native": [],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "crna_gora/monstat_census2023": {
@@ -36,7 +40,8 @@
     "Državljanstvo Crne Gore",
     "Državljanstvo Crne Gore i strane države"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "cyprus/cystat_census2021": {
@@ -45,14 +50,16 @@
    "native": [
     "CYPRIOTS *"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "CYPRUS"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "eeuu/acs5_2024": {
@@ -64,12 +71,14 @@
     "U.S. citizen, born abroad of American parent(s)",
     "U.S. citizen by naturalization"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "foreign_born_place_of_birth": {
    "foreign_only": true,
    "native": [],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "eire/cso_saps2022": {
@@ -78,14 +87,16 @@
    "native": [
     "Ireland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Ireland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "estonia/stat_census2021": {
@@ -94,14 +105,16 @@
    "native": [
     "Eesti kodakondsus"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Eesti"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "europa/eurostat_cens_21cob_r3": {
@@ -110,7 +123,8 @@
    "native": [
     "Reporting country"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "europa/eurostat_cens_21ctz_r3": {
@@ -119,7 +133,8 @@
    "native": [
     "Reporting country"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "faroe/hagstova_census2011": {
@@ -129,14 +144,16 @@
     "Faroese/Danish",
     "Dual Faroese/Danish and other"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Faroe Islands"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "gibraltar/census2022": {
@@ -145,14 +162,16 @@
    "native": [
     "Gibraltarian"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Gibraltar"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "greenland/statgl_bexst8g": {
@@ -161,7 +180,8 @@
    "native": [
     "Greenland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "guernsey/ecensus": {
@@ -170,7 +190,8 @@
    "native": [
     "Guernsey"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "hrvatska/dzs_census2021": {
@@ -179,7 +200,8 @@
    "native": [
     "Hrvatsko, svega"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "isle_of_man/census2021": {
@@ -188,14 +210,16 @@
    "native": [
     "Manx"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Isle of Man"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "jersey/statsjersey_census2021_report": {
@@ -204,7 +228,8 @@
    "native": [
     "Jersey"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "kosovo/kas_census2024": {
@@ -214,7 +239,8 @@
     "Kosovë",
     "Shtetesi Kosovare dhe tjetër"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "place_of_birth": {
    "foreign_only": false,
@@ -223,7 +249,8 @@
     "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm",
     "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "latvija/csp_register": {
@@ -232,14 +259,16 @@
    "native": [
     "Latvijas pilsoņi"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Latvija"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "monaco/imsee_census2025": {
@@ -248,7 +277,8 @@
    "native": [
     "Monégasque"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "romania/ins_census2021": {
@@ -261,7 +291,8 @@
     "Alt judet: Rural",
     "Alt judet: Urban"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "san_marino/statistica_cittadinanza": {
@@ -270,7 +301,8 @@
    "native": [
     "Sammarinesi"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "severna_makedonija/makstat_census2021": {
@@ -280,14 +312,16 @@
     "Државјани на Република Северна Македонија",
     "Државјани на Република Северна Македонија и друга држава"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "place_of_birth": {
    "foreign_only": false,
    "native": [
     "Вкупно родени во РС Македонија"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "srbija/rzs_census2022": {
@@ -297,14 +331,16 @@
     "Држављанство Републике Србије",
     "Држављанство Републике Србије и друге државе"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "place_of_birth": {
    "foreign_only": false,
    "native": [
     "Рођени у Републици Србији"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "suomi/statfi_vaerak": {
@@ -313,14 +349,16 @@
    "native": [
     "Finland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "Finland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "switzerland/bfs_statpop": {
@@ -329,14 +367,16 @@
    "native": [
     "Switzerland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "country_of_birth": {
    "foreign_only": false,
    "native": [
     "In Switzerland"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "turkey/tuik_adnks_t4": {
@@ -346,7 +386,8 @@
     "Born in the province of residence",
     "Born in a different province"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   }
  },
  "uk/nisra_census2021": {
@@ -358,7 +399,8 @@
     "Europe: United Kingdom: Scotland",
     "Europe: United Kingdom: Wales"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "passports_held": {
    "foreign_only": false,
@@ -366,12 +408,14 @@
     "United Kingdom only",
     "United Kingdom and Ireland only",
     "United Kingdom and other (not Ireland)",
-    "United Kingdom, Ireland and other",
-    "Ireland only",
-    "Ireland and other (not United Kingdom)"
+    "United Kingdom, Ireland and other"
    ],
    "neutral": [
     "No passport"
+   ],
+   "partly_native": [
+    "Ireland only",
+    "Ireland and other (not United Kingdom)"
    ]
   }
  },
@@ -385,7 +429,8 @@
     "Europe: United Kingdom: Wales",
     "Europe: United Kingdom: UK part not specified"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "passports_held": {
    "foreign_only": false,
@@ -394,7 +439,8 @@
    ],
    "neutral": [
     "No Passport"
-   ]
+   ],
+   "partly_native": []
   }
  },
  "uk/ons_census2021_ew": {
@@ -403,7 +449,8 @@
    "native": [
     "Europe: United Kingdom"
    ],
-   "neutral": []
+   "neutral": [],
+   "partly_native": []
   },
   "passports_held": {
    "foreign_only": false,
@@ -413,7 +460,8 @@
    ],
    "neutral": [
     "No passport held"
-   ]
+   ],
+   "partly_native": []
   }
  }
 }

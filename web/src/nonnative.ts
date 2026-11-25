@@ -8,9 +8,12 @@
  *   hatch = second non-native category, once it reaches the threshold *of the non-natives*.
  * Native / neutral categories of each source: config/natives.yaml (-> natives.json). Sources whose
  * table only covers the foreign-born population (`foreign_only`) are drawn at full strength.
+ * `partly_native` categories are native only for the part given, per region, by a published cross-table
+ * (generated/native_fractions.json; e.g. Irish passports held by people born in Northern Ireland, Q31).
  * Colouring only: the detail panel still lists every category as published.
  */
 import natives from "./natives.json" with { type: "json" };
+import nativeFractions from "./generated/native_fractions.json" with { type: "json" };
 import { modeVariable } from "./categories.ts";
 import { familyColorFor, colorFor, residualFor, NON_NATIVE_RAMP, type NonNativeRamp } from "./palette.ts";
 import { HATCH_LEVELS, hatchIntensity } from "./styling.ts";
@@ -21,9 +24,18 @@ interface NativeSpec {
   native: string[];
   neutral: string[];
   foreign_only: boolean;
+  partly_native?: string[];
 }
 
 const NATIVES = natives as Record<string, Record<string, NativeSpec>>;
+/** {source_id: {variable: {region_id: {category: native fraction}}}} (pipeline/build_native_fractions.py). */
+const FRACTIONS = nativeFractions as Record<string, Record<string, Record<string, Record<string, number>>>>;
+
+/** Native fraction of a partly-native category in a region (0 when the cross-table has no figure). */
+export function nativeFraction(sourceId: string, modeKey: string, regionId: string | undefined, category: string): number {
+  if (!regionId) return 0;
+  return FRACTIONS[sourceId]?.[modeVariable(modeKey)]?.[regionId]?.[category] ?? 0;
+}
 
 /** Mode kinds that have a non-native view. */
 export function hasNonNativeView(mode: Pick<MapMode, "kind">): boolean {
@@ -42,8 +54,11 @@ export interface NonNativeSummary {
   foreignOnly: boolean;
 }
 
-/** Split a payload into natives and non-natives; null when the source has no native list. */
-export function summarize(raw: unknown, modeKey: string): NonNativeSummary | null {
+/**
+ * Split a payload into natives and non-natives; null when the source has no native list. `regionId` is needed only
+ * for sources with partly-native categories (their native part is looked up per region).
+ */
+export function summarize(raw: unknown, modeKey: string, regionId?: string): NonNativeSummary | null {
   const payload = parsePayload(raw);
   if (!payload || payload.nodata || !payload.cats?.length) return null;
   const spec = nativeSpec(payload.source_id, modeKey);
@@ -51,6 +66,7 @@ export function summarize(raw: unknown, modeKey: string): NonNativeSummary | nul
   const isResidual = residualFor(modeKey);
   const native = new Set(spec.native);
   const neutral = new Set(spec.neutral);
+  const partly = new Set(spec.partly_native ?? []);
   let total = 0;
   let foreign = 0;
   const groups: [string, number][] = [];
@@ -58,8 +74,9 @@ export function summarize(raw: unknown, modeKey: string): NonNativeSummary | nul
     if (isResidual(cat) || neutral.has(cat)) continue;
     total += share;
     if (native.has(cat)) continue;
-    foreign += share;
-    if (share > 0) groups.push([cat, share]);
+    const part = partly.has(cat) ? share * (1 - nativeFraction(payload.source_id, modeKey, regionId, cat)) : share;
+    foreign += part;
+    if (part > 0) groups.push([cat, part]);
   }
   if (total <= 0) return null;
   groups.sort((a, b) => b[1] - a[1]);
@@ -90,12 +107,12 @@ export function rampPosition(foreignShare: number, ramp: NonNativeRamp = NON_NAT
 }
 
 /** Paint of a region in the non-native view; null -> use the majority rule (no native list). */
-export function nonNativePaint(raw: unknown, threshold: number, modeKey: string): PaintProps | null {
+export function nonNativePaint(raw: unknown, threshold: number, modeKey: string, regionId?: string): PaintProps | null {
   const payload = parsePayload(raw);
   if (!payload || payload.nodata || !payload.cats?.length) {
     return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, hatchColor: "", hatchLevel: 0 };
   }
-  const s = summarize(payload, modeKey);
+  const s = summarize(payload, modeKey, regionId);
   if (!s) return null;
   if (s.groups.length === 0) {
     return { fill: NON_NATIVE_RAMP.all_native_color, pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };

@@ -323,6 +323,8 @@ sources:
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-b12.xlsx"}
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"}
     - {kind: hash, url: "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a20.xlsx"}
+  uk/nisra_dt0021:   # NISRA Flexible Table Builder, DT-0021 (country of birth x passports held), Q31
+    - {kind: hash, url: "https://build.nisra.gov.uk/en/custom/table.csv?d=PEOPLE&v=COB_BASIC&v=PASSPORTS_HELD_AGG18"}
   uk/nrs_census2022:
     - kind: manual
       reason: tables come from the interactive NRS Flexible Table Builder (guest session, Q30); Scotland's Census 2022 outputs are final; re-export by hand only if NRS announces a correction

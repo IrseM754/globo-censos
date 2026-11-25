@@ -226,6 +226,11 @@ function ensurePattern(id: string, color: string, level: number): void {
   registered.add(id);
 }
 
+/** Official region code of a feature (partly-native categories are looked up by it in the non-native view). */
+function regionIdOf(props: Record<string, unknown>): string | undefined {
+  return typeof props.region_id === "string" ? props.region_id : undefined;
+}
+
 /** Paint of every feature of one layer for the current mode and threshold. */
 function paintLayer(d: DrawnLayer): FeaturePaint[] {
   const nonNative = nonNativeActive();
@@ -245,7 +250,7 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     const payload = payloadOf(key, i);
-    const p = (nonNative && nonNativePaint(payload, threshold, key)) || paintFor(payload, threshold, key);
+    const p = (nonNative && nonNativePaint(payload, threshold, key, regionIdOf(payloads[i]))) || paintFor(payload, threshold, key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });

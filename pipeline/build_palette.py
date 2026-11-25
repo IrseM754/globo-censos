@@ -13,7 +13,7 @@ Output: {"families": {id: {color, label}},
          "non_native": {...}}   (copied from palette.yaml)
 
 Also writes config/natives.yaml to web/src/natives.json
-({source_id: {variable: {native, neutral, foreign_only}}}) for the non-native view of the
+({source_id: {variable: {native, neutral, foreign_only, partly_native}}}) for the non-native view of the
 place-of-birth and citizenship modes (R2).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/build_palette.py
@@ -129,7 +129,7 @@ def build(cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
 
 
 def build_natives(cfg: dict) -> dict:
-    """{source_id: {variable: {"native": [...], "neutral": [...], "foreign_only": bool}}}."""
+    """{source_id: {variable: {"native": [...], "neutral": [...], "foreign_only": bool, "partly_native": [...]}}}."""
     out: dict = {}
     for sid, variables in (cfg.get("sources") or {}).items():
         for var, spec in variables.items():
@@ -138,6 +138,7 @@ def build_natives(cfg: dict) -> dict:
                 "native": list(spec.get("native", [])),
                 "neutral": list(spec.get("neutral", [])),
                 "foreign_only": bool(spec.get("foreign_only", False)),
+                "partly_native": list(spec.get("partly_native", [])),
             }
     return out
 

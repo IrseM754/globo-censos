@@ -37,5 +37,27 @@ def test_natives_cover_every_source_and_exist():
         spec = cfg[sid][var] or {}
         native, neutral = spec.get("native", []), spec.get("neutral", [])
         assert spec.get("foreign_only") or native, (sid, var)
-        missing = (set(native) | set(neutral)) - cats
+        partly = spec.get("partly_native", [])
+        missing = (set(native) | set(neutral) | set(partly)) - cats
         assert not missing, f"{sid} {var}: not published {missing}"
+
+
+def test_partly_native_fractions_cover_every_region():
+    """Every region of a source variable with partly_native categories has a fraction for each of them."""
+    import json
+
+    cfg = yaml.safe_load((ROOT / "config" / "natives.yaml").read_text(encoding="utf-8"))["sources"]
+    fractions = json.loads((ROOT / "web" / "src" / "generated" / "native_fractions.json").read_text(encoding="utf-8"))
+    for path in sorted(schema.PROCESSED_DIR.glob("*")):
+        if path.suffix not in (".csv", ".parquet"):
+            continue
+        df = schema.read_table(path)
+        for (sid, var), g in df.groupby(["source_id", "variable"]):
+            partly = ((cfg.get(str(sid)) or {}).get(str(var)) or {}).get("partly_native")
+            if not partly:
+                continue
+            regions = set(g.loc[g["category"].isin(partly), "region_id"].astype(str))
+            got = fractions[str(sid)][str(var)]
+            assert regions <= set(got), f"{sid} {var}: no fraction for {regions - set(got)}"
+            for rid in regions:
+                assert set(partly) <= set(got[rid]) and all(0 <= f <= 1 for f in got[rid].values())

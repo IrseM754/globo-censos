@@ -12,6 +12,9 @@
 #   native:  categories (as published) counted as native: born in the reporting country (any
 #            locality of it), or holding its citizenship / passport, dual citizens included.
 #   neutral: categories that are neither (left out of the non-native share and ranking).
+#   partly_native: categories native only for the part of their people given by a published cross-table
+#            (pipeline/build_native_fractions.py -> web/src/generated/native_fractions.json, per region);
+#            the rest of the category is non-native.
 #   foreign_only: true -> the variable only covers the foreign-born population (no natives in the
 #            table): the shade cannot be computed and is drawn at full strength.
 # Everything else that is not residual (palette.yaml) is non-native: foreign countries, "abroad",
@@ -62,12 +65,15 @@ sources:
         - "Europe: United Kingdom: Wales"
     passports_held:
       # Northern Ireland: people born there may hold British, Irish or both passports (Good Friday
-      # Agreement), so Irish passports count as national here. Provisional, see QUESTIONS.md Q31.
+      # Agreement). QUESTIONS.md Q31: an Irish passport counts as national only for people born in
+      # Northern Ireland; NISRA table DT-0021 (country of birth x passports held, by LGD) gives that part
+      # (pipeline/build_native_fractions.py -> web/src/generated/native_fractions.json).
       native:
         - "United Kingdom only"
         - "United Kingdom and Ireland only"
         - "United Kingdom and other (not Ireland)"
         - "United Kingdom, Ireland and other"
+      partly_native:
         - "Ireland only"
         - "Ireland and other (not United Kingdom)"
       neutral: ["No passport"]
