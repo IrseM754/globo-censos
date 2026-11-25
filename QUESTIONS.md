@@ -489,3 +489,11 @@ A) Dejarlo así (share sobre la suma de nacionalidades declaradas; suma 100 %; c
 B) Share sobre la población residente del informe PDF (no suma 100 %): exige una excepción en el validador para variables de respuesta múltiple marcadas como tales, y que el panel lo explique.
 Recomendación: A (no cambia el color del mapa —Monégasque es la mayor en ambos casos— y no abre excepciones en el validador).
 Respuesta:
+
+## Q53 — Eslovenia: ciudadanía por región estadística del registro (2026) solo como «extranjeros por grupos» (no bloquea) · ABIERTA · 2026-11-25
+Contexto: para U2 (Q48) he añadido la ciudadanía por país del registro de SURS a 1 ene 2025, pero solo existe para **todo el país** (tabla 05E1008S). Por **región estadística** (= NUTS 3) SURS publica cada año (último: 2026) la tabla 05E1018S «Foreigners by groups of citizenship»: solo los **extranjeros**, en 3 grupos (Former Yugoslavia, European Union, Other countries) y su total; **no publica** cuántos tienen ciudadanía eslovena en esa tabla. La población total por región a 1 de enero sí está en otra tabla (05C2002S). Hoy las regiones muestran la ciudadanía por país del hub de Eurostat (censo 2021).
+Opciones:
+A) Dejarlo así: registro solo a nivel país; las regiones siguen con Eurostat 2021 (detalle por país).
+B) Añadir una variante por región (variable `citizenship`, grupos amplios, como Letonia) con los 3 grupos publicados + «Slovenian citizens (population minus foreigners)» = población a 1 ene (05C2002S) − extranjeros (05E1018S): diferencia de dos cifras publicadas del mismo registro y fecha, nunca estimada. Sería el modo de nacionalidad más reciente en las regiones, pero con grupos en vez de países.
+Recomendación: B como **variante** (el modo principal de las regiones seguiría siendo Eurostat 2021 por país, que tiene más detalle), si te parece aceptable la categoría derivada; si no, A.
+Respuesta:

@@ -249,6 +249,8 @@ sources:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2210S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2207S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05W2211S}
+  eslovenia/surs_register:
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1008S}
   balgariya/nsi_census2021:
     - kind: links
       url: https://www.nsi.bg/en/statistical-data/151/1349

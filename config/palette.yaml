@@ -546,8 +546,8 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__citizenship_country__national:   # Lithuania, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man
-    sources: [andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, lietuva/lsd_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021]
+  culture__citizenship_country__national:   # Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man
+    sources: [andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021]
     residual: ["Not stated", "No indication", "Data not available"]
     rules:
       - *birthplace_national_rules

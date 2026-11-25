@@ -99,6 +99,16 @@
    "partly_native": []
   }
  },
+ "eslovenia/surs_register": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Slovenija"
+   ],
+   "neutral": [],
+   "partly_native": []
+  }
+ },
  "estonia/stat_census2021": {
   "citizenship": {
    "foreign_only": false,

@@ -340,6 +340,26 @@
    ]
   },
   {
+   "source_id": "eslovenia/surs_register",
+   "title": "SURS — population by country of citizenship, 1 January 2025 (SiStat 05E1008S)",
+   "downloaded": "2026-11-25",
+   "licence": "listed as Creative Commons Attribution 4.0 International (CC BY 4.0) in the Slovenian interoperability portal catalogue (https://nio.gov.si/nio/asset/sistat+podatkovna+baza?lang=en); SURS notices state that use and publication of data is allowed provided the source is acknowledged. Source: Statistical Office of the Republic of Slovenia (SURS).",
+   "reference": "1 January 2025 (table note: \"As of 1. 1.\"; annual population statistics of SURS, based on the Central Population Register). Shown as \"population register, 1 Jan 2025\" (QUESTIONS.md Q11, Q48), never as a census.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "estonia/stat_census2021",
    "title": "Statistics Estonia — Population and Housing Census 2021 (REL2021)",
    "downloaded": "2026-11-18",
