@@ -9903,7 +9903,7 @@ magyarorszag/ksh_census2022:
   - en: Not belong to any church, denomination
     original: Vallási közösséghez, felekezethez nem tartozó
     status: ok
-moldova/bns_census2014:
+moldova/bns_rpl2024:
   ethnicity:
   - en: Other ethnicities
     original: Alte etnii
@@ -9918,10 +9918,10 @@ moldova/bns_census2014:
     original: Moldoveni
     status: ok
   - en: Did not declare ethnicity
-    original: Populația care nu a declarat etnia
+    original: Nu au declarat etnia
     status: ok
   - en: Roma
-    original: Romi
+    original: Romi/Țigani
     status: ok
   - en: Romanians
     original: Români
@@ -9933,8 +9933,8 @@ moldova/bns_census2014:
     original: Ucraineni
     status: ok
   language_usually_spoken:
-  - en: Other languages
-    original: Alte limbi
+  - en: Other language
+    original: Altă limbă
     status: ok
   - en: Bulgarian
     original: Bulgară
@@ -9946,10 +9946,10 @@ moldova/bns_census2014:
     original: Moldovenească
     status: ok
   - en: Did not declare the language usually spoken
-    original: Populația care nu a declarat limba vorbită de obicei
+    original: Nu au declarat limba vorbită de obicei
     status: ok
   - en: Romani
-    original: Romani
+    original: Romani (Țigănească)
     status: ok
   - en: Romanian
     original: Română
@@ -9961,8 +9961,8 @@ moldova/bns_census2014:
     original: Ucraineană
     status: ok
   mother_tongue:
-  - en: Other languages
-    original: Alte limbi
+  - en: Other language
+    original: Altă limbă
     status: ok
   - en: Bulgarian
     original: Bulgară
@@ -9974,10 +9974,10 @@ moldova/bns_census2014:
     original: Moldovenească
     status: ok
   - en: Did not declare mother tongue
-    original: Populația care nu a declarat limba maternă
+    original: Nu au declarat limba maternă
     status: ok
   - en: Romani
-    original: Romani
+    original: Romani (Țigănească)
     status: ok
   - en: Romanian
     original: Română
@@ -9989,50 +9989,50 @@ moldova/bns_census2014:
     original: Ucraineană
     status: ok
   religion:
-  - en: Seventh-day Adventist
-    original: Adventistă de Ziua a șaptea
+  - en: Adventist
+    original: Adventistă
     status: ok
   - en: Agnostic
     original: Agnostic
     status: ok
-  - en: Other religious groups
-    original: Alte grupări religioase
+  - en: Other religions
+    original: Alte religii
     status: ok
   - en: Atheist
     original: Ateu
     status: ok
+  - en: Baptist
+    original: Baptistă
+    status: ok
   - en: Catholic
     original: Catolică
-    status: ok
-  - en: Evangelical Christian Baptist
-    original: Creștină Evanghelic Baptistă
-    status: ok
-  - en: Old Rite Christian
-    original: Creștină de rit vechi
     status: ok
   - en: Evangelical Christian
     original: Creștină după Evanghelie
     status: ok
-  - en: Evangelical Lutheran (Augsburg Confession)
-    original: Evanghelică de Confesiune Augustană (Luterană)
+  - en: No religion
+    original: Fără religie
     status: ok
   - en: Islam
     original: Islam
     status: ok
-  - en: Judaism
-    original: Iudaism
+  - en: Freethinker
+    original: Liber cugetător
     status: ok
   - en: Jehovah's Witnesses
     original: Martorii lui Iehova
     status: ok
+  - en: Did not declare religion
+    original: Nu au declarat religia
+    status: ok
   - en: Orthodox
     original: Ortodoxă
     status: ok
-  - en: Pentecostal (Apostolic Church of God)
-    original: Penticostală (Biserica lui Dumnezeu Apostolică)
+  - en: Pentecostal
+    original: Penticostală
     status: ok
-  - en: Did not declare religion
-    original: Populația care nu a declarat religia
+  - en: Old Believers (Russian Old-Rite Orthodox)
+    original: Staroveri (Ortodoxă Rusă de rit vechi)
     status: ok
 monaco/imsee_census2025:
   citizenship_country:

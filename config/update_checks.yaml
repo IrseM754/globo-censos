@@ -123,9 +123,9 @@ sources:
       url: https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/
       fields: [boundaryID, buildDate, admUnitCount]
       note: new geoBoundaries release of the Ukraine oblasts
-  moldova/bns_census2014:
-    - kind: manual
-      reason: The 2014 census tables are final. Moldova held its next census in 2024; check whether the BNS has published its results by raion (ethnicity, languages, religion) and switch the source when it does.
+  moldova/bns_rpl2024:
+    - kind: http   # ETag / Last-Modified of the ethno-cultural annex (a correction replaces the file)
+      url: https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx
   moldova/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/

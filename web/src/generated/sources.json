@@ -345,7 +345,7 @@
    "downloaded": "2026-11-25",
    "licence": "listed as Creative Commons Attribution 4.0 International (CC BY 4.0) in the Slovenian interoperability portal catalogue (https://nio.gov.si/nio/asset/sistat+podatkovna+baza?lang=en); SURS notices state that use and publication of data is allowed provided the source is acknowledged. Source: Statistical Office of the Republic of Slovenia (SURS).",
    "reference": "1 January 2025 (table note: \"As of 1. 1.\"; annual population statistics of SURS, based on the Central Population Register). Shown as \"population register, 1 Jan 2025\" (QUESTIONS.md Q11, Q48), never as a census.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -797,11 +797,11 @@
    ]
   },
   {
-   "source_id": "moldova/bns_census2014",
-   "title": "BNS Moldova — Population and Housing Census 2014: ethnicity, languages and religion by raion",
-   "reference": "12 May 2014 (census day). Enumerated population, without the eastern raioane (Left Bank of the Dniester) and Bender municipality, which the census did not cover (BNS footnote to table 1).",
-   "downloaded": "2026-11-23",
-   "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\"; the map shows derived counts (see below), which is stated as a modification.",
+   "source_id": "moldova/bns_rpl2024",
+   "title": "BNS Moldova — Population and Housing Census 2024 (RPL 2024): ethno-cultural characteristics",
+   "reference": "2024 census (the sheets of the annex give no exact reference date; the map labels it \"census 2024\"). Usually resident population of the territory covered by the census, without the eastern raioane (Left Bank of the Dniester) and Bender municipality (see the footnotes of each sheet).",
+   "downloaded": "2026-11-25",
+   "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
    "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
@@ -813,7 +813,7 @@
     "raion"
    ],
    "years": [
-    "2014"
+    "2024"
    ],
    "boundary_versions": [
     "MDRAI2020"

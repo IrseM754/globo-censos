@@ -497,3 +497,11 @@ A) Dejarlo así: registro solo a nivel país; las regiones siguen con Eurostat 2
 B) Añadir una variante por región (variable `citizenship`, grupos amplios, como Letonia) con los 3 grupos publicados + «Slovenian citizens (population minus foreigners)» = población a 1 ene (05C2002S) − extranjeros (05E1018S): diferencia de dos cifras publicadas del mismo registro y fecha, nunca estimada. Sería el modo de nacionalidad más reciente en las regiones, pero con grupos en vez de países.
 Recomendación: B como **variante** (el modo principal de las regiones seguiría siendo Eurostat 2021 por país, que tiene más detalle), si te parece aceptable la categoría derivada; si no, A.
 Respuesta:
+
+## Q54 — Moldavia 2024: etiquetas inglesas de las categorías nuevas del censo RPL 2024 (no bloquea) · ABIERTA · 2026-11-25
+Contexto: el censo 2024 de la BNS sustituye al de 2014 en Moldavia (Q48). El anexo solo está en rumano. Para los nombres que ya estaban en 2014 reutilizo el inglés de las tablas trilingües de la BNS (Q33). Los nuevos los he traducido literalmente y ya se muestran así: «Romi/Țigani» → **Roma** (la BNS publicaba «Roma» en 2014; en 2024 añade «Țigani», que en inglés sería «Gypsies», término que muchos consideran peyorativo); «Romani (Țigănească)» → **Romani**; «Altă limbă» → Other language; religiones: «Baptistă» → Baptist, «Penticostală» → Pentecostal, «Adventistă» → Adventist, «Staroveri (Ortodoxă Rusă de rit vechi)» → Old Believers (Russian Old-Rite Orthodox), «Alte religii» → Other religions, «Liber cugetător» → Freethinker, «Fără religie» → No religion. El panel muestra además el nombre original rumano.
+Opciones:
+A) Dejarlo así («Roma» / «Romani», sin «Gypsies»).
+B) Traducción literal completa: «Roma/Gypsies» y «Romani (Gypsy)».
+Recomendación: A (es el uso de la propia BNS en inglés en 2014 y el habitual en estadística europea; el original rumano sigue visible).
+Respuesta:

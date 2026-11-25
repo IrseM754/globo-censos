@@ -31,7 +31,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "kosovo/kas_census2024", note: "note.kas2024" },
   { source: "belarus/belstat_census2019", note: "note.belstat2019" },
   { source: "ukraine/ukrstat_census2001", note: "note.ukrstat2001" },
-  { source: "moldova/bns_census2014", note: "note.bns2014" },
+  { source: "moldova/bns_rpl2024", note: "note.bns2024" },
   { source: "georgia/geostat_census2014", note: "note.geostat2014" },
   { source: "armenia/armstat_census2022", note: "note.armstat2022" },
   { source: "cyprus/cystat_census2021", note: "note.cystat2021" },
