@@ -11,7 +11,8 @@ ISO 3166-2 code, so the P-codes are used for every unit); level = region (Tbilis
 are first-level units like the 9 mkhare); boundary_version GEADM2019 (units valid from 2019-10-18, version v01:
 the same first-level units as in the 2014 census tables).
 name = the Georgian name (COD-AB `adm1_name1`, Geostat's wording); name_en = the English name of COD-AB
-(`adm1_name`), shown on the map.
+(`adm1_name`), shown on the map, except where NAME_EN_OVERRIDES replaces it (QUESTIONS.md Q34 = 1B: the
+"Provisional Administration" is shown as "Tskhinvali Region (South Ossetia)", the descriptive English form).
 
 Coordinates are snapped to a 5-decimal grid with shapely.set_precision; the result must be a valid coverage
 (no gaps or overlaps; checked) for the shared-border simplification of build_dev_geojson.py.
@@ -51,6 +52,8 @@ CENSUS_NAMES = {
 # Not enumerated by the 2014 census (drawn as "no data"): Abkhazia and the Provisional Administration
 # (Tskhinvali region / former South Ossetian autonomous oblast).
 NOT_ENUMERATED = {"GE12", "GE48"}
+# English names shown instead of COD-AB's (QUESTIONS.md Q34 = 1B); the Georgian official name stays in `name`.
+NAME_EN_OVERRIDES = {"GE48": ("Provisional Administration", "Tskhinvali Region (South Ossetia)")}
 
 
 def main() -> int:
@@ -69,6 +72,11 @@ def main() -> int:
     features, catalog = [], []
     for row in g.sort_values("adm1_pcode").itertuples():
         rid, name, name_en = row.adm1_pcode, row.adm1_name1.strip(), row.adm1_name.strip()
+        if rid in NAME_EN_OVERRIDES:
+            expected, name_en_new = NAME_EN_OVERRIDES[rid]
+            if name_en != expected:
+                raise ValueError(f"{rid}: COD-AB English name is now {name_en!r}; review NAME_EN_OVERRIDES")
+            name_en = name_en_new
         features.append({
             "type": "Feature",
             "geometry": mapping(row.geometry),
