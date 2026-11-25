@@ -47,10 +47,28 @@ def test_transform_levels_and_partitions():
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     for var in ("ethnicity", "language_at_home", "religion"):
         v = d[d["variable"] == var]
-        assert v.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 15, "LAU": 2477}
+        assert v.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 15, "NUTS3": 73, "LAU": 2477}  # NUTS3 = sum of gminas (Q51)
         assert ((v.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
         assert not set(v["region_id"]) & {"PL91", "PL92"}    # Mazowieckie spans two NUTS2 regions
     eth = d[d["variable"] == "ethnicity"].set_index(["region_id", "category"])["value"]
     assert eth[("PL", "śląska")] == 596224 and eth[("PL", "Polska")] == 37595069   # GUS TABL. 1
     rel = d[(d["variable"] == "religion") & (d["region_id"] == "PL")].set_index("category")["value"]
     assert rel.sum() == 38036118 and pl.NOT_PUBLISHED_THRESHOLD not in rel.index
+
+
+def test_nuts3_is_the_sum_of_its_gminas_and_incomplete_subregions_stay_out():
+    import pandas as pd
+    import transform_gus_poland as tp
+
+    reg = pd.DataFrame({"boundary_version": ["LAU2024"] * 3, "region_id": ["PL_A", "PL_B", "PL_C"]})
+    lau_to_nuts3 = {"PL_A": "PL911", "PL_B": "PL911", "PL_C": "PL912"}
+
+    def row(rid, level, cat, v):
+        return dict(region_id=rid, level=level, boundary_version="x", year=2021, layer="religion",
+                    variable="religion", category=cat, value=v, share=None, source_id=tp.SOURCE_ID)
+
+    rows = [row("PL", "NUTS0", "b", 9), row("PL", "NUTS0", "a", 9),
+            row("PL_A", "LAU", "a", 3), row("PL_A", "LAU", "b", 1), row("PL_B", "LAU", "a", 4)]
+    out = tp.nuts3_sums(rows, lau_to_nuts3, reg)
+    assert [(r["region_id"], r["category"], r["value"]) for r in out] == [("PL911", "b", 1), ("PL911", "a", 7)]
+    assert abs(sum(r["share"] for r in out) - 1) < 1e-12

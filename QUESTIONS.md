@@ -523,3 +523,9 @@ A) Dejarlos tal como los publica la oficina (coherente con la regla de usar el i
 B) Mostrar nombres cortos habituales (Germany, Italy, United Kingdom, Viet Nam, Greece…) tomados de una fuente citada (p. ej. las etiquetas de Eurostat/ISO 3166 por el código de país que trae el propio cubo), y para Palestina el nombre que prefieras.
 Recomendación: B con los nombres cortos de Eurostat por código ISO (más legibles y coherentes con el resto de Europa), manteniendo el original eslovaco en el panel; A si prefieres no tocar lo publicado.
 Respuesta:
+
+## Q51 — Polonia en «Regions»: sumar gminas en NUTS 3 — RESPONDIDA
+Contexto: GUS publica el censo 2021 por país, voivodato (NUTS 2) y gmina, no por subregión NUTS 3, así que Polonia salía vacía en «Regions». Las gminas solo listan respuestas de ≥ 10 personas: al sumar, totales y grupos grandes cuadran, pero las minorías pequeñas y dispersas quedan por debajo (en religión acaban en «Not published (below threshold)»).
+Opciones: A) sumar gminas con nota en el panel; B) sumar solo religión y voivodatos para etnia e idioma; C) voivodatos en todo.
+Respuesta: A — sumar con nota (2026-11-25).
+

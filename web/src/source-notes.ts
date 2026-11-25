@@ -55,6 +55,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "polska/gus_census2021", variable: "ethnicity", note: "note.gus2021_ethnicity" },
   { source: "polska/gus_census2021", variable: "language_at_home", note: "note.gus2021_language_at_home" },
   { source: "polska/gus_census2021", variable: "religion", note: "note.gus2021_religion" },
+  { source: "polska/gus_census2021", level: "NUTS3", note: "note.gus2021_nuts3_sum" },
   { source: "cesko/czso_census2021", variable: "ethnicity", note: "note.czso2021_ethnicity" },
   { source: "cesko/czso_census2021", variable: "mother_tongue", note: "note.czso2021_mother_tongue" },
   { source: "cesko/czso_census2021", variable: "religion", note: "note.czso2021_religion" },

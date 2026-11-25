@@ -34,7 +34,12 @@ Geography:
                         two regions stay 'no data'); name checked
   gmina (7-digit TERYT)-> LAU 2024: GISCO codes PL_<13 digits> carry the voivodeship in digits 5-6, the powiat in
                         10-11 and the gmina number in 12-13 (= TERYT digits 1-6); name checked
-  NUTS3 subregions: not published; summing gminas would miss the answers below the gmina threshold -> 'no data'.
+  NUTS3 subregions: not published by GUS. Sum of the gmina figures of each subregion (user decision 2026-11-25,
+                        QUESTIONS.md Q51): exact for the totals and the large groups, but an answer given by fewer
+                        than 10 persons in a gmina is absent there, so small dispersed groups are undercounted (religion:
+                        they stay in "Not published (below threshold)"). Shares are recomputed from the sums. Every
+                        gmina must map to one NUTS 3 (official LAU 2024 -> NUTS 2024 table) and every subregion must
+                        have all its gminas, or it stays 'no data'. The panel says so (note.gus2021_nuts3_sum).
 Regions of those levels without data get 'no data' (validator coverage), as for the other LAU sources.
 
 Writes data/processed/polska_gus_census2021.parquet.
@@ -308,6 +313,35 @@ def targets(gminas: dict[str, str], voivs: dict[str, str], reg: pd.DataFrame,
     return gt, vt
 
 
+def nuts3_sums(rows: list[dict], lau_to_nuts3: dict[str, str], reg: pd.DataFrame) -> list[dict]:
+    """NUTS 3 rows as the sum of their gminas' published figures (Q51); category order of the country rows."""
+    df = pd.DataFrame([r for r in rows if r["level"] == "LAU"])
+    if df.empty:
+        return []
+    df["nuts3"] = df["region_id"].map(lau_to_nuts3)
+    if df["nuts3"].isna().any():
+        raise ValueError(f"gminas without NUTS 3: {sorted(df.loc[df['nuts3'].isna(), 'region_id'].unique())[:5]}")
+    lau = reg[(reg["boundary_version"] == "LAU2024") & reg["region_id"].str.startswith("PL_")]["region_id"]
+    members: dict[str, set] = {}
+    for rid in lau:
+        members.setdefault(lau_to_nuts3[rid], set()).add(rid)
+    order = {(r["variable"], r["category"]): i for i, r in enumerate(rows) if r["level"] == "NUTS0"}
+    out = []
+    for (n3, variable), g in df.groupby(["nuts3", "variable"], sort=True):
+        if set(g["region_id"]) != members[n3]:
+            print(f"{variable} {n3}: not every gmina has data -> 'no data'")
+            continue
+        sums = g.groupby("category", sort=False)["value"].sum()
+        sums = sums[sums > 0]
+        sums = sums.loc[sorted(sums.index, key=lambda c: order.get((variable, c), len(order)))]
+        denom = sums.sum()
+        layer = g["layer"].iloc[0]
+        out += [dict(region_id=n3, level="NUTS3", boundary_version="NUTS2024", year=YEAR, layer=layer,
+                     variable=variable, category=cat, value=int(v), share=v / denom, source_id=SOURCE_ID)
+                for cat, v in sums.items()]
+    return out
+
+
 def transform() -> pd.DataFrame:
     reg, lau_to_nuts3 = catalog()
     rows = []
@@ -338,6 +372,7 @@ def transform() -> pd.DataFrame:
     rows += religion_rows(nat["PL"], country)
     rows += [r for c, b in voi.items() if c in vt for r in religion_rows(b, vt[c])]
     rows += [r for c, b in gmi.items() for r in religion_rows(b, gt[c])]
+    rows += nuts3_sums(rows, lau_to_nuts3, reg)
 
     covered = {(r["variable"], r["region_id"]) for r in rows}
     gaps = []
