@@ -1,0 +1,588 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,Eestlased,932603.0,0.685362062693598,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,Venelased,276125.0,0.20292192879635787,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,ukrainlased,75250.0,0.055300589015576024,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,valgevenelased,11477.0,0.008434350300754366,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,soomlased,8059.0,0.005922490988392388,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,tatarlased,2148.0,0.0015785470459196984,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,lätlased,4272.0,0.003139456694678283,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,poolakad,1928.0,0.001416870905276154,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,juudid,1951.0,0.001433773410888888,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,leedulased,2100.0,0.0015432722515974706,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,sakslased,2983.0,0.002192181488816788,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,armeenlased,1889.0,0.0013882101348893438,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,aserbaidžaanid,1975.0,0.0014514108080500021,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),32587.0,0.023947910887050842,estonia/stat_register
+EE,NUTS0,NUTS2024,2026,culture,ethnicity,Rahvus teadmata,5398.0,0.003966944578153879,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,Eestlased,932603.0,0.685362062693598,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,Venelased,276125.0,0.20292192879635787,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,ukrainlased,75250.0,0.055300589015576024,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,valgevenelased,11477.0,0.008434350300754366,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,soomlased,8059.0,0.005922490988392388,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,tatarlased,2148.0,0.0015785470459196984,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,lätlased,4272.0,0.003139456694678283,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,poolakad,1928.0,0.001416870905276154,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,juudid,1951.0,0.001433773410888888,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,leedulased,2100.0,0.0015432722515974706,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,sakslased,2983.0,0.002192181488816788,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,armeenlased,1889.0,0.0013882101348893438,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,aserbaidžaanid,1975.0,0.0014514108080500021,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),32587.0,0.023947910887050842,estonia/stat_register
+EE00,NUTS2,NUTS2024,2026,culture,ethnicity,Rahvus teadmata,5398.0,0.003966944578153879,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,Eestlased,390051.0,0.6049572087511904,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,Venelased,155742.0,0.24155109358860224,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,ukrainlased,47453.0,0.07359815620744527,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,valgevenelased,7514.0,0.011653984905964719,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,soomlased,4082.0,0.006331057544070799,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,tatarlased,1457.0,0.00225976257758725,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,lätlased,2077.0,0.003221363674432888,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,poolakad,1212.0,0.0018797750473821186,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,juudid,1670.0,0.002590119083439058,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,leedulased,1394.0,0.0021620514983916447,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,sakslased,1651.0,0.002560650662729272,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,armeenlased,1446.0,0.002242701912965795,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,1605.0,0.0024893060652213697,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),24051.0,0.03730236771005556,estonia/stat_register
+EE_0037,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,3353.0,0.005200400770521653,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,Eestlased,8128.0,0.975750300120048,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,Venelased,42.0,0.005042016806722689,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,ukrainlased,47.0,0.005642256902761105,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,valgevenelased,5.0,0.0006002400960384153,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,soomlased,21.0,0.0025210084033613447,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,lätlased,7.0,0.0008403361344537816,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,poolakad,1.0,0.00012004801920768308,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,leedulased,2.0,0.00024009603841536616,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,sakslased,7.0,0.0008403361344537816,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,armeenlased,1.0,0.00012004801920768308,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,2.0,0.00024009603841536616,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),58.0,0.006962785114045618,estonia/stat_register
+EE_0039,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,9.0,0.0010804321728691477,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,Eestlased,26741.0,0.2090626930083106,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,Venelased,86153.0,0.6735491638586808,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,ukrainlased,6718.0,0.05252171465651362,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,valgevenelased,2629.0,0.020553674878233744,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,soomlased,977.0,0.007638242813250045,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,tatarlased,460.0,0.0035963067493296015,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,lätlased,315.0,0.002462688317475705,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,poolakad,343.0,0.002681593945695768,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,juudid,123.0,0.0009616211525381326,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,leedulased,272.0,0.0021265118169948947,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,sakslased,375.0,0.002931771806518697,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,armeenlased,180.0,0.0014072504671289745,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,116.0,0.0009068947454831169,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),2215.0,0.017316998803837105,estonia/stat_register
+EE_0045,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,292.0,0.0022828729800092253,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,Eestlased,23702.0,0.8935384151398628,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,Venelased,1635.0,0.06163763854331599,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,ukrainlased,742.0,0.02797255522883209,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,valgevenelased,48.0,0.0018095453517303778,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,soomlased,111.0,0.004184573625876499,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,tatarlased,10.0,0.0003769886149438287,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,lätlased,20.0,0.0007539772298876574,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,poolakad,4.0,0.00015079544597753147,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,juudid,3.0,0.00011309658448314861,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,leedulased,10.0,0.0003769886149438287,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,sakslased,33.0,0.0012440624293146346,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,armeenlased,12.0,0.00045238633793259444,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,3.0,0.00011309658448314861,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),134.0,0.005051647440247304,estonia/stat_register
+EE_0050,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,59.0,0.0022242328281685893,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,Eestlased,27002.0,0.9130625908768133,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,Venelased,667.0,0.022554357014844623,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,ukrainlased,1317.0,0.04453386535015048,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,valgevenelased,48.0,0.0016231021539918169,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,soomlased,170.0,0.005748486795387685,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,tatarlased,1.0,3.381462820816285e-05,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,lätlased,35.0,0.0011835119872856997,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,poolakad,21.0,0.0007101071923714199,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,juudid,1.0,3.381462820816285e-05,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,leedulased,13.0,0.0004395901667061171,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,sakslased,29.0,0.0009806242180367226,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,armeenlased,12.0,0.0004057755384979542,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,3.0,0.00010144388462448855,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),157.0,0.005308896628681567,estonia/stat_register
+EE_0052,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,97.0,0.0032800189361917964,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,Eestlased,17577.0,0.8701485148514851,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,Venelased,1362.0,0.06742574257425743,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,ukrainlased,711.0,0.035198019801980195,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,valgevenelased,72.0,0.0035643564356435645,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,soomlased,88.0,0.004356435643564357,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,tatarlased,19.0,0.0009405940594059406,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,lätlased,29.0,0.0014356435643564356,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,poolakad,6.0,0.000297029702970297,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,juudid,3.0,0.0001485148514851485,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,leedulased,29.0,0.0014356435643564356,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,sakslased,33.0,0.0016336633663366336,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,armeenlased,1.0,4.950495049504951e-05,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,1.0,4.950495049504951e-05,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),182.0,0.00900990099009901,estonia/stat_register
+EE_0056,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,87.0,0.004306930693069307,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,Eestlased,49501.0,0.8489427018127562,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,Venelased,4664.0,0.0799876519919738,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,ukrainlased,2618.0,0.04489872918417397,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,valgevenelased,206.0,0.0035329022963864927,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,soomlased,381.0,0.006534154247200261,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,tatarlased,26.0,0.0004459002898351884,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,lätlased,77.0,0.001320550858358058,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,poolakad,47.0,0.0008060505239328406,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,juudid,11.0,0.0001886501226225797,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,leedulased,56.0,0.0009604006242604058,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,sakslased,53.0,0.000908950590817884,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,armeenlased,18.0,0.00030870020065513045,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,27.0,0.00046305030098269564,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),420.0,0.007203004681953043,estonia/stat_register
+EE_0060,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,204.0,0.003498602274091478,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,Eestlased,21746.0,0.9363992593549498,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,Venelased,711.0,0.03061619945743444,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,ukrainlased,513.0,0.022090169228781813,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,valgevenelased,18.0,0.000775093657150239,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,soomlased,54.0,0.002325280971450717,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,tatarlased,10.0,0.0004306075873056883,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,lätlased,27.0,0.0011626404857253585,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,poolakad,1.0,4.3060758730568835e-05,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,leedulased,6.0,0.000258364552383413,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,sakslased,24.0,0.001033458209533652,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,armeenlased,1.0,4.3060758730568835e-05,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,4.0,0.00017224303492227534,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),76.0,0.0032726176635232314,estonia/stat_register
+EE_0064,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,32.0,0.0013779442793782027,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,Eestlased,75810.0,0.8712290984313049,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,Venelased,4934.0,0.056702867321726136,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,ukrainlased,3887.0,0.04467045911624432,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,valgevenelased,228.0,0.0026202378900189623,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,soomlased,461.0,0.0052979371372751825,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,tatarlased,48.0,0.0005516290294776763,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,lätlased,242.0,0.0027811296902832843,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,poolakad,80.0,0.0009193817157961271,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,juudid,16.0,0.00018387634315922543,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,leedulased,88.0,0.0010113198873757398,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,sakslased,132.0,0.0015169798310636098,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,armeenlased,39.0,0.00044819858645061194,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,14.0,0.00016089180026432223,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),729.0,0.008377865885192208,estonia/stat_register
+EE_0068,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,307.0,0.0035281273343676376,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,Eestlased,31169.0,0.9239913437879821,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,Venelased,1031.0,0.030563543118015,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,ukrainlased,850.0,0.02519787744938191,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,valgevenelased,71.0,0.0021047638810660183,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,soomlased,136.0,0.004031660391901106,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,tatarlased,8.0,0.00023715649364124152,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,lätlased,43.0,0.0012747161533216732,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,poolakad,13.0,0.00038537930216701747,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,juudid,3.0,8.893368511546556e-05,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,leedulased,16.0,0.00047431298728248304,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,sakslased,51.0,0.0015118726469629147,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,armeenlased,15.0,0.00044466842557732783,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,15.0,0.00044466842557732783,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),223.0,0.006610737260249607,estonia/stat_register
+EE_0071,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,89.0,0.002638365991758812,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,Eestlased,30178.0,0.9573934837092731,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,Venelased,174.0,0.005520129437517845,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,ukrainlased,640.0,0.02030392436788173,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,valgevenelased,11.0,0.00034897370007296724,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,soomlased,124.0,0.003933885346277085,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,tatarlased,4.0,0.00012689952729926082,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,lätlased,18.0,0.0005710478728466736,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,poolakad,9.0,0.0002855239364233368,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,juudid,1.0,3.1724881824815205e-05,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,leedulased,10.0,0.000317248818248152,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,sakslased,49.0,0.001554519209415945,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,5.0,0.000158624409124076,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),135.0,0.004282859046350052,estonia/stat_register
+EE_0074,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,163.0,0.005171155737444878,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,Eestlased,137559.0,0.8345760655240406,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,Venelased,13913.0,0.0844107386622175,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,ukrainlased,6603.0,0.040060670408008495,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,valgevenelased,383.0,0.0023236766267253147,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,soomlased,1090.0,0.0066130744729258305,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,tatarlased,78.0,0.0004732291824662521,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,lätlased,355.0,0.002153799484301532,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,poolakad,147.0,0.0008918549977248597,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,juudid,99.0,0.0006006370392840892,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,leedulased,141.0,0.0008554527529197634,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,sakslased,404.0,0.0024510844835431518,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,armeenlased,132.0,0.0008008493857121189,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,167.0,0.0010131958137418475,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),3420.0,0.0207492795389049,estonia/stat_register
+EE_0079,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,334.0,0.002026391627483695,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,Eestlased,21081.0,0.7797958126803285,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,Venelased,3067.0,0.11344972996966783,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,ukrainlased,1130.0,0.041799215802323,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,valgevenelased,158.0,0.005844492121032774,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,soomlased,81.0,0.002996226973440852,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,tatarlased,14.0,0.0005178663904712584,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,lätlased,854.0,0.03158984981874676,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,poolakad,17.0,0.0006288377598579566,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,juudid,10.0,0.00036990456462232746,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,leedulased,24.0,0.0008877709550935859,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,sakslased,59.0,0.002182436931271732,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,armeenlased,15.0,0.0005548568469334912,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,8.0,0.00029592365169786193,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),377.0,0.013945402086261745,estonia/stat_register
+EE_0081,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,139.0,0.005141673448250351,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,Eestlased,41557.0,0.9318130857886003,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,Venelased,1023.0,0.022938248351944034,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,ukrainlased,1244.0,0.02789362751692901,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,valgevenelased,54.0,0.0012108166285483655,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,soomlased,215.0,0.004820843984035159,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,tatarlased,11.0,0.0002466478317413337,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,lätlased,73.0,0.0016368447015561237,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,poolakad,15.0,0.00033633795237454595,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,juudid,6.0,0.0001345351809498184,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,leedulased,31.0,0.0006950984349073949,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,sakslased,41.0,0.0009193237364904256,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,armeenlased,16.0,0.00035876048253284903,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,3.0,6.72675904749092e-05,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),230.0,0.005157181936409704,estonia/stat_register
+EE_0084,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,79.0,0.001771379882505942,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,Eestlased,30801.0,0.9279925280949655,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,Venelased,1007.0,0.03033954987797897,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,ukrainlased,777.0,0.023409960531469376,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,valgevenelased,32.0,0.0009641167786448133,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,soomlased,68.0,0.0020487481546202285,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,tatarlased,2.0,6.0257298665300834e-05,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,lätlased,100.0,0.0030128649332650417,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,poolakad,12.0,0.000361543791991805,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,juudid,5.0,0.00015064324666325208,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,leedulased,8.0,0.00024102919466120333,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,sakslased,42.0,0.0012654032719713174,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,armeenlased,1.0,3.0128649332650417e-05,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,aserbaidžaanid,2.0,6.0257298665300834e-05,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,Other ethnic nationalities (not listed separately),180.0,0.005423156879877075,estonia/stat_register
+EE_0087,county,EHAK2017,2026,culture,ethnicity,Rahvus teadmata,154.0,0.004639811997228164,estonia/stat_register
+EL,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FR,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HR,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BA,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CY,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AL,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LU,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LV,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ME,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IE,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IS,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IT,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+MK,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+MT,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LI,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LT,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RS,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SI,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+UA,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SK,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+XK,NUTS0,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT34,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG34,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BA01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE24,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE25,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BA02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BA03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE10,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE34,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BE35,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT13,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AL01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AL02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AT32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+AL03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+BG33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL63,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DED4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DED5,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL43,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL64,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEE0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL51,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEF0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL65,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEA3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL52,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEA4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEG0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL53,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEA5,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK05,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL54,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEB1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEB2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL61,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEB3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEC0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL62,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DED2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DK03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+EL30,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE92,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE24,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE27,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE30,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE93,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE25,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEA2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE26,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE40,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE50,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE60,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE94,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DEA1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE13,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ05,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE71,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE72,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE14,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ06,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE73,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ07,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH05,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ08,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE80,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH06,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CH07,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE91,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CY00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+CZ01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+DE12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRB0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRF1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRE1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRI1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRF2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRE2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRI2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRF3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRC1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRG0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRC2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FR10,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRD1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRH0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRI3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRD2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES52,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES24,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI19,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI1B,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI1C,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI1D,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FI20,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES30,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES53,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES13,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES61,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES62,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES63,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES64,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES70,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES43,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ES51,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITI3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITC4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LT02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LU00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITI4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LI00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LV00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+LT01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ME00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+MK00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+MT00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF5,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL13,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITH3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IS00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITF6,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITH4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITC1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITG1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITC2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL34,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITH5,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITG2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL35,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL36,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITC3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITH1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITI1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITH2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NL42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+ITI2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IE06,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRK2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRL0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRJ1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRM0,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRY1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRY2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRY3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRY4,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRJ2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRY5,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IE04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+IE05,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HR03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HR05,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HR06,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HU11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+FRK1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+HR02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL92,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL51,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL62,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT15,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL52,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL63,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL61,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT19,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT1A,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL71,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT1B,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL72,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL81,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL82,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL84,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL91,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PL43,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO08,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO09,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO0A,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO0B,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO06,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+NO07,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SK04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR90,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR72,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR81,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR10,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR82,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRA1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR83,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRA2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRB1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRB2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRC1,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SI03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRC2,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SI04,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TRC3,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR51,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR52,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SK01,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR61,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SK02,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR62,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SK03,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR63,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+TR71,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE33,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT1C,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO41,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT1D,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT20,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO42,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RS11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+PT30,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE23,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE32,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RS12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO11,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RS21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+SE31,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO12,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RS22,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+RO21,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register
+XK00,NUTS2,NUTS2024,2026,culture,ethnicity,no data,,,estonia/stat_register

@@ -35,7 +35,8 @@ publication") are never filled: when a region has suppressed items but its total
 items are kept and the explicit residual "Not published (too uncertain)" = published total - sum of the published
 items is added; then share = value / published total (QUESTIONS.md Q16 = B). A region whose total is suppressed
 (or whose rounded published items exceed the total) gets 'no data'. All other NUTS2024 / LAU2024 / EHAK2017 regions of those levels get 'no data'
-(country of birth: 'no data' at every level except county).
+(country of birth: 'no data' at every level except county; ethnicity: 'no data' at country and county level,
+where the newer register figures of transform_stat_estonia_register.py are used, QUESTIONS.md Q48).
 
 Writes data/processed/estonia_stat_census2021.parquet and the .labels_en.json sidecar.
 """
@@ -69,7 +70,9 @@ GAP_LEVELS = {("NUTS2024", "NUTS0"), ("NUTS2024", "NUTS2"), ("NUTS2024", "NUTS3"
 ALL_LEVELS = frozenset({"NUTS0", "NUTS2", "NUTS3", "LAU", "county"})
 # table -> (layer, variable, English labels of items excluded from the partition, rounded figures, levels used)
 TABLES = {
-    "RL21429": ("culture", "ethnicity", set(), False, ALL_LEVELS),
+    # Ethnicity at country and county level comes from the newer population register (RV0222U,
+    # transform_stat_estonia_register.py; QUESTIONS.md Q48): the census keeps NUTS 3 and the municipalities.
+    "RL21429": ("culture", "ethnicity", set(), False, frozenset({"NUTS3", "LAU"})),
     "RL21434": ("language", "mother_tongue", set(), False, ALL_LEVELS),
     "RL21452": ("religion", "religion", {"Feels an affiliation to a religion"}, True, ALL_LEVELS),
     "RL21422": ("culture", "citizenship", set(), False, ALL_LEVELS),

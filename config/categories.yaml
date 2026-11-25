@@ -5933,6 +5933,53 @@ estonia/stat_census2021:
   - en: Not published (too uncertain)
     original: Not published (too uncertain)
     status: ok
+estonia/stat_register:
+  ethnicity:
+  - en: Estonians
+    original: Eestlased
+    status: ok
+  - en: Other ethnic nationalities (not listed separately)
+    original: Other ethnic nationalities (not listed separately)
+    status: ok
+  - en: Ethnic nationality unknown
+    original: Rahvus teadmata
+    status: ok
+  - en: Russians
+    original: Venelased
+    status: ok
+  - en: Armenians
+    original: armeenlased
+    status: ok
+  - en: Azerbaijanis
+    original: aserbaidžaanid
+    status: ok
+  - en: Jews
+    original: juudid
+    status: ok
+  - en: Lithuanians
+    original: leedulased
+    status: ok
+  - en: Latvians
+    original: lätlased
+    status: ok
+  - en: Poles
+    original: poolakad
+    status: ok
+  - en: Germans
+    original: sakslased
+    status: ok
+  - en: Finns
+    original: soomlased
+    status: ok
+  - en: Tatars
+    original: tatarlased
+    status: ok
+  - en: Ukrainians
+    original: ukrainlased
+    status: ok
+  - en: Belorussians
+    original: valgevenelased
+    status: ok
 europa/eurostat_cens_21cob_r3:
   country_of_birth:
   - en: Afghanistan

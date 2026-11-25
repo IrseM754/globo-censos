@@ -371,6 +371,29 @@
    ]
   },
   {
+   "source_id": "estonia/stat_register",
+   "title": "Statistics Estonia — population by ethnic nationality and county, 1 January 2026 (RV0222U)",
+   "downloaded": "2026-11-25",
+   "licence": "Creative Commons BY-SA 4.0 — \"Statistics Estonia's open data can be shared under Creative Commons (CC) licence BY-SA 4.0\" (statement on https://andmed.stat.ee/en/stat). Source cited as: Statistics Estonia, population statistics. Derived data from this source are shared under the same licence.",
+   "reference": "1 January 2026 (annual population figures of Statistics Estonia, compiled from the population register). Shown as \"population register, 1 Jan 2026\" (QUESTIONS.md Q11, Q48), never as a census.",
+   "raw_versioned": true,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "county"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "EHAK2017",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "europa/eurostat_cens_21cob_r3",
    "title": "Eurostat — cens_21cob_r3: Population by country of birth, age groups and NUTS 3 region (Census 2021)",
    "downloaded": "2026-11-17 (dataset updated by Eurostat on 2025-05-21)",
@@ -1296,7 +1319,7 @@
    "downloaded": "2026-11-25",
    "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright). Attribution: \"Source: NISRA, Census 2021\".",
    "url": "https://build.nisra.gov.uk/en/standard/DT-0021",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "uk/ons_geography",
