@@ -644,3 +644,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Validador verde (hook) en los commits; pytest 228/228 (tras Lituania) + tests nuevos de Eslovenia; web `npm test` 66/66; `europe_NUTS0` de desarrollo regenerado (LT y SI aparecen en sus modos).
 - Problemas: ninguno serio. Las erratas inglesas del codelist lituano («Sakartwell», «Populationwith…») se corrigen en el transform. Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: U2 Moldavia (implementar el RPL 2024, la siguiente), U2 Georgia, Feroe, Chequia/Eslovaquia, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
+
+### 2026-11-25 04:34 → 05:10 — turno nocturno (tarea programada) · 2 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q51, Q52, Q53 siguen ABIERTAS; nueva Q54, no bloquea, avisada por notify.ps1).
+- **Fase 5d · U2 Moldavia** (hecha, `ed17765`): censo RPL 2024 de la BNS (etnia, lengua materna, lengua habitual 3+, religión) en recuentos por raion; sustituye al censo 2014, cuyo pipeline se retira (`git rm`). Arreglo de paleta: «Old Believers» pasa a la familia ortodoxa (antes caía en «Believer»; afecta también a Letonia/Estonia). Q54 sobre las etiquetas inglesas nuevas («Romi/Țigani» → Roma).
+- **Fase 5d · U2 Georgia** (hecha, `1848091`): censo 2024 de Geostat (14 nov 2024) por región: etnia, lengua materna y religión, ediciones en/ka, recuentos completos; sustituye al censo 2014 (pipeline retirado). Tarea nueva `[ ]`: nivel municipal de Georgia con las mismas tablas (geometría COD-AB admin 2).
+- Validador verde (hook) en los commits; pytest 231/231; web `npm test` 66/66; `europe_ADM1` de desarrollo regenerado.
+- Problemas: ninguno serio. openpyxl en modo `read_only` se colgaba con el xlsx de la BNS (dimensiones de hoja infladas) → se lee en modo normal. No se empezó una tercera tarea para no solaparse con la sesión de las 05:30. Vista previa en el navegador no probada. `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Estado: quedan `[ ]` libres: U2 Georgia municipios (la siguiente), Feroe, Chequia/Eslovaquia, U3, U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE.
