@@ -61,6 +61,10 @@ sources:
     - kind: hash   # SCB table list of BE0101E (country of birth) with update timestamps; a new year adds/updates tables
       url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101E
       note: new SCB population-by-country-of-birth release (each February; citizenship tables of BE0101F in March)
+  norge/ssb:
+    - kind: hash   # table 11366 metadata: its year list grows with each 1 January release
+      url: https://data.ssb.no/api/v0/en/table/11366
+      note: new SSB population-by-citizenship year (each spring)
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json

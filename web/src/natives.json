@@ -487,6 +487,17 @@
    "unranked": []
   }
  },
+ "norge/ssb": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Norway"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

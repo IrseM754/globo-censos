@@ -920,6 +920,31 @@
    ]
   },
   {
+   "source_id": "norge/ssb",
+   "title": "SSB (Statistics Norway) — population by citizenship, 1 January 2026",
+   "downloaded": "2026-11-26",
+   "reference": "1 January 2026 (persons registered as residents in Norway).",
+   "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
+   "url": "https://data.ssb.no/api/v0/en/table/11366",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "polska/gus_census2021",
    "title": "GUS — National Population and Housing Census 2021 (NSP 2021): national-ethnic identity, language used at home, religious denomination (Statistics Poland)",
    "downloaded": "2026-11-19",
@@ -1480,6 +1505,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "italia/istat_rcs",
+   "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)",
+   "downloaded": "2026-11-26",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
+   "reference": "1 January 2025. Whole resident population (Italian citizens included), from the municipal population registers made consistent with the permanent population census. Newest year with a breakdown by country on the download date (for 1 January 2026 only foreign residents by sex and age are published so far).",
+   "raw_versioned": true
+  },
+  {
    "source_id": "jersey/statsjersey_census2021",
    "title": "Statistics Jersey — Census 2021, parish profiles",
    "reference": "census day 21 March 2021 (Jersey residents, including those absent on census day).",
@@ -1529,6 +1562,14 @@
    "downloaded": "2026-11-25",
    "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright). Attribution: \"Source: NISRA, Census 2021\".",
    "url": "https://build.nisra.gov.uk/en/standard/DT-0021",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "uk/nomis_aps_nm17",
+   "title": "ONS Annual Population Survey via Nomis (NM_17_5): UK-born / UK-national shares by local authority",
+   "downloaded": "2026-11-26",
+   "licence": "Open Government Licence v3.0; source: Office for National Statistics, Annual Population Survey, via Nomis.",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.csv?geography=TYPE424&date=latest&variable=861%2C862%2C863%2C864%2C881%2C882%2C883%2C884&measures=20599%2C21001%2C21002%2C21003&select=date_name%2Cgeography_code%2Cgeography_name%2Cvariable%2Cvariable_name%2Cmeasures%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name",
    "raw_versioned": true
   },
   {

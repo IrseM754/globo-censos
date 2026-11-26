@@ -97,7 +97,22 @@ candidates:
   - {country: AT, modes: [birthplace, nationality], source: "Statistik Austria, population by citizenship and country of birth", status: unknown}
   - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
   - {country: EL, modes: [birthplace, nationality], source: "ELSTAT estimates or registers newer than the 2021 census", status: unknown}
-  - {country: "NO", modes: [birthplace, nationality], source: "SSB, immigrants by country of birth and citizenship by municipality", status: unknown}
+  - country: "NO"
+    modes: [nationality]
+    source: SSB StatBank table 11366, population by citizenship (M)
+    url: https://www.ssb.no/en/statbank/table/11366/
+    reference: 2026-01-01
+    level: country, counties (NUTS 3), municipalities
+    status: done
+    searched: SSB PxWeb API v2 table search (citizenship, country background, born abroad; 2026-11-26)
+  - country: "NO"
+    modes: [birthplace]
+    source: SSB tables 05185 (foreign-born by single country, whole country) and 07109 (foreign-born by world region, municipalities, without the Norwegian-born)
+    url: https://www.ssb.no/en/statbank/table/05185/
+    reference: 2026-01-01
+    level: country (single countries); municipalities (world regions only)
+    status: todo
+    searched: SSB PxWeb API v2 table search (2026-11-26); no table with every country of birth and the Norwegian-born by region; whole-country version would need 05185 plus 12548 (Norwegian-born)
   - {country: DK, modes: [birthplace, nationality], source: "Statistics Denmark, origin and citizenship by municipality (quarterly)", status: unknown}
   - {country: CH, modes: [birthplace, nationality, language, religion], source: "BFS STATPOP and structural survey (newer editions)", status: unknown}
   - {country: IE, modes: [birthplace, nationality], source: "CSO population estimates by nationality", status: unknown}

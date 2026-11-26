@@ -1251,11 +1251,11 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (SSB), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (11)"
+     "source_id": "norge/ssb",
+     "levels": "LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15)"
     }
    ]
   },

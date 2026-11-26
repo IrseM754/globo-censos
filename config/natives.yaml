@@ -119,6 +119,8 @@ sources:
   sverige/scb:
     country_of_birth: {native: ["Sweden"]}
     citizenship_country: {native: ["Swedish citizenship"]}
+  norge/ssb:
+    citizenship_country: {native: ["Norway"]}
   slovensko/susr_register:
     country_of_birth: {native: ["Slovenská republika"]}
     citizenship_country: {native: ["Slovenská republika"]}
