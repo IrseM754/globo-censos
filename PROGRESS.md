@@ -772,3 +772,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Italia** (`54927a1`): **ATASCADA** — no hay forma de descargar por script la lista oficial ISTAT de nombres ingleses de países (zip 404, SITUAS solo con JavaScript); notas para retomarla en una sesión interactiva.
 - Problemas: el arranque del servidor de desarrollo para verificar en el navegador fue denegado → Alemania sin verificación visual (validador, tests y `tsc` en verde).
 - Siguiente: F3; Austria, Portugal, Grecia, Suiza, Irlanda, Chequia… (Fase 0c).
+
+### 2026-11-26 00:00 – 04:25 · sesión interactiva nocturna (en paralelo con el turno programado) — todo posterior al checkpoint 5568e7c
+- Pedido del usuario antes de dormir: avanzar lo máximo, dejar las preguntas para mañana; misma escala para país de nacimiento (S1) y paleta más variada (S2), ambas hechas antes del checkpoint. Lo que sigue es lo que el usuario revisará.
+- **Datos más recientes (Q58), Fase 0c**: España INE ECP 1 ene 2026 (`06819f7`, test + sonda), Países Bajos CBS StatLine 1 ene 2026 (`2aeed18`), Suecia SCB 31 dic 2025 (`67ecbac`), Noruega SSB 1 ene 2026 (`aedabac`), Islandia Hagstofa 1 ene 2026 (`209f29b`), **Dinamarca** DST: ciudadanía por municipio a 1 oct 2026 + país de nacimiento nacional a 1 ene 2026 (`fd10154`, con la config compartida de Islandia).
+- Decisiones tomadas (reversibles, documentadas en cada script): categorías residuales de CBS como publicadas; tolerancia de SCB por su ruido CKM (máx. 100 personas o 1 %); NUTS 3 de Islandia = sumas de municipios (capital = números 0xxx/1xxx, comprobado contra Eurostat); Dinamarca usa el trimestre más nuevo (el texto del tooltip lo nombra y `EXPECTED_QUARTER` obliga a revisarlo).
+- **Preguntas nuevas**: **Q63** (Bélgica: be.STAT con página antibot, descarga manual o alternativa) → Bélgica BLOQUEADA; **Q64** (Países Bajos: herkomstland como variante de Etnicidad). Aviso enviado.
+- **Sin avance**: Rusia (Rosstat inaccesible: 429, CA no confiable, conexiones cortadas; no se esquiva nada); Bielorrusia (censo 2019) y Ucrania (censo 2001) ya tienen su dato oficial más nuevo con estas variables.
+- Problemas: la API de DST cayó un rato (todos los clientes) y luego volvió; `test_check_updates` falla solo por fuentes del turno nocturno sin sonda (`france/insee_rp2023`, `osterreich/statistik_austria_bevstand`, `italia/istat_rcs`, `uk/nomis_aps_nm17`).
+- Siguiente: Luxemburgo, Malta, Liechtenstein, Chipre; padrón municipal de España; país de nacimiento nacional de Noruega (05185); Rusia vía Internet Archive más adelante.
