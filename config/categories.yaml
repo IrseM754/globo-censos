@@ -13286,6 +13286,36 @@ europa/eurostat_migr_pop1ctz:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Czechoslovakia
+    original: Czechoslovakia
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Monaco
+    original: Monaco
+    status: ok
+  - en: North Korea
+    original: North Korea
+    status: ok
+  - en: Others
+    original: Others
+    status: ok
+  - en: Papua New Guinea
+    original: Papua New Guinea
+    status: ok
+  - en: San Marino
+    original: San Marino
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Tonga
+    original: Tonga
+    status: ok
 europa/eurostat_migr_pop3ctb:
   country_of_birth:
   - en: Afghanistan
@@ -13905,6 +13935,51 @@ europa/eurostat_migr_pop3ctb:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: Anguilla
+    original: Anguilla
+    status: ok
+  - en: Cayman Islands
+    original: Cayman Islands
+    status: ok
+  - en: Federated States of Micronesia
+    original: Federated States of Micronesia
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Isle of Man
+    original: Isle of Man
+    status: ok
+  - en: Jersey
+    original: Jersey
+    status: ok
+  - en: Others
+    original: Others
+    status: ok
+  - en: Palau
+    original: Palau
+    status: ok
+  - en: Pitcairn Islands
+    original: Pitcairn Islands
+    status: ok
+  - en: Saint Barthélemy
+    original: Saint Barthélemy
+    status: ok
+  - en: Saint Helena, Ascension and Tristan da Cunha
+    original: Saint Helena, Ascension and Tristan da Cunha
+    status: ok
+  - en: Serbia and Montenegro
+    original: Serbia and Montenegro
+    status: ok
+  - en: Timor-Leste
+    original: Timor-Leste
+    status: ok
+  - en: Turks and Caicos Islands
+    original: Turks and Caicos Islands
+    status: ok
+  - en: Wallis and Futuna
+    original: Wallis and Futuna
     status: ok
 faroe/hagstova_census2011:
   citizenship_country:

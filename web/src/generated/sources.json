@@ -632,7 +632,7 @@
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "reference": "1 January 2025 (newest year published for the requested countries).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -653,7 +653,7 @@
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "reference": "1 January 2025 (newest year published for the requested countries).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth"
    ],

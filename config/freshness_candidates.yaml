@@ -193,4 +193,13 @@ candidates:
     level: country only (whole population, Hungarians included); NUTS 2/3 and settlements keep the 2021/2022 census
     status: done
     searched: "KSH STADAT (2026-11-26): 22.1.1.23 foreign citizens by citizenship, 1 Jan 2026, lists only 11 citizenships plus continent totals ('of which' rows, not a partition), foreign residents only; 22.1.2.17 foreign citizens by county, 1 Jan 2026, totals only (no citizenship breakdown); 22.1.1.24 foreign-born Hungarian citizens only. Eurostat migr_pop1ctz/migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown; partition = TOTAL exactly"
+  - country: RO
+    modes: [nationality, birthplace]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from INS)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population, Romanians included); NUTS 2/3 and LAU keep the 2021 census
+    status: done
+    searched: "INS TEMPO full matrix list (2026-11-26): no resident population by citizenship or country of birth by country; POP105B (resident population on 1 January by human development index of the country of citizenship) gives HDI groups only; POP309C/POP310C/POP310D are migration flows, not stocks. Eurostat migr_pop1ctz/migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown (200 citizenships, 223 countries of birth)"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}

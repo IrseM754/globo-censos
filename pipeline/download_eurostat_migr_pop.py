@@ -23,7 +23,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
-COUNTRIES = ["HU"]   # Hungary: KSH publishes only 11 citizenships and no countries of birth for 1 Jan 2026 (Phase 0c)
+# Each country is added after checking its national statistical office (PROGRESS.md, Phase 0c):
+#   HU: KSH publishes only 11 citizenships and no countries of birth for 1 Jan 2026.
+#   RO: INS TEMPO has no population by citizenship or country of birth by country (POP105B groups citizenships
+#       by human development index only).
+COUNTRIES = ["HU", "RO"]
 DATASETS = {
     "migr_pop1ctz": ("citizen", "Population on 1 January by age group, sex and citizenship", "citizenship_country"),
     "migr_pop3ctb": ("c_birth", "Population on 1 January by age group, sex and country of birth", "country_of_birth"),
