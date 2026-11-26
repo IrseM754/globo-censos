@@ -406,3 +406,8 @@ candidates:
     level: census division (2021 Census on the map)
     status: none-newer
     searched: "2026-11-26: the 2026 Census publishes Language on 8 Sep 2027 and Immigration, place of birth, and citizenship plus Ethnocultural and religious diversity on 27 Oct 2027 (only population and dwelling counts come earlier, 10 Feb 2027). StatCan's annual demographic estimates give non-permanent residents and immigrants as counts by type, not by country, ethnicity, language or religion; IRCC admissions by country are flows, not population stocks. Nothing newer than the 2021 Census with these breakdowns by province or census division until the 2026 Census releases (probe on the schedule PDF in update_checks.yaml)."
+  - country: UA
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "State Statistics Service of Ukraine, All-Ukrainian Population Census 2001 stays the newest breakdown (no census since; religion was never asked)"
+    status: none-newer
+    searched: "2026-11-26: stat.gov.ua publications and news: since 2022 the population is only estimated as a total for government-controlled territory (with the Institute of Demography, from mobile-operator and register data; latest mid-2026), with no nationality, ethnicity, language or country-of-birth breakdown and no regional tables. State Migration Service (dmsu.gov.ua, 'Statistical data', newest quarterly report 2026_6.pdf, downloaded and read): about 37 numbered activity indicators (applications, permits and documents issued) for the whole country, no stock of foreign residents by citizenship or by oblast. No official source of religious affiliation of the population"
