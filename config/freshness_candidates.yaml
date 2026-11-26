@@ -243,4 +243,28 @@ candidates:
     level: country only; counties and municipalities keep the 2021 census
     status: done
     searched: "Official Statistics Portal SDMX dataflow list (2026-11-26): the three S3R167 dataflows were last renewed on 7 May 2026 with 1 January 2026 as the latest year (on the map); 1 January 2027 is not due before spring 2027. None of the other S3R167 dataflows (M3010202/03/05/06/10/13/14/24/319/320, 210_1) crosses an administrative unit with ethnicity, citizenship or country of birth (only age, sex, place of residence, marital status), and S3R162 is the national ethnicity share. Eurostat migr_pop1ctz/migr_pop3ctb (1 Jan 2025) is older"
+  - country: FI
+    modes: [birthplace, nationality, language, religion]
+    source: "Statistics Finland StatFin vaerak 11rh, 11rq, 11rl, 11rm, 11rx (population structure, Population Information System)"
+    url: https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak
+    reference: 2025-12-31
+    level: country, NUTS 3, municipalities (as published per table)
+    status: done
+    searched: "StatFin vaerak table list (2026-11-26): every table used ends in 2025 (31 Dec 2025), which is on the map; 31 Dec 2026 is due in spring 2027"
+  - country: LV
+    modes: [language]
+    source: "CSP Population and Housing Census 2011 (TSG11-07, language mostly spoken at home)"
+    url: https://data.stat.gov.lv/api/v1/en/OSP_OD/tautassk/taut/tsk2011
+    reference: 2011-03-01
+    level: country, NUTS 2
+    status: none-newer
+    searched: "CSP portal (2026-11-26): OSP_OD/tautassk/taut has only the 2000 and 2011 censuses; OSP_PUB/POP/IR (population and its characteristics: change, age, ethnicity, citizenship and country of birth, marital status, life expectancy) has no language table. Register tables IRE031/IRV031/IRV071 are at 1 Jan 2026 (on the map)"
+  - country: EE
+    modes: [nationality, birthplace]
+    source: "Statistics Estonia RV066 (citizenship, national), RV068 (citizenship by place of residence), RV069U (country of birth/citizenship by county), 1 January"
+    url: https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis
+    reference: 2026-01-01
+    level: country (RV066, every citizenship), counties and municipalities (RV068, 9 groups), counties (RV069U, 16 groups)
+    status: todo
+    searched: "Statistics Estonia population folder (2026-11-26): the map uses the 2021 census for citizenship and country of birth, but these register tables reach 1 Jan 2026 (whole population)"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}
