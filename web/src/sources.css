@@ -21,3 +21,10 @@ code { font-size: 12px; color: #c9d1d9; }
   .source dl { grid-template-columns: 1fr; }
   .source dd { margin-bottom: 4px; }
 }
+
+/* F1: data years by country. */
+.table-wrap { overflow-x: auto; }
+table.freshness { border-collapse: collapse; font-size: 13px; width: 100%; }
+table.freshness th, table.freshness td { border-bottom: 1px solid #33485c; padding: 4px 8px; text-align: left; vertical-align: top; }
+table.freshness thead th { color: #9aa0a6; font-weight: 600; white-space: nowrap; }
+table.freshness tbody th { font-weight: 500; white-space: nowrap; }

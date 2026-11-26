@@ -261,3 +261,8 @@ button { font: inherit; color: inherit; }
   .icon-btn { width: 40px; height: 40px; }
   .range input { min-height: 32px; }
 }
+
+/* F1 (Q58.2): span of the data years drawn, under the current mode and at the top of the legend. */
+.current-years { font-size: 11px; color: var(--text-faint); white-space: nowrap; cursor: help; }
+.current-years:empty { display: none; }
+.legend-years { margin-bottom: 6px; }

@@ -50,6 +50,7 @@ import {
 import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
+import { formatYearSpan, yearSpan } from "./years";
 import type { ModeKind } from "./modes";
 
 document.title = t("app.title");
@@ -213,6 +214,8 @@ interface DrawnLayer {
   state: FeaturePaint[];
   /** Mode key drawn by each feature in the current mode (null = not drawn), see unified.ts. */
   keys: (string | null)[];
+  /** Reference year drawn by each feature in the current mode (null = not drawn or no data), F1. */
+  years?: (number | null)[];
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
@@ -247,6 +250,10 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
     hasPayload: (key, i) => payloadOf(key, i) !== null,
     versionOf: (key) => versionFor(d.data.meta, key),
   });
+  d.years = d.keys.map((key, i) => {
+    const payload = key === null ? null : payloadOf(key, i);
+    return payload && !payload.nodata && typeof payload.year === "number" ? payload.year : null;
+  });
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     const payload = payloadOf(key, i);
@@ -274,6 +281,20 @@ function repaint(): void {
     if (update.length) void (map.getSource(d.id) as GeoJSONSource | undefined)?.updateData({ update });
   }
   if (PERF) console.info(`[perf] repaint ${key}: ${changed} features changed, ${(performance.now() - t0).toFixed(1)} ms`);
+  updateYears();
+}
+
+/** F1 (Q58.2): span of the reference years drawn in the current mode and level, in the top bar and legend. */
+const yearsLabel = el("span", "", "current-years");
+const yearsLegendRow = el("div", undefined, "legend-row legend-text legend-years");
+function updateYears(): void {
+  const span = yearSpan(drawn.flatMap((d) => d.years ?? []));
+  const text = span ? t("years.inview").replace("{years}", formatYearSpan(span)) : "";
+  const differ = !!span && span.count > 1;
+  yearsLabel.textContent = text;
+  yearsLabel.title = differ ? t("years.differ") : "";
+  yearsLegendRow.hidden = !span;
+  yearsLegendRow.replaceChildren(el("strong", text), ...(differ ? [el("span", ` · ${t("years.differ")}`)] : []));
 }
 
 // Performance: dragging the threshold slider fires many input events; repaint at most once per animation frame.
@@ -362,7 +383,7 @@ function buildTopBar(): void {
   current.setAttribute("aria-live", "polite");
   current.append(el("span", t("controls.current"), "current-label"));
   currentModeLabel = el("strong", modeLabel());
-  current.append(currentModeLabel);
+  current.append(currentModeLabel, yearsLabel);
 
   const levels = el("div", undefined, "segmented");
   levels.id = "levels";
@@ -675,7 +696,7 @@ function legendFamilies(): [string, string][] {
 
 function renderLegend(legend: HTMLElement): void {
   legend.replaceChildren();
-  legend.append(el("h2", t("legend.heading")));
+  legend.append(el("h2", t("legend.heading")), yearsLegendRow);
   const row = (text: string, ...swatches: HTMLElement[]): void => {
     const d = el("div", undefined, swatches.length ? "legend-row" : "legend-row legend-text");
     d.append(...swatches, el("span", text));

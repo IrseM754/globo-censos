@@ -5,6 +5,9 @@ import { DEFAULT_THRESHOLD, FULL_INTENSITY_SHARE } from "./styling";
 import { THRESHOLD_MAX, THRESHOLD_MIN, formatPercent } from "./legend";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { fill, linkify, sourceAnchor, sourceLink, variableLabel, type SourceEntry, type SourcesFile } from "./sources-model";
+import freshnessData from "./generated/freshness.json" with { type: "json" };
+import { MODE_KINDS } from "./modes";
+import { countryName, freshnessCell, type FreshnessFile } from "./freshness";
 
 const sources = sourcesData as SourcesFile;
 document.title = `${t("about.title")} · ${t("app.title")}`;
@@ -77,6 +80,43 @@ function sourceList(id: string, heading: MessageKey, help: MessageKey, entries: 
   return s;
 }
 
+/** F1 (Q58.2): year and kind of source of each mode's main variable, per country (generated/freshness.json). */
+function freshnessTable(): HTMLElement {
+  const s = section("freshness-h", "about.freshness.heading", t("about.freshness.help"));
+  const wrap = el("div", undefined, "table-wrap");
+  const table = el("table", undefined, "freshness");
+  const head = el("tr");
+  head.append(el("th", t("about.freshness.country")), ...MODE_KINDS.map((k) => el("th", t(`kind.${k}` as MessageKey))));
+  table.append(el("thead"));
+  table.tHead!.append(head);
+  const body = el("tbody");
+  const countries = (freshnessData as FreshnessFile).countries;
+  const rows = Object.keys(countries).map((code) => [code, countryName(code)] as const)
+    .sort((a, b) => a[1].localeCompare(b[1], "en"));
+  for (const [code, name] of rows) {
+    const tr = el("tr");
+    tr.append(el("th", name));
+    for (const kind of MODE_KINDS) {
+      const td = el("td");
+      const entries = countries[code][kind] ?? [];
+      if (entries.length === 0) td.textContent = t("about.freshness.none");
+      entries.forEach((e, i) => {
+        if (i) td.append(el("br"));
+        const a = el("a", freshnessCell(e));
+        a.href = `#${sourceAnchor(e.source_id)}`;
+        a.title = `${variableLabel(e.variable)} · ${e.levels}`;
+        td.append(a);
+      });
+      tr.append(td);
+    }
+    body.append(tr);
+  }
+  table.append(body);
+  wrap.append(table);
+  s.append(wrap);
+  return s;
+}
+
 const main = document.getElementById("page")!;
 const header = el("header");
 const back = el("a", t("nav.map"), "back");
@@ -95,6 +135,7 @@ main.append(
   })),
   section("levels-h", "about.levels.heading", t("about.levels.body")),
   section("years-h", "about.years.heading", t("about.years.body")),
+  freshnessTable(),
   section("categories-h", "about.categories.heading", t("about.categories.body")),
   section("updates-h", "about.updates.heading", t("about.updates.body")),
   sourceList("sources-h", "about.sources.heading", "about.sources.help", sources.data_sources),
