@@ -13316,6 +13316,9 @@ europa/eurostat_migr_pop1ctz:
   - en: Tonga
     original: Tonga
     status: ok
+  - en: Samoa
+    original: Samoa
+    status: ok
 europa/eurostat_migr_pop3ctb:
   country_of_birth:
   - en: Afghanistan
@@ -13980,6 +13983,9 @@ europa/eurostat_migr_pop3ctb:
     status: ok
   - en: Wallis and Futuna
     original: Wallis and Futuna
+    status: ok
+  - en: Guernsey
+    original: Guernsey
     status: ok
 faroe/hagstova_census2011:
   citizenship_country:

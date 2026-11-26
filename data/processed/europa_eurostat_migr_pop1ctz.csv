@@ -1,4 +1,178 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Reporting country,6284422.0,0.976242124100563,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Belgium,1077.0,0.00016730460934296046,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Czechia,640.0,9.941963786396909e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Denmark,279.0,4.334074838132402e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Germany,8099.0,0.0012581244485316962,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Estonia,191.0,2.9670548175028274e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Ireland,716.0,0.0001112257198603154,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Greece,3991.0,0.0006199746479923447,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Spain,913.0,0.0001418283271403184,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,France,1902.0,0.0002954627362769831,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Croatia,208.0,3.2311382305789954e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Italy,3493.0,0.0005426137422794437,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Cyprus,211.0,3.277741185827731e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Latvia,450.0,6.990443287310326e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Lithuania,313.0,4.8622416642847376e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Luxembourg,23.0,3.5728932357363887e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Hungary,396.0,6.151590092833086e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Malta,88.0,1.3670200206295748e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Netherlands,1411.0,0.00021918923285321932,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Austria,748.0,0.00011619670175351386,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Poland,2147.0,0.00033352181639678376,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Portugal,482.0,7.487541476630171e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Romania,2035.0,0.0003161233797705892,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Slovenia,80.0,1.2427454732996136e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Slovakia,421.0,6.539948053239216e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Finland,195.0,3.029192091167808e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Sweden,526.0,8.17105148694496e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Iceland,8.0,1.2427454732996134e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Liechtenstein,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Norway,107.0,1.662172070538233e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Switzerland,184.0,2.858314588589111e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,United Kingdom,4344.0,0.0006748107920016901,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bosnia and Herzegovina,92.0,1.4291572942945555e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Montenegro,15.0,2.3301477624367753e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Moldova,1965.0,0.0003052493568792176,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,North Macedonia,2447.0,0.00038012477164551926,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Georgia,188.0,2.9204518622540916e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Albania,567.0,8.80795854201101e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Serbia,2245.0,0.00034874544844470403,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Türkiye,14366.0,0.0022316601836777808,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Ukraine,25664.0,0.00398672747834516,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Kosovo*,272.0,4.225334609218686e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Belarus,1002.0,0.0001556538705307766,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Holy See,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Russia,27499.0,0.004271782221283259,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,San Marino,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Angola,50.0,7.767159208122584e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Cameroon,27.0,4.194265972386196e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Central African Republic,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Chad,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Congo,13.0,2.019461394111872e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Democratic Republic of the Congo,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,São Tomé and Príncipe,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Burundi,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Eritrea,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Ethiopia,21.0,3.2622068674114855e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Kenya,21.0,3.2622068674114855e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Madagascar,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Malawi,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mauritius,6.0,9.320591049747102e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mozambique,9.0,1.3980886574620652e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Rwanda,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Seychelles,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Somalia,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Uganda,11.0,1.7087750257869686e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Tanzania,20.0,3.106863683249034e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Zambia,6.0,9.320591049747102e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Zimbabwe,13.0,2.019461394111872e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Algeria,145.0,2.2524761703555495e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Egypt,322.0,5.002050530030945e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Libya,54.0,8.388531944772392e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Morocco,163.0,2.5320939018479626e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Sudan,24.0,3.7282364198988407e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Tunisia,293.0,4.5515552959598344e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Botswana,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Namibia,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,South Africa,156.0,2.4233536729342462e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Benin,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Burkina Faso,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Cabo Verde,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Côte d’Ivoire,23.0,3.5728932357363887e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,"Gambia, The",4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Ghana,40.0,6.213727366498068e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Guinea,12.0,1.8641182099494203e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Guinea-Bissau,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Liberia,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mali,6.0,9.320591049747102e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mauritania,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Nigeria,305.0,4.737967116954776e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Senegal,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Sierra Leone,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Canada,310.0,4.815638709036002e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,United States,1205.0,0.00018718853691575429,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Antigua and Barbuda,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bahamas,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Barbados,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Cuba,244.0,3.790373693563821e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Dominica,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Dominican Republic,21.0,3.2622068674114855e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Haiti,7.0,1.0874022891371618e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Jamaica,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Saint Kitts and Nevis,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Saint Lucia,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Trinidad and Tobago,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Belize,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Costa Rica,13.0,2.019461394111872e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,El Salvador,9.0,1.3980886574620652e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Guatemala,6.0,9.320591049747102e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Honduras,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mexico,87.0,1.3514857022133297e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Nicaragua,14.0,2.1748045782743237e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Panama,14.0,2.1748045782743237e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Argentina,50.0,7.767159208122584e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bolivia,6.0,9.320591049747102e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Brazil,152.0,2.3612163992692656e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Chile,23.0,3.5728932357363887e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Colombia,97.0,1.5068288863757814e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Ecuador,18.0,2.7961773149241304e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Paraguay,8.0,1.2427454732996134e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Peru,50.0,7.767159208122584e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Uruguay,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Venezuela,33.0,5.126325077360906e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Kazakhstan,1255.0,0.00019495569612387688,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Kyrgyzstan,349.0,5.421477127269564e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Tajikistan,16.0,2.485490946599227e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Turkmenistan,52.0,8.077845576447488e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Uzbekistan,586.0,9.103110591919669e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,China,2112.0,0.000328084804951098,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Japan,158.0,2.4544223097667365e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Mongolia,66.0,1.0252650154721812e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Republic of Korea,199.0,3.091329364832788e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Taiwan,15.0,2.3301477624367753e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Afghanistan,802.0,0.00012458523369828626,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bangladesh,105.0,1.631103433705743e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bhutan,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,India,940.0,0.00014602259311270459,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Iran,695.0,0.00010796351299290392,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Maldives,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Nepal,89.0,1.38255433904582e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Pakistan,226.0,3.510755962071408e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Sri Lanka,28.0,4.349609156548647e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Brunei Darussalam,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Cambodia,8.0,1.2427454732996134e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Indonesia,111.0,1.7243093442032138e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Laos,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Malaysia,15.0,2.3301477624367753e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Myanmar/Burma,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Philippines,342.0,5.312736898355848e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Singapore,7.0,1.0874022891371618e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Thailand,91.0,1.4136229758783103e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Viet Nam,412.0,6.40013918749301e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Armenia,1239.0,0.00019247020517727765,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Azerbaijan,100.0,1.5534318416245167e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Bahrain,4.0,6.213727366498067e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Iraq,696.0,0.00010811885617706637,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Israel,1491.0,0.00023161668758621548,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Jordan,194.0,3.013657772751563e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Kuwait,29.0,4.504952340711099e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Lebanon,664.0,0.00010314787428386792,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Palestine*,34.0,5.281668261523358e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Oman,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Qatar,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Saudi Arabia,5.0,7.767159208122585e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Syria,17186.0,0.0026697279630158947,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,United Arab Emirates,15.0,2.3301477624367753e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Yemen,82.0,1.2738141101321039e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Australia,115.0,1.7864466178681944e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,New Zealand,35.0,5.437011445685809e-06,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Fiji,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Papua New Guinea,1.0,1.5534318416245168e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Vanuatu,2.0,3.1068636832490335e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Samoa,3.0,4.660295524873551e-07,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Stateless,630.0,9.786620602234456e-05,europa/eurostat_migr_pop1ctz
+BG,NUTS0,NUTS2024,2025,culture,citizenship_country,Unknown,5519.0,0.0008573390333925709,europa/eurostat_migr_pop1ctz
 HU,NUTS0,NUTS2024,2025,culture,citizenship_country,Reporting country,9284059.0,0.9732226063792428,europa/eurostat_migr_pop1ctz
 HU,NUTS0,NUTS2024,2025,culture,citizenship_country,Belgium,1350.0,0.00014151682131834556,europa/eurostat_migr_pop1ctz
 HU,NUTS0,NUTS2024,2025,culture,citizenship_country,Bulgaria,741.0,7.767701081251411e-05,europa/eurostat_migr_pop1ctz
@@ -381,7 +555,6 @@ DE,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_mig
 DK,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
 BA,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
 AT,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
-BG,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
 CH,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
 CY,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
 BE,NUTS0,NUTS2024,2025,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz
