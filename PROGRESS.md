@@ -801,3 +801,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Validador verde en cada commit, pytest 276/276.
 - Siguiente: Irlanda, Chequia, Polonia/Hungría/…, Finlandia/Estonia/Letonia (Fase 0c); Portugal municipal (0013219, extranjeros con estatuto legal 2023) como tarea aparte si se quiere.
 
+
+### 2026-11-26 05:02–05:50 — turno nocturno (Fase 0c: Irlanda, Chequia; notas de Polonia)
+- Sin respuestas nuevas en QUESTIONS.md. No había tareas «EN CURSO (sesión interactiva)» ni cambios sin commit (solo `.claude/launch.json`, que no es de este turno).
+- **Irlanda** (`1a86668`): nacionalidad de toda la población a abril 2026 (CSO PEA25, 5 grupos de ciudadanía, solo el Estado); condados/LEA y país de nacimiento siguen con el censo 2022 (nada más nuevo en PxStat).
+- **Chequia** (`62c4cd5`): extranjeros por ciudadanía a 31 dic 2024 (ČSÚ 290038, «foreign residents only»), país + 8 NUTS 2 + 14 kraje; la edición 2025 aún no está publicada (sonda puesta). Los nombres ingleses del código de países de la ČSÚ están anticuados («The Former Yugoslav Republic of Macedonia»): se usan las etiquetas Eurostat CITIZEN por código ISO, como en Alemania.
+- **Polonia**: solo investigada; la API pública de la UdSC (`migracje.gov.pl/wp-json/udscmap/v1/`, documentos de residencia en vigor por oficina de voivodato y país) está anotada en su línea para retomarla. No cuenta como tarea hecha.
+- Sin verificación visual en el navegador (datos comprobados en los ficheros de modo regenerados de `web/public/dev/`). Validador verde en cada commit, pytest 278/278. Sin preguntas nuevas.
+- Siguiente: Polonia (UdSC), Hungría, Rumanía, Bulgaria, Croacia, Eslovenia, Lituania; Finlandia/Estonia/Letonia; Luxemburgo/Malta/Liechtenstein/Chipre; Canadá (Fase 0c).
