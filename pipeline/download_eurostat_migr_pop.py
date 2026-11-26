@@ -1,0 +1,68 @@
+"""Download Eurostat's annual population by citizenship / country of birth (migr_pop1ctz, migr_pop3ctb) for the
+countries where it is the newest official national breakdown (QUESTIONS.md Q58).
+
+Eurostat collects these figures every year from the national statistical institutes (population on 1 January,
+Regulation (EU) 1260/2013 and 862/2007), whole population (nationals included), by every country of citizenship /
+birth, at national level only. Only the countries in COUNTRIES are requested: each one is added after checking that
+nothing newer with a full breakdown exists at its national statistical office (PROGRESS.md, Phase 0c).
+
+Usage:  .venv\\Scripts\\python.exe pipeline/download_eurostat_migr_pop.py
+Writes data/raw/europa/eurostat_<dataset>/<dataset>.json + SOURCE.md for both datasets (newest year only).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import sys
+from datetime import date
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+
+URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
+COUNTRIES = ["HU"]   # Hungary: KSH publishes only 11 citizenships and no countries of birth for 1 Jan 2026 (Phase 0c)
+DATASETS = {
+    "migr_pop1ctz": ("citizen", "Population on 1 January by age group, sex and citizenship", "citizenship_country"),
+    "migr_pop3ctb": ("c_birth", "Population on 1 January by age group, sex and country of birth", "country_of_birth"),
+}
+
+SOURCE_MD = """# Eurostat — {dataset}: {title}
+
+- **URL**: {url}
+- **Query**: {params}
+- **Download date**: {today} (dataset last updated by Eurostat {updated})
+- **Licence**: Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).
+- **Reference date**: 1 January {year} (newest year published for the requested countries).
+- **Countries**: {countries} — national level only (Eurostat publishes these tables by country, not by region).
+- **Variable**: `{variable}` (dimension `{dim}`), whole population, every country as published, nationals as
+  `NAT` («Reporting country»). Filters: age = total, sex = total, unit = number.
+- **Files** (SHA-256):
+  - `{dataset}.json` — {sha}
+- **Reproduce**: `pipeline/download_eurostat_migr_pop.py` + `pipeline/transform_eurostat_migr_pop.py {dataset}`.
+"""
+
+
+def download(dataset: str) -> None:
+    dim, title, variable = DATASETS[dataset]
+    out = schema.RAW_DIR / "europa" / ("eurostat_" + dataset) / (dataset + ".json")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    params = {"format": "JSON", "lang": "EN", "age": "TOTAL", "sex": "T", "unit": "NR", "geo": COUNTRIES,
+              "lastTimePeriod": 1}
+    r = requests.get(URL + dataset, params=params, timeout=300, headers={"User-Agent": "census-globe-pipeline"})
+    r.raise_for_status()
+    d = json.loads(r.content.decode("utf-8"))
+    (year,) = d["dimension"]["time"]["category"]["index"]
+    out.write_bytes(r.content)
+    (out.parent / "SOURCE.md").write_text(SOURCE_MD.format(
+        dataset=dataset, title=title, url=URL + dataset, params=params, today=date.today().isoformat(),
+        updated=d.get("updated", "?"), year=year, countries=", ".join(COUNTRIES), variable=variable, dim=dim,
+        sha=hashlib.sha256(r.content).hexdigest()), encoding="utf-8")
+    print(out, len(r.content), "bytes; year", year)
+
+
+if __name__ == "__main__":
+    for ds in sys.argv[1:] or list(DATASETS):
+        download(ds)

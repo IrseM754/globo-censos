@@ -66,7 +66,7 @@ OUT_DIR = ROOT / "web" / "public" / "dev"
 POPULATION_DIR = PROCESSED / "population"
 
 NON_EUROPE = ("eeuu_", "canada_", "uk_")
-EUROSTAT_PREFIX = "europa_eurostat_"
+EUROSTAT_PREFIX = "europa_eurostat_cens_"   # the Eurostat census hub tables (NUTS 2021); other Eurostat tables are national-level sources
 # Variables published both by the Eurostat hub and by national sources.
 EUROSTAT_VARIABLES = {"country_of_birth", "citizenship_country"}
 NATIONAL_SUFFIX = "__national"

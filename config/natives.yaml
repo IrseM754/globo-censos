@@ -29,6 +29,10 @@ sources:
     country_of_birth: {native: ["Reporting country"]}
   europa/eurostat_cens_21ctz_r3:
     citizenship_country: {native: ["Reporting country"]}
+  europa/eurostat_migr_pop1ctz:   # Eurostat annual population by citizenship, 1 Jan (Q58), national level
+    citizenship_country: {native: ["Reporting country"], neutral: ["Unknown"]}
+  europa/eurostat_migr_pop3ctb:   # Eurostat annual population by country of birth, 1 Jan (Q58), national level
+    country_of_birth: {native: ["Reporting country"], neutral: ["Unknown"]}
 
   eeuu/acs5_2024:
     foreign_born_place_of_birth: {foreign_only: true}

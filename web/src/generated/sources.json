@@ -200,7 +200,7 @@
    "downloaded": "2026-11-26",
    "reference": "31 December 2024 (stock).",
    "url": "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2024",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/foreign_citizenship_country"
    ],
@@ -623,6 +623,48 @@
    ],
    "boundary_versions": [
     "NUTS2021"
+   ]
+  },
+  {
+   "source_id": "europa/eurostat_migr_pop1ctz",
+   "title": "Eurostat — migr_pop1ctz: Population on 1 January by age group, sex and citizenship",
+   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-19T23:00:00+0100)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
+   "reference": "1 January 2025 (newest year published for the requested countries).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "europa/eurostat_migr_pop3ctb",
+   "title": "Eurostat — migr_pop3ctb: Population on 1 January by age group, sex and country of birth",
+   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-19T23:00:00+0100)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
+   "reference": "1 January 2025 (newest year published for the requested countries).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
    ]
   },
   {
@@ -1714,6 +1756,12 @@
    "title": "Monaco (country outline) — geoBoundaries gbOpen MCO ADM0",
    "downloaded": "2026-11-25",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Cited as \"geoBoundaries (OpenStreetMap contributors, ODbL)\".",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "polska/udsc_statuses",
+   "title": "UdSC — valid residence documents of foreigners by citizenship and voivode office (Office for Foreigners, Poland)",
+   "url": "https://migracje.gov.pl/statystyki/",
    "raw_versioned": true
   },
   {

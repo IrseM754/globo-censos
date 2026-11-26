@@ -337,6 +337,32 @@
    "unranked": []
   }
  },
+ "europa/eurostat_migr_pop1ctz": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "europa/eurostat_migr_pop3ctb": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "faroe/hagstova_census2011": {
   "citizenship_country": {
    "foreign_only": false,

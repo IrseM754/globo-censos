@@ -92,6 +92,8 @@ sources:
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
   cesko/czso_cizinci:   # ČSÚ local open data catalogue: a new yearly edition of dataset 290038 (290038r<NN>) appears about July
     - {kind: http, url: "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2025", note: "new ČSÚ edition of foreigners by citizenship (2025); empty answer = not yet published"}
+  polska/udsc_statuses:   # UdSC stock of valid residence documents: changes every day (live stock); the status totals show when the coverage changes (Q67)
+    - {kind: hash, url: "https://migracje.gov.pl/wp-json/udscmap/v1/statuses/poland?fields=total,status&groupBy=status", note: "UdSC stock by status changed (daily; also when temporary protection or EU registrations are added)"}
   eire/cso_pea25:   # CSO PxStat table PEA25: "updated" changes with each yearly Population and Migration Estimates release (August)
     - {kind: json, url: "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en", fields: ["updated"], note: new CSO annual estimate of the population by citizenship}
   portugal/ine_estimativas:   # INE indicator 0006029 metadata: last period and last update date change with each yearly release (June)
@@ -112,6 +114,10 @@ sources:
       url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3
       params: {geo: MT, lang: en}
       fields: [updated]
+  europa/eurostat_migr_pop1ctz:   # Eurostat annual population by citizenship: "updated" changes with each data release (new year about spring)
+    - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship}
+  europa/eurostat_migr_pop3ctb:   # Eurostat annual population by country of birth
+    - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by country of birth}
   europa/gisco:
     - kind: hash    # list of NUTS releases (a new NUTS version appears here)
       url: https://gisco-services.ec.europa.eu/distribution/v2/nuts/datasets.json

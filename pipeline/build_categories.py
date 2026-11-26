@@ -31,6 +31,8 @@ ENGLISH_SOURCES = {
     "eeuu/asarb_usrc2020",                  # ASARB U.S. Religion Census: English group names
     "europa/eurostat_cens_21cob_r3",        # Eurostat API requested with lang=EN
     "europa/eurostat_cens_21ctz_r3",        # Eurostat API requested with lang=EN
+    "europa/eurostat_migr_pop1ctz",         # Eurostat API requested with lang=EN
+    "europa/eurostat_migr_pop3ctb",         # Eurostat API requested with lang=EN
     "canada/census2021_profile",            # StatCan Census Profile 2021, English edition
     "eire/cso_saps2022",                    # CSO Ireland SAPS 2022: English glossary labels
     "eire/cso_pea25",                       # CSO Ireland Population and Migration Estimates: English edition

@@ -184,4 +184,13 @@ candidates:
     status: todo
     foreign_only: true
     searched: "dane.gov.pl dataset 948 (CC0, daily) points to the UdSC REST API migracje.gov.pl/wp-json/udscmap/v1 (2026-11-26): stock of valid residence permits only (temporary, permanent, EU long-term resident, subsidiary protection, refugee); excludes temporary protection and EU citizens' registrations, so blocked by QUESTIONS.md Q67. Raw saved in data/raw/polska/udsc_statuses"
+  - country: HU
+    modes: [nationality, birthplace]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from KSH)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population, Hungarians included); NUTS 2/3 and settlements keep the 2021/2022 census
+    status: done
+    searched: "KSH STADAT (2026-11-26): 22.1.1.23 foreign citizens by citizenship, 1 Jan 2026, lists only 11 citizenships plus continent totals ('of which' rows, not a partition), foreign residents only; 22.1.2.17 foreign citizens by county, 1 Jan 2026, totals only (no citizenship breakdown); 22.1.1.24 foreign-born Hungarian citizens only. Eurostat migr_pop1ctz/migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown; partition = TOTAL exactly"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}
