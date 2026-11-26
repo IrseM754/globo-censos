@@ -450,3 +450,8 @@ candidates:
     level: country only; survey (5 184 households, weighted), 10 published groups including 'Karabakh' and sub-rows for Yerevan / marzes
     status: todo
     searched: "2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Country of birth from the 2022 census is not on the map yet (PROGRESS.md U3 Armenia)"
+  - country: GE
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "National Statistics Office of Georgia (Geostat), 2024 Population and Agricultural Census stays the newest breakdown"
+    status: none-newer
+    searched: "2026-11-27: Geostat 'Number of Population as of January 1, 2026' (released 24 Apr 2026, downloaded and read): totals by region and urban/rural, age and sex only, based on the 2024 census plus 2025 natural and migration movement; no ethnicity, citizenship, language, religion or country of birth. The statistical population register is only at the roadmap stage (Geostat with UNFPA). Migration figures are yearly flows, not stocks. Ethnicity, mother tongue and religion by region and municipality from the 2024 census are on the map; country of birth and citizenship from that census are not yet (PROGRESS.md U3 Georgia)"
