@@ -727,3 +727,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **U3 · Albania** (`c55ce62`): país de nacimiento y ciudadanía por prefectura y país (INSTAT PX-Web, censo 2023), modos nacionales, nativos, paleta, test.
 - Problemas: ninguno con las fuentes. `build_dev_geojson.py` tarda más de 10 min (GeoJSON de desarrollo, no versionado). **Sin verificación visual** (turno desatendido).
 - Estado: quedan `[ ]` libres: U3 Bosnia (la siguiente), Ucrania, Bielorrusia, Georgia, Armenia, metodología de etnicidad; Montenegro (ciudadanía extranjera), U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE. Bloqueadas: Chequia (Q55), Andorra geometría y Rusia (ATASCADAS), despliegue (usuario).
+
+### 2026-11-26 00:35 – 01:20 · turno nocturno
+- Sin respuestas nuevas que aplicar en QUESTIONS.md (Q51–Q56 siguen abiertas, ninguna bloquea estas tareas).
+- **Montenegro · ciudadanía extranjera** (`01500fa`): `citizenship_country` = Tabla 1 del release III con «Državljanstvo strane države» desglosada por la Tabla 4 (suma exacta comprobada), modo nacional de «Nationality».
+- **U3 · Bosnia y Herzegovina** (`41c46aa`): lugar de nacimiento (residencia de la madre al nacer, libro 8 Tabla 5) por entidad: RS, Brčko, 10 cantones, otro país, desconocido; la Tabla 10 (solo extranjeros) no se usa.
+- **U3 · Ucrania** (`155188b`): lugar de nacimiento 2001 (tabla 6.1W) por unidad de primer nivel, con la fila sin etiqueta inglesa tomada de la edición ucraniana y el resto de países como diferencia publicada (Q16 = B). Tarea nueva `[ ]`: ciudadanía 2001 (tabla 5.3W).
+- Comprobado: pytest 238/238 (antes de Bosnia/Ucrania; después, tests de Bosnia y Ucrania verdes), validador verde en cada commit, `build_dev_geojson.py` sin errores con los tres cambios. **Sin verificación visual** (turno desatendido).
+- Problemas: el hook de pre-commit valida el árbol de trabajo, así que los cambios sin commit de la tarea siguiente lo hacen fallar → se apartaron con `git stash push -- <ficheros>` durante el commit de Montenegro. `validate.py` revienta al imprimir caracteres no ASCII en la consola cp1252 (solo al informar de un fallo); usar `PYTHONIOENCODING=utf-8`.
+- Estado: quedan `[ ]` libres: Ucrania ciudadanía, U3 Bielorrusia (la siguiente), Georgia, Armenia, metodología de etnicidad; U5, U6, Rusia (reintento IA, Q49), Fase 5c (Europa occidental), permiso IMSEE. Bloqueadas: Chequia (Q55), Andorra geometría y Rusia (ATASCADAS), despliegue (usuario).
