@@ -128,6 +128,8 @@ sources:
     citizenship_country: {native: ["Swedish citizenship"]}
   norge/ssb:
     citizenship_country: {native: ["Norway"]}
+  deutschland/destatis_mz2025:   # Microcensus 2025: country of birth of the immigrants only (Q58.3)
+    immigrant_country_of_birth: {foreign_only: true}
   deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
     foreign_citizenship_country: {foreign_only: true}
   eslovenia/surs_foreigners:   # SURS 05E1018S/05E1014S, foreigners by groups of citizenship: foreign residents only (Q53/Q58.3)

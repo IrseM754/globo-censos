@@ -89,6 +89,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "danmark/dst_folk1b", note: "note.dst" },
   { source: "danmark/dst_bef5", note: "note.dst" },
   { source: "deutschland/destatis_azr2025", note: "note.destatis_azr" },
+  { source: "deutschland/destatis_mz2025", note: "note.destatis_mz" },
   { source: "osterreich/statistik_austria_bevstand", note: "note.statistik_austria" },
   { source: "suomi/statfi_vaerak", variable: "registered_language", note: "note.statfi_language" },
   { source: "suomi/statfi_vaerak", variable: "citizenship_country", note: "note.statfi_municipal" },

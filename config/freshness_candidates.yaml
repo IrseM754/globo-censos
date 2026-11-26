@@ -74,7 +74,16 @@ candidates:
     status: done
     foreign_only: true
     searched: GENESIS-Online and regionalstatistik.de APIs need an account; public report workbook used (2026-11-26)
-  - {country: DE, modes: [birthplace, religion], source: "Destatis: Microcensus 2025 (immigration history), Zensus 2022 (religion)", status: unknown}
+  - country: DE
+    modes: [birthplace, language]
+    source: "Destatis, Statistischer Bericht Mikrozensus - Bevölkerung nach Migrationshintergrund - Erstergebnisse 2025 (report 12211)"
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Publikationen/_publikationen-innen-migrationshintergrund.html
+    reference: 2025
+    level: country only (no regional breakdown of country of birth or language in the report)
+    status: done
+    foreign_only: true
+    searched: Destatis migration publications (2026-11-26); country of birth only for immigrants (table 12211-50), language for the whole population (12211-47); by Kreis the newest country of birth stays the Zensus 2022 (Eurostat census hub)
+  - {country: DE, modes: [religion], source: "Destatis: Zensus 2022 (religion, by Gemeinde)", status: unknown}
   - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
   - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
   - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}

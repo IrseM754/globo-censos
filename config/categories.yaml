@@ -6672,6 +6672,261 @@ deutschland/destatis_azr2025:
   - en: Other citizenships (not among the 5 most frequent)
     original: Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten)
     status: ok
+deutschland/destatis_mz2025:
+  immigrant_country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Australia and Oceania
+    original: Australien und Ozeanien
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnien und Herzegowina
+    status: ok
+  - en: Brazil
+    original: Brasilien
+    status: ok
+  - en: Bulgaria
+    original: Bulgarien
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: France
+    original: Frankreich
+    status: ok
+  - en: Greece
+    original: Griechenland
+    status: ok
+  - en: India
+    original: Indien
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran, Islamische Republik
+    status: ok
+  - en: Italy
+    original: Italien
+    status: ok
+  - en: Kazakhstan
+    original: Kasachstan
+    status: ok
+  - en: Kyrgyzstan
+    original: Kigisistan
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Croatia
+    original: Kroatien
+    status: ok
+  - en: Lebanon
+    original: Libanon
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: Moldova
+    original: Moldau, Republik
+    status: ok
+  - en: Netherlands
+    original: Niederlande, Königreich der
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Macedonia
+    original: Nordmazedonien
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Russia
+    original: Russische Föderation
+    status: ok
+  - en: Switzerland
+    original: Schweiz
+    status: ok
+  - en: Serbia
+    original: Serbien
+    status: ok
+  - en: Spain
+    original: Spanien
+    status: ok
+  - en: Syria
+    original: Syrien, Arabische Republik
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Czechia
+    original: Tschechien
+    status: ok
+  - en: Tunisia
+    original: Tunesien
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: United States
+    original: Vereinigte Staaten
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich
+    status: ok
+  - en: Viet Nam
+    original: Vietnam
+    status: ok
+  - en: Egypt, Algeria, Libya
+    original: Ägypten, Algerien, Libyen
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
+  - en: Other EU-27 countries (not listed separately)
+    original: Übrige EU-27-Staaten
+    status: ok
+  - en: Other Near and Middle East countries (not listed separately)
+    original: Übriger Naher und Mittlerer Osten
+    status: ok
+  - en: Other African countries (not listed separately)
+    original: Übriges Afrika
+    status: ok
+  - en: Other Central and South American countries (not listed separately)
+    original: Übriges Mittel- und Südamerika
+    status: ok
+  - en: Other North American countries (not listed separately)
+    original: Übriges Nordamerika
+    status: ok
+  - en: Other Asian countries (not listed separately)
+    original: Übriges sonstiges Asien
+    status: ok
+  - en: Other European countries outside the EU (not listed separately)
+    original: Übriges sonstiges Europa
+    status: ok
+  language_at_home:
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Arabic
+    original: Arabisch
+    status: ok
+  - en: Bosnian
+    original: Bosnisch
+    status: ok
+  - en: Bulgarian
+    original: Bulgarisch
+    status: ok
+  - en: Chinese
+    original: Chinesisch
+    status: ok
+  - en: Danish
+    original: Dänisch
+    status: ok
+  - en: Another language spoken in Africa
+    original: Eine andere in Afrika gesprochene Sprache
+    status: ok
+  - en: Another language spoken in Asia
+    original: Eine andere in Asien gesprochene Sprache
+    status: ok
+  - en: Another language spoken in Europe
+    original: Eine andere in Europa gesprochene Sprache
+    status: ok
+  - en: Another language
+    original: Eine sonstige Sprache
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: French
+    original: Französisch
+    status: ok
+  - en: Greek
+    original: Griechisch
+    status: ok
+  - en: Hindi
+    original: Hindi
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Croatian
+    original: Kroatisch
+    status: ok
+  - en: Kurdish
+    original: Kurdisch
+    status: ok
+  - en: Macedonian
+    original: Mazedonisch
+    status: ok
+  - en: Dutch
+    original: Niederländisch
+    status: ok
+  - en: Pashto
+    original: Paschtu
+    status: ok
+  - en: Persian
+    original: Persisch
+    status: ok
+  - en: Polish
+    original: Polnisch
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romanian
+    original: Rumänisch
+    status: ok
+  - en: Russian
+    original: Russisch
+    status: ok
+  - en: Serbian
+    original: Serbisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  - en: Ukrainian
+    original: Ukrainisch
+    status: ok
+  - en: Hungarian
+    original: Ungarisch
+    status: ok
+  - en: Urdu
+    original: Urdu
+    status: ok
+  - en: Vietnamese
+    original: Vietnamesisch
+    status: ok
+  - en: Only German
+    original: nur Deutsch
+    status: ok
+  - en: Mainly German
+    original: vorwiegend deutsch
+    status: ok
 eeuu/acs1_2025:
   ancestry:
   - en: Afghan

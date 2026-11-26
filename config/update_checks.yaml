@@ -55,6 +55,8 @@ sources:
     - kind: hash   # list of the ECP tables with their Ultima_Modificacion dates: changes with each release
       url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ECP
       note: new ECP release (quarterly; the 1 January figures become final in the autumn)
+  deutschland/destatis_mz2025:   # a new yearly report appears with a new number (...20102202YY7005.xlsx)
+    - {kind: links, url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Publikationen/_publikationen-innen-migrationshintergrund.html", pattern: 'statistischer-bericht-migrationshintergrund-erst-20102202\d\d7005\.xlsx', note: new Microcensus first results on migration background}
   deutschland/destatis_azr2025:   # a new yearly report appears with a new number (...2010200YY7005.xlsx)
     - {kind: links, url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html", pattern: 'statistischer-bericht-auslaend-bevoelkerung-20102002\d\d7005\.xlsx', note: new report of the Central Register of Foreigners}
   nederland/cbs_statline:

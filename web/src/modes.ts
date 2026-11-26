@@ -45,6 +45,7 @@ export const US_MODES: MapMode[] = [
 export const EUROPE_MODES: MapMode[] = [
   { key: "culture__country_of_birth", kind: "birthplace", label: "mode.eu.birthplace", variableLabel: "variable.cens_21cob_r3" },
   { key: "culture__country_of_birth__national", kind: "birthplace", label: "mode.eu.nat.country_of_birth", variableLabel: "variable.eu.nat.country_of_birth" },
+  { key: "culture__immigrant_country_of_birth", kind: "birthplace", label: "mode.eu.nat.immigrant_country_of_birth", variableLabel: "variable.eu.nat.immigrant_country_of_birth" },
   { key: "culture__place_of_birth", kind: "birthplace", label: "mode.eu.nat.place_of_birth", variableLabel: "variable.eu.nat.place_of_birth" },
   { key: "culture__ethnicity", kind: "ethnicity", label: "mode.eu.nat.ethnicity", variableLabel: "variable.eu.nat.ethnicity" },
   { key: "culture__second_ethnicity", kind: "ethnicity", label: "mode.eu.nat.second_ethnicity", variableLabel: "variable.eu.nat.second_ethnicity" },

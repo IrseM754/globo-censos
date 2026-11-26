@@ -401,8 +401,8 @@ modes:
       - ["Not a U.S. citizen", "#b8403a"]
 
   language__language_at_home:   # ACS C16001: one colour per published group (Q8); Belstat 2019 (Belarus); 2021 Isle of Man Census
-    sources: [belarus/belstat_census2019, eeuu/acs5_2024, isle_of_man/census2021]
-    residual: ["Other and unspecified languages", "Not published .*", "Other", "Data unavailable"]
+    sources: [belarus/belstat_census2019, eeuu/acs5_2024, isle_of_man/census2021, deutschland/destatis_mz2025]
+    residual: ["Other and unspecified languages", "Not published .*", "Other", "Data unavailable", "Another language.*"]
     rules:
       - *east_slavic_main   # Belstat 2019: Belarusian and Russian, the only two languages published by oblast
       - ["Speak only English", "#3f9b5a"]
@@ -425,6 +425,12 @@ modes:
       - ["Portuguese|Romanian|Italian", eth_romance]
       - ["Filipino|Chinese", eth_east_asian]
       - ["Afrikaans", eth_germanic]
+      # Microcensus 2025 (Germany): languages as published, families of the ethnicity modes
+      - ["Only German|Mainly German", eth_germanic]
+      - ["Bosnian|Croatian|Macedonian|Serbian", eth_slavic_south]
+      - ["Kurdish", eth_iranian]
+      - ["Turkish", eth_turkic]
+      - *ethno_rules
 
   religion__religious_adherents:   # ASARB 2020 U.S. Religion Census (217 groups)
     sources: [eeuu/asarb_usrc2020]
@@ -632,6 +638,17 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other
+
+  culture__immigrant_country_of_birth:   # immigrants only (Q58.3): Germany, Microcensus 2025 (born abroad, with a migration background)
+    sources: [deutschland/destatis_mz2025]
+    rules:
+      - ["Other EU-27 countries.*|Other European countries.*", europe]
+      - ["Egypt, Algeria, Libya|Other African countries.*", africa]
+      - ["Other North American countries.*|Other Central and South American countries.*", americas]
+      - ["Other Near and Middle East countries.*|Other Asian countries.*", asia]
+      - ["Australia and Oceania", oceania]
+      - *birthplace_national_rules
+      - *eurostat_rules
 
   culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038), Slovenia (SURS 05E1018S/05E1014S, 3 groups)
     sources: [deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners]

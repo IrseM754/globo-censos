@@ -173,6 +173,15 @@
    "unranked": []
   }
  },
+ "deutschland/destatis_mz2025": {
+  "immigrant_country_of_birth": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eeuu/acs1_2025": {
   "citizenship": {
    "foreign_only": false,

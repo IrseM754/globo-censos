@@ -410,11 +410,11 @@
   "DE": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
-     "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (401)"
+     "years": "2025",
+     "kind": "Microcensus sample survey (Destatis),  average, first results",
+     "variable": "immigrant_country_of_birth",
+     "source_id": "deutschland/destatis_mz2025",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -424,6 +424,15 @@
      "variable": "foreign_citizenship_country",
      "source_id": "deutschland/destatis_azr2025",
      "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (390)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2025",
+     "kind": "Microcensus sample survey (Destatis),  average, first results",
+     "variable": "language_at_home",
+     "source_id": "deutschland/destatis_mz2025",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
