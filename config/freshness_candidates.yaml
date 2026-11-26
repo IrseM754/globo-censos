@@ -421,3 +421,8 @@ candidates:
     source: "Statistical Office of the Republic of Serbia (RZS), 2022 Census of Population stays the newest breakdown"
     status: none-newer
     searched: "2026-11-26: stat.gov.rs 'Estimates of population' (newest release: estimated population 2025, based on the 2022 census plus vital and migration statistics) states that estimates are made by sex, age and type of settlement down to municipalities, with no ethnicity, citizenship, language, religion or country of birth; those breakdowns exist only in the 2022 census (popis2022.stat.gov.rs), which is on the map"
+  - country: BA
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "Agency for Statistics of Bosnia and Herzegovina (BHAS), 2013 Census of Population stays the newest breakdown"
+    status: none-newer
+    searched: "2026-11-26: no census since 2013 (BHAS 2025 work report: the European Commission asked for a roadmap for the next census); BHAS demography releases (DEM_01 quarterly, DEM_02 2025, demography bulletin 2024) give vital statistics and totals and repeat 2013 census tables for structure, with no ethnicity, citizenship, language, religion or country of birth. Eurostat migr_pop1ctz/migr_pop3ctb have no data for BA. The Ministry of Security 'Migration Profile of BiH for 2024' (Immigration Sector, March 2025) only gives temporary residence permits issued during the year by country (top 15 plus 'other'), a flow, not a stock of foreign residents, so it is not usable for nationality"
