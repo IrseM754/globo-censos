@@ -426,3 +426,8 @@ candidates:
     source: "Agency for Statistics of Bosnia and Herzegovina (BHAS), 2013 Census of Population stays the newest breakdown"
     status: none-newer
     searched: "2026-11-26: no census since 2013 (BHAS 2025 work report: the European Commission asked for a roadmap for the next census); BHAS demography releases (DEM_01 quarterly, DEM_02 2025, demography bulletin 2024) give vital statistics and totals and repeat 2013 census tables for structure, with no ethnicity, citizenship, language, religion or country of birth. Eurostat migr_pop1ctz/migr_pop3ctb have no data for BA. The Ministry of Security 'Migration Profile of BiH for 2024' (Immigration Sector, March 2025) only gives temporary residence permits issued during the year by country (top 15 plus 'other'), a flow, not a stock of foreign residents, so it is not usable for nationality"
+  - country: MK
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "State Statistical Office of North Macedonia (MAKSTAT), 2021 Census of Population stays the newest breakdown"
+    status: none-newer
+    searched: "2026-11-26: MAKSTAT PxWeb API (Population folder): the estimates based on the 2021 census (31 December and 30 June, 2021-2025, updated 7 Jul 2026) are by municipality/region, age and sex only, with no ethnicity, citizenship, language, religion or country of birth; the external migration tables (updated 29 Sep 2026) are yearly flows of immigrants and emigrants, not stocks. Eurostat migr_pop1ctz/migr_pop3ctb hold only the total population for MK. The 2021 census is on the map"
