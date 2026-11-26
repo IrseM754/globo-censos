@@ -105,9 +105,10 @@ sources:
     citizenship_country: {native: ["Ireland"]}
   eire/cso_pea25:   # CSO Population and Migration Estimates, April 2026 (Q58)
     citizenship_country: {native: ["Ireland"]}
-  estonia/stat_census2021:
+  estonia/stat_register:   # Statistics Estonia population register statistics, 1 Jan 2026 (Q58)
+    citizenship_country: {native: ["Eesti kodakondsus"]}
+    citizenship: {native: ["Eesti"]}
     country_of_birth: {native: ["Eesti"]}
-    citizenship: {native: ["Eesti kodakondsus"]}
   latvija/csp_register:
     country_of_birth: {native: ["Latvija"]}
     citizenship: {native: ["Latvijas pilsoņi"]}

@@ -489,7 +489,7 @@
    "downloaded": "2026-11-26",
    "licence": "listed as Creative Commons Attribution 4.0 International (CC BY 4.0) in the Slovenian interoperability portal catalogue (https://nio.gov.si/nio/asset/sistat+podatkovna+baza?lang=en); SURS notices state that use and publication of data is allowed provided the source is acknowledged. Source: Statistical Office of the Republic of Slovenia (SURS).",
    "reference": "1 January 2026 (annual population statistics of SURS, based on the Central Population Register). Shown as \"population register, 1 Jan 2026, foreign residents only\" (QUESTIONS.md Q11, Q58), never as a census.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/foreign_citizenship_country"
    ],
@@ -556,8 +556,6 @@
    "url": "https://andmed.stat.ee/api/v1/en/stat/RL21429",
    "raw_versioned": true,
    "variables": [
-    "culture/citizenship",
-    "culture/country_of_birth",
     "culture/ethnicity",
     "language/mother_tongue",
     "religion/religion"
@@ -580,17 +578,22 @@
   },
   {
    "source_id": "estonia/stat_register",
-   "title": "Statistics Estonia — population by ethnic nationality and county, 1 January 2026 (RV0222U)",
-   "downloaded": "2026-11-25",
+   "title": "Statistics Estonia — population register statistics, 1 January 2026 (RV0222U, RV066, RV068, RV069U)",
+   "downloaded": "2026-11-26",
    "licence": "Creative Commons BY-SA 4.0 — \"Statistics Estonia's open data can be shared under Creative Commons (CC) licence BY-SA 4.0\" (statement on https://andmed.stat.ee/en/stat). Source cited as: Statistics Estonia, population statistics. Derived data from this source are shared under the same licence.",
    "reference": "1 January 2026 (annual population figures of Statistics Estonia, compiled from the population register). Shown as \"population register, 1 Jan 2026\" (QUESTIONS.md Q11, Q48), never as a census.",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship",
+    "culture/citizenship_country",
+    "culture/country_of_birth",
     "culture/ethnicity"
    ],
    "levels": [
+    "LAU",
     "NUTS0",
     "NUTS2",
+    "NUTS3",
     "county"
    ],
    "years": [
@@ -598,6 +601,7 @@
    ],
    "boundary_versions": [
     "EHAK2017",
+    "LAU2024",
     "NUTS2024"
    ]
   },

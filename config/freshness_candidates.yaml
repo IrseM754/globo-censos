@@ -264,7 +264,7 @@ candidates:
     source: "Statistics Estonia RV066 (citizenship, national), RV068 (citizenship by place of residence), RV069U (country of birth/citizenship by county), 1 January"
     url: https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis
     reference: 2026-01-01
-    level: country (RV066, every citizenship), counties and municipalities (RV068, 9 groups), counties (RV069U, 16 groups)
-    status: todo
-    searched: "Statistics Estonia population folder (2026-11-26): the map uses the 2021 census for citizenship and country of birth, but these register tables reach 1 Jan 2026 (whole population)"
+    level: country (RV066, every citizenship), NUTS 3, counties and municipalities (RV068, 9 groups), counties (RV069U, 16 groups)
+    status: done
+    searched: "Statistics Estonia population folder (2026-11-26): register tables at 1 Jan 2026 (whole population) downloaded 2026-11-26 (data/raw/estonia/stat_register/SOURCE.md) and on the map; they replace the 2021 census citizenship and country of birth at every level. Mother tongue and religion: no register table, the 2021 census stays"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}

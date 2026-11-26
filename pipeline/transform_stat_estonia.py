@@ -4,8 +4,8 @@ Tables (age group = total, sex = total):
   RL21429 ethnic nationality                 -> culture/ethnicity
   RL21434 mother tongue                      -> language/mother_tongue
   RL21452 religion, persons aged 15 and over -> religion/religion
-  RL21422 citizenship (status)               -> culture/citizenship
-  RL21423 country of birth (citizenship = total; county table) -> culture/country_of_birth, counties only
+  (RL21422 citizenship and RL21423 country of birth are downloaded but no longer used: the newer population
+  register tables of transform_stat_estonia_register.py cover every level they covered, QUESTIONS.md Q58.)
 
 `category` = Estonian label as published (et extract, leading hierarchy dots removed); the English label of
 the same code (en extract) goes to the .labels_en.json sidecar. The first item is the total. Religion: the
@@ -75,8 +75,9 @@ TABLES = {
     "RL21429": ("culture", "ethnicity", set(), False, frozenset({"NUTS3", "LAU"})),
     "RL21434": ("language", "mother_tongue", set(), False, ALL_LEVELS),
     "RL21452": ("religion", "religion", {"Feels an affiliation to a religion"}, True, ALL_LEVELS),
-    "RL21422": ("culture", "citizenship", set(), False, ALL_LEVELS),
-    "RL21423": ("culture", "country_of_birth", {"Foreign country"}, False, frozenset({"county"})),
+    # RL21422 (citizenship) and RL21423 (country of birth) are no longer used: the population register tables
+    # RV068 / RV069U (transform_stat_estonia_register.py, 1 Jan of the latest year) are published at every level
+    # where these census tables were (QUESTIONS.md Q58). Their raw files are still downloaded for reference.
 }
 ROUNDING_PER_ITEM = 5
 # The municipal figures of a category may differ by a few persons from the country figure as published

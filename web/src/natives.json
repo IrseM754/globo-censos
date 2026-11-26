@@ -304,8 +304,17 @@
    "unranked": []
   }
  },
- "estonia/stat_census2021": {
+ "estonia/stat_register": {
   "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Eesti"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_country": {
    "foreign_only": false,
    "native": [
     "Eesti kodakondsus"

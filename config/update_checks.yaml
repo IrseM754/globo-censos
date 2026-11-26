@@ -359,6 +359,9 @@ sources:
     - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad/kodakondsus", table: RL21423}
   estonia/stat_register:
     - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis", table: RV0222U.PX}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis", table: RV066.px}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis", table: RV068.px}
+    - {kind: pxweb, url: "https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis", table: RV069U.PX}
   estonia/ehak_counties:
     - kind: manual
       reason: the WFS has no version metadata; county boundaries only change with an administrative reform

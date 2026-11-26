@@ -450,11 +450,11 @@
   "EE": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register, 1 Jan",
      "variable": "country_of_birth",
-     "source_id": "estonia/stat_census2021",
-     "levels": "county (15)"
+     "source_id": "estonia/stat_register",
+     "levels": "NUTS0 (1), NUTS2 (1), county (15)"
     }
    ],
    "ethnicity": [
@@ -475,11 +475,11 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register, 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+     "source_id": "estonia/stat_register",
+     "levels": "NUTS0 (1), NUTS2 (1)"
     }
    ],
    "language": [
