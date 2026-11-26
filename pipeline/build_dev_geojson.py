@@ -62,6 +62,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
 BOUNDARIES = ROOT / "data" / "boundaries"
 OUT_DIR = ROOT / "web" / "public" / "dev"
+# Total population of the regions (Phase 0c F2): separate tables, not in the common long format.
+POPULATION_DIR = PROCESSED / "population"
 
 NON_EUROPE = ("eeuu_", "canada_", "uk_")
 EUROSTAT_PREFIX = "europa_eurostat_"
@@ -306,12 +308,44 @@ def build_level(area: str, level: str) -> Path:
     if overlapping:
         gj["default_version"] = geoms[0][1]
         gj["mode_versions"] = mode_versions(data)
+    attach_population(features)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     gj["modes"] = write_mode_files(features, OUT_DIR / f"{area}_{level}")
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB + {len(gj['modes'])} mode files)")
     return out
+
+
+def load_population(folder: Path = POPULATION_DIR) -> dict[tuple[str, str], list]:
+    """(boundary_version, region_id) -> [population, year, source_id] from data/processed/population/*.csv (F2)."""
+    out: dict[tuple[str, str], list] = {}
+    if not folder.is_dir():
+        return out
+    for f in sorted(folder.glob("*.csv")):
+        df = pd.read_csv(f, dtype={"region_id": str, "boundary_version": str, "source_id": str})
+        for r in df.itertuples():
+            key = (r.boundary_version, r.region_id)
+            if key in out:
+                raise SystemExit(f"{f.name}: population of {key} given twice")
+            out[key] = [int(r.population), int(r.year), r.source_id]
+    return out
+
+
+def attach_population(features: list[dict], population: dict[tuple[str, str], list] | None = None) -> int:
+    """Add `population` = [total, year, source_id] to the features whose boundary version and code match (F2, Q58.3).
+
+    Only an exact (boundary_version, region_id) match: a total published for another classification is never
+    carried over, even under the same code. Returns the number of features that got a population."""
+    population = load_population() if population is None else population
+    n = 0
+    for f in features:
+        p = f["properties"]
+        pop = population.get((str(p.get("boundary_version")), str(p.get("region_id"))))
+        if pop is not None:
+            p["population"] = pop
+            n += 1
+    return n
 
 
 def is_mode_key(key: str) -> bool:

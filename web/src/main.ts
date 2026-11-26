@@ -51,6 +51,7 @@ import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPer
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
 import { formatYearSpan, yearSpan } from "./years";
+import { populationLine, populationOf, populationWhen } from "./population";
 import type { ModeKind } from "./modes";
 
 document.title = t("app.title");
@@ -792,6 +793,17 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const dl = el("dl");
   const add = (k: string, v: string): void => void dl.append(el("dt", k), el("dd", v));
   add(t("panel.variable"), t(mode.variableLabel));
+  // F2 (Q58.3): total population from the official population statistic, its own year and source.
+  const pop = populationOf(props);
+  if (pop) {
+    dl.append(el("dt", t("population.label")), el("dd"));
+    const dd = dl.lastElementChild as HTMLElement;
+    const link = el("a", populationWhen(pop));
+    link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(pop.sourceId)}`);
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener");
+    dd.append(`${pop.value.toLocaleString("en-US")} (`, link, ")");
+  }
   if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
   if (model.sourceId) {
     // Readable title linked to the source's card on the sources page (the id stays in the link).
@@ -917,7 +929,9 @@ map.on("load", async () => {
     hoverKey = key;
     if (hit) {
       const m = tooltipModel(props, areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode());
-      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail]], e.lngLat);
+      const pop = populationOf(props);
+      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail],
+        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
       showTooltip([["tt-region", String(props.name ?? "")], ["tt-detail", status]], e.lngLat);

@@ -1294,6 +1294,15 @@
    "raw_versioned": false
   },
   {
+   "source_id": "europa/eurostat_demo_r_pjanaggr3",
+   "title": "Eurostat — demo_r_pjanaggr3: Population on 1 January by broad age group, sex and NUTS 3 region",
+   "downloaded": "2026-11-26 (dataset updated by Eurostat on 2026-11-19)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
+   "reference": "population on 1 January; latest year published: 2025 (each region keeps its latest published year, from 2022 on).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_r_pjanaggr3?format=JSON&lang=EN&age=TOTAL&sex=T&unit=NR&sinceTimePeriod=2022",
+   "raw_versioned": true
+  },
+  {
    "source_id": "europa/eurostat_lau_nuts",
    "title": "Eurostat — LAU 2024 to NUTS 2024 correspondence",
    "downloaded": "2026-11-18",

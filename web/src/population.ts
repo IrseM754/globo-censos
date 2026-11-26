@@ -1,0 +1,40 @@
+/**
+ * Total population of a region (pure, Phase 0c F2, QUESTIONS.md Q58.3).
+ *
+ * build_dev_geojson.py adds `population` = [total, year, source_id] to the regions whose official
+ * population statistic is loaded (data/processed/population/). It is a separate field: never mixed with
+ * the shares of the map modes, and shown with its own year and source (registers that only count
+ * foreign residents need it as context).
+ */
+import { t, tMaybe } from "./i18n.ts";
+
+export interface Population {
+  value: number;
+  year: number;
+  sourceId: string;
+}
+
+export function populationOf(props: Record<string, unknown>): Population | null {
+  let raw = props.population;
+  if (typeof raw === "string") {
+    try {
+      raw = JSON.parse(raw);
+    } catch {
+      return null;
+    }
+  }
+  if (!Array.isArray(raw) || raw.length < 3) return null;
+  const [value, year, sourceId] = raw;
+  if (typeof value !== "number" || typeof year !== "number" || typeof sourceId !== "string") return null;
+  return { value, year, sourceId };
+}
+
+/** "1 Jan 2025, Eurostat" (UI text "popsource.<source_id>" with "{year}"; the bare year otherwise). */
+export function populationWhen(pop: Population): string {
+  return (tMaybe(`popsource.${pop.sourceId}`) ?? "{year}").replace("{year}", String(pop.year));
+}
+
+/** "Population: 7,113,886 (1 Jan 2025, Eurostat)". */
+export function populationLine(pop: Population): string {
+  return `${t("population.label")}: ${pop.value.toLocaleString("en-US")} (${populationWhen(pop)})`;
+}

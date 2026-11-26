@@ -539,3 +539,11 @@ Decisión del usuario:
 3. **Registros que solo cuentan extranjeros** (Alemania, Italia, Chequia, Portugal, Austria…): se usan **tal como se publican**, como desglose de los residentes extranjeros por ciudadanía, con una etiqueta clara («foreign residents only»). **Nunca** se deducen los nacionales restando de otra fuente. Además, al pasar el ratón o hacer clic se muestra la **población total** de la provincia/condado, que puede venir de otra estadística oficial (con su año y su fuente). Resuelve también Q55 (Chequia) en este sentido.
 4. **Niveles con años distintos**: cada nivel muestra su dato más reciente (p. ej. provincia 2026 del registro, municipio 2021 del censo, año siempre visible) y **el nivel por defecto de ese país pasa a ser el que tenga el dato más reciente**. Nunca se reparte una cifra de un nivel grueso entre unidades finas.
 Respuesta: aplicada en CLAUDE.md, PROGRESS.md (Fase 0c, prioridad máxima) y el turno nocturno.
+
+## Q59 — Población total en las regiones NUTS 2021 (no bloquea) · ABIERTA · 2026-11-26
+Contexto: F2 muestra en tooltip y panel la población a 1 ene 2025 de Eurostat (`demo_r_pjanaggr3`), publicada solo en **NUTS 2024**. Los modos que dibujan datos de Eurostat 2021 (país de nacimiento y nacionalidad de Alemania, Francia, Italia, España… mientras no tengan dato nacional más nuevo) usan la geometría **NUTS 2021**, y ahí hoy **no sale la población**: solo la pongo cuando coinciden versión y código, para no atribuir a una región la cifra de otra.
+Opciones:
+- A) Mismo código y misma frontera: copiar la cifra NUTS 2024 a la región NUTS 2021 con el mismo código **solo si sus polígonos GISCO coinciden** (comprobación automática de área/solape, p. ej. ≥ 99,9 %), con la nota «population: NUTS 2024 region with the same boundary». Las recodificadas en 2024 (Portugal centro, Turingia, Holanda Meridional…) quedan sin población.
+- B) Mismo código basta (sin comparar fronteras).
+- C) Nada: la población solo en la geometría NUTS 2024 (como ahora).
+Recomendación: A — no reparte ni estima nada (es la misma región y la misma cifra) y cubre casi todas las regiones; las demás quedan sin población a la vista.

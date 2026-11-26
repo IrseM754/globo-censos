@@ -1,0 +1,64 @@
+"""Total population of the regions (Phase 0c F2): Eurostat download parsing and the dev GeoJSON join."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import build_dev_geojson as bdg  # noqa: E402
+import download_eurostat_population as dep  # noqa: E402
+import schema  # noqa: E402
+
+
+def _stat(values: dict[tuple[str, str], int]) -> dict:
+    geos = sorted({g for g, _ in values})
+    times = sorted({t for _, t in values})
+    gi = {g: i for i, g in enumerate(geos)}
+    ti = {t: i for i, t in enumerate(times)}
+    one = {"category": {"index": {"X": 0}}}
+    return {
+        "id": ["freq", "unit", "sex", "age", "geo", "time"],
+        "size": [1, 1, 1, 1, len(geos), len(times)],
+        "dimension": {"freq": one, "unit": one, "sex": one, "age": one,
+                      "geo": {"category": {"index": gi}}, "time": {"category": {"index": ti}}},
+        "value": {str(gi[g] * len(times) + ti[t]): v for (g, t), v in values.items()},
+    }
+
+
+def test_parse_keeps_latest_year_per_catalogue_region():
+    stat = _stat({("ES300", "2024"): 10, ("ES300", "2025"): 11, ("ES30", "2025"): 20, ("ES3", "2025"): 30,
+                  ("ES", "2025"): 40, ("EU27_2020", "2025"): 99, ("ESZZZ", "2025"): 1, ("FR101", "2024"): 5})
+    df = dep.parse(stat, {"ES300", "ES30", "ES", "FR101", "ES3"})
+    got = {r.region_id: (r.level, r.year, r.population) for r in df.itertuples()}
+    # NUTS 1 (ES3), aggregates and codes outside the catalogue are dropped; each region keeps its latest year.
+    assert got == {"ES": ("NUTS0", 2025, 40), "ES30": ("NUTS2", 2025, 20), "ES300": ("NUTS3", 2025, 11),
+                   "FR101": ("NUTS3", 2024, 5)}
+    assert set(df["boundary_version"]) == {"NUTS2024"}
+
+
+def test_attach_population_needs_the_same_boundary_version():
+    feats = [{"properties": {"region_id": "ES300", "boundary_version": "NUTS2024"}},
+             {"properties": {"region_id": "ES300", "boundary_version": "NUTS2021"}},
+             {"properties": {"region_id": "06037"}}]
+    pop = {("NUTS2024", "ES300"): [7113886, 2025, "europa/eurostat_demo_r_pjanaggr3"]}
+    assert bdg.attach_population(feats, pop) == 1
+    assert feats[0]["properties"]["population"] == [7113886, 2025, "europa/eurostat_demo_r_pjanaggr3"]
+    # A total of another classification is never carried over, even under the same code.
+    assert "population" not in feats[1]["properties"] and "population" not in feats[2]["properties"]
+
+
+def test_processed_population_tables():
+    folder = schema.PROCESSED_DIR / "population"
+    cat = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
+    known = set(zip(cat["boundary_version"], cat["region_id"]))
+    for f in folder.glob("*.csv"):
+        df = pd.read_csv(f, dtype={"region_id": str})
+        assert list(df.columns) == dep.POP_COLUMNS
+        assert not df.duplicated(["boundary_version", "region_id"]).any()
+        assert (df["population"] >= 0).all()
+        for sid in set(df["source_id"]):
+            assert (schema.RAW_DIR / sid / "SOURCE.md").exists(), sid
+        if f.name.startswith("europa_eurostat"):
+            assert set(zip(df["boundary_version"], df["region_id"])) <= known

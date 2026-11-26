@@ -46,6 +46,11 @@ sources:
       url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21cob_r3
       params: {geo: MT, lang: en}
       fields: [updated]
+  europa/eurostat_demo_r_pjanaggr3:
+    - kind: json
+      url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_r_pjanaggr3
+      params: {geo: MT, lang: en}
+      fields: [updated]
   europa/eurostat_cens_21ctz_r3:
     - kind: json
       url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21ctz_r3

@@ -1,0 +1,18 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { populationLine, populationOf } from "../src/population.ts";
+
+test("populationOf reads [total, year, source] and rejects anything else", () => {
+  assert.deepEqual(populationOf({ population: [7113886, 2025, "europa/eurostat_demo_r_pjanaggr3"] }),
+    { value: 7113886, year: 2025, sourceId: "europa/eurostat_demo_r_pjanaggr3" });
+  assert.deepEqual(populationOf({ population: "[10,2024,\"x/y\"]" }), { value: 10, year: 2024, sourceId: "x/y" });
+  assert.equal(populationOf({}), null);
+  assert.equal(populationOf({ population: [1, 2025] }), null);
+  assert.equal(populationOf({ population: "nonsense" }), null);
+});
+
+test("populationLine shows the total with its date and source", () => {
+  assert.equal(populationLine({ value: 7113886, year: 2025, sourceId: "europa/eurostat_demo_r_pjanaggr3" }),
+    "Population: 7,113,886 (1 Jan 2025, Eurostat)");
+  assert.equal(populationLine({ value: 5, year: 2020, sourceId: "unknown/source" }), "Population: 5 (2020)");
+});
