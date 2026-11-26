@@ -842,3 +842,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Finlandia y Letonia** (`c69d129`): 31 dic 2025 y 1 ene 2026 = lo último; idioma de Letonia sigue en el censo 2011 (no hay nada más nuevo en la CSP). **Estonia** separada como tarea propia: RV066/RV068/RV069U dan ciudadanía y país de nacimiento a 1 ene 2026 (toda la población) — plan anotado en su línea.
 - Validador completo verde en los hooks de los tres commits; tests nuevos/afectados 4/4 (`test_surs_foreigners.py`, `test_eurostat_migr_pop.py`); `tsc --noEmit` sin errores. La batería completa de pytest no se terminó de ejecutar esta vez (se cortó un proceso en segundo plano). Sin verificación visual en el navegador.
 - Siguiente: Estonia (transform de RV066/RV068/RV069U); Luxemburgo/Malta/Liechtenstein/Chipre; Canadá; Ucrania… (Fase 0c).
+
+### 2026-11-26 07:04–07:55 — turno nocturno (Fase 0c: Estonia, Canadá)
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- **Estonia** (`b5d431d`): registro de Statistics Estonia a **1 ene 2026** para ciudadanía por país (RV066, nivel país), ciudadanía en 9 grupos (RV068, país, NUTS 3, condados y 78 de 79 municipios; Toila publicado vacío → `no data`) y país de nacimiento en 16 grupos (RV069U, país y condados); el censo 2021 deja de dar ciudadanía y país de nacimiento. Salida del registro pasa a Parquet. Colores de las categorías nuevas decididos (diseño, en `palette.yaml`).
+- **Canadá** (`3ae8d08`): nada más nuevo hasta el censo 2026 (Language 8 sep 2027; inmigración/lugar de nacimiento/ciudadanía y diversidad etnocultural y religiosa 27 oct 2027); sonda sobre el PDF del calendario.
+- Validador completo verde en los hooks; pytest 284/284; `build_dev_geojson.py` sin solapes. Sin verificación visual en el navegador.
+- Solo 2 tareas: se paró a las 07:40 por el fin de la ventana nocturna (07:30). Siguiente: Ucrania, Bielorrusia, Serbia… (Fase 0c, última línea `[ ]`); Luxemburgo/Malta/Liechtenstein/Chipre (`[~]`).
