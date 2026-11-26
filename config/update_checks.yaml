@@ -127,7 +127,7 @@ sources:
       fields: [updated]
   europa/eurostat_migr_pop1ctz:   # Eurostat annual population by citizenship: "updated" changes with each data release (new year about spring)
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship}
-  europa/eurostat_migr_pop_groups:   # Eurostat broad groups for Croatia and Greece (Q68): "updated" of both datasets
+  europa/eurostat_migr_pop_groups:   # Eurostat broad groups for Croatia, Greece and Cyprus (Q68): "updated" of both datasets
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship (Croatia / Greece groups)}
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by country of birth (Croatia / Greece groups)}
   europa/eurostat_migr_pop3ctb:   # Eurostat annual population by country of birth

@@ -1,4 +1,4 @@
-"""Eurostat population on 1 January by broad groups of citizenship / country of birth (Croatia, Greece) -> common format.
+"""Eurostat population on 1 January by broad groups of citizenship / country of birth (Croatia, Greece, Cyprus) -> common format.
 
 Reads   data/raw/europa/eurostat_migr_pop_groups/migr_pop{1ctz,3ctb}.json   (download_eurostat_migr_pop_groups.py)
 Writes  data/processed/europa_eurostat_migr_pop_groups.csv

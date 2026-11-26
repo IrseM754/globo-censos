@@ -130,7 +130,7 @@ sources:
     citizenship_country: {native: ["Norway"]}
   liechtenstein/statistik_bevoelkerungsstand:   # Amt für Statistik, permanent population 31 Dec 2025 (Q58)
     citizenship_country: {native: ["Liechtenstein"]}
-  europa/eurostat_migr_pop_groups:   # Eurostat broad groups, 1 Jan 2025, Croatia and Greece (Q68)
+  europa/eurostat_migr_pop_groups:   # Eurostat broad groups, 1 Jan 2025, Croatia, Greece and Cyprus (Q68)
     citizenship_group: {native: ["Reporting country"], neutral: ["Unknown"]}
     country_of_birth_group: {native: ["Reporting country"], neutral: ["Unknown"]}
   polska/udsc_statuses:   # UdSC valid residence permits: foreign residents only, and not all of them (Q67/Q58.3)

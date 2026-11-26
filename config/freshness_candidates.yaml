@@ -330,6 +330,19 @@ candidates:
     level: country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q68)
     status: done
     searched: "2026-11-26: newest national figures exist only in these groups (see the census entry of this country)"
+  - country: CY
+    modes: [birthplace, nationality, ethnicity, language, religion]
+    source: "CYSTAT, Census of Population and Housing 2021 stays the newest breakdown by country, language and religion"
+    status: none-newer
+    searched: "2026-11-27: CYSTAT-DB PxWeb (cystatdb.cystat.gov.cy, every Population table listed through the API): the only stocks newer than the 2021 census are 1820035E and 1820045E, end-of-year de jure population 2013-2024 (updated 19 Dec 2025) by citizenship group and by country-of-birth group, each only Cypriot / Cyprus, other EU, non-EU, national level; the rest are flows (immigrants, emigrants, births by citizenship group of mother, marriages, divorces). No ethnicity, language or religion outside the census. Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 26 Nov 2026) give Cyprus only in broad groups (an exact partition of the total, no countries)"
+  - country: CY
+    modes: [birthplace, nationality]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb, population on 1 January by broad groups only (reporting country, other EU27, non-EU27, stateless, unknown)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    level: country only; shown as a variant, the 2021 census by country stays the main variable (same rule as Croatia and Greece, QUESTIONS.md Q68)
+    status: done
+    searched: "2026-11-27: newest national figures exist only in these groups (see the census entry of this country); Eurostat 1 Jan 2025 chosen over CYSTAT's 31 Dec 2024 table for the same groups: same pipeline as Croatia and Greece, with stateless and unknown published apart"
   - country: SI
     modes: [nationality]
     source: "SURS SiStat 05E1018S / 05E1014S, foreigners by groups of citizenship, statistical and cohesion regions (Central Population Register)"

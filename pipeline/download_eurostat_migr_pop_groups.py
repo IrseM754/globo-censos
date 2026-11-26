@@ -1,9 +1,10 @@
 """Download Eurostat's annual population by broad groups of citizenship / country of birth for the countries where
 only the groups are published (migr_pop1ctz, migr_pop3ctb; QUESTIONS.md Q68).
 
-For Croatia and Greece Eurostat publishes the population on 1 January only in broad groups (reporting country,
+For Croatia, Greece and Cyprus Eurostat publishes the population on 1 January only in broad groups (reporting country,
 other EU27 countries, non-EU27 countries, stateless, unknown), not by country; nothing newer than the 2021 census
-exists by country (QUESTIONS.md Q68). Shown as a variant of the nationality and country-of-birth modes; the 2021
+exists by country (QUESTIONS.md Q68; Cyprus added 2026-11-27 under the same answer: CYSTAT itself
+publishes only Cypriot / other EU / non-EU groups after the 2021 census). Shown as a variant of the nationality and country-of-birth modes; the 2021
 census stays the main variable.
 
 Usage:  .venv\\Scripts\\python.exe pipeline/download_eurostat_migr_pop_groups.py
@@ -24,7 +25,7 @@ import schema  # noqa: E402
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 OUT = schema.RAW_DIR / "europa" / "eurostat_migr_pop_groups"
-COUNTRIES = ["HR", "EL"]
+COUNTRIES = ["HR", "EL", "CY"]
 DATASETS = {"migr_pop1ctz": "Population on 1 January by age group, sex and citizenship",
             "migr_pop3ctb": "Population on 1 January by age group, sex and country of birth"}
 
