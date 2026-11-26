@@ -7,7 +7,8 @@
  *           share of non-natives (sequential ramp, config/palette.yaml `non_native`);
  *   hatch = second non-native category, once it reaches the threshold *of the non-natives*.
  * Native / neutral categories of each source: config/natives.yaml (-> natives.json). Sources whose
- * table only covers the foreign-born population (`foreign_only`) are drawn at full strength.
+ * table only covers the foreign-born population (`foreign_only`) are shaded by their people's share of the
+ * region's total population (official population statistic) when it is known, otherwise at full strength.
  * `partly_native` categories are native only for the part given, per region, by a published cross-table
  * (generated/native_fractions.json; e.g. Irish passports held by people born in Northern Ireland, Q31).
  * Colouring only: the detail panel still lists every category as published.
@@ -49,7 +50,8 @@ export function nativeSpec(sourceId: string | undefined, modeKey: string): Nativ
 }
 
 export interface NonNativeSummary {
-  /** Share of non-natives among the classified population (1 for foreign-only tables). */
+  /** Share of non-natives among the classified population (foreign-only tables: of the total population when
+   * it is given, else 1). */
   foreignShare: number;
   /** Non-native categories by descending share: [category, share of all, share of non-natives]. */
   groups: [string, number, number][];
@@ -60,7 +62,7 @@ export interface NonNativeSummary {
  * Split a payload into natives and non-natives; null when the source has no native list. `regionId` is needed only
  * for sources with partly-native categories (their native part is looked up per region).
  */
-export function summarize(raw: unknown, modeKey: string, regionId?: string): NonNativeSummary | null {
+export function summarize(raw: unknown, modeKey: string, regionId?: string, population?: number | null): NonNativeSummary | null {
   const payload = parsePayload(raw);
   if (!payload || payload.nodata || !payload.cats?.length) return null;
   const spec = nativeSpec(payload.source_id, modeKey);
@@ -72,8 +74,10 @@ export function summarize(raw: unknown, modeKey: string, regionId?: string): Non
   const unranked = new Set(spec.unranked ?? []);
   let total = 0;
   let foreign = 0;
+  let counted = 0;   // people of the table (foreign-only sources: share of the total population)
   const groups: [string, number][] = [];
-  for (const [cat, share] of payload.cats) {
+  for (const [cat, share, value] of payload.cats) {
+    counted += value;
     if (isResidual(cat) || neutral.has(cat)) continue;
     total += share;
     if (native.has(cat)) continue;
@@ -84,7 +88,9 @@ export function summarize(raw: unknown, modeKey: string, regionId?: string): Non
   if (total <= 0) return null;
   groups.sort((a, b) => b[1] - a[1]);
   return {
-    foreignShare: spec.foreign_only ? 1 : foreign / total,
+    foreignShare: spec.foreign_only
+      ? (typeof population === "number" && population > 0 ? Math.min(1, counted / population) : 1)
+      : foreign / total,
     groups: groups.map(([c, s]) => [c, s, foreign > 0 ? s / foreign : 0]),
     foreignOnly: spec.foreign_only,
   };
@@ -112,12 +118,18 @@ export function rampPosition(foreignShare: number, ramp: NonNativeRamp = NON_NAT
 }
 
 /** Paint of a region in the non-native view; null -> use the majority rule (no native list). */
-export function nonNativePaint(raw: unknown, threshold: number, modeKey: string, regionId?: string): PaintProps | null {
+export function nonNativePaint(
+  raw: unknown,
+  threshold: number,
+  modeKey: string,
+  regionId?: string,
+  population?: number | null,
+): PaintProps | null {
   const payload = parsePayload(raw);
   if (!payload || payload.nodata || !payload.cats?.length) {
     return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, hatchColor: "", hatchLevel: 0 };
   }
-  const s = summarize(payload, modeKey, regionId);
+  const s = summarize(payload, modeKey, regionId, population);
   if (!s) return null;
   if (s.groups.length === 0) {
     return { fill: NON_NATIVE_RAMP.all_native_color, pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };

@@ -29,3 +29,14 @@ test("a no-data region shows no year or source (it may come from another country
   const m = panelModel(JSON.stringify({ year: 2021, source_id: "balgariya/nsi_census2021", nodata: true }));
   assert.deepEqual([m.noData, m.year, m.sourceId], [true, null, null]);
 });
+
+test("foreign-only breakdowns show shares of the total population next to the published ones", async () => {
+  const { sharesOfPopulation } = await import("../src/panel.ts");
+  const raw = JSON.stringify({ year: 2025, source_id: "x/y", cats: [["A", 0.75, 300], ["B", 0.25, 100]] });
+  const m = panelModel(raw, undefined, sharesOfPopulation(true, 4000));
+  assert.equal(m.ofPopulation, true);
+  assert.deepEqual(m.rows.map((r) => [r.share, r.groupShare]), [["7.5 %", "75.0 %"], ["2.5 %", "25.0 %"]]);
+  assert.equal(sharesOfPopulation(false, 4000), null);
+  assert.equal(sharesOfPopulation(true, undefined), null);
+  assert.equal(panelModel(raw).rows[0].share, "75.0 %");
+});

@@ -9,10 +9,10 @@ import { Protocol } from "pmtiles";
 import "./style.css";
 import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
-import { panelModel } from "./panel";
+import { panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl } from "./data-urls";
-import { MODE_KINDS, paintFor, type MapMode } from "./modes";
+import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
@@ -36,7 +36,7 @@ import { EMPTY_PAINT, PayloadCache, decodeMode, paintDiff, splitCollection, type
 import { regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
-import { hasNonNativeView, mix, nonNativePaint, rampPosition } from "./nonnative";
+import { hasNonNativeView, mix, nativeSpec, nonNativePaint, rampPosition } from "./nonnative";
 import { NON_NATIVE_RAMP } from "./palette";
 import {
   NODATA_BASE_COLOR,
@@ -290,7 +290,8 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     const payload = payloadOf(key, i);
-    const p = (nonNative && nonNativePaint(payload, threshold, key, regionIdOf(payloads[i]))) || paintFor(payload, threshold, key);
+    const p = (nonNative && nonNativePaint(payload, threshold, key, regionIdOf(payloads[i]), populationOf(payloads[i])?.value))
+      || paintFor(payload, threshold, key);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });
@@ -813,7 +814,10 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const key = layer.keys[id] ?? kindKeys(currentKind, layer.spec.area)[0] ?? "";
   const mode = areaMode(layer.spec.area, key) ?? fallbackMode();
   const variable = modeVariable(key);
-  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c));
+  // Foreign-only sources: shares of the region's total population when it is known (user request 2026-11-26).
+  const parsed = parsePayload(props[key]);
+  const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, populationOf(props)?.value);
+  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c), denominator);
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -856,7 +860,11 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   } else {
     const table = el("table");
     const head = el("tr");
-    for (const key of ["panel.category", "panel.share", "panel.count"] as const) {
+    if (model.ofPopulation) scroll.append(el("p", t("panel.ofpopulation"), "note"));
+    const cols = model.ofPopulation
+      ? (["panel.category", "panel.share_population", "panel.share_counted", "panel.count"] as const)
+      : (["panel.category", "panel.share", "panel.count"] as const);
+    for (const key of cols) {
       const th = el("th", t(key));
       th.setAttribute("scope", "col");
       head.append(th);
@@ -867,7 +875,9 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
       const share = el("td", r.share, "share");
       // Bar behind the percentage (complete breakdown, order as published).
       share.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
-      tr.append(el("td", r.category), share, el("td", r.value));
+      tr.append(el("td", r.category), share);
+      if (r.groupShare !== undefined) tr.append(el("td", r.groupShare));
+      tr.append(el("td", r.value));
       table.append(tr);
     }
     scroll.append(table);

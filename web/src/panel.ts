@@ -11,6 +11,8 @@ export interface PanelRow {
   /** Raw share (0-1), for the bar drawn behind the percentage (R7). */
   fraction: number;
   value: string;
+  /** Share among the people the source counts, as published, when `share` is of the total population. */
+  groupShare?: string;
 }
 
 export interface PanelModel {
@@ -18,6 +20,8 @@ export interface PanelModel {
   sourceId: string | null;
   noData: boolean;
   rows: PanelRow[];
+  /** True when `share` is relative to the region's total population (foreign-only sources, see sharesOfPopulation). */
+  ofPopulation: boolean;
 }
 
 export function formatShare(share: number): string {
@@ -28,22 +32,40 @@ export function formatShare(share: number): string {
  * `label` turns a published category into its display name (English, see categories.ts);
  * the order and the values are never changed.
  */
-export function panelModel(raw: unknown, label: (sourceId: string, category: string) => string = (_s, c) => c): PanelModel {
+export function panelModel(
+  raw: unknown,
+  label: (sourceId: string, category: string) => string = (_s, c) => c,
+  population: number | null = null,
+): PanelModel {
   const p = parsePayload(raw);
   if (!p || p.nodata || !p.cats) {
     // Every source pads the whole continent with "no data" rows, so the source of a no-data payload is
     // often another country's census: never show its year, source or notes.
-    return { year: null, sourceId: null, noData: true, rows: [] };
+    return { year: null, sourceId: null, noData: true, rows: [], ofPopulation: false };
   }
   return {
     year: p.year,
     sourceId: p.source_id,
     noData: false,
-    rows: p.cats.map(([category, share, value]) => ({
-      category: label(p.source_id, category),
-      share: formatShare(share),
-      fraction: share,
-      value: Math.round(value).toLocaleString("en-US"),
-    })),
+    ofPopulation: population !== null,
+    rows: p.cats.map(([category, share, value]) => {
+      const of = population !== null ? value / population : share;
+      return {
+        category: label(p.source_id, category),
+        share: formatShare(of),
+        fraction: of,
+        value: Math.round(value).toLocaleString("en-US"),
+        ...(population !== null ? { groupShare: formatShare(share) } : {}),
+      };
+    }),
   };
+}
+
+/**
+ * Denominator for the shares of a breakdown: the region's total population (official population statistic,
+ * build_dev_geojson.py `population`) when the source only counts part of the people (foreign residents,
+ * immigrants: natives.yaml `foreign_only`; user request 2026-11-26), otherwise null (shares as published).
+ */
+export function sharesOfPopulation(foreignOnly: boolean, population: number | null | undefined): number | null {
+  return foreignOnly && typeof population === "number" && population > 0 ? population : null;
 }

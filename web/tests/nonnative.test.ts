@@ -78,3 +78,10 @@ test("NISRA passports: Irish passports are national only for the part born in No
   // without a region (or outside the cross-table) the whole category is non-native
   assert.ok(Math.abs(summarize(raw, key)!.foreignShare - 0.35 / 0.95) < 1e-9);
 });
+
+test("foreign-only tables are shaded by their share of the region's total population when it is known", () => {
+  const key = "culture__foreign_born_place_of_birth";
+  const raw = JSON.stringify({ year: 2024, source_id: "eeuu/acs5_2024", cats: [["Asia: Eastern Asia: Korea", 0.6, 60], ["Europe: Northern Europe: Ireland", 0.4, 40]] });
+  assert.ok(Math.abs(summarize(raw, key, undefined, 1000)!.foreignShare - 0.1) < 1e-9);
+  assert.equal(summarize(raw, key, undefined, null)!.foreignShare, 1);
+});
