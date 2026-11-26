@@ -101,6 +101,7 @@ AREAS: dict[str, dict] = {
                 ("LVMERGE2025.geojson", "LVMERGE2025"),
                 ("FIMERGE2026.geojson", "FIMERGE2026"),
                 ("CHMERGE2025.geojson", "CHMERGE2025"),
+                ("ATMERGE2026.geojson", "ATMERGE2026"),
                 ("XKMUN2017.geojson", "XKMUN2017"),
                 # Cyprus districts of the 2021 census (CYSTAT), dissolved from the LAU 2024 communities.
                 ("CYDIST2021.geojson", "CYDIST2021"),

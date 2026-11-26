@@ -252,7 +252,7 @@
    "reference": "1 January 2026 (persons in the Central Person Register).",
    "licence": "DST open data, free reuse with source attribution (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).",
    "url": "https://api.statbank.dk/v1/data",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth"
    ],
@@ -273,7 +273,7 @@
    "reference": "first day of quarter 2026K4 (persons in the Central Person Register).",
    "licence": "DST open data, free reuse with source attribution (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).",
    "url": "https://api.statbank.dk/v1/data",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -1033,6 +1033,32 @@
     "2026"
    ],
    "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "osterreich/statistik_austria_bevstand",
+   "title": "Statistik Austria — population by citizenship and by country of birth, 1 January 2026",
+   "downloaded": "2026-11-26",
+   "reference": "1 January 2026 (population with main residence in Austria).",
+   "licence": "© STATISTIK AUSTRIA. Reproduction, distribution and making available for commercial and non-commercial purposes is allowed with the source \"STATISTIK AUSTRIA\" and correct reproduction; processed or partial use must say that the content was processed (imprint: https://www.statistik.at/ueber-uns/aufgaben-und-grundsaetze/rechtsgrundlagen/impressum). This project processes the tables (see pipeline/transform_statistik_austria.py).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "ATMERGE2026",
     "LAU2024",
     "NUTS2024"
    ]

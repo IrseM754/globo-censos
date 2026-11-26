@@ -123,6 +123,9 @@ sources:
     citizenship_country: {native: ["Norway"]}
   deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
     foreign_citizenship_country: {foreign_only: true}
+  osterreich/statistik_austria_bevstand:   # Statistik Austria population register statistics, 1 Jan 2026 (Q58)
+    citizenship_country: {native: ["Österreich"], neutral: ["unbekannt, ungeklärt, staatenlos"]}
+    country_of_birth: {native: ["Österreich"], neutral: ["unbekannt"]}
   danmark/dst_folk1b:
     citizenship_country: {native: ["Denmark"]}
   danmark/dst_bef5:

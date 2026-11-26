@@ -27,8 +27,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AL | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AM | Ethnicity | **main** | `ethnicity` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
 | AM | Religion | **main** | `religion` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
-| AT | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
-| AT | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21ctz_r3` |
+| AT | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
+| AT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
+| AT | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
+| AT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21ctz_r3` |
 | BA | Country of birth | **main** | `place_of_birth` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Ethnicity | **main** | `ethnicity` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Language | **main** | `mother_tongue` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
@@ -304,7 +306,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Country | Modes | Newest official source | Reference date | Published | Level | Status | What was searched |
 |---|---|---|---|---|---|---|---|
-| AT | Country of birth, Nationality | Statistik Austria, population by citizenship and country of birth |  |  |  | unknown |  |
+| AT | Country of birth, Nationality | [Statistik Austria, Bevölkerung am 01.01.2026 nach Staatsangehörigkeit, Geburtsland ... und administrativen Gebietseinheiten (population register statistics)](https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland) | 2026-01-01 |  | country, NUTS 2, NUTS 3 and every municipality (groups of countries with selected single countries); political districts not drawn | done | statistik.at population stock pages and the OGD portal data.statistik.gv.at (2026-11-26); OGD has no citizenship stock by municipality, the 2026 workbook is the newest (published 29 Jun 2026) |
 | BE | Country of birth, Nationality | Statbel, population by nationality and country of birth by municipality |  |  |  | unknown |  |
 | CA | Country of birth, Ethnicity, Nationality, Language, Religion | Statistics Canada, 2026 Census release calendar and annual estimates |  |  |  | unknown |  |
 | CH | Country of birth, Nationality, Language, Religion | BFS STATPOP and structural survey (newer editions) |  |  |  | unknown |  |

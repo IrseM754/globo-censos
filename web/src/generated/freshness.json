@@ -90,20 +90,20 @@
   "AT": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistik Austria), 1 Jan",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+     "source_id": "osterreich/statistik_austria_bevstand",
+     "levels": "LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistik Austria), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+     "source_id": "osterreich/statistik_austria_bevstand",
+     "levels": "LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35)"
     }
    ]
   },

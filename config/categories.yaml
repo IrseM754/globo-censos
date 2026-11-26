@@ -16549,6 +16549,129 @@ norge/ssb:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+osterreich/statistik_austria_bevstand:
+  citizenship_country:
+  - en: Africa
+    original: Afrika
+    status: ok
+  - en: Asia (excluding Türkiye and Cyprus) excluding Syria
+    original: Asien (ohne Türkei und Zypern) ohne Syrien
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnien und Herzegowina
+    status: ok
+  - en: Germany
+    original: Deutschland
+    status: ok
+  - en: EFTA states, associated small states, UK
+    original: EFTA-Staaten, assoziierte Kleinstaaten, UK
+    status: ok
+  - en: EU accession states from 2004 (13) excluding Croatia, Romania, Hungary
+    original: EU-Beitrittsstaaten ab 2004 (13) ohne Kroatien, Rumänien, Ungarn
+    status: ok
+  - en: EU states before 2004 (13) excluding Germany
+    original: EU-Staaten vor 2004 (13) ohne Deutschland
+    status: ok
+  - en: Europe (incl. Türkiye, outside the EU/EFTA/UK) excluding Bosnia and Herzegovina, Serbia, Türkiye, Ukraine
+    original: Europa (inkl. Türkei, ohne EU/EFTA/UK) ohne Bosnien und Herzegowina, Serbien, Türkei, Ukraine
+    status: ok
+  - en: Croatia
+    original: Kroatien
+    status: ok
+  - en: Latin America
+    original: Lateinamerika
+    status: ok
+  - en: North America
+    original: Nordamerika
+    status: ok
+  - en: Oceania
+    original: Ozeanien
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Serbia
+    original: Serbien
+    status: ok
+  - en: Syria
+    original: Syrien
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: Unknown, unclear, stateless
+    original: unbekannt, ungeklärt, staatenlos
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
+  country_of_birth:
+  - en: Africa
+    original: Afrika
+    status: ok
+  - en: Asia (excluding Türkiye and Cyprus) excluding Syria
+    original: Asien (ohne Türkei und Zypern) ohne Syrien
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnien und Herzegowina
+    status: ok
+  - en: Germany
+    original: Deutschland
+    status: ok
+  - en: EFTA states, associated small states, UK, other (incl. territories in Europe dependent on EU countries)
+    original: EFTA-Staaten, assoziierte Kleinstaaten, UK, sonstige (inkl. der von EU-Ländern abhängigen Gebiete in Europa)
+    status: ok
+  - en: EU accession states from 2004 (13) excluding Croatia, Romania, Hungary
+    original: EU-Beitrittsstaaten ab 2004 (13) ohne Kroatien, Rumänien, Ungarn
+    status: ok
+  - en: EU states before 2004 (13) excluding Germany
+    original: EU-Staaten vor 2004 (13) ohne Deutschland
+    status: ok
+  - en: Europe (incl. Türkiye, outside the EU/EFTA/UK) excluding Bosnia and Herzegovina, Serbia, Türkiye, Ukraine
+    original: Europa (inkl. Türkei, ohne EU/EFTA/UK) ohne Bosnien und Herzegowina, Serbien, Türkei, Ukraine
+    status: ok
+  - en: Croatia
+    original: Kroatien
+    status: ok
+  - en: Latin America
+    original: Lateinamerika
+    status: ok
+  - en: North America
+    original: Nordamerika
+    status: ok
+  - en: Oceania
+    original: Ozeanien
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Serbia
+    original: Serbien
+    status: ok
+  - en: Syria
+    original: Syrien
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: Unknown
+    original: unbekannt
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

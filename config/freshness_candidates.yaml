@@ -95,7 +95,14 @@ candidates:
     level: country of birth - country, counties (NUTS 3), municipalities; citizenship by country - Sweden only (regions publish only the total of foreign citizens)
     status: done
     searched: SCB PxWeb API folders BE0101E and BE0101F (2026-11-26); 2025 is the newest year (2026 figures due February 2027)
-  - {country: AT, modes: [birthplace, nationality], source: "Statistik Austria, population by citizenship and country of birth", status: unknown}
+  - country: AT
+    modes: [birthplace, nationality]
+    source: "Statistik Austria, Bevölkerung am 01.01.2026 nach Staatsangehörigkeit, Geburtsland ... und administrativen Gebietseinheiten (population register statistics)"
+    url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland
+    reference: 2026-01-01
+    level: country, NUTS 2, NUTS 3 and every municipality (groups of countries with selected single countries); political districts not drawn
+    status: done
+    searched: statistik.at population stock pages and the OGD portal data.statistik.gv.at (2026-11-26); OGD has no citizenship stock by municipality, the 2026 workbook is the newest (published 29 Jun 2026)
   - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
   - {country: EL, modes: [birthplace, nationality], source: "ELSTAT estimates or registers newer than the 2021 census", status: unknown}
   - country: "NO"

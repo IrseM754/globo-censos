@@ -549,6 +549,30 @@
    "unranked": []
   }
  },
+ "osterreich/statistik_austria_bevstand": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Österreich"
+   ],
+   "neutral": [
+    "unbekannt, ungeklärt, staatenlos"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Österreich"
+   ],
+   "neutral": [
+    "unbekannt"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

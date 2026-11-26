@@ -77,6 +77,11 @@ sources:
     - kind: hash   # StatBank table info: its year list grows with each 1 January release
       url: https://api.statbank.dk/v1/tableinfo/BEF5?lang=en&format=JSON
       note: new Statistics Denmark year of population by country of birth (BEF5)
+  osterreich/statistik_austria_bevstand:
+    - kind: links   # the publisher's page links Bev_Staatsangeh_Geburtsland_Gebietseinheiten_<year>.ods; a new year adds a link
+      url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland
+      pattern: 'Bev_Staatsangeh_Geburtsland_Gebietseinheiten_\d{4}\.ods$'
+      note: new Statistik Austria population by citizenship and country of birth (each June, reference 1 January)
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json

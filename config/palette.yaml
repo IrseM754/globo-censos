@@ -261,6 +261,13 @@ _birthplace_national_rules: &birthplace_national_rules
   - ["Asia not stated|Middle East not stated|East Timor|East Jerusalem|Gaza|West Bank", asia]
   - ["South and central America not stated|North America not stated|West Indies", americas]
   - ["Pacific Islands", oceania]
+  # Statistik Austria 2026: own country, groups of countries and their rests (English labels)
+  - ["Österreich", home]
+  - ["EU states before 2004 .*|EU accession states from 2004 .*|EFTA states, associated small states, UK.*|Europe .incl. T.rkiye, outside the EU/EFTA/UK. .*", europe]
+  - ["Asia .excluding T.rkiye and Cyprus. excluding Syria", asia]
+  - ["North America|Latin America", americas]
+  - ["Africa", africa]
+  - ["Oceania", oceania]
   # INE ECP 2026 (Spain): groups of countries published by province and community, and its "other ..." rows
   - ["Country of the EU-27 .2020. other than Spain|EU-27 .2020. other than Spain|European country outside the EU-27 .2020.|Europe outside the EU-27 .2020.|Other countries of the European Union|Other countries of the rest of Europe", europe]
   - ["Central America and the Caribbean|Other countries of Central America and the Caribbean|Other South American countries", americas]
@@ -611,7 +618,7 @@ modes:
     default: world_other
 
   culture__country_of_birth__national:   # Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
-    sources: [albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5]
+    sources: [albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand]
     residual: ["Country of birth unknown", "Not stated", "unknown country of birth"]
     rules:
       - *birthplace_national_rules
@@ -629,8 +636,8 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
   culture__citizenship_country__national:   # Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b]
-    residual: ["Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown"]
+    sources: [albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand]
+    residual: ["Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown"]
     rules:
       # MONSTAT 2023 (Montenegro): release III Table 1 with its foreign category broken down by Table 4 (before the
       # shared lists, which would colour "Montenegro" as Europe)
