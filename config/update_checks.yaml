@@ -41,8 +41,12 @@ sources:
       note: new cartographic boundary vintage
   canada/census2021_profile:
     - kind: manual
-      reason: StatCan download portal is behind a Cloudflare challenge (Q6); the 2021 Census Profile is final; check
-        the 2026 Census release schedule by hand.
+      reason: StatCan download portal is behind a Cloudflare challenge (Q6); the 2021 Census Profile is final. 2026
+        Census (schedule GR-419-26) - Language 2027-09-08; Immigration, place of birth, and citizenship and
+        Ethnocultural and religious diversity 2027-10-27; replace the 2021 Census on those dates.
+    - kind: hash   # 2026 Census key content release schedule: changes if StatCan revises the dates
+      url: https://www.statcan.gc.ca/sites/default/files/documents/2026-09/census-2026-key-content-release-schedule.pdf
+      note: 2026 Census release schedule revised
   canada/statcan_cbf2021:
     - kind: hash
       url: https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer?f=json
