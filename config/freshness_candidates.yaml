@@ -1,0 +1,76 @@
+# Newest official source known per country x mode (Phase 0c, F0; QUESTIONS.md Q58).
+# Maintained by hand; read by pipeline/freshness_report.py, which writes docs/data-freshness.md.
+#
+# Fields:
+#   country    region-code prefix used in the report (NUTS country code; US, CA, UK)
+#   modes      map modes: birthplace | ethnicity | nationality | language | religion
+#   source     official source (publisher, table or statistic)
+#   url        where it is published (required for status done / todo)
+#   published  publication date of the newest edition, as stated by the publisher
+#   reference  reference date of the figures
+#   level      geographic levels it is published at
+#   status     done        the newest source is on the map
+#              todo        a newer official source exists and still has to be added
+#              none-newer  searched for something newer than what the map shows, nothing found
+#              unknown     not researched yet (the Phase 0c tasks of PROGRESS.md)
+#   searched   what was checked and where (required for done / none-newer)
+#   foreign_only  true when the source only counts foreign residents ("foreign residents only", Q58.3)
+#
+# Never write a figure here: only where the data is. Every URL comes from a SOURCE.md or from the
+# publisher's site as checked by the session that adds the entry.
+
+candidates:
+  # --- On the map already (population registers at 1 January 2026) ---
+  - country: EE
+    modes: [ethnicity]
+    source: Statistics Estonia, table RV0222U (population by ethnic nationality and county)
+    url: https://andmed.stat.ee/en/stat
+    reference: 2026-01-01
+    level: country, county
+    status: done
+    searched: Register figures at 1 Jan 2026 downloaded 2026-11-25 (data/raw/estonia/stat_register/SOURCE.md); municipalities keep the 2021 census.
+  - country: LV
+    modes: [birthplace, ethnicity, nationality]
+    source: Official Statistics Portal of Latvia (CSP), population tables IRE*
+    url: https://data.stat.gov.lv/
+    reference: 2026-01-01
+    level: country, NUTS 2, NUTS 3, municipalities
+    status: done
+    searched: Register figures at 1 Jan 2026 downloaded 2026-11-18 (data/raw/latvija/csp_register/SOURCE.md).
+  - country: GL
+    modes: [birthplace]
+    source: Statistics Greenland, table BEXST8G (population register)
+    url: https://bank.stat.gl/pxweb/en/Greenland/Greenland__BE__BE01__BE0125/BEXST8G.px/
+    reference: 2026-01-01
+    level: municipalities
+    status: done
+    searched: Register figures at 1 Jan 2026 downloaded 2026-11-24 (data/raw/greenland/statgl_bexst8g/SOURCE.md).
+
+  - country: US
+    modes: [birthplace, ethnicity, nationality, language]
+    source: U.S. Census Bureau, American Community Survey 1-year estimates 2025 (table-based summary file)
+    url: https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/
+    published: 2026-09
+    reference: 2025
+    level: states, counties of 65 000+ (smaller counties keep the ACS 5-year 2020-2024)
+    status: done
+    searched: Added 2026-11-26 by the interactive session (data/raw/eeuu/acs1_2025/SOURCE.md); ACS 5-year 2021-2025 due in December 2026.
+
+  # --- To research (Phase 0c tasks of PROGRESS.md; candidate sources named there, not yet checked) ---
+  - {country: ES, modes: [birthplace, nationality], source: "INE, Estadística Continua de Población and Padrón continuo", status: unknown}
+  - {country: DE, modes: [nationality, birthplace, religion], source: "Destatis GENESIS: Central Register of Foreigners, Microcensus, Zensus 2022", status: unknown, foreign_only: true}
+  - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
+  - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
+  - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}
+  - {country: NL, modes: [birthplace, nationality], source: "CBS StatLine, population by origin and nationality by municipality", status: unknown}
+  - {country: BE, modes: [birthplace, nationality], source: "Statbel, population by nationality and country of birth by municipality", status: unknown}
+  - {country: SE, modes: [birthplace, nationality], source: "SCB, country of birth and citizenship by municipality", status: unknown}
+  - {country: AT, modes: [birthplace, nationality], source: "Statistik Austria, population by citizenship and country of birth", status: unknown}
+  - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
+  - {country: EL, modes: [birthplace, nationality], source: "ELSTAT estimates or registers newer than the 2021 census", status: unknown}
+  - {country: "NO", modes: [birthplace, nationality], source: "SSB, immigrants by country of birth and citizenship by municipality", status: unknown}
+  - {country: DK, modes: [birthplace, nationality], source: "Statistics Denmark, origin and citizenship by municipality (quarterly)", status: unknown}
+  - {country: CH, modes: [birthplace, nationality, language, religion], source: "BFS STATPOP and structural survey (newer editions)", status: unknown}
+  - {country: IE, modes: [birthplace, nationality], source: "CSO population estimates by nationality", status: unknown}
+  - {country: CZ, modes: [nationality], source: "ČSÚ table 290038, foreigners by citizenship and okres", status: unknown, foreign_only: true}
+  - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}

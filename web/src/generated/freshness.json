@@ -1,0 +1,1828 @@
+{
+ "countries": {
+  "AD": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "population statistics",
+     "variable": "country_of_birth",
+     "source_id": "andorra/estadistica_poblacio",
+     "levels": "parish (7)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population statistics",
+     "variable": "citizenship_country",
+     "source_id": "andorra/estadistica_poblacio",
+     "levels": "parish (7)"
+    }
+   ]
+  },
+  "AL": {
+   "birthplace": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "albania/instat_census2023",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "albania/instat_census2023",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "albania/instat_census2023",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "language_at_home",
+     "source_id": "albania/instat_census2023",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "albania/instat_census2023",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ]
+  },
+  "AM": {
+   "ethnicity": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "armenia/armstat_census2022",
+     "levels": "marz (11)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "armenia/armstat_census2022",
+     "levels": "marz (11)"
+    }
+   ]
+  },
+  "AT": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+    }
+   ]
+  },
+  "BA": {
+   "birthplace": [
+    {
+     "years": "2013",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "bih/bhas_census2013",
+     "levels": "NUTS0 (1), NUTS2 (3)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2013",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "bih/bhas_census2013",
+     "levels": "NUTS0 (1), NUTS2 (3)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2013",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "bih/bhas_census2013",
+     "levels": "NUTS0 (1), NUTS2 (3)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2013",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "bih/bhas_census2013",
+     "levels": "NUTS0 (1), NUTS2 (3)"
+    }
+   ]
+  },
+  "BE": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
+    }
+   ]
+  },
+  "BG": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (28)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "balgariya/nsi_census2021",
+     "levels": "LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (28)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "balgariya/nsi_census2021",
+     "levels": "LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "balgariya/nsi_census2021",
+     "levels": "LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28)"
+    }
+   ]
+  },
+  "BY": {
+   "ethnicity": [
+    {
+     "years": "2019",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "belarus/belstat_census2019",
+     "levels": "oblast (7)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2019",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "belarus/belstat_census2019",
+     "levels": "oblast (7)"
+    }
+   ]
+  },
+  "CA": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "immigrant_status_place_of_birth",
+     "source_id": "canada/census2021_profile",
+     "levels": "census_division (293)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnic_origin",
+     "source_id": "canada/census2021_profile",
+     "levels": "census_division (293)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship",
+     "source_id": "canada/census2021_profile",
+     "levels": "census_division (293)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "canada/census2021_profile",
+     "levels": "census_division (293)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "canada/census2021_profile",
+     "levels": "census_division (293)"
+    }
+   ]
+  },
+  "CH": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_birth",
+     "source_id": "switzerland/bfs_statpop",
+     "levels": "LAU (2113)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "citizenship_country",
+     "source_id": "switzerland/bfs_statpop",
+     "levels": "LAU (2113)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2024",
+     "kind": "sample survey",
+     "variable": "main_language",
+     "source_id": "switzerland/bfs_structural_survey",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2024",
+     "kind": "sample survey",
+     "variable": "religion",
+     "source_id": "switzerland/bfs_structural_survey",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
+    }
+   ]
+  },
+  "CY": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "cyprus/cystat_census2021",
+     "levels": "district (5)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "cyprus/cystat_census2021",
+     "levels": "district (5)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "cyprus/cystat_census2021",
+     "levels": "district (5)"
+    }
+   ]
+  },
+  "CZ": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "cesko/czso_census2021",
+     "levels": "LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "cesko/czso_census2021",
+     "levels": "LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "cesko/czso_census2021",
+     "levels": "LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    }
+   ]
+  },
+  "DE": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (401)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (401)"
+    }
+   ]
+  },
+  "DK": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+    }
+   ]
+  },
+  "EE": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "estonia/stat_census2021",
+     "levels": "county (15)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "estonia/stat_census2021",
+     "levels": "LAU (79), NUTS3 (5)"
+    },
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "estonia/stat_register",
+     "levels": "NUTS0 (1), NUTS2 (1), county (15)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "estonia/stat_census2021",
+     "levels": "LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "estonia/stat_census2021",
+     "levels": "LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15)"
+    }
+   ]
+  },
+  "EL": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (13), NUTS3 (52)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (13), NUTS3 (52)"
+    }
+   ]
+  },
+  "ES": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (59)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (59)"
+    }
+   ]
+  },
+  "FI": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_birth",
+     "source_id": "suomi/statfi_vaerak",
+     "levels": "LAU (308)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "citizenship_country",
+     "source_id": "suomi/statfi_vaerak",
+     "levels": "LAU (308)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "registered_language",
+     "source_id": "suomi/statfi_vaerak",
+     "levels": "LAU (308), NUTS0 (1), NUTS3 (19)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "religion",
+     "source_id": "suomi/statfi_vaerak",
+     "levels": "NUTS0 (1)"
+    }
+   ]
+  },
+  "FO": {
+   "birthplace": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "faroe/hagstova_census2011",
+     "levels": "region (6)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "faroe/hagstova_census2011",
+     "levels": "region (6)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "first_language",
+     "source_id": "faroe/hagstova_census2011",
+     "levels": "region (6)"
+    }
+   ]
+  },
+  "FR": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (26), NUTS3 (100)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (26), NUTS3 (100)"
+    }
+   ]
+  },
+  "GE": {
+   "ethnicity": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "georgia/geostat_census2024",
+     "levels": "municipality (63), region (11)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "georgia/geostat_census2024",
+     "levels": "municipality (63), region (11)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "georgia/geostat_census2024",
+     "levels": "municipality (63), region (11)"
+    }
+   ]
+  },
+  "GG": {
+   "birthplace": [
+    {
+     "years": "2023",
+     "kind": "population register, 31 Mar",
+     "variable": "country_of_birth",
+     "source_id": "guernsey/ecensus",
+     "levels": "island (1)"
+    }
+   ]
+  },
+  "GI": {
+   "birthplace": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "gibraltar/census2022",
+     "levels": "country (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "gibraltar/census2022",
+     "levels": "country (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "gibraltar/census2022",
+     "levels": "country (1)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "gibraltar/census2022",
+     "levels": "country (1)"
+    }
+   ]
+  },
+  "GL": {
+   "birthplace": [
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "greenland/statgl_bexst8g",
+     "levels": "kommune (6)"
+    }
+   ]
+  },
+  "HR": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (21)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "hrvatska/dzs_census2021",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (21)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "hrvatska/dzs_census2021",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "hrvatska/dzs_census2021",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    }
+   ]
+  },
+  "HU": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "magyarorszag/ksh_census2022",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "magyarorszag/ksh_census2022",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "magyarorszag/ksh_census2022",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ]
+  },
+  "IE": {
+   "birthplace": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "eire/cso_saps2022",
+     "levels": "LAU (166)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "eire/cso_saps2022",
+     "levels": "LAU (166), NUTS0 (1), NUTS3 (8)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "eire/cso_saps2022",
+     "levels": "LAU (166)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "eire/cso_saps2022",
+     "levels": "LAU (166), NUTS0 (1), NUTS3 (8)"
+    }
+   ]
+  },
+  "IM": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "isle_of_man/census2021",
+     "levels": "country (1)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "isle_of_man/census2021",
+     "levels": "country (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "isle_of_man/census2021",
+     "levels": "country (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "language_at_home",
+     "source_id": "isle_of_man/census2021",
+     "levels": "country (1)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "isle_of_man/census2021",
+     "levels": "country (1)"
+    }
+   ]
+  },
+  "IS": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ]
+  },
+  "IT": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    }
+   ]
+  },
+  "JE": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "jersey/statsjersey_census2021_report",
+     "levels": "country (1)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "jersey/statsjersey_census2021_report",
+     "levels": "country (1)"
+    }
+   ]
+  },
+  "LI": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ]
+  },
+  "LT": {
+   "birthplace": [
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "lietuva/lsd_register",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "lietuva/lsd_census2021",
+     "levels": "LAU (60), NUTS2 (2), NUTS3 (10)"
+    },
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "lietuva/lsd_register",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "lietuva/lsd_register",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "lietuva/lsd_census2021",
+     "levels": "LAU (60), NUTS0 (1), NUTS2 (2), NUTS3 (10)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "lietuva/lsd_census2021",
+     "levels": "LAU (60), NUTS0 (1), NUTS2 (2), NUTS3 (10)"
+    }
+   ]
+  },
+  "LU": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ]
+  },
+  "LV": {
+   "birthplace": [
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "latvija/csp_register",
+     "levels": "LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2026",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "latvija/csp_register",
+     "levels": "LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (6)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "language_at_home",
+     "source_id": "latvija/csp_census2011",
+     "levels": "NUTS0 (1), NUTS2 (1)"
+    }
+   ]
+  },
+  "MC": {
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "register-based census",
+     "variable": "citizenship_country",
+     "source_id": "monaco/imsee_census2025",
+     "levels": "country (1)"
+    }
+   ]
+  },
+  "MD": {
+   "ethnicity": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "moldova/bns_rpl2024",
+     "levels": "raion (35)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "moldova/bns_rpl2024",
+     "levels": "raion (35)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "moldova/bns_rpl2024",
+     "levels": "raion (35)"
+    }
+   ]
+  },
+  "ME": {
+   "ethnicity": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "crna_gora/monstat_census2023",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "crna_gora/monstat_census2023",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "crna_gora/monstat_census2023",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2023",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "crna_gora/monstat_census2023",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ]
+  },
+  "MK": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "severna_makedonija/makstat_census2021",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "severna_makedonija/makstat_census2021",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship",
+     "source_id": "severna_makedonija/makstat_census2021",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "severna_makedonija/makstat_census2021",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "severna_makedonija/makstat_census2021",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
+    }
+   ]
+  },
+  "MT": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ]
+  },
+  "NL": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    }
+   ]
+  },
+  "NO": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (11)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (11)"
+    }
+   ]
+  },
+  "PL": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (17), NUTS3 (73)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "polska/gus_census2021",
+     "levels": "LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (17), NUTS3 (73)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "language_at_home",
+     "source_id": "polska/gus_census2021",
+     "levels": "LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "polska/gus_census2021",
+     "levels": "LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73)"
+    }
+   ]
+  },
+  "PT": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (25)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (25)"
+    }
+   ]
+  },
+  "RO": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "romania/ins_census2021",
+     "levels": "LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "romania/ins_census2021",
+     "levels": "LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "romania/ins_census2021",
+     "levels": "LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ]
+  },
+  "RS": {
+   "birthplace": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "srbija/rzs_census2022",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "srbija/rzs_census2022",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "citizenship",
+     "source_id": "srbija/rzs_census2022",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "srbija/rzs_census2022",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "srbija/rzs_census2022",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ]
+  },
+  "SE": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+    }
+   ]
+  },
+  "SI": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_cens_21cob_r3",
+     "levels": "NUTS0 (1), NUTS2 (2), NUTS3 (12)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2002",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "eslovenia/surs_census2002",
+     "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population register, 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "eslovenia/surs_register",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2002",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "eslovenia/surs_census2002",
+     "levels": "NUTS0 (1), NUTS3 (8)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2002",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "eslovenia/surs_census2002",
+     "levels": "NUTS0 (1), NUTS3 (8)"
+    }
+   ]
+  },
+  "SK": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_birth",
+     "source_id": "slovensko/susr_register",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (8)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "slovensko/susr_census2021",
+     "levels": "LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "citizenship_country",
+     "source_id": "slovensko/susr_register",
+     "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (8)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "slovensko/susr_census2021",
+     "levels": "LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "slovensko/susr_census2021",
+     "levels": "LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8)"
+    }
+   ]
+  },
+  "SM": {
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "population register, Dec",
+     "variable": "citizenship_country",
+     "source_id": "san_marino/statistica_cittadinanza",
+     "levels": "country (1)"
+    }
+   ]
+  },
+  "TR": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "address-based population register",
+     "variable": "place_of_birth",
+     "source_id": "turkey/tuik_adnks_t4",
+     "levels": "NUTS3 (3)"
+    }
+   ]
+  },
+  "UA": {
+   "birthplace": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ]
+  },
+  "UK": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/nisra_census2021",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/nrs_census2022",
+     "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/ons_census2021_ew",
+     "levels": "ITL1 (10), local_authority (318)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "uk/nisra_census2021",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "uk/nrs_census2022",
+     "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "uk/ons_census2021_ew",
+     "levels": "ITL1 (10), local_authority (318)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "passports_held",
+     "source_id": "uk/nisra_census2021",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "passports_held",
+     "source_id": "uk/nrs_census2022",
+     "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "passports_held",
+     "source_id": "uk/ons_census2021_ew",
+     "levels": "ITL1 (10), local_authority (318)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "uk/nisra_census2021",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "uk/nrs_census2022",
+     "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "uk/ons_census2021_ew",
+     "levels": "ITL1 (10), local_authority (318)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/nisra_census2021",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/nrs_census2022",
+     "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/ons_census2021_ew",
+     "levels": "ITL1 (10), local_authority (318)"
+    }
+   ]
+  },
+  "US": {
+   "birthplace": [
+    {
+     "years": "2025",
+     "kind": "ACS 1-year estimates",
+     "variable": "nativity_place_of_birth",
+     "source_id": "eeuu/acs1_2025",
+     "levels": "county (18), state (27)"
+    },
+    {
+     "years": "2024",
+     "kind": "ACS 5-year estimates",
+     "variable": "nativity_place_of_birth",
+     "source_id": "eeuu/acs5_2024",
+     "levels": "county (3126), state (24)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2025",
+     "kind": "ACS 1-year estimates",
+     "variable": "race_hispanic_origin",
+     "source_id": "eeuu/acs1_2025",
+     "levels": "county (689), state (52)"
+    },
+    {
+     "years": "2024",
+     "kind": "ACS 5-year estimates",
+     "variable": "race_hispanic_origin",
+     "source_id": "eeuu/acs5_2024",
+     "levels": "county (2533)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "ACS 1-year estimates",
+     "variable": "citizenship",
+     "source_id": "eeuu/acs1_2025",
+     "levels": "county (846), state (51)"
+    },
+    {
+     "years": "2024",
+     "kind": "ACS 5-year estimates",
+     "variable": "citizenship",
+     "source_id": "eeuu/acs5_2024",
+     "levels": "county (2298)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2025",
+     "kind": "ACS 1-year estimates",
+     "variable": "language_at_home",
+     "source_id": "eeuu/acs1_2025",
+     "levels": "county (258), state (50)"
+    },
+    {
+     "years": "2024",
+     "kind": "ACS 5-year estimates",
+     "variable": "language_at_home",
+     "source_id": "eeuu/acs5_2024",
+     "levels": "county (2964), state (2)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2020",
+     "kind": "U.S. Religion Census",
+     "variable": "religious_adherents",
+     "source_id": "eeuu/asarb_usrc2020",
+     "levels": "county (3132), state (51)"
+    }
+   ]
+  },
+  "XK": {
+   "birthplace": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "kosovo/kas_census2024",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "kosovo/kas_census2024",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "citizenship",
+     "source_id": "kosovo/kas_census2024",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "kosovo/kas_census2024",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "kosovo/kas_census2024",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ]
+  }
+ }
+}
