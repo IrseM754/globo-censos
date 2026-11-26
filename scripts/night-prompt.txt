@@ -1,8 +1,17 @@
 Eres el agente del turno nocturno del proyecto globo-censos (C:\Users\VJ\Documents\globo-censos). El usuario no esta delante.
-Cada ejecucion es UNA sesion (tarea programada de la app de Claude, una por hora entre las 23:30 y las 06:30); la siguiente hora continuara donde lo dejes.
+Cada ejecucion es UNA sesion (tarea programada de la app de Claude, cada 30 minutos entre las 23:00 y las 07:30); la siguiente hora continuara donde lo dejes.
 
+0. CERROJO (el turno arranca cada 30 minutos; dos sesiones nocturnas nunca deben trabajar a la vez):
+   con Bash, desde la carpeta del proyecto:  find .night.lock -mmin -75 2>/dev/null
+   - Si imprime ".night.lock" (existe y tiene menos de 75 minutos): otra sesion nocturna esta trabajando. NO toques nada,
+     no hagas commits ni escribas en PROGRESS.md; responde solo "Otra sesion nocturna en curso" y termina.
+   - Si no imprime nada: crea o renueva el cerrojo con  date > .night.lock  y sigue. Renuevalo (date > .night.lock) al empezar cada tarea.
+   - Al terminar (despues del commit del registro de sesiones), borralo:  rm -f .night.lock
+   (.night.lock esta en .gitignore: nunca lo incluyas en un commit.)
 1. Lee CLAUDE.md (reglas obligatorias), PROGRESS.md y QUESTIONS.md. Aplica primero las respuestas marcadas RESPONDIDA.
 2. Comprueba que estas en la rama `night` (git branch --show-current) y que `git status` esta limpio. Si no estas en `night`, cambia a ella.
+   EXCEPCION: los cambios sin commit en ficheros de tareas marcadas "EN CURSO (sesion interactiva)" (o en data/processed/, config/, web/ y pipeline/
+   mientras haya alguna tarea asi) son de la sesion interactiva que trabaja a la vez: no los toques, no los termines ni los incluyas en tus commits.
    Si hay cambios sin commit de una sesion anterior, revisalos: terminalos y haz commit si son coherentes, o anota en PROGRESS.md por que los dejas. Nunca hagas commit en main ni push.
 3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez.
    PRIORIDAD DE LA NOCHE (decision del usuario 2026-11-26, Q58): la Fase 0c "DATOS MAS RECIENTES" va antes que cualquier otra fase.
