@@ -650,19 +650,19 @@
   "FR": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2023",
+     "kind": "census (INSEE RP 2023, surveys 2021-2025), 1 Jan",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
+     "source_id": "france/insee_rp2023",
      "levels": "NUTS0 (1), NUTS2 (26), NUTS3 (100)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2023",
+     "kind": "census (INSEE RP 2023, surveys 2021-2025), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "source_id": "france/insee_rp2023",
      "levels": "NUTS0 (1), NUTS2 (26), NUTS3 (100)"
     }
    ]

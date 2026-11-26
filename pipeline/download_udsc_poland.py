@@ -58,7 +58,7 @@ SOURCE_MD = """# UdSC — valid residence documents of foreigners by citizenship
   the Head of the Office (institution 810, second instance; only in the national total).
 - **Files** (SHA-256):
 {files}
-- Transform: none yet (Poland blocked by Q67).
+- Transform: `pipeline/transform_udsc_poland.py` (nationality-mode variant, QUESTIONS.md Q67).
 """
 
 

@@ -766,6 +766,34 @@
    ]
   },
   {
+   "source_id": "france/insee_rp2023",
+   "title": "INSEE — Recensement de la population 2023: nationality and immigration datasets",
+   "downloaded": "2026-11-26",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, exploitation principale.",
+   "reference": "1 January 2023 (census RP 2023 = annual surveys 2021–2025; values are weighted estimates, not integers). Geography in force on 1 January 2025 (COG 2025).",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship",
+    "culture/citizenship_country",
+    "culture/citizenship_country_detailed",
+    "culture/country_of_birth",
+    "culture/country_of_birth_detailed"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2023"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "georgia/geostat_census2024",
    "title": "Geostat — 2024 General Population Census of Georgia: nationality, native language and religion",
    "reference": "2024 General Population Census (see the notes of each workbook). The census did not cover the occupied territories (Abkhazia and the Tskhinvali region / South Ossetia).",
@@ -1273,6 +1301,25 @@
    ]
   },
   {
+   "source_id": "polska/udsc_statuses",
+   "title": "UdSC — valid residence documents of foreigners by citizenship and voivode office (Office for Foreigners, Poland)",
+   "url": "https://migracje.gov.pl/statystyki/",
+   "raw_versioned": true,
+   "variables": [
+    "culture/residence_permit_citizenship_country"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "portugal/ine_estimativas",
    "title": "Statistics Portugal (INE) — resident population by nationality, annual estimates 2025",
    "downloaded": "2026-11-26",
@@ -1775,14 +1822,6 @@
    "raw_versioned": false
   },
   {
-   "source_id": "france/insee_rp2023",
-   "title": "INSEE — Recensement de la population 2023: nationality and immigration datasets",
-   "downloaded": "2026-11-26",
-   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, exploitation principale.",
-   "reference": "1 January 2023 (census RP 2023 = annual surveys 2021–2025; values are weighted estimates, not integers). Geography in force on 1 January 2025 (COG 2025).",
-   "raw_versioned": true
-  },
-  {
    "source_id": "georgia/ocha_cod_ab",
    "title": "Georgia regions — OCHA COD-AB (source: Geostat)",
    "downloaded": "2026-11-24",
@@ -1853,12 +1892,6 @@
    "title": "Monaco (country outline) — geoBoundaries gbOpen MCO ADM0",
    "downloaded": "2026-11-25",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Cited as \"geoBoundaries (OpenStreetMap contributors, ODbL)\".",
-   "raw_versioned": true
-  },
-  {
-   "source_id": "polska/udsc_statuses",
-   "title": "UdSC — valid residence documents of foreigners by citizenship and voivode office (Office for Foreigners, Poland)",
-   "url": "https://migracje.gov.pl/statystyki/",
    "raw_versioned": true
   },
   {

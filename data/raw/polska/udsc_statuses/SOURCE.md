@@ -19,4 +19,4 @@
   - `country.json` — 8abbc16dfa1e6a492dd2f224362e417d5a5d24fb961f19a3f418d77204e29352
   - `institution_voivodes.json` — 163b39ee5dcdc0486cab5621cda26e47469a5dd503ae60bb58d26283c0d94272
   - `institution_810.json` — c682ad898bccc582ecb6b0218352e57bdde8844672d5a3d3fd7da84a77973a96
-- Transform: none yet (Poland blocked by Q67).
+- Transform: `pipeline/transform_udsc_poland.py` (nationality-mode variant, QUESTIONS.md Q67).

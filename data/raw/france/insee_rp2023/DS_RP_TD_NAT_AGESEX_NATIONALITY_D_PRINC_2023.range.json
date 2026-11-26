@@ -1,0 +1,2525 @@
+{
+  "code" : "DS_RP_TD_NAT_AGESEX_NATIONALITY_D_PRINC_2023",
+  "label" : {
+    "en" : "Population by sex, age and nationality – Detailed data (ex NAT1 detailed)",
+    "fr" : "Population détaillée par sexe, âge et nationalité actuelle (48 regroupements) - Données détaillées (ex NAT1 détaillé)"
+  },
+  "range" : [ {
+    "concept" : {
+      "code" : "OBS_STATUS",
+      "label" : {
+        "en" : "Observation status",
+        "fr" : "Statut de l'observation"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "A",
+      "label" : {
+        "en" : "Normal",
+        "fr" : "Normale"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "GEO",
+      "label" : {
+        "en" : "Geography",
+        "fr" : "Géographie"
+      }
+    },
+    "type" : "geo",
+    "values" : [ {
+      "code" : "53",
+      "id" : "2026-REG-53",
+      "iri" : "http://id.insee.fr/geo/region/6c83500c-454c-4d69-aec5-b988fb6f6f1c",
+      "label" : {
+        "fr" : "Bretagne"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "00756",
+      "id" : "2026-UU2020-00756",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/9ec028ae-6915-4a52-a509-8741015d7576",
+      "label" : {
+        "fr" : "Douai-Lens"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "1101",
+      "id" : "2026-ZE2020-1101",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/fa6c3b93-f0ad-4d0c-a962-494b4ec2ba41",
+      "label" : {
+        "fr" : "Cergy-Vexin"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "1104",
+      "id" : "2026-ZE2020-1104",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/f3994d17-cb94-444d-9321-4e4359d45d9a",
+      "label" : {
+        "fr" : "Évry-Courcouronnes"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "1114",
+      "id" : "2026-ZE2020-1114",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/4d1c9309-f4d0-4d6e-8c34-3094d1bf464e",
+      "label" : {
+        "fr" : "Seine-Yvelinoise"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "3216",
+      "id" : "2026-ZE2020-3216",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/f6cc6bde-9bdd-41e2-92c5-30a36b862507",
+      "label" : {
+        "fr" : "Lille"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "7505",
+      "id" : "2026-ZE2020-7505",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/c3045514-75bc-43c1-83f2-d08e10b4f108",
+      "label" : {
+        "fr" : "Bordeaux"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "7620",
+      "id" : "2026-ZE2020-7620",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/7b9f4d4e-f82c-488e-ba2a-74c84918122a",
+      "label" : {
+        "fr" : "Perpignan"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "8428",
+      "id" : "2026-ZE2020-8428",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/30e4ccea-3049-4bcc-b415-762eb1a24e31",
+      "label" : {
+        "fr" : "Saint-Étienne"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "014",
+      "id" : "2026-AAV2020-014",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/e22f5140-413f-4f0f-adca-62b0c3d395d8",
+      "label" : {
+        "fr" : "Grenoble"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "019",
+      "id" : "2026-AAV2020-019",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/dd2bdc03-02f8-4fed-a878-b11ea0305c1d",
+      "label" : {
+        "fr" : "Tours"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "353",
+      "id" : "2026-ARR-353",
+      "iri" : "http://id.insee.fr/geo/arrondissement/a4de803c-c0ea-41ad-8a98-53f2bc3dbd1e",
+      "label" : {
+        "fr" : "Rennes"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "678",
+      "id" : "2026-ARR-678",
+      "iri" : "http://id.insee.fr/geo/arrondissement/4f44873f-3528-4526-b39d-c22be19f953c",
+      "label" : {
+        "fr" : "Strasbourg"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "751",
+      "id" : "2026-ARR-751",
+      "iri" : "http://id.insee.fr/geo/arrondissement/70234db1-3738-4aff-92ea-f2f95b214b36",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "763",
+      "id" : "2026-ARR-763",
+      "iri" : "http://id.insee.fr/geo/arrondissement/80e0fa56-6592-4e44-a9f1-14f88793d17c",
+      "label" : {
+        "fr" : "Rouen"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "783",
+      "id" : "2026-ARR-783",
+      "iri" : "http://id.insee.fr/geo/arrondissement/c4d36a67-4ca1-4932-b585-d8f0c0f5721b",
+      "label" : {
+        "fr" : "Saint-Germain-en-Laye"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "913",
+      "id" : "2026-ARR-913",
+      "iri" : "http://id.insee.fr/geo/arrondissement/81b9f9b4-a093-4059-bd14-6ac6d028f392",
+      "label" : {
+        "fr" : "Palaiseau"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "922",
+      "id" : "2026-ARR-922",
+      "iri" : "http://id.insee.fr/geo/arrondissement/d3bf7a2c-5d30-4674-8ba3-919b307fa2f4",
+      "label" : {
+        "fr" : "Nanterre"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "67482",
+      "id" : "2026-BV2022-67482",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/4cdd4820-e719-4164-a548-65026bf021a4",
+      "label" : {
+        "fr" : "Strasbourg"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "13055",
+      "id" : "2026-COM-13055",
+      "iri" : "http://id.insee.fr/geo/commune/5cf2b742-dcd2-481b-bbb7-cd54f8bf6442",
+      "label" : {
+        "fr" : "Marseille"
+      },
+      "type" : {
+        "code" : "COM",
+        "en" : "Commune",
+        "fr" : "Commune"
+      }
+    }, {
+      "code" : "06",
+      "id" : "2026-DEP-06",
+      "iri" : "http://id.insee.fr/geo/departement/f18b4c44-0711-4562-975f-3031491da615",
+      "label" : {
+        "fr" : "Alpes-Maritimes"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "14",
+      "id" : "2026-DEP-14",
+      "iri" : "http://id.insee.fr/geo/departement/b01dce92-b91f-4648-80e7-536bd1823c2c",
+      "label" : {
+        "fr" : "Calvados"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "21",
+      "id" : "2026-DEP-21",
+      "iri" : "http://id.insee.fr/geo/departement/5a1a6fc3-f1bb-4d70-a0d5-3673d621f1ce",
+      "label" : {
+        "fr" : "Côte-d'Or"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "22",
+      "id" : "2026-DEP-22",
+      "iri" : "http://id.insee.fr/geo/departement/f07f6a49-9dce-4f2d-a99e-5d61eedf2827",
+      "label" : {
+        "fr" : "Côtes-d'Armor"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "26",
+      "id" : "2026-DEP-26",
+      "iri" : "http://id.insee.fr/geo/departement/f4e636cd-22c9-4b62-817d-b384965bcf1b",
+      "label" : {
+        "fr" : "Drôme"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "30",
+      "id" : "2026-DEP-30",
+      "iri" : "http://id.insee.fr/geo/departement/b6168b3e-9c83-4c64-9595-c1c1926b522f",
+      "label" : {
+        "fr" : "Gard"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "56",
+      "id" : "2026-DEP-56",
+      "iri" : "http://id.insee.fr/geo/departement/2b16a315-574f-4452-9c55-7f7ca012d7d7",
+      "label" : {
+        "fr" : "Morbihan"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "69",
+      "id" : "2026-DEP-69",
+      "iri" : "http://id.insee.fr/geo/departement/8782c0ee-dc75-4fad-aac1-7470109fb0fa",
+      "label" : {
+        "fr" : "Rhône"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "75",
+      "id" : "2026-DEP-75",
+      "iri" : "http://id.insee.fr/geo/departement/973f58f8-e45f-468d-b91f-03d28bcd08ee",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "83",
+      "id" : "2026-DEP-83",
+      "iri" : "http://id.insee.fr/geo/departement/3c6b7d54-939d-43ad-b91a-2628e048cd75",
+      "label" : {
+        "fr" : "Var"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "92",
+      "id" : "2026-DEP-92",
+      "iri" : "http://id.insee.fr/geo/departement/653b03ce-3103-4efb-ad89-3f961d986be6",
+      "label" : {
+        "fr" : "Hauts-de-Seine"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "93",
+      "id" : "2026-DEP-93",
+      "iri" : "http://id.insee.fr/geo/departement/42e5b3f2-6d71-4b7a-84d8-05275eaeb0ce",
+      "label" : {
+        "fr" : "Seine-Saint-Denis"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "94",
+      "id" : "2026-DEP-94",
+      "iri" : "http://id.insee.fr/geo/departement/6fe1d0ad-65ba-480d-9cc8-1eb76f9f178d",
+      "label" : {
+        "fr" : "Val-de-Marne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "95",
+      "id" : "2026-DEP-95",
+      "iri" : "http://id.insee.fr/geo/departement/d32e14f8-e8b7-4dbd-a6af-d1ac33f4e51e",
+      "label" : {
+        "fr" : "Val-d'Oise"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "200054781",
+      "id" : "2026-EPCI-200054781",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/29fae681-5620-4a63-a591-d5535e9d8e17",
+      "label" : {
+        "fr" : "Métropole du Grand Paris"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "200093201",
+      "id" : "2026-EPCI-200093201",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/8d9408a9-e085-4cca-aa90-de4f6a280e48",
+      "label" : {
+        "fr" : "Métropole Européenne de Lille"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "244400404",
+      "id" : "2026-EPCI-244400404",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/6718dc76-bd22-4b3b-85d6-ad1fb2f611dc",
+      "label" : {
+        "fr" : "Nantes Métropole"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "27",
+      "id" : "2026-REG-27",
+      "iri" : "http://id.insee.fr/geo/region/c1c47bc9-6676-41e7-bdef-7136469f95f4",
+      "label" : {
+        "fr" : "Bourgogne-Franche-Comté"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "28",
+      "id" : "2026-REG-28",
+      "iri" : "http://id.insee.fr/geo/region/a7ac0f8e-d4d4-4ff2-9135-f0e0b6371aed",
+      "label" : {
+        "fr" : "Normandie"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "44",
+      "id" : "2026-REG-44",
+      "iri" : "http://id.insee.fr/geo/region/8957f2ad-765c-4083-87f9-8d34fb702cf5",
+      "label" : {
+        "fr" : "Grand Est"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "75",
+      "id" : "2026-REG-75",
+      "iri" : "http://id.insee.fr/geo/region/8f758225-b0a6-4c83-a748-d8951cffebf6",
+      "label" : {
+        "fr" : "Nouvelle-Aquitaine"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "93",
+      "id" : "2026-REG-93",
+      "iri" : "http://id.insee.fr/geo/region/0c5aa4f7-6d45-48a1-95d8-8ee7c33fdf88",
+      "label" : {
+        "fr" : "Provence-Alpes-Côte d'Azur"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "00758",
+      "id" : "2026-UU2020-00758",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/f4014198-25db-46e9-acd2-7175eeab7d48",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "00760",
+      "id" : "2026-UU2020-00760",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/438c58da-0978-4530-853f-322a547b6c95",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "06701",
+      "id" : "2026-UU2020-06701",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/40b9552d-8211-4bc6-84bf-81f1451922dc",
+      "label" : {
+        "fr" : "Nice"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "33701",
+      "id" : "2026-UU2020-33701",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/574a691a-40dd-4383-842d-1607e4936d74",
+      "label" : {
+        "fr" : "Bordeaux"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "1113",
+      "id" : "2026-ZE2020-1113",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/0f9fdc62-c378-406e-a6d4-0bbf51edb2b7",
+      "label" : {
+        "fr" : "Saclay"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "2804",
+      "id" : "2026-ZE2020-2804",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/4de3edd0-840a-437b-aa63-bba467c1a3ab",
+      "label" : {
+        "fr" : "Caen"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "2815",
+      "id" : "2026-ZE2020-2815",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/8aa73839-7371-4e98-9ffc-979f63ecb6e1",
+      "label" : {
+        "fr" : "Rouen"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "4412",
+      "id" : "2026-ZE2020-4412",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/e1444ecd-cb48-49bc-aec1-b1707cf2d81b",
+      "label" : {
+        "fr" : "Nancy"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "8409",
+      "id" : "2026-ZE2020-8409",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/2b7fce18-8960-4057-a911-342bda072fee",
+      "label" : {
+        "fr" : "Grenoble"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "002",
+      "id" : "2026-AAV2020-002",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/7f3934bb-4333-40bf-9753-875b0ecb8829",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "004",
+      "id" : "2026-AAV2020-004",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/83109274-b915-41be-a7b6-0e09a0a625c1",
+      "label" : {
+        "fr" : "Lille (partie française)"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "012",
+      "id" : "2026-AAV2020-012",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/2de7219b-7957-4cb1-ac9f-5d9b6d907200",
+      "label" : {
+        "fr" : "Montpellier"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "017",
+      "id" : "2026-AAV2020-017",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/81c3fff3-bf35-4a38-a8d1-e54c30d0ee59",
+      "label" : {
+        "fr" : "Nice"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "020",
+      "id" : "2026-AAV2020-020",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/4442d3a6-2bf6-49e9-8e0f-4f2e8387a982",
+      "label" : {
+        "fr" : "Nancy"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "061",
+      "id" : "2026-ARR-061",
+      "iri" : "http://id.insee.fr/geo/arrondissement/1054d3bc-8ba5-4420-9cf9-90e1b80bb7f0",
+      "label" : {
+        "fr" : "Grasse"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "313",
+      "id" : "2026-ARR-313",
+      "iri" : "http://id.insee.fr/geo/arrondissement/73fd5b0a-4f53-4a4e-aa15-2084f5bd46e6",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "343",
+      "id" : "2026-ARR-343",
+      "iri" : "http://id.insee.fr/geo/arrondissement/5388238f-7bfb-4c00-a3a9-848db832d9b8",
+      "label" : {
+        "fr" : "Montpellier"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "381",
+      "id" : "2026-ARR-381",
+      "iri" : "http://id.insee.fr/geo/arrondissement/478dfea2-dc68-411c-816d-ee033f7ba09b",
+      "label" : {
+        "fr" : "Grenoble"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "442",
+      "id" : "2026-ARR-442",
+      "iri" : "http://id.insee.fr/geo/arrondissement/5911edfc-0c7f-4981-b346-3bacd67f8356",
+      "label" : {
+        "fr" : "Nantes"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "595",
+      "id" : "2026-ARR-595",
+      "iri" : "http://id.insee.fr/geo/arrondissement/9c6e4fcc-f4b5-44a8-8c3b-b0d32d54ce9f",
+      "label" : {
+        "fr" : "Lille"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "691",
+      "id" : "2026-ARR-691",
+      "iri" : "http://id.insee.fr/geo/arrondissement/95926b45-11f0-4f79-8dbb-358d212c6581",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "932",
+      "id" : "2026-ARR-932",
+      "iri" : "http://id.insee.fr/geo/arrondissement/fe096c15-a17e-4c87-abe7-9b8c9dd7385f",
+      "label" : {
+        "fr" : "Le Raincy"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "942",
+      "id" : "2026-ARR-942",
+      "iri" : "http://id.insee.fr/geo/arrondissement/51f880da-2ce5-415f-91c7-29d1f6a37d64",
+      "label" : {
+        "fr" : "Nogent-sur-Marne"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "13055",
+      "id" : "2026-BV2022-13055",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/ec68af0a-bd99-44a6-a336-af174421a198",
+      "label" : {
+        "fr" : "Marseille"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "33063",
+      "id" : "2026-BV2022-33063",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/61856a61-6740-4fe2-acfe-84edc372b2ff",
+      "label" : {
+        "fr" : "Bordeaux"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "34172",
+      "id" : "2026-BV2022-34172",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/3becd236-b222-4363-b819-36291d9593c5",
+      "label" : {
+        "fr" : "Montpellier"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "76540",
+      "id" : "2026-BV2022-76540",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/bed410ef-ad9f-4a6c-b94d-6c4e28b54978",
+      "label" : {
+        "fr" : "Rouen"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "83137",
+      "id" : "2026-BV2022-83137",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/799e8c81-3c97-49a5-8aa2-55ce28c75e76",
+      "label" : {
+        "fr" : "Toulon"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "02",
+      "id" : "2026-DEP-02",
+      "iri" : "http://id.insee.fr/geo/departement/8b195d1f-8676-4c06-873c-ee5b6d66a23f",
+      "label" : {
+        "fr" : "Aisne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "17",
+      "id" : "2026-DEP-17",
+      "iri" : "http://id.insee.fr/geo/departement/7a8b72df-7547-41d9-9477-a8eb01c10804",
+      "label" : {
+        "fr" : "Charente-Maritime"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "27",
+      "id" : "2026-DEP-27",
+      "iri" : "http://id.insee.fr/geo/departement/3038a0ec-c80a-4928-afc3-62a4ee9a6c5d",
+      "label" : {
+        "fr" : "Eure"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "31",
+      "id" : "2026-DEP-31",
+      "iri" : "http://id.insee.fr/geo/departement/c77569fe-6c4a-42c7-88af-d7145b3aa48f",
+      "label" : {
+        "fr" : "Haute-Garonne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "44",
+      "id" : "2026-DEP-44",
+      "iri" : "http://id.insee.fr/geo/departement/4761bb5b-2684-47af-809d-5459d8539302",
+      "label" : {
+        "fr" : "Loire-Atlantique"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "49",
+      "id" : "2026-DEP-49",
+      "iri" : "http://id.insee.fr/geo/departement/e7f49648-56ed-41ab-a70b-a612422799b7",
+      "label" : {
+        "fr" : "Maine-et-Loire"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "63",
+      "id" : "2026-DEP-63",
+      "iri" : "http://id.insee.fr/geo/departement/a5aedd31-9278-4505-850d-641997047b42",
+      "label" : {
+        "fr" : "Puy-de-Dôme"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "68",
+      "id" : "2026-DEP-68",
+      "iri" : "http://id.insee.fr/geo/departement/f431fd7c-5ec4-43d7-949d-f601ea03397a",
+      "label" : {
+        "fr" : "Haut-Rhin"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "78",
+      "id" : "2026-DEP-78",
+      "iri" : "http://id.insee.fr/geo/departement/693c468c-26e6-4fc4-98c1-bba143f7b8d3",
+      "label" : {
+        "fr" : "Yvelines"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "91",
+      "id" : "2026-DEP-91",
+      "iri" : "http://id.insee.fr/geo/departement/4fa83910-71e4-412f-83dc-d143647e36d4",
+      "label" : {
+        "fr" : "Essonne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "200023414",
+      "id" : "2026-EPCI-200023414",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/d2a47cd1-2336-4122-8a4c-52cc611e3f32",
+      "label" : {
+        "fr" : "Métropole Rouen Normandie"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "200030195",
+      "id" : "2026-EPCI-200030195",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/2208f4e5-ed1b-476e-9000-7fafe8c394db",
+      "label" : {
+        "fr" : "Métropole Nice Côte d'Azur"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "243400017",
+      "id" : "2026-EPCI-243400017",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/1dc0a884-49f9-48cc-885c-ffa8452f857f",
+      "label" : {
+        "fr" : "Montpellier Méditerranée Métropole"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "24",
+      "id" : "2026-REG-24",
+      "iri" : "http://id.insee.fr/geo/region/29f4d870-b70d-4df4-8e70-0313d051c338",
+      "label" : {
+        "fr" : "Centre-Val de Loire"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "76",
+      "id" : "2026-REG-76",
+      "iri" : "http://id.insee.fr/geo/region/862793ee-891d-4831-b9c9-a94cfe2e6f7b",
+      "label" : {
+        "fr" : "Occitanie"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "00757",
+      "id" : "2026-UU2020-00757",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/3b080fb6-9a08-4207-8a76-30d0ce041a6d",
+      "label" : {
+        "fr" : "Toulon"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "00759",
+      "id" : "2026-UU2020-00759",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/d649685d-9703-4111-bfc8-8b1281615e91",
+      "label" : {
+        "fr" : "Marseille-Aix-en-Provence"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "1112",
+      "id" : "2026-ZE2020-1112",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/7727296a-8a8f-4ba3-a008-0db7a9b04f6a",
+      "label" : {
+        "fr" : "Roissy"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "1115",
+      "id" : "2026-ZE2020-1115",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/19df5c49-80bf-4cd5-9393-1cd1d5c7a87d",
+      "label" : {
+        "fr" : "Versailles-Saint-Quentin"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "4423",
+      "id" : "2026-ZE2020-4423",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/e8bbde80-5e68-4060-b15e-c3a26d294a30",
+      "label" : {
+        "fr" : "Strasbourg"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "5216",
+      "id" : "2026-ZE2020-5216",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/b5e4d530-bcc1-46a9-b74f-caab9b2c3965",
+      "label" : {
+        "fr" : "Nantes"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "7625",
+      "id" : "2026-ZE2020-7625",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/34673759-4796-4f34-bd24-37bbe8ec7597",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "9312",
+      "id" : "2026-ZE2020-9312",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/462304b2-c723-4e5d-927c-636437df73e6",
+      "label" : {
+        "fr" : "Marseille"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "9315",
+      "id" : "2026-ZE2020-9315",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/ead9ee67-58e0-4d02-a3d8-6eb966228986",
+      "label" : {
+        "fr" : "Nice"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "003",
+      "id" : "2026-AAV2020-003",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/132d17f0-048f-4e01-91f6-88c383c7a2b9",
+      "label" : {
+        "fr" : "Marseille - Aix-en-Provence"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "005",
+      "id" : "2026-AAV2020-005",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/96082302-cf50-439b-82f1-059c93210c13",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "008",
+      "id" : "2026-AAV2020-008",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/f945e0b0-0275-4810-b7af-cc8314e8c826",
+      "label" : {
+        "fr" : "Nantes"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "018",
+      "id" : "2026-AAV2020-018",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/0ec07b4f-4158-4ecd-8341-d0e0b9ff71bc",
+      "label" : {
+        "fr" : "Toulon"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "022",
+      "id" : "2026-AAV2020-022",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/64b4731a-e2b1-49dc-9049-421959e48c83",
+      "label" : {
+        "fr" : "Clermont-Ferrand"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "023",
+      "id" : "2026-AAV2020-023",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/5b54e93e-f5c1-4a65-9e4d-8574a65b76c1",
+      "label" : {
+        "fr" : "Saint-Étienne"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "133",
+      "id" : "2026-ARR-133",
+      "iri" : "http://id.insee.fr/geo/arrondissement/5af92f83-0b53-4143-91a0-e5206ce9d5f6",
+      "label" : {
+        "fr" : "Marseille"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "332",
+      "id" : "2026-ARR-332",
+      "iri" : "http://id.insee.fr/geo/arrondissement/b3201720-e588-430b-b9a3-ee50c204af41",
+      "label" : {
+        "fr" : "Bordeaux"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "832",
+      "id" : "2026-ARR-832",
+      "iri" : "http://id.insee.fr/geo/arrondissement/ea04dcf4-1bfe-4ae8-a3c7-cff0c9f7cb9b",
+      "label" : {
+        "fr" : "Toulon"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "912",
+      "id" : "2026-ARR-912",
+      "iri" : "http://id.insee.fr/geo/arrondissement/9c84e6cb-072e-41fd-98c3-1b34911e97f0",
+      "label" : {
+        "fr" : "Évry"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "943",
+      "id" : "2026-ARR-943",
+      "iri" : "http://id.insee.fr/geo/arrondissement/dc87f41a-7db0-4094-a064-6521c4282e8b",
+      "label" : {
+        "fr" : "L'Haÿ-les-Roses"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "31555",
+      "id" : "2026-BV2022-31555",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/cbda671c-2433-4cdb-bc6e-83a3f4964664",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "44109",
+      "id" : "2026-BV2022-44109",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/175af7f2-b1a3-4066-811f-b5b3df70d429",
+      "label" : {
+        "fr" : "Nantes"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "59350",
+      "id" : "2026-BV2022-59350",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/4cc91acc-6483-4fb3-9442-ee4a7585f4c9",
+      "label" : {
+        "fr" : "Lille"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "69123",
+      "id" : "2026-COM-69123",
+      "iri" : "http://id.insee.fr/geo/commune/8f38faf5-6cb9-4e77-a635-6e5ef752f938",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "COM",
+        "en" : "Commune",
+        "fr" : "Commune"
+      }
+    }, {
+      "code" : "75056",
+      "id" : "2026-COM-75056",
+      "iri" : "http://id.insee.fr/geo/commune/6c57acff-e2a9-4304-afc4-10b34d273374",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "COM",
+        "en" : "Commune",
+        "fr" : "Commune"
+      }
+    }, {
+      "code" : "13",
+      "id" : "2026-DEP-13",
+      "iri" : "http://id.insee.fr/geo/departement/076b614a-0df0-4058-8cae-b768480a673f",
+      "label" : {
+        "fr" : "Bouches-du-Rhône"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "29",
+      "id" : "2026-DEP-29",
+      "iri" : "http://id.insee.fr/geo/departement/c9a64ff2-3e80-44b3-8224-a322cb838f30",
+      "label" : {
+        "fr" : "Finistère"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "33",
+      "id" : "2026-DEP-33",
+      "iri" : "http://id.insee.fr/geo/departement/bee9c7ed-221a-46be-9e42-8b815ce285c4",
+      "label" : {
+        "fr" : "Gironde"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "37",
+      "id" : "2026-DEP-37",
+      "iri" : "http://id.insee.fr/geo/departement/6f46003b-330d-4996-b393-be225f468927",
+      "label" : {
+        "fr" : "Indre-et-Loire"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "38",
+      "id" : "2026-DEP-38",
+      "iri" : "http://id.insee.fr/geo/departement/3a4bb8dc-71a7-4473-8a59-d138d8b1ef50",
+      "label" : {
+        "fr" : "Isère"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "42",
+      "id" : "2026-DEP-42",
+      "iri" : "http://id.insee.fr/geo/departement/dbc42c2f-cc52-46a1-84c5-5ab59c44ec03",
+      "label" : {
+        "fr" : "Loire"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "45",
+      "id" : "2026-DEP-45",
+      "iri" : "http://id.insee.fr/geo/departement/b5ead09a-5263-4635-94ee-aa7e1ccbd41e",
+      "label" : {
+        "fr" : "Loiret"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "57",
+      "id" : "2026-DEP-57",
+      "iri" : "http://id.insee.fr/geo/departement/829f6473-e54d-496f-9c7d-bd34acdf212c",
+      "label" : {
+        "fr" : "Moselle"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "59",
+      "id" : "2026-DEP-59",
+      "iri" : "http://id.insee.fr/geo/departement/1cabcdea-d4dc-4df1-96c2-ed1db0fa594c",
+      "label" : {
+        "fr" : "Nord"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "60",
+      "id" : "2026-DEP-60",
+      "iri" : "http://id.insee.fr/geo/departement/488d603e-1ad3-4135-97df-ea01535d63d2",
+      "label" : {
+        "fr" : "Oise"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "67",
+      "id" : "2026-DEP-67",
+      "iri" : "http://id.insee.fr/geo/departement/e62b35df-f168-4dfa-b60f-ef6cdb3279a0",
+      "label" : {
+        "fr" : "Bas-Rhin"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "71",
+      "id" : "2026-DEP-71",
+      "iri" : "http://id.insee.fr/geo/departement/0285b2e7-0593-4854-9a47-120d5768a79d",
+      "label" : {
+        "fr" : "Saône-et-Loire"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "74",
+      "id" : "2026-DEP-74",
+      "iri" : "http://id.insee.fr/geo/departement/8dfbed51-33ee-4f64-9a1b-476077a450b4",
+      "label" : {
+        "fr" : "Haute-Savoie"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "77",
+      "id" : "2026-DEP-77",
+      "iri" : "http://id.insee.fr/geo/departement/d4da996f-4159-43df-b2ec-ee107c9a1010",
+      "label" : {
+        "fr" : "Seine-et-Marne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "84",
+      "id" : "2026-DEP-84",
+      "iri" : "http://id.insee.fr/geo/departement/b7667de8-a912-436c-9ab5-5641f2a9c51d",
+      "label" : {
+        "fr" : "Vaucluse"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "85",
+      "id" : "2026-DEP-85",
+      "iri" : "http://id.insee.fr/geo/departement/0a4c2b68-2dee-4a1f-8498-5a295ad79631",
+      "label" : {
+        "fr" : "Vendée"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "200046977",
+      "id" : "2026-EPCI-200046977",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/66a4c53d-5215-4258-b828-490773264671",
+      "label" : {
+        "fr" : "Métropole de Lyon"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "243100518",
+      "id" : "2026-EPCI-243100518",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/20bc1634-79fe-45cb-b374-aae117bdb88d",
+      "label" : {
+        "fr" : "Toulouse Métropole"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "243300316",
+      "id" : "2026-EPCI-243300316",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/4921185f-ff71-494a-8e97-cd53c8c62f07",
+      "label" : {
+        "fr" : "Bordeaux Métropole"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "246700488",
+      "id" : "2026-EPCI-246700488",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/2b3b2d4d-63af-4beb-b703-06e38a3b219f",
+      "label" : {
+        "fr" : "Eurométropole de Strasbourg"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "FM",
+      "id" : "2026-FRANCE-FM",
+      "iri" : "http://id.insee.fr/geo/france/FM",
+      "label" : {
+        "en" : "Metropolitan France",
+        "fr" : "France métropolitaine"
+      },
+      "type" : {
+        "code" : "FRANCE",
+        "en" : "France",
+        "fr" : "France"
+      }
+    }, {
+      "code" : "04",
+      "id" : "2026-REG-04",
+      "iri" : "http://id.insee.fr/geo/region/5bc4db56-216e-41be-90a1-6b84c0607184",
+      "label" : {
+        "fr" : "La Réunion"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "32",
+      "id" : "2026-REG-32",
+      "iri" : "http://id.insee.fr/geo/region/9c60accf-61a2-4f61-9546-875924d210ec",
+      "label" : {
+        "fr" : "Hauts-de-France"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "52",
+      "id" : "2026-REG-52",
+      "iri" : "http://id.insee.fr/geo/region/87777ef5-309b-47f5-9dc6-98893ff79698",
+      "label" : {
+        "fr" : "Pays de la Loire"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "84",
+      "id" : "2026-REG-84",
+      "iri" : "http://id.insee.fr/geo/region/c12b23e7-d2e7-4443-ac4b-de8de5ce22f2",
+      "label" : {
+        "fr" : "Auvergne-Rhône-Alpes"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    }, {
+      "code" : "00851",
+      "id" : "2026-UU2020-00851",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/1cc37ace-780c-486f-8a8f-4a2dbe7d9413",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "44701",
+      "id" : "2026-UU2020-44701",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/a2e32eff-9a21-41cf-808d-a6ff5b74d4ab",
+      "label" : {
+        "fr" : "Nantes"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "59702",
+      "id" : "2026-UU2020-59702",
+      "iri" : "http://id.insee.fr/geo/uniteUrbaine2020/73b05e5e-aed0-451b-9f1e-6d25c212b34d",
+      "label" : {
+        "fr" : "Lille (partie française)"
+      },
+      "type" : {
+        "code" : "UU2020",
+        "en" : "Urban unit",
+        "fr" : "Unité urbaine 2020"
+      }
+    }, {
+      "code" : "1109",
+      "id" : "2026-ZE2020-1109",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/266307cf-9657-49c5-88fd-d7cfb87e8589",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "2413",
+      "id" : "2026-ZE2020-2413",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/180bfb6f-85f8-4860-8627-cf69421ddffb",
+      "label" : {
+        "fr" : "Tours"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "5315",
+      "id" : "2026-ZE2020-5315",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/e63afee5-9f9a-4a59-b70f-b4f8ee55afec",
+      "label" : {
+        "fr" : "Rennes"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "7616",
+      "id" : "2026-ZE2020-7616",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/7436fc56-6e11-4bad-9f53-6aad96f8adf9",
+      "label" : {
+        "fr" : "Montpellier"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "8421",
+      "id" : "2026-ZE2020-8421",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/9cdb65f0-4182-44e7-87f6-9e3f71793847",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "9318",
+      "id" : "2026-ZE2020-9318",
+      "iri" : "http://id.insee.fr/geo/zoneDEmploi2020/04098fa4-c58c-4161-a04f-7e6902debfea",
+      "label" : {
+        "fr" : "Toulon"
+      },
+      "type" : {
+        "code" : "ZE2020",
+        "en" : "Employment zone",
+        "fr" : "Zones d'emploi 2020"
+      }
+    }, {
+      "code" : "001",
+      "id" : "2026-AAV2020-001",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/3a65c4b6-8157-48be-bead-b74066f8456a",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "006",
+      "id" : "2026-AAV2020-006",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/3b84afb1-c03d-4259-83c7-4c72d9599f1a",
+      "label" : {
+        "fr" : "Bordeaux"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "010",
+      "id" : "2026-AAV2020-010",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/a388155a-064e-413e-b757-5ed2cf1a7faf",
+      "label" : {
+        "fr" : "Strasbourg (partie française)"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "013",
+      "id" : "2026-AAV2020-013",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/24580818-c11e-473d-a1e5-9bf837f6dcbf",
+      "label" : {
+        "fr" : "Rennes"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "015",
+      "id" : "2026-AAV2020-015",
+      "iri" : "http://id.insee.fr/geo/aireDAttractionDesVilles2020/5bc96502-2ce9-4bbc-9ca4-de3bd3676ad4",
+      "label" : {
+        "fr" : "Rouen"
+      },
+      "type" : {
+        "code" : "AAV2020",
+        "en" : "Functional area",
+        "fr" : "Aire d'attraction des villes 2020"
+      }
+    }, {
+      "code" : "062",
+      "id" : "2026-ARR-062",
+      "iri" : "http://id.insee.fr/geo/arrondissement/70d36c4c-d956-4746-b3eb-3279b90d4450",
+      "label" : {
+        "fr" : "Nice"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "302",
+      "id" : "2026-ARR-302",
+      "iri" : "http://id.insee.fr/geo/arrondissement/81b9ab8f-a88f-4dbc-84c4-3a5e4aeb93cf",
+      "label" : {
+        "fr" : "Nîmes"
+      },
+      "type" : {
+        "code" : "ARR",
+        "en" : "District",
+        "fr" : "Arrondissement"
+      }
+    }, {
+      "code" : "06088",
+      "id" : "2026-BV2022-06088",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/660785ba-13e6-4189-9eb4-138e50034854",
+      "label" : {
+        "fr" : "Nice"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "69123",
+      "id" : "2026-BV2022-69123",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/64add4e0-4abd-433d-951a-1c5bee6bcc30",
+      "label" : {
+        "fr" : "Lyon"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "75056",
+      "id" : "2026-BV2022-75056",
+      "iri" : "http://id.insee.fr/geo/bassinDeVie2022/4532774e-1b81-426a-82b4-31fb5b755072",
+      "label" : {
+        "fr" : "Paris"
+      },
+      "type" : {
+        "code" : "BV2022",
+        "en" : "Commuter belt",
+        "fr" : "Bassin de vie 2022"
+      }
+    }, {
+      "code" : "31555",
+      "id" : "2026-COM-31555",
+      "iri" : "http://id.insee.fr/geo/commune/b8203547-688a-4162-b528-ff8de19cd0e0",
+      "label" : {
+        "fr" : "Toulouse"
+      },
+      "type" : {
+        "code" : "COM",
+        "en" : "Commune",
+        "fr" : "Commune"
+      }
+    }, {
+      "code" : "01",
+      "id" : "2026-DEP-01",
+      "iri" : "http://id.insee.fr/geo/departement/84680e6f-2e99-44c9-a9ba-2e96a2ae48b7",
+      "label" : {
+        "fr" : "Ain"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "25",
+      "id" : "2026-DEP-25",
+      "iri" : "http://id.insee.fr/geo/departement/02a64b31-3d10-4784-84ec-2b75d725d602",
+      "label" : {
+        "fr" : "Doubs"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "34",
+      "id" : "2026-DEP-34",
+      "iri" : "http://id.insee.fr/geo/departement/a82518c0-bced-4c05-86a3-8d61efcaa232",
+      "label" : {
+        "fr" : "Hérault"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "35",
+      "id" : "2026-DEP-35",
+      "iri" : "http://id.insee.fr/geo/departement/0ccd93c6-4740-4a16-9487-8e82be46a1c7",
+      "label" : {
+        "fr" : "Ille-et-Vilaine"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "51",
+      "id" : "2026-DEP-51",
+      "iri" : "http://id.insee.fr/geo/departement/5bd27c2f-eb0c-4ed5-9be1-5fa3dfd63e6a",
+      "label" : {
+        "fr" : "Marne"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "54",
+      "id" : "2026-DEP-54",
+      "iri" : "http://id.insee.fr/geo/departement/761f468e-c041-4626-9b54-524d48de532b",
+      "label" : {
+        "fr" : "Meurthe-et-Moselle"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "62",
+      "id" : "2026-DEP-62",
+      "iri" : "http://id.insee.fr/geo/departement/bf898ead-5a21-4964-aab6-8c51ffd5d89e",
+      "label" : {
+        "fr" : "Pas-de-Calais"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "64",
+      "id" : "2026-DEP-64",
+      "iri" : "http://id.insee.fr/geo/departement/4723b562-b592-42c7-b624-34830fc19296",
+      "label" : {
+        "fr" : "Pyrénées-Atlantiques"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "72",
+      "id" : "2026-DEP-72",
+      "iri" : "http://id.insee.fr/geo/departement/17b2bca9-bb15-457b-834b-ceab9041240c",
+      "label" : {
+        "fr" : "Sarthe"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "76",
+      "id" : "2026-DEP-76",
+      "iri" : "http://id.insee.fr/geo/departement/58a92569-96cf-4a17-b1cc-1a4788bda23f",
+      "label" : {
+        "fr" : "Seine-Maritime"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "80",
+      "id" : "2026-DEP-80",
+      "iri" : "http://id.insee.fr/geo/departement/c2c4a2e8-8d4c-4dd8-be3c-a05f1c914b6c",
+      "label" : {
+        "fr" : "Somme"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "974",
+      "id" : "2026-DEP-974",
+      "iri" : "http://id.insee.fr/geo/departement/9ead25bc-0ba7-49d8-a997-da17f87074db",
+      "label" : {
+        "fr" : "La Réunion"
+      },
+      "type" : {
+        "code" : "DEP",
+        "en" : "Department",
+        "fr" : "Département"
+      }
+    }, {
+      "code" : "200054807",
+      "id" : "2026-EPCI-200054807",
+      "iri" : "http://id.insee.fr/geo/intercommunalite/0b0d1c6e-ee6b-4c3f-b84e-9a4eb22eb41e",
+      "label" : {
+        "fr" : "Métropole d'Aix-Marseille-Provence"
+      },
+      "type" : {
+        "code" : "EPCI",
+        "en" : "Intercommunal cooperation public Establishment",
+        "fr" : "Etablissement public de coopération intercommunal"
+      }
+    }, {
+      "code" : "F",
+      "id" : "2026-FRANCE-F",
+      "iri" : "http://id.insee.fr/geo/france/F",
+      "label" : {
+        "en" : "France",
+        "fr" : "France"
+      },
+      "type" : {
+        "code" : "FRANCE",
+        "en" : "France",
+        "fr" : "France"
+      }
+    }, {
+      "code" : "11",
+      "id" : "2026-REG-11",
+      "iri" : "http://id.insee.fr/geo/region/cf113ac9-0c4f-4db1-9be3-e99e4a336385",
+      "label" : {
+        "fr" : "Île-de-France"
+      },
+      "type" : {
+        "code" : "REG",
+        "en" : "Region",
+        "fr" : "Région"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "SEX",
+      "label" : {
+        "en" : "Sex",
+        "fr" : "Sexe"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "M",
+      "label" : {
+        "en" : "Male",
+        "fr" : "Homme"
+      }
+    }, {
+      "code" : "F",
+      "label" : {
+        "en" : "Female",
+        "fr" : "Femme"
+      }
+    }, {
+      "code" : "_T",
+      "label" : {
+        "en" : "Total",
+        "fr" : "Total"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "FREQ",
+      "label" : {
+        "en" : "Frequency",
+        "fr" : "Fréquence"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "A",
+      "iri" : "A",
+      "label" : {
+        "en" : "Annual",
+        "fr" : "Annuel"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "NATIONALITY",
+      "label" : {
+        "en" : "Nationality",
+        "fr" : "Nationalité"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "12",
+      "label" : {
+        "en" : "Algeria",
+        "fr" : "Algérie"
+      }
+    }, {
+      "code" : "144",
+      "label" : {
+        "en" : "Sri Lanka",
+        "fr" : "Sri Lanka"
+      }
+    }, {
+      "code" : "24",
+      "label" : {
+        "en" : "Angola",
+        "fr" : "Angola"
+      }
+    }, {
+      "code" : "392",
+      "label" : {
+        "en" : "Japan",
+        "fr" : "Japon"
+      }
+    }, {
+      "code" : "422",
+      "label" : {
+        "en" : "Lebanon",
+        "fr" : "Liban"
+      }
+    }, {
+      "code" : "480",
+      "label" : {
+        "en" : "Mauritius",
+        "fr" : "Ile Maurice"
+      }
+    }, {
+      "code" : "586",
+      "label" : {
+        "en" : "Pakistan",
+        "fr" : "Pakistan"
+      }
+    }, {
+      "code" : "724",
+      "label" : {
+        "en" : "Spain",
+        "fr" : "Espagne"
+      }
+    }, {
+      "code" : "116",
+      "label" : {
+        "en" : "Cambodia",
+        "fr" : "Cambodge"
+      }
+    }, {
+      "code" : "120",
+      "label" : {
+        "en" : "Cameroon",
+        "fr" : "Cameroon"
+      }
+    }, {
+      "code" : "380",
+      "label" : {
+        "en" : "Italy",
+        "fr" : "Italie"
+      }
+    }, {
+      "code" : "450",
+      "label" : {
+        "en" : "Madagascar",
+        "fr" : "Madagascar"
+      }
+    }, {
+      "code" : "620",
+      "label" : {
+        "en" : "Portugal",
+        "fr" : "Portugal"
+      }
+    }, {
+      "code" : "642",
+      "label" : {
+        "en" : "Romania",
+        "fr" : "Roumanie"
+      }
+    }, {
+      "code" : "792",
+      "label" : {
+        "en" : "Turkey",
+        "fr" : "Turquie"
+      }
+    }, {
+      "code" : "UE27_OTH",
+      "label" : {
+        "en" : "Other countries in European Union",
+        "fr" : "Autres pays de l'Union européenne"
+      }
+    }, {
+      "code" : "170",
+      "label" : {
+        "en" : "Colombia",
+        "fr" : "Colombie"
+      }
+    }, {
+      "code" : "178",
+      "label" : {
+        "en" : "Congo",
+        "fr" : "Congo"
+      }
+    }, {
+      "code" : "324",
+      "label" : {
+        "en" : "Guinea",
+        "fr" : "Guinée"
+      }
+    }, {
+      "code" : "356",
+      "label" : {
+        "en" : "India",
+        "fr" : "Inde"
+      }
+    }, {
+      "code" : "36_9",
+      "label" : {
+        "en" : "Australia-Oceania",
+        "fr" : "Australie-Océanie"
+      }
+    }, {
+      "code" : "384",
+      "label" : {
+        "en" : "Côte d'Ivoire",
+        "fr" : "Côte d'Ivoire"
+      }
+    }, {
+      "code" : "528",
+      "label" : {
+        "en" : "Netherlands",
+        "fr" : "Pays-Bas"
+      }
+    }, {
+      "code" : "643",
+      "label" : {
+        "en" : "Russian Federation",
+        "fr" : "Russie"
+      }
+    }, {
+      "code" : "688",
+      "label" : {
+        "en" : "Serbia",
+        "fr" : "Serbie"
+      }
+    }, {
+      "code" : "756",
+      "label" : {
+        "en" : "Switzerland",
+        "fr" : "Suisse"
+      }
+    }, {
+      "code" : "788",
+      "label" : {
+        "en" : "Tunisia",
+        "fr" : "Tunisie"
+      }
+    }, {
+      "code" : "826",
+      "label" : {
+        "en" : "United Kingdom of Great Britain and Northern Ireland",
+        "fr" : "Royaume-Uni"
+      }
+    }, {
+      "code" : "840",
+      "label" : {
+        "en" : "United States of America",
+        "fr" : "Etats-Unis d'Amérique"
+      }
+    }, {
+      "code" : "AME_OTH",
+      "label" : {
+        "en" : "Other countries in America",
+        "fr" : "Autres pays d'Amérique"
+      }
+    }, {
+      "code" : "EUR_OTH",
+      "label" : {
+        "en" : "Other countries in Europe",
+        "fr" : "Autres pays d’Europe"
+      }
+    }, {
+      "code" : "124",
+      "label" : {
+        "en" : "Canada",
+        "fr" : "Canada"
+      }
+    }, {
+      "code" : "156",
+      "label" : {
+        "en" : "China",
+        "fr" : "Chine"
+      }
+    }, {
+      "code" : "174",
+      "label" : {
+        "en" : "Comoros",
+        "fr" : "Comorres"
+      }
+    }, {
+      "code" : "276",
+      "label" : {
+        "en" : "Germany",
+        "fr" : "Allemagne"
+      }
+    }, {
+      "code" : "332",
+      "label" : {
+        "en" : "Haiti",
+        "fr" : "Haïti"
+      }
+    }, {
+      "code" : "466",
+      "label" : {
+        "en" : "Mali",
+        "fr" : "Mali"
+      }
+    }, {
+      "code" : "478",
+      "label" : {
+        "en" : "Mauritania",
+        "fr" : "Mauritanie"
+      }
+    }, {
+      "code" : "504",
+      "label" : {
+        "en" : "Morocco",
+        "fr" : "Maroc"
+      }
+    }, {
+      "code" : "56",
+      "label" : {
+        "en" : "Belgium",
+        "fr" : "Belgique"
+      }
+    }, {
+      "code" : "616",
+      "label" : {
+        "en" : "Poland",
+        "fr" : "Pologne"
+      }
+    }, {
+      "code" : "686",
+      "label" : {
+        "en" : "Senegal",
+        "fr" : "Sénégal"
+      }
+    }, {
+      "code" : "704",
+      "label" : {
+        "en" : "Viet Nam",
+        "fr" : "Viet Nam"
+      }
+    }, {
+      "code" : "76",
+      "label" : {
+        "en" : "Brazil",
+        "fr" : "Brésil"
+      }
+    }, {
+      "code" : "AFR_OTH",
+      "label" : {
+        "en" : "Other countries in Africa",
+        "fr" : "Autres pays d'Afrique"
+      }
+    }, {
+      "code" : "ASIA_OTH",
+      "label" : {
+        "en" : "Other countries in Asia",
+        "fr" : "Autres pays d’Asie"
+      }
+    }, {
+      "code" : "250",
+      "label" : {
+        "en" : "France",
+        "fr" : "France"
+      }
+    }, {
+      "code" : "_T",
+      "label" : {
+        "en" : "Total",
+        "fr" : "Total"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "NATIONALITY_TYPE",
+      "label" : {
+        "en" : "Nationality (type)",
+        "fr" : "Nationalité (type)"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "250_N",
+      "label" : {
+        "en" : "French by acquisition",
+        "fr" : "Français par acquisition"
+      }
+    }, {
+      "code" : "250_B",
+      "label" : {
+        "en" : "French by birth",
+        "fr" : "Français de naissance"
+      }
+    }, {
+      "code" : "100",
+      "label" : {
+        "en" : "Foreigner",
+        "fr" : "Etranger"
+      }
+    }, {
+      "code" : "_T",
+      "label" : {
+        "en" : "Total",
+        "fr" : "Total"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "TIME_PERIOD",
+      "label" : {
+        "en" : "Time period",
+        "fr" : "Période temporelle"
+      }
+    },
+    "type" : "date",
+    "values" : [ {
+      "code" : "2023",
+      "label" : {
+        "en" : "2023",
+        "fr" : "2023"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "RP_MEASURE",
+      "label" : {
+        "en" : "Census measure",
+        "fr" : "Mesure du recensement "
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "POP",
+      "label" : {
+        "en" : "Population",
+        "fr" : "Population"
+      }
+    } ]
+  }, {
+    "concept" : {
+      "code" : "AGE",
+      "label" : {
+        "en" : "Age",
+        "fr" : "Âge"
+      }
+    },
+    "type" : "modalites",
+    "values" : [ {
+      "code" : "Y_LT15",
+      "label" : {
+        "en" : "Under 15 years old",
+        "fr" : "Moins de 15 ans"
+      }
+    }, {
+      "code" : "Y25T54",
+      "label" : {
+        "en" : "From 25 to 54 years",
+        "fr" : "De 25 à 54 ans"
+      }
+    }, {
+      "code" : "Y15T24",
+      "label" : {
+        "en" : "From 15 to 24 years",
+        "fr" : "De 15 à 24 ans"
+      }
+    }, {
+      "code" : "Y_GE55",
+      "label" : {
+        "en" : "55 years old or older",
+        "fr" : "55 ans ou plus"
+      }
+    }, {
+      "code" : "_T",
+      "label" : {
+        "en" : "Total",
+        "fr" : "Total"
+      }
+    } ]
+  } ]
+}

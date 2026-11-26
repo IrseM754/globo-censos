@@ -1,7 +1,7 @@
 {
   "_comment": "One map mode per variable (Q47). For each mode and area: the census/register variables (mode keys) in priority order. Each country draws the first one it has data for (newest and most specific first, Q48); the others are variants the user can pick inside the mode. Design decision, easy to change.",
   "birthplace": {
-    "europe": ["culture__country_of_birth__national", "culture__immigrant_country_of_birth", "culture__country_of_birth", "culture__place_of_birth"],
+    "europe": ["culture__country_of_birth__national", "culture__immigrant_country_of_birth", "culture__country_of_birth", "culture__place_of_birth", "culture__country_of_birth_detailed"],
     "uk": ["culture__country_of_birth"],
     "canada": ["culture__immigrant_status_place_of_birth", "culture__immigrant_place_of_birth"],
     "us": ["culture__nativity_place_of_birth", "culture__foreign_born_place_of_birth"]
@@ -13,7 +13,7 @@
     "us": ["culture__race_hispanic_origin", "culture__ancestry"]
   },
   "nationality": {
-    "europe": ["culture__citizenship_country__national", "culture__foreign_citizenship_country", "culture__citizenship_country", "culture__citizenship"],
+    "europe": ["culture__citizenship_country__national", "culture__foreign_citizenship_country", "culture__citizenship_country", "culture__citizenship", "culture__citizenship_country_detailed", "culture__residence_permit_citizenship_country"],
     "uk": ["culture__passports_held"],
     "canada": ["culture__citizenship"],
     "us": ["culture__citizenship"]

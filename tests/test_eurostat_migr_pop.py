@@ -15,7 +15,8 @@ def test_whole_population_national_level(dataset, variable):
     if not tm.raw_path(dataset).is_file():
         pytest.skip("raw Eurostat file not downloaded")
     df = tm.transform(dataset)
-    countries = {"HU": "Hungary", "RO": "Romania", "BG": "Bulgaria", "SI": "Slovenia", "LU": "Luxembourg"}
+    countries = {"HU": "Hungary", "RO": "Romania", "BG": "Bulgaria", "SI": "Slovenia", "LU": "Luxembourg",
+                 "BE": "Belgium", "IT": "Italy", "NO": "Norway", "CZ": "Czechia", "LV": "Latvia"}
     countries = {k: v for k, v in countries.items() if k not in tm.SKIP.get(dataset, ())}
     for geo, name in countries.items():
         c = df[(df["region_id"] == geo) & (df["category"] != schema.NO_DATA_CATEGORY)]

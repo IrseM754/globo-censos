@@ -14991,6 +14991,381 @@ faroe/hagstova_census2011:
   - en: Sign language
     original: Sign language
     status: ok
+france/insee_rp2023:
+  citizenship:
+  - en: Foreigner
+    original: Etranger
+    status: ok
+  - en: French
+    original: Français
+    status: ok
+  citizenship_country:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'Union européenne
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d’Europe
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: French by birth
+    original: Français de naissance
+    status: ok
+  - en: French by acquisition
+    original: Français par acquisition
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Rest of the world
+    original: Reste du monde
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  citizenship_country_detailed:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Germany
+    original: Allemagne
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Australia-Oceania
+    original: Australie-Océanie
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in America
+    original: Autres pays d'Amérique
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'Union européenne
+    status: ok
+  - en: Other countries in Asia
+    original: Autres pays d’Asie
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d’Europe
+    status: ok
+  - en: Belgium
+    original: Belgique
+    status: ok
+  - en: Brazil
+    original: Brésil
+    status: ok
+  - en: Cambodia
+    original: Cambodge
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chine
+    status: ok
+  - en: Colombia
+    original: Colombie
+    status: ok
+  - en: Comoros
+    original: Comorres
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Côte d'Ivoire
+    original: Côte d'Ivoire
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: United States
+    original: Etats-Unis d'Amérique
+    status: ok
+  - en: French by birth
+    original: Français de naissance
+    status: ok
+  - en: French by acquisition
+    original: Français par acquisition
+    status: ok
+  - en: Guinea
+    original: Guinée
+    status: ok
+  - en: Haiti
+    original: Haïti
+    status: ok
+  - en: Mauritius
+    original: Ile Maurice
+    status: ok
+  - en: India
+    original: Inde
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Japan
+    original: Japon
+    status: ok
+  - en: Lebanon
+    original: Liban
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Mauritania
+    original: Mauritanie
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Netherlands
+    original: Pays-Bas
+    status: ok
+  - en: Poland
+    original: Pologne
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roumanie
+    status: ok
+  - en: United Kingdom
+    original: Royaume-Uni
+    status: ok
+  - en: Russia
+    original: Russie
+    status: ok
+  - en: Serbia
+    original: Serbie
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Switzerland
+    original: Suisse
+    status: ok
+  - en: Senegal
+    original: Sénégal
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
+    status: ok
+  country_of_birth:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'Union européenne
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d’Europe
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Non-immigrant
+    original: Non immigré
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Rest of the world
+    original: Reste du monde
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  country_of_birth_detailed:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Germany
+    original: Allemagne
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Australia-Oceania
+    original: Australie-Océanie
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in America
+    original: Autres pays d'Amérique
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'Union européenne
+    status: ok
+  - en: Other countries in Asia
+    original: Autres pays d’Asie
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d’Europe
+    status: ok
+  - en: Belgium
+    original: Belgique
+    status: ok
+  - en: Brazil
+    original: Brésil
+    status: ok
+  - en: Cambodia
+    original: Cambodge
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chine
+    status: ok
+  - en: Colombia
+    original: Colombie
+    status: ok
+  - en: Comoros
+    original: Comorres
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Côte d'Ivoire
+    original: Côte d'Ivoire
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: United States
+    original: Etats-Unis d'Amérique
+    status: ok
+  - en: Guinea
+    original: Guinée
+    status: ok
+  - en: Haiti
+    original: Haïti
+    status: ok
+  - en: Mauritius
+    original: Ile Maurice
+    status: ok
+  - en: India
+    original: Inde
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Japan
+    original: Japon
+    status: ok
+  - en: Lebanon
+    original: Liban
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Mauritania
+    original: Mauritanie
+    status: ok
+  - en: Non-immigrant
+    original: Non immigré
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Netherlands
+    original: Pays-Bas
+    status: ok
+  - en: Poland
+    original: Pologne
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roumanie
+    status: ok
+  - en: United Kingdom
+    original: Royaume-Uni
+    status: ok
+  - en: Russia
+    original: Russie
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: République Démocratique du Congo
+    status: ok
+  - en: Serbia
+    original: Serbie
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Switzerland
+    original: Suisse
+    status: ok
+  - en: Senegal
+    original: Sénégal
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
+    status: ok
 georgia/geostat_census2024:
   ethnicity:
   - en: Azerbaijanis
@@ -22365,6 +22740,575 @@ polska/gus_census2021:
     status: ok
   - en: '"Epiphany" Laymen''s Home Missionary Movement'
     original: Świecki Ruch Misyjny "Epifania"
+    status: ok
+polska/udsc_statuses:
+  residence_permit_citizenship_country:
+  - en: Afghanistan
+    original: Afganistan
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Algeria
+    original: Algieria
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Antigua and Barbuda
+    original: Antigua I Barbuda
+    status: ok
+  - en: Saudi Arabia
+    original: Arabia Saudyjska
+    status: ok
+  - en: Argentina
+    original: Argentyna
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Azerbaijan
+    original: Azerbejdżan
+    status: ok
+  - en: The Former Yugoslav Republic of Macedonia
+    original: B. J. Republika Macedonii
+    status: ok
+  - en: Bahamas
+    original: Bahamy
+    status: ok
+  - en: Bahrain
+    original: Bahrajn
+    status: ok
+  - en: Bangladesh
+    original: Bangladesz
+    status: ok
+  - en: Barbados
+    original: Barbados
+    status: ok
+  - en: Belgium
+    original: Belgia
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Stateless
+    original: Bez Obywatelstwa
+    status: ok
+  - en: Bhutan
+    original: Bhutan
+    status: ok
+  - en: Belarus
+    original: Białoruś
+    status: ok
+  - en: Bolivia, Plurinational State of
+    original: Boliwia
+    status: ok
+  - en: Botswana
+    original: Botswana
+    status: ok
+  - en: Bosnia and Herzegovina, Republic of
+    original: Bośnia I Hercegowina
+    status: ok
+  - en: Brazil
+    original: Brazylia
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso (D. Górna Wolta)
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Bulgaria
+    original: Bułgaria
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China (Including Hong Kong)
+    original: Chiny
+    status: ok
+  - en: Croatia
+    original: Chorwacja
+    status: ok
+  - en: Cyprus
+    original: Cypr
+    status: ok
+  - en: Chad
+    original: Czad
+    status: ok
+  - en: Montenegro
+    original: Czarnogóra
+    status: ok
+  - en: Czech Republic
+    original: Czechy
+    status: ok
+  - en: Denmark
+    original: Dania
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Demokratyczna Republika Konga
+    status: ok
+  - en: Dominica
+    original: Dominika
+    status: ok
+  - en: Dominican Republic
+    original: Dominikana
+    status: ok
+  - en: Egypt
+    original: Egipt
+    status: ok
+  - en: Ecuador
+    original: Ekwador
+    status: ok
+  - en: Eritrea
+    original: Erytrea
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Ethiopia
+    original: Etiopia
+    status: ok
+  - en: Fiji
+    original: Fidżi
+    status: ok
+  - en: Philippines
+    original: Filipiny
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francja
+    status: ok
+  - en: Gabon
+    original: Gabon
+    status: ok
+  - en: Gambia
+    original: Gambia
+    status: ok
+  - en: South Georgia and the South Sandwich Islands
+    original: Georgia Południowa I Sandwich Południowy
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Grecja
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Georgia
+    original: Gruzja
+    status: ok
+  - en: Guyana
+    original: Gujana
+    status: ok
+  - en: Guatemala
+    original: Gwatemala
+    status: ok
+  - en: Guinea
+    original: Gwinea
+    status: ok
+  - en: Guinea-Bissau
+    original: Gwinea Bissau
+    status: ok
+  - en: Equatorial Guinea
+    original: Gwinea Równikowa
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Spain
+    original: Hiszpania
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hong Kong
+    original: Hongkong
+    status: ok
+  - en: India
+    original: Indie
+    status: ok
+  - en: Indonesia
+    original: Indonezja
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Islamic Republic of Iran
+    original: Iran
+    status: ok
+  - en: Ireland
+    original: Irlandia
+    status: ok
+  - en: Iceland
+    original: Islandia
+    status: ok
+  - en: Israel
+    original: Izrael
+    status: ok
+  - en: Jamaica
+    original: Jamajka
+    status: ok
+  - en: Japan
+    original: Japonia
+    status: ok
+  - en: Yemen
+    original: Jemen
+    status: ok
+  - en: Jordan
+    original: Jordania
+    status: ok
+  - en: Former Yugoslavia
+    original: Jugosławia
+    status: ok
+  - en: Cambodia
+    original: Kambodża
+    status: ok
+  - en: Cameroon
+    original: Kamerun
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Qatar
+    original: Katar
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstan
+    status: ok
+  - en: Kenya
+    original: Kenia
+    status: ok
+  - en: Kyrgyzstan
+    original: Kirgistan
+    status: ok
+  - en: Colombia
+    original: Kolumbia
+    status: ok
+  - en: Comoros
+    original: Komory
+    status: ok
+  - en: Congo, the Republic of the
+    original: Kongo
+    status: ok
+  - en: Republic of Korea
+    original: Korea Południowa
+    status: ok
+  - en: Democratic People's Republic of Korea
+    original: Korea Północna
+    status: ok
+  - en: Kosovo under Unscr 1244
+    original: Kosowo
+    status: ok
+  - en: Costa Rica
+    original: Kostaryka
+    status: ok
+  - en: Cuba
+    original: Kuba
+    status: ok
+  - en: Kuwait
+    original: Kuwejt
+    status: ok
+  - en: Lao People's Democratic Republic
+    original: Laos
+    status: ok
+  - en: Lesotho
+    original: Lesotho
+    status: ok
+  - en: Lebanon
+    original: Liban
+    status: ok
+  - en: Liberia
+    original: Liberia
+    status: ok
+  - en: Libyan Arab Jamahiriya
+    original: Libia
+    status: ok
+  - en: Lithuania
+    original: Litwa
+    status: ok
+  - en: Luxembourg
+    original: Luksemburg
+    status: ok
+  - en: Madagascar
+    original: Madagaskar
+    status: ok
+  - en: Macao
+    original: Makau
+    status: ok
+  - en: Malawi
+    original: Malawi
+    status: ok
+  - en: Maldives
+    original: Malediwy
+    status: ok
+  - en: Malaysia
+    original: Malezja
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Maroko
+    status: ok
+  - en: Mauritania
+    original: Mauretania
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Mexico
+    original: Meksyk
+    status: ok
+  - en: Federated States of Micronesia
+    original: Mikronezja
+    status: ok
+  - en: Mongolia
+    original: Mongolia
+    status: ok
+  - en: Mozambique
+    original: Mozambik
+    status: ok
+  - en: Moldova, Republic of
+    original: Mołdawia
+    status: ok
+  - en: Myanmar
+    original: Myanmar (Birma)
+    status: ok
+  - en: Namibia
+    original: Namibia
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Netherlands
+    original: Niderlandy
+    status: ok
+  - en: Germany
+    original: Niemcy
+    status: ok
+  - en: Unknown
+    original: Nieokreślony
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Nicaragua
+    original: Nikaragua
+    status: ok
+  - en: Norway
+    original: Norwegia
+    status: ok
+  - en: New Zealand
+    original: Nowa Zelandia
+    status: ok
+  - en: Oman
+    original: Oman
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Palestinian Territory, Occupied
+    original: Palestyna
+    status: ok
+  - en: Panama
+    original: Panama
+    status: ok
+  - en: Papua New Guinea
+    original: Papua - Nowa Gwinea
+    status: ok
+  - en: Paraguay
+    original: Paragwaj
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Poland
+    original: Polska
+    status: ok
+  - en: Portugal
+    original: Portugalia
+    status: ok
+  - en: South Africa
+    original: Republika Południowej Afryki
+    status: ok
+  - en: Cape Verde
+    original: Republika Zielonego Przylądka
+    status: ok
+  - en: Central African Republic
+    original: Republika Środkowoafrykańska
+    status: ok
+  - en: Russian Federation
+    original: Rosja
+    status: ok
+  - en: Romania
+    original: Rumunia
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Christopher I Newis (Saint Kitts I Nevis)
+    status: ok
+  - en: Saint Lucia
+    original: Saint Lucia
+    status: ok
+  - en: El Salvador
+    original: Salwador
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Former Serbia and Montenegro
+    original: Serbia I Czarnogóra
+    status: ok
+  - en: Seychelles
+    original: Seszele
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapur
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: United States of America
+    original: Stany Zjednoczone Ameryki
+    status: ok
+  - en: Swaziland
+    original: Suazi
+    status: ok
+  - en: Sudan
+    original: Sudan
+    status: ok
+  - en: South Sudan
+    original: Sudan Południowy
+    status: ok
+  - en: Suriname
+    original: Surinam
+    status: ok
+  - en: Syrian Arab Republic
+    original: Syria
+    status: ok
+  - en: Switzerland
+    original: Szwajcaria
+    status: ok
+  - en: Sweden
+    original: Szwecja
+    status: ok
+  - en: Slovakia
+    original: Słowacja
+    status: ok
+  - en: Slovenia
+    original: Słowenia
+    status: ok
+  - en: Tajikistan
+    original: Tadżykistan
+    status: ok
+  - en: Thailand
+    original: Tajlandia
+    status: ok
+  - en: Taiwan
+    original: Tajwan
+    status: ok
+  - en: United Republic of Tanzania
+    original: Tanzania
+    status: ok
+  - en: Timor East
+    original: Timor Wschodni
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Tonga
+    original: Tonga
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trynidad I Tobago
+    status: ok
+  - en: Tunisia
+    original: Tunezja
+    status: ok
+  - en: Turkey
+    original: Turcja
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Uganda
+    original: Uganda
+    status: ok
+  - en: Ukraine
+    original: Ukraina
+    status: ok
+  - en: Uruguay
+    original: Urugwaj
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistan
+    status: ok
+  - en: Vanuatu
+    original: Vanuatu
+    status: ok
+  - en: Venezuela
+    original: Wenezuela
+    status: ok
+  - en: United Kingdom
+    original: Wielka Brytania
+    status: ok
+  - en: Viet Nam
+    original: Wietnam
+    status: ok
+  - en: Côte d'Ivoire
+    original: Wybrzeże Kości Słoniowej
+    status: ok
+  - en: Solomon Islands
+    original: Wyspy Salomona
+    status: ok
+  - en: Sao Tome and Principe
+    original: Wyspy Świętego Tomasza I Książęca
+    status: ok
+  - en: Hungary
+    original: Węgry
+    status: ok
+  - en: Italy
+    original: Włochy
+    status: ok
+  - en: Zambia
+    original: Zambia
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  - en: United Arab Emirates
+    original: Zjednoczone Emiraty Arabskie
+    status: ok
+  - en: Latvia
+    original: Łotwa
     status: ok
 portugal/ine_estimativas:
   citizenship_country:

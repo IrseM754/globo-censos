@@ -14,7 +14,8 @@ import schema  # noqa: E402
 VARIABLES = {"country_of_birth", "place_of_birth", "citizenship_country", "citizenship", "passports_held",
              "foreign_born_place_of_birth", "immigrant_place_of_birth", "nativity_place_of_birth",
              "immigrant_status_place_of_birth", "foreign_citizenship_country",
-             "immigrant_country_of_birth"}
+             "immigrant_country_of_birth", "citizenship_country_detailed", "country_of_birth_detailed",
+             "residence_permit_citizenship_country"}
 
 
 def _published() -> dict[tuple[str, str], set[str]]:

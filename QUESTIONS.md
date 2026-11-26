@@ -556,7 +556,7 @@ Opciones:
 - C) Canadá sin población por ahora.
 Recomendación: A — es un solo zip (unos MB), licencia Open Government Licence – Canada, y la sonda de actualización avisará cuando salga el año siguiente.
 
-## Q61 — Francia: censo RP 2023 de INSEE (1 ene 2023) para nacionalidad y país de nacimiento (BLOQUEA solo el transform de Francia) · ABIERTA · 2026-11-26
+## Q61 — Francia: censo RP 2023 de INSEE (1 ene 2023) para nacionalidad y país de nacimiento (BLOQUEA solo el transform de Francia) · RESPONDIDA · 2026-11-26
 Contexto: Francia se dibuja hoy con Eurostat 2021. INSEE publicó el **RP 2023** el 20 oct 2026 (referencia 1 ene 2023; encuestas anuales 2021–2025; cifras ponderadas, no enteras). Descargado con `pipeline/download_insee_rp2023.py` → `data/raw/france/insee_rp2023/` (SOURCE.md, Licence Ouverte 2.0). Lo que publica por geografía:
 - **Nacionalidad de toda la población**: 13 grupos (francés de nacimiento, francés por adquisición, Argelia, Italia, Marruecos, Portugal, España, Túnez, Turquía, resto UE27, resto de Europa, resto de África, resto del mundo) en los **100 departamentos** (NUTS 3; falta Mayotte) y 17 regiones; **48 grupos** solo en los 52 departamentos de ≥ 500 000 hab.; en **comunas**, solo francés / extranjero.
 - **País de nacimiento**: solo de los **inmigrantes** (definición INSEE: nacidos en el extranjero sin nacionalidad francesa al nacer), 12 grupos en los 100 departamentos y 47 en los de ≥ 500 000; el número de **no inmigrantes** sale de otra tabla del mismo censo (IMG1A, todas las comunas). Los franceses nacidos en el extranjero cuentan como no inmigrantes, así que no es exactamente «país de nacimiento».
@@ -565,6 +565,7 @@ Preguntas y opciones:
 2. País de nacimiento: A) variable principal «situación de inmigración y país de nacimiento» = «Non-immigrants» (IMG1A) + inmigrantes por país de nacimiento (12 grupos), mismo censo y mismo universo (como S1 de Canadá), con nota sobre la definición; B) solo inmigrantes, como variante «immigrants only» con base = inmigrantes, y el país de nacimiento principal sigue siendo Eurostat 2021 (detallado por país, pero de 2021); C) las dos cosas: A como principal y Eurostat 2021 como variante.
 3. Comunas (LAU): ¿añadir la variante francés/extranjero del RP 2023 por comuna (2 categorías)?
 Recomendación: 1 = A sin fusionar (las dos categorías francesas tal cual, con el mismo color de familia); 2 = C; 3 = sí, como variante, sin hacerla nivel por defecto.
+Respuesta (usuario, 2026-11-26, en la sesión): la recomendación — nacionalidad 13 grupos en los 100 departamentos sin fusionar las dos categorías francesas, 48 grupos como variante; país de nacimiento = no inmigrantes + inmigrantes por país (RP 2023) como principal y Eurostat 2021 como variante; comunas francés/extranjero como variante.
 
 ## Q62 — Reino Unido: lo único más nuevo que el censo por autoridad local es la APS con 4 categorías (no bloquea nada más) · ABIERTA · 2026-11-26
 Contexto (Fase 0c, Q58): busqué series oficiales más nuevas que los censos 2021 (Inglaterra, Gales, Irlanda del Norte) y 2022 (Escocia) para país de nacimiento y nacionalidad por región. La ONS **dejó de publicar** sus estimaciones APS por país individual tras el año a junio de 2021 (FOI-2025-2614); la tabla *ad hoc* 3063 (2024) es solo para todo el Reino Unido y por grupos; la investigación administrativa de país de nacimiento (10 nov 2026) es de 2021 y «not official statistics». Lo único oficial y más nuevo por **autoridad local** (350 de Inglaterra, Escocia y Gales; Irlanda del Norte no viene) es la **APS de Nomis (NM_17_5), periodo jul 2025–jun 2026**, con **4 categorías publicadas** por variable (suman 100 %): país de nacimiento = *white UK born / white not UK born / ethnic minority UK born / ethnic minority not UK born*; nacionalidad = lo mismo con *UK national / not UK national*. Es encuesta: intervalos de confianza de ±2–4 puntos y celdas suprimidas en autoridades pequeñas (en 119 de 700 combinaciones autoridad × variable falta alguna categoría). Descargado con `pipeline/download_nomis_aps_birth_nationality.py` → `data/raw/uk/nomis_aps_nm17/` (SOURCE.md, OGL v3).
@@ -601,16 +602,16 @@ Recomendación: B (no se reparte nada: es la cifra publicada sobre la unión exa
 Nota: el nombre inglés de «Palästinensische Gebiete» sale de la lista CITIZEN de Eurostat («Palestine*», como en el resto del mapa); el original alemán se ve en el panel.
 Respuesta:
 
-## Q66 — Portugal: ¿país de nacimiento 2025 con solo «Portugal / extranjero / desconocido»? (no bloquea) · ABIERTA · 2026-11-26
+## Q66 — Portugal: ¿país de nacimiento 2025 con solo «Portugal / extranjero / desconocido»? (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: la nacionalidad de Portugal ya sale de las **estimaciones anuales de población del INE a 31 dic 2025** (indicador 0006029, toda la población, todas las nacionalidades, solo nivel país). Para el lugar de nacimiento, las mismas estimaciones 2025 (indicador 0006031) solo publican **tres categorías** a nivel país: nacidos en Portugal, nacidos en el extranjero, desconocido. Lo más nuevo con desglose por país de nacimiento sigue siendo el censo 2021 (Eurostat, por NUTS 3). Con la opción «Newest data» (F3), si se añade la de 2025, Portugal se vería en el modo país de nacimiento como un solo polígono con 3 categorías (casi todo «Portugal»), en vez del desglose 2021 por región.
 Opciones:
 - A) No añadirla: el país de nacimiento de Portugal se queda con el censo 2021 (desglose por país y por NUTS 3).
 - B) Añadirla como variable principal a nivel país (2025, 3 categorías); el censo 2021 queda en los niveles regionales y como variante.
 - C) Añadirla solo como variante (seleccionable), sin que sea la principal.
 Recomendación: C (no se pierde el dato más nuevo, pero el mapa por defecto no cambia un desglose por países por uno de 3 categorías).
-Respuesta:
+Respuesta (usuario, 2026-11-26, en la sesión): C — como variante (grupos amplios 2025), sin ser la principal.
 
-## Q67 — Polonia: el stock de la Oficina de Extranjeros (UdSC) excluye protección temporal y ciudadanos de la UE (BLOQUEA solo Polonia) · ABIERTA · 2026-11-26
+## Q67 — Polonia: el stock de la Oficina de Extranjeros (UdSC) excluye protección temporal y ciudadanos de la UE (BLOQUEA solo Polonia) · RESPONDIDA · 2026-11-26
 **Contexto**: lo único oficial más nuevo que el censo 2021 con desglose por país y por voivodato es el stock **diario** de la UdSC (migracje.gov.pl, API pública, licencia CC0 1.0 vía dane.gov.pl conjunto 948): personas con un **documento de residencia en vigor**, por ciudadanía (≈250 países) y por **oficina que lo expidió** (los 16 voivodas = los 16 voivodatos, más la Jefatura de la Oficina, 29 611 personas, solo para el total nacional). Ya descargado con `pipeline/download_udsc_poland.py` → `data/raw/polska/udsc_statuses/` (SOURCE.md), a **26 nov 2026**: 2 296 608 personas (residencia temporal 1,44 M, permanente 0,64 M, residente de larga duración UE 0,19 M, protección subsidiaria 25 329, refugiados 4282).
 **El problema**: **no incluye** a los ucranianos con **protección temporal** (la ley especial; ~1 millón según otras fuentes, no descargado), ni los **registros de ciudadanos de la UE** ni las tarjetas de sus familiares. No son «todos los extranjeros», sino un subconjunto; los ucranianos (1,39 M en el stock) quedarían muy por debajo de la realidad y casi no habría alemanes, etc. Además, Mazowieckie son dos NUTS 2 (PL91 y PL92), así que ese voivodato solo podría ir a nivel país o «no data» en NUTS 2.
 **Opciones**:
@@ -619,12 +620,13 @@ Respuesta:
 3. No usarlo; buscar además el registro de protección temporal (PESEL UKR, datos de otra fuente) y decidir luego si se muestran juntos (sería otra variante, nunca sumados sin tu permiso).
 4. Dejar Polonia con el censo 2021.
 **Recomendación**: 1 (más nuevo y oficial, visible con su etiqueta, sin desplazar al censo completo mientras falte la protección temporal).
+Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante de nacionalidad con etiqueta clara; el censo 2021 sigue siendo la principal.
 
-## Q68 — Croacia y Grecia: ¿usar los grupos amplios de Eurostat a 1 ene 2025 (nacionales / UE / fuera de la UE) como dato nacional más nuevo? (no bloquea) · ABIERTA · 2026-11-26
+## Q68 — Croacia y Grecia: ¿usar los grupos amplios de Eurostat a 1 ene 2025 (nacionales / UE / fuera de la UE) como dato nacional más nuevo? (no bloquea) · RESPONDIDA · 2026-11-26
 **Contexto**: para Croacia y Grecia no hay nada oficial más nuevo que el censo 2021 con desglose **por país**. Lo único más nuevo es Eurostat `migr_pop1ctz` / `migr_pop3ctb` a **1 ene 2025** (actualizado el 19 nov 2026), **solo nivel país** y **solo en grupos**: para Croacia, ciudadanía = nacionales 3 720 379 + UE27 23 448 + fuera de la UE27 129 750 + apátridas 558 + desconocido 215 = total 3 874 350 exacto; país de nacimiento = Croacia 3 327 550 + UE27 66 952 + fuera de la UE27 479 670 + desconocido 178 = total exacto. (Eurostat publica además «candidatos», «AELC» y «extranjeros», que se solapan y no se usarían.) Irlanda ya se publicó así con los 5 grupos de la CSO (PEA25); Grecia se dejó con el censo («none-newer»).
 **Opciones**:
 1. Publicarlos como **variante** nacional (año 2025) de nacionalidad y país de nacimiento en HR y GR; la variable principal y el nivel por defecto siguen siendo el censo 2021 con todos los países.
 2. Publicarlos como **variable principal** nacional (más nuevo; con «Newest data» el país se vería casi entero del color «nacionales», sin detalle de países).
 3. No usarlos (como ahora): censo 2021.
 **Recomendación**: 1 — visible y con su año, sin perder el detalle por país del censo. Se aplicaría igual a Grecia.
-
+Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en Croacia y Grecia; el censo 2021 sigue siendo la principal.

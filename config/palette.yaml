@@ -123,6 +123,16 @@ families:
   rel_none: {color: "#d6d2c4", label: "No religion, atheist, agnostic"}
 
 # Country lists shared by the Eurostat place-of-birth and citizenship modes (YAML anchors).
+# INSEE RP 2023 (France): English names of its code lists
+_insee_rules: &insee_rules
+  - ["French by birth|French by acquisition|French|Non-immigrant", home]
+  - ["Foreigner", status_foreign]
+  - ["Other countries in European Union|Other countries in Europe", europe]
+  - ["Other countries in Africa", africa]
+  - ["Other countries in Asia", asia]
+  - ["Other countries in America", americas]
+  - ["Australia-Oceania", oceania]
+  - ["Rest of the world", status_foreign]
 _eurostat_rules: &eurostat_rules
   - ["Reporting country", home]
   - ["Stateless|Recognised non-citizens", status_other]
@@ -379,9 +389,10 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
-    sources: [canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022]
+    sources: [canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
     residual: ["Citizenship unknown", "No response", "Country unknown"]
     rules:
+      - *insee_rules
       # Statistics Estonia register RV068 (English labels as published): "Not specified" = undetermined citizenship
       - - ["Estonia", home]
         - ["EU country \\(excl\\. Estonia\\)|Russia|Ukraine|Belarus", europe]
@@ -635,9 +646,10 @@ modes:
     default: world_other
 
   culture__country_of_birth__national:   # Hungary (Eurostat migr_pop3ctb), Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
-    sources: [europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register]
+    sources: [europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023]
     residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown"]
     rules:
+      - *insee_rules
       # Statistics Estonia register RV069U: rests of its two groups (English labels as published)
       - - ["EU country \\(excl\\. Estonia\\) \\(not listed separately\\)", europe]
         - ["Non-EU country \\(not listed separately\\)", status_foreign]
@@ -656,6 +668,38 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
 
+  culture__country_of_birth_detailed:   # France, INSEE RP 2023: non-immigrants + immigrants in 47 groups (departments of 500 000+)
+    sources: [france/insee_rp2023]
+    rules:
+      - *insee_rules
+      - ["Switzerland|Germany|Belgium|Netherlands|Poland|Romania|Serbia|Russia", europe]   # the shared lists colour some of these as "home" of their own national sources
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
+  culture__citizenship_country_detailed:   # France, INSEE RP 2023: nationality in 48 groups (departments of 500 000+)
+    sources: [france/insee_rp2023]
+    rules:
+      - *insee_rules
+      - ["Switzerland|Germany|Belgium|Netherlands|Poland|Romania|Serbia|Russia", europe]   # the shared lists colour some of these as "home" of their own national sources
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
+  culture__residence_permit_citizenship_country:   # Poland, UdSC valid residence permits (foreign residents only, Q67)
+    sources: [polska/udsc_statuses]
+    residual: ["Unknown"]
+    rules:
+      - ["Stateless", status_other]
+      - ["Former Soviet Union|Former Yugoslavia|Former Serbia and Montenegro|Former Czechoslovakia|The Former Yugoslav Republic of Macedonia|Bosnia and Herzegovina, Republic of|Kosovo under Unscr 1244|Moldova, Republic of|Poland|Russian Federation|Czech Republic|Cyprus|Estonia|Finland|Ireland|Switzerland|Latvia", europe]   # the shared lists colour some as "home" of their own sources
+      - ["China .Including Hong Kong.|Hong Kong|Macao|Islamic Republic of Iran|Republic of Korea|Democratic People's Republic of Korea|Lao People's Democratic Republic|Palestinian Territory, Occupied|Syrian Arab Republic|Timor East|Turkey", asia]
+      - ["Congo, the Republic of the|Libyan Arab Jamahiriya|Swaziland|Cape Verde|United Republic of Tanzania", africa]
+      - ["Bolivia, Plurinational State of|United States of America", americas]
+      - ["South Georgia and the South Sandwich Islands", americas]
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
   culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038), Slovenia (SURS 05E1018S/05E1014S, 3 groups)
     sources: [deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners]
     residual: ["Unclear and not stated", "Not stated", "Other citizenships .not among the 5 most frequent."]
@@ -668,9 +712,10 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
   culture__citizenship_country__national:   # Hungary (Eurostat migr_pop1ctz), Ireland (PEA25), Portugal, Luxembourg (STATEC), Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat]
+    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023]
     residual: ["Stateless persons and foreigners with no indication of nationality", "Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown", "Citizenship unknown"]
     rules:
+      - *insee_rules
       # STATEC DF_B1113 (Luxembourg): English names of its code list as published
       - - ["Luxembourg", home]
         - ["State of Eritrea|Comoros( .the.)?|Democratic Republic of Congo", africa]

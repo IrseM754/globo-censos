@@ -91,7 +91,15 @@ candidates:
     level: country, NUTS 2 and NUTS 3 (sums of municipalities), municipality
     status: done
     searched: Destatis Zensus 2022 publications (2026-11-26); the Zensus database API needs a registered account, so its Kreis tables of country of birth are not used
-  - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
+  - country: FR
+    modes: [birthplace, nationality]
+    source: INSEE, recensement de la population RP 2023 (Nationalité en 2023, Immigration en 2023, DS_RP_TD_* datasets)
+    url: https://www.insee.fr/fr/statistiques/9005345
+    published: 2026-10-20
+    reference: 2023-01-01
+    level: country, departments (NUTS 3), communes (French / foreign)
+    status: done
+    searched: INSEE census pages (RP 2023 released 20 October 2026, the newest RP); no register of the population by nationality exists in France
   - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
   - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}
   - country: NL
@@ -196,9 +204,9 @@ candidates:
     url: https://migracje.gov.pl/statystyki/
     reference: 2026-11-26
     level: country, voivodeships (issuing voivode; Mazowieckie = PL91+PL92, so NUTS 2 only for the other 15)
-    status: todo
+    status: done
     foreign_only: true
-    searched: "dane.gov.pl dataset 948 (CC0, daily) points to the UdSC REST API migracje.gov.pl/wp-json/udscmap/v1 (2026-11-26): stock of valid residence permits only (temporary, permanent, EU long-term resident, subsidiary protection, refugee); excludes temporary protection and EU citizens' registrations, so blocked by QUESTIONS.md Q67. Raw saved in data/raw/polska/udsc_statuses"
+    searched: "dane.gov.pl dataset 948 (CC0, daily) points to the UdSC REST API migracje.gov.pl/wp-json/udscmap/v1 (2026-11-26): stock of valid residence permits only (temporary, permanent, EU long-term resident, subsidiary protection, refugee); excludes temporary protection and EU citizens' registrations; on the map as a nationality variant (QUESTIONS.md Q67, answered 2026-11-26), the 2021 census stays the main variable"
   - country: BE
     modes: [nationality, birthplace]
     source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from Statbel)"

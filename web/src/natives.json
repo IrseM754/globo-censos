@@ -411,6 +411,55 @@
    "unranked": []
   }
  },
+ "france/insee_rp2023": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Français"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Français de naissance",
+    "Français par acquisition"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_country_detailed": {
+   "foreign_only": false,
+   "native": [
+    "Français de naissance",
+    "Français par acquisition"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Non immigré"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_detailed": {
+   "foreign_only": false,
+   "native": [
+    "Non immigré"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "gibraltar/census2022": {
   "citizenship_country": {
    "foreign_only": false,
@@ -655,6 +704,15 @@
    "neutral": [
     "unbekannt"
    ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "polska/udsc_statuses": {
+  "residence_permit_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
    "partly_native": [],
    "unranked": []
   }

@@ -128,6 +128,14 @@ sources:
     citizenship_country: {native: ["Swedish citizenship"]}
   norge/ssb:
     citizenship_country: {native: ["Norway"]}
+  polska/udsc_statuses:   # UdSC valid residence permits: foreign residents only, and not all of them (Q67/Q58.3)
+    residence_permit_citizenship_country: {foreign_only: true}
+  france/insee_rp2023:   # INSEE RP 2023 (Q61): "Non immigré" includes the French born abroad (INSEE definition)
+    citizenship_country: {native: ["Français de naissance", "Français par acquisition"]}
+    citizenship_country_detailed: {native: ["Français de naissance", "Français par acquisition"]}
+    country_of_birth: {native: ["Non immigré"]}
+    country_of_birth_detailed: {native: ["Non immigré"]}
+    citizenship: {native: ["Français"]}
   deutschland/destatis_mz2025:   # Microcensus 2025: country of birth of the immigrants only (Q58.3)
     immigrant_country_of_birth: {foreign_only: true}
   deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
