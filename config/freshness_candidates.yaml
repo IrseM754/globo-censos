@@ -431,3 +431,8 @@ candidates:
     source: "State Statistical Office of North Macedonia (MAKSTAT), 2021 Census of Population stays the newest breakdown"
     status: none-newer
     searched: "2026-11-26: MAKSTAT PxWeb API (Population folder): the estimates based on the 2021 census (31 December and 30 June, 2021-2025, updated 7 Jul 2026) are by municipality/region, age and sex only, with no ethnicity, citizenship, language, religion or country of birth; the external migration tables (updated 29 Sep 2026) are yearly flows of immigrants and emigrants, not stocks. Eurostat migr_pop1ctz/migr_pop3ctb hold only the total population for MK. The 2021 census is on the map"
+  - country: XK
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "Kosovo Agency of Statistics (KAS), 2024 Census of Population stays the newest breakdown"
+    status: none-newer
+    searched: "2026-11-26: KAS ASKdata PxWeb API (Population folder): the newest estimates (tab001/tab03, population on 31 Dec 2025 by municipality, updated 31 Aug 2026) give only totals, natural change and migration balance, with no ethnicity, citizenship, language, religion or country of birth; the migration tables are from 2011-2014. Eurostat migr_pop1ctz/migr_pop3ctb have no data for XK. The 2024 census (already on the map) is the newest breakdown"
