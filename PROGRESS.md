@@ -888,3 +888,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Validador verde (hook de commit). Sin preguntas nuevas.
 - Siguiente: Armenia, Georgia, Albania, Montenegro (Fase 0c, última línea `[ ]`); Malta y Chipre (`[~]`).
 
+
+### 2026-11-27 00:04 → 00:40 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las RESPONDIDAS ya estaban aplicadas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- Fase 0c, última línea: **Armenia** — censo 2022 = lo más nuevo para etnia, ciudadanía, lengua y religión; para país de nacimiento existe el «Migration Snapshot 2024» de Armstat (encuesta ILCS 2024, solo nacional, 10 grupos con «Karabakh») → pregunta nueva **Q70** (no bloquea), candidato `todo` en la matriz — `9fbfb0c`; **Georgia** — censo 2024 (población a 1 ene 2026 solo totales, edad y sexo) — `cc37fa1`; **Albania** — censo 2023 (población a 1 ene 2026 solo prefectura, edad y sexo; PX-Web sin nada posterior) — `095e1c7`.
+- Aviso enviado por Q70. Validador verde (hook de commit).
+- Siguiente: Montenegro (última pieza de la línea de la Fase 0c); luego Malta y Chipre (`[~]`).
