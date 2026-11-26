@@ -86,7 +86,14 @@ candidates:
     status: done
     searched: CBS OData catalogue (tables with nationaliteit / geboorteland / herkomstland in the title, 2026-11-26); 85644NED and 85458NED have 1 January 2026 as newest period
   - {country: BE, modes: [birthplace, nationality], source: "Statbel, population by nationality and country of birth by municipality", status: unknown}
-  - {country: SE, modes: [birthplace, nationality], source: "SCB, country of birth and citizenship by municipality", status: unknown}
+  - country: SE
+    modes: [birthplace, nationality]
+    source: SCB Statistical Database BE0101E/FolkmRegFlandKCKM (country of birth by region), BE0101F/UtlmedbRCKM and FolkmMedblandHVD (citizenship, Sweden only)
+    url: https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__BE__BE0101__BE0101E/FolkmRegFlandKCKM/
+    reference: 2025-12-31
+    level: country of birth - country, counties (NUTS 3), municipalities; citizenship by country - Sweden only (regions publish only the total of foreign citizens)
+    status: done
+    searched: SCB PxWeb API folders BE0101E and BE0101F (2026-11-26); 2025 is the newest year (2026 figures due February 2027)
   - {country: AT, modes: [birthplace, nationality], source: "Statistik Austria, population by citizenship and country of birth", status: unknown}
   - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
   - {country: EL, modes: [birthplace, nationality], source: "ELSTAT estimates or registers newer than the 2021 census", status: unknown}

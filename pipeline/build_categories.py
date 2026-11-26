@@ -35,6 +35,7 @@ ENGLISH_SOURCES = {
     "eire/cso_saps2022",                    # CSO Ireland SAPS 2022: English glossary labels
     "switzerland/bfs_statpop",              # FSO STATPOP: English edition of the PxWeb table
     "suomi/statfi_vaerak",                  # Statistics Finland StatFin: English edition of the PxWeb tables
+    "sverige/scb",                          # Statistics Sweden: English edition of the Statistical Database
     "uk/ons_census2021_ew",                 # ONS Census 2021 (Nomis): English labels
     "uk/nisra_census2021",                  # NISRA Census 2021 main statistics: English labels
     "uk/nrs_census2022",                    # NRS Scotland's Census 2022 table builder: English labels

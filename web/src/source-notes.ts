@@ -76,6 +76,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "slovensko/susr_register", note: "note.susr_register" },
   { source: "espana/ine_ecp", note: "note.ine_ecp" },
   { source: "nederland/cbs_statline", note: "note.cbs_statline" },
+  { source: "sverige/scb", note: "note.scb" },
   { source: "suomi/statfi_vaerak", variable: "registered_language", note: "note.statfi_language" },
   { source: "suomi/statfi_vaerak", variable: "citizenship_country", note: "note.statfi_municipal" },
   { source: "suomi/statfi_vaerak", variable: "country_of_birth", note: "note.statfi_municipal" },

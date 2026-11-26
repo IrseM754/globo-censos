@@ -194,8 +194,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Nationality | **main** | `citizenship` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Language | **main** | `mother_tongue` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
-| SE | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
-| SE | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
+| SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
+| SE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
+| SE | Nationality | **main** | `citizenship_country` | 2025 | population register (SCB), 31 Dec | NUTS0 (1) | `sverige/scb` |
+| SE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
 | SI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |
 | SI | Ethnicity | **main** | `ethnicity` | 2002 | census | NUTS0 (1), NUTS3 (12) | `eslovenia/surs_census2002` |
 | SI | Nationality | **main** | `citizenship_country` | 2025 | population register, 1 Jan | NUTS0 (1) | `eslovenia/surs_register` |
@@ -315,6 +317,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NL | Country of birth, Nationality | [CBS StatLine 85644NED (nationality) and 85458NED (country of origin x born in / outside the Netherlands), municipal registers](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85644NED/table) | 2026-01-01 |  | country, provinces (NUTS 2), COROP (NUTS 3), municipalities | done | CBS OData catalogue (tables with nationaliteit / geboorteland / herkomstland in the title, 2026-11-26); 85644NED and 85458NED have 1 January 2026 as newest period |
 | NO | Country of birth, Nationality | SSB, immigrants by country of birth and citizenship by municipality |  |  |  | unknown |  |
 | PT | Nationality | INE estimates; AIMA RIFA (foreign residents by district) |  |  |  | unknown |  |
-| SE | Country of birth, Nationality | SCB, country of birth and citizenship by municipality |  |  |  | unknown |  |
+| SE | Country of birth, Nationality | [SCB Statistical Database BE0101E/FolkmRegFlandKCKM (country of birth by region), BE0101F/UtlmedbRCKM and FolkmMedblandHVD (citizenship, Sweden only)](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__BE__BE0101__BE0101E/FolkmRegFlandKCKM/) | 2025-12-31 |  | country of birth - country, counties (NUTS 3), municipalities; citizenship by country - Sweden only (regions publish only the total of foreign citizens) | done | SCB PxWeb API folders BE0101E and BE0101F (2026-11-26); 2025 is the newest year (2026 figures due February 2027) |
 | UK | Country of birth, Nationality | ONS / NRS / NISRA annual estimates by country of birth and nationality |  |  |  | unknown |  |
 | US | Country of birth, Ethnicity, Nationality, Language | [U.S. Census Bureau, American Community Survey 1-year estimates 2025 (table-based summary file)](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/) | 2025 | 2026-09 | states, counties of 65 000+ (smaller counties keep the ACS 5-year 2020-2024) | done | Added 2026-11-26 by the interactive session (data/raw/eeuu/acs1_2025/SOURCE.md); ACS 5-year 2021-2025 due in December 2026. |

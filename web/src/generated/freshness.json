@@ -1423,20 +1423,20 @@
   "SE": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2025",
+     "kind": "population register (SCB), 31 Dec",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+     "source_id": "sverige/scb",
+     "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2025",
+     "kind": "population register (SCB), 31 Dec",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+     "source_id": "sverige/scb",
+     "levels": "NUTS0 (1)"
     }
    ]
   },

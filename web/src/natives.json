@@ -595,6 +595,26 @@
    "unranked": []
   }
  },
+ "sverige/scb": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Swedish citizenship"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Sweden"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "switzerland/bfs_statpop": {
   "citizenship_country": {
    "foreign_only": false,

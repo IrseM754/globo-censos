@@ -1127,6 +1127,32 @@
    ]
   },
   {
+   "source_id": "sverige/scb",
+   "title": "SCB (Statistics Sweden) — population by country of birth and by citizenship, 31 December 2025",
+   "downloaded": "2026-11-26",
+   "reference": "31 December 2025 (population registered in Sweden).",
+   "licence": "CC BY 4.0 (SCB open data, https://www.scb.se/en/services/open-data-api/).",
+   "url": "https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__BE__BE0101__BE0101E/FolkmRegFlandKCKM/",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "switzerland/bfs_statpop",
    "title": "FSO — Population and Households Statistics (STATPOP): permanent resident population by commune, citizenship and place of birth (Federal Statistical Office, Switzerland)",
    "downloaded": "2026-11-20",
@@ -1409,6 +1435,14 @@
    "licence": "Open Data Commons Open Database License 1.0 (https://www.openstreetmap.org/copyright). Cited as \"© OpenStreetMap contributors (ODbL)\".",
    "url": "https://api.openstreetmap.org/api/0.6",
    "raw_versioned": false
+  },
+  {
+   "source_id": "france/insee_rp2023",
+   "title": "INSEE — Recensement de la population 2023: nationality and immigration datasets",
+   "downloaded": "2026-11-26",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, exploitation principale.",
+   "reference": "1 January 2023 (census RP 2023 = annual surveys 2021–2025; values are weighted estimates, not integers). Geography in force on 1 January 2025 (COG 2025).",
+   "raw_versioned": true
   },
   {
    "source_id": "georgia/ocha_cod_ab",
