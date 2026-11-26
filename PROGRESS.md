@@ -764,3 +764,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Avisos enviados por `notify.ps1` para Q61 y Q62. Validador verde en cada commit. Sin verificación visual (no se tocó la web).
 - Problemas: un commit chocó con el `index.lock` de un commit simultáneo de la sesión interactiva (Suecia); esperé a que terminara y repetí con `--only`. Las líneas de sonda (`update_checks.yaml`), candidatos (`freshness_candidates.yaml`) y `sources.json` de Francia, Italia y Reino Unido quedan pendientes (ficheros de la sesión interactiva). El CSV de Nomis se guardó con LF y git avisa de conversión CRLF: si se vuelve a sacar del repositorio, el SHA-256 del SOURCE.md puede no coincidir (regenerar con el script).
 - Siguiente: transform de Italia y de Alemania cuando la config esté libre; Bélgica, Austria, Portugal…; Francia y Reino Unido según Q61/Q62.
+
+### 2026-11-26 03:35 (turno nocturno) — Alemania (registro de extranjeros) e Italia atascada
+- Sin respuestas nuevas en QUESTIONS.md. Sesión interactiva trabajando a la vez (Islandia, Dinamarca EN CURSO).
+- **F3** saltada a propósito: toca el núcleo de la web (`main.ts`, config de niveles) que la sesión interactiva está modificando a la vez; queda libre para la siguiente sesión.
+- **Alemania** (`66f14a6`): nacionalidad del registro central de extranjeros a 31 dic 2025, variable nueva `foreign_citizenship_country` («foreign residents only»): país (198 ciudadanías), 38 NUTS 2 y 390 Kreise (5 principales + resto). Pregunta **Q65** (Kreise publicados juntos; no bloquea), aviso enviado. Para no mezclar el trabajo de la sesión interactiva, los ficheros compartidos (config, `en.json`, `palette.json`…) se compusieron sobre HEAD con solo los cambios de Alemania y el commit se hizo con un índice temporal; el informe de actualidad regenerado quedó sin commit.
+- **Italia** (`54927a1`): **ATASCADA** — no hay forma de descargar por script la lista oficial ISTAT de nombres ingleses de países (zip 404, SITUAS solo con JavaScript); notas para retomarla en una sesión interactiva.
+- Problemas: el arranque del servidor de desarrollo para verificar en el navegador fue denegado → Alemania sin verificación visual (validador, tests y `tsc` en verde).
+- Siguiente: F3; Austria, Portugal, Grecia, Suiza, Irlanda, Chequia… (Fase 0c).
