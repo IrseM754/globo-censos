@@ -70,9 +70,10 @@ candidates:
     source: "Destatis, Statistischer Bericht Ausländische Bevölkerung 2025 (Central Register of Foreigners, report 12521)"
     url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html
     reference: 2025-12-31
-    level: country (every citizenship), Länder (selected), Kreise (5 most frequent + total; 4 groups of Kreise published together)
-    status: todo
+    level: country (every citizenship), NUTS 2 and Kreise = NUTS 3 (5 most frequent + rest of the total; Kassel and Cottbus + Spree-Neiße published together, Saarland only whole)
+    status: done
     foreign_only: true
+    searched: GENESIS-Online and regionalstatistik.de APIs need an account; public report workbook used (2026-11-26)
   - {country: DE, modes: [birthplace, religion], source: "Destatis: Microcensus 2025 (immigration history), Zensus 2022 (religion)", status: unknown}
   - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
   - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}

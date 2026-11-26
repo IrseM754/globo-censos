@@ -591,3 +591,12 @@ Opciones:
 - C) No añadirlo.
 Recomendación: A (es dato oficial reciente y responde a la pregunta «de dónde viene la población», pero no se mezcla con el país de nacimiento).
 Respuesta:
+
+## Q65 — Alemania (registro de extranjeros 2025): Kreise publicados juntos (no bloquea) · ABIERTA · 2026-11-26
+Contexto: la nacionalidad de Alemania ya sale del registro central de extranjeros a 31 dic 2025 (Destatis, «foreign residents only»): país, 38 NUTS 2 y 390 de los 400 Kreise (NUTS 3), con las 5 ciudadanías más frecuentes de cada uno. Destatis publica **juntos** Kassel ciudad + Landkreis Kassel (una sola oficina de extranjería) y Cottbus + Spree-Neiße, y el **Sarre solo entero** (sin datos por Kreis). Hoy esos 10 Kreise salen `no data` en el nivel NUTS 3 (el Sarre sí tiene dato en NUTS 2 = DEC0, y Kassel/Cottbus están dentro de sus NUTS 2 DE73 y DE40).
+Opciones:
+- A) Dejarlo así (`no data` en esos Kreise del nivel NUTS 3).
+- B) Geometría derivada uniendo las fronteras oficiales de cada pareja (como Mäntyharju + Pertunmaa en Finlandia, Q27) y, para el Sarre, sus 6 Kreise unidos = la NUTS 2 DEC0, con el dato publicado tal cual y la nota «derived boundary».
+Recomendación: B (no se reparte nada: es la cifra publicada sobre la unión exacta de las unidades que cubre).
+Nota: el nombre inglés de «Palästinensische Gebiete» sale de la lista CITIZEN de Eurostat («Palestine*», como en el resto del mapa); el original alemán se ve en el panel.
+Respuesta:

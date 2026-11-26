@@ -13,7 +13,7 @@
     "us": ["culture__race_hispanic_origin", "culture__ancestry"]
   },
   "nationality": {
-    "europe": ["culture__citizenship_country__national", "culture__citizenship_country", "culture__citizenship"],
+    "europe": ["culture__citizenship_country__national", "culture__foreign_citizenship_country", "culture__citizenship_country", "culture__citizenship"],
     "uk": ["culture__passports_held"],
     "canada": ["culture__citizenship"],
     "us": ["culture__citizenship"]

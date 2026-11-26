@@ -121,6 +121,8 @@ sources:
     citizenship_country: {native: ["Swedish citizenship"]}
   norge/ssb:
     citizenship_country: {native: ["Norway"]}
+  deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
+    foreign_citizenship_country: {foreign_only: true}
   slovensko/susr_register:
     country_of_birth: {native: ["Slovenská republika"]}
     citizenship_country: {native: ["Slovenská republika"]}

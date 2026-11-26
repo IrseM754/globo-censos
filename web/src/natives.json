@@ -133,6 +133,15 @@
    "unranked": []
   }
  },
+ "deutschland/destatis_azr2025": {
+  "foreign_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eeuu/acs1_2025": {
   "citizenship": {
    "foreign_only": false,

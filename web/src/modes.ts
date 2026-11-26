@@ -50,6 +50,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "culture__second_ethnicity", kind: "ethnicity", label: "mode.eu.nat.second_ethnicity", variableLabel: "variable.eu.nat.second_ethnicity" },
   { key: "culture__citizenship_country", kind: "nationality", label: "mode.eu.citizenship", variableLabel: "variable.cens_21ctz_r3" },
   { key: "culture__citizenship_country__national", kind: "nationality", label: "mode.eu.nat.citizenship_country", variableLabel: "variable.eu.nat.citizenship_country" },
+  { key: "culture__foreign_citizenship_country", kind: "nationality", label: "mode.eu.nat.foreign_citizenship_country", variableLabel: "variable.eu.nat.foreign_citizenship_country" },
   { key: "culture__citizenship", kind: "nationality", label: "mode.eu.nat.citizenship", variableLabel: "variable.eu.nat.citizenship" },
   { key: "language__mother_tongue", kind: "language", label: "mode.eu.nat.mother_tongue", variableLabel: "variable.eu.nat.mother_tongue" },
   { key: "language__language_at_home", kind: "language", label: "mode.eu.nat.language_at_home", variableLabel: "variable.eu.nat.language_at_home" },
