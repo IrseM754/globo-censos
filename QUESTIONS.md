@@ -639,3 +639,13 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en 
 3. No añadirlo: Feroe se queda con el censo 2011.
 **Recomendación**: 1 — es el dato oficial más nuevo (Q58) y no se reparte nada: cada nivel muestra lo suyo.
 Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe con el registro 2026. **Aplicada** (2026-11-26 noche): polígono FOADM2026 (unión de las sýslur) en el nivel país con nacimiento y ciudadanía de octubre de 2026; las sýslur conservan el censo 2011.
+
+## Q70 — Armenia: ¿país de nacimiento 2024 de la encuesta ILCS (solo nacional, grupos amplios) como variante? (no bloquea) · ABIERTA · 2026-11-27
+**Contexto** (Fase 0c, Q58): para etnia, ciudadanía, lengua y religión no hay nada oficial más nuevo que el censo 2022 de Armstat (las estimaciones trimestrales de 2026 son solo totales, edad y sexo; el Servicio de Migración solo publica permisos concedidos, flujos, no un stock). Lo único más nuevo es el **«Migration Snapshot of the Republic of Armenia, 2024»** de Armstat (https://armstat.am/file/article/migration_profile__2024_en.pdf), Tabla 5: población residente permanente por **país de nacimiento**, de la **Encuesta Integrada de Condiciones de Vida (ILCS) 2024** (5184 hogares, cifras ponderadas): **solo nivel país** y **10 grupos** (Armenia —con subfilas Ereván / marzes—, «Karabakh», Rusia, Ucrania, otros CEI, Georgia, otros europeos, Siria, otros países). Hoy Armenia **no tiene modo de país de nacimiento** en el mapa (el del censo 2022 es la tarea U3 · Armenia, pendiente).
+**Ojo**: «Karabakh» es una categoría territorial sensible (regla 3 / traducciones sensibles): se mostraría tal como la publica Armstat.
+**Opciones**:
+1. Variante nacional «ILCS 2024 (survey, broad groups)» del modo país de nacimiento, con etiqueta de encuesta; cuando se añada el censo 2022 por marz (U3), el censo sería la variable principal.
+2. Lo mismo pero como variable principal nacional (más nuevo), con el censo 2022 por marz en el nivel marz.
+3. No usarla (es encuesta y por grupos): anotar `none-newer` y esperar al censo 2022 por marz.
+**Recomendación**: 1 — mismo criterio que Croacia/Grecia (Q68): visible con su año, sin tapar el detalle por país del censo.
+Respuesta:
