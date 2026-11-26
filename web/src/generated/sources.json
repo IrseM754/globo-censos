@@ -1471,6 +1471,15 @@
    "raw_versioned": true
   },
   {
+   "source_id": "uk/ons_mye2025",
+   "title": "Office for National Statistics — Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025",
+   "downloaded": "2026-11-26",
+   "licence": "Open Government Licence v3.0.",
+   "reference": "resident population at 30 June 2025 (mid-2025 estimates, published 1 October 2026; England and Wales by ONS, Scotland by NRS — rounded to the nearest 10 —, Northern Ireland by NISRA). Next release: summer 2027.",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2025/mye25tablesuk.xlsx",
+   "raw_versioned": true
+  },
+  {
    "source_id": "ukraine/geoboundaries_adm1",
    "title": "Ukraine oblasts, Crimea, Kyiv and Sevastopol — geoBoundaries gbOpen UKR ADM1",
    "downloaded": "2026-11-23",

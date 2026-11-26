@@ -547,3 +547,11 @@ Opciones:
 - B) Mismo código basta (sin comparar fronteras).
 - C) Nada: la población solo en la geometría NUTS 2024 (como ahora).
 Recomendación: A — no reparte ni estima nada (es la misma región y la misma cifra) y cubre casi todas las regiones; las demás quedan sin población a la vista.
+
+## Q60 — Canadá: la población por división censal (StatCan) necesita descarga a mano (BLOQUEA solo la población de Canadá en F2) · ABIERTA · 2026-11-26
+Contexto: F2 (población total en tooltip y panel). Para Canadá, la estadística oficial más reciente es **StatCan, tabla 17-10-0152-01** «Population estimates, July 1, by census division, 2021 boundaries» (incluye provincias y Canadá; último año publicado esperado: 1 jul 2025). Desde el script, `www150.statcan.gc.ca` (tanto `n1/tbl/csv/17100152-eng.zip` como la API WDS) devuelve una página de **«Vérification de sécurité / Security Check»** con un reto antibot, igual que pasó con el Census Profile (Q6). No intento saltarme el reto.
+Opciones:
+- A) Bajas tú a mano `https://www150.statcan.gc.ca/n1/tbl/csv/17100152-eng.zip` (botón «Download options → CSV, entire table» en la página de la tabla) y lo dejas en `data/raw/canada/statcan_17100152/`; yo escribo el script que lo lee (con `--offline`) y su SOURCE.md.
+- B) Lo mismo con un navegador controlado por mí en una sesión interactiva contigo delante (tú resuelves el reto).
+- C) Canadá sin población por ahora.
+Recomendación: A — es un solo zip (unos MB), licencia Open Government Licence – Canada, y la sonda de actualización avisará cuando salga el año siguiente.

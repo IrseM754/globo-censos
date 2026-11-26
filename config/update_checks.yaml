@@ -348,6 +348,8 @@ sources:
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2043_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2024_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_2025_1.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"]}
+  uk/ons_mye2025:   # dataset page lists a new midYYYY folder each year (UK release in the autumn)
+    - {kind: links, url: "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland", pattern: 'mid20\d\d/mye\d\dtablesuk\.xlsx', note: new UK mid-year estimates}
   uk/ons_geography:   # ONS Open Geography Portal feature services (last data edit of each layer)
     - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2023_UK_BGC_V2/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
     - {kind: json, url: "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/International_Territorial_Level_1_January_2021_UK_BGC_2022/FeatureServer/0?f=json", fields: ["editingInfo.dataLastEditDate"]}
