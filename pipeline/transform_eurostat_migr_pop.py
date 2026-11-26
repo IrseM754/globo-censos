@@ -26,6 +26,9 @@ DIMS = {"migr_pop1ctz": ("citizen", "citizenship_country"), "migr_pop3ctb": ("c_
 FORMER = ["CZ_SK", "RS_ME", "EX_YU", "EX_SU"]
 RESIDUALS = ["RNC", "STLS", "OTH", "UNK"]
 VERSION = "NUTS2024"
+# Countries downloaded for one dataset only: the other one comes from the national office (same reference date),
+# so here they get the explicit `no data` row like every uncovered country.
+SKIP = {"migr_pop1ctz": {"SI"}}   # SI citizenship: SURS 05E1008S (transform_surs_slovenia_register.py)
 
 
 def raw_path(dataset: str) -> Path:
@@ -53,6 +56,8 @@ def transform(dataset: str) -> pd.DataFrame:
 
     rows, covered = [], set()
     for geo in gidx:
+        if geo in SKIP.get(dataset, ()):
+            continue
         total = get("TOTAL", geo)
         leaves = ["NAT"] + [k for k in labels if len(k) == 2 and k != geo] + FORMER + RESIDUALS
         data = {k: get(k, geo) for k in leaves if k in cidx}

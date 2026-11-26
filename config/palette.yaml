@@ -625,12 +625,13 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038)
-    sources: [deutschland/destatis_azr2025, cesko/czso_cizinci]
+  culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038), Slovenia (SURS 05E1018S/05E1014S, 3 groups)
+    sources: [deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners]
     residual: ["Unclear and not stated", "Not stated", "Other citizenships .not among the 5 most frequent."]
     rules:
       - ["British Overseas Territories", americas]
       - ["Sudan .with and without South Sudan.", africa]
+      - ["European Union|Former Yugoslavia", europe]   # Slovenia: SURS groups of citizenship ("Other countries" -> status_foreign)
       # German names that the shared lists below treat as "home" of other national sources
       - ["Andorra|Estland|Finnland|Irland|Lettland|Schweiz|Zypern", europe]
       - *birthplace_national_rules

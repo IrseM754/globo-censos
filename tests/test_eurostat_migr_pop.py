@@ -15,7 +15,8 @@ def test_whole_population_national_level(dataset, variable):
     if not tm.raw_path(dataset).is_file():
         pytest.skip("raw Eurostat file not downloaded")
     df = tm.transform(dataset)
-    countries = {"HU": "Hungary", "RO": "Romania", "BG": "Bulgaria"}
+    countries = {"HU": "Hungary", "RO": "Romania", "BG": "Bulgaria", "SI": "Slovenia"}
+    countries = {k: v for k, v in countries.items() if k not in tm.SKIP.get(dataset, ())}
     for geo, name in countries.items():
         c = df[(df["region_id"] == geo) & (df["category"] != schema.NO_DATA_CATEGORY)]
         assert set(c["level"]) == {"NUTS0"} and set(c["variable"]) == {variable}
@@ -25,3 +26,10 @@ def test_whole_population_national_level(dataset, variable):
         assert "Reporting country" in set(c["category"]) and name not in set(c["category"])
         assert not {"Total", "Europe*", "Asia", "Foreign country"} & set(c["category"])
     assert set(df.loc[~df["region_id"].isin(list(countries)), "category"]) == {schema.NO_DATA_CATEGORY}
+
+
+def test_skipped_country_is_no_data():
+    if not tm.raw_path("migr_pop1ctz").is_file():
+        pytest.skip("raw Eurostat file not downloaded")
+    df = tm.transform("migr_pop1ctz")
+    assert set(df.loc[df["region_id"] == "SI", "category"]) == {schema.NO_DATA_CATEGORY}

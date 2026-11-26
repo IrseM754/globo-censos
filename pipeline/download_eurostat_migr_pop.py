@@ -29,7 +29,10 @@ URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 #       by human development index only).
 #   BG: NSI publishes the population on 31 Dec 2025 by district, sex and age only (no citizenship or country of
 #       birth); its residence-permit statistics are permits granted in the year (a flow, foreigners only).
-COUNTRIES = ["HU", "RO", "BG"]
+#   SI: SURS publishes the population by country of citizenship (05E1008S, 1 Jan 2025, already used: the transform
+#       skips SI in migr_pop1ctz) but country of birth only up to 2021 (05E4003S/05E4021S); by statistical region
+#       only foreigners by 3 groups of citizenship (05E1018S, used by transform_surs_slovenia_foreigners.py).
+COUNTRIES = ["HU", "RO", "BG", "SI"]
 DATASETS = {
     "migr_pop1ctz": ("citizen", "Population on 1 January by age group, sex and citizenship", "citizenship_country"),
     "migr_pop3ctb": ("c_birth", "Population on 1 January by age group, sex and country of birth", "country_of_birth"),

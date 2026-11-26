@@ -10222,6 +10222,17 @@ eslovenia/surs_census2002:
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
+eslovenia/surs_foreigners:
+  foreign_citizenship_country:
+  - en: Other countries
+    original: Druge države
+    status: ok
+  - en: European Union
+    original: Evropska unija
+    status: ok
+  - en: Former Yugoslavia
+    original: Nekdanja Jugoslavija
+    status: ok
 eslovenia/surs_register:
   citizenship_country:
   - en: Afghanistan
@@ -13986,6 +13997,9 @@ europa/eurostat_migr_pop3ctb:
     status: ok
   - en: Guernsey
     original: Guernsey
+    status: ok
+  - en: Solomon Islands
+    original: Solomon Islands
     status: ok
 faroe/hagstova_census2011:
   citizenship_country:

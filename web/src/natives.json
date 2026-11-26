@@ -264,6 +264,15 @@
    "unranked": []
   }
  },
+ "eslovenia/surs_foreigners": {
+  "foreign_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eslovenia/surs_register": {
   "citizenship_country": {
    "foreign_only": false,

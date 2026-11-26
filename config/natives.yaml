@@ -129,6 +129,8 @@ sources:
     citizenship_country: {native: ["Norway"]}
   deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
     foreign_citizenship_country: {foreign_only: true}
+  eslovenia/surs_foreigners:   # SURS 05E1018S/05E1014S, foreigners by groups of citizenship: foreign residents only (Q53/Q58.3)
+    foreign_citizenship_country: {foreign_only: true}
   cesko/czso_cizinci:   # ČSÚ dataset 290038, foreigners registered by the Ministry of the Interior: foreign residents only (Q55/Q58.3)
     foreign_citizenship_country: {foreign_only: true}
   osterreich/statistik_austria_bevstand:   # Statistik Austria population register statistics, 1 Jan 2026 (Q58)

@@ -329,6 +329,9 @@ sources:
     - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7001rr/info", pattern: '"lastDataChange":"[^"]+"'}
   eslovenia/surs_register:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1008S}
+  eslovenia/surs_foreigners:   # foreigners by groups of citizenship, statistical and cohesion regions (1 January)
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1018S}
+    - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1014S}
   balgariya/nsi_census2021:
     - kind: links
       url: https://www.nsi.bg/en/statistical-data/151/1349

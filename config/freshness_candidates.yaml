@@ -216,4 +216,22 @@ candidates:
     source: "DZS, Census of Population 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3 and DZS census tables) stays the newest breakdown by country"
     status: none-newer
     searched: "2026-11-26: DZS annual population estimates give counties by sex and age only, no citizenship or country of birth; MUP (Ministry of the Interior) monthly statistics (Oct 2026) count residence-and-work permits issued in the year (flow, top 10 citizenships, by police administration), and its open-data stocks of foreigners by citizenship on data.gov.hr stop at 31 Dec 2020; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Croatia only in broad groups (reporting country, EU27, non-EU27, stateless, unknown: an exact partition of the total, but no countries). Using those groups is QUESTIONS.md Q68"
+  - country: SI
+    modes: [nationality]
+    source: "SURS SiStat 05E1018S / 05E1014S, foreigners by groups of citizenship, statistical and cohesion regions (Central Population Register)"
+    url: https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E1018S.px
+    reference: 2026-01-01
+    level: country, NUTS 2 (cohesion regions) and NUTS 3 (statistical regions); 3 groups only (Former Yugoslavia, European Union, Other countries)
+    status: done
+    foreign_only: true
+    searched: "SURS SiStat table list (2026-11-26): citizenship by country only for Slovenia as a whole (05E1008S, latest 1 Jan 2025, already used as the whole-population variant); by region only foreigners by 3 groups (05E1018S statistical regions, 05E1014S cohesion regions, latest 1 Jan 2026). Slovenian citizens per region: nothing newer than the 2021 census, which stays as the whole-population variant"
+  - country: SI
+    modes: [birthplace]
+    source: "Eurostat migr_pop3ctb (population on 1 January by country of birth, from SURS)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop3ctb/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population, born in Slovenia included); NUTS 2/3 keep the 2021 census
+    status: done
+    searched: "SURS SiStat (2026-11-26): population by country of birth only up to 2021 (05E4003S national, 05E4021S statistical regions, 05E4030S municipalities: 2011, 2015, 2018, 2021, groups by region). Eurostat migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}
