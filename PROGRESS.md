@@ -781,3 +781,13 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Sin avance**: Rusia (Rosstat inaccesible: 429, CA no confiable, conexiones cortadas; no se esquiva nada); Bielorrusia (censo 2019) y Ucrania (censo 2001) ya tienen su dato oficial más nuevo con estas variables.
 - Problemas: la API de DST cayó un rato (todos los clientes) y luego volvió; `test_check_updates` falla solo por fuentes del turno nocturno sin sonda (`france/insee_rp2023`, `osterreich/statistik_austria_bevstand`, `italia/istat_rcs`, `uk/nomis_aps_nm17`).
 - Siguiente: Luxemburgo, Malta, Liechtenstein, Chipre; padrón municipal de España; país de nacimiento nacional de Noruega (05185); Rusia vía Internet Archive más adelante.
+
+### 2026-11-26 04:06–05:20 — turno nocturno (Fase 0c: Austria, sondas pendientes, Grecia)
+- Sin respuestas nuevas en QUESTIONS.md. Al empezar, la sesión interactiva tenía Dinamarca sin commit; terminó durante el turno (`fd10154`, `0c539bf`) y a partir de ahí los ficheros compartidos se editaron directamente.
+- **F3** saltada otra vez: es un cambio del núcleo de la web y no se puede verificar en el navegador en un turno desatendido (arrancar el servidor de desarrollo se denegó en el turno anterior); queda libre.
+- **Austria** (`7eec5e3`): Statistik Austria, nacionalidad y país de nacimiento de toda la población a **1 ene 2026** para país, NUTS 2, NUTS 3 y 2092 municipios; grupos con países dentro → «<grupo> ohne <países>»; fusión Fürstenfeld + Söchau → geometría derivada `ATMERGE2026` (criterio Q26.1/Q27). Nuevo requisito `odfpy` en el `.venv`.
+- **Sondas** (`39555e9`): faltaban las de Francia (INSEE RP 2023), Italia (ISTAT RCS) y Reino Unido (Nomis APS) → `test_real_config_covers_every_source` vuelve a estar verde.
+- **Grecia** (`1455707`): comprobado; nada más nuevo que el censo 2021 con desglose por país (`none-newer` en la matriz).
+- Comprobado: validador verde en cada commit; pytest completo 60/61 antes de arreglar las sondas (el fallo era ese test) y verde después en `test_check_updates.py`; `tsc --noEmit` sin errores. **Sin verificación visual** (GeoJSON de desarrollo sin regenerar).
+- Problemas: ninguno bloqueante. Al regenerar `palette.json`, los colores de otras categorías de las mismas familias cambian un poco (el reparto dentro de cada familia depende del número de miembros; es lo esperado).
+- Siguiente: F3; Portugal, Suiza, Irlanda, Chequia… (Fase 0c).
