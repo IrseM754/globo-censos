@@ -12,7 +12,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Ethnicity | 28 | 2001 | 2026 |
 | Nationality | 45 | 2011 | 2026 |
 | Language | 31 | 2001 | 2025 |
-| Religion | 27 | 2002 | 2025 |
+| Religion | 28 | 2002 | 2025 |
 
 ## What the map shows today
 
@@ -76,6 +76,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DE | Nationality | **main** | `foreign_citizenship_country` | 2025 | Central Register of Foreigners (Destatis), 31 Dec , foreign residents only | NUTS0 (1), NUTS2 (38), NUTS3 (390) | `deutschland/destatis_azr2025` |
 | DE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21ctz_r3` |
 | DE | Language | **main** | `language_at_home` | 2025 | Microcensus sample survey (Destatis),  average, first results | NUTS0 (1) | `deutschland/destatis_mz2025` |
+| DE | Religion | **main** | `religion` | 2022 | census (Zensus), 15 May | LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400) | `deutschland/destatis_zensus2022_religion` |
 | DK | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5` |
 | DK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | DK | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b` |
@@ -288,7 +289,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BY | Country of birth, Nationality, Religion |
 | CH | Ethnicity |
 | CY | Ethnicity, Religion |
-| DE | Ethnicity, Religion |
+| DE | Ethnicity |
 | DK | Ethnicity, Language, Religion |
 | EL | Ethnicity, Language, Religion |
 | ES | Ethnicity, Language, Religion |
@@ -330,7 +331,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CZ | Nationality | [ČSÚ open dataset 290038, foreigners by citizenship, age and sex (Ministry of the Interior register)](https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2024) | 2024-12-31 | 2025-07-02 | country, NUTS 2 and NUTS 3 (kraje, exact sums of okresy); okresy not drawn (no geometry) | done | ČSÚ local open data catalogue (lkod_ld.seznam, 2026-11-26): the newest edition of 290038 is 2024 (290038r25, modified 2 Jul 2025); no 2025 edition yet (catalogue record for 2025 empty). Czech citizens by region: nothing newer than the 2021 census, which stays as the whole-population variant |
 | DE | Nationality | [Destatis, Statistischer Bericht Ausländische Bevölkerung 2025 (Central Register of Foreigners, report 12521)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html) | 2025-12-31 |  | country (every citizenship), NUTS 2 and Kreise = NUTS 3 (5 most frequent + rest of the total; Kassel and Cottbus + Spree-Neiße published together, Saarland only whole) | done | GENESIS-Online and regionalstatistik.de APIs need an account; public report workbook used (2026-11-26) |
 | DE | Country of birth, Language | [Destatis, Statistischer Bericht Mikrozensus - Bevölkerung nach Migrationshintergrund - Erstergebnisse 2025 (report 12211)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Publikationen/_publikationen-innen-migrationshintergrund.html) | 2025 |  | country only (no regional breakdown of country of birth or language in the report) | done | Destatis migration publications (2026-11-26); country of birth only for immigrants (table 12211-50), language for the whole population (12211-47); by Kreis the newest country of birth stays the Zensus 2022 (Eurostat census hub) |
-| DE | Religion | Destatis: Zensus 2022 (religion, by Gemeinde) |  |  |  | unknown |  |
+| DE | Religion | [Destatis, Zensus 2022 special evaluation: Bevölkerung nach Religionszugehörigkeit je Gemeinde](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html) | 2022-05-15 |  | country, NUTS 2 and NUTS 3 (sums of municipalities), municipality | done | Destatis Zensus 2022 publications (2026-11-26); the Zensus database API needs a registered account, so its Kreis tables of country of birth are not used |
 | DK | Country of birth, Nationality | [Statistics Denmark StatBank FOLK1B (citizenship by municipality, quarterly) and BEF5 (country of birth, country)](https://www.statbank.dk/FOLK1B) | 2026-10-01 |  | country, NUTS 2/3 (sums of municipalities), municipality (citizenship); country (country of birth) | done | StatBank tables FOLK1A-FOLK3, BEF5, FOLK1E (2026-11-26); country of birth by region not published |
 | EE | Ethnicity | [Statistics Estonia, table RV0222U (population by ethnic nationality and county)](https://andmed.stat.ee/en/stat) | 2026-01-01 |  | country, county | done | Register figures at 1 Jan 2026 downloaded 2026-11-25 (data/raw/estonia/stat_register/SOURCE.md); municipalities keep the 2021 census. |
 | EE | Nationality, Country of birth | [Statistics Estonia RV066 (citizenship, national), RV068 (citizenship by place of residence), RV069U (country of birth/citizenship by county), 1 January](https://andmed.stat.ee/api/v1/en/stat/rahvastik/rahvastikunaitajad-ja-koosseis/rahvaarv-ja-rahvastiku-koosseis) | 2026-01-01 |  | country (RV066, every citizenship), NUTS 3, counties and municipalities (RV068, 9 groups), counties (RV069U, 16 groups) | done | Statistics Estonia population folder (2026-11-26): register tables at 1 Jan 2026 (whole population) downloaded 2026-11-26 (data/raw/estonia/stat_register/SOURCE.md) and on the map; they replace the 2021 census citizenship and country of birth at every level. Mother tongue and religion: no register table, the 2021 census stays |

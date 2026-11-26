@@ -1005,6 +1005,13 @@
    "vorwiegend deutsch": "Mainly German"
   }
  },
+ "deutschland/destatis_zensus2022_religion": {
+  "religion": {
+   "Evangelische Kirche (öffentlich-rechtlich)": "Protestant Church (public-law)",
+   "Römisch-katholische Kirche (öffentlich-rechtlich)": "Roman Catholic Church (public-law)",
+   "Sonstige, keine, ohne Angabe": "Other, none, not stated"
+  }
+ },
  "eslovenia/surs_census2002": {
   "ethnicity": {
    "Albanci": "Albanians",

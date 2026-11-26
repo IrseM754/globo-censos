@@ -6927,6 +6927,17 @@ deutschland/destatis_mz2025:
   - en: Mainly German
     original: vorwiegend deutsch
     status: ok
+deutschland/destatis_zensus2022_religion:
+  religion:
+  - en: Protestant Church (public-law)
+    original: Evangelische Kirche (öffentlich-rechtlich)
+    status: ok
+  - en: Roman Catholic Church (public-law)
+    original: Römisch-katholische Kirche (öffentlich-rechtlich)
+    status: ok
+  - en: Other, none, not stated
+    original: Sonstige, keine, ohne Angabe
+    status: ok
 eeuu/acs1_2025:
   ancestry:
   - en: Afghan

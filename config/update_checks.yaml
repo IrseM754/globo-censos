@@ -153,6 +153,9 @@ sources:
       reason: Wikidata labels change continuously; refresh them only with a new NUTS version (europa/gisco).
 
   # ---------------------------------------------------------------- Balkans
+  deutschland/destatis_zensus2022_religion:
+    - kind: http   # one-off special evaluation of the Zensus 2022 (a new census table would replace it)
+      url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/Publikationen/Downloads-Publikationen/Sonderauswertungen/bevoelkerung_religionszugehoerigkeit_je_gemeinde.xlsx?__blob=publicationFile
   hrvatska/dzs_census2021:
     - kind: http
       url: https://podaci.dzs.hr/media/td3jvrbu/popis_2021-stanovnistvo_po_gradovima_opcinama.xlsx

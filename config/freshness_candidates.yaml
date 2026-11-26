@@ -83,7 +83,14 @@ candidates:
     status: done
     foreign_only: true
     searched: Destatis migration publications (2026-11-26); country of birth only for immigrants (table 12211-50), language for the whole population (12211-47); by Kreis the newest country of birth stays the Zensus 2022 (Eurostat census hub)
-  - {country: DE, modes: [religion], source: "Destatis: Zensus 2022 (religion, by Gemeinde)", status: unknown}
+  - country: DE
+    modes: [religion]
+    source: "Destatis, Zensus 2022 special evaluation: Bevölkerung nach Religionszugehörigkeit je Gemeinde"
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html
+    reference: 2022-05-15
+    level: country, NUTS 2 and NUTS 3 (sums of municipalities), municipality
+    status: done
+    searched: Destatis Zensus 2022 publications (2026-11-26); the Zensus database API needs a registered account, so its Kreis tables of country of birth are not used
   - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
   - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
   - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}

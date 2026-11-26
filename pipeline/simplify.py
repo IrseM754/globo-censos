@@ -63,6 +63,9 @@ def simplify_features(features: list[dict], tolerance: float, min_part_area: flo
     if not features:
         return
     geoms = [drop_small_parts(shape(f["geometry"]), min_part_area) for f in features]
+    # A few source polygons are invalid (e.g. three German municipalities of the GISCO LAU 2024 file, collapsed rings)
+    # and make GEOS coverage simplification fail: repair those, keeping their polygonal parts.
+    geoms = [g if g.is_valid else _polygonal(shapely.make_valid(g)) for g in geoms]
     out = simplify_coverage(geoms, tolerance)
     for f, g in zip(features, out):
         if not g.is_empty:

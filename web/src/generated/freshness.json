@@ -434,6 +434,15 @@
      "source_id": "deutschland/destatis_mz2025",
      "levels": "NUTS0 (1)"
     }
+   ],
+   "religion": [
+    {
+     "years": "2022",
+     "kind": "census (Zensus), 15 May",
+     "variable": "religion",
+     "source_id": "deutschland/destatis_zensus2022_religion",
+     "levels": "LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400)"
+    }
    ]
   },
   "DK": {
