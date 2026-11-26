@@ -619,3 +619,12 @@ Respuesta:
 3. No usarlo; buscar además el registro de protección temporal (PESEL UKR, datos de otra fuente) y decidir luego si se muestran juntos (sería otra variante, nunca sumados sin tu permiso).
 4. Dejar Polonia con el censo 2021.
 **Recomendación**: 1 (más nuevo y oficial, visible con su etiqueta, sin desplazar al censo completo mientras falte la protección temporal).
+
+## Q68 — Croacia y Grecia: ¿usar los grupos amplios de Eurostat a 1 ene 2025 (nacionales / UE / fuera de la UE) como dato nacional más nuevo? (no bloquea) · ABIERTA · 2026-11-26
+**Contexto**: para Croacia y Grecia no hay nada oficial más nuevo que el censo 2021 con desglose **por país**. Lo único más nuevo es Eurostat `migr_pop1ctz` / `migr_pop3ctb` a **1 ene 2025** (actualizado el 19 nov 2026), **solo nivel país** y **solo en grupos**: para Croacia, ciudadanía = nacionales 3 720 379 + UE27 23 448 + fuera de la UE27 129 750 + apátridas 558 + desconocido 215 = total 3 874 350 exacto; país de nacimiento = Croacia 3 327 550 + UE27 66 952 + fuera de la UE27 479 670 + desconocido 178 = total exacto. (Eurostat publica además «candidatos», «AELC» y «extranjeros», que se solapan y no se usarían.) Irlanda ya se publicó así con los 5 grupos de la CSO (PEA25); Grecia se dejó con el censo («none-newer»).
+**Opciones**:
+1. Publicarlos como **variante** nacional (año 2025) de nacionalidad y país de nacimiento en HR y GR; la variable principal y el nivel por defecto siguen siendo el censo 2021 con todos los países.
+2. Publicarlos como **variable principal** nacional (más nuevo; con «Newest data» el país se vería casi entero del color «nacionales», sin detalle de países).
+3. No usarlos (como ahora): censo 2021.
+**Recomendación**: 1 — visible y con su año, sin perder el detalle por país del censo. Se aplicaría igual a Grecia.
+

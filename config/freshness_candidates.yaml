@@ -211,4 +211,9 @@ candidates:
     level: country only (whole population, Bulgarians included); NUTS 2/3 and LAU keep the 2021 census
     status: done
     searched: "NSI (2026-11-26): population on 31 Dec 2025 by statistical region, district and municipality, by sex and age only, no citizenship or country of birth; 'Residence permits for foreigners in the Republic of Bulgaria - 2025' counts permits granted in the year (flow, foreigners only), not a stock; immigration 2025 by citizenship is a flow. Eurostat migr_pop1ctz/migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown (200 citizenships, 223 countries of birth)"
+  - country: HR
+    modes: [birthplace, nationality]
+    source: "DZS, Census of Population 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3 and DZS census tables) stays the newest breakdown by country"
+    status: none-newer
+    searched: "2026-11-26: DZS annual population estimates give counties by sex and age only, no citizenship or country of birth; MUP (Ministry of the Interior) monthly statistics (Oct 2026) count residence-and-work permits issued in the year (flow, top 10 citizenships, by police administration), and its open-data stocks of foreigners by citizenship on data.gov.hr stop at 31 Dec 2020; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Croatia only in broad groups (reporting country, EU27, non-EU27, stateless, unknown: an exact partition of the total, but no countries). Using those groups is QUESTIONS.md Q68"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}
