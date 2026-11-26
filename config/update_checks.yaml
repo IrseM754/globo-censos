@@ -217,6 +217,8 @@ sources:
   moldova/bns_rpl2024:
     - kind: http   # ETag / Last-Modified of the ethno-cultural annex (a correction replaces the file)
       url: https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx
+  deutschland/destatis_gv_population:   # the Gemeindeverzeichnis page links each yearly extract (31 Dec), the next one about August
+    - {kind: links, url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html", pattern: 'GVAuszugJ/3112\d{4}_Auszug_GV', note: new yearly municipality population (31 Dec)}
   moldova/bns_rpl2024_migration:
     - kind: http   # ETag / Last-Modified of the migration annex, English edition (a correction replaces the file)
       url: https://statistica.gov.md/files/files/serii_de_timp/recensamant_2024/date_finale/Anexa_Caracteristici_Migra%C8%9Bionale_RPL2024_en.xlsx

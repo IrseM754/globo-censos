@@ -177,6 +177,7 @@
   "years.inview": "Data years: {years}",
   "population.label": "Population",
   "popsource.europa/eurostat_demo_r_pjanaggr3": "1 Jan {year}, Eurostat",
+  "popsource.deutschland/destatis_gv_population": "31 Dec {year}, Destatis",
   "popsource.eeuu/census_pep2025": "1 Jul {year}, U.S. Census Bureau estimate",
   "popsource.uk/ons_mye2025": "mid-{year}, ONS estimate",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",

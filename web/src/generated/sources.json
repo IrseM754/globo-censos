@@ -1251,7 +1251,7 @@
    "reference": "8 April 2024 (census reference date). Usually resident population of the localities actually enumerated: without the administrative-territorial units on the left bank of the Dniester, Bender municipality and some localities of Căușeni and Dubăsari districts (footnote 1 of every sheet).",
    "downloaded": "2026-11-26",
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1831,6 +1831,15 @@
    "downloaded": "2026-11-22",
    "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence).",
    "reference": "2021 Census geography (CD2021, PR2021).",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "deutschland/destatis_gv_population",
+   "title": "Destatis — Gemeindeverzeichnis, municipalities by area and population on 31 December 2025",
+   "downloaded": "2026-11-26",
+   "licence": "\"Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet\" (reproduction and distribution allowed with the source cited); source: Statistisches Bundesamt (Destatis).",
+   "reference": "31 December 2025; population on the basis of the 2022 census (Zensus 2022).",
+   "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx",
    "raw_versioned": false
   },
   {

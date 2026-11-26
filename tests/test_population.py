@@ -62,3 +62,29 @@ def test_processed_population_tables():
             assert (schema.RAW_DIR / sid / "SOURCE.md").exists(), sid
         if f.name.startswith("europa_eurostat"):
             assert set(zip(df["boundary_version"], df["region_id"])) <= known
+
+
+def test_national_population_files_win_over_eurostat(tmp_path):
+    cols = ",".join(dep.POP_COLUMNS)
+    (tmp_path / "europa_eurostat_x.csv").write_text(f"{cols}\nDE,NUTS0,NUTS2024,2025,100,e\nFR,NUTS0,NUTS2024,2025,50,e\n")
+    (tmp_path / "deutschland_x.csv").write_text(f"{cols}\nDE,NUTS0,NUTS2024,2025,90,d\n")
+    pop = bdg.load_population(tmp_path)
+    assert pop[("NUTS2024", "DE")] == [90, 2025, "d"] and pop[("NUTS2024", "FR")] == [50, 2025, "e"]
+    (tmp_path / "deutschland_y.csv").write_text(f"{cols}\nDE,NUTS0,NUTS2024,2025,80,d\n")
+    try:
+        bdg.load_population(tmp_path)
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("two national files for one region must fail")
+
+
+def test_destatis_population_adds_up():
+    f = schema.PROCESSED_DIR / "population" / "deutschland_destatis_gv.csv"
+    if not f.exists():
+        return
+    df = pd.read_csv(f, dtype={"region_id": str})
+    n = df.groupby("level").size().to_dict()
+    assert n == {"NUTS0": 1, "NUTS2": 38, "NUTS3": 400}
+    de = df.loc[df["level"] == "NUTS0", "population"].iat[0]
+    assert df.loc[df["level"] == "NUTS3", "population"].sum() == de == df.loc[df["level"] == "NUTS2", "population"].sum()

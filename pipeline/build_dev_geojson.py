@@ -347,17 +347,31 @@ def build_level(area: str, level: str) -> Path:
     return out
 
 
+# Population files of the European collection (Eurostat), replaced region by region by a national file with the
+# same boundary version (e.g. Destatis on 31 Dec 2025, the date of Germany's register of foreigners, user request
+# 2026-11-26): the national statistic is the newer one.
+POPULATION_FALLBACK_PREFIX = "europa_"
+
+
 def load_population(folder: Path = POPULATION_DIR) -> dict[tuple[str, str], list]:
-    """(boundary_version, region_id) -> [population, year, source_id] from data/processed/population/*.csv (F2)."""
+    """(boundary_version, region_id) -> [population, year, source_id] from data/processed/population/*.csv (F2).
+
+    National files win over the Eurostat ones (POPULATION_FALLBACK_PREFIX); two files of the same kind giving the
+    same region is an error."""
     out: dict[tuple[str, str], list] = {}
+    national: set[tuple[str, str]] = set()
     if not folder.is_dir():
         return out
-    for f in sorted(folder.glob("*.csv")):
+    files = sorted(folder.glob("*.csv"), key=lambda f: (not f.name.startswith(POPULATION_FALLBACK_PREFIX), f.name))
+    for f in files:
+        fallback = f.name.startswith(POPULATION_FALLBACK_PREFIX)
         df = pd.read_csv(f, dtype={"region_id": str, "boundary_version": str, "source_id": str})
         for r in df.itertuples():
             key = (r.boundary_version, r.region_id)
-            if key in out:
+            if key in out and (fallback or key in national):
                 raise SystemExit(f"{f.name}: population of {key} given twice")
+            if not fallback:
+                national.add(key)
             out[key] = [int(r.population), int(r.year), r.source_id]
     return out
 
