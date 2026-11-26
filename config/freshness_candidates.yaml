@@ -106,6 +106,14 @@ candidates:
     level: country, counties (NUTS 3), municipalities
     status: done
     searched: SSB PxWeb API v2 table search (citizenship, country background, born abroad; 2026-11-26)
+  - country: IS
+    modes: [birthplace, nationality]
+    source: Statistics Iceland PxWeb MAN04203 (citizenship) and MAN12104 (country of birth) by municipality
+    url: https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__mannfjoldi__3_bakgrunnur__Rikisfang/MAN04203.px
+    reference: 2026-01-01
+    level: country, NUTS 3 (sums of municipalities)
+    status: done
+    searched: Hagstofa PxWeb folder Ibuar/mannfjoldi/3_bakgrunnur (2026-11-26)
   - country: "NO"
     modes: [birthplace]
     source: SSB tables 05185 (foreign-born by single country, whole country) and 07109 (foreign-born by world region, municipalities, without the Norwegian-born)
@@ -114,7 +122,14 @@ candidates:
     level: country (single countries); municipalities (world regions only)
     status: todo
     searched: SSB PxWeb API v2 table search (2026-11-26); no table with every country of birth and the Norwegian-born by region; whole-country version would need 05185 plus 12548 (Norwegian-born)
-  - {country: DK, modes: [birthplace, nationality], source: "Statistics Denmark, origin and citizenship by municipality (quarterly)", status: unknown}
+  - country: DK
+    modes: [birthplace, nationality]
+    source: Statistics Denmark StatBank FOLK1B (citizenship by municipality, quarterly) and BEF5 (country of birth, country)
+    url: https://www.statbank.dk/FOLK1B
+    reference: 2026-10-01
+    level: country, NUTS 2/3 (sums of municipalities), municipality (citizenship); country (country of birth)
+    status: done
+    searched: StatBank tables FOLK1A-FOLK3, BEF5, FOLK1E (2026-11-26); country of birth by region not published
   - {country: CH, modes: [birthplace, nationality, language, religion], source: "BFS STATPOP and structural survey (newer editions)", status: unknown}
   - {country: IE, modes: [birthplace, nationality], source: "CSO population estimates by nationality", status: unknown}
   - {country: CZ, modes: [nationality], source: "ČSÚ table 290038, foreigners by citizenship and okres", status: unknown, foreign_only: true}

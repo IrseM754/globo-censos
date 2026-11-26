@@ -1,0 +1,1688 @@
+{
+"id": "BEF5",
+"text": "Population 1. January",
+"description": "Population 1. January by sex, age, country of birth and time",
+"unit": "Number",
+"suppressedDataValue": "0",
+"updated": "2026-02-12T08:00:00",
+"active": true,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "4a12721d-a8b0-4bde-82d7-1d1c6f319de3",
+"url": "https://www.dst.dk/documentationofstatistics/4a12721d-a8b0-4bde-82d7-1d1c6f319de3"
+},
+"footnote": null,
+"variables": [
+{
+"id": "KØN",
+"text": "sex",
+"elimination": true,
+"time": false,
+"values": [
+{
+"id": "M",
+"text": "Men"
+},
+{
+"id": "K",
+"text": "Women"
+}
+]
+},
+{
+"id": "ALDER",
+"text": "age",
+"elimination": true,
+"time": false,
+"values": [
+{
+"id": "0",
+"text": "0 years"
+},
+{
+"id": "1",
+"text": "1 year"
+},
+{
+"id": "2",
+"text": "2 years"
+},
+{
+"id": "3",
+"text": "3 years"
+},
+{
+"id": "4",
+"text": "4 years"
+},
+{
+"id": "5",
+"text": "5 years"
+},
+{
+"id": "6",
+"text": "6 years"
+},
+{
+"id": "7",
+"text": "7 years"
+},
+{
+"id": "8",
+"text": "8 years"
+},
+{
+"id": "9",
+"text": "9 years"
+},
+{
+"id": "10",
+"text": "10 years"
+},
+{
+"id": "11",
+"text": "11 years"
+},
+{
+"id": "12",
+"text": "12 years"
+},
+{
+"id": "13",
+"text": "13 years"
+},
+{
+"id": "14",
+"text": "14 years"
+},
+{
+"id": "15",
+"text": "15 years"
+},
+{
+"id": "16",
+"text": "16 years"
+},
+{
+"id": "17",
+"text": "17 years"
+},
+{
+"id": "18",
+"text": "18 years"
+},
+{
+"id": "19",
+"text": "19 years"
+},
+{
+"id": "20",
+"text": "20 years"
+},
+{
+"id": "21",
+"text": "21 years"
+},
+{
+"id": "22",
+"text": "22 years"
+},
+{
+"id": "23",
+"text": "23 years"
+},
+{
+"id": "24",
+"text": "24 years"
+},
+{
+"id": "25",
+"text": "25 years"
+},
+{
+"id": "26",
+"text": "26 years"
+},
+{
+"id": "27",
+"text": "27 years"
+},
+{
+"id": "28",
+"text": "28 years"
+},
+{
+"id": "29",
+"text": "29 years"
+},
+{
+"id": "30",
+"text": "30 years"
+},
+{
+"id": "31",
+"text": "31 years"
+},
+{
+"id": "32",
+"text": "32 years"
+},
+{
+"id": "33",
+"text": "33 years"
+},
+{
+"id": "34",
+"text": "34 years"
+},
+{
+"id": "35",
+"text": "35 years"
+},
+{
+"id": "36",
+"text": "36 years"
+},
+{
+"id": "37",
+"text": "37 years"
+},
+{
+"id": "38",
+"text": "38 years"
+},
+{
+"id": "39",
+"text": "39 years"
+},
+{
+"id": "40",
+"text": "40 years"
+},
+{
+"id": "41",
+"text": "41 years"
+},
+{
+"id": "42",
+"text": "42 years"
+},
+{
+"id": "43",
+"text": "43 years"
+},
+{
+"id": "44",
+"text": "44 years"
+},
+{
+"id": "45",
+"text": "45 years"
+},
+{
+"id": "46",
+"text": "46 years"
+},
+{
+"id": "47",
+"text": "47 years"
+},
+{
+"id": "48",
+"text": "48 years"
+},
+{
+"id": "49",
+"text": "49 years"
+},
+{
+"id": "50",
+"text": "50 years"
+},
+{
+"id": "51",
+"text": "51 years"
+},
+{
+"id": "52",
+"text": "52 years"
+},
+{
+"id": "53",
+"text": "53 years"
+},
+{
+"id": "54",
+"text": "54 years"
+},
+{
+"id": "55",
+"text": "55 years"
+},
+{
+"id": "56",
+"text": "56 years"
+},
+{
+"id": "57",
+"text": "57 years"
+},
+{
+"id": "58",
+"text": "58 years"
+},
+{
+"id": "59",
+"text": "59 years"
+},
+{
+"id": "60",
+"text": "60 years"
+},
+{
+"id": "61",
+"text": "61 years"
+},
+{
+"id": "62",
+"text": "62 years"
+},
+{
+"id": "63",
+"text": "63 years"
+},
+{
+"id": "64",
+"text": "64 years"
+},
+{
+"id": "65",
+"text": "65 years"
+},
+{
+"id": "66",
+"text": "66 years"
+},
+{
+"id": "67",
+"text": "67 years"
+},
+{
+"id": "68",
+"text": "68 years"
+},
+{
+"id": "69",
+"text": "69 years"
+},
+{
+"id": "70",
+"text": "70 years"
+},
+{
+"id": "71",
+"text": "71 years"
+},
+{
+"id": "72",
+"text": "72 years"
+},
+{
+"id": "73",
+"text": "73 years"
+},
+{
+"id": "74",
+"text": "74 years"
+},
+{
+"id": "75",
+"text": "75 years"
+},
+{
+"id": "76",
+"text": "76 years"
+},
+{
+"id": "77",
+"text": "77 years"
+},
+{
+"id": "78",
+"text": "78 years"
+},
+{
+"id": "79",
+"text": "79 years"
+},
+{
+"id": "80",
+"text": "80 years"
+},
+{
+"id": "81",
+"text": "81 years"
+},
+{
+"id": "82",
+"text": "82 years"
+},
+{
+"id": "83",
+"text": "83 years"
+},
+{
+"id": "84",
+"text": "84 years"
+},
+{
+"id": "85",
+"text": "85 years"
+},
+{
+"id": "86",
+"text": "86 years"
+},
+{
+"id": "87",
+"text": "87 years"
+},
+{
+"id": "88",
+"text": "88 years"
+},
+{
+"id": "89",
+"text": "89 years"
+},
+{
+"id": "90",
+"text": "90 years"
+},
+{
+"id": "91",
+"text": "91 years"
+},
+{
+"id": "92",
+"text": "92 years"
+},
+{
+"id": "93",
+"text": "93 years"
+},
+{
+"id": "94",
+"text": "94 years"
+},
+{
+"id": "95",
+"text": "95 years"
+},
+{
+"id": "96",
+"text": "96 years"
+},
+{
+"id": "97",
+"text": "97 years"
+},
+{
+"id": "98",
+"text": "98 years"
+},
+{
+"id": "99",
+"text": "99 years"
+},
+{
+"id": "100",
+"text": "100 years"
+},
+{
+"id": "101",
+"text": "101 years"
+},
+{
+"id": "102",
+"text": "102 years"
+},
+{
+"id": "103",
+"text": "103 years"
+},
+{
+"id": "104",
+"text": "104 years"
+},
+{
+"id": "105",
+"text": "105 years"
+},
+{
+"id": "106",
+"text": "106 years"
+},
+{
+"id": "107",
+"text": "107 years"
+},
+{
+"id": "108",
+"text": "108 years"
+},
+{
+"id": "109",
+"text": "109 years"
+},
+{
+"id": "110",
+"text": "110 years"
+},
+{
+"id": "111",
+"text": "111 years"
+},
+{
+"id": "112",
+"text": "112 years"
+},
+{
+"id": "113",
+"text": "113 years"
+},
+{
+"id": "114",
+"text": "114 years"
+},
+{
+"id": "115",
+"text": "115 years"
+},
+{
+"id": "116",
+"text": "116 years"
+},
+{
+"id": "117",
+"text": "117 years"
+},
+{
+"id": "118",
+"text": "118 years"
+},
+{
+"id": "119",
+"text": "119 years"
+},
+{
+"id": "120",
+"text": "120 years"
+},
+{
+"id": "121",
+"text": "121 years"
+},
+{
+"id": "122",
+"text": "122 years"
+},
+{
+"id": "123",
+"text": "123 years"
+},
+{
+"id": "124",
+"text": "124 years"
+},
+{
+"id": "125",
+"text": "125 years"
+}
+]
+},
+{
+"id": "FODLAND",
+"text": "country of birth",
+"elimination": true,
+"time": false,
+"map": "Verden_dk2",
+"values": [
+{
+"id": "5100",
+"text": "Denmark"
+},
+{
+"id": "5901",
+"text": "Faroe Islands"
+},
+{
+"id": "5101",
+"text": "Greenland"
+},
+{
+"id": "5122",
+"text": "Albania"
+},
+{
+"id": "5124",
+"text": "Andorra"
+},
+{
+"id": "5706",
+"text": "Belarus"
+},
+{
+"id": "5126",
+"text": "Belgium"
+},
+{
+"id": "5754",
+"text": "Bosnia and Herzegovina"
+},
+{
+"id": "5128",
+"text": "Bulgaria"
+},
+{
+"id": "5422",
+"text": "Cyprus"
+},
+{
+"id": "5184",
+"text": "GDR"
+},
+{
+"id": "5607",
+"text": "Estonia"
+},
+{
+"id": "5104",
+"text": "Finland"
+},
+{
+"id": "5130",
+"text": "France"
+},
+{
+"id": "5134",
+"text": "Greece"
+},
+{
+"id": "5142",
+"text": "Ireland"
+},
+{
+"id": "5105",
+"text": "Iceland"
+},
+{
+"id": "5150",
+"text": "Italy"
+},
+{
+"id": "5152",
+"text": "Yugoslavia"
+},
+{
+"id": "5758",
+"text": "Yugoslavia, Federal Republic"
+},
+{
+"id": "5761",
+"text": "Kosovo"
+},
+{
+"id": "5750",
+"text": "Croatia"
+},
+{
+"id": "5609",
+"text": "Latvia"
+},
+{
+"id": "5107",
+"text": "Liechtenstein"
+},
+{
+"id": "5611",
+"text": "Lithuania"
+},
+{
+"id": "5108",
+"text": "Luxembourg"
+},
+{
+"id": "5153",
+"text": "Malta"
+},
+{
+"id": "5712",
+"text": "Moldova"
+},
+{
+"id": "5109",
+"text": "Monaco"
+},
+{
+"id": "5759",
+"text": "Montenegro"
+},
+{
+"id": "5140",
+"text": "Netherlands"
+},
+{
+"id": "5111",
+"text": "Northern Ireland"
+},
+{
+"id": "5756",
+"text": "Republic of North Macedonia"
+},
+{
+"id": "5110",
+"text": "Norway"
+},
+{
+"id": "5154",
+"text": "Poland"
+},
+{
+"id": "5156",
+"text": "Portugal"
+},
+{
+"id": "5158",
+"text": "Romania"
+},
+{
+"id": "5700",
+"text": "Russia"
+},
+{
+"id": "5159",
+"text": "San Marino"
+},
+{
+"id": "5160",
+"text": "Switzerland"
+},
+{
+"id": "5757",
+"text": "Serbia"
+},
+{
+"id": "5151",
+"text": "Serbia and Montenegro"
+},
+{
+"id": "5778",
+"text": "Slovakia"
+},
+{
+"id": "5752",
+"text": "Slovenia"
+},
+{
+"id": "5162",
+"text": "Soviet Union"
+},
+{
+"id": "5164",
+"text": "Spain"
+},
+{
+"id": "5170",
+"text": "United Kingdom"
+},
+{
+"id": "5120",
+"text": "Sweden"
+},
+{
+"id": "5776",
+"text": "Czech Republic"
+},
+{
+"id": "5129",
+"text": "Czechoslovakia"
+},
+{
+"id": "5172",
+"text": "Turkey"
+},
+{
+"id": "5180",
+"text": "Germany"
+},
+{
+"id": "5704",
+"text": "Ukraine"
+},
+{
+"id": "5174",
+"text": "Hungary"
+},
+{
+"id": "5176",
+"text": "Vatican City State"
+},
+{
+"id": "5182",
+"text": "Austria"
+},
+{
+"id": "5114",
+"text": "Europe not stated"
+},
+{
+"id": "5202",
+"text": "Algeria"
+},
+{
+"id": "5204",
+"text": "Angola"
+},
+{
+"id": "5281",
+"text": "Benin"
+},
+{
+"id": "5207",
+"text": "Botswana"
+},
+{
+"id": "5294",
+"text": "Burkina Faso"
+},
+{
+"id": "5213",
+"text": "Burundi"
+},
+{
+"id": "5277",
+"text": "Cameroon"
+},
+{
+"id": "5276",
+"text": "Central African Republic"
+},
+{
+"id": "5215",
+"text": "Comoros"
+},
+{
+"id": "5278",
+"text": "Congo, Democratic Republic"
+},
+{
+"id": "5279",
+"text": "Congo, Republic"
+},
+{
+"id": "5525",
+"text": "Djibouti"
+},
+{
+"id": "5272",
+"text": "Egypt"
+},
+{
+"id": "5282",
+"text": "Ivory Coast"
+},
+{
+"id": "5216",
+"text": "Eritrea"
+},
+{
+"id": "5259",
+"text": "Eswatini"
+},
+{
+"id": "5214",
+"text": "Ethiopia"
+},
+{
+"id": "5283",
+"text": "Gabon"
+},
+{
+"id": "5222",
+"text": "Gambia, The"
+},
+{
+"id": "5228",
+"text": "Ghana"
+},
+{
+"id": "5232",
+"text": "Guinea"
+},
+{
+"id": "5231",
+"text": "Guinea-Bissau"
+},
+{
+"id": "5233",
+"text": "Cape Verde"
+},
+{
+"id": "5234",
+"text": "Kenya"
+},
+{
+"id": "5235",
+"text": "Lesotho"
+},
+{
+"id": "5236",
+"text": "Liberia"
+},
+{
+"id": "5238",
+"text": "Libya"
+},
+{
+"id": "5242",
+"text": "Madagascar"
+},
+{
+"id": "5297",
+"text": "Malawi"
+},
+{
+"id": "5243",
+"text": "Mali"
+},
+{
+"id": "5244",
+"text": "Morocco"
+},
+{
+"id": "5284",
+"text": "Mauritania"
+},
+{
+"id": "5245",
+"text": "Mauritius"
+},
+{
+"id": "5240",
+"text": "Mozambique"
+},
+{
+"id": "5247",
+"text": "Namibia"
+},
+{
+"id": "5285",
+"text": "Niger"
+},
+{
+"id": "5246",
+"text": "Nigeria"
+},
+{
+"id": "5286",
+"text": "Reunion"
+},
+{
+"id": "5287",
+"text": "Rwanda"
+},
+{
+"id": "5621",
+"text": "Sao Tome and Principe"
+},
+{
+"id": "5288",
+"text": "Senegal"
+},
+{
+"id": "5298",
+"text": "Seychelles"
+},
+{
+"id": "5255",
+"text": "Sierra Leone"
+},
+{
+"id": "5253",
+"text": "Saint Helena"
+},
+{
+"id": "5289",
+"text": "Somalia"
+},
+{
+"id": "5256",
+"text": "Spanish territories in Africa"
+},
+{
+"id": "5258",
+"text": "Sudan"
+},
+{
+"id": "5262",
+"text": "South Africa"
+},
+{
+"id": "5260",
+"text": "South Sudan"
+},
+{
+"id": "5264",
+"text": "Southwest Africa"
+},
+{
+"id": "5266",
+"text": "Tanzania"
+},
+{
+"id": "5292",
+"text": "Chad"
+},
+{
+"id": "5293",
+"text": "Togo"
+},
+{
+"id": "5268",
+"text": "Tunisia"
+},
+{
+"id": "5269",
+"text": "Uganda"
+},
+{
+"id": "5296",
+"text": "Zambia"
+},
+{
+"id": "5295",
+"text": "Zimbabwe"
+},
+{
+"id": "5230",
+"text": "Equatorial Guinea "
+},
+{
+"id": "5299",
+"text": "Africa not stated"
+},
+{
+"id": "5314",
+"text": "Canada"
+},
+{
+"id": "5390",
+"text": "USA"
+},
+{
+"id": "5397",
+"text": "North America not stated"
+},
+{
+"id": "5309",
+"text": "Antigua and Barbuda"
+},
+{
+"id": "5302",
+"text": "Argentina"
+},
+{
+"id": "5301",
+"text": "Aruba"
+},
+{
+"id": "5303",
+"text": "Bahamas"
+},
+{
+"id": "5305",
+"text": "Barbados"
+},
+{
+"id": "5526",
+"text": "Belize"
+},
+{
+"id": "5307",
+"text": "Bermuda"
+},
+{
+"id": "5304",
+"text": "Bolivia"
+},
+{
+"id": "5306",
+"text": "Brazil"
+},
+{
+"id": "5394",
+"text": "British West Indies"
+},
+{
+"id": "5316",
+"text": "Chile"
+},
+{
+"id": "5318",
+"text": "Colombia"
+},
+{
+"id": "5322",
+"text": "Costa Rica"
+},
+{
+"id": "5324",
+"text": "Cuba"
+},
+{
+"id": "5325",
+"text": "Curacao"
+},
+{
+"id": "5345",
+"text": "Dominica"
+},
+{
+"id": "5326",
+"text": "Dominican Republic"
+},
+{
+"id": "5328",
+"text": "Ecuador"
+},
+{
+"id": "5372",
+"text": "El Salvador"
+},
+{
+"id": "5530",
+"text": "Falkland Islands"
+},
+{
+"id": "5529",
+"text": "French Guiana"
+},
+{
+"id": "5336",
+"text": "French West Indies"
+},
+{
+"id": "5339",
+"text": "Grenada"
+},
+{
+"id": "5528",
+"text": "Guadeloupe"
+},
+{
+"id": "5338",
+"text": "Guatemala"
+},
+{
+"id": "5308",
+"text": "Guyana"
+},
+{
+"id": "5342",
+"text": "Haiti"
+},
+{
+"id": "5348",
+"text": "Honduras"
+},
+{
+"id": "5352",
+"text": "Jamaica"
+},
+{
+"id": "5353",
+"text": "Martinique"
+},
+{
+"id": "5354",
+"text": "Mexico"
+},
+{
+"id": "5310",
+"text": "Nauru"
+},
+{
+"id": "5346",
+"text": "Netherlands Antilles"
+},
+{
+"id": "5356",
+"text": "Nicaragua"
+},
+{
+"id": "5358",
+"text": "Panama"
+},
+{
+"id": "5364",
+"text": "Paraguay"
+},
+{
+"id": "5366",
+"text": "Peru"
+},
+{
+"id": "5527",
+"text": "Puerto Rico"
+},
+{
+"id": "5625",
+"text": "Saint Kitts and Nevis"
+},
+{
+"id": "5347",
+"text": "Saint Lucia"
+},
+{
+"id": "5311",
+"text": "Saint Vincent and the Grenadines"
+},
+{
+"id": "5344",
+"text": "Suriname"
+},
+{
+"id": "5374",
+"text": "Trinidad and Tobago"
+},
+{
+"id": "5376",
+"text": "Uruguay"
+},
+{
+"id": "5392",
+"text": "Venezuela"
+},
+{
+"id": "5395",
+"text": "West Indies"
+},
+{
+"id": "5319",
+"text": "South and central America not stated"
+},
+{
+"id": "5535",
+"text": "Abu Dhabi"
+},
+{
+"id": "5404",
+"text": "Afghanistan"
+},
+{
+"id": "5708",
+"text": "Armenia"
+},
+{
+"id": "5710",
+"text": "Azerbaijan"
+},
+{
+"id": "5406",
+"text": "Bahrain"
+},
+{
+"id": "5410",
+"text": "Bangladesh"
+},
+{
+"id": "5408",
+"text": "Bhutan"
+},
+{
+"id": "5412",
+"text": "Brunei"
+},
+{
+"id": "5416",
+"text": "Cambodia"
+},
+{
+"id": "5531",
+"text": "Dubai"
+},
+{
+"id": "5474",
+"text": "Philippines"
+},
+{
+"id": "5403",
+"text": "United Arab Emirates"
+},
+{
+"id": "5223",
+"text": "Gaza"
+},
+{
+"id": "5724",
+"text": "Georgia"
+},
+{
+"id": "5428",
+"text": "Hong Kong"
+},
+{
+"id": "5432",
+"text": "India"
+},
+{
+"id": "5498",
+"text": "Indochina"
+},
+{
+"id": "5434",
+"text": "Indonesia"
+},
+{
+"id": "5436",
+"text": "Iraq"
+},
+{
+"id": "5438",
+"text": "Iran"
+},
+{
+"id": "5442",
+"text": "Israel"
+},
+{
+"id": "5444",
+"text": "Japan"
+},
+{
+"id": "5446",
+"text": "Jordan"
+},
+{
+"id": "5716",
+"text": "Kazakhstan"
+},
+{
+"id": "5448",
+"text": "China"
+},
+{
+"id": "5720",
+"text": "Kyrgyzstan"
+},
+{
+"id": "5452",
+"text": "Kuwait"
+},
+{
+"id": "5454",
+"text": "Laos"
+},
+{
+"id": "5456",
+"text": "Lebanon"
+},
+{
+"id": "5533",
+"text": "Macao"
+},
+{
+"id": "5458",
+"text": "Malaysia"
+},
+{
+"id": "5457",
+"text": "Maldives"
+},
+{
+"id": "5487",
+"text": "Middle East not stated"
+},
+{
+"id": "5459",
+"text": "Mongolia"
+},
+{
+"id": "5414",
+"text": "Myanmar"
+},
+{
+"id": "5464",
+"text": "Nepal"
+},
+{
+"id": "5466",
+"text": "North Korea"
+},
+{
+"id": "5494",
+"text": "North Yemen"
+},
+{
+"id": "5462",
+"text": "Oman"
+},
+{
+"id": "5472",
+"text": "Pakistan"
+},
+{
+"id": "5157",
+"text": "Palestine"
+},
+{
+"id": "5496",
+"text": "Qatar"
+},
+{
+"id": "5478",
+"text": "Saudi Arabia"
+},
+{
+"id": "5480",
+"text": "Sikkim"
+},
+{
+"id": "5482",
+"text": "Singapore"
+},
+{
+"id": "5418",
+"text": "Sri Lanka"
+},
+{
+"id": "5484",
+"text": "South Korea"
+},
+{
+"id": "5486",
+"text": "Syria"
+},
+{
+"id": "5722",
+"text": "Tajikistan"
+},
+{
+"id": "5424",
+"text": "Taiwan"
+},
+{
+"id": "5492",
+"text": "Thailand"
+},
+{
+"id": "5493",
+"text": "Trucial Oman"
+},
+{
+"id": "5718",
+"text": "Turkmenistan"
+},
+{
+"id": "5714",
+"text": "Uzbekistan"
+},
+{
+"id": "5393",
+"text": "West Bank"
+},
+{
+"id": "5473",
+"text": "West bank and Gaza"
+},
+{
+"id": "5468",
+"text": "Vietnam"
+},
+{
+"id": "5402",
+"text": "Yemen"
+},
+{
+"id": "5437",
+"text": "East Jerusalem"
+},
+{
+"id": "5471",
+"text": "Asia not stated"
+},
+{
+"id": "5502",
+"text": "Australia"
+},
+{
+"id": "5516",
+"text": "Cook Islands"
+},
+{
+"id": "5508",
+"text": "Fiji"
+},
+{
+"id": "5506",
+"text": "French territories in the Pacific"
+},
+{
+"id": "5274",
+"text": "Kiribati"
+},
+{
+"id": "5248",
+"text": "Marshall Islands"
+},
+{
+"id": "5514",
+"text": "New Zealand"
+},
+{
+"id": "5534",
+"text": "Papua New Guinea"
+},
+{
+"id": "5623",
+"text": "Solomon Islands"
+},
+{
+"id": "5522",
+"text": "Samoa"
+},
+{
+"id": "5505",
+"text": "Tonga"
+},
+{
+"id": "5273",
+"text": "Tuvalu"
+},
+{
+"id": "5275",
+"text": "Vanuatu"
+},
+{
+"id": "5532",
+"text": "East Timor"
+},
+{
+"id": "5599",
+"text": "Pacific Islands"
+},
+{
+"id": "5103",
+"text": "Stateless"
+},
+{
+"id": "5999",
+"text": "Not stated"
+}
+]
+},
+{
+"id": "Tid",
+"text": "time",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "1990",
+"text": "1990"
+},
+{
+"id": "1991",
+"text": "1991"
+},
+{
+"id": "1992",
+"text": "1992"
+},
+{
+"id": "1993",
+"text": "1993"
+},
+{
+"id": "1994",
+"text": "1994"
+},
+{
+"id": "1995",
+"text": "1995"
+},
+{
+"id": "1996",
+"text": "1996"
+},
+{
+"id": "1997",
+"text": "1997"
+},
+{
+"id": "1998",
+"text": "1998"
+},
+{
+"id": "1999",
+"text": "1999"
+},
+{
+"id": "2000",
+"text": "2000"
+},
+{
+"id": "2001",
+"text": "2001"
+},
+{
+"id": "2002",
+"text": "2002"
+},
+{
+"id": "2003",
+"text": "2003"
+},
+{
+"id": "2004",
+"text": "2004"
+},
+{
+"id": "2005",
+"text": "2005"
+},
+{
+"id": "2006",
+"text": "2006"
+},
+{
+"id": "2007",
+"text": "2007"
+},
+{
+"id": "2008",
+"text": "2008"
+},
+{
+"id": "2009",
+"text": "2009"
+},
+{
+"id": "2010",
+"text": "2010"
+},
+{
+"id": "2011",
+"text": "2011"
+},
+{
+"id": "2012",
+"text": "2012"
+},
+{
+"id": "2013",
+"text": "2013"
+},
+{
+"id": "2014",
+"text": "2014"
+},
+{
+"id": "2015",
+"text": "2015"
+},
+{
+"id": "2016",
+"text": "2016"
+},
+{
+"id": "2017",
+"text": "2017"
+},
+{
+"id": "2018",
+"text": "2018"
+},
+{
+"id": "2019",
+"text": "2019"
+},
+{
+"id": "2020",
+"text": "2020"
+},
+{
+"id": "2021",
+"text": "2021"
+},
+{
+"id": "2022",
+"text": "2022"
+},
+{
+"id": "2023",
+"text": "2023"
+},
+{
+"id": "2024",
+"text": "2024"
+},
+{
+"id": "2025",
+"text": "2025"
+},
+{
+"id": "2026",
+"text": "2026"
+}
+]
+}
+]
+}

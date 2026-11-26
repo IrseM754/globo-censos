@@ -65,6 +65,18 @@ sources:
     - kind: hash   # table 11366 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/11366
       note: new SSB population-by-citizenship year (each spring)
+  island/hagstofa:
+    - kind: hash   # table MAN04203 metadata: its year list grows with each 1 January release
+      url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/mannfjoldi/3_bakgrunnur/Rikisfang/MAN04203.px
+      note: new Statistics Iceland population-by-citizenship year (MAN12104, country of birth, same release)
+  danmark/dst_folk1b:
+    - kind: hash   # StatBank table info: its period list grows with each quarterly release
+      url: https://api.statbank.dk/v1/tableinfo/FOLK1B?lang=en&format=JSON
+      note: new Statistics Denmark quarter of population by citizenship (FOLK1B)
+  danmark/dst_bef5:
+    - kind: hash   # StatBank table info: its year list grows with each 1 January release
+      url: https://api.statbank.dk/v1/tableinfo/BEF5?lang=en&format=JSON
+      note: new Statistics Denmark year of population by country of birth (BEF5)
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json

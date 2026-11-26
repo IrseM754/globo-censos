@@ -37,6 +37,9 @@ ENGLISH_SOURCES = {
     "suomi/statfi_vaerak",                  # Statistics Finland StatFin: English edition of the PxWeb tables
     "sverige/scb",                          # Statistics Sweden: English edition of the Statistical Database
     "norge/ssb",                            # Statistics Norway StatBank: English edition
+    "island/hagstofa",                      # Statistics Iceland PxWeb: English edition
+    "danmark/dst_folk1b",                   # Statistics Denmark StatBank: English edition
+    "danmark/dst_bef5",                     # Statistics Denmark StatBank: English edition
     "uk/ons_census2021_ew",                 # ONS Census 2021 (Nomis): English labels
     "uk/nisra_census2021",                  # NISRA Census 2021 main statistics: English labels
     "uk/nrs_census2022",                    # NRS Scotland's Census 2022 table builder: English labels

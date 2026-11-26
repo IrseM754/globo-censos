@@ -405,31 +405,31 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (401)"
+     "years": "2025",
+     "kind": "Central Register of Foreigners (Destatis), 31 Dec , foreign residents only",
+     "variable": "foreign_citizenship_country",
+     "source_id": "deutschland/destatis_azr2025",
+     "levels": "NUTS0 (1), NUTS2 (38), NUTS3 (390)"
     }
    ]
   },
   "DK": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistics Denmark), 1 Jan",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+     "source_id": "danmark/dst_bef5",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistics Denmark), 1 Oct",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+     "source_id": "danmark/dst_folk1b",
+     "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     }
    ]
   },
@@ -885,19 +885,19 @@
   "IS": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistics Iceland), 1 Jan",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
+     "source_id": "island/hagstofa",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statistics Iceland), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "source_id": "island/hagstofa",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     }
    ]

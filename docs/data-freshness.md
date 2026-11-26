@@ -67,9 +67,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CZ | Language | **main** | `mother_tongue` | 2021 | census | LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14) | `cesko/czso_census2021` |
 | CZ | Religion | **main** | `religion` | 2021 | census | LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14) | `cesko/czso_census2021` |
 | DE | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21cob_r3` |
-| DE | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21ctz_r3` |
-| DK | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
-| DK | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
+| DE | Nationality | **main** | `foreign_citizenship_country` | 2025 | Central Register of Foreigners (Destatis), 31 Dec , foreign residents only | NUTS0 (1), NUTS2 (38), NUTS3 (390) | `deutschland/destatis_azr2025` |
+| DE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21ctz_r3` |
+| DK | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5` |
+| DK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
+| DK | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b` |
+| DK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | EE | Country of birth | **main** | `country_of_birth` | 2021 | census | county (15) | `estonia/stat_census2021` |
 | EE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (5) | `europa/eurostat_cens_21cob_r3` |
 | EE | Ethnicity | **main** | `ethnicity` | 2021 | census | LAU (79), NUTS3 (5) | `estonia/stat_census2021` |
@@ -127,8 +130,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IM | Nationality | **main** | `citizenship_country` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Language | **main** | `language_at_home` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Religion | **main** | `religion` | 2021 | census | country (1) | `isle_of_man/census2021` |
-| IS | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21cob_r3` |
-| IS | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
+| IS | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `island/hagstofa` |
+| IS | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21cob_r3` |
+| IS | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `island/hagstofa` |
+| IS | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | IT | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21cob_r3` |
 | IT | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21ctz_r3` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
@@ -304,15 +309,16 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CA | Country of birth, Ethnicity, Nationality, Language, Religion | Statistics Canada, 2026 Census release calendar and annual estimates |  |  |  | unknown |  |
 | CH | Country of birth, Nationality, Language, Religion | BFS STATPOP and structural survey (newer editions) |  |  |  | unknown |  |
 | CZ | Nationality | ČSÚ table 290038, foreigners by citizenship and okres |  |  |  | unknown |  |
-| DE | Nationality | [Destatis, Statistischer Bericht Ausländische Bevölkerung 2025 (Central Register of Foreigners, report 12521)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html) | 2025-12-31 |  | country (every citizenship), Länder (selected), Kreise (5 most frequent + total; 4 groups of Kreise published together) | todo |  |
+| DE | Nationality | [Destatis, Statistischer Bericht Ausländische Bevölkerung 2025 (Central Register of Foreigners, report 12521)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html) | 2025-12-31 |  | country (every citizenship), NUTS 2 and Kreise = NUTS 3 (5 most frequent + rest of the total; Kassel and Cottbus + Spree-Neiße published together, Saarland only whole) | done | GENESIS-Online and regionalstatistik.de APIs need an account; public report workbook used (2026-11-26) |
 | DE | Country of birth, Religion | Destatis: Microcensus 2025 (immigration history), Zensus 2022 (religion) |  |  |  | unknown |  |
-| DK | Country of birth, Nationality | Statistics Denmark, origin and citizenship by municipality (quarterly) |  |  |  | unknown |  |
+| DK | Country of birth, Nationality | [Statistics Denmark StatBank FOLK1B (citizenship by municipality, quarterly) and BEF5 (country of birth, country)](https://www.statbank.dk/FOLK1B) | 2026-10-01 |  | country, NUTS 2/3 (sums of municipalities), municipality (citizenship); country (country of birth) | done | StatBank tables FOLK1A-FOLK3, BEF5, FOLK1E (2026-11-26); country of birth by region not published |
 | EE | Ethnicity | [Statistics Estonia, table RV0222U (population by ethnic nationality and county)](https://andmed.stat.ee/en/stat) | 2026-01-01 |  | country, county | done | Register figures at 1 Jan 2026 downloaded 2026-11-25 (data/raw/estonia/stat_register/SOURCE.md); municipalities keep the 2021 census. |
 | EL | Country of birth, Nationality | ELSTAT estimates or registers newer than the 2021 census |  |  |  | unknown |  |
 | ES | Country of birth, Nationality | [INE, Estadística Continua de Población (tables 56936/56937 national, 77019/56943 communities, 77023/56948 provinces)](https://www.ine.es/jaxiT3/Tabla.htm?t=77023) | 2026-01-01 |  | country, communities (NUTS 2), provinces (NUTS 3; groups of countries) | done | INE Tempus3 API, operation ECP (2026-11-26); municipal Padrón by nationality / country of birth (1 Jan 2025) still to add |
 | FR | Country of birth, Nationality | INSEE, recensement de la population (latest RP) |  |  |  | unknown |  |
 | GL | Country of birth | [Statistics Greenland, table BEXST8G (population register)](https://bank.stat.gl/pxweb/en/Greenland/Greenland__BE__BE01__BE0125/BEXST8G.px/) | 2026-01-01 |  | municipalities | done | Register figures at 1 Jan 2026 downloaded 2026-11-24 (data/raw/greenland/statgl_bexst8g/SOURCE.md). |
 | IE | Country of birth, Nationality | CSO population estimates by nationality |  |  |  | unknown |  |
+| IS | Country of birth, Nationality | [Statistics Iceland PxWeb MAN04203 (citizenship) and MAN12104 (country of birth) by municipality](https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__mannfjoldi__3_bakgrunnur__Rikisfang/MAN04203.px) | 2026-01-01 |  | country, NUTS 3 (sums of municipalities) | done | Hagstofa PxWeb folder Ibuar/mannfjoldi/3_bakgrunnur (2026-11-26) |
 | IT | Nationality | ISTAT, foreign residents by citizenship and municipality (demo.istat.it) |  |  |  | unknown |  |
 | LV | Country of birth, Ethnicity, Nationality | [Official Statistics Portal of Latvia (CSP), population tables IRE*](https://data.stat.gov.lv/) | 2026-01-01 |  | country, NUTS 2, NUTS 3, municipalities | done | Register figures at 1 Jan 2026 downloaded 2026-11-18 (data/raw/latvija/csp_register/SOURCE.md). |
 | NL | Country of birth, Nationality | [CBS StatLine 85644NED (nationality) and 85458NED (country of origin x born in / outside the Netherlands), municipal registers](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85644NED/table) | 2026-01-01 |  | country, provinces (NUTS 2), COROP (NUTS 3), municipalities | done | CBS OData catalogue (tables with nationaliteit / geboorteland / herkomstland in the title, 2026-11-26); 85644NED and 85458NED have 1 January 2026 as newest period |

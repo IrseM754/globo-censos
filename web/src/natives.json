@@ -133,6 +133,28 @@
    "unranked": []
   }
  },
+ "danmark/dst_bef5": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "danmark/dst_folk1b": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "deutschland/destatis_azr2025": {
   "foreign_citizenship_country": {
    "foreign_only": true,
@@ -363,6 +385,26 @@
    "foreign_only": false,
    "native": [
     "Hrvatsko, svega"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "island/hagstofa": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Iceland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Iceland"
    ],
    "neutral": [],
    "partly_native": [],
