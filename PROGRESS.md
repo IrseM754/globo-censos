@@ -849,3 +849,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Canadá** (`3ae8d08`): nada más nuevo hasta el censo 2026 (Language 8 sep 2027; inmigración/lugar de nacimiento/ciudadanía y diversidad etnocultural y religiosa 27 oct 2027); sonda sobre el PDF del calendario.
 - Validador completo verde en los hooks; pytest 284/284; `build_dev_geojson.py` sin solapes. Sin verificación visual en el navegador.
 - Solo 2 tareas: se paró a las 07:40 por el fin de la ventana nocturna (07:30). Siguiente: Ucrania, Bielorrusia, Serbia… (Fase 0c, última línea `[ ]`); Luxemburgo/Malta/Liechtenstein/Chipre (`[~]`).
+
+### 2026-11-26 07:41–08:10 — turno nocturno (Fase 0c: Luxemburgo)
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). La tarea programada arrancó a las 07:41, ya fuera de la ventana (07:30).
+- **Luxemburgo** (`1581b92`): nacionalidad de STATEC (LUSTAT DF_B1113, registro, **1 ene 2026**, 182 nacionalidades, partición exacta; LU/LU00/LU000) como variable principal, censo 2021 como variante; país de nacimiento de Eurostat migr_pop3ctb (**1 ene 2025**; LU añadido a la descarga genérica y saltado en migr_pop1ctz). Fuente nueva `luxembourg/statec_lustat` (CC0 1.0) con sonda de actualización.
+- Validador completo verde; pytest 286/286; web 77/77; `build_dev_geojson.py` regenerado. Sin verificación visual en el navegador.
+- Solo 1 tarea: se paró por estar fuera de la ventana nocturna. Siguiente: Malta, Liechtenstein, Chipre (`[~]`); Ucrania, Bielorrusia, Serbia… (Fase 0c, última línea `[ ]`).
