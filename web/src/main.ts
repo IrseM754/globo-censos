@@ -20,6 +20,7 @@ import {
   INITIAL_VIEW,
   WORLD_LEVELS,
   defaultWorldLevel,
+  NEWEST_TIE_ORDER,
   layersFor,
   worldModes,
   type LayerSpec,
@@ -30,6 +31,7 @@ import { categoryLabel, modeVariable } from "./categories";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { resolveKeys } from "./unified";
+import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
 import { regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
@@ -235,9 +237,8 @@ function regionIdOf(props: Record<string, unknown>): string | undefined {
   return typeof props.region_id === "string" ? props.region_id : undefined;
 }
 
-/** Paint of every feature of one layer for the current mode and threshold. */
-function paintLayer(d: DrawnLayer): FeaturePaint[] {
-  const nonNative = nonNativeActive();
+/** Mode key and reference year drawn by every feature of one layer in the current mode (d.keys, d.years). */
+function resolveLayer(d: DrawnLayer): void {
   const { payloads } = d.data.split;
   const cache = d.data.cache;
   const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
@@ -255,6 +256,37 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
     const payload = key === null ? null : payloadOf(key, i);
     return payload && !payload.nodata && typeof payload.year === "number" ? payload.year : null;
   });
+}
+
+/**
+ * Resolve every drawn layer; in the "Newest data" level (F3) keep each country only at the level with
+ * its newest figures in the current mode (newest.ts), the other levels of that country are not drawn.
+ */
+function resolveAll(): void {
+  for (const d of drawn) resolveLayer(d);
+  if (!currentLevel.newest) return;
+  const { keep } = pickNewestLevels(
+    drawn.map((d) => ({
+      area: d.spec.area,
+      levelId: d.spec.level.id,
+      countries: d.data.split.payloads.map((p) => (typeof p.country === "string" ? p.country : null)),
+      keys: d.keys,
+      years: d.years ?? [],
+    })),
+    NEWEST_TIE_ORDER,
+  );
+  drawn.forEach((d, j) => {
+    d.keys = d.keys.map((k, i) => (keep[j][i] ? k : null));
+    d.years = (d.years ?? []).map((y, i) => (keep[j][i] ? y : null));
+  });
+}
+
+/** Paint of every feature of one resolved layer for the current mode and threshold. */
+function paintLayer(d: DrawnLayer): FeaturePaint[] {
+  const nonNative = nonNativeActive();
+  const { payloads } = d.data.split;
+  const cache = d.data.cache;
+  const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     const payload = payloadOf(key, i);
@@ -274,6 +306,7 @@ function repaint(): void {
   const t0 = performance.now();
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
+  resolveAll();
   for (const d of drawn) {
     const next = paintLayer(d);
     // Only the changed paint properties go to the worker; the geometry was sent once (addRegionLayers).
@@ -359,6 +392,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
     state: [] as FeaturePaint[],
     keys: [] as (string | null)[],
   }));
+  resolveAll();
   for (const d of drawn) {
     d.state = paintLayer(d);
     addRegionLayers(d);

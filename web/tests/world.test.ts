@@ -3,12 +3,13 @@ import assert from "node:assert/strict";
 import { AREAS } from "../src/areas.ts";
 import { MODE_KINDS } from "../src/modes.ts";
 import { tMaybe } from "../src/i18n.ts";
-import { WORLD_LEVELS, defaultWorldLevel, layersFor, modeForArea, worldModes } from "../src/world.ts";
+import { NEWEST_TIE_ORDER, WORLD_LEVELS, defaultWorldLevel, layersFor, modeForArea, worldModes } from "../src/world.ts";
 
-test("one global detail selector; 'Regions' is every area's priority level", () => {
-  assert.deepEqual(WORLD_LEVELS.map((l) => l.id), ["municipalities", "regions", "large_regions", "countries"]);
-  assert.equal(defaultWorldLevel().id, "regions");
-  for (const spec of layersFor(defaultWorldLevel())) {
+test("one global detail selector; 'Regions' is every area's priority level, 'Newest data' the default (F3)", () => {
+  assert.deepEqual(WORLD_LEVELS.map((l) => l.id), ["newest", "municipalities", "regions", "large_regions", "countries"]);
+  assert.equal(defaultWorldLevel().id, "newest");
+  assert.ok(defaultWorldLevel().newest);
+  for (const spec of layersFor(WORLD_LEVELS.find((l) => l.id === "regions")!)) {
     assert.ok(spec.level.priority || spec.level.always, `${spec.area} ${spec.level.id}`);
   }
   // "Always" levels (the only level of their countries) are drawn under every option.
@@ -24,7 +25,7 @@ test("every level of every area is reachable from the global selector (Q3)", () 
 });
 
 test("European municipalities are drawn on top of NUTS 3", () => {
-  const europe = layersFor(WORLD_LEVELS[0]).filter((s) => s.area === "europe").map((s) => s.level.id);
+  const europe = layersFor(WORLD_LEVELS.find((l) => l.id === "municipalities")!).filter((s) => s.area === "europe").map((s) => s.level.id);
   assert.deepEqual(europe, ["ADM1", "NUTS3", "LAU"]);
 });
 
@@ -43,4 +44,14 @@ test("world modes: every area mode listed once, grouped by kind, with each area'
   assert.equal(modeForArea(religion, "us").key, "religion__religion");
   assert.equal(modeForArea(religion, "us").note, undefined);
   assert.equal(modes[0].key, "culture__country_of_birth");
+});
+
+test("'Newest data' draws every level of every area, with the area's priority level first in the tie order", () => {
+  const newest = defaultWorldLevel();
+  for (const a of AREAS) {
+    assert.deepEqual([...newest.layers[a.id]].sort(), a.levels.map((l) => l.id).sort(), a.id);
+    assert.deepEqual([...NEWEST_TIE_ORDER[a.id]].sort(), a.levels.map((l) => l.id).sort(), a.id);
+    const first = a.levels.find((l) => l.id === NEWEST_TIE_ORDER[a.id][0])!;
+    assert.ok(first.priority || first.always, a.id);
+  }
 });

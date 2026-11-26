@@ -8,7 +8,8 @@
  *    level(s), drawn bottom to top (Europe's municipalities sit on top of NUTS 3, which shows
  *    through where a country has no municipal data; the first-level regions of countries outside NUTS, such
  *    as the Belarus and Ukraine oblasts, the Moldova raioane, the Georgia regions and the Armenia marzes, are their only level and are drawn under every option). Every official level stays reachable by hand
- *    (Q3); "Regions" = the priority level of every area.
+ *    (Q3); "Regions" = the priority level of every area. The default option, "Newest data" (F3, Q58.4),
+ *    draws each country at the level of its newest figures in the current mode (newest.ts).
  *  - worldModes(): every map mode of every area, listed once per mode key. A key shared by several
  *    areas (e.g. "religion__religion") is one button: each region keeps its own census variable,
  *    which the tooltip and the panel always name (as the European national modes already do).
@@ -27,9 +28,37 @@ export interface WorldLevel {
   priority: boolean;
   /** Area -> level ids of that area, bottom to top. */
   layers: Record<AreaId, string[]>;
+  /**
+   * F3 (Q58.4): draw each country only at the one of these levels that holds its newest data in the
+   * current mode (newest.ts); ties go to NEWEST_TIE_ORDER.
+   */
+  newest?: boolean;
 }
 
+/**
+ * Tie order of the "Newest data" level (and level of countries without data in the mode): each area's
+ * priority level first, then the finer levels, then the coarser ones. Design decision, easy to change.
+ */
+export const NEWEST_TIE_ORDER: Record<AreaId, string[]> = {
+  us: ["county", "state"],
+  canada: ["census_division"],
+  europe: ["ADM1", "NUTS3", "LAU", "NUTS2", "NUTS0"],
+  uk: ["local_authority", "ITL1"],
+};
+
 export const WORLD_LEVELS: WorldLevel[] = [
+  {
+    id: "newest",
+    label: "level.world.newest",
+    priority: true,
+    newest: true,
+    layers: {
+      us: ["state", "county"],
+      canada: ["census_division"],
+      europe: ["ADM1", "NUTS0", "NUTS2", "NUTS3", "LAU"],
+      uk: ["ITL1", "local_authority"],
+    },
+  },
   {
     id: "municipalities",
     label: "level.world.municipalities",
@@ -39,7 +68,7 @@ export const WORLD_LEVELS: WorldLevel[] = [
   {
     id: "regions",
     label: "level.world.regions",
-    priority: true,
+    priority: false,
     layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3"], uk: ["local_authority"] },
   },
   {
