@@ -1,4 +1,4 @@
-# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue by region
+# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, and place of birth, by region
 
 - **Publisher**: State Statistics Committee of Ukraine (Державний комітет статистики України; today the State
   Statistics Service of Ukraine, Ukrstat), census website <http://2001.ukrcensus.gov.ua/eng/>.
@@ -10,13 +10,20 @@
   residual rows as published), persons in total and by mother tongue: the language of their nationality,
   Ukrainian, Russian, other language. Territories: Ukraine (00), the Autonomous Republic of Crimea, the 24
   oblasts, Kyiv city and Sevastopol city council (28 territories).
+- **Table 2**: "The distribution of the population by place of birth" (box 6.1W), section "Migration" — selection
+  page http://2001.ukrcensus.gov.ua/eng/results/migration/m1/. Query: `http://2001.ukrcensus.gov.ua/eng/results/migration/m1/m_61/?botton=cens_db&box=6.1W&k_t=<code>&p=<offset>` (permanent population;
+  22 rows per page). Rows: total population, born in the Autonomous Republic of Crimea, each oblast, Kyiv city and
+  Sevastopol city council, "other countries" with the CIS countries listed under it, and a last row whose label
+  the English edition leaves blank. The Ukrainian edition (`http://2001.ukrcensus.gov.ua/results/migration/migration_1/select_61/?botton=cens_db&box=6.1W&k_t=00&p=<offset>`,
+  20 rows per page) labels that row «не вказали місце народження» (place of birth not stated); its pages for
+  Ukraine (00) are saved to read that label.
 - **Reference date**: 5 December 2001 (census day); permanent population.
-- **Download date**: 2026-11-23
+- **Download date**: 2026-11-26
 - **Licence**: no reuse licence is stated on the census website (footer "© 2003-2004, State Statistics Committee
   of Ukraine"). Shown citing "State Statistics Committee of Ukraine, All-Ukrainian Population Census 2001"; the raw
   pages are **not versioned** (CLAUDE.md: sources without a clear licence); regenerate them with
   `pipeline/download_ukrstat_ukraine.py`.
-- **Files** (168 pages, windows-1251 HTML as served):
+- **Files** (226 pages, windows-1251 HTML as served):
   - `nationality_language_00_p000.html` (27371 bytes, SHA-256 47b9fb833e36b52d4ba877ad095fed63954941a15c8eaf7d337e1180a3d24e92)
   - `nationality_language_00_p025.html` (27275 bytes, SHA-256 1ae472e8f3da989d3783a9c9ea3a90f33182706a5d6f15219f2da9aa446c1e6b)
   - `nationality_language_00_p050.html` (27310 bytes, SHA-256 a5b6abe19aa1d9c922218d4278bf80d7690fbae60ccf69133e6e8b521090bb97)
@@ -185,4 +192,62 @@
   - `nationality_language_85_p075.html` (27177 bytes, SHA-256 fc3fc4a29519c20b3645ebd151927ecc29b82253ba23c1c6ba0b9f8ca9ed02de)
   - `nationality_language_85_p100.html` (27127 bytes, SHA-256 b2be7dd04b379104a62fa77b1387aa9ec5d329795263430c495b9ad020ddd4aa)
   - `nationality_language_85_p125.html` (19094 bytes, SHA-256 e0ac7dca3206f222cccf76c2dccdf8f3a1782a13e762e7cd07492f7a11b2c7c8)
+  - `birthplace_00_p000.html` (34891 bytes, SHA-256 da0b1123f0bd4f09c05f7dd679d91d47662f3ee851a914a2c95a2a058fafb4cb)
+  - `birthplace_00_p022.html` (31674 bytes, SHA-256 9ac6d63099c363ea607f55944e465eefd578092b82164efdc4f8b14773466f76)
+  - `birthplace_01_p000.html` (34603 bytes, SHA-256 3d8c50e1e63887ac26e008b32575db0e5eb2522996d66455f9a928076e150550)
+  - `birthplace_01_p022.html` (31538 bytes, SHA-256 eead40d14582f2f0edf416718d185c1508e95ace49838f95ca47cb5b4ee1fed9)
+  - `birthplace_05_p000.html` (34524 bytes, SHA-256 28d4f7b18544393bfedf9e78ea36eccd717995c0e8dc5e103f5e37d4d1a4f41e)
+  - `birthplace_05_p022.html` (31417 bytes, SHA-256 85e629769a3a9338cb2e08ded9f4b85e2a9f21162326e19aae4d8a352a35c88d)
+  - `birthplace_07_p000.html` (34489 bytes, SHA-256 11620cf5d84d76fd1d8d7d0b1540e24b3e2321ec7cab256abadc1355c293b3b2)
+  - `birthplace_07_p022.html` (31341 bytes, SHA-256 544b9fb3ec1c57185acb7a8ba6d3ee3a91ce0fee30540cc57b57194f8073bda1)
+  - `birthplace_12_p000.html` (34631 bytes, SHA-256 8d40ae3c338632a482d8213f112089622b59e295f302ee2bab0cb733e70246fe)
+  - `birthplace_12_p022.html` (31501 bytes, SHA-256 c61d076bdff96d46d31f40aaa5b3a76c60873ff52067a13fbed7872801fdf6da)
+  - `birthplace_14_p000.html` (34601 bytes, SHA-256 5e26942502e5a1d91c6708806844371a5d6382daff0fd887c0c44063fec69c85)
+  - `birthplace_14_p022.html` (31494 bytes, SHA-256 15bdb99c100ff0f28437e2df84a84b2545bc839367392cc7d39b97de165c5b21)
+  - `birthplace_18_p000.html` (34518 bytes, SHA-256 7feb79948a04e397fd14a0dcd5e8faa3716f5019108d9d1149581e81dfad65d0)
+  - `birthplace_18_p022.html` (31395 bytes, SHA-256 a806fad9533bb972e28c8a431bffe5c89314dcd9735a1b42ef945a4f9eb943ef)
+  - `birthplace_21_p000.html` (34471 bytes, SHA-256 1f5ccd30ea91c3a9eae7ba03fa4d5f19bfe3c28c915e7af564d615256d528e53)
+  - `birthplace_21_p022.html` (31350 bytes, SHA-256 b4568c9105a0cbf5d7d75d568f2714b6b07f05a7c43867363e01530c85e39705)
+  - `birthplace_23_p000.html` (34576 bytes, SHA-256 cc3f25bb6744e55a4e567e293f0326335bce8d086b0fe2dc2a8a476871abc386)
+  - `birthplace_23_p022.html` (31460 bytes, SHA-256 aa616596bb70d18c77bd09537c8f5b223f6c195f9ca78e4cacd449f8a04045a2)
+  - `birthplace_26_p000.html` (34504 bytes, SHA-256 419717d38b1e6296627abbea771ef27fa8edddf5fbff96092373f18069c7a48a)
+  - `birthplace_26_p022.html` (31357 bytes, SHA-256 26bbce19468b599949c9eac8b22f2ded45da1a92797a9d0d17190cc8511f1810)
+  - `birthplace_32_p000.html` (34561 bytes, SHA-256 28877a18167b6f567205a1e85d6cfb44749b6f222fdb2d29f0138290cc8cc575)
+  - `birthplace_32_p022.html` (31459 bytes, SHA-256 419805333ae1de2220a8053b90f4fa8c81fa0499742754680337974b594e404e)
+  - `birthplace_35_p000.html` (34548 bytes, SHA-256 706f64e02703f1efc891f0f099f361a18de8beacf2ef33a3f211c34e8dac0c61)
+  - `birthplace_35_p022.html` (31411 bytes, SHA-256 c89dcb8ec2b8cda2515a61d10a6c41c8f3aa622e0ebfd198e13499a0103cedef)
+  - `birthplace_44_p000.html` (34553 bytes, SHA-256 220eddfeda8718d43a39f2876b775163245471b6081632cd00f88a425c5e2275)
+  - `birthplace_44_p022.html` (31450 bytes, SHA-256 63ddf3695a1040c19adfd3fb04c679c8b63583b91139e813732db5f597791b64)
+  - `birthplace_46_p000.html` (34553 bytes, SHA-256 946459d640df02f33e43eb0dc5601614e872def8a64bf6ac2c44501215407d01)
+  - `birthplace_46_p022.html` (31400 bytes, SHA-256 ec085d912745650d39decff83f30aace271a5824052eca9d6808b359efef89c8)
+  - `birthplace_48_p000.html` (34566 bytes, SHA-256 671b679fc39883adb11c29bf247ddd9d2d87fbe75aa52eb986d9311f2b545ee5)
+  - `birthplace_48_p022.html` (31444 bytes, SHA-256 f647fec1f43998f883bdda47044008f24b50d1aa4d7bbc6f129cf0a42ce26907)
+  - `birthplace_51_p000.html` (34564 bytes, SHA-256 15726e78e65a75400acb39a6c36e79ba652f6587801cd8b1efbfa9a7e74e0a0f)
+  - `birthplace_51_p022.html` (31461 bytes, SHA-256 0be468c0bc5ea3ed57b4f93112a9f05e519fc9f837cddc7aef57fbd94d05996d)
+  - `birthplace_53_p000.html` (34559 bytes, SHA-256 8a0ce0e04a0b9dcbacc1348a5cf3ea73ce51d65ff3c62328f12232d7b283a075)
+  - `birthplace_53_p022.html` (31427 bytes, SHA-256 e354ff8530c190ab0259bbf271ba82f1f55c695398ae6d4efc280e4c0959c284)
+  - `birthplace_56_p000.html` (34495 bytes, SHA-256 662cceddfda66779f120b87e627cc7e9de1adfbfe19cd79f6b1d0c223598c1c7)
+  - `birthplace_56_p022.html` (31361 bytes, SHA-256 035afe5a97990d3a2571c2b6c6e0ca3f883bcecb70f83893f19908199778c235)
+  - `birthplace_59_p000.html` (34505 bytes, SHA-256 5f23ad0e2bffd126b202580b83f807910ffe65306fd2228efc0fd60a1f2ff8b0)
+  - `birthplace_59_p022.html` (31411 bytes, SHA-256 dbf9969c427668616b643ddb75ed63608bc59ac09528083df24ccbb411d5e163)
+  - `birthplace_61_p000.html` (34485 bytes, SHA-256 18d1d464da2334d24ccdd70b9ba45ee8ed77762272677c64c436a89865e7904d)
+  - `birthplace_61_p022.html` (31357 bytes, SHA-256 77a3c36d63a662529922bd31e22275e4f32d2dbb8b557de8df65e7778f16dc96)
+  - `birthplace_63_p000.html` (34584 bytes, SHA-256 b716cab91a8b4a43e2be3e6dda88c2ddc74c6ee1db4468d64f7216e4dc6772e1)
+  - `birthplace_63_p022.html` (31480 bytes, SHA-256 28b578dc62b5d9852a206f9e3161f00de5b8c5a261ec667e4790764da75bb815)
+  - `birthplace_65_p000.html` (34575 bytes, SHA-256 dd39cee4ef389acfbbb0e4d2c7b7726a0eaa3bee90fcd0fc75cb6916ea53c972)
+  - `birthplace_65_p022.html` (31451 bytes, SHA-256 db0ed224e2b21761cd1dc5f20713c0b215ef3c8721447e5def16ef4d74486e32)
+  - `birthplace_68_p000.html` (34513 bytes, SHA-256 bf03f5d520d47674684d92281dda054eab621bebdb7e16cc21c7b9f7325b7323)
+  - `birthplace_68_p022.html` (31431 bytes, SHA-256 35b625d5a617a55be061b461cb23eadcc3108a2a48abf91c35af0810f62ee5cd)
+  - `birthplace_71_p000.html` (34532 bytes, SHA-256 3c6223c5919ecaf1f33676f1d05412c6cdd3069cb7d96ffd35cf2d97a99e4310)
+  - `birthplace_71_p022.html` (31440 bytes, SHA-256 03bf8eaed05a09a4eebe054ccb95afbaabb038b3d221c40cd49904c0cd5c741a)
+  - `birthplace_73_p000.html` (34446 bytes, SHA-256 7be43b60e2790de24bd19033b8407303c01632c23a248732c96083fcd6c1a7cf)
+  - `birthplace_73_p022.html` (31380 bytes, SHA-256 594e1808b9647be43d736de0d6c6462261ae38285359f8df96630d2675fb2b3d)
+  - `birthplace_74_p000.html` (34490 bytes, SHA-256 ce9bb641d6d78b54d108e0be9df4e43287ce195df6b82ef9bf8df26f4133ffd3)
+  - `birthplace_74_p022.html` (31421 bytes, SHA-256 38f6cf534a803b8e3f512517630b4c776a75a44c8a3b637d47de91d13bb767b8)
+  - `birthplace_80_p000.html` (34482 bytes, SHA-256 66edce1867a68501449476853f8460a9ac3449b2a4ea3b33ae3ce7041f0e5ec3)
+  - `birthplace_80_p022.html` (31420 bytes, SHA-256 49e10ef97820b80764721f9f9194ac1707b4fda75096be8f3cd00b778bb10961)
+  - `birthplace_85_p000.html` (34465 bytes, SHA-256 62988bc9d50eb4026aa3b18339b2859d148cdc5a39f04c1a8268b0f21ee8e805)
+  - `birthplace_85_p022.html` (31420 bytes, SHA-256 afa5cc2be82485b5f534bddc598b0d1c9885674ad1ae7940a7913af90c72f753)
+  - `birthplace_uk_00_p000.html` (33734 bytes, SHA-256 aaa56dd284ec1e982f3f054508e6b0b21f0dcae13d8efb09a44037ae4e3fcbf1)
+  - `birthplace_uk_00_p020.html` (34636 bytes, SHA-256 f2b74e3d5bc711ec40ba443cb57afd943533bbac115a1ea1d43e3f03cbfeb125)
 - Transform: `pipeline/transform_ukrstat_ukraine.py`.

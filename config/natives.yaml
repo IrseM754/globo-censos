@@ -145,6 +145,36 @@ sources:
   crna_gora/monstat_census2023:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
     citizenship_country: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
+  ukraine/ukrstat_census2001:
+    place_of_birth:   # born anywhere in Ukraine (Crimea, oblasts, Kyiv, Sevastopol)
+      native:
+        - "Autonomous Republic of Crimea"
+        - "Vinnytsia region"
+        - "Volyn' region"
+        - "Dnipropetrovs'k region"
+        - "Donets'k region"
+        - "Zhytomyr region"
+        - "Zakarpattia region"
+        - "Zaporizhzhia region"
+        - "Ivano-Frankivs'k region"
+        - "Kyiv region"
+        - "Kirovohrad region"
+        - "Luhans'k region"
+        - "L'viv region"
+        - "Mykolaiv region"
+        - "Odesa region"
+        - "Poltava region"
+        - "Rivne region"
+        - "Sumy region"
+        - "Ternopil’ region"
+        - "Kharkiv region"
+        - "Kherson region"
+        - "Khmel'nyts'kyi region"
+        - "Cherkasy region"
+        - "Chernivtsi region"
+        - "Chernihiv region"
+        - "The city of Kyiv (town's council)"
+        - "The city of Sevastopol' (town's council)"
   bih/bhas_census2013:
     place_of_birth:   # mother's residence at birth: every place in Bosnia and Herzegovina
       native:

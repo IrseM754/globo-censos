@@ -49,7 +49,7 @@ def test_catalog_has_the_27_first_level_units():
 def test_processed_file_partitions_each_total():
     df = schema.coerce(schema.read_table(PROCESSED))
     assert set(df["region_id"]) == set(tu.TERRITORY_ISO.values())
-    assert set(df["variable"]) == {"ethnicity", "mother_tongue"}
+    assert set(df["variable"]) == {"ethnicity", "mother_tongue", "place_of_birth"}
     assert set(df["year"]) == {2001}
     sums = df.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
@@ -60,3 +60,14 @@ def test_processed_file_partitions_each_total():
     assert (df["value"] > 0).all()
     ns = df[df["category"] == tu.NOT_STATED]
     assert ns["share"].max() < 0.05
+
+
+def test_place_of_birth_rows():
+    df = schema.coerce(schema.read_table(PROCESSED))
+    pob = df[df["variable"] == "place_of_birth"]
+    cats = set(pob["category"])
+    assert {"Autonomous Republic of Crimea", "Russian Federation", tu.BP_ABROAD_REST, tu.BP_NOT_STATED} <= cats
+    assert tu.BP_ABROAD_ROW not in cats and "" not in cats  # the subtotal is replaced by its parts
+    kyiv = pob[pob["region_id"] == "UA-30"].set_index("category")["value"]
+    assert kyiv["The city of Kyiv (town's council)"] == 1_229_826  # table 6.1W, k_t=80
+    assert kyiv[tu.BP_NOT_STATED] == 41_372

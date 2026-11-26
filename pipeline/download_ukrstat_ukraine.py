@@ -1,5 +1,6 @@
-"""Download the All-Ukrainian Population Census 2001 table "distribution of the population by nationality and
-mother tongue" for Ukraine, the Autonomous Republic of Crimea, the 24 oblasts, Kyiv city and Sevastopol.
+"""Download the All-Ukrainian Population Census 2001 tables "distribution of the population by nationality and
+mother tongue" and "distribution of the population by place of birth" for Ukraine, the Autonomous Republic of
+Crimea, the 24 oblasts, Kyiv city and Sevastopol.
 
 Source: State Statistics Committee of Ukraine (Derzhkomstat, today State Statistics Service of Ukraine,
 Ukrstat), census website 2001.ukrcensus.gov.ua, section "Nationality and citizenship" -> "The distribution of
@@ -13,8 +14,15 @@ The regional "general results" pages (results/general/nationality/<region>/) onl
 nationalities in thousands, so this full table is used instead. The census database site
 (database.ukrcensus.gov.ua) did not answer from this machine (2026-11-23).
 
+Place of birth: section "Migration" -> "The distribution of the population by place of birth" (table 6.1W),
+same territories, paged (22 rows per page in the English edition): persons born in the Autonomous Republic of
+Crimea, each oblast, Kyiv and Sevastopol, "other countries" (with the CIS countries listed under it) and a last
+row whose label the English edition leaves blank; the Ukrainian edition (20 rows per page) labels it «не вказали
+місце народження» (place of birth not stated), so its pages for Ukraine (00) are saved too.
+
 Saves every page as served (windows-1251 HTML) to data/raw/ukraine/ukrstat_census2001/
   nationality_language_<k_t>_p<offset>.html
+  birthplace_<k_t>_p<offset>.html, birthplace_uk_00_p<offset>.html
 plus a SOURCE.md with the SHA-256 of each page. Ukrstat states no reuse licence on the census site (only
 "(c) 2003-2004, State Statistics Committee of Ukraine"), so, as CLAUDE.md requires for sources without a clear
 licence, the raw pages are not versioned (.gitignore) and the data are shown citing the source.
@@ -39,6 +47,12 @@ BASE = "http://2001.ukrcensus.gov.ua"
 SELECT_PAGE = BASE + "/eng/results/nationality_population/nationality_1/"
 TABLE = BASE + "/eng/results/nationality_population/nationality_1/s5/"
 PAGE_SIZE = 25
+BIRTHPLACE_SELECT = BASE + "/eng/results/migration/m1/"
+BIRTHPLACE_TABLE = BASE + "/eng/results/migration/m1/m_61/"
+BIRTHPLACE_TABLE_UK = BASE + "/results/migration/migration_1/select_61/"
+BIRTHPLACE_PAGE_SIZE = {"en": 22, "uk": 20}
+# "Page <b>1</b>&nbsp;&nbsp;of&nbsp;&nbsp;<b>2</b>" (English) / "... <b>1</b>&nbsp;&nbsp;із&nbsp;&nbsp;<b>2</b>" (Ukrainian)
+PAGE_COUNT_RE = r"<b>\d*</b>(?:&nbsp;|\s)*(?:of|із)(?:&nbsp;|\s)*<b>(\d+)</b>"
 # Territory codes (k_t) of the selector on SELECT_PAGE: 00 = Ukraine, then KOATUU first two digits.
 TERRITORIES = {
     "00": "UKRAINE", "01": "AUTONOMOUS REPUBLIC OF CRIMEA", "05": "VINNYTSIA REGION", "07": "VOLYN' REGION",
@@ -52,7 +66,7 @@ TERRITORIES = {
 OUT_DIR = schema.RAW_DIR / "ukraine" / "ukrstat_census2001"
 HEADERS = {"User-Agent": "census-globe-pipeline"}
 
-SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue by region
+SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, and place of birth, by region
 
 - **Publisher**: State Statistics Committee of Ukraine (Державний комітет статистики України; today the State
   Statistics Service of Ukraine, Ukrstat), census website <{base}/eng/>.
@@ -64,6 +78,13 @@ SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality a
   residual rows as published), persons in total and by mother tongue: the language of their nationality,
   Ukrainian, Russian, other language. Territories: Ukraine (00), the Autonomous Republic of Crimea, the 24
   oblasts, Kyiv city and Sevastopol city council ({n_terr} territories).
+- **Table 2**: "The distribution of the population by place of birth" (box 6.1W), section "Migration" — selection
+  page {bp_select}. Query: `{bp_table}?botton=cens_db&box=6.1W&k_t=<code>&p=<offset>` (permanent population;
+  22 rows per page). Rows: total population, born in the Autonomous Republic of Crimea, each oblast, Kyiv city and
+  Sevastopol city council, "other countries" with the CIS countries listed under it, and a last row whose label
+  the English edition leaves blank. The Ukrainian edition (`{bp_table_uk}?botton=cens_db&box=6.1W&k_t=00&p=<offset>`,
+  20 rows per page) labels that row «не вказали місце народження» (place of birth not stated); its pages for
+  Ukraine (00) are saved to read that label.
 - **Reference date**: 5 December 2001 (census day); permanent population.
 - **Download date**: {date}
 - **Licence**: no reuse licence is stated on the census website (footer "© 2003-2004, State Statistics Committee
@@ -102,6 +123,30 @@ def n_pages(html: str) -> int:
     return int(m.group(1))
 
 
+def save_pages(s: requests.Session, url: str, prefix: str, code: str, page_size: int, extra: dict,
+               page_re: str, lines: list[str]) -> int:
+    """Save every page of one territory's table (resuming saved pages); returns the number of pages."""
+    offset, pages = 0, None
+    while pages is None or offset < pages * page_size:
+        params = {"botton": "cens_db", "k_t": code, "p": str(offset), **extra}
+        path = OUT_DIR / f"{prefix}_{code}_p{offset:03d}.html"
+        if path.is_file() and b"</table>" in path.read_bytes() and re.search(page_re, path.read_bytes().decode("cp1251")):
+            content = path.read_bytes()
+        else:
+            content = get(s, url, params)
+            time.sleep(2)
+        text = content.decode("cp1251")
+        if pages is None:
+            m = re.search(page_re, text)
+            if not m:
+                raise ValueError(f"{path.name}: page count not found")
+            pages = int(m.group(1))
+        path.write_bytes(content)
+        lines.append(f"  - `{path.name}` ({len(content)} bytes, SHA-256 {hashlib.sha256(content).hexdigest()})")
+        offset += page_size
+    return pages
+
+
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     s = requests.Session()
@@ -127,8 +172,20 @@ def main() -> int:
             lines.append(f"  - `{path.name}` ({len(content)} bytes, SHA-256 {hashlib.sha256(content).hexdigest()})")
             offset += PAGE_SIZE
         print(code, TERRITORIES[code], pages, "pages", flush=True)
+    bp_select = get(s, BIRTHPLACE_SELECT).decode("cp1251")
+    if 'value="6.1W"' not in bp_select:
+        raise ValueError(f"table 6.1W not offered on {BIRTHPLACE_SELECT}")
+    for code in TERRITORIES:
+        pages = save_pages(s, BIRTHPLACE_TABLE, "birthplace", code, BIRTHPLACE_PAGE_SIZE["en"],
+                           {"box": "6.1W"}, PAGE_COUNT_RE, lines)
+        print(code, TERRITORIES[code], "place of birth:", pages, "pages", flush=True)
+    pages = save_pages(s, BIRTHPLACE_TABLE_UK, "birthplace_uk", "00", BIRTHPLACE_PAGE_SIZE["uk"],
+                       {"box": "6.1W", "rz": "", "rz_b": " "},
+                       PAGE_COUNT_RE, lines)
+    print("00 place of birth (Ukrainian edition):", pages, "pages", flush=True)
     (OUT_DIR / "SOURCE.md").write_text(
         SOURCE_MD.format(base=BASE, select=SELECT_PAGE, table=TABLE, n_terr=len(TERRITORIES),
+                         bp_select=BIRTHPLACE_SELECT, bp_table=BIRTHPLACE_TABLE, bp_table_uk=BIRTHPLACE_TABLE_UK,
                          date=dt.date.today().isoformat(), n_files=len(lines), files="\n".join(lines)),
         encoding="utf-8")
     return 0

@@ -25,6 +25,13 @@ Modes (rule 3: categories as published, gaps never estimated):
                     mother tongue was not recorded; a difference of official figures, as for Belarus, Q16 = B).
     Checked: "Total population" own-language cell = the sum of the nationalities' own-language cells, and each
     column of the territory rows adds up to the Ukraine row.
+  - culture/place_of_birth (table 6.1W, "distribution of the population by place of birth"): persons born in
+    the Autonomous Republic of Crimea, each oblast, Kyiv and Sevastopol (as published), each CIS country listed
+    under "other countries", "other countries (total minus the listed countries)" = "other countries" minus the
+    listed CIS countries (a difference of official figures, as for the mother tongue, Q16 = B), and "place of
+    birth not stated": the last row, whose label the English edition leaves blank and the Ukrainian edition
+    publishes as «не вказали місце народження» (checked on the Ukrainian pages for Ukraine, same figure).
+    Checked: the rows add up to "Total population" and the 27 territories add up to Ukraine.
 `category` = the English label as published by Ukrstat on its English census site (the table heading
 "Rusianian" is written "Russian").
 
@@ -66,6 +73,64 @@ RUSSIAN = "Russian"
 OWN_LANGUAGE = "language of their nationality: {}"
 OTHER_LANGUAGE = "other language"
 NOT_STATED = "not stated (total minus the published mother tongues)"
+
+
+BP_TOTAL_ROW = "Total population"
+BP_ABROAD_ROW = "other countries"
+BP_ABROAD_REST = "other countries (total minus the listed countries)"
+BP_NOT_STATED = "place of birth not stated"
+BP_NOT_STATED_UK = "не вказали місце народження"
+
+
+def table_rows(text: str, n_cells: int) -> list[list[str]]:
+    """Cells of every table row with `n_cells` cells whose second cell is a figure."""
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", text, flags=re.S | re.I):
+        cells = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+                 for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)]
+        if len(cells) == n_cells and re.fullmatch(r"[\dx-]+", cells[1]):
+            out.append(cells)
+    return out
+
+
+def parse_birthplace(code: str, prefix: str = "birthplace") -> list[tuple[str, int]]:
+    """[(row label, total)] of table 6.1W for one territory, in published order (all pages)."""
+    pages = sorted(RAW.glob(f"{prefix}_{code}_p*.html"))
+    if not pages:
+        raise FileNotFoundError(f"no {prefix} pages for territory {code}; run pipeline/download_ukrstat_ukraine.py")
+    rows, expected = [], None
+    for page in pages:
+        text = page.read_bytes().decode("cp1251")
+        m = re.search(r"<b>\d*</b>(?:&nbsp;|\s)*(?:of|із)(?:&nbsp;|\s)*<b>(\d+)</b>", text)
+        if not m:
+            raise ValueError(f"{page.name}: not a table page")
+        expected = int(m.group(1))
+        rows += [(re.sub(r"^.*:\s*", "", c[0]) if prefix != "birthplace" else c[0], cell(c[1]))
+                 for c in table_rows(text, 8)]
+    if len(pages) != expected:
+        raise ValueError(f"territory {code}: {len(pages)} place-of-birth pages saved, {expected} published")
+    return rows
+
+
+def birthplace(code: str, uk00: list[tuple[str, int]] | None = None) -> tuple[int, list[tuple[str, int]]]:
+    """(total, partition) of table 6.1W for one territory."""
+    rows = parse_birthplace(code)
+    labels = [r[0] for r in rows]
+    if labels[0] != BP_TOTAL_ROW or labels.count(BP_ABROAD_ROW) != 1 or labels[-1] != "":
+        raise ValueError(f"territory {code}: unexpected place-of-birth rows {labels}")
+    if uk00 is not None and (uk00[-1][0] != BP_NOT_STATED_UK or uk00[-1][1] != rows[-1][1]):
+        raise ValueError(f"the blank last row does not match the Ukrainian edition: {uk00[-1]} vs {rows[-1]}")
+    total = rows[0][1]
+    a = labels.index(BP_ABROAD_ROW)
+    domestic, countries = rows[1:a], rows[a + 1:-1]
+    abroad = rows[a][1]
+    rest = abroad - sum(v for _, v in countries)
+    if rest < 0:
+        raise ValueError(f"territory {code}: listed countries exceed 'other countries'")
+    items = [*domestic, *countries, (BP_ABROAD_REST, rest), (BP_NOT_STATED, rows[-1][1])]
+    if sum(v for _, v in items) != total:
+        raise ValueError(f"territory {code}: place-of-birth rows do not add up to the total")
+    return total, items
 
 
 def cell(text: str) -> int | None:
@@ -147,8 +212,16 @@ def main() -> int:
         return 1
     ukraine = parse_territory("00")
     check("00", ukraine)
+    bp_total, bp_ukraine = birthplace("00", parse_birthplace("00", "birthplace_uk"))
+    bp_sums: dict[str, int] = {}
     out, sums = [], None
     for code, rid in TERRITORY_ISO.items():
+        bp_tot, bp = birthplace(code)
+        if [c for c, _ in bp] != [c for c, _ in bp_ukraine]:
+            raise ValueError(f"territory {code}: place-of-birth rows differ from the Ukraine table")
+        for c, v in bp:
+            bp_sums[c] = bp_sums.get(c, 0) + v
+        out += frame(rid, "culture", "place_of_birth", bp, bp_tot)
         rows = parse_territory(code)
         check(code, rows)
         if list(rows) != list(ukraine):
@@ -161,6 +234,8 @@ def main() -> int:
         out += frame(rid, "language", "mother_tongue", mother_tongue(rows), total)
     if sums != [[c or 0 for c in v] for v in ukraine.values()]:
         raise ValueError("the 27 territories do not add up to the Ukraine table")
+    if bp_sums != dict(bp_ukraine) or sum(bp_sums.values()) != bp_total:
+        raise ValueError("place of birth: the 27 territories do not add up to the Ukraine table")
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)

@@ -1,4 +1,44 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,993656.0,0.49092317603860763,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,23610.0,0.011664697024193007,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,7727.0,0.003817582122233772,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,14654.0,0.00723991826313106,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,23132.0,0.011428537550344457,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,19781.0,0.009772950946021257,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2029.0,0.0010024426201646595,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,17770.0,0.008779401360436668,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5671.0,0.0028017999501990065,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,10086.0,0.0049830637096997315,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,8519.0,0.004208875643756892,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,12005.0,0.005931160007430624,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,8616.0,0.0042567992189939405,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,7536.0,0.0037232171441896863,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,10613.0,0.005243431999905141,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,15521.0,0.007668266095404475,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,8601.0,0.0042493883568438815,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,21506.0,0.010625200093278052,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,6046.0,0.0029870715039504838,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,11376.0,0.005620397854604813,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,29594.0,0.014621136964589913,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,21701.0,0.010721541301228819,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,10927.0,0.0053985660475797115,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2863.0,0.001414486555707945,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,14475.0,0.007151481974807021,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4318.0,0.0021333401842636764,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),6747.0,0.003333405795096578,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,6419.0,0.0031713549427486195,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,26817.0,0.01324913935187564,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,4479.0,0.002212883438007644,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,5850.0,0.0028902362385230447,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,27413.0,0.01354359760797132,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,4907.0,0.0024243400380226632,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,5817.0,0.0028739323417929148,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,379993.0,0.18773838273249358,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,9910.0,0.004896109593805705,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1982.0,0.000979221918761141,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,164707.0,0.08137472480998549,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),9941.0,0.004911425375582494,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,56741.0,0.028033315283766853,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,492227.0,0.24318842956914236,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,27.0,1.3339551870106361e-05,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,80.0,3.9524598133648476e-05,ukraine/ukrstat_census2001
@@ -224,6 +264,46 @@ UA-43,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-43,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,42.0,2.075041402016545e-05,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,language,mother_tongue,other language,3910.0,0.0019317647337820693,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),11058.0,0.005463287577023561,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,3648.0,0.002068092864626088,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,1560820.0,0.8848466844752441,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,1996.0,0.001131555196763616,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,4318.0,0.00244792351684634,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,7550.0,0.004280181230243137,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,14533.0,0.00823892368465212,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2916.0,0.001653113704289932,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1999.0,0.0011332559310272888,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,3286.0,0.0018628709301429071,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,6936.0,0.003932097617611444,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,4558.0,0.0025839822579401613,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,3256.0,0.0018458635875061792,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,4900.0,0.002777865963998857,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,2915.0,0.001652546792868708,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,8053.0,0.004565337675118938,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,2908.0,0.0016485784129201381,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,2680.0,0.0015193226088810075,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,2523.0,0.0014303175157487993,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,3513.0,0.0019915598227608134,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,2723.0,0.0015436997999936507,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,2616.0,0.001483040277922655,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,19378.0,0.010985609520483643,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,7178.0,0.004069290181547713,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2789.0,0.0015811159537944515,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,3227.0,0.0018294231562906759,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2936.0,0.0016644519327144172,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),260.0,0.0001473969695183067,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1094.0,0.0006202010948193366,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,4023.0,0.002280684647585184,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,681.0,0.0003860666778537187,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1109.0,0.0006287047661377005,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,5793.0,0.0032841178631521184,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,403.0,0.0002284653027533754,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,6898.0,0.003910554983604922,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,52613.0,0.02982691060487181,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,386.0,0.00021882780859256302,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,521.0,0.00029536085045783766,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1310.0,0.0007426539618037761,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4669.0,0.0026469094256960537,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,29.0,1.644043121550344e-05,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1674135.0,0.9490862521712707,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,9.0,5.102202791018309e-06,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Avars,11.0,6.236025633466822e-06,ukraine/ukrstat_census2001
@@ -412,6 +492,45 @@ UA-05,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-05,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,3.0,1.7007342636727696e-06,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,language,mother_tongue,other language,279.0,0.00015816828652156757,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),2011.0,0.00114005886808198,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,1442.0,0.0013639622630801332,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,3331.0,0.0031507339100692953,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,925344.0,0.8752665023353834,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,2939.0,0.002779948052144599,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2340.0,0.0022133645600606877,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,5686.0,0.0053782867044893466,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,1432.0,0.001354503440173891,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1041.0,0.0009846634645398187,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,1965.0,0.0018586587010766032,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,2404.0,0.002273901026660638,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1132.0,0.0010707387529866233,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1651.0,0.0015616516618205964,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,11412.0,0.010794408700603662,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,914.0,0.0008645364136305422,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1389.0,0.0013138305016770493,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,2000.0,0.001891764581248451,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,19864.0,0.018789005820959617,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1762.0,0.0016666445960798854,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,3468.0,0.003280319783884814,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,1764.0,0.001668536360661134,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1209.0,0.0011435716893646887,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,4174.0,0.0039481126810655175,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1738.0,0.0016439434211049041,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,825.0,0.0007803528897649861,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,2064.0,0.0019523010478484015,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),922.0,0.000872103471955536,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),71.0,6.715764263432002e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,322.0,0.00030457409758100063,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,4155.0,0.003930140917543657,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,269.0,0.0002544423361779167,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,369.0,0.00034903056524033925,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,2142.0,0.0020260798665170912,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,178.0,0.00016836704773111216,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,617.0,0.0005836093733151471,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,25997.0,0.02459010190935799,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,137.0,0.0001295858738155189,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,160.0,0.0001513411664998761,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,488.0,0.00046159055782462206,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),18097.0,0.01711763181342661,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1024955.0,0.9694867831867531,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,5.0,4.729411453121128e-06,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Avars,5.0,4.729411453121128e-06,ukraine/ukrstat_census2001
@@ -543,6 +662,46 @@ UA-07,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-07,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,1.0,9.458822906242255e-07,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,language,mother_tongue,other language,42.0,3.972705620621748e-05,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),44.0,4.161882078746593e-05,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,14318.0,0.004020527773596943,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,27261.0,0.007654952342228402,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,22138.0,0.006216402001109731,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,2554822.0,0.7173999725936925,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,51961.0,0.01459076991506291,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,18607.0,0.005224888970758368,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,6862.0,0.001926865594525927,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,39415.0,0.011067823871792394,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,8266.0,0.0023211120670870466,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,13682.0,0.0038419374911547264,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,70648.0,0.019838123072291998,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,20310.0,0.0057030953402538,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,14377.0,0.004037095111119098,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,27876.0,0.007827645775722055,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,13395.0,0.003761347222191022,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,36015.0,0.010113095946786835,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,9254.0,0.0025985447700004266,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,18773.0,0.005271502157685111,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,10702.0,0.0030051465451204416,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,29906.0,0.00839767450741655,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,25945.0,0.0072854164747850735,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,20080.0,0.005638510804150483,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,23150.0,0.006500573959964327,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,3414.0,0.0009586591576379357,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,18403.0,0.005167605295258035,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4493.0,0.001261644872661759,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),1091.0,0.0003063553429944311,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,11344.0,0.0031854216415479622,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,28469.0,0.00799416155793626,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,5177.0,0.001453713666986407,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,6540.0,0.0018364472439812828,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,23717.0,0.0066597888815755485,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,2919.0,0.0008196620038503615,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,7075.0,0.0019866764910042166,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,342251.0,0.09610487854737584,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,2560.0,0.0007188539670630098,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2364.0,0.0006638167102097481,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,7377.0,0.002071478794931181,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),15753.0,0.004423479118415466,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,514.0,0.00014433239807436994,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2825781.0,0.7934858913676871,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,12.0,3.3696279706078583e-06,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,75.0,2.1060174816299117e-05,ukraine/ukrstat_census2001
@@ -767,6 +926,46 @@ UA-12,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-12,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,9.0,2.527220977955894e-06,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,language,mother_tongue,other language,2453.0,0.0006888081176584231,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),11020.0,0.00309444168634155,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,11599.0,0.002403657355628763,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,34837.0,0.00721926125511158,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,5893.0,0.0012212046552909992,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,44638.0,0.009250319600013511,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,3592413.0,0.7444546884995595,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,17786.0,0.003685787544375651,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,4478.0,0.0009279746218213295,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,46002.0,0.009532980918495935,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5294.0,0.0010970740616172662,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,16002.0,0.0033160897495276716,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,16915.0,0.003505290470769939,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,56528.0,0.011714280799981266,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,16197.0,0.0033564995421259654,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,8841.0,0.0018321178274949472,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,12854.0,0.0026637306361972685,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,33304.0,0.006901578116377301,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,8362.0,0.0017328547984970873,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,36229.0,0.007507725005351707,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,6167.0,0.0012779855946342426,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,62570.0,0.012966362681411474,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,10260.0,0.002126176779787146,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,19530.0,0.004047196150998339,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,18037.0,0.0037378022004893523,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,3408.0,0.0007062388367947947,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,19459.0,0.004032482841898448,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4211.0,0.0008726442904175119,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),808.0,0.00016744160215087856,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,15517.0,0.003215583342296018,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,36048.0,0.007470216428632265,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,6634.0,0.0013747618671645153,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,9065.0,0.0018785372815565769,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,22097.0,0.00457915480535639,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,2925.0,0.0006061468889744057,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,7812.0,0.0016188784603993359,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,575635.0,0.11928867160163488,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,2521.0,0.0005224260878989664,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2725.0,0.0005647009478479506,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,8770.0,0.0018174045183950557,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),15808.0,0.0032758871866350103,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,7384.0,0.0015301841463887219,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2744149.0,0.568669189481103,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,37.0,7.667499108394191e-06,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,272.0,5.636647993197892e-05,ukraine/ukrstat_census2001
@@ -995,6 +1194,46 @@ UA-14,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-14,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,112.0,2.320972703081485e-05,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,language,mother_tongue,other language,3858.0,0.0007994922043293187,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),9129.0,0.0018917999827170425,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,2957.0,0.0021284207147088483,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,20763.0,0.014945011599425032,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,3122.0,0.00224718615871526,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,3012.0,0.002168009196044319,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,5008.0,0.003604711173237035,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,1199042.0,0.8630591243171887,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2089.0,0.0015036425001781482,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1672.0,0.0012034898325983072,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,2282.0,0.0016425620801371634,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,11672.0,0.008401395529956604,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,2086.0,0.0015014831284689406,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,3659.0,0.002633713694663401,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,4412.0,0.0031757159936744803,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1961.0,0.001411509307251962,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,2747.0,0.001977264695064324,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,3536.0,0.0025451794545858935,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,7497.0,0.005396269901309515,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,3054.0,0.002198240399973224,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,2411.0,0.0017354150636330853,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,3017.0,0.002171608148892998,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1837.0,0.001322255276604719,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,12096.0,0.008706586731524595,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,3988.0,0.0028705247921064886,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1387.0,0.0009983495202235957,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,4595.0,0.0033074376679361373,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),5839.0,0.004202857136687509,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),172.0,0.00012380397799456271,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1011.0,0.0007277082660029238,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,5579.0,0.004015711588556193,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,548.0,0.00039444523221523467,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,779.0,0.0005607168538242113,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,6400.0,0.00460665964630931,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,419.0,0.0003015922487193126,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,2117.0,0.0015237966361307514,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,48647.0,0.035015651845938904,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,392.0,0.00028215790333644525,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,478.0,0.00034405989233372657,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1304.0,0.0009386069029355218,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5695.0,0.00409920729464555,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,11.0,7.917696267094126e-06,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1254855.0,0.9032327953858545,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,9.0,6.478115127622467e-06,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Avars,12.0,8.637486836829956e-06,ukraine/ukrstat_census2001
@@ -1171,6 +1410,46 @@ UA-18,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-18,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,21.0,1.5115601964452423e-05,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,language,mother_tongue,other language,189.0,0.0001360404176800718,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),520.0,0.00037429109626263145,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,632.0,0.0005037405927241366,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,3153.0,0.0025131235583215235,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,1634.0,0.0013023926084038597,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,1658.0,0.0013215219980009787,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2432.0,0.0019384448125080703,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,3172.0,0.002528267658419243,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,1166097.0,0.9294468258763253,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,703.0,0.0005603317036156141,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,4197.0,0.003345252005796205,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,1938.0,0.0015446982099673685,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1152.0,0.0009182107006617175,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1147.0,0.0009142254111623177,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,11828.0,0.009427600839780203,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,739.0,0.0005890257880112927,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1195.0,0.0009524841903565559,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,1953.0,0.0015566540784655678,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,1891.0,0.0015072364886730102,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1698.0,0.0013534043139961773,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,2252.0,0.001794974390529677,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,1657.0,0.0013207249401010989,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,734.0,0.0005850404985118929,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,3534.0,0.0028168026181757894,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1643.0,0.0013095661295027794,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1107.0,0.0008823430951671191,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,1386.0,0.0011047222492336288,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),889.0,0.0007085844729932872,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),47.0,3.7461721294358266e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,443.0,0.00035309664964682365,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,1718.0,0.0013693454719937766,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,287.0,0.0002287556172655494,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,420.0,0.0003347643179495845,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,1753.0,0.0013972424984895753,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,155.0,0.00012354397448139428,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,793.0,0.0006320669146048108,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,22480.0,0.01791786158930157,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,153.0,0.00012194985868163435,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,234.0,0.00018651154857191136,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,439.0,0.0003499084180473038,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5243.0,0.004178974569070647,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,28.0,2.2317621196638965e-05,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1010127.0,0.8051297052320475,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.5941157997599261e-06,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,6.0,4.782347399279779e-06,ukraine/ukrstat_census2001
@@ -1324,6 +1603,46 @@ UA-21,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-21,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,2.0,1.5941157997599261e-06,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,language,mother_tongue,other language,999.0,0.0007962608419800831,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),12490.0,0.009955253169500739,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,16035.0,0.008322045245768914,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,12173.0,0.0063176960883532885,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,3828.0,0.001986703411337911,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,45536.0,0.023632843923375942,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,35266.0,0.018302790622842936,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,9032.0,0.0046875405462915385,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2319.0,0.0012035436810064303,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1378031.0,0.7151877974475948,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,6587.0,0.0034186038062912275,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,6477.0,0.0033615146278045058,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,8459.0,0.0043901578256288895,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,10546.0,0.0054732952392815065,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,8009.0,0.004156611186365029,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,5993.0,0.003110322242462931,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,8314.0,0.004314903908532756,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,11071.0,0.005745766318422678,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,3588.0,0.0018621452037305183,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,10120.0,0.005252204420778385,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,5670.0,0.0029426876547246484,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,11302.0,0.005865653593244793,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,31170.0,0.016176997213010105,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,8994.0,0.004667818830087035,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,6705.0,0.003479844925031529,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,3343.0,0.0017349920334646385,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,9683.0,0.005025404684426591,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2308.0,0.0011978347631577582,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),1039.0,0.0005392332404336701,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,5316.0,0.0027589642985037443,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,12276.0,0.0063711523191181275,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,3286.0,0.0017054094591578827,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,4301.0,0.002232186878830814,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,15284.0,0.007932281854464113,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1767.0,0.0009170598035094275,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,4225.0,0.002192743446421806,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,200287.0,0.10394745719609094,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1538.0,0.0007982105137507072,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1210.0,0.0006279809633539373,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5848.0,0.003035068325366798,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),9356.0,0.004855694126561519,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,518.0,0.0002688381314192889,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1364095.0,0.7079551175258588,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,5.0,2.5949626584873442e-06,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,35.0,1.816473860941141e-05,ukraine/ukrstat_census2001
@@ -1552,6 +1871,45 @@ UA-23,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-23,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,25.0,1.2974813292436721e-05,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,language,mother_tongue,other language,5431.0,0.0028186484396489535,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),1646.0,0.0008542617071740338,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,1226.0,0.0008718972441362065,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,4302.0,0.0030594632498156284,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,2151.0,0.0015297316249078142,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,2119.0,0.0015069741111946343,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2302.0,0.0016371186427418822,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,3362.0,0.0023909612844909677,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,3590.0,0.002553108569697375,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1438.0,0.0010226657724860238,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,1267950.0,0.9017309222695784,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,2220.0,0.0015788025138518584,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1644.0,0.0011691672670146197,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1724.0,0.0012260610512975694,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,21418.0,0.01523188839715275,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1332.0,0.0009472815083111151,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,2202.0,0.0015660014123881948,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,1914.0,0.0013611837889695754,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,2496.0,0.0017750860696280355,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1855.0,0.0013192246230608999,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,18810.0,0.013377151029528585,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,1929.0,0.0013718513735226285,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1079.0,0.0007673549155162862,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,5653.0,0.004020257031893944,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1639.0,0.0011656114054969353,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,4202.0,0.0029883460194619414,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,1847.0,0.0013135352446326048,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),819.0,0.0005824501165966992,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),66.0,4.693737203343363e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,373.0,0.00026526726921925374,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,1813.0,0.001289355386312351,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,168.0,0.0001194769469941947,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,274.0,0.00019486121116910326,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,3192.0,0.002270061992889699,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,122.0,8.676302103149853e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,1168.0,0.0008306492505310679,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,25789.0,0.018340422535912424,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,132.0,9.387474406686726e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,221.0,0.00015716907908164897,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,480.0,0.0003413627056976991,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),11108.0,0.007899701947687588,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1371242.0,0.9751893318465091,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,7.111723035368732e-07,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,8.0,5.689378428294985e-06,ukraine/ukrstat_census2001
@@ -1712,6 +2070,46 @@ UA-26,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-26,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,3.0,2.13351691061062e-06,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,language,mother_tongue,other language,91.0,6.471667962185546e-05,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),3173.0,0.0022565497191224986,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,4915.0,0.0026989760364974046,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,32893.0,0.01806254705361325,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,5429.0,0.002981229074698761,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,8706.0,0.004780729475838536,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,13027.0,0.007153522040173284,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,57244.0,0.03143442202100863,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,3654.0,0.002006522571182404,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,4044.0,0.0022206834367437442,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,4406.0,0.0024194686504186297,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,1325349.0,0.727789459002197,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,8795.0,0.004829602083620483,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,7474.0,0.004104200792834507,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,6602.0,0.0036253590626563305,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,4066.0,0.002232764306083102,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,5753.0,0.0031591473322420283,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,13188.0,0.007241932038520401,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,10326.0,0.0056703207635548725,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,10959.0,0.006017920322273664,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,4343.0,0.0023848734336741053,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,6516.0,0.0035781338461479324,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,3497.0,0.0019203090945333517,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,16545.0,0.009085362873621477,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,34259.0,0.018812659213502458,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2610.0,0.0014332304079874316,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,42477.0,0.02332541304217706,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),45686.0,0.02508757257444973,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),318.0,0.0001746234749961698,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,2844.0,0.0015617269273242357,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,10563.0,0.005800464674165225,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,1406.0,0.0007720773768698577,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1708.0,0.0009379147650737674,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,9291.0,0.005101970774180546,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1160.0,0.0006369912924388584,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,3236.0,0.0017769860537346085,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,94592.0,0.05194334511584181,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1012.0,0.0005557199896104524,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1150.0,0.0006314999881936959,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,2756.0,0.001513403449966805,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),6716.0,0.003687959931051184,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1546.0,0.0008489556363021338,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1684803.0,0.9251765866162638,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.0982608490325145e-06,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,15.0,8.236956367743859e-06,ukraine/ukrstat_census2001
@@ -1929,6 +2327,45 @@ UA-32,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-32,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,23.0,1.2629999763873917e-05,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,language,mother_tongue,other language,455.0,0.00024985434315489706,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),1570.0,0.0008621347664905239,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,3256.0,0.0028924122149339435,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,10497.0,0.009324831394398528,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,2356.0,0.002092912524073824,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,18738.0,0.01664558356370769,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,9029.0,0.008020758565306688,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,6129.0,0.005444592894757414,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,4376.0,0.00388734516355987,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,2876.0,0.002554845678793004,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5202.0,0.0046211082131714905,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,4443.0,0.003946863473879457,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,874011.0,0.7764128047870488,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,3936.0,0.003496478648028256,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,4520.0,0.004015265114097489,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,12168.0,0.010809235820428816,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,9185.0,0.008159338511722443,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,11089.0,0.009850724524386517,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,8493.0,0.007544612082749994,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,2927.0,0.0026001506612750775,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,3195.0,0.0028382239025534243,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,4059.0,0.003605743605779139,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,3215.0,0.0028559905623503157,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,4432.0,0.003937091810991167,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,18607.0,0.01652921194203805,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1991.0,0.0017686709827805533,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,3309.0,0.002939493863395706,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1581.0,0.0014044544569442765,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),234.0,0.00020786991962363108,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1665.0,0.001479074428091221,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,6292.0,0.00558939117210208,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,1962.0,0.0017429093260750606,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1953.0,0.0017349143291664594,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,6530.0,0.005800814423685089,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,739.0,0.0006564780794951426,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,7779.0,0.0069103423280009665,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,57733.0,0.05128612850269698,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,563.0,0.000500131473282497,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,622.0,0.000552543119683327,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1804.0,0.0016025527136796173,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4208.0,0.003738105221265981,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1014616.0,0.9013168648241456,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,8.883329898445772e-07,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,26.0,2.3096657735959007e-05,ukraine/ukrstat_census2001
@@ -2081,6 +2518,46 @@ UA-35,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-35,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,6.0,5.329997939067464e-06,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,language,mother_tongue,other language,228.0,0.0002025399216845636,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),135.0,0.00011992495362901793,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,5629.0,0.002215975097935549,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,11910.0,0.004688623808209697,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,3297.0,0.0012979338955220296,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,10128.0,0.003987101757308801,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,45196.0,0.01779236285775361,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,12992.0,0.005114576029912711,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2115.0,0.0008326145553621755,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,7008.0,0.002758847661455379,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,4292.0,0.0016896367241675922,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,6507.0,0.002561618397986608,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,6100.0,0.0024013942258672674,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1906083.0,0.7503699524956982,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,6587.0,0.0025931120927520806,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,3785.0,0.001490045433591411,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,7153.0,0.0028159299832177975,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,15668.0,0.006168040119817762,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,3808.0,0.0014990998708364844,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,14830.0,0.005838143667149439,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,3116.0,0.0012266794111151485,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,24130.0,0.009499285683635601,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,3330.0,0.0013109250446127869,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,16726.0,0.0065845442330911335,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,7544.0,0.0029698554163840435,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1763.0,0.0006940422983940972,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,13275.0,0.00522598497514557,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2127.0,0.0008373386095769964,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),393.0,0.00015471277553538298,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,6043.0,0.0023789549683468684,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,17541.0,0.006905386248514383,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,3293.0,0.001296359210783756,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,4617.0,0.0018175798591523237,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,11557.0,0.004549657880057051,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1558.0,0.0006133397055575742,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,4009.0,0.0015782277789347337,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,322561.0,0.12698297096556913,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1264.0,0.0004976003772944633,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1304.0,0.0005133472246771995,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,3569.0,0.0014050124577246357,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),7903.0,0.003111183371644101,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,9480.0,0.0037320028297084746,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1472376.0,0.5796320040500892,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,4.0,1.574684738273618e-06,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,93.0,3.661142016486162e-05,ukraine/ukrstat_census2001
@@ -2293,6 +2770,46 @@ UA-09,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-09,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,29.0,1.1416464352483731e-05,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,language,mother_tongue,other language,679.0,0.00026730273432194664,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),14211.0,0.005594461203901596,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,2320.0,0.0008902682930947415,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,12292.0,0.004716887008069208,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,18221.0,0.006992059727792795,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,5424.0,0.0020813858714421886,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,6912.0,0.002652385535289161,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,10564.0,0.004053790624246918,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,8097.0,0.0031071130901672937,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,2822.0,0.0010829039323764485,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,28825.0,0.011061199805368932,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,5697.0,0.002186145890414113,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,3256.0,0.001249445500998482,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,3976.0,0.0015257356609244361,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,2248143.0,0.8626941513977979,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,2947.0,0.0011308709740302598,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,4348.0,0.0016684855768861792,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,5387.0,0.0020671876271126603,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,11907.0,0.004569148519775468,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,4658.0,0.0017874438401876318,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,33024.0,0.012672508668603767,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,5035.0,0.0019321124378155273,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,2365.0,0.0009075364280901136,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,14536.0,0.005577991339838432,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,4461.0,0.0017118477825412248,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,3572.0,0.0013707061822993173,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,4138.0,0.0015879009469077759,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2641.0,0.0010134476560617295,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),183.0,7.022374898118004e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1233.0,0.0004731468988731966,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,5974.0,0.002292440854718959,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,595.0,0.00022832311827214273,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1054.0,0.00040445809522493857,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,4365.0,0.0016750090945510975,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,439.0,0.00016846025028818598,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,1836.0,0.0007045399078111833,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,72241.0,0.02772149644890397,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,377.0,0.00014466859762789547,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,569.0,0.00021834597360814994,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1328.0,0.0005096018505300933,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),58358.0,0.022394084934665052,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1836.0,0.0007045399078111833,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2471033.0,0.9482251427115423,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,3.83736333230492e-07,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,12.0,4.604835998765904e-06,ukraine/ukrstat_census2001
@@ -2487,6 +3004,46 @@ UA-46,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-46,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,5.0,1.91868166615246e-06,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,language,mother_tongue,other language,508.0,0.00019493805728108994,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),7516.0,0.002884162280560378,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,6691.0,0.005298127562061574,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,13394.0,0.010605757071626472,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,3694.0,0.0029250161731064796,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,10094.0,0.007992721508212454,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,10018.0,0.007932542507358071,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,10407.0,0.00824056397225748,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2817.0,0.002230582176405239,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,4877.0,0.0038617498311424745,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,6625.0,0.0052458668507932935,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,4990.0,0.00395122650346544,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,26267.0,0.020798971255816975,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,5069.0,0.004013780991195654,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,12011.0,0.009510657621868415,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,879267.0,0.6962290729504101,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,29370.0,0.02325601651438476,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,5001.0,0.003959936622010152,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,8199.0,0.00649220563164592,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,4157.0,0.0032916329809430525,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,10235.0,0.008104369391376508,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,4520.0,0.0035790668929185946,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,15651.0,0.012392915031209938,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,12956.0,0.010258935987755157,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,8308.0,0.006578514988134443,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2164.0,0.0017135178664327076,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,4969.0,0.003934598095334623,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1678.0,0.0013286889925480977,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),936.0,0.0007411519052592488,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,3303.0,0.002615411050289849,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,7803.0,0.006178641364036237,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,2204.0,0.00174519102477712,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,3010.0,0.0023834051654170285,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,9259.0,0.007331544327772847,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1062.0,0.0008409223540441476,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,15853.0,0.01255286448084922,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,101197.0,0.08013071512448738,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,913.0,0.0007229398392112116,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,671.0,0.000531317231227517,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,4145.0,0.0032821310334397286,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),7996.0,0.006331464353048027,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1118.0,0.0008852647757263249,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1034446.0,0.8191042989185991,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,32.0,2.5338526675529873e-05,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Avars,43.0,3.4048645220243265e-05,ukraine/ukrstat_census2001
@@ -2662,6 +3219,46 @@ UA-48,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-48,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,7.0,5.54280271027216e-06,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,language,mother_tongue,other language,285.0,0.00022567125320393792,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),1445.0,0.001144192845191896,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,9736.0,0.003964708555642339,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,43707.0,0.017798430242549273,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,4777.0,0.0019452971210254164,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,10370.0,0.004222886988702861,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,16289.0,0.006633231066439817,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,13308.0,0.005419303765251463,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2922.0,0.0011899012324966018,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,7926.0,0.0032276376347597758,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,7713.0,0.0031408994545675186,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,7496.0,0.003052532388362261,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,21940.0,0.008934439781305764,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,9323.0,0.0037965260748000747,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,11420.0,0.004650469567115398,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,37128.0,0.015119319972667293,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1856999.0,0.7562099243138114,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,7474.0,0.00304357351529076,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,4905.0,0.0019974214734414207,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,6515.0,0.002653048093673977,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,4796.0,0.001953034329587167,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,8293.0,0.003377087926452539,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,10000.0,0.0040722150325003485,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,18679.0,0.0076064904592074,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,11093.0,0.004517308135552636,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,5123.0,0.0020861957611499286,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,6804.0,0.002770735108113237,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4126.0,0.0016801959224096437,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),1380.0,0.0005619656744850481,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,4977.0,0.002026741421675423,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,13699.0,0.005578527373022227,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,3992.0,0.001625628240974139,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,5778.0,0.002352925845778701,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,14231.0,0.005795169212751246,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1555.0,0.0006332294375538042,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,58717.0,0.023910825006332296,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,177014.0,0.07208390717630166,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1481.0,0.0006030950463133016,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1647.0,0.0006706938158528074,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,4866.0,0.0019815398348146693,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),17466.0,0.007112530775765108,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1.0,4.072215032500348e-07,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1542341.0,0.628074420544162,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,12.0,4.886658039000418e-06,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,410.0,0.00016696081633251427,ukraine/ukrstat_census2001
@@ -2896,6 +3493,45 @@ UA-51,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-51,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,23.0,9.366094574750802e-06,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,language,mother_tongue,other language,5728.0,0.0023325647706161994,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),34665.0,0.014116333410162456,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,5137.0,0.0031686268317370945,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,7570.0,0.004669360544335178,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,3109.0,0.0019177069923828358,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,16328.0,0.010071508450185571,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,16991.0,0.010480463013051387,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,12187.0,0.00751723869931477,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,8277.0,0.005105455379849705,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,4343.0,0.002678868275303524,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,3566.0,0.00219959573330241,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,10755.0,0.006633946189474879,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,18176.0,0.011211399901431465,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,10049.0,0.006198468178338731,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,6572.0,0.004053769814712125,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,3704.0,0.002284717497518824,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,5056.0,0.00311866405708833,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,1260514.0,0.7775157644890505,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,8152.0,0.005028352332552228,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,18497.0,0.011409400526891385,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,2520.0,0.0015543974335171264,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,22309.0,0.013760735057275228,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,2958.0,0.0018245665112474841,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,6028.0,0.003718217352873507,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,13207.0,0.008146399565262178,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1486.0,0.0009166010262724008,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,12564.0,0.007749781489963959,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4059.0,0.0025036901518436573,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),329.0,0.00020293522048695818,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,2299.0,0.001418079245895188,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,7670.0,0.004731042982173158,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,1732.0,0.0010683398233538345,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,2392.0,0.0014754439130845105,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,9984.0,0.006158374593744044,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1047.0,0.0006458151241636633,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,3704.0,0.002284717497518824,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,96700.0,0.05964691738932783,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,984.0,0.0006069551883257351,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1019.0,0.0006285440415690285,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,2601.0,0.0016043602081658912,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),6632.0,0.004090779277414914,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1481167.0,0.9136199140516911,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,6.168243783798121e-07,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,23.0,1.4186960702735678e-05,ukraine/ukrstat_census2001
@@ -3066,6 +3702,46 @@ UA-53,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-53,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,17.0,1.0486014432456806e-05,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,language,mother_tongue,other language,196.0,0.00012089757816244316,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),129.0,7.957034481099575e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,1575.0,0.0013444933394226788,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,4211.0,0.0035947056840056513,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,17999.0,0.015364784518265902,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,2337.0,0.0019949720217338415,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2954.0,0.0025216719521616465,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,11200.0,0.009560841524783493,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,1696.0,0.001447784573752929,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1106.0,0.00094413310057237,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,2592.0,0.0022126518957356085,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,3579.0,0.003055201055107154,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1690.0,0.0014426626943646523,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1783.0,0.0015220518248829438,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,9192.0,0.007846719222840167,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1446.0,0.001234372932574726,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1611.0,0.0013752246157523402,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,2560.0,0.0021853352056647986,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,1015997.0,0.8673023488085229,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1886.0,0.0016099774210483633,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,8942.0,0.007633307581661965,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,2029.0,0.0017320488798022954,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1386.0,0.0011831541386919573,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,15491.0,0.01322383893396617,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,2067.0,0.0017644874492613823,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,952.0,0.000812671529606597,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,2393.0,0.002042776229357759,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1207.0,0.001030351403608364,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),79.0,6.743807861231215e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,495.0,0.00042255504953284193,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,4090.0,0.003491414449675401,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,253.0,0.00021597258087234142,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,404.0,0.00034487321214397604,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,2791.0,0.0023825275621134584,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,200.0,0.00017072931294256238,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,698.0,0.0005958453021695428,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,28183.0,0.02405832113330118,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,133.0,0.00011353499310680399,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,230.0,0.00019633870988394674,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,526.0,0.0004490180930389391,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),13286.0,0.01134154825877442,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,196.0,0.00016731472668371115,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1123401.0,0.9589874044449377,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,5.0,4.26823282356406e-06,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Avars,19.0,1.6219284729543428e-05,ukraine/ukrstat_census2001
@@ -3207,6 +3883,46 @@ UA-56,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-56,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,3.0,2.560939694138436e-06,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,language,mother_tongue,other language,58.0,4.9511500753343096e-05,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),283.0,0.00024158197781372578,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,3800.0,0.002930373553224452,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,3718.0,0.0028671391765496086,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,1609.0,0.0012407818545100376,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,3911.0,0.003015971307016008,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,10830.0,0.008351564626689689,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,4862.0,0.0037493358462571806,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,4007.0,0.0030900017967816786,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1989.0,0.0015338192098324828,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,1553.0,0.0011975974021467299,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,4718.0,0.0036382901116086747,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,2066.0,0.001593197831832031,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,5580.0,0.00430302221762959,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,2410.0,0.0018584737534923497,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1282.0,0.000988615498745723,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1987.0,0.0015322769079623647,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,11705.0,0.009026321694866371,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,2917.0,0.0022494472775672963,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1078197.0,0.8314526247278801,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,1224.0,0.0009438887445122971,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,12850.0,0.009909289515509002,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1444.0,0.0011135419502252917,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,2882.0,0.002222456994840229,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,2563.0,0.001976459846556387,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,604.0,0.00046577516477567605,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,24110.0,0.01859244904427409,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2201.0,0.001697303208065005,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),269.0,0.00020743960153088884,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1278.0,0.0009855308950054867,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,5244.0,0.004043915503449744,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,715.0,0.0005513729185672324,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1329.0,0.001024859592693499,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,5599.0,0.004317674085395712,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,480.0,0.0003701524488283518,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,1384.0,0.0010672728941217477,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,70416.0,0.05430136424311921,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,724.0,0.000558313276982764,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,524.0,0.00040408308997095073,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1497.0,0.0011544129497834223,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4153.0,0.0032025898333003025,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,8132.0,0.0062709994039003274,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1152034.0,0.8883920963198364,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.5423018701181326e-06,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,24.0,1.8507622441417592e-05,ukraine/ukrstat_census2001
@@ -3387,6 +4103,46 @@ UA-59,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-59,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,1.0,7.711509350590663e-07,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,language,mother_tongue,other language,207.0,0.00015962824355722672,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),10811.0,0.008336912758923566,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,1681.0,0.001476504172156346,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,5008.0,0.00439877031181379,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,2552.0,0.0022415458937198067,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,2110.0,0.0018533157663592446,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2172.0,0.0019077733860342555,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,3058.0,0.002685990338164251,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,1639.0,0.0014396135265700484,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1084.0,0.0009521299956082564,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,9878.0,0.008676328502415459,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,1890.0,0.0016600790513833991,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1185.0,0.0010408432147562582,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1217.0,0.0010689503732981994,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,15816.0,0.013891963109354413,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1765.0,0.0015502854633289416,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,1949.0,0.0017119016249451033,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,1482.0,0.0013017127799736495,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,5259.0,0.004619235836627141,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1341.0,0.0011778656126482214,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,996420.0,0.8752042160737813,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,1419.0,0.0012463768115942029,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1357.0,0.001191919191919192,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,14640.0,0.012859025032938077,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1504.0,0.0013210364514712341,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2710.0,0.002380324989020641,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,1415.0,0.0012428634167764602,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),881.0,0.0007738252086078173,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),149.0,0.00013087395696091347,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,241.0,0.0002116820377689943,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,1225.0,0.0010759771629336847,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,152.0,0.00013350900307422046,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,270.0,0.00023715415019762845,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,1641.0,0.0014413702239789196,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,120.0,0.00010540184453227932,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,740.0,0.0006499780412823891,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,17309.0,0.015203337725076855,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,103.0,9.046991655687307e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,103.0,9.046991655687307e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,306.0,0.00026877470355731223,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),30764.0,0.027021519543258675,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3945.0,0.0034650856389986827,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1113516.0,0.9780553359683795,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,7.0,6.148440931049627e-06,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Avars,4.0,3.513394817742644e-06,ukraine/ukrstat_census2001
@@ -3533,6 +4289,46 @@ UA-61,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-61,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,6.0,5.270092226613966e-06,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,language,mother_tongue,other language,89.0,7.817303469477383e-05,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),3567.0,0.0031330698287220025,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,11698.0,0.004039625486866728,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,12826.0,0.004429153401825325,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,5917.0,0.002043294922703918,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,19686.0,0.006798090898825304,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,47348.0,0.016350503295620263,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,15109.0,0.005217533038217592,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,6578.0,0.00227155551826033,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,9984.0,0.003447736438782477,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5594.0,0.0019317545711687876,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,9020.0,0.003114842015005803,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,8563.0,0.0029570279572610526,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,31005.0,0.01070683776887527,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,9005.0,0.0031096621225196516,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,4945.0,0.0017076378896012968,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,7303.0,0.0025219169884243215,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,42568.0,0.014699844223366633,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,9809.0,0.0033873043597773753,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,50249.0,0.017352294502441974,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,3835.0,0.0013243258456260814,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,2117886.0,0.7313614518617052,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,4847.0,0.0016737959253584399,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,10621.0,0.003667709206361046,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,8845.0,0.0030544099360007015,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,2284.0,0.0007887249625580105,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,15611.0,0.005390886773420797,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4725.0,0.0016316661331377406,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),894.0,0.0003087215921746328,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,9720.0,0.003356570331026209,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,16451.0,0.005680960752645285,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,5066.0,0.0017494223556562528,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,6783.0,0.0023423473822377344,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,15711.0,0.005425419389995141,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1794.0,0.0006195151413437263,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,4283.0,0.0014790319678791414,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,308182.0,0.10642330841114395,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1919.0,0.0006626809120616559,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2121.0,0.0007324367975418303,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5476.0,0.0018910060836110618,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),16515.0,0.005703061627252865,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,25037.0,0.008645931211718437,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2048699.0,0.707469370432414,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,6.0,2.071956994460623e-06,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,167.0,5.766946967915401e-05,ukraine/ukrstat_census2001
@@ -3743,6 +4539,46 @@ UA-63,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-63,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,462.0,0.00015954068857346797,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,language,mother_tongue,other language,1036.0,0.0003577579077102009,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),29073.0,0.010039667616658948,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,15763.0,0.01344175651003804,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,17453.0,0.014882888813658183,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,7398.0,0.00630857797762237,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,12371.0,0.010549259010701048,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,12417.0,0.010588485097071772,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,11180.0,0.009533644470102473,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,3248.0,0.002769702794176461,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,11190.0,0.009542171880183066,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5870.0,0.005005589717307828,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,5793.0,0.004939928659687265,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,8816.0,0.007517764727050394,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,5656.0,0.004823103141583148,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,12233.0,0.01043158075158887,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,23685.0,0.020197170775883462,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,11092.0,0.009458603261393259,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,6619.0,0.005644292732344211,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,9875.0,0.008420817454585146,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,6923.0,0.005903525998794224,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,7731.0,0.0065925407333061025,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,4466.0,0.003808341341992634,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,785033.0,0.6694298317797813,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,17372.0,0.014813816792005382,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,6270.0,0.005346686120531531,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,3386.0,0.0028873810532886383,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,7444.0,0.006347804063993096,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1687.0,0.0014385740805959637,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),1171.0,0.000998559720437388,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,2720.0,0.0023194555419211744,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,8582.0,0.0073182233311645285,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,3092.0,0.0026366751969192173,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,2467.0,0.0021037120668821827,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,10184.0,0.008684314426075456,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1389.0,0.0011844572601943056,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,6045.0,0.005154819393718198,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,98021.0,0.08358652635097626,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1365.0,0.0011639914760008835,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,591.0,0.0005039699357630199,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,9055.0,0.007721569827976556,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5282.0,0.004504178004568986,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1754.0,0.0014957077281359337,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,961584.0,0.8199821094936509,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,17.0,1.449659713700734e-05,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Avars,34.0,2.899319427401468e-05,ukraine/ukrstat_census2001
@@ -3938,6 +4774,46 @@ UA-65,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-65,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,6.0,5.116446048355532e-06,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,language,mother_tongue,other language,1636.0,0.0013950842891849416,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),2074.0,0.0017685848507148954,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,3225.0,0.0022605420113847204,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,17066.0,0.0119622976639664,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,2643.0,0.0018525930344464546,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,3367.0,0.0023600759542115827,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,5379.0,0.0037703737920119105,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,12330.0,0.008642630387712746,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,2438.0,0.0017088996662809142,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1648.0,0.0011551544913990758,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,5025.0,0.003522239878204099,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,4447.0,0.00311709467430321,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1983.0,0.001389970483279349,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,4016.0,0.002814988129525903,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,5713.0,0.00400448884063284,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,2534.0,0.0017761902191779477,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,3726.0,0.0026117145843161144,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,2490.0,0.0017453487157668075,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,9221.0,0.00646339779441194,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,2204.0,0.001544878943594395,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,11452.0,0.008027202206008626,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,2690.0,0.0018855373676356273,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,2311.0,0.0016198798723442136,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,1238606.0,0.8681925266831575,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,2928.0,0.0020523618633595227,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,5437.0,0.0038110285010538683,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,2588.0,0.0018140411551825291,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),2257.0,0.0015820289363396322,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),194.0,0.00013598299231275528,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,911.0,0.0006385593092624745,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,3463.0,0.002427366507108616,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,791.0,0.0005544461181411826,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,808.0,0.0005663621535500323,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,5835.0,0.00409000391827282,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,347.0,0.00024322731099240248,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,2272.0,0.0015925430852297938,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,43876.0,0.030754586446981702,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,356.0,0.00024953580032649936,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,425.0,0.0002979008852212422,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1181.0,0.0008278139892853813,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5708.0,0.0040009841243361195,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,2758.0,0.001933201509271026,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1339331.0,0.9387950364805919,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,15.0,1.0514148890161491e-05,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Avars,11.0,7.710375852785094e-06,ukraine/ukrstat_census2001
@@ -4092,6 +4968,46 @@ UA-68,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-68,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,1.0,7.009432593440993e-07,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,language,mother_tongue,other language,2580.0,0.0018084336091077763,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),687.0,0.00048154801916939626,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,3968.0,0.0028377051489902475,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,18355.0,0.013126531756480845,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,2280.0,0.0016305362247222188,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,9017.0,0.006448484709789582,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,11123.0,0.007954585275256684,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,9410.0,0.00672953766431407,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,4241.0,0.003032940407476724,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,3113.0,0.0022262540647194156,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,2681.0,0.001917310358982574,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,19035.0,0.013612832034029578,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,24901.0,0.017807887075354373,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,6002.0,0.004292315096834543,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,4386.0,0.003136636790189321,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,4486.0,0.003208151536887664,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,5760.0,0.004119249409824553,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,13070.0,0.009346977393473422,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,3854.0,0.0027561783377541365,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,5300.0,0.0037902815750121754,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,2263.0,0.0016183787177835006,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,4703.0,0.003363338537223068,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,2825.0,0.002020291594228188,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,5222.0,0.0037345000725874677,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1115499.0,0.7977462842725485,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,1457.0,0.0010419698593948565,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,7482.0,0.005350733347970018,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),4971.0,0.003554998058374627,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),228.0,0.00016305362247222188,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1633.0,0.0011678358135839401,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,5077.0,0.0036308036898748705,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,1164.0,0.0008324316515687118,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1610.0,0.0011513874218433212,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,7476.0,0.0053464424631681174,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,844.0,0.0006035844621340143,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,2780.0,0.0019881099582139336,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,68777.0,0.04918569733671932,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,722.0,0.000516336471162036,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,740.0,0.0005292091255677377,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1955.0,0.0013981132979526043,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5016.0,0.0035871796943888813,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,4887.0,0.003494925671148019,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1301183.0,0.9305377265318995,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,7.151474669834294e-07,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,17.0,1.2157506938718299e-05,ukraine/ukrstat_census2001
@@ -4273,6 +5189,46 @@ UA-71,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-71,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,13.0,9.29691707078458e-06,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,language,mother_tongue,other language,474.0,0.0003389798993501455,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),5795.0,0.004144279571168973,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,962.0,0.0010467580965977097,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,7147.0,0.0077766945076755,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,1127.0,0.0012262956079684187,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,1442.0,0.0015690490387670452,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,2128.0,0.002315489843617387,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,2688.0,0.0029248292761482786,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,1200.0,0.0013057273554233386,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,947.0,0.001030436504654918,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,9911.0,0.010784219849667258,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,1709.0,0.001859573375348738,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1251.0,0.0013612207680288304,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,1099.0,0.0011958286363418743,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,3235.0,0.003520023328995417,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,819.0,0.0008911589200764285,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,2290.0,0.0024917630365995378,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,1410.0,0.0015342296426224227,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,1246.0,0.0013557802373812332,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,1128.0,0.0012273837140979382,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,6644.0,0.007229377124527218,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,1213.0,0.0013198727351070914,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,998.0,0.00108592991726041,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,9543.0,0.0103837967940041,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,1367.0,0.0014874410790530865,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,816622.0,0.8885714037004313,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,925.0,0.0010064981698054902,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),784.0,0.0008530752055432479,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),66.0,7.181500454828363e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,537.0,0.000584312991551944,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,1543.0,0.0016789477578485095,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,233.0,0.0002535287281780316,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,297.0,0.0003231675204672763,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,2006.0,0.002182740895816014,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,142.0,0.00015451107039176173,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,6492.0,0.007063984992840262,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,23009.0,0.025036233934112997,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,164.0,0.0001784494052411896,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,234.0,0.00025461683430755104,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,465.0,0.0005059693502265437,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),2933.0,0.003191415277880543,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1072.0,0.001166449770844849,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,689056.0,0.7497660571821533,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,3.0,3.2643183885583464e-06,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Avars,4.0,4.352424518077795e-06,ukraine/ukrstat_census2001
@@ -4412,6 +5368,46 @@ UA-77,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-77,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: Chuvashs,14.0,1.5233485813272284e-05,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,language,mother_tongue,other language,218.0,0.00023720713623523985,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),5608.0,0.006102099174345069,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,2902.0,0.002347772973104165,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,5227.0,0.004228742015994305,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,1842.0,0.0014902128933348975,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,4250.0,0.003438330508508857,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,6158.0,0.004981938652093539,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,6574.0,0.005318490532455818,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,3253.0,0.0026317386221598378,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,1973.0,0.0015961943748912882,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,1678.0,0.0013575337866536144,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,11721.0,0.009482511032995838,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,2417.0,0.0019553987856625664,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,4723.0,0.003820996468632313,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,2786.0,0.002253926775695453,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,1629.0,0.0013178918584378654,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,2330.0,0.001885014137606032,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,7091.0,0.0057367533260791305,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,2623.0,0.0021220566879573484,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,12235.0,0.009898346769789615,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,1529.0,0.00123698996412001,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,4505.0,0.0036446303390193883,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,1833.0,0.0014829317228462905,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,3721.0,0.0030103594875674016,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,4480.0,0.0036244048654399245,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,766.0,0.0006197085104747728,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,1053321.0,0.8521566422477782,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),5411.0,0.004377601501539158,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),208.0,0.00016827594018113933,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,1064.0,0.000860796155541982,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,8842.0,0.007153345495584779,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,612.0,0.0004951195932252754,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,823.0,0.0006658225902359503,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,4820.0,0.003899471306120633,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,499.0,0.0004037004526460987,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,1312.0,0.0010614328534502635,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,51403.0,0.04158600073620724,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,479.0,0.00038752007378252764,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,478.0,0.0003867110548393491,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1223.0,0.0009894301675073722,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4091.0,0.0033096964965434665,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3233.0,0.002615558243296267,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1155354.0,0.9347032720771157,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,7.0,5.663132602249882e-06,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Avars,13.0,1.0517246261321208e-05,ukraine/ukrstat_census2001
@@ -4576,6 +5572,46 @@ UA-74,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-74,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,2.0,1.618037886357109e-06,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,language,mother_tongue,other language,85.0,6.876661017017713e-05,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),3796.0,0.003071035908305793,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,11168.0,0.004350683475700568,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,61911.0,0.024118478211326816,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,10970.0,0.004273549223534673,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,22458.0,0.008748894116877091,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,30870.0,0.012025931133137225,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,117672.0,0.045841119802349325,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,5889.0,0.0022941596515401726,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,12151.0,0.004733627768019126,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,9294.0,0.0036206350486354833,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,321145.0,0.12510747177684983,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,19300.0,0.007518641751524083,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,17968.0,0.006999738600589883,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,17616.0,0.006862611041183847,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,10906.0,0.004248616940006303,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,14489.0,0.005644435250664893,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,31938.0,0.0124419886145169,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,13298.0,0.0051804610368791325,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,30134.0,0.01173920987256097,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,8793.0,0.0034254620166399618,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,19142.0,0.00745709017656342,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,8720.0,0.0033970236307404146,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,36978.0,0.01440540594237604,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,65327.0,0.025449238844653565,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,5351.0,0.002084572643129812,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,97479.0,0.03797459478221845,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1229826.0,0.4790995394150185,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),1661.0,0.0006470706709472281,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,5947.0,0.0023167545334877577,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,19990.0,0.007787442933314323,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,2839.0,0.0011059805146412887,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,5237.0,0.0020401620130949026,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,12035.0,0.004688438004123955,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,1677.0,0.0006533037418293206,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,5762.0,0.002244684651413563,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,207006.0,0.08064269193865256,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,1546.0,0.0006022704739821883,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2204.0,0.0008586055140082425,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5413.0,0.0021087257927979203,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),23471.0,0.009143525417099573,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,41372.0,0.016117163033370692,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2110767.0,0.8222850204113593,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,11.0,4.285236231438597e-06,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,67.0,2.610098431876236e-05,ukraine/ukrstat_census2001
@@ -4821,6 +5857,46 @@ UA-30,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality
 UA-30,oblast,UAOBL2017,2001,language,mother_tongue,language of their nationality: other nationality,204.0,7.947165374667943e-05,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,language,mother_tongue,other language,1289.0,0.0005021517729385773,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,language,mother_tongue,not stated (total minus the published mother tongues),49473.0,0.019273044734360152,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Autonomous Republic of Crimea,27464.0,0.07281925372461574,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Vinnytsia region,4425.0,0.011732639008572118,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Volyn' region,928.0,0.0024605398869954635,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Dnipropetrovs'k region,3499.0,0.009277402009264146,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Donets'k region,6175.0,0.016372665735126062,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Zhytomyr region,2808.0,0.007445254313236273,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Zakarpattia region,358.0,0.0009492168960607499,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Zaporizhzhia region,4461.0,0.011828090986946942,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Ivano-Frankivs'k region,649.0,0.0017207870545905774,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kyiv region,2245.0,0.005952491429207775,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kirovohrad region,1998.0,0.005297584799802733,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Luhans'k region,2903.0,0.007697141478392058,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,L'viv region,1466.0,0.0038870166749303335,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Mykolaiv region,3228.0,0.00855886072760922,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Odesa region,3721.0,0.00986602254257556,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Poltava region,2880.0,0.0076361582699859204,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Rivne region,1075.0,0.0028503021320259946,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Sumy region,4298.0,0.011395905640416489,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Ternopil’ region,898.0,0.00238099657168311,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kharkiv region,3081.0,0.008169098482578688,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kherson region,4509.0,0.011955360291446707,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Khmel'nyts'kyi region,2559.0,0.00678504479614374,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Cherkasy region,2296.0,0.006087715065238776,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Chernivtsi region,495.0,0.0013124647026538303,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Chernihiv region,2386.0,0.006326345011175836,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Kyiv (town's council),1834.0,0.004862748009428534,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,The city of Sevastopol' (town's council),155958.0,0.41351387898280006,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Azerbaijan,2004.0,0.0053134934628652035,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Belarus,5804.0,0.015388980069096626,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Armenia,538.0,0.00142647678793487,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Georgia,1768.0,0.004687752715741357,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kazakhstan,3966.0,0.010515626284293112,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Kyrgyzstan,629.0,0.0016677581777156752,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Moldova,1702.0,0.00451275742205418,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Russian Federation,101328.0,0.26866550179900467,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,552.0,0.0014635970017473016,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,399.0,0.0010579260936542994,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,3501.0,0.009282704896951635,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),2769.0,0.0073418480033302135,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3596.0,0.009534592062107421,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,84420.0,0.2238348892889623,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,3.0,7.954331531235335e-06,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,19.0,5.037743303115712e-05,ukraine/ukrstat_census2001
