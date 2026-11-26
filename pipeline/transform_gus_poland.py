@@ -35,7 +35,7 @@ Geography:
   gmina (7-digit TERYT)-> LAU 2024: GISCO codes PL_<13 digits> carry the voivodeship in digits 5-6, the powiat in
                         10-11 and the gmina number in 12-13 (= TERYT digits 1-6); name checked
   NUTS3 subregions: not published by GUS. Sum of the gmina figures of each subregion (user decision 2026-11-25,
-                        QUESTIONS.md Q51): exact for the totals and the large groups, but an answer given by fewer
+                        QUESTIONS.md Q57): exact for the totals and the large groups, but an answer given by fewer
                         than 10 persons in a gmina is absent there, so small dispersed groups are undercounted (religion:
                         they stay in "Not published (below threshold)"). Shares are recomputed from the sums. Every
                         gmina must map to one NUTS 3 (official LAU 2024 -> NUTS 2024 table) and every subregion must
@@ -314,7 +314,7 @@ def targets(gminas: dict[str, str], voivs: dict[str, str], reg: pd.DataFrame,
 
 
 def nuts3_sums(rows: list[dict], lau_to_nuts3: dict[str, str], reg: pd.DataFrame) -> list[dict]:
-    """NUTS 3 rows as the sum of their gminas' published figures (Q51); category order of the country rows."""
+    """NUTS 3 rows as the sum of their gminas' published figures (Q57); category order of the country rows."""
     df = pd.DataFrame([r for r in rows if r["level"] == "LAU"])
     if df.empty:
         return []

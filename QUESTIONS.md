@@ -506,7 +506,7 @@ B) Traducción literal completa: «Roma/Gypsies» y «Romani (Gypsy)».
 Recomendación: A (es el uso de la propia BNS en inglés en 2014 y el habitual en estadística europea; el original rumano sigue visible).
 Respuesta:
 
-## Q55 — Chequia: extranjeros por ciudadanía y okres a 31-12-2024 (ČSÚ), sin cifra de ciudadanos checos (BLOQUEA solo la variante checa del registro) · ABIERTA · 2026-11-25
+## Q55 — Chequia: extranjeros por ciudadanía y okres a 31-12-2024 (ČSÚ), sin cifra de ciudadanos checos (BLOQUEA solo la variante checa del registro) · RESPONDIDA por Q58 (2026-11-26): usar los extranjeros tal como se publican, etiqueta «foreign residents only», más la población total del okres/kraj de otra estadística oficial; nunca restar
 Contexto: para U2 (Q48) he buscado datos de ciudadanía más nuevos que el censo 2021 en Chequia (hoy las regiones muestran Eurostat 2021 y el censo checo 2021). El catálogo de datos abiertos del ČSÚ publica cada año el conjunto **290038 «Cizinci podle státního občanství, věku a pohlaví»** (último: **2024, stav k 31. 12. 2024**; fichero `https://csu.gov.cz/docs/107508/5af1c8d3-dd12-132f-e37c-22664e865ef1/290038-25data2024.zip`, CSV de 20 MB; condiciones: sin derechos de autor ni de base de datos → versionable). Trae los **extranjeros** (registro del Ministerio del Interior: residencia temporal, de larga duración, permanente y visado de larga duración; **sin** asilados) por **país de ciudadanía** (código ČSÚ 3228), sexo y edad, para los **77 okresy** (con su kraj) y el total del país. **No incluye a los ciudadanos checos**: es un desglose solo de los extranjeros (≈ 1 de cada 10 habitantes; Ucrania es la primera en casi todas partes).
 Restar los extranjeros de la población de cada okres para obtener «ciudadanos checos» mezclaría dos estadísticas con definiciones distintas (la población oficial no cuenta igual los visados de larga duración ni excluye a los asilados), así que no lo propongo (sería una estimación, regla 3).
 Opciones:
@@ -524,8 +524,18 @@ B) Mostrar nombres cortos habituales (Germany, Italy, United Kingdom, Viet Nam, 
 Recomendación: B con los nombres cortos de Eurostat por código ISO (más legibles y coherentes con el resto de Europa), manteniendo el original eslovaco en el panel; A si prefieres no tocar lo publicado.
 Respuesta:
 
-## Q51 — Polonia en «Regions»: sumar gminas en NUTS 3 — RESPONDIDA
+## Q57 — Polonia en «Regions»: sumar gminas en NUTS 3 — RESPONDIDA
 Contexto: GUS publica el censo 2021 por país, voivodato (NUTS 2) y gmina, no por subregión NUTS 3, así que Polonia salía vacía en «Regions». Las gminas solo listan respuestas de ≥ 10 personas: al sumar, totales y grupos grandes cuadran, pero las minorías pequeñas y dispersas quedan por debajo (en religión acaban en «Not published (below threshold)»).
 Opciones: A) sumar gminas con nota en el panel; B) sumar solo religión y voivodatos para etnia e idioma; C) voivodatos en todo.
 Respuesta: A — sumar con nota (2026-11-25).
 
+(Numerada Q51 por error el 2026-11-25; renumerada Q57 el 2026-11-26 porque Q51 ya era la de las Islas Feroe.)
+
+## Q58 — Datos más recientes: prioridad absoluta del proyecto — RESPONDIDA · 2026-11-26
+Contexto: el usuario considera inaceptable mostrar el censo 2021 donde ya existe un dato oficial más nuevo: entre 2021 y 2026–2027 la composición de la población ha cambiado mucho (en algunas grandes ciudades, en torno a un 20 %), y un mapa con datos de 2021 no le interesa a nadie. Sustituye y endurece Q48.
+Decisión del usuario:
+1. **Para cada país y cada uno de los cinco modos, buscar el dato oficial del año más reciente posible** (registro de población anual, estimaciones oficiales como ACS 1 año o encuestas oficiales, censos posteriores a 2021 en cuanto publiquen) y usarlo. El censo 2021 solo se queda cuando, tras buscarlo de verdad, es el dato oficial más nuevo de esa variable; se deja constancia de la búsqueda.
+2. **Años distintos entre países** (p. ej. Canadá 2021/2025, España 2026): se aceptan, pero **hay que marcarlo** para que el usuario de la web sepa que los datos son de momentos distintos. La forma concreta (p. ej. un selector de años abajo) se hablará más adelante; de momento basta una marca clara (decisión de diseño del agente).
+3. **Registros que solo cuentan extranjeros** (Alemania, Italia, Chequia, Portugal, Austria…): se usan **tal como se publican**, como desglose de los residentes extranjeros por ciudadanía, con una etiqueta clara («foreign residents only»). **Nunca** se deducen los nacionales restando de otra fuente. Además, al pasar el ratón o hacer clic se muestra la **población total** de la provincia/condado, que puede venir de otra estadística oficial (con su año y su fuente). Resuelve también Q55 (Chequia) en este sentido.
+4. **Niveles con años distintos**: cada nivel muestra su dato más reciente (p. ej. provincia 2026 del registro, municipio 2021 del censo, año siempre visible) y **el nivel por defecto de ese país pasa a ser el que tenga el dato más reciente**. Nunca se reparte una cifra de un nivel grueso entre unidades finas.
+Respuesta: aplicada en CLAUDE.md, PROGRESS.md (Fase 0c, prioridad máxima) y el turno nocturno.

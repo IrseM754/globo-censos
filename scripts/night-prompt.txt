@@ -5,6 +5,9 @@ Cada ejecucion es UNA sesion (tarea programada de la app de Claude, una por hora
 2. Comprueba que estas en la rama `night` (git branch --show-current) y que `git status` esta limpio. Si no estas en `night`, cambia a ella.
    Si hay cambios sin commit de una sesion anterior, revisalos: terminalos y haz commit si son coherentes, o anota en PROGRESS.md por que los dejas. Nunca hagas commit en main ni push.
 3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez.
+   PRIORIDAD DE LA NOCHE (decision del usuario 2026-11-26, Q58): la Fase 0c "DATOS MAS RECIENTES" va antes que cualquier otra fase.
+   Para el usuario es lo mas importante del proyecto: para cada pais y modo, el dato oficial del ano mas reciente posible (no el censo 2021 si hay algo mas nuevo).
+   Trabaja solo en la Fase 0c mientras le queden tareas libres; no la sustituyas por pulido visual ni por otras fases.
    COMO ELEGIR LA TAREA (lee esto con cuidado; dos turnos se pararon antes de tiempo por hacerlo mal):
    - Una tarea es cada `[ ]` de PROGRESS.md. En las lineas con varios `[ ]` separados por "·" (p. ej. los paises de la Fase 5), CADA pais es una tarea independiente.
    - Elige la primera `[ ]` (por orden de fases y de lineas) que no este marcada BLOQUEADA, ATASCADA ni "esperando a Docker".
