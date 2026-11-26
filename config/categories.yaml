@@ -3419,6 +3419,572 @@ cesko/czso_census2021:
   - en: Shinto
     original: šintoismus
     status: ok
+cesko/czso_cizinci:
+  foreign_citizenship_country:
+  - en: Afghanistan
+    original: Afghánistán
+    status: ok
+  - en: Albania
+    original: Albánie
+    status: ok
+  - en: Algeria
+    original: Alžírsko
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Arménie
+    status: ok
+  - en: Australia
+    original: Austrálie
+    status: ok
+  - en: Bahrain
+    original: Bahrajn
+    status: ok
+  - en: Bangladesh
+    original: Bangladéš
+    status: ok
+  - en: Barbados
+    original: Barbados
+    status: ok
+  - en: Belgium
+    original: Belgie
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bhutan
+    original: Bhútán
+    status: ok
+  - en: Bolivia
+    original: Bolívie
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosna a Hercegovina
+    status: ok
+  - en: Botswana
+    original: Botswana
+    status: ok
+  - en: Brazil
+    original: Brazílie
+    status: ok
+  - en: Brunei Darussalam
+    original: Brunej Darussalam
+    status: ok
+  - en: Bulgaria
+    original: Bulharsko
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Belarus
+    original: Bělorusko
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: Croatia
+    original: Chorvatsko
+    status: ok
+  - en: Dominica
+    original: Dominika
+    status: ok
+  - en: Dominican Republic
+    original: Dominikánská republika
+    status: ok
+  - en: Denmark
+    original: Dánsko
+    status: ok
+  - en: Djibouti
+    original: Džibutsko
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: Ecuador
+    original: Ekvádor
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Estonia
+    original: Estonsko
+    status: ok
+  - en: Ethiopia
+    original: Etiopie
+    status: ok
+  - en: Fiji
+    original: Fidži
+    status: ok
+  - en: Philippines
+    original: Filipíny
+    status: ok
+  - en: Finland
+    original: Finsko
+    status: ok
+  - en: France
+    original: Francie
+    status: ok
+  - en: Gabon
+    original: Gabon
+    status: ok
+  - en: Gambia, The
+    original: Gambie
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Georgia
+    original: Gruzie
+    status: ok
+  - en: Guatemala
+    original: Guatemala
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Guinea-Bissau
+    original: Guinea-Bissau
+    status: ok
+  - en: Guyana
+    original: Guyana
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hong Kong
+    original: Hongkong
+    status: ok
+  - en: India
+    original: Indie
+    status: ok
+  - en: Indonesia
+    original: Indonésie
+    status: ok
+  - en: Ireland
+    original: Irsko
+    status: ok
+  - en: Iraq
+    original: Irák
+    status: ok
+  - en: Iceland
+    original: Island
+    status: ok
+  - en: Italy
+    original: Itálie
+    status: ok
+  - en: Israel
+    original: Izrael
+    status: ok
+  - en: Jamaica
+    original: Jamajka
+    status: ok
+  - en: Japan
+    original: Japonsko
+    status: ok
+  - en: Yemen
+    original: Jemen
+    status: ok
+  - en: South Africa
+    original: Jižní Afrika
+    status: ok
+  - en: South Sudan
+    original: Jižní Súdán
+    status: ok
+  - en: Jordan
+    original: Jordánsko
+    status: ok
+  - en: Cambodia
+    original: Kambodža
+    status: ok
+  - en: Cameroon
+    original: Kamerun
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Cabo Verde
+    original: Kapverdy
+    status: ok
+  - en: Qatar
+    original: Katar
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstán
+    status: ok
+  - en: Kenya
+    original: Keňa
+    status: ok
+  - en: Colombia
+    original: Kolumbie
+    status: ok
+  - en: Comoros
+    original: Komory
+    status: ok
+  - en: Congo
+    original: Kongo
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Kongo, demokrat.repub.
+    status: ok
+  - en: North Korea
+    original: Korea, lidově dem. rep.
+    status: ok
+  - en: Republic of Korea
+    original: Korejská republika
+    status: ok
+  - en: Costa Rica
+    original: Kostarika
+    status: ok
+  - en: Cuba
+    original: Kuba
+    status: ok
+  - en: Kuwait
+    original: Kuvajt
+    status: ok
+  - en: Cyprus
+    original: Kypr
+    status: ok
+  - en: Kyrgyzstan
+    original: Kyrgyzstán
+    status: ok
+  - en: Laos
+    original: Laos
+    status: ok
+  - en: Lesotho
+    original: Lesotho
+    status: ok
+  - en: Lebanon
+    original: Libanon
+    status: ok
+  - en: Libya
+    original: Libye
+    status: ok
+  - en: Liberia
+    original: Libérie
+    status: ok
+  - en: Liechtenstein
+    original: Lichtenštejnsko
+    status: ok
+  - en: Lithuania
+    original: Litva
+    status: ok
+  - en: Latvia
+    original: Lotyšsko
+    status: ok
+  - en: Luxembourg
+    original: Lucembursko
+    status: ok
+  - en: Macao
+    original: Macao
+    status: ok
+  - en: Madagascar
+    original: Madagaskar
+    status: ok
+  - en: Malaysia
+    original: Malajsie
+    status: ok
+  - en: Malawi
+    original: Malawi
+    status: ok
+  - en: Maldives
+    original: Maledivy
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Maroko
+    status: ok
+  - en: Mauritius
+    original: Mauricius
+    status: ok
+  - en: Mauritania
+    original: Mauritánie
+    status: ok
+  - en: Hungary
+    original: Maďarsko
+    status: ok
+  - en: Mexico
+    original: Mexiko
+    status: ok
+  - en: Moldova
+    original: Moldavská republika
+    status: ok
+  - en: Mongolia
+    original: Mongolsko
+    status: ok
+  - en: Mozambique
+    original: Mosambik
+    status: ok
+  - en: Myanmar/Burma
+    original: Myanmar
+    status: ok
+  - en: Namibia
+    original: Namibie
+    status: ok
+  - en: Naoero
+    original: Nauru
+    status: ok
+  - en: Nepal
+    original: Nepál
+    status: ok
+  - en: Not stated
+    original: Nezjištěno
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigérie
+    status: ok
+  - en: Nicaragua
+    original: Nikaragua
+    status: ok
+  - en: Netherlands
+    original: Nizozemsko
+    status: ok
+  - en: Norway
+    original: Norsko
+    status: ok
+  - en: New Zealand
+    original: Nový Zéland
+    status: ok
+  - en: Germany
+    original: Německo
+    status: ok
+  - en: Palestine
+    original: Okupované palestinské území
+    status: ok
+  - en: Oman
+    original: Omán
+    status: ok
+  - en: Panama
+    original: Panama
+    status: ok
+  - en: Papua New Guinea
+    original: Papua Nová Guinea
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Côte d’Ivoire
+    original: Pobřeží Slonoviny
+    status: ok
+  - en: Poland
+    original: Polsko
+    status: ok
+  - en: Portugal
+    original: Portugalsko
+    status: ok
+  - en: Pakistan
+    original: Pákistán
+    status: ok
+  - en: Austria
+    original: Rakousko
+    status: ok
+  - en: Kosovo
+    original: Republika Kosovo
+    status: ok
+  - en: Equatorial Guinea
+    original: Rovníková Guinea
+    status: ok
+  - en: Romania
+    original: Rumunsko
+    status: ok
+  - en: Russia
+    original: Rusko
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: El Salvador
+    original: Salvador
+    status: ok
+  - en: Samoa
+    original: Samoa
+    status: ok
+  - en: Saudi Arabia
+    original: Saúdská Arábie
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: North Macedonia
+    original: Severní Makedonie
+    status: ok
+  - en: Seychelles
+    original: Seychely
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapur
+    status: ok
+  - en: Slovakia
+    original: Slovensko
+    status: ok
+  - en: Slovenia
+    original: Slovinsko
+    status: ok
+  - en: Somalia
+    original: Somálsko
+    status: ok
+  - en: United Arab Emirates
+    original: Spojené arabské emiráty
+    status: ok
+  - en: United Kingdom
+    original: Spojené království
+    status: ok
+  - en: United States
+    original: Spojené státy
+    status: ok
+  - en: Serbia
+    original: Srbsko
+    status: ok
+  - en: Sri Lanka
+    original: Srí Lanka
+    status: ok
+  - en: Central African Republic
+    original: Středoafrická republika
+    status: ok
+  - en: Suriname
+    original: Surinam
+    status: ok
+  - en: São Tomé and Príncipe
+    original: Sv.Tomáš a Princův ostr
+    status: ok
+  - en: Saint Vincent and the Grenadines
+    original: Sv.Vincenc a Grenadiny
+    status: ok
+  - en: Saint Lucia
+    original: Svatá Lucie
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Svatý Kryštof a Nevis
+    status: ok
+  - en: Eswatini
+    original: Svazijsko
+    status: ok
+  - en: Syria
+    original: Syrská arabská repub.
+    status: ok
+  - en: Sudan
+    original: Súdán
+    status: ok
+  - en: Tanzania
+    original: Tanzanie
+    status: ok
+  - en: Taiwan
+    original: Tchaj-wan
+    status: ok
+  - en: Thailand
+    original: Thajsko
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Tonga
+    original: Tonga
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trinidad a Tobago
+    status: ok
+  - en: Tunisia
+    original: Tunisko
+    status: ok
+  - en: Türkiye
+    original: Turecko
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistán
+    status: ok
+  - en: Tajikistan
+    original: Tádžikistán
+    status: ok
+  - en: Uganda
+    original: Uganda
+    status: ok
+  - en: Ukraine
+    original: Ukrajina
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistán
+    status: ok
+  - en: Vanuatu
+    original: Vanuatu
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Viet Nam
+    original: Vietnam
+    status: ok
+  - en: Timor-Leste
+    original: Východní Timor
+    status: ok
+  - en: Zambia
+    original: Zambie
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  - en: Stateless
+    original: bez státního občanství
+    status: ok
+  - en: Azerbaijan
+    original: Ázerbájdžán
+    status: ok
+  - en: Iran
+    original: Írán
+    status: ok
+  - en: Chad
+    original: Čad
+    status: ok
+  - en: Montenegro
+    original: Černá Hora
+    status: ok
+  - en: China
+    original: Čína
+    status: ok
+  - en: Greece
+    original: Řecko
+    status: ok
+  - en: Spain
+    original: Španělsko
+    status: ok
+  - en: Sweden
+    original: Švédsko
+    status: ok
+  - en: Switzerland
+    original: Švýcarsko
+    status: ok
 crna_gora/monstat_census2023:
   citizenship:
   - en: Stateless

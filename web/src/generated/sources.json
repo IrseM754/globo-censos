@@ -195,6 +195,28 @@
    ]
   },
   {
+   "source_id": "cesko/czso_cizinci",
+   "title": "ČSÚ — Foreigners by citizenship, age and sex (open dataset 290038), 31 December 2024",
+   "downloaded": "2026-11-26",
+   "reference": "31 December 2024 (stock).",
+   "url": "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2024",
+   "raw_versioned": false,
+   "variables": [
+    "culture/foreign_citizenship_country"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2024"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "crna_gora/monstat_census2023",
    "title": "MONSTAT — 2023 Census of Population, Households and Dwellings: final results, releases II and III (Statistical Office of Montenegro)",
    "downloaded": "2026-11-18",
@@ -395,7 +417,7 @@
    "reference": "April 2026 (persons usually resident in the State in April; series from 2017 revised after Census 2022). The State only: no regional breakdown by citizenship in these estimates.",
    "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (\"Statistical information on this website is accessible free of charge and licensed under Creative Commons Attribution (CC BY 4.0)\"). Source to cite: Central Statistics Office, Population and Migration Estimates. Raw file versioned (small).",
    "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],

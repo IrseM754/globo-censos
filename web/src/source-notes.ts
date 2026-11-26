@@ -81,6 +81,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "island/hagstofa", note: "note.hagstofa" },
   { source: "portugal/ine_estimativas", note: "note.ine_portugal" },
   { source: "eire/cso_pea25", note: "note.cso_pea25" },
+  { source: "cesko/czso_cizinci", note: "note.czso_cizinci" },
   { source: "danmark/dst_folk1b", note: "note.dst" },
   { source: "danmark/dst_bef5", note: "note.dst" },
   { source: "deutschland/destatis_azr2025", note: "note.destatis_azr" },

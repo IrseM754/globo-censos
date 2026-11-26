@@ -91,6 +91,15 @@
    ]
   }
  },
+ "cesko/czso_cizinci": {
+  "foreign_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "crna_gora/monstat_census2023": {
   "citizenship": {
    "foreign_only": false,

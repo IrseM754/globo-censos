@@ -165,5 +165,14 @@ candidates:
     level: country only (whole population, Irish included; 5 citizenship groups); counties and LEAs keep Census 2022
     status: done
     searched: "CSO PxStat collection (ReadCollection, 2026-11-26), every table on nationality, citizenship or birthplace: PEA25 (April 2026, published 24 Aug 2026) is the only one newer than Census 2022 for the whole population; no regional breakdown by citizenship (PEA04/PEA08/PEA26 regions and counties only by age and sex); birthplace only in PEA28 (persons born outside the EU, EFTA and candidate countries, by HDI rating: not a full breakdown), so country of birth keeps Census 2022; DSP13-18 and ED123 are benefit recipients and pupils, not the population"
-  - {country: CZ, modes: [nationality], source: "ČSÚ table 290038, foreigners by citizenship and okres", status: unknown, foreign_only: true}
+  - country: CZ
+    modes: [nationality]
+    source: "ČSÚ open dataset 290038, foreigners by citizenship, age and sex (Ministry of the Interior register)"
+    url: https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2024
+    reference: 2024-12-31
+    published: 2025-07-02
+    level: country, NUTS 2 and NUTS 3 (kraje, exact sums of okresy); okresy not drawn (no geometry)
+    status: done
+    foreign_only: true
+    searched: "ČSÚ local open data catalogue (lkod_ld.seznam, 2026-11-26): the newest edition of 290038 is 2024 (290038r25, modified 2 Jul 2025); no 2025 edition yet (catalogue record for 2025 empty). Czech citizens by region: nothing newer than the 2021 census, which stays as the whole-population variant"
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}

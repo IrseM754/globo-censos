@@ -367,10 +367,10 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "years": "2024",
+     "kind": "register of foreigners (ČSÚ / Ministry of the Interior), 31 Dec , foreign residents only",
+     "variable": "foreign_citizenship_country",
+     "source_id": "cesko/czso_cizinci",
      "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (14)"
     }
    ],
