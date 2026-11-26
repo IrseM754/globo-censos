@@ -90,6 +90,8 @@ sources:
     - {kind: http, url: "https://demo.istat.it/data/rcs/Dati_RCS_nascita_2025.zip"}
   uk/nomis_aps_nm17:   # Nomis APS dataset NM_17_5: LastUpdated changes with each quarterly release
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
+  eire/cso_pea25:   # CSO PxStat table PEA25: "updated" changes with each yearly Population and Migration Estimates release (August)
+    - {kind: json, url: "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en", fields: ["updated"], note: new CSO annual estimate of the population by citizenship}
   portugal/ine_estimativas:   # INE indicator 0006029 metadata: last period and last update date change with each yearly release (June)
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006029&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE annual estimate of resident population by nationality}
   # ---------------------------------------------------------------- Europe-wide

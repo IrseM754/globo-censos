@@ -9365,6 +9365,23 @@ eeuu/asarb_usrc2020:
   - en: Wisler Mennonite Conference (Ohio-Indiana)
     original: Wisler Mennonite Conference (Ohio-Indiana)
     status: ok
+eire/cso_pea25:
+  citizenship_country:
+  - en: All countries excluding Ireland,United Kingdom and EU272020
+    original: All countries excluding Ireland,United Kingdom and EU272020
+    status: ok
+  - en: EU14 excl Irl (countries in the EU pre 2004 excluding UK & Ireland)
+    original: EU14 excl Irl (countries in the EU pre 2004 excluding UK & Ireland)
+    status: ok
+  - en: EU15 to EU27 (accession countries joined post 2004)
+    original: EU15 to EU27 (accession countries joined post 2004)
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
 eire/cso_saps2022:
   citizenship_country:
   - en: India

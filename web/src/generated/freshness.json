@@ -818,6 +818,13 @@
    ],
    "nationality": [
     {
+     "years": "2026",
+     "kind": "official population estimate (CSO), April",
+     "variable": "citizenship_country",
+     "source_id": "eire/cso_pea25",
+     "levels": "NUTS0 (1)"
+    },
+    {
      "years": "2022",
      "kind": "census",
      "variable": "citizenship_country",

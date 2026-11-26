@@ -224,6 +224,17 @@
    "unranked": []
   }
  },
+ "eire/cso_pea25": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Ireland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eire/cso_saps2022": {
   "citizenship_country": {
    "foreign_only": false,

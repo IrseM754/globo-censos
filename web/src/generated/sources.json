@@ -389,6 +389,27 @@
    ]
   },
   {
+   "source_id": "eire/cso_pea25",
+   "title": "CSO — Population and Migration Estimates: estimated population by citizenship, April 2026 (Central Statistics Office, Ireland)",
+   "downloaded": "2026-11-26",
+   "reference": "April 2026 (persons usually resident in the State in April; series from 2017 revised after Census 2022). The State only: no regional breakdown by citizenship in these estimates.",
+   "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (\"Statistical information on this website is accessible free of charge and licensed under Creative Commons Attribution (CC BY 4.0)\"). Source to cite: Central Statistics Office, Population and Migration Estimates. Raw file versioned (small).",
+   "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eire/cso_saps2022",
    "title": "CSO — Census 2022 Small Area Population Statistics (SAPS): place of birth, citizenship, ethnic or cultural background, religion (Central Statistics Office, Ireland)",
    "downloaded": "2026-11-20",
@@ -1097,7 +1118,7 @@
    "reference": "31 December 2025 (annual estimates of resident population; from 2021 onwards based on administrative sources, series revised in June 2026).",
    "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\"); the terms page could not be read by script during the download (the portal answers scripts with an anti-bot check), so the exact terms are to be confirmed (Phase 7). The figures are shown citing INE.",
    "url": "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006029&lang=EN",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],

@@ -321,8 +321,8 @@ _birthplace_national_rules: &birthplace_national_rules
   - ["America", americas]
   - ["Asia", asia]
   - ["Oceania", oceania]
-  - ["Abroad|Other foreign country|Rest of world|Other countries.*|Born in another country|Born in other countries|Foreign|Another country|Other citizenship|Citizenship of (another|foreign) country|Not Canadian citizens", status_foreign]
-  - ["EU-27.*|Other EU27.*|Citizens of European Union.*|CIS|UK|Russian Federation|Russia|Russian citizenship|Moldova, Republic of|Czech Republic|Slovak Republic|Macedonia|Kosovo|Serbia and Montenegro|Yugoslavia|Soviet Union|Czechoslovakia|Vatican City|Former .*", europe]
+  - ["Abroad|Other foreign country|Rest of world|Other countries.*|Born in another country|Born in other countries|Foreign|Another country|Other citizenship|Citizenship of (another|foreign) country|Not Canadian citizens|All countries excluding Ireland,United Kingdom and EU272020", status_foreign]
+  - ["EU-27.*|Other EU27.*|EU14 excl Irl.*|EU15 to EU27.*|Citizens of European Union.*|CIS|UK|Russian Federation|Russia|Russian citizenship|Moldova, Republic of|Czech Republic|Slovak Republic|Macedonia|Kosovo|Serbia and Montenegro|Yugoslavia|Soviet Union|Czechoslovakia|Vatican City|Former .*", europe]
   - ["Without citizenship", status_other]
   - ["Turkey|Kazakstan|Vietnam|Iran.*|Syria.*|Korea.*|Brunei|Laos|Myanmar|Hong Kong|Macao|Palestin.*|Taiwan.*", asia]
   - ["Congo.*|C[ôo]te d.Ivoire.*|Ivory Coast|Swaziland|Cape Verde|Gambia|South Africa.*|Sao Tome.*", africa]
@@ -635,8 +635,8 @@ modes:
       - ["Andorra|Estland|Finnland|Irland|Lettland|Schweiz|Zypern", europe]
       - *birthplace_national_rules
       - *eurostat_rules
-  culture__citizenship_country__national:   # Portugal, Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas]
+  culture__citizenship_country__national:   # Ireland (PEA25), Portugal, Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
+    sources: [albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25]
     residual: ["Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown"]
     rules:
       # MONSTAT 2023 (Montenegro): release III Table 1 with its foreign category broken down by Table 4 (before the

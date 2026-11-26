@@ -156,6 +156,14 @@ candidates:
     level: STATPOP country, cantons, communes; structural survey country and cantons
     status: done
     searched: "STATPOP PxWeb metadata (2026-11-26): newest year 2025, already in the project (2026 figures due in late summer 2027); structural survey DAM assets (2026-11-26): current edition published 5 Mar 2026 with 2024 as newest year, already in the project (2025 due early 2027); update probes unchanged"
-  - {country: IE, modes: [birthplace, nationality], source: "CSO population estimates by nationality", status: unknown}
+  - country: IE
+    modes: [nationality]
+    source: "CSO Population and Migration Estimates: table PEA25, estimated population by citizenship (5 groups)"
+    url: https://data.cso.ie/table/PEA25
+    reference: "April 2026"
+    published: 2026-08-24
+    level: country only (whole population, Irish included; 5 citizenship groups); counties and LEAs keep Census 2022
+    status: done
+    searched: "CSO PxStat collection (ReadCollection, 2026-11-26), every table on nationality, citizenship or birthplace: PEA25 (April 2026, published 24 Aug 2026) is the only one newer than Census 2022 for the whole population; no regional breakdown by citizenship (PEA04/PEA08/PEA26 regions and counties only by age and sex); birthplace only in PEA28 (persons born outside the EU, EFTA and candidate countries, by HDI rating: not a full breakdown), so country of birth keeps Census 2022; DSP13-18 and ED123 are benefit recipients and pupils, not the population"
   - {country: CZ, modes: [nationality], source: "ČSÚ table 290038, foreigners by citizenship and okres", status: unknown, foreign_only: true}
   - {country: CA, modes: [birthplace, ethnicity, nationality, language, religion], source: "Statistics Canada, 2026 Census release calendar and annual estimates", status: unknown}
