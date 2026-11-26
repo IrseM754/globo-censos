@@ -16,6 +16,8 @@ export interface NonNativeRamp {
   full_share: number;
   gamma: number;
   all_native_color: string;
+  /** Minimum mix towards the category colour once a region has any non-natives (keeps the hue readable). */
+  min_mix?: number;
 }
 
 interface Palette {

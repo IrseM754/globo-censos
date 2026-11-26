@@ -39,14 +39,45 @@ NATIVES_OUT = schema.ROOT / "web" / "src" / "natives.json"
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
 
 
-def shade(color: str, offset: float) -> str:
-    """Shift the HLS lightness of a hex colour by offset (clamped to 0.18..0.85)."""
+def shade(color: str, offset: float, hue_offset: float = 0.0) -> str:
+    """Shift the HLS lightness of a hex colour by offset (clamped to 0.18..0.85) and its hue by hue_offset (turns)."""
     r, g, b = (int(color[i:i + 2], 16) / 255 for i in (1, 3, 5))
     h, lum, s = colorsys.rgb_to_hls(r, g, b)
     lum = min(0.85, max(0.18, lum + offset))
+    h = (h + hue_offset) % 1.0
     r, g, b = colorsys.hls_to_rgb(h, lum, s)
     return "#" + "".join(f"{round(c * 255):02x}" for c in (r, g, b))
 
+
+def spread_points(n: int) -> list[tuple[float, float]]:
+    """n well-separated (hue, lightness) offsets in [-1, 1] x [-0.5, 0.5], farthest-point order on a grid:
+    the first points are as far apart as possible (navy / indigo / ocean / sky blue for one hue)."""
+    grid = [(-1 + 2 * a / 8, -0.5 + b / 6) for a in range(9) for b in range(7)]
+    chosen = [(0.0, 0.0)]
+    while len(chosen) < n:
+        pool = [g for g in grid if g not in chosen] or grid
+        chosen.append(max(pool, key=lambda g: min((g[0] - c[0]) ** 2 + (2 * (g[1] - c[1])) ** 2 for c in chosen)))
+    return chosen[:n]
+
+
+def load_weights() -> dict[str, dict[str, float]]:
+    """{variable: {category: summed count}} over the processed data, at the coarsest level of each file
+    (ordering only: decides which categories get the most distinct shades)."""
+    import pandas as pd
+    out: dict[str, dict[str, float]] = {}
+    for path in sorted(schema.PROCESSED_DIR.glob("*")):
+        if path.suffix not in (".csv", ".parquet"):
+            continue
+        cols = ["level", "variable", "category", "value"]
+        df = pd.read_parquet(path, columns=cols) if path.suffix == ".parquet" else pd.read_csv(path, usecols=cols)
+        for var, g in df.groupby("variable"):
+            top = g[g["level"] == g["level"].value_counts().idxmin()]
+            for cat, v in top.groupby("category")["value"].sum().items():
+                out.setdefault(var, {})[cat] = out.get(var, {}).get(cat, 0.0) + float(v)
+    return out
+
+
+WEIGHTS: dict[str, dict[str, float]] = {}
 
 NATIONAL_SUFFIX = "__national"   # Eurostat-clashing national modes (build_dev_geojson.py)
 
@@ -105,6 +136,7 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             assigned[cat] = target
     colors, family = {}, {}
     spread = float(cfg.get("lightness_spread", 0.3))
+    hue_spread = float(cfg.get("hue_spread", 0.0))
     for fam in sorted(set(assigned.values())):
         members = sorted(c for c, t in assigned.items() if t == fam)
         if HEX.fullmatch(fam):
@@ -113,8 +145,12 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             continue
         base = families[fam]["color"]
         n = len(members)
-        for i, c in enumerate(members):
-            colors[c] = base.lower() if n == 1 else shade(base, spread * (i / (n - 1) - 0.5))
+        points = spread_points(n) if hue_spread else [(0.0, i / (n - 1) - 0.5 if n > 1 else 0.0) for i in range(n)]
+        # Most populous categories first, so they get the most distinct shades (user request 2026-11-26:
+        # same-continent countries such as the United Kingdom, Italy and France looked identical).
+        weight = WEIGHTS.get(variable, {})
+        for c, (hu, lu) in zip(sorted(members, key=lambda c: (-weight.get(c, 0.0), c)), points):
+            colors[c] = base.lower() if n == 1 else shade(base, spread * lu, hue_spread * hu)
             family[c] = fam
     return {"colors": colors, "family": family, "residual": residual}, errors
 
@@ -139,12 +175,14 @@ def build_natives(cfg: dict) -> dict:
                 "neutral": list(spec.get("neutral", [])),
                 "foreign_only": bool(spec.get("foreign_only", False)),
                 "partly_native": list(spec.get("partly_native", [])),
+                "unranked": list(spec.get("unranked", [])),
             }
     return out
 
 
 def main() -> int:
     cfg = yaml.safe_load(PALETTE_FILE.read_text(encoding="utf-8"))
+    WEIGHTS.update(load_weights())
     cats_cfg = yaml.safe_load(CATEGORIES_FILE.read_text(encoding="utf-8"))
     out, errors = build(cfg, cats_cfg)
     if errors:

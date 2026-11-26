@@ -1683,6 +1683,178 @@ canada/census2021_profile:
   - en: Viet Nam
     original: Viet Nam
     status: ok
+  immigrant_status_place_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Algeria
+    original: Algeria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnia and Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazil
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo, Democratic Republic of the
+    original: Congo, Democratic Republic of the
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Ethiopia
+    original: Ethiopia
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Guyana
+    original: Guyana
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Korea, South
+    original: Korea, South
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Non-immigrants
+    original: Non-immigrants
+    status: ok
+  - en: Non-permanent residents
+    original: Non-permanent residents
+    status: ok
+  - en: Oceania and other places of birth
+    original: Oceania and other places of birth
+    status: ok
+  - en: Other places of birth in Africa
+    original: Other places of birth in Africa
+    status: ok
+  - en: Other places of birth in Americas
+    original: Other places of birth in Americas
+    status: ok
+  - en: Other places of birth in Asia
+    original: Other places of birth in Asia
+    status: ok
+  - en: Other places of birth in Europe
+    original: Other places of birth in Europe
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa, Republic of
+    original: South Africa, Republic of
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Taiwan
+    original: Taiwan
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trinidad and Tobago
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States of America
+    original: United States of America
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
+    status: ok
   mother_tongue:
   - en: African, n.o.s.
     original: African, n.o.s.
@@ -4921,6 +5093,460 @@ eeuu/acs5_2024:
     status: ok
   - en: Vietnamese
     original: Vietnamese
+    status: ok
+  nativity_place_of_birth:
+  - en: 'Africa: Africa, n.e.c.'
+    original: 'Africa: Africa, n.e.c.'
+    status: ok
+  - en: 'Africa: Eastern Africa: Eritrea'
+    original: 'Africa: Eastern Africa: Eritrea'
+    status: ok
+  - en: 'Africa: Eastern Africa: Ethiopia'
+    original: 'Africa: Eastern Africa: Ethiopia'
+    status: ok
+  - en: 'Africa: Eastern Africa: Kenya'
+    original: 'Africa: Eastern Africa: Kenya'
+    status: ok
+  - en: 'Africa: Eastern Africa: Other Eastern Africa'
+    original: 'Africa: Eastern Africa: Other Eastern Africa'
+    status: ok
+  - en: 'Africa: Eastern Africa: Somalia'
+    original: 'Africa: Eastern Africa: Somalia'
+    status: ok
+  - en: 'Africa: Eastern Africa: Tanzania'
+    original: 'Africa: Eastern Africa: Tanzania'
+    status: ok
+  - en: 'Africa: Eastern Africa: Uganda'
+    original: 'Africa: Eastern Africa: Uganda'
+    status: ok
+  - en: 'Africa: Eastern Africa: Zimbabwe'
+    original: 'Africa: Eastern Africa: Zimbabwe'
+    status: ok
+  - en: 'Africa: Middle Africa: Cameroon'
+    original: 'Africa: Middle Africa: Cameroon'
+    status: ok
+  - en: 'Africa: Middle Africa: Congo'
+    original: 'Africa: Middle Africa: Congo'
+    status: ok
+  - en: 'Africa: Middle Africa: Democratic Republic of Congo (Zaire)'
+    original: 'Africa: Middle Africa: Democratic Republic of Congo (Zaire)'
+    status: ok
+  - en: 'Africa: Middle Africa: Other Middle Africa'
+    original: 'Africa: Middle Africa: Other Middle Africa'
+    status: ok
+  - en: 'Africa: Northern Africa: Algeria'
+    original: 'Africa: Northern Africa: Algeria'
+    status: ok
+  - en: 'Africa: Northern Africa: Egypt'
+    original: 'Africa: Northern Africa: Egypt'
+    status: ok
+  - en: 'Africa: Northern Africa: Morocco'
+    original: 'Africa: Northern Africa: Morocco'
+    status: ok
+  - en: 'Africa: Northern Africa: Other Northern Africa'
+    original: 'Africa: Northern Africa: Other Northern Africa'
+    status: ok
+  - en: 'Africa: Northern Africa: Sudan'
+    original: 'Africa: Northern Africa: Sudan'
+    status: ok
+  - en: 'Africa: Southern Africa: Other Southern Africa'
+    original: 'Africa: Southern Africa: Other Southern Africa'
+    status: ok
+  - en: 'Africa: Southern Africa: South Africa'
+    original: 'Africa: Southern Africa: South Africa'
+    status: ok
+  - en: 'Africa: Western Africa: Cabo Verde'
+    original: 'Africa: Western Africa: Cabo Verde'
+    status: ok
+  - en: 'Africa: Western Africa: Ghana'
+    original: 'Africa: Western Africa: Ghana'
+    status: ok
+  - en: 'Africa: Western Africa: Ivory Coast'
+    original: 'Africa: Western Africa: Ivory Coast'
+    status: ok
+  - en: 'Africa: Western Africa: Liberia'
+    original: 'Africa: Western Africa: Liberia'
+    status: ok
+  - en: 'Africa: Western Africa: Nigeria'
+    original: 'Africa: Western Africa: Nigeria'
+    status: ok
+  - en: 'Africa: Western Africa: Other Western Africa'
+    original: 'Africa: Western Africa: Other Western Africa'
+    status: ok
+  - en: 'Africa: Western Africa: Senegal'
+    original: 'Africa: Western Africa: Senegal'
+    status: ok
+  - en: 'Africa: Western Africa: Sierra Leone'
+    original: 'Africa: Western Africa: Sierra Leone'
+    status: ok
+  - en: 'Africa: Western Africa: Togo'
+    original: 'Africa: Western Africa: Togo'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Bahamas'
+    original: 'Americas: Latin America: Caribbean: Bahamas'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Barbados'
+    original: 'Americas: Latin America: Caribbean: Barbados'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Cuba'
+    original: 'Americas: Latin America: Caribbean: Cuba'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Dominica'
+    original: 'Americas: Latin America: Caribbean: Dominica'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Dominican Republic'
+    original: 'Americas: Latin America: Caribbean: Dominican Republic'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Grenada'
+    original: 'Americas: Latin America: Caribbean: Grenada'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Haiti'
+    original: 'Americas: Latin America: Caribbean: Haiti'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Jamaica'
+    original: 'Americas: Latin America: Caribbean: Jamaica'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Other Caribbean'
+    original: 'Americas: Latin America: Caribbean: Other Caribbean'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: St. Lucia'
+    original: 'Americas: Latin America: Caribbean: St. Lucia'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: St. Vincent and the Grenadines'
+    original: 'Americas: Latin America: Caribbean: St. Vincent and the Grenadines'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Trinidad and Tobago'
+    original: 'Americas: Latin America: Caribbean: Trinidad and Tobago'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: West Indies'
+    original: 'Americas: Latin America: Caribbean: West Indies'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Belize'
+    original: 'Americas: Latin America: Central America: Belize'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Costa Rica'
+    original: 'Americas: Latin America: Central America: Costa Rica'
+    status: ok
+  - en: 'Americas: Latin America: Central America: El Salvador'
+    original: 'Americas: Latin America: Central America: El Salvador'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Guatemala'
+    original: 'Americas: Latin America: Central America: Guatemala'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Honduras'
+    original: 'Americas: Latin America: Central America: Honduras'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Mexico'
+    original: 'Americas: Latin America: Central America: Mexico'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Nicaragua'
+    original: 'Americas: Latin America: Central America: Nicaragua'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America'
+    original: 'Americas: Latin America: Central America: Other Central America'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Panama'
+    original: 'Americas: Latin America: Central America: Panama'
+    status: ok
+  - en: 'Americas: Latin America: South America: Argentina'
+    original: 'Americas: Latin America: South America: Argentina'
+    status: ok
+  - en: 'Americas: Latin America: South America: Bolivia'
+    original: 'Americas: Latin America: South America: Bolivia'
+    status: ok
+  - en: 'Americas: Latin America: South America: Brazil'
+    original: 'Americas: Latin America: South America: Brazil'
+    status: ok
+  - en: 'Americas: Latin America: South America: Chile'
+    original: 'Americas: Latin America: South America: Chile'
+    status: ok
+  - en: 'Americas: Latin America: South America: Colombia'
+    original: 'Americas: Latin America: South America: Colombia'
+    status: ok
+  - en: 'Americas: Latin America: South America: Ecuador'
+    original: 'Americas: Latin America: South America: Ecuador'
+    status: ok
+  - en: 'Americas: Latin America: South America: Guyana'
+    original: 'Americas: Latin America: South America: Guyana'
+    status: ok
+  - en: 'Americas: Latin America: South America: Other South America'
+    original: 'Americas: Latin America: South America: Other South America'
+    status: ok
+  - en: 'Americas: Latin America: South America: Peru'
+    original: 'Americas: Latin America: South America: Peru'
+    status: ok
+  - en: 'Americas: Latin America: South America: Uruguay'
+    original: 'Americas: Latin America: South America: Uruguay'
+    status: ok
+  - en: 'Americas: Latin America: South America: Venezuela'
+    original: 'Americas: Latin America: South America: Venezuela'
+    status: ok
+  - en: 'Americas: Northern America: Canada'
+    original: 'Americas: Northern America: Canada'
+    status: ok
+  - en: 'Americas: Northern America: Other Northern America'
+    original: 'Americas: Northern America: Other Northern America'
+    status: ok
+  - en: 'Asia: Asia, n.e.c.'
+    original: 'Asia: Asia, n.e.c.'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: China, excluding Hong Kong and Taiwan'
+    original: 'Asia: Eastern Asia: China: China, excluding Hong Kong and Taiwan'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: Hong Kong'
+    original: 'Asia: Eastern Asia: China: Hong Kong'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: Taiwan'
+    original: 'Asia: Eastern Asia: China: Taiwan'
+    status: ok
+  - en: 'Asia: Eastern Asia: Japan'
+    original: 'Asia: Eastern Asia: Japan'
+    status: ok
+  - en: 'Asia: Eastern Asia: Korea'
+    original: 'Asia: Eastern Asia: Korea'
+    status: ok
+  - en: 'Asia: Eastern Asia: Other Eastern Asia'
+    original: 'Asia: Eastern Asia: Other Eastern Asia'
+    status: ok
+  - en: 'Asia: South Central Asia: Afghanistan'
+    original: 'Asia: South Central Asia: Afghanistan'
+    status: ok
+  - en: 'Asia: South Central Asia: Bangladesh'
+    original: 'Asia: South Central Asia: Bangladesh'
+    status: ok
+  - en: 'Asia: South Central Asia: Bhutan'
+    original: 'Asia: South Central Asia: Bhutan'
+    status: ok
+  - en: 'Asia: South Central Asia: India'
+    original: 'Asia: South Central Asia: India'
+    status: ok
+  - en: 'Asia: South Central Asia: Iran'
+    original: 'Asia: South Central Asia: Iran'
+    status: ok
+  - en: 'Asia: South Central Asia: Kazakhstan'
+    original: 'Asia: South Central Asia: Kazakhstan'
+    status: ok
+  - en: 'Asia: South Central Asia: Nepal'
+    original: 'Asia: South Central Asia: Nepal'
+    status: ok
+  - en: 'Asia: South Central Asia: Other South Central Asia'
+    original: 'Asia: South Central Asia: Other South Central Asia'
+    status: ok
+  - en: 'Asia: South Central Asia: Pakistan'
+    original: 'Asia: South Central Asia: Pakistan'
+    status: ok
+  - en: 'Asia: South Central Asia: Sri Lanka'
+    original: 'Asia: South Central Asia: Sri Lanka'
+    status: ok
+  - en: 'Asia: South Central Asia: Uzbekistan'
+    original: 'Asia: South Central Asia: Uzbekistan'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Burma (Myanmar)'
+    original: 'Asia: South Eastern Asia: Burma (Myanmar)'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Cambodia'
+    original: 'Asia: South Eastern Asia: Cambodia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Indonesia'
+    original: 'Asia: South Eastern Asia: Indonesia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Laos'
+    original: 'Asia: South Eastern Asia: Laos'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Malaysia'
+    original: 'Asia: South Eastern Asia: Malaysia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Other South Eastern Asia'
+    original: 'Asia: South Eastern Asia: Other South Eastern Asia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Philippines'
+    original: 'Asia: South Eastern Asia: Philippines'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Singapore'
+    original: 'Asia: South Eastern Asia: Singapore'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Thailand'
+    original: 'Asia: South Eastern Asia: Thailand'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Vietnam'
+    original: 'Asia: South Eastern Asia: Vietnam'
+    status: ok
+  - en: 'Asia: Western Asia: Armenia'
+    original: 'Asia: Western Asia: Armenia'
+    status: ok
+  - en: 'Asia: Western Asia: Azerbaijan'
+    original: 'Asia: Western Asia: Azerbaijan'
+    status: ok
+  - en: 'Asia: Western Asia: Georgia'
+    original: 'Asia: Western Asia: Georgia'
+    status: ok
+  - en: 'Asia: Western Asia: Iraq'
+    original: 'Asia: Western Asia: Iraq'
+    status: ok
+  - en: 'Asia: Western Asia: Israel'
+    original: 'Asia: Western Asia: Israel'
+    status: ok
+  - en: 'Asia: Western Asia: Jordan'
+    original: 'Asia: Western Asia: Jordan'
+    status: ok
+  - en: 'Asia: Western Asia: Kuwait'
+    original: 'Asia: Western Asia: Kuwait'
+    status: ok
+  - en: 'Asia: Western Asia: Lebanon'
+    original: 'Asia: Western Asia: Lebanon'
+    status: ok
+  - en: 'Asia: Western Asia: Other Western Asia'
+    original: 'Asia: Western Asia: Other Western Asia'
+    status: ok
+  - en: 'Asia: Western Asia: Saudi Arabia'
+    original: 'Asia: Western Asia: Saudi Arabia'
+    status: ok
+  - en: 'Asia: Western Asia: Syria'
+    original: 'Asia: Western Asia: Syria'
+    status: ok
+  - en: 'Asia: Western Asia: Turkey'
+    original: 'Asia: Western Asia: Turkey'
+    status: ok
+  - en: 'Asia: Western Asia: United Arab Emirates'
+    original: 'Asia: Western Asia: United Arab Emirates'
+    status: ok
+  - en: 'Asia: Western Asia: Yemen'
+    original: 'Asia: Western Asia: Yemen'
+    status: ok
+  - en: 'Europe: Eastern Europe: Albania'
+    original: 'Europe: Eastern Europe: Albania'
+    status: ok
+  - en: 'Europe: Eastern Europe: Belarus'
+    original: 'Europe: Eastern Europe: Belarus'
+    status: ok
+  - en: 'Europe: Eastern Europe: Bosnia and Herzegovina'
+    original: 'Europe: Eastern Europe: Bosnia and Herzegovina'
+    status: ok
+  - en: 'Europe: Eastern Europe: Bulgaria'
+    original: 'Europe: Eastern Europe: Bulgaria'
+    status: ok
+  - en: 'Europe: Eastern Europe: Croatia'
+    original: 'Europe: Eastern Europe: Croatia'
+    status: ok
+  - en: 'Europe: Eastern Europe: Czechoslovakia (includes Czech Republic and Slovakia)'
+    original: 'Europe: Eastern Europe: Czechoslovakia (includes Czech Republic and Slovakia)'
+    status: ok
+  - en: 'Europe: Eastern Europe: Hungary'
+    original: 'Europe: Eastern Europe: Hungary'
+    status: ok
+  - en: 'Europe: Eastern Europe: Latvia'
+    original: 'Europe: Eastern Europe: Latvia'
+    status: ok
+  - en: 'Europe: Eastern Europe: Lithuania'
+    original: 'Europe: Eastern Europe: Lithuania'
+    status: ok
+  - en: 'Europe: Eastern Europe: Moldova'
+    original: 'Europe: Eastern Europe: Moldova'
+    status: ok
+  - en: 'Europe: Eastern Europe: North Macedonia (Macedonia)'
+    original: 'Europe: Eastern Europe: North Macedonia (Macedonia)'
+    status: ok
+  - en: 'Europe: Eastern Europe: Other Eastern Europe'
+    original: 'Europe: Eastern Europe: Other Eastern Europe'
+    status: ok
+  - en: 'Europe: Eastern Europe: Poland'
+    original: 'Europe: Eastern Europe: Poland'
+    status: ok
+  - en: 'Europe: Eastern Europe: Romania'
+    original: 'Europe: Eastern Europe: Romania'
+    status: ok
+  - en: 'Europe: Eastern Europe: Russia'
+    original: 'Europe: Eastern Europe: Russia'
+    status: ok
+  - en: 'Europe: Eastern Europe: Serbia'
+    original: 'Europe: Eastern Europe: Serbia'
+    status: ok
+  - en: 'Europe: Eastern Europe: Ukraine'
+    original: 'Europe: Eastern Europe: Ukraine'
+    status: ok
+  - en: 'Europe: Europe, n.e.c.'
+    original: 'Europe: Europe, n.e.c.'
+    status: ok
+  - en: 'Europe: Northern Europe: Denmark'
+    original: 'Europe: Northern Europe: Denmark'
+    status: ok
+  - en: 'Europe: Northern Europe: Ireland'
+    original: 'Europe: Northern Europe: Ireland'
+    status: ok
+  - en: 'Europe: Northern Europe: Norway'
+    original: 'Europe: Northern Europe: Norway'
+    status: ok
+  - en: 'Europe: Northern Europe: Other Northern Europe'
+    original: 'Europe: Northern Europe: Other Northern Europe'
+    status: ok
+  - en: 'Europe: Northern Europe: Sweden'
+    original: 'Europe: Northern Europe: Sweden'
+    status: ok
+  - en: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): England'
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): England'
+    status: ok
+  - en: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): Scotland'
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): Scotland'
+    status: ok
+  - en: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): United Kingdom, excluding England and Scotland'
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): United Kingdom, excluding England and Scotland'
+    status: ok
+  - en: 'Europe: Southern Europe: Greece'
+    original: 'Europe: Southern Europe: Greece'
+    status: ok
+  - en: 'Europe: Southern Europe: Italy'
+    original: 'Europe: Southern Europe: Italy'
+    status: ok
+  - en: 'Europe: Southern Europe: Other Southern Europe'
+    original: 'Europe: Southern Europe: Other Southern Europe'
+    status: ok
+  - en: 'Europe: Southern Europe: Portugal: Azores Islands'
+    original: 'Europe: Southern Europe: Portugal: Azores Islands'
+    status: ok
+  - en: 'Europe: Southern Europe: Spain'
+    original: 'Europe: Southern Europe: Spain'
+    status: ok
+  - en: 'Europe: Western Europe: Austria'
+    original: 'Europe: Western Europe: Austria'
+    status: ok
+  - en: 'Europe: Western Europe: Belgium'
+    original: 'Europe: Western Europe: Belgium'
+    status: ok
+  - en: 'Europe: Western Europe: France'
+    original: 'Europe: Western Europe: France'
+    status: ok
+  - en: 'Europe: Western Europe: Germany'
+    original: 'Europe: Western Europe: Germany'
+    status: ok
+  - en: 'Europe: Western Europe: Netherlands'
+    original: 'Europe: Western Europe: Netherlands'
+    status: ok
+  - en: 'Europe: Western Europe: Other Western Europe'
+    original: 'Europe: Western Europe: Other Western Europe'
+    status: ok
+  - en: 'Europe: Western Europe: Switzerland'
+    original: 'Europe: Western Europe: Switzerland'
+    status: ok
+  - en: Native
+    original: Native
+    status: ok
+  - en: 'Oceania: Australia and New Zealand Subregion: Australia'
+    original: 'Oceania: Australia and New Zealand Subregion: Australia'
+    status: ok
+  - en: 'Oceania: Australia and New Zealand Subregion: Other Australian and New Zealand Subregion'
+    original: 'Oceania: Australia and New Zealand Subregion: Other Australian and New Zealand Subregion'
+    status: ok
+  - en: 'Oceania: Fiji'
+    original: 'Oceania: Fiji'
+    status: ok
+  - en: 'Oceania: Marshall Islands'
+    original: 'Oceania: Marshall Islands'
+    status: ok
+  - en: 'Oceania: Micronesia'
+    original: 'Oceania: Micronesia'
+    status: ok
+  - en: 'Oceania: Oceania, n.e.c.'
+    original: 'Oceania: Oceania, n.e.c.'
     status: ok
   race_hispanic_origin:
   - en: Hispanic or Latino

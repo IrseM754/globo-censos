@@ -19,10 +19,13 @@
 #   name, not per source, so in the national birthplace/citizenship modes a country's own name
 #   ("Estonia", "Ireland"...) is painted as "home" also where it is a foreign country.
 #   3. `default`: family for categories no rule matched (omit to make unmatched ones an error).
-# Members of the same family get the family hue with lightness spread over `lightness_spread`
+# Members of the same family get the family hue with lightness spread over `lightness_spread` and hue over `hue_spread`
 # (sorted by name, so the result is stable). Literal "#rrggbb" targets are used as they are.
 
-lightness_spread: 0.30
+lightness_spread: 0.36
+# Members of a family also vary their hue by up to +-hue_spread turns (0.05 = +-18 degrees), spread with
+# golden-ratio sequences so neighbours in the list differ (navy, indigo, ocean, sky blue for Europe...).
+hue_spread: 0.05
 
 # Place-of-birth and citizenship modes, non-native view (task R2; native categories per source in
 # config/natives.yaml). The fill is the family colour of the largest non-native category, mixed
@@ -33,6 +36,7 @@ non_native:
   low_color: "#f1ede2"
   full_share: 0.5
   gamma: 0.6
+  min_mix: 0.3   # any region with non-natives shows at least 30 % of its group's colour (readable hue)
   all_native_color: "#f1ede2"
 
 residual:
@@ -324,6 +328,16 @@ modes:
       - ["Americas: .*", americas]
       - ["Oceania: .*", oceania]
 
+  culture__nativity_place_of_birth:   # ACS B05012 "Native" + B05006 countries (same scale as Europe, S1)
+    sources: [eeuu/acs5_2024]
+    rules:
+      - ["Native", home]
+      - ["Europe: .*", europe]
+      - ["Asia: .*", asia]
+      - ["Africa: .*", africa]
+      - ["Americas: .*", americas]
+      - ["Oceania: .*", oceania]
+
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
     sources: [canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, estonia/stat_census2021, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022]
     residual: ["Citizenship unknown", "No response"]
@@ -550,6 +564,15 @@ modes:
   culture__immigrant_place_of_birth:   # Canada (immigrants only)
     sources: [canada/census2021_profile]
     rules:
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
+  culture__immigrant_status_place_of_birth:   # Canada: non-immigrants + NPR + immigrants by place of birth (S1)
+    sources: [canada/census2021_profile]
+    rules:
+      - ["Non-immigrants", home]
+      - ["Non-permanent residents", status_other]
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other

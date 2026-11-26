@@ -3,8 +3,8 @@
   "birthplace": {
     "europe": ["culture__country_of_birth__national", "culture__country_of_birth", "culture__place_of_birth"],
     "uk": ["culture__country_of_birth"],
-    "canada": ["culture__immigrant_place_of_birth"],
-    "us": ["culture__foreign_born_place_of_birth"]
+    "canada": ["culture__immigrant_status_place_of_birth", "culture__immigrant_place_of_birth"],
+    "us": ["culture__nativity_place_of_birth", "culture__foreign_born_place_of_birth"]
   },
   "ethnicity": {
     "europe": ["culture__ethnicity", "culture__second_ethnicity"],

@@ -26,6 +26,7 @@ export interface MapMode {
 
 /** Modes available for the United States (ACS 5-year). Other countries add theirs here. */
 export const US_MODES: MapMode[] = [
+  { key: "culture__nativity_place_of_birth", kind: "birthplace", label: "mode.us.nativity_place_of_birth", variableLabel: "variable.B05012_B05006" },
   { key: "culture__foreign_born_place_of_birth", kind: "birthplace", label: "mode.us.birthplace", variableLabel: "variable.B05006" },
   { key: "culture__race_hispanic_origin", kind: "ethnicity", label: "mode.us.race", variableLabel: "variable.B03002" },
   { key: "culture__ancestry", kind: "ethnicity", label: "mode.us.ancestry", variableLabel: "variable.B04006" },
@@ -61,6 +62,7 @@ export const EUROPE_MODES: MapMode[] = [
 
 /** Canada (Census 2021, Census Profile by census division). */
 export const CANADA_MODES: MapMode[] = [
+  { key: "culture__immigrant_status_place_of_birth", kind: "birthplace", label: "mode.ca.immigrant_status_place_of_birth", variableLabel: "variable.ca.immigrant_status_place_of_birth" },
   { key: "culture__immigrant_place_of_birth", kind: "birthplace", label: "mode.ca.immigrant_place_of_birth", variableLabel: "variable.ca.immigrant_place_of_birth" },
   { key: "culture__ethnic_origin", kind: "ethnicity", label: "mode.ca.ethnic_origin", variableLabel: "variable.ca.ethnic_origin" },
   { key: "culture__visible_minority", kind: "ethnicity", label: "mode.ca.visible_minority", variableLabel: "variable.ca.visible_minority" },

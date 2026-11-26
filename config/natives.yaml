@@ -15,6 +15,8 @@
 #   partly_native: categories native only for the part of their people given by a published cross-table
 #            (pipeline/build_native_fractions.py -> web/src/generated/native_fractions.json, per region);
 #            the rest of the category is non-native.
+#   unranked: non-native categories without a country (e.g. Canada's non-permanent residents): they count in
+#            the non-native share but never give a region its colour or hatch.
 #   foreign_only: true -> the variable only covers the foreign-born population (no natives in the
 #            table): the shade cannot be computed and is drawn at full strength.
 # Everything else that is not residual (palette.yaml) is non-native: foreign countries, "abroad",
@@ -30,6 +32,7 @@ sources:
 
   eeuu/acs5_2024:
     foreign_born_place_of_birth: {foreign_only: true}
+    nativity_place_of_birth: {native: ["Native"]}
     citizenship:
       native:
         - "U.S. citizen, born in the United States"
@@ -38,6 +41,9 @@ sources:
         - "U.S. citizen by naturalization"
   canada/census2021_profile:
     immigrant_place_of_birth: {foreign_only: true}
+    # Non-permanent residents: not native, but their country of birth is not published -> they count in
+    # the non-native share and are never the colour or hatch of a region (`unranked`).
+    immigrant_status_place_of_birth: {native: ["Non-immigrants"], unranked: ["Non-permanent residents"]}
     citizenship: {native: ["Canadian citizens"]}
 
   uk/ons_census2021_ew:

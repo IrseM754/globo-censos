@@ -15,7 +15,7 @@
 import natives from "./natives.json" with { type: "json" };
 import nativeFractions from "./generated/native_fractions.json" with { type: "json" };
 import { modeVariable } from "./categories.ts";
-import { familyColorFor, colorFor, residualFor, NON_NATIVE_RAMP, type NonNativeRamp } from "./palette.ts";
+import { colorFor, residualFor, NON_NATIVE_RAMP, type NonNativeRamp } from "./palette.ts";
 import { HATCH_LEVELS, hatchIntensity } from "./styling.ts";
 import { parsePayload, type MapMode, type PaintProps } from "./modes.ts";
 import { NODATA_BASE_COLOR, NODATA_PATTERN_ID, patternId } from "./hatch.ts";
@@ -25,6 +25,8 @@ interface NativeSpec {
   neutral: string[];
   foreign_only: boolean;
   partly_native?: string[];
+  /** Non-native categories without a country: in the non-native share, never ranked (colour / hatch). */
+  unranked?: string[];
 }
 
 const NATIVES = natives as Record<string, Record<string, NativeSpec>>;
@@ -67,6 +69,7 @@ export function summarize(raw: unknown, modeKey: string, regionId?: string): Non
   const native = new Set(spec.native);
   const neutral = new Set(spec.neutral);
   const partly = new Set(spec.partly_native ?? []);
+  const unranked = new Set(spec.unranked ?? []);
   let total = 0;
   let foreign = 0;
   const groups: [string, number][] = [];
@@ -76,7 +79,7 @@ export function summarize(raw: unknown, modeKey: string, regionId?: string): Non
     if (native.has(cat)) continue;
     const part = partly.has(cat) ? share * (1 - nativeFraction(payload.source_id, modeKey, regionId, cat)) : share;
     foreign += part;
-    if (part > 0) groups.push([cat, part]);
+    if (part > 0 && !unranked.has(cat)) groups.push([cat, part]);
   }
   if (total <= 0) return null;
   groups.sort((a, b) => b[1] - a[1]);
@@ -103,7 +106,9 @@ export function mix(a: string, b: string, t: number): string {
 /** Ramp position 0..1 of a non-native share. */
 export function rampPosition(foreignShare: number, ramp: NonNativeRamp = NON_NATIVE_RAMP): number {
   const x = Math.min(1, Math.max(0, foreignShare / ramp.full_share));
-  return Math.pow(x, ramp.gamma);
+  if (x === 0) return 0;
+  const min = ramp.min_mix ?? 0;
+  return min + (1 - min) * Math.pow(x, ramp.gamma);
 }
 
 /** Paint of a region in the non-native view; null -> use the majority rule (no native list). */
@@ -117,7 +122,9 @@ export function nonNativePaint(raw: unknown, threshold: number, modeKey: string,
   if (s.groups.length === 0) {
     return { fill: NON_NATIVE_RAMP.all_native_color, pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
   }
-  const base = familyColorFor(modeKey, s.groups[0][0]);
+  // The category's own shade, not the family base: neighbours whose largest group is another country
+  // of the same continent (e.g. United Kingdom vs Italy) must look different (user request 2026-11-26).
+  const base = colorFor(modeKey, s.groups[0][0]);
   const fill = mix(NON_NATIVE_RAMP.low_color, base, rampPosition(s.foreignShare));
   const second = s.groups[1];
   if (!second || second[2] < threshold) {

@@ -11,6 +11,7 @@ Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID o
   1683 Visible minority (25% sample)         -> culture/visible_minority
   1522 Citizenship (25% sample)              -> culture/citizenship (status; top level only)
   1544 Place of birth, immigrants (25%)      -> culture/immigrant_place_of_birth
+  1527 items + 1544 leaves (see COMBINED)    -> culture/immigrant_status_place_of_birth
 
 Partitions use the leaves of the block (items with no deeper-indented children). Ethnic or cultural
 origin is a multiple-response variable: a person may report several origins, so the published counts
@@ -85,6 +86,18 @@ BLOCKS = {
     1544: ("Total - Place of birth for the immigrant population in private households",
            "culture", "immigrant_place_of_birth", False),
 }
+# Place of birth on the same scale as Europe's country of birth (user request 2026-11-26, PROGRESS S1):
+# the published "Non-immigrants" and "Non-permanent residents" items of the immigrant status block
+# (1527) plus the place-of-birth leaves of the immigrants (1544). Same profile, same 25% sample and
+# universe (population in private households): 1544's total equals 1527's "Immigrants" item, so the
+# three parts add up to 1527's total. Nothing is derived; share = value / sum of the parts.
+COMBINED = {
+    "immigrant_status_place_of_birth": {
+        "layer": "culture", "total": 1527,
+        "items": [(1528, "Non-immigrants"), (1537, "Non-permanent residents")],
+        "leaves_of": 1544,
+    },
+}
 # Blocks whose partition is a fixed hierarchy level instead of the leaves (see docstring).
 MAX_DEPTH = {1522: 1}
 USECOLS = ["ALT_GEO_CODE", "GEO_LEVEL", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME",
@@ -137,13 +150,23 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
     regions = list(reg.loc[reg["level"] == LEVEL, "region_id"])
     if set(df["ALT_GEO_CODE"]) != set(regions):
         raise ValueError("census divisions in the profile differ from the CA2021 catalogue")
-    rows = []
+    names = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))
+    jobs = []
     for total_id, (prefix, layer, variable, multiple) in BLOCKS.items():
-        name = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))[total_id]
+        name = names[total_id]
         if not name.startswith(prefix):
             raise ValueError(f"characteristic {total_id} is '{name}', expected '{prefix}...'")
         leaves = [(cid, lab) for cid, lab, leaf in block_items(chars, total_id, MAX_DEPTH.get(total_id))
                   if leaf]
+        jobs.append((total_id, layer, variable, multiple, leaves))
+    for variable, c in COMBINED.items():
+        for cid, lab in c["items"]:
+            if names[cid].strip() != lab:
+                raise ValueError(f"characteristic {cid} is '{names[cid].strip()}', expected '{lab}'")
+        leaves = c["items"] + [(cid, lab) for cid, lab, leaf in block_items(chars, c["leaves_of"]) if leaf]
+        jobs.append((c["total"], c["layer"], variable, False, leaves))
+    rows = []
+    for total_id, layer, variable, multiple, leaves in jobs:
         if len({lab for _, lab in leaves}) != len(leaves):
             raise ValueError(f"{variable}: duplicate leaf labels")
         ids = [total_id] + [cid for cid, _ in leaves]

@@ -57,6 +57,20 @@ TABLES = {
         "leaves": "auto",
         "fmt": "parquet",
     },
+    "B05012_B05006": {
+        # Place of birth on the same scale as Europe's country of birth (user request 2026-11-26,
+        # PROGRESS S1): the published "Native" row of B05012 (Nativity in the United States) plus
+        # the countries of birth of B05006, both from the same ACS 5-year release and both with the
+        # total population as universe (B05012_003 Foreign-born = B05006_001). Nothing is derived
+        # or subtracted; share = value / (Native + sum of the published B05006 leaves), so shares
+        # are of the whole population, as in Eurostat's table. Main variable of the US birthplace
+        # mode; B05006 alone (foreign-born only) stays as a variant.
+        "layer": "culture",
+        "variable": "nativity_place_of_birth",
+        "share_base": "leaf_sum",
+        "parts": [("B05012", [2]), ("B05006", "auto")],
+        "fmt": "parquet",
+    },
     "C16001": {
         # Language spoken at home, population aged 5+. Categories = published level-1 rows
         # (each language/language group with its total); the breakdown by English proficiency
@@ -112,16 +126,32 @@ def category_names(labels: dict[int, tuple[str, int]], leaves: list[int]) -> dic
     return names
 
 
-def transform(table: str) -> pd.DataFrame:
-    cfg = TABLES[table]
+def read_part(table: str, leaves_cfg) -> tuple[pd.DataFrame, list[str], dict[str, str], str]:
+    """Raw columns of one table: (frame with GEO_ID, total and leaf columns, leaf columns, names, total column)."""
     labels = load_labels(table)
-    leaves = auto_leaves(labels) if cfg["leaves"] == "auto" else cfg["leaves"]
+    leaves = auto_leaves(labels) if leaves_cfg == "auto" else leaves_cfg
     names = category_names(labels, leaves)
     assert len(set(names.values())) == len(leaves), "duplicate category names"
     tcol = f"{table}_E{TOTAL:03d}"
     lcols = [f"{table}_E{n:03d}" for n in leaves]
     raw = pd.read_csv(RAW / f"acsdt5y{YEAR}-{table.lower()}.dat", sep="|", dtype=str,
                       usecols=["GEO_ID", tcol] + lcols)
+    return raw, lcols, {f"{table}_E{n:03d}": names[n] for n in leaves}, tcol
+
+
+def transform(table: str) -> pd.DataFrame:
+    cfg = TABLES[table]
+    parts = cfg.get("parts") or [(table, cfg["leaves"])]
+    raw, lcols, colnames, tcol = None, [], {}, None
+    for t, leaves_cfg in parts:
+        r, lc, cn, tc = read_part(t, leaves_cfg)
+        if raw is None:
+            raw, tcol = r, tc
+        else:
+            raw = raw.merge(r.drop(columns=[tc]), on="GEO_ID", how="outer")
+        lcols += lc
+        colnames.update(cn)
+    assert len(set(colnames.values())) == len(colnames), "duplicate category names across tables"
     frames = []
     for level, prefix in LEVELS.items():
         sub = raw[raw["GEO_ID"].str.startswith(prefix)].copy()
@@ -138,7 +168,7 @@ def transform(table: str) -> pd.DataFrame:
             total = pd.to_numeric(sub[tcol], errors="coerce")
         ok = total.notna() & (total > 0)
         wide = sub.loc[ok, ["region_id"] + lcols].copy()
-        wide.columns = ["region_id"] + [names[n] for n in leaves]
+        wide.columns = ["region_id"] + [colnames[c] for c in lcols]
         long = wide.melt(id_vars="region_id", var_name="category", value_name="value")
         long["value"] = pd.to_numeric(long["value"], errors="coerce")
         long["share"] = long["value"] / long["region_id"].map(dict(zip(sub.loc[ok, "region_id"], total[ok])))

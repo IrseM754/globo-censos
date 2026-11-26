@@ -12,7 +12,8 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 import schema  # noqa: E402
 
 VARIABLES = {"country_of_birth", "place_of_birth", "citizenship_country", "citizenship", "passports_held",
-             "foreign_born_place_of_birth", "immigrant_place_of_birth"}
+             "foreign_born_place_of_birth", "immigrant_place_of_birth", "nativity_place_of_birth",
+             "immigrant_status_place_of_birth"}
 
 
 def _published() -> dict[tuple[str, str], set[str]]:
@@ -38,7 +39,8 @@ def test_natives_cover_every_source_and_exist():
         native, neutral = spec.get("native", []), spec.get("neutral", [])
         assert spec.get("foreign_only") or native, (sid, var)
         partly = spec.get("partly_native", [])
-        missing = (set(native) | set(neutral) | set(partly)) - cats
+        unranked = spec.get("unranked", [])
+        missing = (set(native) | set(neutral) | set(partly) | set(unranked)) - cats
         assert not missing, f"{sid} {var}: not published {missing}"
 
 

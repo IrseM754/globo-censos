@@ -20,7 +20,7 @@ test("natives are left out: colour = family of the largest foreign group, shade 
   assert.ok(Math.abs(s.foreignShare - 0.1 / 0.98) < 1e-9); // residual "Unknown" excluded
   assert.deepEqual(s.groups.map((g) => g[0]), ["Romania", "Morocco"]);
   const p = nonNativePaint(raw, 0.1, COB)!;
-  assert.equal(p.fill, mix(NON_NATIVE_RAMP.low_color, familyColorFor(COB, "Romania"), rampPosition(0.1 / 0.98)));
+  assert.equal(p.fill, mix(NON_NATIVE_RAMP.low_color, colorFor(COB, "Romania"), rampPosition(0.1 / 0.98)));
   // Morocco is 40 % of the non-natives (>= 10 %): hatched with its colour.
   assert.equal(p.hatchColor, colorFor(COB, "Morocco"));
   assert.ok(p.pattern.startsWith("hatch:"));
