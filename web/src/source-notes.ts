@@ -84,6 +84,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "eire/cso_pea25", note: "note.cso_pea25" },
   { source: "europa/eurostat_migr_pop1ctz", note: "note.eurostat_migr_pop" },
   { source: "europa/eurostat_migr_pop3ctb", note: "note.eurostat_migr_pop" },
+  { source: "europa/eurostat_migr_pop_groups", note: "note.eurostat_migr_pop_groups" },
   { source: "cesko/czso_cizinci", note: "note.czso_cizinci" },
   { source: "eslovenia/surs_foreigners", note: "note.surs_foreigners" },
   { source: "france/insee_rp2023", note: "note.insee_rp2023" },

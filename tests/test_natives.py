@@ -15,7 +15,7 @@ VARIABLES = {"country_of_birth", "place_of_birth", "citizenship_country", "citiz
              "foreign_born_place_of_birth", "immigrant_place_of_birth", "nativity_place_of_birth",
              "immigrant_status_place_of_birth", "foreign_citizenship_country",
              "immigrant_country_of_birth", "citizenship_country_detailed", "country_of_birth_detailed",
-             "residence_permit_citizenship_country"}
+             "residence_permit_citizenship_country", "citizenship_group", "country_of_birth_group"}
 
 
 def _published() -> dict[tuple[str, str], set[str]]:

@@ -104,8 +104,9 @@ sources:
     - {kind: hash, url: "https://migracje.gov.pl/wp-json/udscmap/v1/statuses/poland?fields=total,status&groupBy=status", note: "UdSC stock by status changed (daily; also when temporary protection or EU registrations are added)"}
   eire/cso_pea25:   # CSO PxStat table PEA25: "updated" changes with each yearly Population and Migration Estimates release (August)
     - {kind: json, url: "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en", fields: ["updated"], note: new CSO annual estimate of the population by citizenship}
-  portugal/ine_estimativas:   # INE indicator 0006029 metadata: last period and last update date change with each yearly release (June)
+  portugal/ine_estimativas:   # INE indicators 0006029 / 0006031 metadata: last period and last update date change with each yearly release (June)
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006029&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE annual estimate of resident population by nationality}
+    - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006031&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE annual estimate of resident population by birthplace}
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json
@@ -124,6 +125,9 @@ sources:
       fields: [updated]
   europa/eurostat_migr_pop1ctz:   # Eurostat annual population by citizenship: "updated" changes with each data release (new year about spring)
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship}
+  europa/eurostat_migr_pop_groups:   # Eurostat broad groups for Croatia and Greece (Q68): "updated" of both datasets
+    - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship (Croatia / Greece groups)}
+    - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by country of birth (Croatia / Greece groups)}
   europa/eurostat_migr_pop3ctb:   # Eurostat annual population by country of birth
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by country of birth}
   europa/gisco:

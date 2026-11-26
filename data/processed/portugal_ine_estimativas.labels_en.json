@@ -193,5 +193,10 @@
   "África do Sul": "South Africa",
   "Áustria": "Austria",
   "Índia": "India"
+ },
+ "country_of_birth_group": {
+  "Desconhecido": "Unknown",
+  "Estrangeiro": "Foreign",
+  "Portugal": "Portugal"
  }
 }

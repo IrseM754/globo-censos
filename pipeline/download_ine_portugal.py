@@ -1,16 +1,19 @@
-"""Download Portugal's resident population by nationality from Statistics Portugal (INE) annual estimates.
+"""Download Portugal's resident population by nationality and by birthplace from Statistics Portugal (INE) annual
+estimates.
 
 Newest official figures for Portugal (QUESTIONS.md Q58): the Annual Estimates of Resident Population, based on
 administrative sources from 2021 onwards, published by INE (Instituto Nacional de Estatística) in its database:
   0006029  Resident population (No.) by Sex, Age group and Nationality (Country); Annual
-Whole resident population (Portuguese and foreign nationals), Portugal only (the indicator has no regional
-breakdown), both sexes, all ages, newest year (reference date 31 December).
+  0006031  Resident population (No.) by Sex, Age and Birthplace; Annual  (Portugal / Foreign / Unknown only;
+           a variant of the country-of-birth mode, QUESTIONS.md Q66)
+Whole resident population, Portugal only (the indicators have no regional breakdown), both sexes, all ages, newest
+year (reference date 31 December).
 
 The INE JSON API (no key) answers in Portuguese (lang=PT, the labels kept as published) and in English (lang=EN,
 INE's own English edition, used for the display names).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/download_ine_portugal.py
-Writes data/raw/portugal/ine_estimativas/0006029.meta.json, 0006029.PT.json, 0006029.EN.json + SOURCE.md.
+Writes data/raw/portugal/ine_estimativas/<varcd>.meta.json, <varcd>.PT.json, <varcd>.EN.json + SOURCE.md.
 """
 from __future__ import annotations
 
@@ -27,17 +30,17 @@ import schema  # noqa: E402
 
 OUT = schema.RAW_DIR / "portugal" / "ine_estimativas"
 API = "https://www.ine.pt/ine/json_indicador"
-VARCD = "0006029"
+VARCDS = ["0006029", "0006031"]
 
-SOURCE_MD = """# Statistics Portugal (INE) — resident population by nationality, annual estimates {year}
+SOURCE_MD = """# Statistics Portugal (INE) — resident population by nationality and by birthplace, annual estimates {year}
 
 - **Publisher**: Instituto Nacional de Estatística (INE, Statistics Portugal), database (BDD).
-- **Indicator**: {varcd} — {name}
-  (https://www.ine.pt/xurl/indx/{varcd}; metadata https://www.ine.pt/xurl/metax/{varcd}).
-- **API**: {api}/pindica.jsp?op=2&varcd={varcd}&Dim1=S7A{year}&Dim2=PT&Dim3=T&Dim4=T&lang=PT|EN (JSON, no key);
-  metadata {api}/pindicaMeta.jsp?varcd={varcd}&lang=EN.
-- **Selection**: Portugal, both sexes (HM), all ages (Total), every nationality, year {year} (newest year,
-  last updated {updated}).
+- **Indicators**:
+{indicators}
+- **API**: {api}/pindica.jsp?op=2&varcd=<indicator>&Dim1=S7A{year}&Dim2=PT&Dim3=T&Dim4=T&lang=PT|EN (JSON, no key);
+  metadata {api}/pindicaMeta.jsp?varcd=<indicator>&lang=EN.
+- **Selection**: Portugal, both sexes (HM), all ages (Total), every nationality / birthplace category, year {year}
+  (newest year).
 - **Download date**: {today}
 - **Reference date**: 31 December {year} (annual estimates of resident population; from 2021 onwards based on
   administrative sources, series revised in June 2026).
@@ -62,18 +65,24 @@ def write(path: Path, data) -> str:
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
-    meta = get(f"{API}/pindicaMeta.jsp?varcd={VARCD}&lang=EN")
-    files = [write(OUT / f"{VARCD}.meta.json", meta)]
-    year = meta[0]["UltimoPeriodo"]
-    for lang in ("PT", "EN"):
-        data = get(f"{API}/pindica.jsp?op=2&varcd={VARCD}&Dim1=S7A{year}&Dim2=PT&Dim3=T&Dim4=T&lang={lang}")
-        if not data[0].get("Sucesso") or year not in data[0]["Dados"]:
-            raise RuntimeError(f"{VARCD} {lang}: no data for {year}: {str(data)[:300]}")
-        files.append(write(OUT / f"{VARCD}.{lang}.json", data))
-        print(f"{VARCD} {lang}: {year}, {len(data[0]['Dados'][year])} cells")
+    files, indicators, years = [], [], set()
+    for varcd in VARCDS:
+        meta = get(f"{API}/pindicaMeta.jsp?varcd={varcd}&lang=EN")
+        files.append(write(OUT / f"{varcd}.meta.json", meta))
+        year = meta[0]["UltimoPeriodo"]
+        years.add(year)
+        indicators.append(f"  - {varcd} — {meta[0]['IndicadorNome']}, last updated {meta[0]['DataUltimaAtualizacao']}\n"
+                          f"    (https://www.ine.pt/xurl/indx/{varcd}; metadata https://www.ine.pt/xurl/metax/{varcd}).")
+        for lang in ("PT", "EN"):
+            data = get(f"{API}/pindica.jsp?op=2&varcd={varcd}&Dim1=S7A{year}&Dim2=PT&Dim3=T&Dim4=T&lang={lang}")
+            if not data[0].get("Sucesso") or year not in data[0]["Dados"]:
+                raise RuntimeError(f"{varcd} {lang}: no data for {year}: {str(data)[:300]}")
+            files.append(write(OUT / f"{varcd}.{lang}.json", data))
+            print(f"{varcd} {lang}: {year}, {len(data[0]['Dados'][year])} cells")
+    if len(years) != 1:
+        raise RuntimeError(f"the indicators have different newest years: {years}")
     (OUT / "SOURCE.md").write_text(
-        SOURCE_MD.format(year=year, varcd=VARCD, name=meta[0]["IndicadorNome"], api=API,
-                         updated=meta[0]["DataUltimaAtualizacao"], today=date.today().isoformat(),
+        SOURCE_MD.format(year=years.pop(), indicators="\n".join(indicators), api=API, today=date.today().isoformat(),
                          files="\n".join(files)),
         encoding="utf-8")
     return 0

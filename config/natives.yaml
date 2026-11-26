@@ -128,6 +128,9 @@ sources:
     citizenship_country: {native: ["Swedish citizenship"]}
   norge/ssb:
     citizenship_country: {native: ["Norway"]}
+  europa/eurostat_migr_pop_groups:   # Eurostat broad groups, 1 Jan 2025, Croatia and Greece (Q68)
+    citizenship_group: {native: ["Reporting country"], neutral: ["Unknown"]}
+    country_of_birth_group: {native: ["Reporting country"], neutral: ["Unknown"]}
   polska/udsc_statuses:   # UdSC valid residence permits: foreign residents only, and not all of them (Q67/Q58.3)
     residence_permit_citizenship_country: {foreign_only: true}
   france/insee_rp2023:   # INSEE RP 2023 (Q61): "Non immigré" includes the French born abroad (INSEE definition)
@@ -149,6 +152,7 @@ sources:
     country_of_birth: {native: ["Österreich"], neutral: ["unbekannt"]}
   portugal/ine_estimativas:   # INE annual estimates of resident population, 31 Dec 2025 (Q58)
     citizenship_country: {native: ["Portugal"], neutral: ["Desconhecido"]}
+    country_of_birth_group: {native: ["Portugal"], neutral: ["Desconhecido"]}   # indicator 0006031 (Q66)
   danmark/dst_folk1b:
     citizenship_country: {native: ["Denmark"]}
   danmark/dst_bef5:

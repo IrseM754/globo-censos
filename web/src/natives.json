@@ -390,6 +390,30 @@
    "unranked": []
   }
  },
+ "europa/eurostat_migr_pop_groups": {
+  "citizenship_group": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_group": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "faroe/hagstova_census2011": {
   "citizenship_country": {
    "foreign_only": false,
@@ -719,6 +743,17 @@
  },
  "portugal/ine_estimativas": {
   "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Portugal"
+   ],
+   "neutral": [
+    "Desconhecido"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_group": {
    "foreign_only": false,
    "native": [
     "Portugal"

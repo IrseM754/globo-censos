@@ -3667,6 +3667,23 @@
    },
    "residual": []
   },
+  "culture__citizenship_group": {
+   "colors": {
+    "EU27 countries (from 2020) except reporting country": "#3f6fb5",
+    "Non-EU27 countries (from 2020) nor reporting country": "#b8403a",
+    "Reporting country": "#d9c9a3",
+    "Stateless": "#9a9a9a"
+   },
+   "family": {
+    "EU27 countries (from 2020) except reporting country": "europe",
+    "Non-EU27 countries (from 2020) nor reporting country": "status_foreign",
+    "Reporting country": "home",
+    "Stateless": "status_other"
+   },
+   "residual": [
+    "Unknown"
+   ]
+  },
   "culture__country_of_birth": {
    "colors": {
     "Afghanistan": "#2a7a9d",
@@ -5799,6 +5816,26 @@
     "Viet Nam": "asia"
    },
    "residual": []
+  },
+  "culture__country_of_birth_group": {
+   "colors": {
+    "EU27 countries (from 2020) except reporting country": "#3f6fb5",
+    "Estrangeiro": "#b8403a",
+    "Non-EU27 countries (from 2020) nor reporting country": "#722438",
+    "Portugal": "#be8762",
+    "Reporting country": "#d9c9a3"
+   },
+   "family": {
+    "EU27 countries (from 2020) except reporting country": "europe",
+    "Estrangeiro": "status_foreign",
+    "Non-EU27 countries (from 2020) nor reporting country": "status_foreign",
+    "Portugal": "home",
+    "Reporting country": "home"
+   },
+   "residual": [
+    "Desconhecido",
+    "Unknown"
+   ]
   },
   "culture__ethnic_origin": {
    "colors": {

@@ -134,11 +134,27 @@ candidates:
     level: country only (whole resident population, Portuguese included); regions keep the 2021 census
     status: done
     searched: "INE JSON API catalogue (xml_indic.jsp, 2026-11-26): 0006029 is the newest by nationality (2025, published 22 Jun 2026); birthplace in the estimates (0006031) is only Portugal / foreign / unknown, so country of birth keeps the 2021 census; by municipality the newest is 0013219, foreign residents with legal status (AIMA) by nationality, 2023, foreign residents only (candidate for the municipal level)"
+  - country: PT
+    modes: [birthplace]
+    source: "INE (Statistics Portugal), Annual estimates of resident population: indicator 0006031, resident population by birthplace (Portugal / foreign / unknown only)"
+    url: https://www.ine.pt/xurl/indx/0006031
+    reference: 2025-12-31
+    level: country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q66)
+    status: done
+    searched: "INE JSON API catalogue (2026-11-26): 0006031 is the only birthplace breakdown of the 2025 estimates"
   - country: EL
     modes: [birthplace, nationality]
     source: "ELSTAT, Population and Housing Census 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3) stays the newest breakdown by country"
     status: none-newer
     searched: "2026-11-26: ELSTAT annual population estimates (1 Jan 2025, released Dec 2025) give NUTS 2 regions by sex and age only, no citizenship or country of birth; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Greece as a whole in a few broad overlapping groups (EU27, EFTA, candidate countries, non-EU27, reporting country), not countries; Greece has no population register by citizenship"
+  - country: EL
+    modes: [birthplace, nationality]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb, population on 1 January by broad groups only (reporting country, other EU27, non-EU27, stateless, unknown)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    level: country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q68)
+    status: done
+    searched: "2026-11-26: newest national figures exist only in these groups (see the census entry of this country)"
   - country: "NO"
     modes: [nationality]
     source: SSB StatBank table 11366, population by citizenship (M)
@@ -275,6 +291,14 @@ candidates:
     source: "DZS, Census of Population 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3 and DZS census tables) stays the newest breakdown by country"
     status: none-newer
     searched: "2026-11-26: DZS annual population estimates give counties by sex and age only, no citizenship or country of birth; MUP (Ministry of the Interior) monthly statistics (Oct 2026) count residence-and-work permits issued in the year (flow, top 10 citizenships, by police administration), and its open-data stocks of foreigners by citizenship on data.gov.hr stop at 31 Dec 2020; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Croatia only in broad groups (reporting country, EU27, non-EU27, stateless, unknown: an exact partition of the total, but no countries). Using those groups is QUESTIONS.md Q68"
+  - country: HR
+    modes: [birthplace, nationality]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb, population on 1 January by broad groups only (reporting country, other EU27, non-EU27, stateless, unknown)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    level: country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q68)
+    status: done
+    searched: "2026-11-26: newest national figures exist only in these groups (see the census entry of this country)"
   - country: SI
     modes: [nationality]
     source: "SURS SiStat 05E1018S / 05E1014S, foreigners by groups of citizenship, statistical and cohesion regions (Central Population Register)"

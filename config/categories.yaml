@@ -14864,6 +14864,36 @@ europa/eurostat_migr_pop3ctb:
   - en: Marshall Islands
     original: Marshall Islands
     status: ok
+europa/eurostat_migr_pop_groups:
+  citizenship_group:
+  - en: ''
+    original: EU27 countries (from 2020) except reporting country
+    status: needs_review
+  - en: ''
+    original: Non-EU27 countries (from 2020) nor reporting country
+    status: needs_review
+  - en: ''
+    original: Reporting country
+    status: needs_review
+  - en: ''
+    original: Stateless
+    status: needs_review
+  - en: ''
+    original: Unknown
+    status: needs_review
+  country_of_birth_group:
+  - en: ''
+    original: EU27 countries (from 2020) except reporting country
+    status: needs_review
+  - en: ''
+    original: Non-EU27 countries (from 2020) nor reporting country
+    status: needs_review
+  - en: ''
+    original: Reporting country
+    status: needs_review
+  - en: ''
+    original: Unknown
+    status: needs_review
 faroe/hagstova_census2011:
   citizenship_country:
   - en: Africa
@@ -23890,6 +23920,16 @@ portugal/ine_estimativas:
     status: ok
   - en: India
     original: Índia
+    status: ok
+  country_of_birth_group:
+  - en: Unknown
+    original: Desconhecido
+    status: ok
+  - en: Foreign
+    original: Estrangeiro
+    status: ok
+  - en: Portugal
+    original: Portugal
     status: ok
 romania/ins_census2021:
   ethnicity:

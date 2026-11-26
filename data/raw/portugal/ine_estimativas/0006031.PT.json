@@ -1,0 +1,69 @@
+[
+{
+"IndicadorCod": "0006031",
+"IndicadorDsg": "População residente (N.º) por Sexo, Idade e Naturalidade; Anual - INE, Estimativas anuais da população residente",
+"MetaInfUrl": "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0006031&lingua=PT",
+"DataExtracao": "2026-11-26T18:28:12.767Z",
+"DataUltimoAtualizacao": "2026-06-22",
+"UltimoPref": "2025",
+"Dados": {
+"2025": [
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"dim_5": "99",
+"dim_5_t": "Desconhecido",
+"ind_string": "476",
+"valor": "476"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"dim_5": "EST",
+"dim_5_t": "Estrangeiro",
+"ind_string": "2 368 023",
+"valor": "2368023"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"dim_5": "PT",
+"dim_5_t": "Portugal",
+"ind_string": "9 055 532",
+"valor": "9055532"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"dim_5": "T",
+"dim_5_t": "Total",
+"ind_string": "11 424 031",
+"valor": "11424031"
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]

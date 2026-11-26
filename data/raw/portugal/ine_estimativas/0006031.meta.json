@@ -1,0 +1,1366 @@
+[
+{
+"IndicadorCod": "0006031",
+"IndicadorNome": "Resident population (No.) by Sex, Age and Birthplace; Annual - Statistics Portugal, Annual estimates of resident population",
+"Periodic": "Annual",
+"PrimeiroPeriodo": "2008",
+"UltimoPeriodo": "2025",
+"UnidadeMedida": "Number (No.)",
+"Potencia10": "0",
+"PrecisaoDecimal": "0",
+"Lingua": "EN",
+"DataUltimaAtualizacao": "2026-06-22",
+"DataExtracao": "2026-11-26T18:28:12.084Z",
+"Dimensoes": {
+"Descricao_Dim": [
+{
+"dim_num": "1",
+"abrv": "Data reference period",
+"versao": "XXXXX",
+"nota_dsg": "From 2021 onwards, the Annual Resident Population Estimates are based on administrative sources. Until 2020, the Annual Resident Population Estimates are final and based on previous population censuses. The interpretation of the evolution from 2020 to 2021 should take this methodological change into consideration."
+},
+{
+"dim_num": "2",
+"abrv": "Place of residence (Portugal)",
+"versao": "05361"
+},
+{
+"dim_num": "3",
+"abrv": "Sex",
+"versao": "00305"
+},
+{
+"dim_num": "4",
+"abrv": "Age",
+"versao": "00708"
+},
+{
+"dim_num": "5",
+"abrv": "Birthplace",
+"versao": "02588"
+}
+],
+"Categoria_Dim": [
+{
+"Dim_Num1_S7A2008": [
+{
+"dim_num": "1",
+"cat_id": "S7A2008",
+"categ_cod": "S7A2008",
+"categ_dsg": "2008",
+"categ_ord": "20080101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2009": [
+{
+"dim_num": "1",
+"cat_id": "S7A2009",
+"categ_cod": "S7A2009",
+"categ_dsg": "2009",
+"categ_ord": "20090101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2010": [
+{
+"dim_num": "1",
+"cat_id": "S7A2010",
+"categ_cod": "S7A2010",
+"categ_dsg": "2010",
+"categ_ord": "20100101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2011": [
+{
+"dim_num": "1",
+"cat_id": "S7A2011",
+"categ_cod": "S7A2011",
+"categ_dsg": "2011",
+"categ_ord": "20110101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2012": [
+{
+"dim_num": "1",
+"cat_id": "S7A2012",
+"categ_cod": "S7A2012",
+"categ_dsg": "2012",
+"categ_ord": "20120101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2013": [
+{
+"dim_num": "1",
+"cat_id": "S7A2013",
+"categ_cod": "S7A2013",
+"categ_dsg": "2013",
+"categ_ord": "20130101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2014": [
+{
+"dim_num": "1",
+"cat_id": "S7A2014",
+"categ_cod": "S7A2014",
+"categ_dsg": "2014",
+"categ_ord": "20140101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2015": [
+{
+"dim_num": "1",
+"cat_id": "S7A2015",
+"categ_cod": "S7A2015",
+"categ_dsg": "2015",
+"categ_ord": "20150101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2016": [
+{
+"dim_num": "1",
+"cat_id": "S7A2016",
+"categ_cod": "S7A2016",
+"categ_dsg": "2016",
+"categ_ord": "20160101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2017": [
+{
+"dim_num": "1",
+"cat_id": "S7A2017",
+"categ_cod": "S7A2017",
+"categ_dsg": "2017",
+"categ_ord": "20170101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2018": [
+{
+"dim_num": "1",
+"cat_id": "S7A2018",
+"categ_cod": "S7A2018",
+"categ_dsg": "2018",
+"categ_ord": "20180101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2019": [
+{
+"dim_num": "1",
+"cat_id": "S7A2019",
+"categ_cod": "S7A2019",
+"categ_dsg": "2019",
+"categ_ord": "20190101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2020": [
+{
+"dim_num": "1",
+"cat_id": "S7A2020",
+"categ_cod": "S7A2020",
+"categ_dsg": "2020",
+"categ_ord": "20200101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2021": [
+{
+"dim_num": "1",
+"cat_id": "S7A2021",
+"categ_cod": "S7A2021",
+"categ_dsg": "2021",
+"categ_ord": "20210101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2022": [
+{
+"dim_num": "1",
+"cat_id": "S7A2022",
+"categ_cod": "S7A2022",
+"categ_dsg": "2022",
+"categ_ord": "20220101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2023": [
+{
+"dim_num": "1",
+"cat_id": "S7A2023",
+"categ_cod": "S7A2023",
+"categ_dsg": "2023",
+"categ_ord": "20230101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2024": [
+{
+"dim_num": "1",
+"cat_id": "S7A2024",
+"categ_cod": "S7A2024",
+"categ_dsg": "2024",
+"categ_ord": "20240101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2025": [
+{
+"dim_num": "1",
+"cat_id": "S7A2025",
+"categ_cod": "S7A2025",
+"categ_dsg": "2025",
+"categ_ord": "20250101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num2_PT": [
+{
+"dim_num": "2",
+"cat_id": "PT",
+"categ_cod": "PT",
+"categ_dsg": "Portugal",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num3_T": [
+{
+"dim_num": "3",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "MF",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num3_1": [
+{
+"dim_num": "3",
+"cat_id": "1",
+"categ_cod": "1",
+"categ_dsg": "M",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num3_2": [
+{
+"dim_num": "3",
+"cat_id": "2",
+"categ_cod": "2",
+"categ_dsg": "F",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_T": [
+{
+"dim_num": "4",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "Total",
+"categ_ord": "10",
+"categ_nivel": "1"
+}
+],
+"Dim_Num4_11": [
+{
+"dim_num": "4",
+"cat_id": "11",
+"categ_cod": "11",
+"categ_dsg": "0 - 4 years",
+"categ_ord": "20",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_111": [
+{
+"dim_num": "4",
+"cat_id": "111",
+"categ_cod": "111",
+"categ_dsg": "0 year",
+"categ_ord": "30",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_112": [
+{
+"dim_num": "4",
+"cat_id": "112",
+"categ_cod": "112",
+"categ_dsg": "1 year",
+"categ_ord": "40",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_113": [
+{
+"dim_num": "4",
+"cat_id": "113",
+"categ_cod": "113",
+"categ_dsg": "2 years",
+"categ_ord": "50",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_114": [
+{
+"dim_num": "4",
+"cat_id": "114",
+"categ_cod": "114",
+"categ_dsg": "3 years",
+"categ_ord": "60",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_115": [
+{
+"dim_num": "4",
+"cat_id": "115",
+"categ_cod": "115",
+"categ_dsg": "4 years",
+"categ_ord": "70",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_12": [
+{
+"dim_num": "4",
+"cat_id": "12",
+"categ_cod": "12",
+"categ_dsg": "5 - 9 years",
+"categ_ord": "80",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_121": [
+{
+"dim_num": "4",
+"cat_id": "121",
+"categ_cod": "121",
+"categ_dsg": "5 years",
+"categ_ord": "90",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_122": [
+{
+"dim_num": "4",
+"cat_id": "122",
+"categ_cod": "122",
+"categ_dsg": "6 years",
+"categ_ord": "100",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_123": [
+{
+"dim_num": "4",
+"cat_id": "123",
+"categ_cod": "123",
+"categ_dsg": "7 years",
+"categ_ord": "110",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_124": [
+{
+"dim_num": "4",
+"cat_id": "124",
+"categ_cod": "124",
+"categ_dsg": "8 years",
+"categ_ord": "120",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_125": [
+{
+"dim_num": "4",
+"cat_id": "125",
+"categ_cod": "125",
+"categ_dsg": "9 years",
+"categ_ord": "130",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_21": [
+{
+"dim_num": "4",
+"cat_id": "21",
+"categ_cod": "21",
+"categ_dsg": "10 - 14 years",
+"categ_ord": "140",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_211": [
+{
+"dim_num": "4",
+"cat_id": "211",
+"categ_cod": "211",
+"categ_dsg": "10 years",
+"categ_ord": "150",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_212": [
+{
+"dim_num": "4",
+"cat_id": "212",
+"categ_cod": "212",
+"categ_dsg": "11 years",
+"categ_ord": "160",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_213": [
+{
+"dim_num": "4",
+"cat_id": "213",
+"categ_cod": "213",
+"categ_dsg": "12 years",
+"categ_ord": "170",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_214": [
+{
+"dim_num": "4",
+"cat_id": "214",
+"categ_cod": "214",
+"categ_dsg": "13 years",
+"categ_ord": "180",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_215": [
+{
+"dim_num": "4",
+"cat_id": "215",
+"categ_cod": "215",
+"categ_dsg": "14 years",
+"categ_ord": "190",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_22": [
+{
+"dim_num": "4",
+"cat_id": "22",
+"categ_cod": "22",
+"categ_dsg": "15 - 19 years",
+"categ_ord": "200",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_221": [
+{
+"dim_num": "4",
+"cat_id": "221",
+"categ_cod": "221",
+"categ_dsg": "15 years",
+"categ_ord": "210",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_222": [
+{
+"dim_num": "4",
+"cat_id": "222",
+"categ_cod": "222",
+"categ_dsg": "16 years",
+"categ_ord": "220",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_223": [
+{
+"dim_num": "4",
+"cat_id": "223",
+"categ_cod": "223",
+"categ_dsg": "17 years",
+"categ_ord": "230",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_224": [
+{
+"dim_num": "4",
+"cat_id": "224",
+"categ_cod": "224",
+"categ_dsg": "18 years",
+"categ_ord": "240",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_225": [
+{
+"dim_num": "4",
+"cat_id": "225",
+"categ_cod": "225",
+"categ_dsg": "19 years",
+"categ_ord": "250",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_31": [
+{
+"dim_num": "4",
+"cat_id": "31",
+"categ_cod": "31",
+"categ_dsg": "20 - 24 years",
+"categ_ord": "260",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_311": [
+{
+"dim_num": "4",
+"cat_id": "311",
+"categ_cod": "311",
+"categ_dsg": "20 years",
+"categ_ord": "270",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_312": [
+{
+"dim_num": "4",
+"cat_id": "312",
+"categ_cod": "312",
+"categ_dsg": "21 years",
+"categ_ord": "280",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_313": [
+{
+"dim_num": "4",
+"cat_id": "313",
+"categ_cod": "313",
+"categ_dsg": "22 years",
+"categ_ord": "290",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_314": [
+{
+"dim_num": "4",
+"cat_id": "314",
+"categ_cod": "314",
+"categ_dsg": "23 years",
+"categ_ord": "300",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_315": [
+{
+"dim_num": "4",
+"cat_id": "315",
+"categ_cod": "315",
+"categ_dsg": "24 years",
+"categ_ord": "310",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_32": [
+{
+"dim_num": "4",
+"cat_id": "32",
+"categ_cod": "32",
+"categ_dsg": "25 - 29 years",
+"categ_ord": "320",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_321": [
+{
+"dim_num": "4",
+"cat_id": "321",
+"categ_cod": "321",
+"categ_dsg": "25 years",
+"categ_ord": "330",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_322": [
+{
+"dim_num": "4",
+"cat_id": "322",
+"categ_cod": "322",
+"categ_dsg": "26 years",
+"categ_ord": "340",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_323": [
+{
+"dim_num": "4",
+"cat_id": "323",
+"categ_cod": "323",
+"categ_dsg": "27 years",
+"categ_ord": "350",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_324": [
+{
+"dim_num": "4",
+"cat_id": "324",
+"categ_cod": "324",
+"categ_dsg": "28 years",
+"categ_ord": "360",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_325": [
+{
+"dim_num": "4",
+"cat_id": "325",
+"categ_cod": "325",
+"categ_dsg": "29 years",
+"categ_ord": "370",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_41": [
+{
+"dim_num": "4",
+"cat_id": "41",
+"categ_cod": "41",
+"categ_dsg": "30 - 34 years",
+"categ_ord": "380",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_411": [
+{
+"dim_num": "4",
+"cat_id": "411",
+"categ_cod": "411",
+"categ_dsg": "30 years",
+"categ_ord": "390",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_412": [
+{
+"dim_num": "4",
+"cat_id": "412",
+"categ_cod": "412",
+"categ_dsg": "31 years",
+"categ_ord": "400",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_413": [
+{
+"dim_num": "4",
+"cat_id": "413",
+"categ_cod": "413",
+"categ_dsg": "32 years",
+"categ_ord": "410",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_414": [
+{
+"dim_num": "4",
+"cat_id": "414",
+"categ_cod": "414",
+"categ_dsg": "33 years",
+"categ_ord": "420",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_415": [
+{
+"dim_num": "4",
+"cat_id": "415",
+"categ_cod": "415",
+"categ_dsg": "34 years",
+"categ_ord": "430",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_42": [
+{
+"dim_num": "4",
+"cat_id": "42",
+"categ_cod": "42",
+"categ_dsg": "35 - 39 years",
+"categ_ord": "440",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_421": [
+{
+"dim_num": "4",
+"cat_id": "421",
+"categ_cod": "421",
+"categ_dsg": "35 years",
+"categ_ord": "450",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_422": [
+{
+"dim_num": "4",
+"cat_id": "422",
+"categ_cod": "422",
+"categ_dsg": "36 years",
+"categ_ord": "460",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_423": [
+{
+"dim_num": "4",
+"cat_id": "423",
+"categ_cod": "423",
+"categ_dsg": "37 years",
+"categ_ord": "470",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_424": [
+{
+"dim_num": "4",
+"cat_id": "424",
+"categ_cod": "424",
+"categ_dsg": "38 years",
+"categ_ord": "480",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_425": [
+{
+"dim_num": "4",
+"cat_id": "425",
+"categ_cod": "425",
+"categ_dsg": "39 years",
+"categ_ord": "490",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_51": [
+{
+"dim_num": "4",
+"cat_id": "51",
+"categ_cod": "51",
+"categ_dsg": "40 - 44 years",
+"categ_ord": "500",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_511": [
+{
+"dim_num": "4",
+"cat_id": "511",
+"categ_cod": "511",
+"categ_dsg": "40 years",
+"categ_ord": "510",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_512": [
+{
+"dim_num": "4",
+"cat_id": "512",
+"categ_cod": "512",
+"categ_dsg": "41 years",
+"categ_ord": "520",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_513": [
+{
+"dim_num": "4",
+"cat_id": "513",
+"categ_cod": "513",
+"categ_dsg": "42 years",
+"categ_ord": "530",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_514": [
+{
+"dim_num": "4",
+"cat_id": "514",
+"categ_cod": "514",
+"categ_dsg": "43 years",
+"categ_ord": "540",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_515": [
+{
+"dim_num": "4",
+"cat_id": "515",
+"categ_cod": "515",
+"categ_dsg": "44 years",
+"categ_ord": "550",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_52": [
+{
+"dim_num": "4",
+"cat_id": "52",
+"categ_cod": "52",
+"categ_dsg": "45 - 49 years",
+"categ_ord": "560",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_521": [
+{
+"dim_num": "4",
+"cat_id": "521",
+"categ_cod": "521",
+"categ_dsg": "45 years",
+"categ_ord": "570",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_522": [
+{
+"dim_num": "4",
+"cat_id": "522",
+"categ_cod": "522",
+"categ_dsg": "46 years",
+"categ_ord": "580",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_523": [
+{
+"dim_num": "4",
+"cat_id": "523",
+"categ_cod": "523",
+"categ_dsg": "47 years",
+"categ_ord": "590",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_524": [
+{
+"dim_num": "4",
+"cat_id": "524",
+"categ_cod": "524",
+"categ_dsg": "48 years",
+"categ_ord": "600",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_525": [
+{
+"dim_num": "4",
+"cat_id": "525",
+"categ_cod": "525",
+"categ_dsg": "49 years",
+"categ_ord": "610",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_61": [
+{
+"dim_num": "4",
+"cat_id": "61",
+"categ_cod": "61",
+"categ_dsg": "50 - 54 years",
+"categ_ord": "620",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_611": [
+{
+"dim_num": "4",
+"cat_id": "611",
+"categ_cod": "611",
+"categ_dsg": "50 years",
+"categ_ord": "630",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_612": [
+{
+"dim_num": "4",
+"cat_id": "612",
+"categ_cod": "612",
+"categ_dsg": "51 years",
+"categ_ord": "640",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_613": [
+{
+"dim_num": "4",
+"cat_id": "613",
+"categ_cod": "613",
+"categ_dsg": "52 years",
+"categ_ord": "650",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_614": [
+{
+"dim_num": "4",
+"cat_id": "614",
+"categ_cod": "614",
+"categ_dsg": "53 years",
+"categ_ord": "660",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_615": [
+{
+"dim_num": "4",
+"cat_id": "615",
+"categ_cod": "615",
+"categ_dsg": "54 years",
+"categ_ord": "670",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_62": [
+{
+"dim_num": "4",
+"cat_id": "62",
+"categ_cod": "62",
+"categ_dsg": "55 - 59 years",
+"categ_ord": "680",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_621": [
+{
+"dim_num": "4",
+"cat_id": "621",
+"categ_cod": "621",
+"categ_dsg": "55 years",
+"categ_ord": "690",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_622": [
+{
+"dim_num": "4",
+"cat_id": "622",
+"categ_cod": "622",
+"categ_dsg": "56 years",
+"categ_ord": "700",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_623": [
+{
+"dim_num": "4",
+"cat_id": "623",
+"categ_cod": "623",
+"categ_dsg": "57 years",
+"categ_ord": "710",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_624": [
+{
+"dim_num": "4",
+"cat_id": "624",
+"categ_cod": "624",
+"categ_dsg": "58 years",
+"categ_ord": "720",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_625": [
+{
+"dim_num": "4",
+"cat_id": "625",
+"categ_cod": "625",
+"categ_dsg": "59 years",
+"categ_ord": "730",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_71": [
+{
+"dim_num": "4",
+"cat_id": "71",
+"categ_cod": "71",
+"categ_dsg": "60 - 64 years",
+"categ_ord": "740",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_711": [
+{
+"dim_num": "4",
+"cat_id": "711",
+"categ_cod": "711",
+"categ_dsg": "60 years",
+"categ_ord": "750",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_712": [
+{
+"dim_num": "4",
+"cat_id": "712",
+"categ_cod": "712",
+"categ_dsg": "61 years",
+"categ_ord": "760",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_713": [
+{
+"dim_num": "4",
+"cat_id": "713",
+"categ_cod": "713",
+"categ_dsg": "62 years",
+"categ_ord": "770",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_714": [
+{
+"dim_num": "4",
+"cat_id": "714",
+"categ_cod": "714",
+"categ_dsg": "63 years",
+"categ_ord": "780",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_715": [
+{
+"dim_num": "4",
+"cat_id": "715",
+"categ_cod": "715",
+"categ_dsg": "64 years",
+"categ_ord": "790",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_72": [
+{
+"dim_num": "4",
+"cat_id": "72",
+"categ_cod": "72",
+"categ_dsg": "65 - 69 years",
+"categ_ord": "800",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_721": [
+{
+"dim_num": "4",
+"cat_id": "721",
+"categ_cod": "721",
+"categ_dsg": "65 years",
+"categ_ord": "810",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_722": [
+{
+"dim_num": "4",
+"cat_id": "722",
+"categ_cod": "722",
+"categ_dsg": "66 years",
+"categ_ord": "820",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_723": [
+{
+"dim_num": "4",
+"cat_id": "723",
+"categ_cod": "723",
+"categ_dsg": "67 years",
+"categ_ord": "830",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_724": [
+{
+"dim_num": "4",
+"cat_id": "724",
+"categ_cod": "724",
+"categ_dsg": "68 years",
+"categ_ord": "840",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_725": [
+{
+"dim_num": "4",
+"cat_id": "725",
+"categ_cod": "725",
+"categ_dsg": "69 years",
+"categ_ord": "850",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_81": [
+{
+"dim_num": "4",
+"cat_id": "81",
+"categ_cod": "81",
+"categ_dsg": "70 - 74 years",
+"categ_ord": "860",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_811": [
+{
+"dim_num": "4",
+"cat_id": "811",
+"categ_cod": "811",
+"categ_dsg": "70 years",
+"categ_ord": "870",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_812": [
+{
+"dim_num": "4",
+"cat_id": "812",
+"categ_cod": "812",
+"categ_dsg": "71 years",
+"categ_ord": "880",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_813": [
+{
+"dim_num": "4",
+"cat_id": "813",
+"categ_cod": "813",
+"categ_dsg": "72 years",
+"categ_ord": "890",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_814": [
+{
+"dim_num": "4",
+"cat_id": "814",
+"categ_cod": "814",
+"categ_dsg": "73 years",
+"categ_ord": "900",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_815": [
+{
+"dim_num": "4",
+"cat_id": "815",
+"categ_cod": "815",
+"categ_dsg": "74 years",
+"categ_ord": "910",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_82": [
+{
+"dim_num": "4",
+"cat_id": "82",
+"categ_cod": "82",
+"categ_dsg": "75 - 79 years",
+"categ_ord": "920",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_821": [
+{
+"dim_num": "4",
+"cat_id": "821",
+"categ_cod": "821",
+"categ_dsg": "75 years",
+"categ_ord": "930",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_822": [
+{
+"dim_num": "4",
+"cat_id": "822",
+"categ_cod": "822",
+"categ_dsg": "76 years",
+"categ_ord": "940",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_823": [
+{
+"dim_num": "4",
+"cat_id": "823",
+"categ_cod": "823",
+"categ_dsg": "77 years",
+"categ_ord": "950",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_824": [
+{
+"dim_num": "4",
+"cat_id": "824",
+"categ_cod": "824",
+"categ_dsg": "78 years",
+"categ_ord": "960",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_825": [
+{
+"dim_num": "4",
+"cat_id": "825",
+"categ_cod": "825",
+"categ_dsg": "79 years",
+"categ_ord": "970",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_91": [
+{
+"dim_num": "4",
+"cat_id": "91",
+"categ_cod": "91",
+"categ_dsg": "80 - 84 years",
+"categ_ord": "980",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_911": [
+{
+"dim_num": "4",
+"cat_id": "911",
+"categ_cod": "911",
+"categ_dsg": "80 years",
+"categ_ord": "990",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_912": [
+{
+"dim_num": "4",
+"cat_id": "912",
+"categ_cod": "912",
+"categ_dsg": "81 years",
+"categ_ord": "1000",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_913": [
+{
+"dim_num": "4",
+"cat_id": "913",
+"categ_cod": "913",
+"categ_dsg": "82 years",
+"categ_ord": "1010",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_914": [
+{
+"dim_num": "4",
+"cat_id": "914",
+"categ_cod": "914",
+"categ_dsg": "83 years",
+"categ_ord": "1020",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_915": [
+{
+"dim_num": "4",
+"cat_id": "915",
+"categ_cod": "915",
+"categ_dsg": "84 years",
+"categ_ord": "1030",
+"categ_nivel": "3"
+}
+],
+"Dim_Num4_92": [
+{
+"dim_num": "4",
+"cat_id": "92",
+"categ_cod": "92",
+"categ_dsg": "85 and more years",
+"categ_ord": "1040",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_920": [
+{
+"dim_num": "4",
+"cat_id": "920",
+"categ_cod": "920",
+"categ_dsg": "85 and more years",
+"categ_ord": "1050",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_T": [
+{
+"dim_num": "5",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "Total",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num5_PT": [
+{
+"dim_num": "5",
+"cat_id": "PT",
+"categ_cod": "PT",
+"categ_dsg": "Portugal",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num5_EST": [
+{
+"dim_num": "5",
+"cat_id": "EST",
+"categ_cod": "EST",
+"categ_dsg": "Foreign",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num5_99": [
+{
+"dim_num": "5",
+"cat_id": "99",
+"categ_cod": "99",
+"categ_dsg": "Unknown",
+"categ_ord": "10",
+"categ_nivel": "2"
+}
+]
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]
