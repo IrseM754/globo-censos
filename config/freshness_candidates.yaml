@@ -57,12 +57,34 @@ candidates:
     searched: Added 2026-11-26 by the interactive session (data/raw/eeuu/acs1_2025/SOURCE.md); ACS 5-year 2021-2025 due in December 2026.
 
   # --- To research (Phase 0c tasks of PROGRESS.md; candidate sources named there, not yet checked) ---
-  - {country: ES, modes: [birthplace, nationality], source: "INE, Estadística Continua de Población and Padrón continuo", status: unknown}
-  - {country: DE, modes: [nationality, birthplace, religion], source: "Destatis GENESIS: Central Register of Foreigners, Microcensus, Zensus 2022", status: unknown, foreign_only: true}
+  - country: ES
+    modes: [birthplace, nationality]
+    source: INE, Estadística Continua de Población (tables 56936/56937 national, 77019/56943 communities, 77023/56948 provinces)
+    url: https://www.ine.es/jaxiT3/Tabla.htm?t=77023
+    reference: 2026-01-01
+    level: country, communities (NUTS 2), provinces (NUTS 3; groups of countries)
+    status: done
+    searched: INE Tempus3 API, operation ECP (2026-11-26); municipal Padrón by nationality / country of birth (1 Jan 2025) still to add
+  - country: DE
+    modes: [nationality]
+    source: "Destatis, Statistischer Bericht Ausländische Bevölkerung 2025 (Central Register of Foreigners, report 12521)"
+    url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html
+    reference: 2025-12-31
+    level: country (every citizenship), Länder (selected), Kreise (5 most frequent + total; 4 groups of Kreise published together)
+    status: todo
+    foreign_only: true
+  - {country: DE, modes: [birthplace, religion], source: "Destatis: Microcensus 2025 (immigration history), Zensus 2022 (religion)", status: unknown}
   - {country: FR, modes: [birthplace, nationality], source: "INSEE, recensement de la population (latest RP)", status: unknown}
   - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
   - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}
-  - {country: NL, modes: [birthplace, nationality], source: "CBS StatLine, population by origin and nationality by municipality", status: unknown}
+  - country: NL
+    modes: [birthplace, nationality]
+    source: CBS StatLine 85644NED (nationality) and 85458NED (country of origin x born in / outside the Netherlands), municipal registers
+    url: https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85644NED/table
+    reference: 2026-01-01
+    level: country, provinces (NUTS 2), COROP (NUTS 3), municipalities
+    status: done
+    searched: CBS OData catalogue (tables with nationaliteit / geboorteland / herkomstland in the title, 2026-11-26); 85644NED and 85458NED have 1 January 2026 as newest period
   - {country: BE, modes: [birthplace, nationality], source: "Statbel, population by nationality and country of birth by municipality", status: unknown}
   - {country: SE, modes: [birthplace, nationality], source: "SCB, country of birth and citizenship by municipality", status: unknown}
   - {country: AT, modes: [birthplace, nationality], source: "Statistik Austria, population by citizenship and country of birth", status: unknown}

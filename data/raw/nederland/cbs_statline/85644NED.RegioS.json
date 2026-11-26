@@ -1,0 +1,2900 @@
+[
+{
+"Key": "NL01  ",
+"Title": "Nederland",
+"Description": "Grenswijziging per 01-01-2018:\r\n- Ontvangen van Buitenland (NL98), 16 hectare met 0 woningen en 0 inwoners\r\n... Eijsden-Margraten (GM1903) ontvangt van Buitenland (GM0998), 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Buitenland (NL98), 5 hectare met 0 woningen en 0 inwoners\r\n... Over van Eijsden-Margraten (GM1903) naar Buitenland (GM0998), 5 hectare met 0 woningen en 0 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "LD01  ",
+"Title": "Noord-Nederland (LD)",
+"Description": "LD = Landsdeel\r\n\r\nNoord-Nederland: Groningen, Fryslân, Drenthe\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "LD02  ",
+"Title": "Oost-Nederland (LD)",
+"Description": "LD = Landsdeel\r\n\r\nOost-Nederland: Overijssel, Flevoland, Gelderland\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Ontvangen van Zuid-Nederland (LD04), 0 hectare met 0 woningen en 5 inwoners\r\n... Berg en Dal (GM1945) ontvangt van Mook en Middelaar (GM0944), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "LD03  ",
+"Title": "West-Nederland (LD)",
+"Description": "LD = Landsdeel\r\n\r\nWest-Nederland: Utrecht, Noord-Holland, Zuid-Holland, Zeeland\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "LD04  ",
+"Title": "Zuid-Nederland (LD)",
+"Description": "LD = Landsdeel\r\n\r\nZuid-Nederland: Noord-Brabant, Limburg\r\n\r\nRegionale groepering van provincies. Nederland telt 4 landsdelen.\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Ontvangen van Buitenland (LD98), 16 hectare met 0 woningen en 0 inwoners\r\n... Eijsden-Margraten (GM1903) ontvangt van Buitenland (GM0998), 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Buitenland (LD98), 5 hectare met 0 woningen en 0 inwoners\r\n... Over van Eijsden-Margraten (GM1903) naar Buitenland (GM0998), 5 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Over naar Oost-Nederland (LD02), 0 hectare met 0 woningen en 5 inwoners\r\n... Over van Mook en Middelaar (GM0944) naar Berg en Dal (GM1945), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV20  ",
+"Title": "Groningen (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Over naar Fryslân (PV21), 25 hectare met 0 woningen en 0 inwoners\r\n... Over van Het Hogeland (GM1966) naar Schiermonnikoog (GM0088), 25 hectare met 0 woningen en 0 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV21  ",
+"Title": "Fryslân (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nVanaf 01-01-2020 hanteert het CBS de Friese naam (Fryslân) voor de provincie Friesland. Bij actualisering van tabellen wordt deze taalwijziging doorgevoerd. Stopgezette tabellen worden niet meer aangepast.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Ontvangen van Groningen (PV20), 25 hectare met 0 woningen en 0 inwoners\r\n... Schiermonnikoog (GM0088) ontvangt van Het Hogeland (GM1966), 25 hectare met 0 woningen en 0 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV22  ",
+"Title": "Drenthe (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV23  ",
+"Title": "Overijssel (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV24  ",
+"Title": "Flevoland (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV25  ",
+"Title": "Gelderland (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Ontvangen van Limburg (PV31), 0 hectare met 0 woningen en 5 inwoners\r\n... Berg en Dal (GM1945) ontvangt van Mook en Middelaar (GM0944), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV26  ",
+"Title": "Utrecht (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Ontvangen van Zuid-Holland (PV28), 10721 hectare met 14649 woningen en 35268 inwoners\r\n... Vijfheerenlanden (GM1961) ontvangt van het opgeheven Leerdam (GM0545), 3376 hectare met 8988 woningen en 21248 inwoners\r\n... Vijfheerenlanden (GM1961) ontvangt van het opgeheven Zederik (GM0707), 7345 hectare met 5661 woningen en 14020 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV27  ",
+"Title": "Noord-Holland (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV28  ",
+"Title": "Zuid-Holland (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Over naar Utrecht (PV26), 10721 hectare met 14649 woningen en 35268 inwoners\r\n... Leerdam (GM0545) wordt opgeheven en gaat over naar Vijfheerenlanden (GM1961), 3376 hectare met 8988 woningen en 21248 inwoners\r\n... Zederik (GM0707) wordt opgeheven en gaat over naar Vijfheerenlanden (GM1961), 7345 hectare met 5661 woningen en 14020 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV29  ",
+"Title": "Zeeland (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV30  ",
+"Title": "Noord-Brabant (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "PV31  ",
+"Title": "Limburg (PV)",
+"Description": "PV = Provincie\r\n\r\nBestuurlijke onderverdeling van het Nederlands grondgebied. Sinds het instellen van de provincie Flevoland per 1 januari 1986 telt Nederland 12 provincies.\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Ontvangen van Buitenland (PV98), 16 hectare met 0 woningen en 0 inwoners\r\n... Eijsden-Margraten (GM1903) ontvangt van Buitenland (GM0998), 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Buitenland (PV98), 5 hectare met 0 woningen en 0 inwoners\r\n... Over van Eijsden-Margraten (GM1903) naar Buitenland (GM0998), 5 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Over naar Gelderland (PV25), 0 hectare met 0 woningen en 5 inwoners\r\n... Over van Mook en Middelaar (GM0944) naar Berg en Dal (GM1945), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR01  ",
+"Title": "Oost-Groningen (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Overig Groningen (CR03), 8025 hectare met 5400 woningen en 12013 inwoners\r\n... Menterwolde (GM1987) wordt opgeheven en gaat over naar Midden-Groningen (GM1952), 8025 hectare met 5400 woningen en 12013 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR02  ",
+"Title": "Delfzijl en omgeving (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR03  ",
+"Title": "Overig Groningen (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Over naar Noord-Friesland (CR04), 25 hectare met 0 woningen en 0 inwoners\r\n... Over van Het Hogeland (GM1966) naar Schiermonnikoog (GM0088), 25 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Ontvangen van Oost-Groningen (CR01), 8025 hectare met 5400 woningen en 12013 inwoners\r\n... Midden-Groningen (GM1952) ontvangt van het opgeheven Menterwolde (GM1987), 8025 hectare met 5400 woningen en 12013 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR04  ",
+"Title": "Noord-Friesland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Ontvangen van Overig Groningen (CR03), 25 hectare met 0 woningen en 0 inwoners\r\n... Schiermonnikoog (GM0088) ontvangt van Het Hogeland (GM1966), 25 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Over naar Zuidwest-Friesland (CR05), 75 hectare met 3 woningen en 0 inwoners\r\n... Over van Waadhoeke (GM1949) naar Súdwest-Fryslân (GM1900), 75 hectare met 3 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Zuidwest-Friesland (CR05), 6738 hectare met 2325 woningen en 5411 inwoners\r\n... Littenseradiel (GM0140) wordt opgeheven en gaat gedeeltelijk over naar Súdwest-Fryslân (GM1900), 6738 hectare met 2325 woningen en 5411 inwoners\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Over naar Zuidoost-Friesland (CR06), 0 hectare met 0 woningen en 2 inwoners\r\n... Over van Leeuwarden (GM0080) naar Heerenveen (GM0074), 0 hectare met 0 woningen en 2 inwoners\r\n\r\nGrenswijziging per 01-01-2014:\r\n- Over naar Zuidoost-Friesland (CR06), 4561 hectare met 2614 woningen en 6018 inwoners\r\n... Boarnsterhim (GM0055) wordt opgeheven en gaat gedeeltelijk over naar Heerenveen (GM0074), 4561 hectare met 2614 woningen en 6018 inwoners\r\n- Over naar Zuidwest-Friesland (CR05), 2998 hectare met 981 woningen en 2436 inwoners\r\n... Boarnsterhim (GM0055) wordt opgeheven en gaat gedeeltelijk over naar De Friese Meren (GM1921), 531 hectare met 277 woningen en 783 inwoners\r\n... Boarnsterhim (GM0055) wordt opgeheven en gaat gedeeltelijk over naar Súdwest-Fryslân (GM1900), 2467 hectare met 704 woningen en 1653 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR05  ",
+"Title": "Zuidwest-Friesland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Ontvangen van Noord-Friesland (CR04), 75 hectare met 3 woningen en 0 inwoners\r\n... Súdwest-Fryslân (GM1900) ontvangt van Waadhoeke (GM1949), 75 hectare met 3 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Ontvangen van Noord-Friesland (CR04), 6738 hectare met 2325 woningen en 5411 inwoners\r\n... Súdwest-Fryslân (GM1900) ontvangt een gedeelte van het opgeheven Littenseradiel (GM0140), 6738 hectare met 2325 woningen en 5411 inwoners\r\n\r\nGrenswijziging per 01-01-2014:\r\n- Ontvangen van Noord-Friesland (CR04), 2998 hectare met 981 woningen en 2436 inwoners\r\n... De Friese Meren (GM1921) ontvangt een gedeelte van het opgeheven Boarnsterhim (GM0055), 531 hectare met 277 woningen en 783 inwoners\r\n... Súdwest-Fryslân (GM1900) ontvangt een gedeelte van het opgeheven Boarnsterhim (GM0055), 2467 hectare met 704 woningen en 1653 inwoners\r\n- Ontvangen van Zuidoost-Friesland (CR06), 17549 hectare met 11785 woningen en 26921 inwoners\r\n... De Friese Meren (GM1921) ontvangt een gedeelte van het opgeheven Skarsterlân (GM0051), 17549 hectare met 11785 woningen en 26921 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR06  ",
+"Title": "Zuidoost-Friesland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Ontvangen van Noord-Friesland (CR04), 0 hectare met 0 woningen en 2 inwoners\r\n... Heerenveen (GM0074) ontvangt van Leeuwarden (GM0080), 0 hectare met 0 woningen en 2 inwoners\r\n\r\nGrenswijziging per 01-01-2014:\r\n- Ontvangen van Noord-Friesland (CR04), 4561 hectare met 2614 woningen en 6018 inwoners\r\n... Heerenveen (GM0074) ontvangt een gedeelte van het opgeheven Boarnsterhim (GM0055), 4561 hectare met 2614 woningen en 6018 inwoners\r\n- Over naar Zuidwest-Friesland (CR05), 17549 hectare met 11785 woningen en 26921 inwoners\r\n... Skarsterlân (GM0051) wordt opgeheven en gaat gedeeltelijk over naar De Friese Meren (GM1921), 17549 hectare met 11785 woningen en 26921 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR07  ",
+"Title": "Noord-Drenthe (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR08  ",
+"Title": "Zuidoost-Drenthe (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR09  ",
+"Title": "Zuidwest-Drenthe (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR10  ",
+"Title": "Noord-Overijssel (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR11  ",
+"Title": "Zuidwest-Overijssel (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR12  ",
+"Title": "Twente (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR13  ",
+"Title": "Veluwe (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR14  ",
+"Title": "Achterhoek (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR15  ",
+"Title": "Arnhem/Nijmegen (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Ontvangen van Noord-Limburg (CR37), 0 hectare met 0 woningen en 5 inwoners\r\n... Berg en Dal (GM1945) ontvangt van Mook en Middelaar (GM0944), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR16  ",
+"Title": "Zuidwest-Gelderland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR17  ",
+"Title": "Utrecht (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Ontvangen van Zuidoost-Zuid-Holland (CR30), 10721 hectare met 14649 woningen en 35268 inwoners\r\n... Vijfheerenlanden (GM1961) ontvangt van het opgeheven Leerdam (GM0545), 3376 hectare met 8988 woningen en 21248 inwoners\r\n... Vijfheerenlanden (GM1961) ontvangt van het opgeheven Zederik (GM0707), 7345 hectare met 5661 woningen en 14020 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR18  ",
+"Title": "Kop van Noord-Holland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR19  ",
+"Title": "Alkmaar en omgeving (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2015:\r\n- Ontvangen van Groot-Amsterdam (CR23), 1994 hectare met 2593 woningen en 6406 inwoners\r\n... Alkmaar (GM0361) ontvangt van het opgeheven Graft-De Rijp (GM0365), 1994 hectare met 2593 woningen en 6406 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR20  ",
+"Title": "IJmond (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR21  ",
+"Title": "Agglomeratie Haarlem (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Over naar Groot-Amsterdam (CR23), 1922 hectare met 2410 woningen en 6167 inwoners\r\n... Haarlemmerliede en Spaarnwoude (GM0393) wordt opgeheven en gaat over naar Haarlemmermeer (GM0394), 1922 hectare met 2410 woningen en 6167 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR22  ",
+"Title": "Zaanstreek (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR23  ",
+"Title": "Groot-Amsterdam (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 24-03-2022:\r\n- Ontvangen van Het Gooi en Vechtstreek (CR24), 2272 hectare met 9526 woningen en 20766 inwoners\r\n... Amsterdam (GM0363) ontvangt van het opgeheven Weesp (GM0457), 2272 hectare met 9526 woningen en 20766 inwoners\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Ontvangen van Agglomeratie Haarlem (CR21), 1922 hectare met 2410 woningen en 6167 inwoners\r\n... Haarlemmermeer (GM0394) ontvangt van het opgeheven Haarlemmerliede en Spaarnwoude (GM0393), 1922 hectare met 2410 woningen en 6167 inwoners\r\n\r\nGrenswijziging per 01-01-2015:\r\n- Over naar Alkmaar en omgeving (CR19), 1994 hectare met 2593 woningen en 6406 inwoners\r\n... Graft-De Rijp (GM0365) wordt opgeheven en gaat over naar Alkmaar (GM0361), 1994 hectare met 2593 woningen en 6406 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR24  ",
+"Title": "Het Gooi en Vechtstreek (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 24-03-2022:\r\n- Over naar Groot-Amsterdam (CR23), 2272 hectare met 9526 woningen en 20766 inwoners\r\n... Weesp (GM0457) wordt opgeheven en gaat over naar Amsterdam (GM0363), 2272 hectare met 9526 woningen en 20766 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR25  ",
+"Title": "Agglomeratie Leiden en Bollenstreek (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR26  ",
+"Title": "Agglomeratie 's-Gravenhage (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR27  ",
+"Title": "Delft en Westland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR28  ",
+"Title": "Oost-Zuid-Holland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2015:\r\n- Ontvangen van Groot-Rijnmond (CR29), 5484 hectare met 9731 woningen en 22384 inwoners\r\n... Krimpenerwaard (GM1931) ontvangt van het opgeheven Nederlek (GM0643), 2777 hectare met 6388 woningen en 14143 inwoners\r\n... Krimpenerwaard (GM1931) ontvangt van het opgeheven Ouderkerk (GM0644), 2707 hectare met 3343 woningen en 8241 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR29  ",
+"Title": "Groot-Rijnmond (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2015:\r\n- Over naar Oost-Zuid-Holland (CR28), 5484 hectare met 9731 woningen en 22384 inwoners\r\n... Nederlek (GM0643) wordt opgeheven en gaat over naar Krimpenerwaard (GM1931), 2777 hectare met 6388 woningen en 14143 inwoners\r\n... Ouderkerk (GM0644) wordt opgeheven en gaat over naar Krimpenerwaard (GM1931), 2707 hectare met 3343 woningen en 8241 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR30  ",
+"Title": "Zuidoost-Zuid-Holland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2019:\r\n- Over naar Utrecht (CR17), 10721 hectare met 14649 woningen en 35268 inwoners\r\n... Leerdam (GM0545) wordt opgeheven en gaat over naar Vijfheerenlanden (GM1961), 3376 hectare met 8988 woningen en 21248 inwoners\r\n... Zederik (GM0707) wordt opgeheven en gaat over naar Vijfheerenlanden (GM1961), 7345 hectare met 5661 woningen en 14020 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR31  ",
+"Title": "Zeeuwsch-Vlaanderen (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR32  ",
+"Title": "Overig Zeeland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR33  ",
+"Title": "West-Noord-Brabant (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR34  ",
+"Title": "Midden-Noord-Brabant (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Ontvangen van Noordoost-Noord-Brabant (CR35), 2605 hectare met 3000 woningen en 7269 inwoners\r\n... Oisterwijk (GM0824) ontvangt een gedeelte van het opgeheven Haaren (GM0788)\r\n... 1627 hectare met 2412 woningen en 5827 inwoners\r\n... Tilburg (GM0855) ontvangt een gedeelte van het opgeheven Haaren (GM0788)\r\n... 978 hectare met 588 woningen en 1442 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR35  ",
+"Title": "Noordoost-Noord-Brabant (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2021:\r\n- Over naar Midden-Noord-Brabant (CR34), 2605 hectare met 3000 woningen en 7269 inwoners\r\n... Haaren (GM0788) wordt opgeheven en gaat gedeeltelijk over naar Oisterwijk (GM0824)\r\n... 1627 hectare met 2412 woningen en 5827 inwoners\r\n... Haaren (GM0788) wordt opgeheven en gaat gedeeltelijk over naar Tilburg (GM0855)\r\n... 978 hectare met 588 woningen en 1442 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR36  ",
+"Title": "Zuidoost-Noord-Brabant (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR37  ",
+"Title": "Noord-Limburg (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2016:\r\n- Over naar Arnhem/Nijmegen (CR15), 0 hectare met 0 woningen en 5 inwoners\r\n... Over van Mook en Middelaar (GM0944) naar Berg en Dal (GM1945), 0 hectare met 0 woningen en 5 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR38  ",
+"Title": "Midden-Limburg (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR39  ",
+"Title": "Zuid-Limburg (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\nGrenswijziging per 01-01-2018:\r\n- Ontvangen van Buitenland (CR98), 16 hectare met 0 woningen en 0 inwoners\r\n... Eijsden-Margraten (GM1903) ontvangt van Buitenland (GM0998), 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2018:\r\n- Over naar Buitenland (CR98), 5 hectare met 0 woningen en 0 inwoners\r\n... Over van Eijsden-Margraten (GM1903) naar Buitenland (GM0998), 5 hectare met 0 woningen en 0 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "CR40  ",
+"Title": "Flevoland (CR)",
+"Description": "CR = COROP-gebied\r\n\r\nRegionaal niveau tussen gemeenten en provincies in. In 1970 ontworpen door de Coördinatie Commissie Regionaal Onderzoeksprogramma, waaraan de indeling haar naam dankt. Nederland telt 40 COROP-gebieden.\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1680",
+"Title": "Aa en Hunze",
+"Description": "Begindatum 01-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0738",
+"Title": "Aalburg",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Altena (GM1959),\r\n... 5041 hectare met 5167 woningen en 13321 inwoners\r\n\r\nBegindatum 01-01-1973\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0358",
+"Title": "Aalsmeer",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0197",
+"Title": "Aalten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0059",
+"Title": "Achtkarspelen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0482",
+"Title": "Alblasserdam",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0613",
+"Title": "Albrandswaard",
+"Description": "Begindatum 01-01-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0361",
+"Title": "Alkmaar",
+"Description": "Gemeentelijke herindeling per 01-01-2015, ontvangen van:\r\n- Alkmaar (GM0361),\r\n... 2928 hectare met 45286 woningen en 95248 inwoners\r\n- Graft-De Rijp (GM0365),\r\n... 1994 hectare met 2593 woningen en 6406 inwoners\r\n- Schermer (GM0458),\r\n... 6129 hectare met 2197 woningen en 5452 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0141",
+"Title": "Almelo",
+"Description": "Begindatum 01-12-1913\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0034",
+"Title": "Almere",
+"Description": "Begindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0484",
+"Title": "Alphen aan den Rijn",
+"Description": "Gemeentelijke herindeling per 01-01-2014, ontvangen van:\r\n- Alphen aan den Rijn (GM0484),\r\n... 5496 hectare met 31375 woningen en 73124 inwoners\r\n- Boskoop (GM0499),\r\n... 1485 hectare met 6328 woningen en 15177 inwoners\r\n- Rijnwoude (GM1672),\r\n... 5667 hectare met 7730 woningen en 18484 inwoners\r\n\r\nBegindatum 01-01-1918\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1723",
+"Title": "Alphen-Chaam",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1959",
+"Title": "Altena",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Aalburg (GM0738),\r\n... 5041 hectare met 5167 woningen en 13321 inwoners\r\n- Werkendam (GM0870),\r\n... 10090 hectare met 10929 woningen en 27295 inwoners\r\n- Woudrichem (GM0874),\r\n... 4932 hectare met 6125 woningen en 14770 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0060",
+"Title": "Ameland",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0307",
+"Title": "Amersfoort",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0362",
+"Title": "Amstelveen",
+"Description": "Begindatum 01-01-1964\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0363",
+"Title": "Amsterdam",
+"Description": "Gemeentelijke herindeling per 24-03-2022, ontvangen van:\r\n- Amsterdam (GM0363),\r\n... 16540 hectare met 458397 woningen en 882633 inwoners \r\n- Weesp (GM0457),\r\n... 2272 hectare met 9526 woningen en 20766 inwoners\r\n\r\nGrenswijziging per 01-01-2014, ontvangen van:\r\n- Haarlemmermeer (GM0394),\r\n... 1 hectare met 0 woningen en 170 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0200",
+"Title": "Apeldoorn",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0003",
+"Title": "Appingedam",
+"Description": "Opgeheven per 01-01-2021, overgegaan naar:\r\n- Eemsdelta (GM1979),\r\n... 2378 hectare met 6023 woningen en 11496 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0202",
+"Title": "Arnhem",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0106",
+"Title": "Assen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0743",
+"Title": "Asten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0744",
+"Title": "Baarle-Nassau",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0308",
+"Title": "Baarn",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0489",
+"Title": "Barendrecht",
+"Description": "Begindatum 10-12-1886\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0203",
+"Title": "Barneveld",
+"Description": "Grenswijziging per 01-01-2014, ontvangen van:\r\n- Nijkerk (GM0267),\r\n... 16 hectare met 0 woningen en 30 inwoners\r\nGrenswijziging per 01-01-2014, overgegaan naar:\r\n- Nijkerk (GM0267),\r\n... 19 hectare met 0 woningen en 19 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0005",
+"Title": "Bedum",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Het Hogeland (GM1966),\r\n... 4454 hectare met 4703 woningen en 10493 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0888",
+"Title": "Beek (L.)",
+"Description": "Grenswijziging per 01-01-2022, ontvangen van:\r\n- Meerssen (GM0938),\r\n... 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2022, overgegaan naar:\r\n- Meerssen (GM0938),\r\n... 12 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1954",
+"Title": "Beekdaelen",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Nuth (GM0951),\r\n... 3310 hectare met 7018 woningen en 15187 inwoners\r\n- Onderbanken (GM0881),\r\n... 2114 hectare met 3661 woningen en 7782 inwoners\r\n- Schinnen (GM0962)\r\n... 2406 hectare met 5956 woningen en 12758 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0370",
+"Title": "Beemster",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Purmerend (GM0439),\r\n... 7058 hectare met 4329 woningen en 10703 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0889",
+"Title": "Beesel",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0007",
+"Title": "Bellingwedde",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Westerwolde (GM1950),\r\n... 10837 hectare met 4118 woningen en 8816 inwoners\r\n\r\nBegindatum 01-09-1968\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1945",
+"Title": "Berg en Dal",
+"Description": "Grenswijziging per 01-01-2019, ontvangen van:\r\n- Nijmegen (GM0268),\r\n... 5 hectare met 26 woningen en 25 inwoners\r\nGrenswijziging per 01-01-2019, overgegaan naar:\r\n- Nijmegen (GM0268),\r\n... 9 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2016, ontvangen van:\r\n- Mook en Middelaar (GM0944),\r\n... 0 hectare met 0 woningen en 5 inwoners\r\n\r\nNaamswijziging per 01-01-2016,\r\noude naam: Groesbeek (GM0241)\r\nBegindatum 01-01-2016\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0491",
+"Title": "Bergambacht",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Krimpenerwaard (GM1931),\r\n... 3510 hectare met 4231 woningen en 10186 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1724",
+"Title": "Bergeijk",
+"Description": "Begindatum 25-09-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0893",
+"Title": "Bergen (L.)",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0373",
+"Title": "Bergen (NH.)",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0748",
+"Title": "Bergen op Zoom",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1859",
+"Title": "Berkelland",
+"Description": "Grenswijziging per 01-01-2018, overgegaan naar:\r\n- Oost Gelre (GM1586),\r\n... 32 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-2005\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1721",
+"Title": "Bernheze",
+"Description": "Grenswijziging per 01-01-2025, ontvangen van:\r\n- Oss (GM0828),\r\n... 0,17 hectare met 0 woningen en 0 inwoners\r\nBegindatum 28-01-1995\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0568",
+"Title": "Bernisse",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Nissewaard (GM1930),\r\n... 5736 hectare met 5524 woningen en 12381 inwoners\r\n\r\nBegindatum 01-01-1980\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0753",
+"Title": "Best",
+"Description": "Grenswijziging per 01-01-2022, ontvangen van:\r\n- Eindhoven (GM0772),\r\n... 11 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2022, overgegaan naar:\r\n- Eindhoven (GM0772),\r\n... 52 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0209",
+"Title": "Beuningen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0375",
+"Title": "Beverwijk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0063",
+"Title": "het Bildt",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Waadhoeke (GM1949),\r\n... 9233 hectare met 4706 woningen en 10560 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0310",
+"Title": "De Bilt",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0585",
+"Title": "Binnenmaas",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Hoeksche Waard (GM1963),\r\n... 6933 hectare met 12868 woningen en 29292 inwoners\r\n\r\nBegindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1728",
+"Title": "Bladel",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0376",
+"Title": "Blaricum",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0377",
+"Title": "Bloemendaal",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1901",
+"Title": "Bodegraven-Reeuwijk",
+"Description": "Begindatum 01-01-2011\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0755",
+"Title": "Boekel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0009",
+"Title": "Ten Boer",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Groningen (GM0014),\r\n... 4531 hectare met 3051 woningen en 7289 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1681",
+"Title": "Borger-Odoorn",
+"Description": "Begindatum 01-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0147",
+"Title": "Borne",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0654",
+"Title": "Borsele",
+"Description": "Begindatum 01-01-1970\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0756",
+"Title": "Boxmeer",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Land van Cuijk (GM1982),\r\n... 11142 hectare met 12813 woningen en 29721 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0757",
+"Title": "Boxtel",
+"Description": "Gemeentelijke herindeling per 01-01-2021, ontvangen van:\r\n- Haaren (GM0788),\r\n... 535 hectare met 918 woningen en 2149 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0758",
+"Title": "Breda",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0501",
+"Title": "Brielle",
+"Description": "Opgeheven per 01-01-2023, overgegaan naar:\r\n- Voorne aan Zee (GM1992),\r\n... 2755 hectare met 8301 woningen en 18024 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1876",
+"Title": "Bronckhorst",
+"Description": "Begindatum 01-01-2005\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0213",
+"Title": "Brummen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0899",
+"Title": "Brunssum",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0312",
+"Title": "Bunnik",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0313",
+"Title": "Bunschoten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0214",
+"Title": "Buren",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0381",
+"Title": "Bussum",
+"Description": "Opgeheven per 01-01-2016, overgegaan naar:\r\n- Gooise Meren (GM1942),\r\n... 808 hectare met 15681 woningen en 33122 inwoners\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0502",
+"Title": "Capelle aan den IJssel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0383",
+"Title": "Castricum",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0109",
+"Title": "Coevorden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1706",
+"Title": "Cranendonck",
+"Description": "Begindatum 28-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0611",
+"Title": "Cromstrijen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Hoeksche Waard (GM1963),\r\n... 5440 hectare met 5714 woningen en 12916 inwoners\r\n\r\nBegindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1684",
+"Title": "Cuijk",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Land van Cuijk (GM1982),\r\n... 5121 hectare met 11424 woningen en 25677 inwoners\r\n\r\nBegindatum 01-01-1994\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0216",
+"Title": "Culemborg",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0148",
+"Title": "Dalfsen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1891",
+"Title": "Dantumadiel",
+"Description": "Begindatum 01-01-2009\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0503",
+"Title": "Delft",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0010",
+"Title": "Delfzijl",
+"Description": "Opgeheven per 01-01-2021, overgegaan naar:\r\n- Eemsdelta (GM1979),\r\n... 13307 hectare met 12278 woningen en 24596 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0762",
+"Title": "Deurne",
+"Description": "Begindatum 01-01-1926\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0150",
+"Title": "Deventer",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0384",
+"Title": "Diemen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1980",
+"Title": "Dijk en Waard",
+"Description": "Ontstaan per 01-01-2022, ontvangen van:\r\n- Heerhugowaard (GM0398),\r\n... 3814 hectare met 24737 woningen en 59102 inwoners\r\n- Langedijk (GM0416),\r\n... 2376 hectare met 11927 woningen en 28593 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1774",
+"Title": "Dinkelland",
+"Description": "Begindatum 01-06-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0221",
+"Title": "Doesburg",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0222",
+"Title": "Doetinchem",
+"Description": "Begindatum 01-01-1920\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0766",
+"Title": "Dongen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0058",
+"Title": "Dongeradeel",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Noardeast-Fryslân (GM1970),\r\n... 16812 hectare met 11024 woningen en 23845 inwoners\r\n\r\nBegindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0505",
+"Title": "Dordrecht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0498",
+"Title": "Drechterland",
+"Description": "Grenswijziging per 01-01-2014, ontvangen van:\r\n- Hoorn (GM0405),\r\n... 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2014, overgegaan naar:\r\n- Hoorn (GM0405),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-1980\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1719",
+"Title": "Drimmelen",
+"Description": "Begindatum 25-04-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0303",
+"Title": "Dronten",
+"Description": "Begindatum 01-01-1972\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0225",
+"Title": "Druten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0226",
+"Title": "Duiven",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1711",
+"Title": "Echt-Susteren",
+"Description": "Begindatum 01-01-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0385",
+"Title": "Edam-Volendam",
+"Description": "Gemeentelijke herindeling per 01-01-2016, ontvangen van:\r\n- Edam-Volendam (GM0385),\r\n... 1630 hectare met 12363 woningen en 29208 inwoners\r\n- Zeevang (GM0478),\r\n... 3806 hectare met 2576 woningen en 6257 inwoners\r\n\r\nBegindatum 01-01-1975\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0228",
+"Title": "Ede",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0317",
+"Title": "Eemnes",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1979",
+"Title": "Eemsdelta",
+"Description": "Ontstaan per 01-01-2021, ontvangen van:\r\n- Appingedam (GM0003),\r\n... 2378 hectare met 6023 woningen en 11496 inwoners\r\n- Delfzijl (GM0010),\r\n... 13307 hectare met 12278 woningen en 24596 inwoners\r\n- Loppersum (GM0024),\r\n... 11104 hectare met 4782 woningen en 9495 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1651",
+"Title": "Eemsmond",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Het Hogeland (GM1966),\r\n... 18946 hectare met 7416 woningen en 15411 inwoners\r\n\r\nBegindatum 01-01-1992\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0770",
+"Title": "Eersel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1903",
+"Title": "Eijsden-Margraten",
+"Description": "Grenswijziging per 01-01-2018, ontvangen van:\r\n- Buitenland (GM0998),\r\n... 16 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2018, overgegaan naar:\r\n- Buitenland (GM0998),\r\n... 5 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-2011\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0772",
+"Title": "Eindhoven",
+"Description": "Grenswijziging per 01-01-2022, ontvangen van:\r\n- Best (GM0753),\r\n... 52 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2022, overgegaan naar:\r\n- Best (GM0753),\r\n... 11 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2017, ontvangen van:\r\n- Veldhoven (GM0861),\r\n... 10 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2017, overgegaan naar:\r\n- Veldhoven (GM0861),\r\n... 6 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0230",
+"Title": "Elburg",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0114",
+"Title": "Emmen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0388",
+"Title": "Enkhuizen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0153",
+"Title": "Enschede",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0232",
+"Title": "Epe",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0233",
+"Title": "Ermelo",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0777",
+"Title": "Etten-Leur",
+"Description": "Begindatum 01-01-1968\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1722",
+"Title": "Ferwerderadiel",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Noardeast-Fryslân (GM1970),\r\n... 10018 hectare met 3841 woningen en 8575 inwoners\r\n\r\nBegindatum 01-01-1999\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0070",
+"Title": "Franekeradeel",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Waadhoeke (GM1949),\r\n... 10259 hectare met 9614 woningen en 20213 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1921",
+"Title": "De Friese Meren",
+"Description": "Naamswijziging per 01-07-2015,\r\nnieuwe naam: De Fryske Marren (GM1940)\r\n\r\nOntstaan per 01-01-2014, ontvangen van:\r\n- Boarnsterhim (GM0055),\r\n... 531 hectare met 277 woningen en 783 inwoners\r\n- Gaasterlân-Sleat (GM0653),\r\n... 9512 hectare met 4483 woningen en 10186 inwoners\r\n- Lemsterland (GM0082),\r\n... 7577 hectare met 6146 woningen en 13524 inwoners\r\n- Skarsterlân (GM0051),\r\n... 17549 hectare met 11785 woningen en 26921 inwoners\r\nBegindatum 01-01-2014\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1940",
+"Title": "De Fryske Marren",
+"Description": "Naamswijziging per 01-07-2015,\r\noude naam: De Friese Meren (GM1921)\r\nBegindatum 01-07-2015\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0779",
+"Title": "Geertruidenberg",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0236",
+"Title": "Geldermalsen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- West Betuwe (GM1960),\r\n... 9985 hectare met 11070 woningen en 27036 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1771",
+"Title": "Geldrop-Mierlo",
+"Description": "Begindatum 01-01-2004\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1652",
+"Title": "Gemert-Bakel",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0907",
+"Title": "Gennep",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0689",
+"Title": "Giessenlanden",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Molenlanden (GM1978),\r\n... 6351 hectare met 5928 woningen en 14540 inwoners\r\n\r\nBegindatum 01-01-1986\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0784",
+"Title": "Gilze en Rijen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1924",
+"Title": "Goeree-Overflakkee",
+"Description": "Begindatum 01-01-2013\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0664",
+"Title": "Goes",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0785",
+"Title": "Goirle",
+"Description": "Grenswijziging per 01-01-2018, ontvangen van:\r\n- Tilburg (GM0855),\r\n... 89 hectare met 25 woningen en 67 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1942",
+"Title": "Gooise Meren",
+"Description": "Grenswijziging per 01-01-2023, ontvangen van:\r\n- Hilversum (GM0402),\r\n... 32 hectare met 6 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2023, overgegaan naar:\r\n- Hilversum (GM0402),\r\n... 35 hectare met 2 woningen en 4 inwoners\r\n\r\nOntstaan per 01-01-2016, ontvangen van:\r\n- Bussum (GM0381),\r\n... 808 hectare met 15681 woningen en 33122 inwoners\r\n- Muiden (GM0424),\r\n... 1207 hectare met 2781 woningen en 6206 inwoners\r\n- Naarden (GM0425),\r\n... 2142 hectare met 7675 woningen en 17406 inwoners\r\n- Weesp (GM0457),\r\n... 4 hectare met 0 woningen en 0 inwoners\r\nBegindatum 01-01-2015\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0512",
+"Title": "Gorinchem",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0513",
+"Title": "Gouda",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0365",
+"Title": "Graft-De Rijp",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Alkmaar (GM0361),\r\n... 1994 hectare met 2593 woningen en 6406 inwoners\r\n\r\nBegindatum 01-08-1970\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0786",
+"Title": "Grave",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Land van Cuijk (GM1982),\r\n... 2714 hectare met 5467 woningen en 12462 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0518",
+"Title": "'s-Gravenhage (gemeente)",
+"Description": "Grenswijziging per 01-01-2023, overgegaan naar:\r\n- Rijswijk (GM0603),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0241",
+"Title": "Groesbeek",
+"Description": "Naamswijziging per 01-01-2016,\r\nnieuwe naam: Berg en Dal (GM1945)\r\n\r\nGemeentelijke herindeling per 01-01-2015, ontvangen van:\r\n- Groesbeek (GM0241),\r\n... 4414 hectare met 8197 woningen en 18963 inwoners\r\n- Millingen aan de Rijn (GM0265),\r\n... 864 hectare met 2588 woningen en 5879 inwoners\r\n- Ubbergen (GM0282),\r\n... 3371 hectare met 4308 woningen en 9416 inwoners\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0014",
+"Title": "Groningen (gemeente)",
+"Description": "Gemeentelijke herindeling per 01-01-2019, ontvangen van:\r\n- Ten Boer (GM0009),\r\n... 4531 hectare met 3051 woningen en 7289 inwoners \r\n- Groningen (GM0014),\r\n... 9492 hectare met 102562 woningen en 203819 inwoners\r\n- Haren (GM0017),\r\n... 4537 hectare met 9120 woningen en 20191 inwoners\r\n\r\nGrenswijziging per 01-01-2017, ontvangen van:\r\n- Slochteren (GM0040),\r\n... 1649 hectare met 341 woningen en 1033 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0015",
+"Title": "Grootegast",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Westerkwartier (GM1969),\r\n... 8670 hectare met 5045 woningen en 12191 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1729",
+"Title": "Gulpen-Wittem",
+"Description": "Begindatum 01-01-1999\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0158",
+"Title": "Haaksbergen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0788",
+"Title": "Haaren",
+"Description": "Opgeheven per 01-01-2021, overgegaan naar:\r\n- Boxtel (GM0757),\r\n... 535 hectare met 918 woningen en 2149 inwoners\r\n- Oisterwijk (GM0824),\r\n... 1627 hectare met 2412 woningen en 5827 inwoners\r\n- Tilburg (GM0855),\r\n... 978 hectare met 588 woningen en 1442 inwoners\r\n- Vught (GM0865),\r\n... 2630 hectare met 2085 woningen en 4900 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0392",
+"Title": "Haarlem",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0393",
+"Title": "Haarlemmerliede en Spaarnwoude",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Haarlemmermeer (GM0394),\r\n... 1922 hectare met 2410 woningen en 6167 inwoners\r\n\r\nBegindatum 13-06-1857\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0394",
+"Title": "Haarlemmermeer",
+"Description": "Gemeentelijke herindeling per 01-01-2019, ontvangen van:\r\n- Haarlemmerliede en Spaarnwoude (GM0393),\r\n... 1922 hectare met 2410 woningen en 6167 inwoners\r\n- Haarlemmermeer (GM0394),\r\n... 17826 hectare met 61101 woningen en 148068 inwoners\r\n\r\nGrenswijziging per 01-01-2014, overgegaan naar:\r\n- Amsterdam (GM0363),\r\n... 1 hectare met 0 woningen en 170 inwoners\r\nBegindatum 16-11-1855\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1655",
+"Title": "Halderberge",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0160",
+"Title": "Hardenberg",
+"Description": "Begindatum 01-05-1941\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0243",
+"Title": "Harderwijk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0523",
+"Title": "Hardinxveld-Giessendam",
+"Description": "Begindatum 01-01-1957\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0017",
+"Title": "Haren",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Groningen (GM0014),\r\n... 4537 hectare met 9120 woningen en 20191 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0072",
+"Title": "Harlingen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0244",
+"Title": "Hattem",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0396",
+"Title": "Heemskerk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0397",
+"Title": "Heemstede",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0246",
+"Title": "Heerde",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0074",
+"Title": "Heerenveen",
+"Description": "Grenswijziging per 01-01-2016, ontvangen van:\r\n- Leeuwarden (GM0080),\r\n... 0 hectare met 0 woningen en 2 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2014, ontvangen van:\r\n- Boarnsterhim (GM0055),\r\n... 4561 hectare met 2614 woningen en 6018 inwoners\r\n- Heerenveen (GM0074),\r\n... 13487 hectare met 20131 woningen en 43301 inwoners\r\n- Skarsterlân (GM0051),\r\n... 968 hectare met 229 woningen en 580 inwoners\r\n\r\nBegindatum 01-07-1934\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0398",
+"Title": "Heerhugowaard",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Dijk en Waard (GM1980),\r\n... 3814 hectare met 24737 woningen en 59102 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0917",
+"Title": "Heerlen",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1658",
+"Title": "Heeze-Leende",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0399",
+"Title": "Heiloo",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0400",
+"Title": "Den Helder",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0163",
+"Title": "Hellendoorn",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0530",
+"Title": "Hellevoetsluis",
+"Description": "Opgeheven per 01-01-2023, overgegaan naar:\r\n- Voorne aan Zee (GM1992),\r\n... 4106 hectare met 18200 woningen en 40930 inwoners\r\n\r\nGrenswijziging per 01-01-2018, ontvangen van:\r\n- Nissewaard (GM1930),\r\n... 963 hectare met 533 woningen en 1209 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0794",
+"Title": "Helmond",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0531",
+"Title": "Hendrik-Ido-Ambacht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0164",
+"Title": "Hengelo (O.)",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0796",
+"Title": "'s-Hertogenbosch",
+"Description": "Grenswijziging per 01-01-2019, ontvangen van:\r\n- Vught (GM0865),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2019, overgegaan naar:\r\n- Vught (GM0865),\r\n... 29 hectare met 0 woningen en 0 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2015, ontvangen van:\r\n- Maasdonk (GM1671)\r\n... 2619 hectare met 2818 woningen en 6719 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0252",
+"Title": "Heumen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0797",
+"Title": "Heusden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0534",
+"Title": "Hillegom",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0798",
+"Title": "Hilvarenbeek",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0402",
+"Title": "Hilversum",
+"Description": "Grenswijziging per 01-01-2023, ontvangen van:\r\n- Gooise Meren (GM1942),\r\n... 35 hectare met 2 woningen en 4 inwoners\r\nGrenswijziging per 01-01-2023, overgegaan naar:\r\n- Gooise Meren (GM1942),\r\n... 32 hectare met 6 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1963",
+"Title": "Hoeksche Waard",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Binnenmaas (GM0585),\r\n... 6933 hectare met 12868 woningen en 29292 inwoners\r\n- Cromstrijen (GM0611),\r\n... 5440 hectare met 5714 woningen en 12916 inwoners\r\n- Korendijk (GM0588),\r\n... 7608 hectare met 4690 woningen en 11269 inwoners\r\n- Oud-Beijerland (GM0584),\r\n... 1873 hectare met 10313 woningen en 24403 inwoners\r\n- Strijen (GM0617),\r\n... 5039 hectare met 3957 woningen en 8776 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1735",
+"Title": "Hof van Twente",
+"Description": "Begindatum 01-01-2001\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1966",
+"Title": "Het Hogeland",
+"Description": "Grenswijziging per 01-01-2021, overgegaan naar:\r\n- Schiermonnikoog (GM0088),\r\n... 25 hectare met 0 woningen en 0 inwoners\r\n\r\nOntstaan per 01-01-2019, ontvangen van:\r\n- Bedum (GM0005),\r\n... 4454 hectare met 4703 woningen en 10493 inwoners\r\n- Eemsmond (GM1651),\r\n... 18946 hectare met 7416 woningen en 15411 inwoners\r\n- De Marne (GM1663),\r\n... 17068 hectare met 5204 woningen en 10037 inwoners\r\n- Winsum (GM0053),\r\n... 7807 hectare met 5308 woningen en 11947 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1911",
+"Title": "Hollands Kroon",
+"Description": "Begindatum 01-01-2012\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0118",
+"Title": "Hoogeveen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0018",
+"Title": "Hoogezand-Sappemeer",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Midden-Groningen (GM1952),\r\n... 6646 hectare met 16115 woningen en 34158 inwoners\r\n\r\nBegindatum 01-04-1949\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0405",
+"Title": "Hoorn",
+"Description": "Grenswijziging per 01-01-2015, ontvangen van:\r\n- Koggenland (GM1598),\r\n... 6 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2015, overgegaan naar:\r\n- Koggenland (GM1598),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 01-01-2014, ontvangen van:\r\n- Drechterland (GM0498),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2014, overgegaan naar:\r\n- Drechterland (GM0498),\r\n... 16 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1507",
+"Title": "Horst aan de Maas",
+"Description": "Begindatum 01-01-2001\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0321",
+"Title": "Houten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0406",
+"Title": "Huizen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0677",
+"Title": "Hulst",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0353",
+"Title": "IJsselstein",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1884",
+"Title": "Kaag en Braassem",
+"Description": "Begindatum 01-01-2009\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0166",
+"Title": "Kampen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0678",
+"Title": "Kapelle",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0537",
+"Title": "Katwijk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0928",
+"Title": "Kerkrade",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1598",
+"Title": "Koggenland",
+"Description": "Grenswijziging per 01-01-2015, ontvangen van:\r\n- Hoorn (GM0405),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2015, overgegaan naar:\r\n- Hoorn (GM0405),\r\n... 6 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-2007\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0079",
+"Title": "Kollumerland en Nieuwkruisland",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Noardeast-Fryslân (GM1970),\r\n... 10953 hectare met 5530 woningen en 12761 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0588",
+"Title": "Korendijk",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Hoeksche Waard (GM1963),\r\n... 7608 hectare met 4690 woningen en 11269 inwoners\r\n\r\nBegindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0542",
+"Title": "Krimpen aan den IJssel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1931",
+"Title": "Krimpenerwaard",
+"Description": "Ontstaan per 01-01-2015, ontvangen van:\r\n- Bergambacht (GM0491)\r\n... 3510 hectare met 4231 woningen en 10186 inwoners\r\n- Nederlek (GM0643)\r\n... 2777 hectare met 6388 woningen en 14143 inwoners\r\n- Ouderkerk (GM0644)\r\n... 2707 hectare met 3343 woningen en 8241 inwoners\r\n- Schoonhoven (GM0608)\r\n... 628 hectare met 5302 woningen en 11898 inwoners\r\n- Vlist (GM0623)\r\n... 5373 hectare met 4001 woningen en 9740 inwoners\r\nBegindatum 01-01-2015\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1659",
+"Title": "Laarbeek",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1982",
+"Title": "Land van Cuijk",
+"Description": "Ontstaan per 01-01-2022, ontvangen van:\r\n- Boxmeer (GM0756),\r\n... 11142 hectare met 12813 woningen en 29721 inwoners\r\n- Cuijk (GM1684),\r\n... 5121 hectare met 11424 woningen en 25677 inwoners\r\n- Grave (GM0786),\r\n... 2714 hectare met 5467 woningen en 12462 inwoners\r\n- Mill en Sint Hubert (GM0815),\r\n... 5222 hectare met 4685 woningen en 11057 inwoners\r\n- Sint Anthonis (GM1702),\r\n... 9927 hectare met 4942 woningen en 11790 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1685",
+"Title": "Landerd",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Maashorst (GM1991),\r\n... 7035 hectare met 6497 woningen en 15896 inwoners\r\n\r\nBegindatum 01-01-1994\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0882",
+"Title": "Landgraaf",
+"Description": "Begindatum 01-01-1982\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0415",
+"Title": "Landsmeer",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0416",
+"Title": "Langedijk",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Dijk en Waard (GM1980),\r\n... 2376 hectare met 11927 woningen en 28593 inwoners\r\n\r\nBegindatum 01-08-1941\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1621",
+"Title": "Lansingerland",
+"Description": "Grenswijziging per 01-01-2020, ontvangen van:\r\n- Rotterdam (GM0599),\r\n... 2 hectare met 8 woningen en 11 inwoners\r\n\r\nBegindatum 01-01-2007\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0417",
+"Title": "Laren (NH.)",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0022",
+"Title": "Leek",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Westerkwartier (GM1969),\r\n... 6318 hectare met 8868 woningen en 19732 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0545",
+"Title": "Leerdam",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Vijfheerenlanden (GM1961),\r\n... 3376 hectare met 8988 woningen en 21248 inwoners\r\nProvinciale wijziging per 01-01-2019:\r\n- overgegaan van provincie Zuid-Holland naar provincie Utrecht\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0080",
+"Title": "Leeuwarden",
+"Description": "Grenswijziging per 01-01-2025, ontvangen van:\r\n- Waadhoeke (GM1949),\r\n... 0,21 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2021, ontvangen van:\r\n- Waadhoeke (GM1949),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2021, overgegaan naar:\r\n- Waadhoeke (GM1949),\r\n... 57 hectare met 1 woning en 3 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2018, ontvangen van:\r\n- Leeuwarden (GM0080),\r\n... 15441 hectare met 55112 woningen en 108942 inwoners\r\n- Leeuwarderadeel (GM0081),\r\n... 4090 hectare met 4377 woningen en 10079 inwoners\r\n- Littenseradiel (GM0140),\r\n... 4330 hectare met 1416 woningen en 3394 inwoners\r\n\r\nGrenswijziging per 01-01-2016, overgegaan naar:\r\n- Heerenveen (GM0074),\r\n... 0 hectare met 0 woningen en 2 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2014, ontvangen van:\r\n- Boarnsterhim (GM0055),\r\n... 7567 hectare met 4963 woningen en 11024 inwoners\r\n- Leeuwarden (GM0080),\r\n... 7872 hectare met 48149 woningen en 96318 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0081",
+"Title": "Leeuwarderadeel",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Leeuwarden (GM0080),\r\n... 4090 hectare met 4377 woningen en 10079 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0546",
+"Title": "Leiden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0547",
+"Title": "Leiderdorp",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1916",
+"Title": "Leidschendam-Voorburg",
+"Description": "Begindatum 01-01-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0995",
+"Title": "Lelystad",
+"Description": "Begindatum 01-01-1980\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1640",
+"Title": "Leudal",
+"Description": "Begindatum 01-01-2007\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0327",
+"Title": "Leusden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0733",
+"Title": "Lingewaal",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- West Betuwe (GM1960),\r\n... 5031 hectare met 4666 woningen en 11193 inwoners\r\n\r\nBegindatum 03-01-1987\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1705",
+"Title": "Lingewaard",
+"Description": "Begindatum 01-01-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0553",
+"Title": "Lisse",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0140",
+"Title": "Littenseradiel",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Leeuwarden (GM0080),\r\n... 4330 hectare met 1416 woningen en 3394 inwoners\r\n- Súdwest-Fryslân (GM1900),\r\n... 6738 hectare met 2325 woningen en 5411 inwoners\r\n- Waadhoeke (GM1949),\r\n... 1999 hectare met 806 woningen en 1878 inwoners\r\n\r\nBegindatum 26-01-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0262",
+"Title": "Lochem",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0809",
+"Title": "Loon op Zand",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0331",
+"Title": "Lopik",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0024",
+"Title": "Loppersum",
+"Description": "Opgeheven per 01-01-2021, overgegaan naar:\r\n- Eemsdelta (GM1979),\r\n... 11104 hectare met 4782 woningen en 9495 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0168",
+"Title": "Losser",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1671",
+"Title": "Maasdonk",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- 's-Hertogenbosch (GM0796),\r\n... 2619 hectare met 2818 woningen en 6719 inwoners\r\n- Oss (GM0828),\r\n... 1106 hectare met 1845 woningen en 4629 inwoners\r\n\r\nBegindatum 01-01-1993\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0263",
+"Title": "Maasdriel",
+"Description": "Begindatum 01-08-1944\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1641",
+"Title": "Maasgouw",
+"Description": "Begindatum 01-01-2007\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1991",
+"Title": "Maashorst",
+"Description": "Ontstaan per 01-01-2022, ontvangen van:\r\n- Landerd (GM1685),\r\n... 7035 hectare met 6497 woningen en 15896 inwoners\r\n- Uden (GM0856),\r\n... 6698 hectare met 19303 woningen en 42466 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0556",
+"Title": "Maassluis",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0935",
+"Title": "Maastricht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1663",
+"Title": "De Marne",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Het Hogeland (GM1966),\r\n... 17068 hectare met 5204 woningen en 10037 inwoners\r\n\r\nBegindatum 01-01-1992\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0025",
+"Title": "Marum",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Westerkwartier (GM1969),\r\n... 6437 hectare met 4447 woningen en 10484 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0420",
+"Title": "Medemblik",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0938",
+"Title": "Meerssen",
+"Description": "Grenswijziging per 01-01-2022, ontvangen van:\r\n- Beek (GM0888),\r\n... 12 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2022, overgegaan naar:\r\n- Beek (GM0888),\r\n... 16 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1948",
+"Title": "Meierijstad",
+"Description": "Ontstaan per 01-01-2017, ontvangen van:\r\n- Schijndel (GM0844),\r\n... 4153 hectare met 9901 woningen en 23722 inwoners\r\n- Sint-Oedenrode (GM0846),\r\n... 6441 hectare met 7408 woningen en 17892 inwoners\r\n- Veghel (GM0860),\r\n... 7816 hectare met 15839 woningen en 38255 inwoners\r\nBegindatum 01-01-2017\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1908",
+"Title": "Menameradiel",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Waadhoeke (GM1949),\r\n... 6884 hectare met 5877 woningen en 13450 inwoners\r\n\r\nBegindatum 01-01-2011\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1987",
+"Title": "Menterwolde",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Midden-Groningen (GM1952),\r\n... 8025 hectare met 5400 woningen en 12013 inwoners\r\n\r\nBegindatum 01-02-1991\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0119",
+"Title": "Meppel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0687",
+"Title": "Middelburg (Z.)",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1842",
+"Title": "Midden-Delfland",
+"Description": "Begindatum 01-01-2004\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1731",
+"Title": "Midden-Drenthe",
+"Description": "Begindatum 01-01-2000\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1952",
+"Title": "Midden-Groningen",
+"Description": "Ontstaan per 01-01-2018, ontvangen van:\r\n- Hoogezand-Sappemeer (GM0018),\r\n... 6646 hectare met 16115 woningen en 34158 inwoners\r\n- Menterwolde (GM1987),\r\n... 8025 hectare met 5400 woningen en 12013 inwoners\r\n- Slochteren (GM0040),\r\n... 13402 hectare met 6510 woningen en 14782 inwoners\r\nBegindatum 01-01-2018\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0815",
+"Title": "Mill en Sint Hubert",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Land van Cuijk (GM1982),\r\n... 5222 hectare met 4685 woningen en 11057 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0265",
+"Title": "Millingen aan de Rijn",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Groesbeek (GM0241),\r\n... 864 hectare met 2588 woningen en 5879 inwoners\r\n\r\nBegindatum 01-01-1954\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1709",
+"Title": "Moerdijk",
+"Description": "Begindatum 04-04-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1978",
+"Title": "Molenlanden",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Giessenlanden (GM0689),\r\n... 6351 hectare met 5928 woningen en 14540 inwoners\r\n- Molenwaard (GM1927)\r\n... 11821 hectare met 11232 woningen en 29318 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1927",
+"Title": "Molenwaard",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Molenlanden (GM1978),\r\n... 11821 hectare met 11232 woningen en 29318 inwoners\r\n\r\nBegindatum 01-01-2013\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1955",
+"Title": "Montferland",
+"Description": "Begindatum 01-01-2005\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0335",
+"Title": "Montfoort",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0944",
+"Title": "Mook en Middelaar",
+"Description": "Grenswijziging per 01-01-2016, overgegaan naar:\r\n- Berg en Dal (GM1945),\r\n... 0 hectare met 0 woningen en 5 inwoners\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0424",
+"Title": "Muiden",
+"Description": "Opgeheven per 01-01-2016, overgegaan naar:\r\n- Gooise Meren (GM1942),\r\n... 1207 hectare met 2781 woningen en 6206 inwoners\r\n- Weesp (GM0457),\r\n... 235 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0425",
+"Title": "Naarden",
+"Description": "Opgeheven per 01-01-2016, overgegaan naar:\r\n- Gooise Meren (GM1942),\r\n... 2142 hectare met 7675 woningen en 17406 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1740",
+"Title": "Neder-Betuwe",
+"Description": "Grenswijziging per 01-01-2014, overgegaan naar:\r\n- Tiel (GM0281),\r\n... 70 hectare met 0 woningen en 20 inwoners\r\n\r\nBegindatum 01-04-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0643",
+"Title": "Nederlek",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Krimpenerwaard (GM1931),\r\n... 2777 hectare met 6388 woningen en 14143 inwoners\r\n\r\nBegindatum 01-01-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0946",
+"Title": "Nederweert",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0304",
+"Title": "Neerijnen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- West Betuwe (GM1960),\r\n... 6596 hectare met 4974 woningen en 12468 inwoners\r\n\r\nBegindatum 01-01-1978\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0356",
+"Title": "Nieuwegein",
+"Description": "Begindatum 01-07-1971\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0569",
+"Title": "Nieuwkoop",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0267",
+"Title": "Nijkerk",
+"Description": "Grenswijziging per 01-01-2014, ontvangen van:\r\n- Barneveld (GM0203),\r\n... 19 hectare met 0 woningen en 19 inwoners\r\nGrenswijziging per 01-01-2014, overgegaan naar:\r\n- Barneveld (GM0203),\r\n... 16 hectare met 0 woningen en 30 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0268",
+"Title": "Nijmegen",
+"Description": "Grenswijziging per 01-01-2019, ontvangen van:\r\n- Berg en Dal (GM1945),\r\n... 9 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2019, overgegaan naar:\r\n- Berg en Dal (GM1945),\r\n... 5 hectare met 26 woningen en 25 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1930",
+"Title": "Nissewaard",
+"Description": "Grenswijziging per 01-01-2018, overgegaan naar:\r\n- Hellevoetsluis (GM0530),\r\n... 963 hectare met 533 woningen en 1209 inwoners\r\n\r\nOntstaan per 01-01-2015, ontvangen van:\r\n- Bernisse (GM0568),\r\n... 5736 hectare met 5524 woningen en 12381 inwoners\r\n- Spijkenisse (GM0612),\r\n... 2610 hectare met 33465 woningen en 72740 inwoners\r\nBegindatum 01-01-2015\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1970",
+"Title": "Noardeast-Fryslân",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Dongeradeel (GM0058),\r\n... 16812 hectare met 11024 woningen en 23845 inwoners\r\n- Kollumerland en Nieuwkruisland (GM0079),\r\n... 10953 hectare met 5530 woningen en 12761 inwoners\r\n- Ferwerderadiel (GM1722),\r\n... 10018 hectare met 3841 woningen en 8575 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1695",
+"Title": "Noord-Beveland",
+"Description": "Grenswijziging per 01-01-2017, ontvangen van:\r\n- Veere (GM0717),\r\n... 9 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-1995\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1699",
+"Title": "Noordenveld",
+"Description": "Begindatum 01-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0171",
+"Title": "Noordoostpolder",
+"Description": "Grenswijziging per 01-01-2019, overgegaan naar:\r\n- Urk (GM0184),\r\n... 164 hectare met 4 woningen en 13 inwoners\r\n\r\nBegindatum 01-07-1962\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0575",
+"Title": "Noordwijk",
+"Description": "Gemeentelijke herindeling per 01-01-2019, ontvangen van:\r\n- Noordwijk (GM0575),\r\n... 3578 hectare met 12544 woningen en 26174 inwoners\r\n- Noordwijkerhout (GM0576),\r\n... 2259 hectare met 7144 woningen en 16685 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0576",
+"Title": "Noordwijkerhout",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Noordwijk (GM0575),\r\n... 2259 hectare met 7144 woningen en 16685 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0820",
+"Title": "Nuenen, Gerwen en Nederwetten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0302",
+"Title": "Nunspeet",
+"Description": "Begindatum 01-01-1972\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0951",
+"Title": "Nuth",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Beekdaelen (GM1954),\r\n... 3310 hectare met 7018 woningen en 15187 inwoners\r\n\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0579",
+"Title": "Oegstgeest",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0823",
+"Title": "Oirschot",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0824",
+"Title": "Oisterwijk",
+"Description": "Gemeentelijke herindeling per 01-01-2021, ontvangen van:\r\n- Haaren (GM0788),\r\n... 1627 hectare met 2412 woningen en 5827 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1895",
+"Title": "Oldambt",
+"Description": "Begindatum 01-01-2010\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0269",
+"Title": "Oldebroek",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0173",
+"Title": "Oldenzaal",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1773",
+"Title": "Olst-Wijhe",
+"Description": "Begindatum 26-03-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0175",
+"Title": "Ommen",
+"Description": "Begindatum 01-05-1923\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0881",
+"Title": "Onderbanken",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Beekdaelen (GM1954),\r\n... 2114 hectare met 3661 woningen en 7782 inwoners\r\n\r\nBegindatum 01-01-1982\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1586",
+"Title": "Oost Gelre",
+"Description": "Grenswijziging per 01-01-2018, ontvangen van:\r\n- Berkelland (GM1859),\r\n... 32 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 19-05-2006\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0826",
+"Title": "Oosterhout",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0085",
+"Title": "Ooststellingwerf",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0431",
+"Title": "Oostzaan",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0432",
+"Title": "Opmeer",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0086",
+"Title": "Opsterland",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0828",
+"Title": "Oss",
+"Description": "Grenswijziging per 01-01-2025, ontvangen van:\r\n- Bernheze (GM1721),\r\n... 1,14 hectare met 0 woningen en 0 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2015, ontvangen van:\r\n- Maasdonk (GM1671)\r\n... 1106 hectare met 1845 woningen en 4629 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0584",
+"Title": "Oud-Beijerland",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Hoeksche Waard (GM1963),\r\n... 1873 hectare met 10313 woningen en 24403 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1509",
+"Title": "Oude IJsselstreek",
+"Description": "Begindatum 01-01-2005\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0437",
+"Title": "Ouder-Amstel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0644",
+"Title": "Ouderkerk",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Krimpenerwaard (GM1931),\r\n... 2707 hectare met 3343 woningen en 8241 inwoners\r\n\r\nBegindatum 01-01-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0589",
+"Title": "Oudewater",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1734",
+"Title": "Overbetuwe",
+"Description": "Begindatum 01-01-2001\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0590",
+"Title": "Papendrecht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1894",
+"Title": "Peel en Maas",
+"Description": "Begindatum 01-01-2010\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0765",
+"Title": "Pekela",
+"Description": "Begindatum 01-01-1990\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1926",
+"Title": "Pijnacker-Nootdorp",
+"Description": "Begindatum 01-01-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0439",
+"Title": "Purmerend",
+"Description": "Gemeentelijke herindeling per 01-01-2022, ontvangen van:\r\n- Beemster (GM0370),\r\n... 7058 hectare met 4329 woningen en 10703 inwoners \r\n- Purmerend (GM0439),\r\n... 2303 hectare met 37710 woningen en 81537 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0273",
+"Title": "Putten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0177",
+"Title": "Raalte",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0703",
+"Title": "Reimerswaal",
+"Description": "Begindatum 01-01-1970\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0274",
+"Title": "Renkum",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0339",
+"Title": "Renswoude",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1667",
+"Title": "Reusel-De Mierden",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0275",
+"Title": "Rheden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0340",
+"Title": "Rhenen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0597",
+"Title": "Ridderkerk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0196",
+"Title": "Rijnwaarden",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Zevenaar (GM0299),\r\n... 3960 hectare met 4804 woningen en 10810 inwoners\r\n\r\nBegindatum 01-01-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1742",
+"Title": "Rijssen-Holten",
+"Description": "Begindatum 15-03-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0603",
+"Title": "Rijswijk (ZH.)",
+"Description": "Grenswijziging per 01-01-2023, ontvangen van:\r\n- 's-Gravenhage (GM0518),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1669",
+"Title": "Roerdalen",
+"Description": "Grenswijziging per 01-01-2015, ontvangen van:\r\n- Roermond (GM0957),\r\n... 8 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2015, overgegaan naar:\r\n- Roermond (GM0957),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-1993\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0957",
+"Title": "Roermond",
+"Description": "Grenswijziging per 01-01-2015, ontvangen van:\r\n- Roerdalen (GM1669),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2015, overgegaan naar:\r\n- Roerdalen (GM1669),\r\n... 8 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0736",
+"Title": "De Ronde Venen",
+"Description": "Begindatum 01-01-1989\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1674",
+"Title": "Roosendaal",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0599",
+"Title": "Rotterdam",
+"Description": "Grenswijziging per 01-01-2020, overgegaan naar:\r\n- Lansingerland (GM1621),\r\n... 2 hectare met 8 woningen en 11 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0277",
+"Title": "Rozendaal",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0840",
+"Title": "Rucphen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0441",
+"Title": "Schagen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0458",
+"Title": "Schermer",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Alkmaar (GM0361),\r\n... 6129 hectare met 2197 woningen en 5452 inwoners\r\n\r\nBegindatum 01-08-1970\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0279",
+"Title": "Scherpenzeel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0606",
+"Title": "Schiedam",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0088",
+"Title": "Schiermonnikoog",
+"Description": "Grenswijziging per 01-01-2021, ontvangen van:\r\n- Het Hogeland (GM1966),\r\n... 25 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0844",
+"Title": "Schijndel",
+"Description": "Opgeheven per 01-01-2017, overgegaan naar:\r\n- Meierijstad (GM1948),\r\n... 4153 hectare met 9901 woningen en 23722 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0962",
+"Title": "Schinnen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Beekdaelen (GM1954),\r\n... 2406 hectare met 5956 woningen en 12758 inwoners\r\n\r\nBegindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0608",
+"Title": "Schoonhoven",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Krimpenerwaard (GM1931),\r\n... 628 hectare met 5302 woningen en 11898 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1676",
+"Title": "Schouwen-Duiveland",
+"Description": "Begindatum 01-01-1997\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0965",
+"Title": "Simpelveld",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1702",
+"Title": "Sint Anthonis",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Land van Cuijk (GM1982),\r\n... 9927 hectare met 4942 woningen en 11790 inwoners\r\n\r\nBegindatum 04-07-1995\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0845",
+"Title": "Sint-Michielsgestel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0846",
+"Title": "Sint-Oedenrode",
+"Description": "Opgeheven per 01-01-2017, overgegaan naar:\r\n- Meierijstad (GM1948),\r\n... 6441 hectare met 7408 woningen en 17892 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1883",
+"Title": "Sittard-Geleen",
+"Description": "Begindatum 01-01-2001\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0610",
+"Title": "Sliedrecht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0040",
+"Title": "Slochteren",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Midden-Groningen (GM1952),\r\n... 13402 hectare met 6510 woningen en 14782 inwoners\r\n\r\nGrenswijziging per 01-01-2017, overgegaan naar:\r\n- Groningen (GM0014),\r\n... 1649 hectare met 341 woningen en 1033 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1714",
+"Title": "Sluis",
+"Description": "Begindatum 01-01-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0090",
+"Title": "Smallingerland",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0342",
+"Title": "Soest",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0847",
+"Title": "Someren",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0848",
+"Title": "Son en Breugel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0612",
+"Title": "Spijkenisse",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Nissewaard (GM1930),\r\n... 2610 hectare met 33465 woningen en 72740 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0037",
+"Title": "Stadskanaal",
+"Description": "Begindatum 01-01-1969\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0180",
+"Title": "Staphorst",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0532",
+"Title": "Stede Broec",
+"Description": "Begindatum 01-01-1979\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0851",
+"Title": "Steenbergen",
+"Description": "Begindatum 25-06-1962\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1708",
+"Title": "Steenwijkerland",
+"Description": "Begindatum 01-01-2003\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0971",
+"Title": "Stein (L.)",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1904",
+"Title": "Stichtse Vecht",
+"Description": "Begindatum 01-01-2011\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0617",
+"Title": "Strijen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Hoeksche Waard (GM1963),\r\n... 5039 hectare met 3957 woningen en 8776 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1900",
+"Title": "Súdwest-Fryslân",
+"Description": "Grenswijziging per 14-09-2018, ontvangen van:\r\n- Waadhoeke (GM1949),\r\n... 75 hectare met 3 woningen en 0 inwoners\r\n\r\nGemeentelijke herindeling per 01-01-2018, ontvangen van:\r\n- Littenseradiel (GM0140),\r\n... 6738 hectare met 2325 woningen en 5411 inwoners\r\n- Súdwest-Fryslân (GM1900),\r\n... 45536 hectare met 39274 woningen en 84183 inwoners\r\n\r\nGrenswijziging per 01-01-2014, ontvangen van:\r\n- Boarnsterhim (GM0055),\r\n... 2467 hectare met 704 woningen en 1653 inwoners\r\n\r\nBegindatum 01-01-2011\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0715",
+"Title": "Terneuzen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0093",
+"Title": "Terschelling",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0448",
+"Title": "Texel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1525",
+"Title": "Teylingen",
+"Description": "Begindatum 01-01-2006\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0716",
+"Title": "Tholen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0281",
+"Title": "Tiel",
+"Description": "Grenswijziging per 01-01-2014, ontvangen van:\r\n- Neder-Betuwe (GM1740),\r\n... 70 hectare met 0 woningen en 20 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0855",
+"Title": "Tilburg",
+"Description": "Gemeentelijke herindeling per 01-01-2021, ontvangen van:\r\n- Haaren (GM0788),\r\n... 978 hectare met 588 woningen en 1442 inwoners\r\n\r\nGrenswijziging per 01-01-2018, overgegaan naar:\r\n- Goirle (GM0785),\r\n... 89 hectare met 25 woningen en 67 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0183",
+"Title": "Tubbergen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1700",
+"Title": "Twenterand",
+"Description": "Begindatum 01-06-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1730",
+"Title": "Tynaarlo",
+"Description": "Begindatum 01-12-1999\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0737",
+"Title": "Tytsjerksteradiel",
+"Description": "Begindatum 01-01-1989\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0282",
+"Title": "Ubbergen",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Groesbeek (GM0241),\r\n... 3371 hectare met 4308 woningen en 9416 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0856",
+"Title": "Uden",
+"Description": "Opgeheven per 01-01-2022, overgegaan naar:\r\n- Maashorst (GM1991),\r\n... 6698 hectare met 19303 woningen en 42466 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0450",
+"Title": "Uitgeest",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0451",
+"Title": "Uithoorn",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0184",
+"Title": "Urk",
+"Description": "Grenswijziging per 01-01-2019, ontvangen van:\r\n- Noordoostpolder (GM0171),\r\n... 164 hectare met 4 woningen en 13 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0344",
+"Title": "Utrecht (gemeente)",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1581",
+"Title": "Utrechtse Heuvelrug",
+"Description": "Grenswijziging per 01-01-2016, overgegaan naar:\r\n- Wijk bij Duurstede (GM0352),\r\n... 14 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-01-2006\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0981",
+"Title": "Vaals",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0994",
+"Title": "Valkenburg aan de Geul",
+"Description": "Begindatum 01-01-1982\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0858",
+"Title": "Valkenswaard",
+"Description": "Grenswijziging per 01-01-2016, ontvangen van:\r\n- Waalre (GM0866),\r\n... 0 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0047",
+"Title": "Veendam",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0345",
+"Title": "Veenendaal",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0717",
+"Title": "Veere",
+"Description": "Grenswijziging per 01-01-2017, overgegaan naar:\r\n- Noord-Beveland (GM1695),\r\n... 9 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0860",
+"Title": "Veghel",
+"Description": "Opgeheven per 01-01-2017, overgegaan naar:\r\n- Meierijstad (GM1948),\r\n... 7816 hectare met 15839 woningen en 38255 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0861",
+"Title": "Veldhoven",
+"Description": "Grenswijziging per 01-01-2017, ontvangen van:\r\n- Eindhoven (GM0772),\r\n... 6 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2017, overgegaan naar:\r\n- Eindhoven (GM0772),\r\n... 10 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum 01-05-1921\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0453",
+"Title": "Velsen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0983",
+"Title": "Venlo",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0984",
+"Title": "Venray",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0620",
+"Title": "Vianen",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Vijfheerenlanden (GM1961),\r\n... 3920 hectare met 8769 woningen en 20444 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1961",
+"Title": "Vijfheerenlanden",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Leerdam (GM0545),\r\n... 3376 hectare met 8988 woningen en 21248 inwoners\r\n- Vianen (GM0620),\r\n... 3920 hectare met 8769 woningen en 20444 inwoners\r\n- Zederik (GM0707),\r\n... 7345 hectare met 5661 woningen en 14020 inwoners\r\nProvinciale wijziging per 01-01-2019:\r\n- overgegaan van provincie Zuid-Holland naar provincie Utrecht \r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0622",
+"Title": "Vlaardingen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0048",
+"Title": "Vlagtwedde",
+"Description": "Opgeheven per 01-01-2018, overgegaan naar:\r\n- Westerwolde (GM1950),\r\n... 17640 hectare met 7845 woningen en 15868 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0096",
+"Title": "Vlieland",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0718",
+"Title": "Vlissingen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0623",
+"Title": "Vlist",
+"Description": "Opgeheven per 01-01-2015, overgegaan naar:\r\n- Krimpenerwaard (GM1931),\r\n... 5373 hectare met 4001 woningen en 9740 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0986",
+"Title": "Voerendaal",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1992",
+"Title": "Voorne aan Zee",
+"Description": "Ontstaan per 01-01-2023, ontvangen van:\r\n- Brielle (GM0501),\r\n... 2755 hectare met 8301 woningen en 18024 inwoners\r\n- Hellevoetsluis (GM0530),\r\n... 4106 hectare met 18200 woningen en 40930 inwoners\r\n- Westvoorne (GM0614),\r\n... 5316 hectare met 6987 woningen en 14991 inwoners\r\n\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0626",
+"Title": "Voorschoten",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0285",
+"Title": "Voorst",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0865",
+"Title": "Vught",
+"Description": "Gemeentelijke herindeling per 01-01-2021, ontvangen van:\r\n- Haaren (GM0788),\r\n... 2630 hectare met 2085 woningen en 4900 inwoners\r\n\r\nGrenswijziging per 01-01-2019, ontvangen van:\r\n- 's-Hertogenbosch (GM0796),\r\n... 29 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2019, overgegaan naar:\r\n- 's-Hertogenbosch (GM0796),\r\n... 3 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1949",
+"Title": "Waadhoeke",
+"Description": "Grenswijziging per 01-01-2021, ontvangen van:\r\n- Leeuwarden (GM0080),\r\n... 57 hectare met 1 woning en 3 inwoners\r\nGrenswijziging per 01-01-2021, overgegaan naar:\r\n- Leeuwarden (GM0080),\r\n... 1 hectare met 0 woningen en 0 inwoners\r\n\r\nGrenswijziging per 14-09-2018, overgegaan naar:\r\n- Súdwest-Fryslân (GM1900),\r\n... 75 hectare met 3 woningen en 0 inwoners\r\n\r\nOntstaan per 01-01-2018, ontvangen van:\r\n- het Bildt (GM0063),\r\n... 9233 hectare met 4706 woningen en 10560 inwoners\r\n- Franekeradeel (GM0070),\r\n... 10259 hectare met 9614 woningen en 20213 inwoners\r\n- Littenseradiel (GM0140),\r\n... 1999 hectare met 806 woningen en 1878 inwoners\r\n- Menameradiel (GM1908),\r\n... 6884 hectare met 5877 woningen en 13450 inwoners\r\nBegindatum 01-01-2018\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0866",
+"Title": "Waalre",
+"Description": "Grenswijziging per 01-01-2016, overgegaan naar:\r\n- Valkenswaard (GM0858),\r\n... 0 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0867",
+"Title": "Waalwijk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0627",
+"Title": "Waddinxveen",
+"Description": "Begindatum 01-07-1870\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0289",
+"Title": "Wageningen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0629",
+"Title": "Wassenaar",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0852",
+"Title": "Waterland",
+"Description": "Begindatum 01-01-1991\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0988",
+"Title": "Weert",
+"Description": "Begindatum 02-01-1839\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0457",
+"Title": "Weesp",
+"Description": "Opgeheven per 24-03-2022, overgegaan naar:\r\n- Amsterdam (GM0363),\r\n... 2272 hectare met 9526 woningen en 20766 inwoners\r\n\r\nGrenswijziging per 01-01-2016, ontvangen van:\r\n- Muiden (GM0424),\r\n... 235 hectare met 0 woningen en 0 inwoners\r\nGrenswijziging per 01-01-2016, overgegaan naar:\r\n- Gooise Meren (GM1942),\r\n... 4 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0870",
+"Title": "Werkendam",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Altena (GM1959),\r\n... 10090 hectare met 10929 woningen en 27295 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1960",
+"Title": "West Betuwe",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Geldermalsen (GM0236),\r\n... 9985 hectare met 11070 woningen en 27036 inwoners \r\n- Neerijnen (GM0304),\r\n... 6596 hectare met 4974 woningen en 12468 inwoners \r\n- Lingewaal (GM0733),\r\n... 5031 hectare met 4666 woningen en 11193 inwoners \r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0668",
+"Title": "West Maas en Waal",
+"Description": "Begindatum 01-07-1985\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1969",
+"Title": "Westerkwartier",
+"Description": "Ontstaan per 01-01-2019, ontvangen van:\r\n- Grootegast (GM0015),\r\n... 8670 hectare met 5045 woningen en 12191 inwoners\r\n- Leek (GM0022),\r\n... 6318 hectare met 8868 woningen en 19732 inwoners\r\n- Marum (GM0025),\r\n... 6437 hectare met 4447 woningen en 10484 inwoners\r\n- Winsum (GM0053),\r\n... 2303 hectare met 732 woningen en 1558 inwoners\r\n- Zuidhorn (GM0056),\r\n... 12542 hectare met 7953 woningen en 19066 inwoners\r\nBegindatum 01-01-2019\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1701",
+"Title": "Westerveld",
+"Description": "Begindatum 01-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0293",
+"Title": "Westervoort",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1950",
+"Title": "Westerwolde",
+"Description": "Ontstaan per 01-01-2018, ontvangen van:\r\n- Bellingwedde (GM0007),\r\n... 10837 hectare met 4118 woningen en 8816 inwoners\r\n- Vlagtwedde (GM0048),\r\n... 17640 hectare met 7845 woningen en 15868 inwoners\r\nBegindatum 01-01-2018\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1783",
+"Title": "Westland",
+"Description": "Begindatum 01-01-2004\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0098",
+"Title": "Weststellingwerf",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0614",
+"Title": "Westvoorne",
+"Description": "Opgeheven per 01-01-2023, overgegaan naar:\r\n- Voorne aan Zee (GM1992),\r\n... 5316 hectare met 6987 woningen en 14991 inwoners\r\n\r\nBegindatum 01-01-1980\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0189",
+"Title": "Wierden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0296",
+"Title": "Wijchen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1696",
+"Title": "Wijdemeren",
+"Description": "Begindatum 01-01-2002\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0352",
+"Title": "Wijk bij Duurstede",
+"Description": "Grenswijziging per 01-01-2016, ontvangen van:\r\n- Utrechtse Heuvelrug (GM1581),\r\n... 14 hectare met 0 woningen en 0 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0053",
+"Title": "Winsum",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Het Hogeland (GM1966),\r\n... 7807 hectare met 5308 woningen en 11947 inwoners\r\n- Westerkwartier (GM1969),\r\n... 2303 hectare met 732 woningen en 1558 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0294",
+"Title": "Winterswijk",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0873",
+"Title": "Woensdrecht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0632",
+"Title": "Woerden",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1690",
+"Title": "De Wolden",
+"Description": "Begindatum 01-01-1998\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0880",
+"Title": "Wormerland",
+"Description": "Begindatum 01-01-1991\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0351",
+"Title": "Woudenberg",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0874",
+"Title": "Woudrichem",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Altena (GM1959),\r\n... 4932 hectare met 6125 woningen en 14770 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0479",
+"Title": "Zaanstad",
+"Description": "Begindatum 01-01-1974\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0297",
+"Title": "Zaltbommel",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0473",
+"Title": "Zandvoort",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0707",
+"Title": "Zederik",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Vijfheerenlanden (GM1961),\r\n... 7345 hectare met 5661 woningen en 14020 inwoners\r\nProvinciale wijziging per 01-01-2019:\r\n- overgegaan van provincie Zuid-Holland naar provincie Utrecht\r\n\r\nBegindatum 01-01-1986\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0478",
+"Title": "Zeevang",
+"Description": "Opgeheven per 01-01-2016, overgegaan naar:\r\n- Edam-Volendam (GM0385),\r\n... 3806 hectare met 2576 woningen en 6257 inwoners\r\n\r\nBegindatum 01-08-1970\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0050",
+"Title": "Zeewolde",
+"Description": "Begindatum 01-01-1984\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0355",
+"Title": "Zeist",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0299",
+"Title": "Zevenaar",
+"Description": "Gemeentelijke herindeling per 01-01-2018, ontvangen van:\r\n- Rijnwaarden (GM0196),\r\n... 3960 hectare met 4804 woningen en 10810 inwoners\r\n- Zevenaar (GM0299),\r\n... 5327 hectare met 14880 woningen en 32592 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0637",
+"Title": "Zoetermeer",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0638",
+"Title": "Zoeterwoude",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0056",
+"Title": "Zuidhorn",
+"Description": "Opgeheven per 01-01-2019, overgegaan naar:\r\n- Westerkwartier (GM1969),\r\n... 12542 hectare met 7953 woningen en 19066 inwoners\r\n\r\nBegindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1892",
+"Title": "Zuidplas",
+"Description": "Begindatum 01-01-2010\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0879",
+"Title": "Zundert",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0301",
+"Title": "Zutphen",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM1896",
+"Title": "Zwartewaterland",
+"Description": "Begindatum 01-01-2001\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0642",
+"Title": "Zwijndrecht",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+},
+{
+"Key": "GM0193",
+"Title": "Zwolle",
+"Description": "Begindatum voor 1830\r\n",
+"CategoryGroupID": null
+}
+]

@@ -12773,6 +12773,327 @@ monaco/imsee_census2025:
   - en: Ecuadorian
     original: Équatorien(ne)
     status: ok
+nederland/cbs_statline:
+  citizenship_country:
+  - en: Afghan
+    original: Afghaans
+    status: ok
+  - en: Africa (excluding Moroccan), other (not listed separately)
+    original: Afrika (exclusief Marokkaans), overig (niet apart vermeld)
+    status: ok
+  - en: America and Oceania (excluding Surinamese), other (not listed separately)
+    original: Amerika en Oceanië (exclusief Surinaams), overig (niet apart vermeld)
+    status: ok
+  - en: American
+    original: Amerikaans
+    status: ok
+  - en: Asia (excluding Indonesian and Turkish), other (not listed separately)
+    original: Azië (exclusief Indonesisch en Turks), overig (niet apart vermeld)
+    status: ok
+  - en: Belgian
+    original: Belgisch
+    status: ok
+  - en: Brazilian
+    original: Braziliaans
+    status: ok
+  - en: British
+    original: Brits
+    status: ok
+  - en: Bulgarian
+    original: Bulgaars
+    status: ok
+  - en: German
+    original: Burger van Bondsrepubliek Duitsland
+    status: ok
+  - en: Canadian
+    original: Canadees
+    status: ok
+  - en: Chinese
+    original: Chinees
+    status: ok
+  - en: Colombian
+    original: Colombiaans
+    status: ok
+  - en: Egyptian
+    original: Egyptisch
+    status: ok
+  - en: Eritrean
+    original: Eritrees
+    status: ok
+  - en: Europe (excluding Dutch nationals), other (not listed separately)
+    original: Europa (exclusief Nederlands), overig (niet apart vermeld)
+    status: ok
+  - en: Philippine
+    original: Filippijns
+    status: ok
+  - en: French
+    original: Frans
+    status: ok
+  - en: Ghanaian
+    original: Ghanees
+    status: ok
+  - en: Greek
+    original: Grieks
+    status: ok
+  - en: Hungarian
+    original: Hongaars
+    status: ok
+  - en: Irish
+    original: Iers
+    status: ok
+  - en: Indian
+    original: Indiaas
+    status: ok
+  - en: Indonesian
+    original: Indonesisch
+    status: ok
+  - en: Iraqi
+    original: Iraaks
+    status: ok
+  - en: Iranian
+    original: Iraans
+    status: ok
+  - en: Italian
+    original: Italiaans
+    status: ok
+  - en: Japanese
+    original: Japans
+    status: ok
+  - en: Yemeni
+    original: Jemenitisch
+    status: ok
+  - en: Croatian
+    original: Kroatisch
+    status: ok
+  - en: Latvian
+    original: Lets
+    status: ok
+  - en: Lithuanian
+    original: Litouws
+    status: ok
+  - en: Moroccan
+    original: Marokkaans
+    status: ok
+  - en: Dutch
+    original: Nederlands
+    status: ok
+  - en: Nigerian
+    original: Nigeriaans
+    status: ok
+  - en: Ukrainian
+    original: Oekraïens
+    status: ok
+  - en: Austrian
+    original: Oostenrijks
+    status: ok
+  - en: Pakistani
+    original: Pakistaans
+    status: ok
+  - en: Polish
+    original: Pools
+    status: ok
+  - en: Portuguese
+    original: Portugees
+    status: ok
+  - en: Romanian
+    original: Roemeens
+    status: ok
+  - en: Russian
+    original: Russisch
+    status: ok
+  - en: Slovak
+    original: Slowaaks
+    status: ok
+  - en: Somali
+    original: Somalisch
+    status: ok
+  - en: Spanish
+    original: Spaans
+    status: ok
+  - en: Stateless / unknown
+    original: Staatloos / onbekend
+    status: ok
+  - en: Surinamese
+    original: Surinaams
+    status: ok
+  - en: Syrian
+    original: Syrisch
+    status: ok
+  - en: Thai
+    original: Thais
+    status: ok
+  - en: Czech
+    original: Tsjechisch
+    status: ok
+  - en: Turkish
+    original: Turks
+    status: ok
+  - en: Vietnamese
+    original: Vietnamees
+    status: ok
+  - en: South African
+    original: Zuid-Afrikaans
+    status: ok
+  - en: South Korean
+    original: Zuid-Koreaans
+    status: ok
+  - en: Swedish
+    original: Zweeds
+    status: ok
+  country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Africa (excluding Morocco), other (not listed separately)
+    original: Afrika (exclusief Marokko), overig (niet apart vermeld)
+    status: ok
+  - en: Americas and Oceania (excluding Suriname and Dutch Caribbean), other (not listed separately)
+    original: Amerika en Oceanië (exclusief Suriname en Nederlandse Cariben), overig (niet apart vermeld)
+    status: ok
+  - en: Aruba
+    original: Aruba
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Asia (excluding Indonesia and Turkey), other (not listed separately)
+    original: Azië (exclusief Indonesië en Turkije), overig (niet apart vermeld)
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnië-Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Bulgaria
+    original: Bulgarije
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Curaçao
+    original: Curaçao
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Europe (excluding the Netherlands), other (not listed separately)
+    original: Europa (exclusief Nederland), overig (niet apart vermeld)
+    status: ok
+  - en: Philippines
+    original: Filippijnen
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Cape Verde
+    original: Kaapverdië
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: The Netherlands
+    original: Nederland
+    status: ok
+  - en: Dutch Caribbean, other (not listed separately)
+    original: Nederlandse Cariben, overig (niet apart vermeld)
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Ukraine
+    original: Oekraïne
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roemenië
+    status: ok
+  - en: Russian Federation
+    original: Rusland
+    status: ok
+  - en: Serbia
+    original: Servië
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Syria
+    original: Syrië
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten van Amerika
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

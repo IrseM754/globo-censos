@@ -51,6 +51,12 @@ sources:
     - kind: hash   # list of the ECP tables with their Ultima_Modificacion dates: changes with each release
       url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ECP
       note: new ECP release (quarterly; the 1 January figures become final in the autumn)
+  deutschland/destatis_azr2025:   # a new yearly report appears with a new number (...2010200YY7005.xlsx)
+    - {kind: links, url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html", pattern: 'statistischer-bericht-auslaend-bevoelkerung-20102002\d\d7005\.xlsx', note: new report of the Central Register of Foreigners}
+  nederland/cbs_statline:
+    - kind: hash   # table metadata (Modified date, period coverage): changes with each new 1 January release
+      url: https://opendata.cbs.nl/ODataApi/odata/85644NED/TableInfos?$format=json
+      note: new CBS release of population by nationality (and 85458NED by origin / birthplace, same schedule)
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json

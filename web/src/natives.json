@@ -467,6 +467,26 @@
    "unranked": []
   }
  },
+ "nederland/cbs_statline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Nederlands"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Nederland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

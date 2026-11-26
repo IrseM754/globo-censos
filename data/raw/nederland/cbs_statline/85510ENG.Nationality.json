@@ -1,0 +1,1322 @@
+[
+{
+"Key": "T001059",
+"Title": "Total",
+"Description": "Including Dutch nationality and stateless / unknown.\r\n\r\nDutch national:\r\nSomeone with the Dutch nationality. Including 'considered Dutch citizen', e.g. Moluccans who are treated as Dutch citizens if they do not have the Dutch nationality (if they are stateless or have the Indonesian nationality). They are neither foreign nor Dutch, but are eligible for a Dutch passport.\r\n\r\nStateless / unknown:\r\nPersons who are not considered subjects of any country or whose nationality cannot be established.",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9267",
+"Title": "Dutch",
+"Description": "",
+"CategoryGroupID": 18
+},
+{
+"Key": "NAT9489",
+"Title": "Total non-Dutch nationality",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9272",
+"Title": "Europe (excluding Dutch nationals)",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9515",
+"Title": "Outside Europe",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9517",
+"Title": "Africa (excluding Moroccan)",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9518",
+"Title": "America en Oceania (ex Surina...",
+"Description": "America and Oceania (excluding Surinamese)",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9519",
+"Title": "Asia (excluding Indonesian and Turkish)",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9269",
+"Title": "Africa",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9270",
+"Title": "America",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9271",
+"Title": "Asia",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9274",
+"Title": "Oceania",
+"Description": "",
+"CategoryGroupID": 17
+},
+{
+"Key": "NAT9275",
+"Title": "European Union (excl. Dutch nationals)",
+"Description": "European Union (excluding Dutch nationality)\r\n\r\nEuropese Union: \r\nConvention of European countries.\r\n\r\nThe European Union consists of the following countries, excluding Netherlands: \r\nFrom 1 January 1958: Belgium, Germany, France, Italy and Luxembourg. \r\nJoined on 1 January 1973: Denmark, Ireland and United Kingdom. \r\nJoined on 1 January 1981: Greece.\r\nJoined on 1 January 1986: Portugal and Spain. \r\nJoined on 1 January 1995: Austria, Finland and Sweden. \r\nJoined on 1 May 2004: Cyprus, Czech Republic, Estonia, Hongary, Latvia , Lithuania, Malta, Poland, Slovakia and Slovenia. \r\nJoined on 1 January 2007: Bulgaria, Romania. \r\nJoined on 1 July 2013: Croatia.\r\nExit on 31 January 2020: United Kingdom.",
+"CategoryGroupID": 20
+},
+{
+"Key": "NAT9277",
+"Title": "Mid- and East European nat. in the EU",
+"Description": "Mid- and East European nationalities in the European Union\r\n\r\nMid- and east European countries in the European Union:\r\nJoined on 1 May 2004: Czech Republic, Estonia, Hongary, Latvia, Lithuania, Poland, Slovakia and Slovenia. \r\nJoined on 1 January 2007: Bulgaria, Romania. \r\nJoined on 1 July 2013: Croatia.\r\n\r\nEuropese Union: \r\nConvention of European countries.",
+"CategoryGroupID": 20
+},
+{
+"Key": "NAT9481",
+"Title": "GIPS nationalities in the EU",
+"Description": "GIPS-nationalities in the European Union\r\n\r\nGIPS countries:\r\nGreece, Italy, Portugal and Spain.\r\n\r\nEuropese Union: \r\nConvention of European countries.",
+"CategoryGroupID": 20
+},
+{
+"Key": "NAT9278",
+"Title": "Afghan",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9279",
+"Title": "Albanian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9280",
+"Title": "Algerian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9281",
+"Title": "American",
+"Description": "American citizen and American subject.",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9282",
+"Title": "Andorran",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9283",
+"Title": "Angolan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9284",
+"Title": "Antiguan and Bermudan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9285",
+"Title": "Argentinian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9286",
+"Title": "Armenian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9409",
+"Title": "Austrian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9287",
+"Title": "Australian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9288",
+"Title": "Azerbaijani",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9289",
+"Title": "Bahamian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9290",
+"Title": "Bahraini",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9291",
+"Title": "Barbadian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9292",
+"Title": "Belgian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9293",
+"Title": "Belizean",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9467",
+"Title": "Belorussian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9294",
+"Title": "Bengali",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9295",
+"Title": "Beninese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9296",
+"Title": "Bhutanese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9297",
+"Title": "Bolivian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9298",
+"Title": "Bosnian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9299",
+"Title": "Botswanan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9300",
+"Title": "Brazilian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9301",
+"Title": "British",
+"Description": "British citizens, British subjects, citizens of British dependent territories, British nationals overseas and British citizens overseas",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9302",
+"Title": "Bruneian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9303",
+"Title": "Bulgarian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9304",
+"Title": "Burkinese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9305",
+"Title": "Burundian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9306",
+"Title": "Cambodian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9361",
+"Title": "Cameroonian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9307",
+"Title": "Canadian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9360",
+"Title": "Cape Verdean",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9308",
+"Title": "Central African",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9453",
+"Title": "Chadian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9309",
+"Title": "Chilean",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9310",
+"Title": "Chinese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9311",
+"Title": "Colombian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9312",
+"Title": "Comoran",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9313",
+"Title": "Congolese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9314",
+"Title": "Congolese (Democratic Republic)",
+"Description": "Congolese (Democratic Republic).Until 1997 Zairian.",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9315",
+"Title": "Costa Rican",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9368",
+"Title": "Croatian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9316",
+"Title": "Cuban",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9317",
+"Title": "Cypriot",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9454",
+"Title": "Czech",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9455",
+"Title": "Czechslovak",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9503",
+"Title": "(former) Czechoslovakia",
+"Description": "",
+"CategoryGroupID": 25
+},
+{
+"Key": "NAT9318",
+"Title": "Danish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9319",
+"Title": "Djiboutian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9320",
+"Title": "Dominican",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9321",
+"Title": "Dominican (from Republic)",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9323",
+"Title": "Ecuadorian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9324",
+"Title": "Egyptian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9325",
+"Title": "Equatorial Guinean",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9326",
+"Title": "Eritrean",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9327",
+"Title": "Estonian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT8830",
+"Title": "Eswatini",
+"Description": "New nationality emerged after the name change of Swaziland to Eswatini from 19 April 2018.",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9328",
+"Title": "Ethiopian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9329",
+"Title": "Fijian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9331",
+"Title": "Finnish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9332",
+"Title": "French",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9333",
+"Title": "Gabonese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9334",
+"Title": "Gambian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9335",
+"Title": "Georgian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9322",
+"Title": "German",
+"Description": "Citizen of the Federal Republic of Germany or German Democratic Republic.",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9336",
+"Title": "Ghanaian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9338",
+"Title": "Greek",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9337",
+"Title": "Grenadian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9339",
+"Title": "Guatemalan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9340",
+"Title": "Citizen of Guinea-Bissau",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9341",
+"Title": "Guinean",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9342",
+"Title": "Guyanese",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9343",
+"Title": "Haitian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9344",
+"Title": "Honduran",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9345",
+"Title": "Hungarian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9347",
+"Title": "Icelandic",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9348",
+"Title": "Indian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9349",
+"Title": "Indonesian",
+"Description": "",
+"CategoryGroupID": 21
+},
+{
+"Key": "NAT9351",
+"Title": "Iranian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9350",
+"Title": "Iraqi",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9346",
+"Title": "Irish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9352",
+"Title": "Israeli",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9353",
+"Title": "Italian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9354",
+"Title": "Ivorian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9355",
+"Title": "Jamaican",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9356",
+"Title": "Japanese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9359",
+"Title": "Jordanian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9363",
+"Title": "Kazakh",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9364",
+"Title": "Kenyan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9365",
+"Title": "Citizen of Kiribati",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9367",
+"Title": "Kosovar",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9366",
+"Title": "Kuwaiti",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9369",
+"Title": "Kyrgyz",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9370",
+"Title": "Laotian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9372",
+"Title": "Latvian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9373",
+"Title": "Lebanese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9371",
+"Title": "Citizen of Lesotho",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9374",
+"Title": "Liberian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9375",
+"Title": "Libyan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9376",
+"Title": "Citizen of Liechtenstein",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9377",
+"Title": "Lithuanian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9378",
+"Title": "Luxembourg",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9379",
+"Title": "Macedonian",
+"Description": "Nationalily created by the division of Yugoslavia in 1991/'92 and which ceased to exist after the name change to 'Republic of North-Macedonia' from 12 February 2019.",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9508",
+"Title": "Citizen of the Rep.of Northern Macedonia",
+"Description": "New nationality emerged after the name change of Macedonia on 12 February 2019.",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9380",
+"Title": "Madagascan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9381",
+"Title": "Malawian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9382",
+"Title": "Maldivian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9383",
+"Title": "Malaysian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9384",
+"Title": "Malian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9385",
+"Title": "Maltese",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9386",
+"Title": "Citizen of the Marshall Islands",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9388",
+"Title": "Mauritanian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9389",
+"Title": "Mauritian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9390",
+"Title": "Mexican",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9266",
+"Title": "Micronesian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9391",
+"Title": "Moldavian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9392",
+"Title": "Monacan",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9393",
+"Title": "Mongolian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9394",
+"Title": "Citizen of Montenegro",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9387",
+"Title": "Moroccan",
+"Description": "",
+"CategoryGroupID": 21
+},
+{
+"Key": "NAT9395",
+"Title": "Mozambican",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9396",
+"Title": "Myanmarese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9397",
+"Title": "Namibian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9398",
+"Title": "Nauruan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9399",
+"Title": "Nepalese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9401",
+"Title": "New Zealand",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9400",
+"Title": "Nicaraguan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9403",
+"Title": "Nigerian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9402",
+"Title": "Nigerien",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9404",
+"Title": "North Korean",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9405",
+"Title": "Norwegian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9408",
+"Title": "Omani",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9410",
+"Title": "Pakistani",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9265",
+"Title": "Palause",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9411",
+"Title": "Panamanian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9412",
+"Title": "Papua New Guinean",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9413",
+"Title": "Paraguayan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9414",
+"Title": "Peruvian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9330",
+"Title": "Philippine",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9415",
+"Title": "Polish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9416",
+"Title": "Portuguese",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9362",
+"Title": "Qatari",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9417",
+"Title": "Romanian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9418",
+"Title": "Russian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9419",
+"Title": "Rwandan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9420",
+"Title": "Citizen of Saint Kitts-Nevis",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9433",
+"Title": "Saint Lucian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9422",
+"Title": "Salvadorean",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9423",
+"Title": "Samoan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9424",
+"Title": "San Marinese",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9426",
+"Title": "Citizen of Sao Tomé and Principe",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9425",
+"Title": "Saudi Arabian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9427",
+"Title": "Senegalese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9428",
+"Title": "Citizen of Serbia",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9429",
+"Title": "Citizen of Serbia and Montenegro",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9430",
+"Title": "Seychellois",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9431",
+"Title": "Sierra Leonan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9432",
+"Title": "Singaporean",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9436",
+"Title": "Slovak",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9435",
+"Title": "Slovenian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9421",
+"Title": "Citizen of the Solomon Islands",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9438",
+"Title": "Somali",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9470",
+"Title": "South African",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9471",
+"Title": "South Korean",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9472",
+"Title": "South Sudanese",
+"Description": "New nationality created after the division of South Sudan from Sudan on 9 July 2011.",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9439",
+"Title": "Soviet Russian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9500",
+"Title": "(former) Soviet Union",
+"Description": "Aggregate of nationalities of the countries belonging to the territory of the Soviet Union prior to 1991.\r\nIn November 1917, the name of Russia (old) was changed into Soviet Union. \r\nIn 1991 the Soviet Union was divided into the countries Armenia, Azerbaijan, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, Ukraine, Uzbekistan, Russia, Tajikistan, Turkmenistan and Belarus.",
+"CategoryGroupID": 25
+},
+{
+"Key": "NAT9440",
+"Title": "Spanish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9441",
+"Title": "Sri Lankan",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9437",
+"Title": "Sudanese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9442",
+"Title": "Surinamese",
+"Description": "",
+"CategoryGroupID": 21
+},
+{
+"Key": "NAT9443",
+"Title": "Swazi",
+"Description": "Ceased to exist after the name change to Eswatini from 19 April 2018.",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9473",
+"Title": "Swedish",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9474",
+"Title": "Swiss",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9444",
+"Title": "Syrian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9446",
+"Title": "Taiwanese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9445",
+"Title": "Tajik",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9447",
+"Title": "Tanzanian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9448",
+"Title": "Thai",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9449",
+"Title": "Citizen of Timor Leste",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9450",
+"Title": "Togolese",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9451",
+"Title": "Tongan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9452",
+"Title": "Trinidad and Tobagonian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9456",
+"Title": "Tunisian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9458",
+"Title": "Turkish",
+"Description": "",
+"CategoryGroupID": 21
+},
+{
+"Key": "NAT9457",
+"Title": "Turkmenian",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9459",
+"Title": "Citizen of Tuvalu",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9460",
+"Title": "Ugandan",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9406",
+"Title": "Ukrainian",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9465",
+"Title": "Citizen of the United Arab Emirates",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9461",
+"Title": "Uruguayan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9407",
+"Title": "Uzbek",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9462",
+"Title": "Vanuatuan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9463",
+"Title": "Vatican",
+"Description": "",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9464",
+"Title": "Venezuelan",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9466",
+"Title": "Vietnamese",
+"Description": "",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9434",
+"Title": "Vincent and Grenadian",
+"Description": "",
+"CategoryGroupID": 23
+},
+{
+"Key": "NAT9357",
+"Title": "Yemeni",
+"Description": "Citizen of Yemen, North Yemen or South Yemen.",
+"CategoryGroupID": 24
+},
+{
+"Key": "NAT9358",
+"Title": "Yugoslav",
+"Description": "This concerns persons with the nationality of the former territory of Yugoslavia as it existed prior to the division in 1991/92. \r\nAlthough the country Yugoslavia no longer officially exists, there are still people registered with the Yugoslav nationality in the municipal population registers. However, their number is rapidly decreasing.",
+"CategoryGroupID": 19
+},
+{
+"Key": "NAT9501",
+"Title": "(former) Yugoslavia",
+"Description": "Aggregate of nationalities of the countries belonging to the territory of Yugoslavia up to 1991/'92.\r\nIn 1991/'92, Yugoslavia was divided into the countries Bosnia-Herzegovina, Federal Republic of Yugoslavia, Croatia, Macedonia and Slovenia. \r\nIn 2003 the name 'Federal Republic of Yugoslavia' changed into 'Serbia and Montenegro'.\r\nIn 2006, 'Serbia and Montenegro' was divided into 'Serbia' and 'Montenegro'. \r\nIn 2008, Kosovo split off from Serbia.",
+"CategoryGroupID": 25
+},
+{
+"Key": "NAT9468",
+"Title": "Zambian",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9469",
+"Title": "Zimbabwean",
+"Description": "",
+"CategoryGroupID": 22
+},
+{
+"Key": "NAT9480",
+"Title": "Stateless / unknown",
+"Description": "Persons who are not considered subjects of any country or whose nationality cannot be established.",
+"CategoryGroupID": 26
+}
+]

@@ -1,0 +1,392 @@
+[
+{
+"Key": "T001059",
+"Title": "Totaal",
+"Description": "Inclusief Nederlands en zonder / onbekend. \r\n\r\nNederlands: \r\nNederlands en behandeld als Nederlander. \r\n\r\nBehandeld als Nederlander: \r\nBijvoorbeeld Molukkers die, op grond van de Faciliteitenwet Molukkers, waarin wordt bepaald dat zij - als ze niet het Nederlanderschap bezitten (maar Indonesiër of staatloos zijn) - worden behandeld als waren zij Nederlander. Ze zijn dus geen vreemdelingen in de zin van de Vreemdelingenwet maar ook geen Nederlander in de zin van de Rijkswet op het Nederlanderschap. Wel kunnen ze een normaal Nederlands paspoort verkrijgen. \r\n\r\nZonder / onbekend: \r\nPersonen die door geen enkele staat als onderdaan worden beschouwd of van wie de nationaliteit niet kan worden vastgesteld.",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9267",
+"Title": "Nederlands",
+"Description": "Nederlands en behandeld als Nederlander. \r\n\r\nBehandeld als Nederlander: Bijvoorbeeld Molukkers die, op grond van de Faciliteitenwet Molukkers, waarin wordt bepaald dat zij - als ze niet het Nederlanderschap bezitten (maar Indonesiër of staatloos zijn) - worden behandeld als waren zij Nederlander. Ze zijn dus geen vreemdelingen in de zin van de Vreemdelingenwet maar ook geen Nederlander in de zin van de Rijkswet op het Nederlanderschap. Wel kunnen ze een normaal Nederlands paspoort verkrijgen.",
+"CategoryGroupID": 2
+},
+{
+"Key": "NAT9489",
+"Title": "Totaal niet-Nederlandse nationaliteit",
+"Description": "Persoon die niet de Nederlandse nationaliteit bezit en niet op grond van een wettelijke bepaling als Nederlander moet worden behandeld. \r\nNiet inbegrepen zijn:\r\n- niet-Nederlandse diplomaten en niet-Nederlandse NAVO militairen die in Nederland wonen;\r\n- asielzoekers die korter dan zes maanden in de centrale opvang in Nederland verblijven en nog geen verblijfsvergunning hebben gekregen.",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9272",
+"Title": "Europa (exclusief Nederlands)",
+"Description": "Inclusief personen 'Behandeld als Nederlander'.\r\nBijvoorbeeld Molukkers die, op grond van de Faciliteitenwet Molukkers, worden behandeld als waren zij Nederlander indien ze niet het Nederlanderschap bezitten (maar Indonesiër of staatloos zijn). Ze zijn dus geen vreemdelingen in de zin van de Vreemdelingenwet maar ook geen Nederlander in de zin van de Rijkswet op het Nederlanderschap. Wel kunnen ze een normaal Nederlands paspoort verkrijgen.",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9515",
+"Title": "Buiten-Europa",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9517",
+"Title": "Afrika (exclusief Marokkaans)",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9518",
+"Title": "Amerika en Oceanië (exclusief Surinaams)",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9519",
+"Title": "Azië (exclusief Indonesisch en Turks)",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9269",
+"Title": "Afrika",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9270",
+"Title": "Amerika",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9271",
+"Title": "Azië",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9274",
+"Title": "Oceanië",
+"Description": "",
+"CategoryGroupID": 1
+},
+{
+"Key": "NAT9275",
+"Title": "Europese Unie (exclusief Nederlands)",
+"Description": "Europese Unie: \r\nSamenwerkingsverband van Europese staten.\r\n\r\nDe Europese Unie bestaat uit de volgende landen, exclusief Nederland: \r\nVanaf 1-1-1958: België, Bondsrepubliek Duitsland, Frankrijk, Italië en Luxemburg. \r\nToegetreden op 1-1-1973: Denemarken, Ierland en Verenigd Koninkrijk. \r\nToegetreden op 1-1-1981: Griekenland.\r\nToegetreden op 1-1-1986: Portugal en Spanje. \r\nToegetreden op 1-1-1995: Oostenrijk, Finland en Zweden. \r\nToegetreden op 1-5-2004: Cyprus, Estland, Hongarije, Letland, Litouwen, Malta, Polen, Slowakije, Slovenië en Tsjechië. \r\nToegetreden op 1-1-2007: Bulgarije, Roemenië. \r\nToegetreden op 1-7-2013: Kroatië.\r\nVerlaten op 31-1-2020: Verenigd Koninkrijk.",
+"CategoryGroupID": 8
+},
+{
+"Key": "NAT9277",
+"Title": "Midden- en Oost-Europese nat. in de EU",
+"Description": "Midden- en Oost-Europese nationaliteiten in de Europese Unie. \r\n\r\nMidden- en Oost-Europese landen in de Europese Unie: \r\nToegetreden op 1-5-2004: Estland, Hongarije, Letland, Litouwen, Polen, Slowakije, Slovenië en Tsjechië. \r\nToegetreden op 1-1-2007: Bulgarije, Roemenië. \r\nToegetreden op 1-7-2013: Kroatië.\r\n\r\nEuropese Unie: \r\nSamenwerkingsverband tussen Europese lidstaten.",
+"CategoryGroupID": 8
+},
+{
+"Key": "NAT9481",
+"Title": "GIPS-Nationaliteiten in de EU",
+"Description": "GIPS-nationaliteiten in de Europese Unie\r\n\r\nGIPS-landen: \r\nGriekenland, Italië, Portugal en Spanje. \r\n\r\nEuropese Unie: \r\nSamenwerkingsverband tussen Europese lidstaten.",
+"CategoryGroupID": 8
+},
+{
+"Key": "NAT9278",
+"Title": "Afghaans",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9281",
+"Title": "Amerikaans",
+"Description": "Amerikaans burger en Amerikaans onderdaan.",
+"CategoryGroupID": 6
+},
+{
+"Key": "NAT9292",
+"Title": "Belgisch",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9300",
+"Title": "Braziliaans",
+"Description": "",
+"CategoryGroupID": 6
+},
+{
+"Key": "NAT9301",
+"Title": "Brits",
+"Description": "Brits burger, Brits onderdaan, Brits overzees burger, Burger Britse afhankelijke gebieden en British National (overseas).",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9303",
+"Title": "Bulgaars",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9307",
+"Title": "Canadees",
+"Description": "",
+"CategoryGroupID": 6
+},
+{
+"Key": "NAT9310",
+"Title": "Chinees",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9311",
+"Title": "Colombiaans",
+"Description": "",
+"CategoryGroupID": 6
+},
+{
+"Key": "NAT9322",
+"Title": "Burger van Bondsrepubliek Duitsland",
+"Description": "Burger Bondsrepubliek Duitsland en Oost-duits.",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9324",
+"Title": "Egyptisch",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9326",
+"Title": "Eritrees",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9330",
+"Title": "Filippijns",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9332",
+"Title": "Frans",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9336",
+"Title": "Ghanees",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9338",
+"Title": "Grieks",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9345",
+"Title": "Hongaars",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9346",
+"Title": "Iers",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9348",
+"Title": "Indiaas",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9349",
+"Title": "Indonesisch",
+"Description": "",
+"CategoryGroupID": 4
+},
+{
+"Key": "NAT9350",
+"Title": "Iraaks",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9351",
+"Title": "Iraans",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9353",
+"Title": "Italiaans",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9356",
+"Title": "Japans",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9357",
+"Title": "Jemenitisch",
+"Description": "Jemenitisch, Noordjemenitisch en Zuid-Jemenitisch.",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9368",
+"Title": "Kroatisch",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9372",
+"Title": "Lets",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9377",
+"Title": "Litouws",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9387",
+"Title": "Marokkaans",
+"Description": "",
+"CategoryGroupID": 4
+},
+{
+"Key": "NAT9403",
+"Title": "Nigeriaans",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9406",
+"Title": "Oekraïens",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9409",
+"Title": "Oostenrijks",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9410",
+"Title": "Pakistaans",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9415",
+"Title": "Pools",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9416",
+"Title": "Portugees",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9417",
+"Title": "Roemeens",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9418",
+"Title": "Russisch",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9436",
+"Title": "Slowaaks",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9438",
+"Title": "Somalisch",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9440",
+"Title": "Spaans",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9442",
+"Title": "Surinaams",
+"Description": "",
+"CategoryGroupID": 4
+},
+{
+"Key": "NAT9444",
+"Title": "Syrisch",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9448",
+"Title": "Thais",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9454",
+"Title": "Tsjechisch",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9458",
+"Title": "Turks",
+"Description": "",
+"CategoryGroupID": 4
+},
+{
+"Key": "NAT9466",
+"Title": "Vietnamees",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9470",
+"Title": "Zuid-Afrikaans",
+"Description": "",
+"CategoryGroupID": 5
+},
+{
+"Key": "NAT9471",
+"Title": "Zuid-Koreaans",
+"Description": "",
+"CategoryGroupID": 7
+},
+{
+"Key": "NAT9473",
+"Title": "Zweeds",
+"Description": "",
+"CategoryGroupID": 3
+},
+{
+"Key": "NAT9480",
+"Title": "Staatloos / onbekend",
+"Description": "Personen die door geen enkele staat als onderdaan worden beschouwd of van wie de nationaliteit niet kan worden vastgesteld.",
+"CategoryGroupID": 9
+}
+]

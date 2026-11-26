@@ -894,6 +894,32 @@
    ]
   },
   {
+   "source_id": "nederland/cbs_statline",
+   "title": "CBS (Statistics Netherlands) — population by nationality and by country of birth / origin, 1 January 2026",
+   "downloaded": "2026-11-26",
+   "reference": "1 January 2026 (newest period of both tables on the download date).",
+   "licence": "CC BY 4.0 (CBS open data, https://www.cbs.nl/en-gb/about-us/website/copyright).",
+   "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85644NED/table",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "polska/gus_census2021",
    "title": "GUS — National Population and Housing Census 2021 (NSP 2021): national-ethnic identity, language used at home, religious denomination (Statistics Poland)",
    "downloaded": "2026-11-19",
@@ -1297,6 +1323,15 @@
    "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence).",
    "reference": "2021 Census geography (CD2021, PR2021).",
    "raw_versioned": false
+  },
+  {
+   "source_id": "deutschland/destatis_azr2025",
+   "title": "Destatis — Statistischer Bericht «Ausländische Bevölkerung 2025» (Ausländerzentralregister)",
+   "downloaded": "2026-11-26",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0); source: Statistisches Bundesamt (Destatis), 2026.",
+   "reference": "31 December 2025 (foreign population registered in the Central Register of Foreigners).",
+   "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Publikationen/Downloads-Migration/statistischer-bericht-auslaend-bevoelkerung-2010200257005.xlsx?__blob=publicationFile",
+   "raw_versioned": true
   },
   {
    "source_id": "eeuu/census_cb",
