@@ -30,7 +30,8 @@ VERSION = "NUTS2024"
 # so here they get the explicit `no data` row like every uncovered country.
 # SI citizenship: SURS 05E1008S (transform_surs_slovenia_register.py); LU citizenship: STATEC DF_B1113, 1 Jan 2026
 # (transform_statec_luxembourg.py), newer than Eurostat's year.
-SKIP = {"migr_pop1ctz": {"SI", "LU"}}
+# NO citizenship: SSB 11366, 1 Jan 2026 (transform_ssb_norway.py); LV country of birth: CSP register, 1 Jan 2026.
+SKIP = {"migr_pop1ctz": {"SI", "LU", "NO"}, "migr_pop3ctb": {"LV"}}
 
 
 def raw_path(dataset: str) -> Path:

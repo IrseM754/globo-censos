@@ -102,7 +102,6 @@ candidates:
     level: country, provinces (NUTS 2), COROP (NUTS 3), municipalities
     status: done
     searched: CBS OData catalogue (tables with nationaliteit / geboorteland / herkomstland in the title, 2026-11-26); 85644NED and 85458NED have 1 January 2026 as newest period
-  - {country: BE, modes: [birthplace, nationality], source: "Statbel, population by nationality and country of birth by municipality", status: unknown}
   - country: SE
     modes: [birthplace, nationality]
     source: SCB Statistical Database BE0101E/FolkmRegFlandKCKM (country of birth by region), BE0101F/UtlmedbRCKM and FolkmMedblandHVD (citizenship, Sweden only)
@@ -154,8 +153,8 @@ candidates:
     url: https://www.ssb.no/en/statbank/table/05185/
     reference: 2026-01-01
     level: country (single countries); municipalities (world regions only)
-    status: todo
-    searched: SSB PxWeb API v2 table search (2026-11-26); no table with every country of birth and the Norwegian-born by region; whole-country version would need 05185 plus 12548 (Norwegian-born)
+    status: done
+    searched: SSB PxWeb API v2 table search (2026-11-26); no table with every country of birth and the Norwegian-born by region; whole-country version would need 05185 plus 12548 (Norwegian-born); used instead Eurostat migr_pop3ctb 1 Jan 2025 (every country of birth, Norwegian-born included, whole country)
   - country: DK
     modes: [birthplace, nationality]
     source: Statistics Denmark StatBank FOLK1B (citizenship by municipality, quarterly) and BEF5 (country of birth, country)
@@ -200,6 +199,42 @@ candidates:
     status: todo
     foreign_only: true
     searched: "dane.gov.pl dataset 948 (CC0, daily) points to the UdSC REST API migracje.gov.pl/wp-json/udscmap/v1 (2026-11-26): stock of valid residence permits only (temporary, permanent, EU long-term resident, subsidiary protection, refugee); excludes temporary protection and EU citizens' registrations, so blocked by QUESTIONS.md Q67. Raw saved in data/raw/polska/udsc_statuses"
+  - country: BE
+    modes: [nationality, birthplace]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from Statbel)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population); NUTS 2/3 keep the 2021 census
+    status: done
+    searched: "2026-11-26: Statbel be.STAT behind an anti-bot page (QUESTIONS.md Q63); Eurostat 1 Jan 2025 has every citizenship and country of birth, partition = TOTAL"
+  - country: IT
+    modes: [nationality, birthplace]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from ISTAT)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population, Italians included); NUTS 2/3 keep the 2021 census
+    status: done
+    searched: "2026-11-26: ISTAT foreign residents by municipality downloaded (transform stuck on English country names); no annual country of birth for everybody; Eurostat 1 Jan 2025 full breakdown"
+  - country: CZ
+    modes: [birthplace]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from ČSÚ)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only (whole population); NUTS 2/3 keep the 2021 census
+    status: done
+    searched: "2026-11-26: ČSÚ has no annual country of birth; Eurostat 1 Jan 2025 full breakdown (also citizenship, whole population, at country level)"
+  - country: LV
+    modes: [nationality]
+    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from CSP)"
+    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    reference: 2025-01-01
+    published: 2026-11-19
+    level: country only; the register (1 Jan 2026) gives citizenship status by region
+    status: done
+    searched: "2026-11-26: CSP register tables give citizenship status only (citizens, non-citizens, others); Eurostat 1 Jan 2025 has every citizenship"
   - country: HU
     modes: [nationality, birthplace]
     source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from KSH)"

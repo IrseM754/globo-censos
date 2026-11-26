@@ -35,7 +35,20 @@ URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 #   LU: STATEC publishes the population by every nationality on 1 Jan 2026 for Luxembourg as a whole (LUSTAT
 #       DF_B1113, used by transform_statec_luxembourg.py: the transform skips LU in migr_pop1ctz) but no annual
 #       population by country of birth (only the 2021 census tables).
-COUNTRIES = ["HU", "RO", "BG", "SI", "LU"]
+#   BE: Statbel publishes the population by nationality and country of birth by municipality, but its download
+#       portal (be.STAT) sits behind an anti-bot page (QUESTIONS.md Q63): Eurostat 1 Jan 2025 for Belgium as a whole.
+#   IT: ISTAT (demo.istat.it) publishes foreign residents by citizenship by municipality (1 Jan 2025; transform
+#       stuck on the official English country names, PROGRESS.md) and no annual country of birth for everybody:
+#       Eurostat 1 Jan 2025 for Italy as a whole, nationals included.
+#   NO: SSB has no table with every country of birth and the Norwegian-born (05185 covers immigrants only):
+#       country of birth from Eurostat; citizenship comes from SSB 11366 at 1 Jan 2026 (skipped below).
+#   CZ: CZSO publishes foreigners only by citizenship (290038, used by transform_czso_cizinci.py) and no annual
+#       country of birth: Eurostat 1 Jan 2025 for Czechia as a whole, whole population.
+#   LV: CSP register tables (1 Jan 2026) give citizenship status and 5 groups of country of birth, no countries of
+#       citizenship: citizenship by country from Eurostat; country of birth stays the register (skipped below).
+#   Checked 2026-11-26 with a probe of both datasets for 25 countries: no country-level breakdown at all for CY,
+#   MT, LI, PL, MK, CH, IE (birth), DK, DE (birth); FR and ES only 26/52 broad items (not added).
+COUNTRIES = ["HU", "RO", "BG", "SI", "LU", "BE", "IT", "NO", "CZ", "LV"]
 DATASETS = {
     "migr_pop1ctz": ("citizen", "Population on 1 January by age group, sex and citizenship", "citizenship_country"),
     "migr_pop3ctb": ("c_birth", "Population on 1 January by age group, sex and country of birth", "country_of_birth"),

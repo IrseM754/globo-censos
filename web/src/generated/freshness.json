@@ -153,6 +153,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -162,6 +169,13 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -368,6 +382,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (14)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
     }
    ],
    "ethnicity": [
@@ -963,6 +984,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -972,6 +1000,13 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1122,6 +1157,13 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (6)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
     }
    ],
    "language": [
@@ -1307,6 +1349,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (11)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [

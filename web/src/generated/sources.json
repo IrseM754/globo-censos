@@ -367,7 +367,7 @@
    "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0); source: Statistische Ämter des Bundes und der Länder, Zensus 2022.",
    "reference": "15 May 2022 (Zensus 2022).",
    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/Publikationen/Downloads-Publikationen/Sonderauswertungen/bevoelkerung_religionszugehoerigkeit_je_gemeinde.xlsx?__blob=publicationFile",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/religion"
    ],
@@ -703,7 +703,7 @@
   {
    "source_id": "europa/eurostat_migr_pop1ctz",
    "title": "Eurostat — migr_pop1ctz: Population on 1 January by age group, sex and citizenship",
-   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-19T23:00:00+0100)",
+   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-26T11:00:00+0100)",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "reference": "1 January 2025 (newest year published for the requested countries).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
@@ -724,7 +724,7 @@
   {
    "source_id": "europa/eurostat_migr_pop3ctb",
    "title": "Eurostat — migr_pop3ctb: Population on 1 January by age group, sex and country of birth",
-   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-19T23:00:00+0100)",
+   "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-26T11:00:00+0100)",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "reference": "1 January 2025 (newest year published for the requested countries).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
