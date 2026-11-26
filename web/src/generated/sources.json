@@ -396,7 +396,7 @@
    "title": "INE (Spain) — Estadística Continua de Población (ECP), population at 2026-01-01",
    "downloaded": "2026-11-26",
    "reference": "2026-01-01 (latest period served by the API on the download date).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1314,7 +1314,7 @@
    "licence": "public domain (U.S. Government Work).",
    "reference": "resident population on 1 July 2025 (Vintage 2025, released March 2026 for states and counties). The next vintage (2026) is expected in March 2027.",
    "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "estonia/ehak_counties",
