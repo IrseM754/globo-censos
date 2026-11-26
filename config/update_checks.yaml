@@ -82,6 +82,14 @@ sources:
       url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland
       pattern: 'Bev_Staatsangeh_Geburtsland_Gebietseinheiten_\d{4}\.ods$'
       note: new Statistik Austria population by citizenship and country of birth (each June, reference 1 January)
+  france/insee_rp2023:   # INSEE census pages of the RP 2023 (a corrected or added file changes the link set; a new RP gets new pages)
+    - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005345", pattern: 'statistiques/fichier/9005345/', note: corrected or new files of "Nationalité en 2023" (next RP each October)}
+    - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005331", pattern: 'statistiques/fichier/9005331/', note: corrected or new files of "Immigration en 2023"}
+  italia/istat_rcs:   # demo.istat.it is a JavaScript application: probe the downloaded files (the next year is Dati_RCS_<...>_2026.zip)
+    - {kind: http, url: "https://demo.istat.it/data/rcs/Dati_RCS_cittadinanza_2025.zip", note: corrected RCS file; check the page for the 1 January 2026 breakdown by country}
+    - {kind: http, url: "https://demo.istat.it/data/rcs/Dati_RCS_nascita_2025.zip"}
+  uk/nomis_aps_nm17:   # Nomis APS dataset NM_17_5: LastUpdated changes with each quarterly release
+    - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json
