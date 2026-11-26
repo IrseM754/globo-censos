@@ -609,3 +609,13 @@ Opciones:
 - C) Añadirla solo como variante (seleccionable), sin que sea la principal.
 Recomendación: C (no se pierde el dato más nuevo, pero el mapa por defecto no cambia un desglose por países por uno de 3 categorías).
 Respuesta:
+
+## Q67 — Polonia: el stock de la Oficina de Extranjeros (UdSC) excluye protección temporal y ciudadanos de la UE (BLOQUEA solo Polonia) · ABIERTA · 2026-11-26
+**Contexto**: lo único oficial más nuevo que el censo 2021 con desglose por país y por voivodato es el stock **diario** de la UdSC (migracje.gov.pl, API pública, licencia CC0 1.0 vía dane.gov.pl conjunto 948): personas con un **documento de residencia en vigor**, por ciudadanía (≈250 países) y por **oficina que lo expidió** (los 16 voivodas = los 16 voivodatos, más la Jefatura de la Oficina, 29 611 personas, solo para el total nacional). Ya descargado con `pipeline/download_udsc_poland.py` → `data/raw/polska/udsc_statuses/` (SOURCE.md), a **26 nov 2026**: 2 296 608 personas (residencia temporal 1,44 M, permanente 0,64 M, residente de larga duración UE 0,19 M, protección subsidiaria 25 329, refugiados 4282).
+**El problema**: **no incluye** a los ucranianos con **protección temporal** (la ley especial; ~1 millón según otras fuentes, no descargado), ni los **registros de ciudadanos de la UE** ni las tarjetas de sus familiares. No son «todos los extranjeros», sino un subconjunto; los ucranianos (1,39 M en el stock) quedarían muy por debajo de la realidad y casi no habría alemanes, etc. Además, Mazowieckie son dos NUTS 2 (PL91 y PL92), así que ese voivodato solo podría ir a nivel país o «no data» en NUTS 2.
+**Opciones**:
+1. Publicarlo tal cual como variante del modo nacionalidad, con etiqueta clara: «foreign residents with a valid residence permit (excl. temporary protection and EU citizens), 26 Nov 2026», país + 15 voivodatos en NUTS 2 (Mazowieckie «no data»); el censo 2021 sigue siendo la variable principal.
+2. Igual que 1, pero como **variable principal** de nacionalidad (más nuevo, aunque incompleto).
+3. No usarlo; buscar además el registro de protección temporal (PESEL UKR, datos de otra fuente) y decidir luego si se muestran juntos (sería otra variante, nunca sumados sin tu permiso).
+4. Dejar Polonia con el censo 2021.
+**Recomendación**: 1 (más nuevo y oficial, visible con su etiqueta, sin desplazar al censo completo mientras falte la protección temporal).

@@ -1,0 +1,677 @@
+[
+{
+"id": 818,
+"authorityName": "Wojewoda",
+"name": "Brak_Danych",
+"authorityCode": "WOJ",
+"code": "99",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 2058,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Dolnośląski",
+"authorityCode": "WOJ",
+"code": "2",
+"region": "Dolnośląskie",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 846,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Dolnośląski",
+"authorityCode": "WOJ",
+"code": "02",
+"region": "Dolnośląskie",
+"lat": 51.133986,
+"lng": 16.884196,
+"area": "PL-DS"
+},
+{
+"id": 2059,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Kujawsko-Pomorski",
+"authorityCode": "WOJ",
+"code": "4",
+"region": "Kujawsko-pomorskie",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 864,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Kujawsko-Pomorski",
+"authorityCode": "WOJ",
+"code": "04",
+"region": "Kujawsko-pomorskie",
+"lat": 53.164836,
+"lng": 18.483422,
+"area": "PL-KP"
+},
+{
+"id": 2060,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Lubelski",
+"authorityCode": "WOJ",
+"code": "6",
+"region": "Lubelskie",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 862,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Lubelski",
+"authorityCode": "WOJ",
+"code": "06",
+"region": "Lubelskie",
+"lat": 51.249352,
+"lng": 23.101139,
+"area": "PL-LU"
+},
+{
+"id": 2061,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Lubuski",
+"authorityCode": "WOJ",
+"code": "8",
+"region": "Lubuskie",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 861,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Lubuski",
+"authorityCode": "WOJ",
+"code": "08",
+"region": "Lubuskie",
+"lat": 52.227461,
+"lng": 15.25591,
+"area": "PL-LB"
+},
+{
+"id": 883,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Łódzki",
+"authorityCode": "WOJ",
+"code": "10",
+"region": "Łódzkie",
+"lat": 51.463477,
+"lng": 19.172697,
+"area": "PL-LD"
+},
+{
+"id": 874,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Małopolski",
+"authorityCode": "WOJ",
+"code": "12",
+"region": "Małopolskie",
+"lat": 49.722531,
+"lng": 20.250336,
+"area": "PL-MA"
+},
+{
+"id": 882,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Mazowiecki",
+"authorityCode": "WOJ",
+"code": "14",
+"region": "Mazowieckie",
+"lat": 52.58514,
+"lng": 21.255798,
+"area": "PL-MZ"
+},
+{
+"id": 881,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Opolski",
+"authorityCode": "WOJ",
+"code": "16",
+"region": "Opolskie",
+"lat": 50.800376,
+"lng": 17.937989,
+"area": "PL-OP"
+},
+{
+"id": 880,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Podkarpacki",
+"authorityCode": "WOJ",
+"code": "18",
+"region": "Podkarpackie",
+"lat": 50.057475,
+"lng": 22.089569,
+"area": "PL-PK"
+},
+{
+"id": 879,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Podlaski",
+"authorityCode": "WOJ",
+"code": "20",
+"region": "Podlaskie",
+"lat": 53.069716,
+"lng": 22.967464,
+"area": "PL-PD"
+},
+{
+"id": 878,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Pomorski",
+"authorityCode": "WOJ",
+"code": "22",
+"region": "Pomorskie",
+"lat": 54.294425,
+"lng": 18.153116,
+"area": "PL-PM"
+},
+{
+"id": 877,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Śląski",
+"authorityCode": "WOJ",
+"code": "24",
+"region": "Śląskie",
+"lat": 50.57166,
+"lng": 19.321977,
+"area": "PL-SL"
+},
+{
+"id": 876,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Świętokrzyski",
+"authorityCode": "WOJ",
+"code": "26",
+"region": "Świętokrzyskie",
+"lat": 50.626104,
+"lng": 20.940628,
+"area": "PL-SK"
+},
+{
+"id": 875,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Warmińsko-Mazurski",
+"authorityCode": "WOJ",
+"code": "28",
+"region": "Warmińsko-mazurskie",
+"lat": 53.867112,
+"lng": 20.702786,
+"area": "PL-WN"
+},
+{
+"id": 873,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Wielkopolski",
+"authorityCode": "WOJ",
+"code": "30",
+"region": "Wielkopolskie",
+"lat": 52.279986,
+"lng": 17.352294,
+"area": "PL-WP"
+},
+{
+"id": 863,
+"authorityName": "Wojewoda",
+"name": "Wojewoda Zachodniopomorski",
+"authorityCode": "WOJ",
+"code": "32",
+"region": "Zachodniopomorskie",
+"lat": 53.465789,
+"lng": 15.182258,
+"area": "PL-ZP"
+},
+{
+"id": 819,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Bialskopodlaski*Organ Już Nie Istnieje",
+"authorityCode": "WOJ",
+"code": "03",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 845,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Białostocki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "05",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 844,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Bielski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "07",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 843,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Bydgoski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "09",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 842,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Chełmski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "11",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 841,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Ciechanowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "13",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 840,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Częstochowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "15",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 839,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Elbląski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "17",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 838,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Gdański*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "19",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 837,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Gorzowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "21",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 836,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Jeleniogórski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "23",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 835,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Kaliski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "25",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 865,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Katowicki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "27",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 834,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Kielecki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "29",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 833,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Koniński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "31",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 832,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Koszaliński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "33",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 872,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Krakowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "35",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 831,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Krośnieński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "37",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 830,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Legnicki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "39",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 829,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Leszczyński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "41",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 871,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Lubelski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "43",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 828,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Łomżyński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "45",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 827,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Łódzki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "47",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 870,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Nowosądecki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "49",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 826,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Olsztyński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "51",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 825,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Opolski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "53",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 824,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Ostrołęcki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "55",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 823,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Pilski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "57",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 822,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Piotrkowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "59",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 821,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Płocki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "61",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 820,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Poznański*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "63",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 860,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Przemyski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "65",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 859,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Radomski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "67",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 858,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Rzeszowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "69",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 857,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Siedlecki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "71",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 856,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Sieradzki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "73",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 855,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Skierniewicki*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "75",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 854,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Słupski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "77",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 853,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Suwalski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "79",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 852,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Szczeciński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "81",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 869,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Tarnobrzeski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "83",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 851,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Tarnowski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "85",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 850,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Toruński*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "87",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 868,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Wałbrzyski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "89",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 867,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Warszawski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "01",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 849,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Włocławski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "91",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 848,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Wrocławski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "93",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 847,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Zamojski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "95",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 866,
+"authorityName": "Wojewoda",
+"name": "Z*Wojewoda Zielonogórski*Organ Już Nie Istnieje*",
+"authorityCode": "WOJ",
+"code": "97",
+"lat": 0,
+"lng": 0
+},
+{
+"id": 2181,
+"authorityName": "Wojewoda",
+"name": "Złożono W Placówce Konsularnej",
+"authorityCode": "WOJ",
+"code": "ZPK",
+"lat": 0,
+"lng": 0
+}
+]

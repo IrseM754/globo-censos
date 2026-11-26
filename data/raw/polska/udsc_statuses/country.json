@@ -1,0 +1,5235 @@
+[
+{
+"id": 50,
+"name": "/B. Czechosłowacja/",
+"nameEN": "Former Czechoslovakia",
+"code": "CZ_SK",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 0,
+"lng": 0,
+"area": "CZ_SK"
+},
+{
+"id": 2,
+"name": "/B. Zsrr/",
+"nameEN": "Former Soviet Union",
+"code": "EX_SU",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0,
+"area": "EX_SU"
+},
+{
+"id": 5,
+"name": "Afganistan",
+"nameEN": "Afghanistan",
+"code": "AF",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 33,
+"lng": 65,
+"area": "AF"
+},
+{
+"id": 8,
+"name": "Albania",
+"nameEN": "Albania",
+"code": "AL",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 41,
+"lng": 20,
+"area": "AL"
+},
+{
+"id": 61,
+"name": "Algieria",
+"nameEN": "Algeria",
+"code": "DZ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 28,
+"lng": 3,
+"area": "DZ"
+},
+{
+"id": 3,
+"name": "Andora",
+"nameEN": "Andorra",
+"code": "AD",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 42.5,
+"lng": 1.5,
+"area": "AD"
+},
+{
+"id": 11,
+"name": "Angola",
+"nameEN": "Angola",
+"code": "AO",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -12.5,
+"lng": 18.5,
+"area": "AO"
+},
+{
+"id": 7,
+"name": "Anguilla",
+"nameEN": "Anguilla",
+"code": "AI",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.25,
+"lng": -63.1667,
+"area": "AI"
+},
+{
+"id": 12,
+"name": "Antarktyda",
+"code": "AQ",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -90,
+"lng": 0.0001,
+"area": "AQ"
+},
+{
+"id": 6,
+"name": "Antigua I Barbuda",
+"nameEN": "Antigua And Barbuda",
+"code": "AG",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 17.05,
+"lng": -61.8,
+"area": "AG"
+},
+{
+"id": 10,
+"name": "Antyle Holenderskie",
+"nameEN": "Netherlands Antilles",
+"code": "AN",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 12.25,
+"lng": -68.75,
+"area": "AN"
+},
+{
+"id": 181,
+"name": "Arabia Saudyjska",
+"nameEN": "Saudi Arabia",
+"code": "SA",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 25,
+"lng": 45,
+"area": "SA"
+},
+{
+"id": 13,
+"name": "Argentyna",
+"nameEN": "Argentina",
+"code": "AR",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -34,
+"lng": -64,
+"area": "AR"
+},
+{
+"id": 9,
+"name": "Armenia",
+"nameEN": "Armenia",
+"code": "AM",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 40,
+"lng": 45,
+"area": "AM"
+},
+{
+"id": 240,
+"name": "Aruba",
+"nameEN": "Aruba",
+"code": "AW",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 12.5,
+"lng": -69.9667,
+"area": "AW"
+},
+{
+"id": 16,
+"name": "Australia",
+"nameEN": "Australia",
+"code": "AU",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -27,
+"lng": 133,
+"area": "AU"
+},
+{
+"id": 15,
+"name": "Austria",
+"nameEN": "Austria",
+"code": "AT",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 47.3333,
+"lng": 13.3333,
+"area": "AT"
+},
+{
+"id": 17,
+"name": "Azerbejdżan",
+"nameEN": "Azerbaijan",
+"code": "AZ",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 40.5,
+"lng": 47.5,
+"area": "AZ"
+},
+{
+"id": 137,
+"name": "B. J. Republika Macedonii",
+"nameEN": "The Former Yugoslav Republic Of Macedonia",
+"code": "MK",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 41.8333,
+"lng": 22,
+"area": "MK"
+},
+{
+"id": 32,
+"name": "Bahamy",
+"nameEN": "Bahamas",
+"code": "BS",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 24.25,
+"lng": -76,
+"area": "BS"
+},
+{
+"id": 24,
+"name": "Bahrajn",
+"nameEN": "Bahrain",
+"code": "BH",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 26,
+"lng": 50.55,
+"area": "BH"
+},
+{
+"id": 20,
+"name": "Bangladesz",
+"nameEN": "Bangladesh",
+"code": "BD",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 24,
+"lng": 90,
+"area": "BD"
+},
+{
+"id": 19,
+"name": "Barbados",
+"nameEN": "Barbados",
+"code": "BB",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.1667,
+"lng": -59.5333,
+"area": "BB"
+},
+{
+"id": 21,
+"name": "Belgia",
+"nameEN": "Belgium",
+"code": "BE",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 50.8333,
+"lng": 4,
+"area": "BE"
+},
+{
+"id": 37,
+"name": "Belize",
+"nameEN": "Belize",
+"code": "BZ",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 17.25,
+"lng": -88.75,
+"area": "BZ"
+},
+{
+"id": 26,
+"name": "Benin",
+"nameEN": "Benin",
+"code": "BJ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 9.5,
+"lng": 2.25,
+"area": "BJ"
+},
+{
+"id": 27,
+"name": "Bermudy",
+"nameEN": "Bermuda",
+"code": "BM",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 32.3333,
+"lng": -64.75,
+"area": "BM"
+},
+{
+"id": 30,
+"name": "Bez Obywatelstwa",
+"nameEN": "Stateless",
+"code": "STATELESS",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0,
+"area": "STATELESS"
+},
+{
+"id": 33,
+"name": "Bhutan",
+"nameEN": "Bhutan",
+"code": "BT",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 27.5,
+"lng": 90.5,
+"area": "BT"
+},
+{
+"id": 241,
+"name": "Białoruś",
+"nameEN": "Belarus",
+"code": "BY",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 53,
+"lng": 28,
+"area": "BY"
+},
+{
+"id": 29,
+"name": "Boliwia",
+"nameEN": "Bolivia, Plurinational State Of",
+"code": "BO",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -17,
+"lng": -65,
+"area": "BO"
+},
+{
+"id": 18,
+"name": "Bośnia I Hercegowina",
+"nameEN": "Bosnia And Herzegovina, Republic Of ",
+"code": "BA",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 44,
+"lng": 18,
+"area": "BA"
+},
+{
+"id": 36,
+"name": "Botswana",
+"nameEN": "Botswana",
+"code": "BW",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -22,
+"lng": 24,
+"area": "BW"
+},
+{
+"id": 31,
+"name": "Brazylia",
+"nameEN": "Brazil",
+"code": "BR",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -10,
+"lng": -55,
+"area": "BR"
+},
+{
+"id": 28,
+"name": "Brunei",
+"nameEN": "Brunei Darussalam",
+"code": "BN",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 4.5,
+"lng": 114.6667,
+"area": "BN"
+},
+{
+"id": 103,
+"name": "Brytyjskie Terytorium Oceanu Indyjskiego",
+"code": "IO",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -6,
+"lng": 71.5,
+"area": "IO"
+},
+{
+"id": 224,
+"name": "Brytyjskie Wyspy Dziewicze",
+"nameEN": "British Virgin Islands",
+"code": "VG",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.5,
+"lng": -64.5,
+"area": "VG"
+},
+{
+"id": 23,
+"name": "Bułgaria",
+"nameEN": "Bulgaria",
+"code": "BG",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 43,
+"lng": 25,
+"area": "BG"
+},
+{
+"id": 22,
+"name": "Burkina Faso (D. Górna Wolta)",
+"nameEN": "Burkina Faso",
+"code": "BF",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13,
+"lng": -2,
+"area": "BF"
+},
+{
+"id": 25,
+"name": "Burundi",
+"nameEN": "Burundi",
+"code": "BI",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -3.5,
+"lng": 30,
+"area": "BI"
+},
+{
+"id": 45,
+"name": "Chile",
+"nameEN": "Chile",
+"code": "CL",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -30,
+"lng": -71,
+"area": "CL"
+},
+{
+"id": 47,
+"name": "Chiny",
+"nameEN": "China (Including Hong Kong)",
+"code": "CN",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 35,
+"lng": 105,
+"area": "CN"
+},
+{
+"id": 263,
+"name": "Chorwacja",
+"nameEN": "Croatia",
+"code": "HR",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "2013-07-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 45.1667,
+"lng": 15.5,
+"area": "HR"
+},
+{
+"id": 54,
+"name": "Cypr",
+"nameEN": "Cyprus",
+"code": "CY",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 35,
+"lng": 33,
+"area": "CY"
+},
+{
+"id": 200,
+"name": "Czad",
+"nameEN": "Chad",
+"code": "TD",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": 19,
+"area": "TD"
+},
+{
+"id": 248,
+"name": "Czarnogóra",
+"nameEN": "Montenegro",
+"code": "ME",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 42,
+"lng": 19,
+"area": "ME"
+},
+{
+"id": 55,
+"name": "Czechy",
+"nameEN": "Czech Republic",
+"code": "CZ",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 49.75,
+"lng": 15.5,
+"area": "CZ"
+},
+{
+"id": 58,
+"name": "Dania",
+"nameEN": "Denmark",
+"code": "DK",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 56,
+"lng": 10,
+"area": "DK"
+},
+{
+"id": 251,
+"name": "Demokratyczna Republika Konga",
+"nameEN": "Democratic Republic Of The Congo",
+"code": "CD",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0.0001,
+"lng": 25,
+"area": "CD"
+},
+{
+"id": 59,
+"name": "Dominika",
+"nameEN": "Dominica",
+"code": "DM",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15.4167,
+"lng": -61.3333,
+"area": "DM"
+},
+{
+"id": 60,
+"name": "Dominikana",
+"nameEN": "Dominican Republic",
+"code": "DO",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 19,
+"lng": -70.6667,
+"area": "DO"
+},
+{
+"id": 57,
+"name": "Dżibuti",
+"nameEN": "Djibouti",
+"code": "DJ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 11.5,
+"lng": 43,
+"area": "DJ"
+},
+{
+"id": 64,
+"name": "Egipt",
+"nameEN": "Egypt",
+"code": "EG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 27,
+"lng": 30,
+"area": "EG"
+},
+{
+"id": 62,
+"name": "Ekwador",
+"nameEN": "Ecuador",
+"code": "EC",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -2,
+"lng": -77.5,
+"area": "EC"
+},
+{
+"id": 66,
+"name": "Erytrea",
+"nameEN": "Eritrea",
+"code": "ER",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": 39,
+"area": "ER"
+},
+{
+"id": 63,
+"name": "Estonia",
+"nameEN": "Estonia",
+"code": "EE",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 59,
+"lng": 26,
+"area": "EE"
+},
+{
+"id": 68,
+"name": "Etiopia",
+"nameEN": "Ethiopia",
+"code": "ET",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8,
+"lng": 38,
+"area": "ET"
+},
+{
+"id": 70,
+"name": "Fidżi",
+"nameEN": "Fiji",
+"code": "FJ",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -18,
+"lng": 175,
+"area": "FJ"
+},
+{
+"id": 168,
+"name": "Filipiny",
+"nameEN": "Philippines",
+"code": "PH",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13,
+"lng": 122,
+"area": "PH"
+},
+{
+"id": 69,
+"name": "Finlandia",
+"nameEN": "Finland",
+"code": "FI",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 64,
+"lng": 26,
+"area": "FI"
+},
+{
+"id": 74,
+"name": "Francja",
+"nameEN": "France",
+"code": "FR",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 46,
+"lng": 2,
+"area": "FR"
+},
+{
+"id": 201,
+"name": "Francuskie Terytoria Południowe I Antarktyczne",
+"nameEN": "French Southern Territories",
+"code": "TF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -43,
+"lng": 67,
+"area": "TF"
+},
+{
+"id": 75,
+"name": "Francuskie Terytorium Zamorskie",
+"code": "FX",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0,
+"area": "FX"
+},
+{
+"id": 242,
+"name": "Gabon",
+"nameEN": "Gabon",
+"code": "GA",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -1,
+"lng": 11.75,
+"area": "GA"
+},
+{
+"id": 83,
+"name": "Gambia",
+"nameEN": "Gambia",
+"code": "GM",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.4667,
+"lng": -16.5667,
+"area": "GM"
+},
+{
+"id": 88,
+"name": "Georgia Południowa I Sandwich Południowy",
+"code": "GS",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -54.5,
+"lng": -37,
+"area": "GS"
+},
+{
+"id": 80,
+"name": "Ghana",
+"nameEN": "Ghana",
+"code": "GH",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8,
+"lng": -2,
+"area": "GH"
+},
+{
+"id": 81,
+"name": "Gibraltar",
+"nameEN": "Gibraltar",
+"code": "GI",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 36.1833,
+"lng": -5.3667,
+"area": "GI"
+},
+{
+"id": 87,
+"name": "Grecja",
+"nameEN": "Greece",
+"code": "EL",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 39,
+"lng": 22,
+"area": "GR"
+},
+{
+"id": 77,
+"name": "Grenada",
+"nameEN": "Grenada",
+"code": "GD",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 12.1167,
+"lng": -61.6667,
+"area": "GD"
+},
+{
+"id": 82,
+"name": "Grenlandia",
+"nameEN": "Greenland",
+"code": "GL",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 72,
+"lng": -40,
+"area": "GL"
+},
+{
+"id": 78,
+"name": "Gruzja",
+"nameEN": "Georgia",
+"code": "GE",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 42,
+"lng": 43.5,
+"area": "GE"
+},
+{
+"id": 90,
+"name": "Guam",
+"code": "GU",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.4667,
+"lng": 144.7833,
+"area": "GU"
+},
+{
+"id": 258,
+"name": "Guernsey, Obejmuje Również Wyspy Alderney, Brecqhou, Burhou, Herm, Jethou, Lihou Little Sark, I Sar",
+"nameEN": "Guernsey, Also Includes The Islands Of Alderney, Brecqhou, Burhou, Herm, Jethou, Lihou, Little Sark,",
+"code": "GG",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 49.4656,
+"lng": -2.5852,
+"area": "GG"
+},
+{
+"id": 92,
+"name": "Gujana",
+"nameEN": "Guyana",
+"code": "GY",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 5,
+"lng": -59,
+"area": "GY"
+},
+{
+"id": 79,
+"name": "Gujana Francuska",
+"code": "GF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 4,
+"lng": -53,
+"area": "GF"
+},
+{
+"id": 85,
+"name": "Gwadelupa",
+"code": "GP",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 16.25,
+"lng": -61.5833,
+"area": "GP"
+},
+{
+"id": 89,
+"name": "Gwatemala",
+"nameEN": "Guatemala",
+"code": "GT",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15.5,
+"lng": -90.25,
+"area": "GT"
+},
+{
+"id": 84,
+"name": "Gwinea",
+"nameEN": "Guinea",
+"code": "GN",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 11,
+"lng": -10,
+"area": "GN"
+},
+{
+"id": 91,
+"name": "Gwinea Bissau",
+"nameEN": "Guinea-Bissau",
+"code": "GW",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 12,
+"lng": -15,
+"area": "GW"
+},
+{
+"id": 86,
+"name": "Gwinea Równikowa",
+"nameEN": "Equatorial Guinea",
+"code": "GQ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 2,
+"lng": 10,
+"area": "GQ"
+},
+{
+"id": 97,
+"name": "Haiti",
+"nameEN": "Haiti",
+"code": "HT",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 19,
+"lng": -72.4167,
+"area": "HT"
+},
+{
+"id": 67,
+"name": "Hiszpania",
+"nameEN": "Spain",
+"code": "ES",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 40,
+"lng": -4,
+"area": "ES"
+},
+{
+"id": 95,
+"name": "Honduras",
+"nameEN": "Honduras",
+"code": "HN",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": -86.5,
+"area": "HN"
+},
+{
+"id": 93,
+"name": "Hongkong",
+"code": "HK",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 22.25,
+"lng": 114.1667,
+"area": "HK"
+},
+{
+"id": 102,
+"name": "Indie",
+"nameEN": "India",
+"code": "IN",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 20,
+"lng": 77,
+"area": "IN"
+},
+{
+"id": 99,
+"name": "Indonezja",
+"nameEN": "Indonesia",
+"code": "ID",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -5,
+"lng": 120,
+"area": "ID"
+},
+{
+"id": 104,
+"name": "Irak",
+"nameEN": "Iraq",
+"code": "IQ",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 33,
+"lng": 44,
+"area": "IQ"
+},
+{
+"id": 105,
+"name": "Iran",
+"nameEN": "Islamic Republic Of Iran",
+"code": "IR",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 32,
+"lng": 53,
+"area": "IR"
+},
+{
+"id": 100,
+"name": "Irlandia",
+"nameEN": "Ireland",
+"code": "IE",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 53,
+"lng": -8,
+"area": "IE"
+},
+{
+"id": 106,
+"name": "Islandia",
+"nameEN": "Iceland",
+"code": "IS",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 65,
+"lng": -18,
+"area": "IS"
+},
+{
+"id": 101,
+"name": "Izrael",
+"nameEN": "Israel",
+"code": "IL",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 31.5,
+"lng": 34.75,
+"area": "IL"
+},
+{
+"id": 108,
+"name": "Jamajka",
+"nameEN": "Jamaica",
+"code": "JM",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.25,
+"lng": -77.5,
+"area": "JM"
+},
+{
+"id": 243,
+"name": "Japonia",
+"nameEN": "Japan",
+"code": "JP",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 36,
+"lng": 138,
+"area": "JP"
+},
+{
+"id": 231,
+"name": "Jemen",
+"nameEN": "Yemen",
+"code": "YE",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": 48,
+"area": "YE"
+},
+{
+"id": 260,
+"name": "Jersey",
+"nameEN": "Jersey",
+"code": "JE",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 49.2144,
+"lng": -2.1312,
+"area": "JE"
+},
+{
+"id": 109,
+"name": "Jordania",
+"nameEN": "Jordan",
+"code": "JO",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 31,
+"lng": 36,
+"area": "JO"
+},
+{
+"id": 233,
+"name": "Jugosławia",
+"nameEN": "Former Yugoslavia",
+"code": "EX_YU",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 44.9889,
+"lng": 20.1671,
+"area": "EX_YU"
+},
+{
+"id": 119,
+"name": "Kajmany",
+"nameEN": "Cayman Islands",
+"code": "KY",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 19.5,
+"lng": -80.5,
+"area": "KY"
+},
+{
+"id": 112,
+"name": "Kambodża",
+"nameEN": "Cambodia",
+"code": "KH",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13,
+"lng": 105,
+"area": "KH"
+},
+{
+"id": 46,
+"name": "Kamerun",
+"nameEN": "Cameroon",
+"code": "CM",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 6,
+"lng": 12,
+"area": "CM"
+},
+{
+"id": 38,
+"name": "Kanada",
+"nameEN": "Canada",
+"code": "CA",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 60,
+"lng": -95,
+"area": "CA"
+},
+{
+"id": 176,
+"name": "Katar",
+"nameEN": "Qatar",
+"code": "QA",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 25.5,
+"lng": 51.25,
+"area": "QA"
+},
+{
+"id": 120,
+"name": "Kazachstan",
+"nameEN": "Kazakhstan",
+"code": "KZ",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 48,
+"lng": 68,
+"area": "KZ"
+},
+{
+"id": 110,
+"name": "Kenia",
+"nameEN": "Kenya",
+"code": "KE",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 1,
+"lng": 38,
+"area": "KE"
+},
+{
+"id": 111,
+"name": "Kirgistan",
+"nameEN": "Kyrgyzstan",
+"code": "KG",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 41,
+"lng": 75,
+"area": "KG"
+},
+{
+"id": 113,
+"name": "Kiribati",
+"nameEN": "Kiribati",
+"code": "KI",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 1.4167,
+"lng": 173,
+"area": "KI"
+},
+{
+"id": 48,
+"name": "Kolumbia",
+"nameEN": "Colombia",
+"code": "CO",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 4,
+"lng": -72,
+"area": "CO"
+},
+{
+"id": 114,
+"name": "Komory",
+"nameEN": "Comoros",
+"code": "KM",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -12.1667,
+"lng": 44.25,
+"area": "KM"
+},
+{
+"id": 41,
+"name": "Kongo",
+"nameEN": "Congo, The Republic Of The",
+"code": "CG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -1,
+"lng": 15,
+"area": "CG"
+},
+{
+"id": 117,
+"name": "Korea Południowa",
+"nameEN": "Republic Of Korea",
+"code": "KR",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 37,
+"lng": 127.5,
+"area": "KR"
+},
+{
+"id": 116,
+"name": "Korea Północna",
+"nameEN": "Democratic People's Republic Of Korea",
+"code": "KP",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 40,
+"lng": 127,
+"area": "KP"
+},
+{
+"id": 250,
+"name": "Kosowo",
+"nameEN": "Kosovo Under Unscr 1244",
+"code": "XK",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 42.6026,
+"lng": 20.9029,
+"area": "XK"
+},
+{
+"id": 49,
+"name": "Kostaryka",
+"nameEN": "Costa Rica",
+"code": "CR",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 10,
+"lng": -84,
+"area": "CR"
+},
+{
+"id": 51,
+"name": "Kuba",
+"nameEN": "Cuba",
+"code": "CU",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 21.5,
+"lng": -80,
+"area": "CU"
+},
+{
+"id": 118,
+"name": "Kuwejt",
+"nameEN": "Kuwait",
+"code": "KW",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 29.3375,
+"lng": 47.6581,
+"area": "KW"
+},
+{
+"id": 121,
+"name": "Laos",
+"nameEN": "Lao People's Democratic Republic",
+"code": "LA",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18,
+"lng": 105,
+"area": "LA"
+},
+{
+"id": 127,
+"name": "Lesotho",
+"nameEN": "Lesotho",
+"code": "LS",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -29.5,
+"lng": 28.5,
+"area": "LS"
+},
+{
+"id": 122,
+"name": "Liban",
+"nameEN": "Lebanon",
+"code": "LB",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 33.8333,
+"lng": 35.8333,
+"area": "LB"
+},
+{
+"id": 126,
+"name": "Liberia",
+"nameEN": "Liberia",
+"code": "LR",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 6.5,
+"lng": -9.5,
+"area": "LR"
+},
+{
+"id": 131,
+"name": "Libia",
+"nameEN": "Libyan Arab Jamahiriya",
+"code": "LY",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 25,
+"lng": 17,
+"area": "LY"
+},
+{
+"id": 124,
+"name": "Liechtenstein",
+"nameEN": "Liechtenstein",
+"code": "LI",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 47.1667,
+"lng": 9.5333,
+"area": "LI"
+},
+{
+"id": 128,
+"name": "Litwa",
+"nameEN": "Lithuania",
+"code": "LT",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 56,
+"lng": 24,
+"area": "LT"
+},
+{
+"id": 129,
+"name": "Luksemburg",
+"nameEN": "Luxembourg",
+"code": "LU",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 49.75,
+"lng": 6.1667,
+"area": "LU"
+},
+{
+"id": 130,
+"name": "Łotwa",
+"nameEN": "Latvia",
+"code": "LV",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 57,
+"lng": 25,
+"area": "LV"
+},
+{
+"id": 135,
+"name": "Madagaskar",
+"nameEN": "Madagascar",
+"code": "MG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -20,
+"lng": 47,
+"area": "MG"
+},
+{
+"id": 232,
+"name": "Majotta",
+"nameEN": "Mayotte",
+"code": "YT",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -12.8333,
+"lng": 45.1667,
+"area": "YT"
+},
+{
+"id": 140,
+"name": "Makau",
+"code": "MO",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 22.1667,
+"lng": 113.55,
+"area": "MO"
+},
+{
+"id": 148,
+"name": "Malawi",
+"nameEN": "Malawi",
+"code": "MW",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -13.5,
+"lng": 34,
+"area": "MW"
+},
+{
+"id": 147,
+"name": "Malediwy",
+"nameEN": "Maldives",
+"code": "MV",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 3.25,
+"lng": 73,
+"area": "MV"
+},
+{
+"id": 150,
+"name": "Malezja",
+"nameEN": "Malaysia",
+"code": "MY",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 2.5,
+"lng": 112.5,
+"area": "MY"
+},
+{
+"id": 138,
+"name": "Mali",
+"nameEN": "Mali",
+"code": "ML",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 17,
+"lng": -4,
+"area": "ML"
+},
+{
+"id": 145,
+"name": "Malta",
+"nameEN": "Malta",
+"code": "MT",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 35.8333,
+"lng": 14.5833,
+"area": "MT"
+},
+{
+"id": 141,
+"name": "Mariany Północne",
+"code": "MP",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15.2,
+"lng": 145.75,
+"area": "MP"
+},
+{
+"id": 132,
+"name": "Maroko",
+"nameEN": "Morocco",
+"code": "MA",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 32,
+"lng": -5,
+"area": "MA"
+},
+{
+"id": 142,
+"name": "Martynika",
+"code": "MQ",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 14.6667,
+"lng": -61,
+"area": "MQ"
+},
+{
+"id": 143,
+"name": "Mauretania",
+"nameEN": "Mauritania",
+"code": "MR",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 20,
+"lng": -12,
+"area": "MR"
+},
+{
+"id": 146,
+"name": "Mauritius",
+"nameEN": "Mauritius",
+"code": "MU",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -20.2833,
+"lng": 57.55,
+"area": "MU"
+},
+{
+"id": 149,
+"name": "Meksyk",
+"nameEN": "Mexico",
+"code": "MX",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 23,
+"lng": -102,
+"area": "MX"
+},
+{
+"id": 72,
+"name": "Mikronezja",
+"nameEN": "Federated States Of Micronesia",
+"code": "FM",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 6.9167,
+"lng": 158.25,
+"area": "FM"
+},
+{
+"id": 217,
+"name": "Minor",
+"code": "UM",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 19.2833,
+"lng": 166.6,
+"area": "UM"
+},
+{
+"id": 134,
+"name": "Mołdawia",
+"nameEN": "Moldova, Republic Of",
+"code": "MD",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 47,
+"lng": 29,
+"area": "MD"
+},
+{
+"id": 133,
+"name": "Monako",
+"nameEN": "Monaco",
+"code": "MC",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 43.7333,
+"lng": 7.4,
+"area": "MC"
+},
+{
+"id": 139,
+"name": "Mongolia",
+"nameEN": "Mongolia",
+"code": "MN",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 46,
+"lng": 105,
+"area": "MN"
+},
+{
+"id": 144,
+"name": "Montserrat",
+"nameEN": "Montserrat",
+"code": "MS",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 16.75,
+"lng": -62.2,
+"area": "MS"
+},
+{
+"id": 151,
+"name": "Mozambik",
+"nameEN": "Mozambique",
+"code": "MZ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -18.25,
+"lng": 35,
+"area": "MZ"
+},
+{
+"id": 34,
+"name": "Myanmar (Birma)",
+"nameEN": "Myanmar",
+"code": "MM",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 22,
+"lng": 98,
+"area": "MM"
+},
+{
+"id": 152,
+"name": "Namibia",
+"nameEN": "Namibia",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0
+},
+{
+"id": 160,
+"name": "Nauru",
+"nameEN": "Nauru",
+"code": "NR",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -0.5333,
+"lng": 166.9167,
+"area": "NR"
+},
+{
+"id": 159,
+"name": "Nepal",
+"nameEN": "Nepal",
+"code": "NP",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 28,
+"lng": 84,
+"area": "NP"
+},
+{
+"id": 158,
+"name": "Niderlandy",
+"nameEN": "Netherlands",
+"code": "NL",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 52.5,
+"lng": 5.75,
+"area": "NL"
+},
+{
+"id": 56,
+"name": "Niemcy",
+"nameEN": "Germany",
+"code": "DE",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 51,
+"lng": 9,
+"area": "DE"
+},
+{
+"id": 1,
+"name": "Nieokreślony",
+"nameEN": "Unknown",
+"code": "UNK",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0,
+"area": "UNK"
+},
+{
+"id": 154,
+"name": "Niger",
+"nameEN": "Niger",
+"code": "NE",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 16,
+"lng": 8,
+"area": "NE"
+},
+{
+"id": 156,
+"name": "Nigeria",
+"nameEN": "Nigeria",
+"code": "NG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 10,
+"lng": 8,
+"area": "NG"
+},
+{
+"id": 157,
+"name": "Nikaragua",
+"nameEN": "Nicaragua",
+"code": "NI",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13,
+"lng": -85,
+"area": "NI"
+},
+{
+"id": 162,
+"name": "Niue",
+"code": "NU",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -19.0333,
+"lng": -169.8667,
+"area": "NU"
+},
+{
+"id": 155,
+"name": "Norfolk",
+"code": "NF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -29.0333,
+"lng": 167.95,
+"area": "NF"
+},
+{
+"id": 244,
+"name": "Norwegia",
+"nameEN": "Norway",
+"code": "NO",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 62,
+"lng": 10,
+"area": "NO"
+},
+{
+"id": 153,
+"name": "Nowa Kaledonia",
+"nameEN": "New Caledonia",
+"code": "NC",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -21.5,
+"lng": 165.5,
+"area": "NC"
+},
+{
+"id": 245,
+"name": "Nowa Zelandia",
+"nameEN": "New Zealand",
+"code": "NZ",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -41,
+"lng": 174,
+"area": "NZ"
+},
+{
+"id": 163,
+"name": "Oman",
+"nameEN": "Oman",
+"code": "OM",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 21,
+"lng": 57,
+"area": "OM"
+},
+{
+"id": 169,
+"name": "Pakistan",
+"nameEN": "Pakistan",
+"code": "PK",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 30,
+"lng": 70,
+"area": "PK"
+},
+{
+"id": 174,
+"name": "Palau (Belau)",
+"nameEN": "Palau",
+"code": "PW",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 7.5,
+"lng": 134.5,
+"area": "PW"
+},
+{
+"id": 252,
+"name": "Palestyna",
+"nameEN": "Palestinian Territory, Occupied ",
+"code": "PS",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 32,
+"lng": 35.25,
+"area": "PS"
+},
+{
+"id": 164,
+"name": "Panama",
+"nameEN": "Panama",
+"code": "PA",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 9,
+"lng": -80,
+"area": "PA"
+},
+{
+"id": 167,
+"name": "Papua - Nowa Gwinea",
+"nameEN": "Papua New Guinea",
+"code": "PG",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -6,
+"lng": 147,
+"area": "PG"
+},
+{
+"id": 175,
+"name": "Paragwaj",
+"nameEN": "Paraguay",
+"code": "PY",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -23,
+"lng": -58,
+"area": "PY"
+},
+{
+"id": 165,
+"name": "Peru",
+"nameEN": "Peru",
+"code": "PE",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -10,
+"lng": -76,
+"area": "PE"
+},
+{
+"id": 171,
+"name": "Pitcairn",
+"nameEN": "Pitcairn",
+"code": "PN",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -24.3767,
+"lng": -128.3242,
+"area": "PN"
+},
+{
+"id": 166,
+"name": "Polinezja Francuska",
+"nameEN": "French Polynesia",
+"code": "PF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -15,
+"lng": -140,
+"area": "PF"
+},
+{
+"id": 170,
+"name": "Polska",
+"nameEN": "Poland",
+"code": "PL",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 52,
+"lng": 20,
+"area": "PL"
+},
+{
+"id": 173,
+"name": "Portugalia",
+"nameEN": "Portugal",
+"code": "PT",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 39.5,
+"lng": -8,
+"area": "PT"
+},
+{
+"id": 172,
+"name": "Puerto Rico",
+"code": "PR",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.25,
+"lng": -66.5,
+"area": "PR"
+},
+{
+"id": 234,
+"name": "Republika Południowej Afryki",
+"nameEN": "South Africa",
+"code": "ZE",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -29,
+"lng": 24,
+"area": "ZA"
+},
+{
+"id": 40,
+"name": "Republika Środkowoafrykańska",
+"nameEN": "Central African Republic",
+"code": "CF",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 7,
+"lng": 21,
+"area": "CF"
+},
+{
+"id": 52,
+"name": "Republika Zielonego Przylądka",
+"nameEN": "Cape Verde",
+"code": "CV",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 16,
+"lng": -24,
+"area": "CV"
+},
+{
+"id": 177,
+"name": "Reunion",
+"code": "RE",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -21.1,
+"lng": 55.6,
+"area": "RE"
+},
+{
+"id": 179,
+"name": "Rosja",
+"nameEN": "Russian Federation",
+"code": "RU",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 60,
+"lng": 100,
+"area": "RU"
+},
+{
+"id": 178,
+"name": "Rumunia",
+"nameEN": "Romania",
+"code": "RO",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 46,
+"lng": 25,
+"area": "RO"
+},
+{
+"id": 180,
+"name": "Rwanda",
+"nameEN": "Rwanda",
+"code": "RW",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -2,
+"lng": 30,
+"area": "RW"
+},
+{
+"id": 65,
+"name": "Sahara Zachodnia",
+"nameEN": "Western Sahara",
+"code": "EH",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 24.5,
+"lng": -13,
+"area": "EH"
+},
+{
+"id": 115,
+"name": "Saint Christopher I Newis (Saint Kitts I Nevis)",
+"nameEN": "Saint Kitts And Nevis",
+"code": "KN",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 17.3333,
+"lng": -62.75,
+"area": "KN"
+},
+{
+"id": 123,
+"name": "Saint Lucia",
+"nameEN": "Saint Lucia",
+"code": "LC",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.8833,
+"lng": -61.1333,
+"area": "LC"
+},
+{
+"id": 261,
+"name": "Saint Martin",
+"nameEN": "Saint Martin",
+"code": "MF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.0708,
+"lng": -63.05,
+"area": "MF"
+},
+{
+"id": 222,
+"name": "Saint Vincent I Grenadyny",
+"nameEN": "Saint Vincent And The Grenadines",
+"code": "VC",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.25,
+"lng": -61.2,
+"area": "VC"
+},
+{
+"id": 257,
+"name": "Saint-Barthélemy",
+"nameEN": "Saint Barthelemy",
+"code": "BL",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 17.9,
+"lng": -62.8333,
+"area": "BL"
+},
+{
+"id": 262,
+"name": "Saint-Pierre I Miquelon",
+"nameEN": "Saint Pierre And Miquelon",
+"code": "PM",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 46.8333,
+"lng": -56.3333,
+"area": "PM"
+},
+{
+"id": 197,
+"name": "Salwador",
+"nameEN": "El Salvador",
+"code": "SV",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 13.8333,
+"lng": -88.9167,
+"area": "SV"
+},
+{
+"id": 14,
+"name": "Samoa Amerykańskie",
+"code": "AS",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -14.3333,
+"lng": -170,
+"area": "AS"
+},
+{
+"id": 229,
+"name": "Samoa Zachodnie",
+"nameEN": "Samoa",
+"code": "WS",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -13.5833,
+"lng": -172.3333,
+"area": "WS"
+},
+{
+"id": 192,
+"name": "San Marino",
+"nameEN": "San Marino",
+"code": "SM",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 43.7667,
+"lng": 12.4167,
+"area": "SM"
+},
+{
+"id": 193,
+"name": "Senegal",
+"nameEN": "Senegal",
+"code": "SN",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 14,
+"lng": -14,
+"area": "SN"
+},
+{
+"id": 249,
+"name": "Serbia",
+"nameEN": "Serbia",
+"code": "RS",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 44,
+"lng": 21,
+"area": "RS"
+},
+{
+"id": 239,
+"name": "Serbia I Czarnogóra",
+"nameEN": "Former Serbia And Montenegro",
+"code": "RS_ME",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 42.4417,
+"lng": 19.2725,
+"area": "RS_ME"
+},
+{
+"id": 183,
+"name": "Seszele",
+"nameEN": "Seychelles",
+"code": "SC",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -4.5833,
+"lng": 55.6667,
+"area": "SC"
+},
+{
+"id": 191,
+"name": "Sierra Leone",
+"nameEN": "Sierra Leone",
+"code": "SL",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8.5,
+"lng": -11.5,
+"area": "SL"
+},
+{
+"id": 186,
+"name": "Singapur",
+"nameEN": "Singapore",
+"code": "SG",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 1.3667,
+"lng": 103.8,
+"area": "SG"
+},
+{
+"id": 190,
+"name": "Słowacja",
+"nameEN": "Slovakia",
+"code": "SK",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 48.6667,
+"lng": 19.5,
+"area": "SK"
+},
+{
+"id": 188,
+"name": "Słowenia",
+"nameEN": "Slovenia",
+"code": "SI",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 46,
+"lng": 15,
+"area": "SI"
+},
+{
+"id": 194,
+"name": "Somalia",
+"nameEN": "Somalia",
+"code": "SO",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 10,
+"lng": 49,
+"area": "SO"
+},
+{
+"id": 125,
+"name": "Sri Lanka",
+"nameEN": "Sri Lanka",
+"code": "LK",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 7,
+"lng": 81,
+"area": "LK"
+},
+{
+"id": 218,
+"name": "Stany Zjednoczone Ameryki",
+"nameEN": "United States Of America",
+"code": "US",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 37.751,
+"lng": -97.822,
+"area": "US"
+},
+{
+"id": 199,
+"name": "Suazi",
+"nameEN": "Swaziland",
+"code": "SZ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -26.5,
+"lng": 31.5,
+"area": "SZ"
+},
+{
+"id": 184,
+"name": "Sudan",
+"nameEN": "Sudan",
+"code": "SD",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": 30,
+"area": "SD"
+},
+{
+"id": 253,
+"name": "Sudan Południowy",
+"nameEN": "South Sudan",
+"code": "SS",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 6.8769,
+"lng": 31.3069,
+"area": "SS"
+},
+{
+"id": 195,
+"name": "Surinam",
+"nameEN": "Suriname",
+"code": "SR",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 4,
+"lng": -56,
+"area": "SR"
+},
+{
+"id": 189,
+"name": "Svalbard I Jan Mayen",
+"code": "SJ",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 78,
+"lng": 20,
+"area": "SJ"
+},
+{
+"id": 198,
+"name": "Syria",
+"nameEN": "Syrian Arab Republic",
+"code": "SY",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 35,
+"lng": 38,
+"area": "SY"
+},
+{
+"id": 42,
+"name": "Szwajcaria",
+"nameEN": "Switzerland",
+"code": "CH",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 47,
+"lng": 8,
+"area": "CH"
+},
+{
+"id": 185,
+"name": "Szwecja",
+"nameEN": "Sweden",
+"code": "SE",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 62,
+"lng": 15,
+"area": "SE"
+},
+{
+"id": 204,
+"name": "Tadżykistan",
+"nameEN": "Tajikistan",
+"code": "TJ",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 39,
+"lng": 71,
+"area": "TJ"
+},
+{
+"id": 203,
+"name": "Tajlandia",
+"nameEN": "Thailand",
+"code": "TH",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 15,
+"lng": 100,
+"area": "TH"
+},
+{
+"id": 213,
+"name": "Tajwan",
+"nameEN": "Taiwan",
+"code": "TW",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 23.5,
+"lng": 121,
+"area": "TW"
+},
+{
+"id": 214,
+"name": "Tanzania",
+"nameEN": "United Republic Of Tanzania",
+"code": "TZ",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -6,
+"lng": 35,
+"area": "TZ"
+},
+{
+"id": 209,
+"name": "Timor Wschodni",
+"nameEN": "Timor East",
+"code": "TL",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -8.8742,
+"lng": 125.7275,
+"area": "TL"
+},
+{
+"id": 202,
+"name": "Togo",
+"nameEN": "Togo",
+"code": "TG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8,
+"lng": 1.1667,
+"area": "TG"
+},
+{
+"id": 205,
+"name": "Tokelau",
+"code": "TK",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -9,
+"lng": -172,
+"area": "TK"
+},
+{
+"id": 208,
+"name": "Tonga",
+"nameEN": "Tonga",
+"code": "TO",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -20,
+"lng": -175,
+"area": "TO"
+},
+{
+"id": 211,
+"name": "Trynidad I Tobago",
+"nameEN": "Trinidad And Tobago",
+"code": "TT",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 11,
+"lng": -61,
+"area": "TT"
+},
+{
+"id": 207,
+"name": "Tunezja",
+"nameEN": "Tunisia",
+"code": "TN",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 34,
+"lng": 9,
+"area": "TN"
+},
+{
+"id": 210,
+"name": "Turcja",
+"nameEN": "Turkey",
+"code": "TR",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 39,
+"lng": 35,
+"area": "TR"
+},
+{
+"id": 206,
+"name": "Turkmenistan",
+"nameEN": "Turkmenistan",
+"code": "TM",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 40,
+"lng": 60,
+"area": "TM"
+},
+{
+"id": 247,
+"name": "Turks I Caicos",
+"nameEN": "Turks And Caicos Islands",
+"code": "TC",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 21.75,
+"lng": -71.5833,
+"area": "TC"
+},
+{
+"id": 212,
+"name": "Tuvalu",
+"nameEN": "Tuvalu",
+"code": "TV",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -8,
+"lng": 178,
+"area": "TV"
+},
+{
+"id": 216,
+"name": "Uganda",
+"nameEN": "Uganda",
+"code": "UG",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 1,
+"lng": 32,
+"area": "UG"
+},
+{
+"id": 215,
+"name": "Ukraina",
+"nameEN": "Ukraine",
+"code": "UA",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 49,
+"lng": 32,
+"area": "UA"
+},
+{
+"id": 219,
+"name": "Urugwaj",
+"nameEN": "Uruguay",
+"code": "UY",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -33,
+"lng": -56,
+"area": "UY"
+},
+{
+"id": 220,
+"name": "Uzbekistan",
+"nameEN": "Uzbekistan",
+"code": "UZ",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 41,
+"lng": 64,
+"area": "UZ"
+},
+{
+"id": 227,
+"name": "Vanuatu",
+"nameEN": "Vanuatu",
+"code": "VU",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -16,
+"lng": 167,
+"area": "VU"
+},
+{
+"id": 228,
+"name": "Wallis I Fortuna",
+"nameEN": "Wallis And Futuna Islands",
+"code": "WF",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -13.3,
+"lng": -176.2,
+"area": "WF"
+},
+{
+"id": 221,
+"name": "Watykan",
+"nameEN": "Holy See (Vatican City)",
+"code": "VA",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 41.9,
+"lng": 12.45,
+"area": "VA"
+},
+{
+"id": 223,
+"name": "Wenezuela",
+"nameEN": "Venezuela",
+"code": "VE",
+"continent": "Ameryka",
+"continentEN": "America",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8,
+"lng": -66,
+"area": "VE"
+},
+{
+"id": 98,
+"name": "Węgry",
+"nameEN": "Hungary",
+"code": "HU",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 47,
+"lng": 20,
+"area": "HU"
+},
+{
+"id": 76,
+"name": "Wielka Brytania",
+"nameEN": "United Kingdom",
+"code": "UK",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 54,
+"lng": -2,
+"area": "GB"
+},
+{
+"id": 226,
+"name": "Wietnam",
+"nameEN": "Viet Nam",
+"code": "VN",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 16,
+"lng": 106,
+"area": "VN"
+},
+{
+"id": 107,
+"name": "Włochy",
+"nameEN": "Italy",
+"code": "IT",
+"continent": "Europa",
+"continentEN": "Europe",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"eu": true,
+"lat": 42.8333,
+"lng": 12.8333,
+"area": "IT"
+},
+{
+"id": 43,
+"name": "Wybrzeże Kości Słoniowej",
+"nameEN": "Côte D'ivoire",
+"code": "CI",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 8,
+"lng": -5,
+"area": "CI"
+},
+{
+"id": 35,
+"name": "Wyspa Bouveta",
+"code": "BV",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -54.4333,
+"lng": 3.4,
+"area": "BV"
+},
+{
+"id": 53,
+"name": "Wyspa Bożego Narodzenia",
+"code": "CX",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -10.5,
+"lng": 105.6667,
+"area": "CX"
+},
+{
+"id": 259,
+"name": "Wyspa Man",
+"nameEN": "Isle Of Man",
+"code": "IM",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 54.2361,
+"lng": -4.548,
+"area": "IM"
+},
+{
+"id": 187,
+"name": "Wyspa Świętej Heleny",
+"nameEN": "Saint Helena",
+"code": "SH",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -15.9333,
+"lng": -5.7,
+"area": "SH"
+},
+{
+"id": 44,
+"name": "Wyspy Cooka",
+"nameEN": "Cook Islands",
+"code": "CK",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -21.2333,
+"lng": -159.7667,
+"area": "CK"
+},
+{
+"id": 225,
+"name": "Wyspy Dziewicze Stanów Zjednoczonych",
+"code": "VI",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 18.3333,
+"lng": -64.8333,
+"area": "VI"
+},
+{
+"id": 94,
+"name": "Wyspy Heard I Mcdonalda",
+"code": "HM",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -53.1,
+"lng": 72.5167,
+"area": "HM"
+},
+{
+"id": 39,
+"name": "Wyspy Kokosowe",
+"code": "CC",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -12.5,
+"lng": 96.8333,
+"area": "CC"
+},
+{
+"id": 136,
+"name": "Wyspy Marshalla",
+"nameEN": "Marshall Islands",
+"code": "MH",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 9,
+"lng": 168,
+"area": "MH"
+},
+{
+"id": 73,
+"name": "Wyspy Owcze",
+"nameEN": "Faeroe Islands",
+"code": "FO",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 62,
+"lng": -7,
+"area": "FO"
+},
+{
+"id": 182,
+"name": "Wyspy Salomona",
+"nameEN": "Solomon Islands",
+"code": "SB",
+"continent": "Oceania",
+"continentEN": "Oceania",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -8,
+"lng": 159,
+"area": "SB"
+},
+{
+"id": 196,
+"name": "Wyspy Świętego Tomasza I Książęca",
+"nameEN": "Sao Tome And Principe",
+"code": "ST",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 1,
+"lng": 7,
+"area": "ST"
+},
+{
+"id": 235,
+"name": "Zakon Kawalerów Maltańskich",
+"code": "ZK",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 0,
+"lng": 0,
+"area": "ZK"
+},
+{
+"id": 236,
+"name": "Zambia",
+"nameEN": "Zambia",
+"code": "ZM",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -15,
+"lng": 30,
+"area": "ZM"
+},
+{
+"id": 238,
+"name": "Zimbabwe",
+"nameEN": "Zimbabwe",
+"code": "ZW",
+"continent": "Afryka",
+"continentEN": "Africa",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": -20,
+"lng": 30,
+"area": "ZW"
+},
+{
+"id": 4,
+"name": "Zjednoczone Emiraty Arabskie",
+"nameEN": "United Arab Emirates",
+"code": "AE",
+"continent": "Azja",
+"continentEN": "Asia",
+"dateFrom": {
+"date": "1980-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"dateTo": {
+"date": "2099-01-01 00:00:00.000000",
+"timezone_type": 3,
+"timezone": "UTC"
+},
+"lat": 24,
+"lng": 54,
+"area": "AE"
+}
+]
