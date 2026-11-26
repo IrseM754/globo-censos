@@ -1028,6 +1028,28 @@
    ]
   },
   {
+   "source_id": "luxembourg/statec_lustat",
+   "title": "STATEC Luxembourg — population by nationalities in detail on 1 January 2026",
+   "downloaded": "2026-11-26",
+   "reference": "1 January 2026 (population of usual residence in Luxembourg).",
+   "licence": "Creative Commons CC0 1.0 (STATEC portal legal notice, https://statistiques.public.lu/en/support/notice.html: published \"without restriction, under the terms of the Universal Transfer in the Public Domain Creative Commons CC0 1.0\"; STATEC asks reusers to cite it as the source).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "magyarorszag/ksh_census2022",
    "title": "KSH — Population Census 2022 (Népszámlálás 2022): settlement data on ethnicity, mother tongue, language used with family/friends and religion (Hungarian Central Statistical Office)",
    "downloaded": "2026-11-19",

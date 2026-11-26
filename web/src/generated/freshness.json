@@ -1059,14 +1059,21 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
+    {
+     "years": "2025",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (STATEC), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
+     "source_id": "luxembourg/statec_lustat",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
     }
    ]

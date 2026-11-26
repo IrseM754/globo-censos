@@ -69,6 +69,8 @@ sources:
     - kind: hash   # table 11366 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/11366
       note: new SSB population-by-citizenship year (each spring)
+  luxembourg/statec_lustat:   # newest reference date of the total population series of DF_B1113 (1 January)
+    - {kind: text, url: "https://lustat.statec.lu/rest/data/LU1,DF_B1113,1.2/L01.A?lastNObservations=1", pattern: 'TIME_PERIOD" value="[0-9-]+"'}
   island/hagstofa:
     - kind: hash   # table MAN04203 metadata: its year list grows with each 1 January release
       url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/mannfjoldi/3_bakgrunnur/Rikisfang/MAN04203.px

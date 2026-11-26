@@ -79,6 +79,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "sverige/scb", note: "note.scb" },
   { source: "norge/ssb", note: "note.ssb" },
   { source: "island/hagstofa", note: "note.hagstofa" },
+  { source: "luxembourg/statec_lustat", note: "note.statec_lustat" },
   { source: "portugal/ine_estimativas", note: "note.ine_portugal" },
   { source: "eire/cso_pea25", note: "note.cso_pea25" },
   { source: "europa/eurostat_migr_pop1ctz", note: "note.eurostat_migr_pop" },

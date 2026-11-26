@@ -1,0 +1,1849 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.8.1-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF48232</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-11-26T06:45:59.7809013+00:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Codelists>
+      <structure:Codelist id="CL_B1113_POPULATION" agencyID="LU1" version="1.2" isFinal="true">
+        <common:Name xml:lang="en">CL_B1113_POPULATION</common:Name>
+        <common:Name xml:lang="fr">CL_B1113_POPULATION</common:Name>
+        <structure:Code id="L01">
+          <common:Name xml:lang="en">TOTAL POPULATION</common:Name>
+          <common:Name xml:lang="fr">POPULATION TOTALE</common:Name>
+          <common:Description xml:lang="en">TOTAL POPULATION</common:Description>
+          <common:Description xml:lang="fr">POPULATION TOTALE</common:Description>
+        </structure:Code>
+        <structure:Code id="L02">
+          <common:Name xml:lang="en">EUROPE</common:Name>
+          <common:Name xml:lang="fr">EUROPE</common:Name>
+          <common:Description xml:lang="en">EUROPE</common:Description>
+          <common:Description xml:lang="fr">EUROPE</common:Description>
+        </structure:Code>
+        <structure:Code id="L03">
+          <common:Name xml:lang="en">AFRICA</common:Name>
+          <common:Name xml:lang="fr">AFRIQUE</common:Name>
+          <common:Description xml:lang="en">AFRICA</common:Description>
+          <common:Description xml:lang="fr">AFRIQUE</common:Description>
+        </structure:Code>
+        <structure:Code id="L04">
+          <common:Name xml:lang="en">AMERICA</common:Name>
+          <common:Name xml:lang="fr">AMERIQUE</common:Name>
+          <common:Description xml:lang="en">AMERICA</common:Description>
+          <common:Description xml:lang="fr">AMERIQUE</common:Description>
+        </structure:Code>
+        <structure:Code id="L05">
+          <common:Name xml:lang="en">ASIA</common:Name>
+          <common:Name xml:lang="fr">ASIE</common:Name>
+          <common:Description xml:lang="en">ASIA</common:Description>
+          <common:Description xml:lang="fr">ASIE</common:Description>
+        </structure:Code>
+        <structure:Code id="L06">
+          <common:Name xml:lang="en">AUSTRALIA AND OCEANIA</common:Name>
+          <common:Name xml:lang="fr">AUSTRALIE ET OCEANIE</common:Name>
+          <common:Description xml:lang="en">AUSTRALIA AND OCEANIA</common:Description>
+          <common:Description xml:lang="fr">AUSTRALIE ET OCEANIE</common:Description>
+        </structure:Code>
+        <structure:Code id="L07">
+          <common:Name xml:lang="en">OTHER NATIONALITIES</common:Name>
+          <common:Name xml:lang="fr">AUTRES NATIONALITES</common:Name>
+          <common:Description xml:lang="en">OTHER NATIONALITIES</common:Description>
+          <common:Description xml:lang="fr">AUTRES NATIONALITES</common:Description>
+        </structure:Code>
+        <structure:Code id="L08">
+          <common:Name xml:lang="en">STATELESS PERSONS AND FOREIGNERS WITH NO INDICATION OF NATIONALITY</common:Name>
+          <common:Name xml:lang="fr">APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE</common:Name>
+          <common:Description xml:lang="en">STATELESS PERSONS AND FOREIGNERS WITH NO INDICATION OF NATIONALITY</common:Description>
+          <common:Description xml:lang="fr">APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE</common:Description>
+        </structure:Code>
+        <structure:Code id="SL001">
+          <common:Name xml:lang="en">Luxembourg</common:Name>
+          <common:Name xml:lang="fr">Luxembourg</common:Name>
+          <common:Description xml:lang="en">Luxembourg</common:Description>
+          <common:Description xml:lang="fr">Luxembourg</common:Description>
+          <structure:Parent>
+            <Ref id="L01" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL002">
+          <common:Name xml:lang="en">Total foreigners</common:Name>
+          <common:Name xml:lang="fr">Total étrangers</common:Name>
+          <common:Description xml:lang="en">Total foreigners</common:Description>
+          <common:Description xml:lang="fr">Total étrangers</common:Description>
+          <structure:Parent>
+            <Ref id="L01" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL003">
+          <common:Name xml:lang="en">Other countries EU</common:Name>
+          <common:Name xml:lang="fr">Autres pays de l'UE</common:Name>
+          <common:Description xml:lang="en">Other countries EU</common:Description>
+          <common:Description xml:lang="fr">Autres pays de l'UE</common:Description>
+          <structure:Parent>
+            <Ref id="L02" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL004">
+          <common:Name xml:lang="en">Other european countries</common:Name>
+          <common:Name xml:lang="fr">Autres pays d'Europe</common:Name>
+          <common:Description xml:lang="en">Other european countries</common:Description>
+          <common:Description xml:lang="fr">Autres pays d'Europe</common:Description>
+          <structure:Parent>
+            <Ref id="L02" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL005">
+          <common:Name xml:lang="en">South Africa</common:Name>
+          <common:Name xml:lang="fr">Afrique du Sud</common:Name>
+          <common:Description xml:lang="en">South Africa</common:Description>
+          <common:Description xml:lang="fr">Afrique du Sud</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL006">
+          <common:Name xml:lang="en">Algeria</common:Name>
+          <common:Name xml:lang="fr">Algérie</common:Name>
+          <common:Description xml:lang="en">Algeria</common:Description>
+          <common:Description xml:lang="fr">Algérie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL007">
+          <common:Name xml:lang="en">Angola</common:Name>
+          <common:Name xml:lang="fr">Angola</common:Name>
+          <common:Description xml:lang="en">Angola</common:Description>
+          <common:Description xml:lang="fr">Angola</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL008">
+          <common:Name xml:lang="en">Benin</common:Name>
+          <common:Name xml:lang="fr">Bénin</common:Name>
+          <common:Description xml:lang="en">Benin</common:Description>
+          <common:Description xml:lang="fr">Bénin</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL009">
+          <common:Name xml:lang="en">Botswana</common:Name>
+          <common:Name xml:lang="fr">Botswana</common:Name>
+          <common:Description xml:lang="en">Botswana</common:Description>
+          <common:Description xml:lang="fr">Botswana</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL010">
+          <common:Name xml:lang="en">Burkina Faso</common:Name>
+          <common:Name xml:lang="fr">Burkina Faso</common:Name>
+          <common:Description xml:lang="en">Burkina Faso</common:Description>
+          <common:Description xml:lang="fr">Burkina Faso</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL011">
+          <common:Name xml:lang="en">Burundi</common:Name>
+          <common:Name xml:lang="fr">Burundi</common:Name>
+          <common:Description xml:lang="en">Burundi</common:Description>
+          <common:Description xml:lang="fr">Burundi</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL012">
+          <common:Name xml:lang="en">Cameroon</common:Name>
+          <common:Name xml:lang="fr">Cameroun</common:Name>
+          <common:Description xml:lang="en">Cameroon</common:Description>
+          <common:Description xml:lang="fr">Cameroun</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL013">
+          <common:Name xml:lang="en">Cape Verde</common:Name>
+          <common:Name xml:lang="fr">Cap-Vert</common:Name>
+          <common:Description xml:lang="en">Cape Verde</common:Description>
+          <common:Description xml:lang="fr">Cap-Vert</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL014">
+          <common:Name xml:lang="en">Comoros</common:Name>
+          <common:Name xml:lang="fr">Comores</common:Name>
+          <common:Description xml:lang="en">Comoros</common:Description>
+          <common:Description xml:lang="fr">Comores</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL015">
+          <common:Name xml:lang="en">Congo</common:Name>
+          <common:Name xml:lang="fr">Congo</common:Name>
+          <common:Description xml:lang="en">Congo</common:Description>
+          <common:Description xml:lang="fr">Congo</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL016">
+          <common:Name xml:lang="en">Ivory Coast</common:Name>
+          <common:Name xml:lang="fr">Côte-d’Ivoire</common:Name>
+          <common:Description xml:lang="en">Ivory Coast</common:Description>
+          <common:Description xml:lang="fr">Côte-d’Ivoire</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL017">
+          <common:Name xml:lang="en">Djibouti</common:Name>
+          <common:Name xml:lang="fr">Djibouti</common:Name>
+          <common:Description xml:lang="en">Djibouti</common:Description>
+          <common:Description xml:lang="fr">Djibouti</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL018">
+          <common:Name xml:lang="en">Egypt</common:Name>
+          <common:Name xml:lang="fr">Égypte</common:Name>
+          <common:Description xml:lang="en">Egypt</common:Description>
+          <common:Description xml:lang="fr">Égypte</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL019">
+          <common:Name xml:lang="en">State of Eritrea</common:Name>
+          <common:Name xml:lang="fr">Érythrée</common:Name>
+          <common:Description xml:lang="en">State of Eritrea</common:Description>
+          <common:Description xml:lang="fr">Érythrée</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL020">
+          <common:Name xml:lang="en">Ethiopia</common:Name>
+          <common:Name xml:lang="fr">Éthiopie</common:Name>
+          <common:Description xml:lang="en">Ethiopia</common:Description>
+          <common:Description xml:lang="fr">Éthiopie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL021">
+          <common:Name xml:lang="en">Gabon</common:Name>
+          <common:Name xml:lang="fr">Gabon</common:Name>
+          <common:Description xml:lang="en">Gabon</common:Description>
+          <common:Description xml:lang="fr">Gabon</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL022">
+          <common:Name xml:lang="en">Gambia</common:Name>
+          <common:Name xml:lang="fr">Gambie</common:Name>
+          <common:Description xml:lang="en">Gambia</common:Description>
+          <common:Description xml:lang="fr">Gambie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL023">
+          <common:Name xml:lang="en">Ghana</common:Name>
+          <common:Name xml:lang="fr">Ghana</common:Name>
+          <common:Description xml:lang="en">Ghana</common:Description>
+          <common:Description xml:lang="fr">Ghana</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL024">
+          <common:Name xml:lang="en">Guinea</common:Name>
+          <common:Name xml:lang="fr">Guinée</common:Name>
+          <common:Description xml:lang="en">Guinea</common:Description>
+          <common:Description xml:lang="fr">Guinée</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL025">
+          <common:Name xml:lang="en">Guinea-Bissau</common:Name>
+          <common:Name xml:lang="fr">Guinée-Bissau</common:Name>
+          <common:Description xml:lang="en">Guinea-Bissau</common:Description>
+          <common:Description xml:lang="fr">Guinée-Bissau</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL026">
+          <common:Name xml:lang="en">Equatorial Guinea</common:Name>
+          <common:Name xml:lang="fr">Guinée-Equatoriale</common:Name>
+          <common:Description xml:lang="en">Equatorial Guinea</common:Description>
+          <common:Description xml:lang="fr">Guinée-Equatoriale</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL027">
+          <common:Name xml:lang="en">Kenya</common:Name>
+          <common:Name xml:lang="fr">Kenya</common:Name>
+          <common:Description xml:lang="en">Kenya</common:Description>
+          <common:Description xml:lang="fr">Kenya</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL028">
+          <common:Name xml:lang="en">Lesotho</common:Name>
+          <common:Name xml:lang="fr">Lesotho</common:Name>
+          <common:Description xml:lang="en">Lesotho</common:Description>
+          <common:Description xml:lang="fr">Lesotho</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL029">
+          <common:Name xml:lang="en">Liberia</common:Name>
+          <common:Name xml:lang="fr">Liberia</common:Name>
+          <common:Description xml:lang="en">Liberia</common:Description>
+          <common:Description xml:lang="fr">Liberia</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL030">
+          <common:Name xml:lang="en">Libya</common:Name>
+          <common:Name xml:lang="fr">Libye</common:Name>
+          <common:Description xml:lang="en">Libya</common:Description>
+          <common:Description xml:lang="fr">Libye</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL031">
+          <common:Name xml:lang="en">Madagascar</common:Name>
+          <common:Name xml:lang="fr">Madagascar</common:Name>
+          <common:Description xml:lang="en">Madagascar</common:Description>
+          <common:Description xml:lang="fr">Madagascar</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL032">
+          <common:Name xml:lang="en">Malawa</common:Name>
+          <common:Name xml:lang="fr">Malawi</common:Name>
+          <common:Description xml:lang="en">Malawa</common:Description>
+          <common:Description xml:lang="fr">Malawi</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL033">
+          <common:Name xml:lang="en">Mali</common:Name>
+          <common:Name xml:lang="fr">Mali</common:Name>
+          <common:Description xml:lang="en">Mali</common:Description>
+          <common:Description xml:lang="fr">Mali</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL034">
+          <common:Name xml:lang="en">Morocco</common:Name>
+          <common:Name xml:lang="fr">Maroc</common:Name>
+          <common:Description xml:lang="en">Morocco</common:Description>
+          <common:Description xml:lang="fr">Maroc</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL035">
+          <common:Name xml:lang="en">Mauritius</common:Name>
+          <common:Name xml:lang="fr">Maurice</common:Name>
+          <common:Description xml:lang="en">Mauritius</common:Description>
+          <common:Description xml:lang="fr">Maurice</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL036">
+          <common:Name xml:lang="en">Mauritania</common:Name>
+          <common:Name xml:lang="fr">Mauritanie</common:Name>
+          <common:Description xml:lang="en">Mauritania</common:Description>
+          <common:Description xml:lang="fr">Mauritanie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL037">
+          <common:Name xml:lang="en">Mozambique</common:Name>
+          <common:Name xml:lang="fr">Mozambique</common:Name>
+          <common:Description xml:lang="en">Mozambique</common:Description>
+          <common:Description xml:lang="fr">Mozambique</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL038">
+          <common:Name xml:lang="en">Namibia</common:Name>
+          <common:Name xml:lang="fr">Namibie</common:Name>
+          <common:Description xml:lang="en">Namibia</common:Description>
+          <common:Description xml:lang="fr">Namibie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL039">
+          <common:Name xml:lang="en">Niger</common:Name>
+          <common:Name xml:lang="fr">Niger</common:Name>
+          <common:Description xml:lang="en">Niger</common:Description>
+          <common:Description xml:lang="fr">Niger</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL040">
+          <common:Name xml:lang="en">Nigeria</common:Name>
+          <common:Name xml:lang="fr">Nigeria</common:Name>
+          <common:Description xml:lang="en">Nigeria</common:Description>
+          <common:Description xml:lang="fr">Nigeria</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL041">
+          <common:Name xml:lang="en">Uganda</common:Name>
+          <common:Name xml:lang="fr">Ouganda</common:Name>
+          <common:Description xml:lang="en">Uganda</common:Description>
+          <common:Description xml:lang="fr">Ouganda</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL042">
+          <common:Name xml:lang="en">Central African Republic</common:Name>
+          <common:Name xml:lang="fr">République centrafricaine</common:Name>
+          <common:Description xml:lang="en">Central African Republic</common:Description>
+          <common:Description xml:lang="fr">République centrafricaine</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL043">
+          <common:Name xml:lang="en">Democratic Republic of Congo</common:Name>
+          <common:Name xml:lang="fr">République démocratique du Congo</common:Name>
+          <common:Description xml:lang="en">Democratic Republic of Congo</common:Description>
+          <common:Description xml:lang="fr">République démocratique du Congo</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL044">
+          <common:Name xml:lang="en">Rwanda</common:Name>
+          <common:Name xml:lang="fr">Rwanda</common:Name>
+          <common:Description xml:lang="en">Rwanda</common:Description>
+          <common:Description xml:lang="fr">Rwanda</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL045">
+          <common:Name xml:lang="en">São Tomé e Príncipe</common:Name>
+          <common:Name xml:lang="fr">São Tomé e Príncipe</common:Name>
+          <common:Description xml:lang="en">São Tomé e Príncipe</common:Description>
+          <common:Description xml:lang="fr">São Tomé e Príncipe</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL046">
+          <common:Name xml:lang="en">Senegal</common:Name>
+          <common:Name xml:lang="fr">Sénégal</common:Name>
+          <common:Description xml:lang="en">Senegal</common:Description>
+          <common:Description xml:lang="fr">Sénégal</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL047">
+          <common:Name xml:lang="en">Seychelles</common:Name>
+          <common:Name xml:lang="fr">Seychelles</common:Name>
+          <common:Description xml:lang="en">Seychelles</common:Description>
+          <common:Description xml:lang="fr">Seychelles</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL048">
+          <common:Name xml:lang="en">Sierra Leone</common:Name>
+          <common:Name xml:lang="fr">Sierra Leone</common:Name>
+          <common:Description xml:lang="en">Sierra Leone</common:Description>
+          <common:Description xml:lang="fr">Sierra Leone</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL049">
+          <common:Name xml:lang="en">Somalia</common:Name>
+          <common:Name xml:lang="fr">Somalie</common:Name>
+          <common:Description xml:lang="en">Somalia</common:Description>
+          <common:Description xml:lang="fr">Somalie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL050">
+          <common:Name xml:lang="en">Sudan</common:Name>
+          <common:Name xml:lang="fr">Soudan</common:Name>
+          <common:Description xml:lang="en">Sudan</common:Description>
+          <common:Description xml:lang="fr">Soudan</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL051">
+          <common:Name xml:lang="en">South Sudan</common:Name>
+          <common:Name xml:lang="fr">Soudan du Sud</common:Name>
+          <common:Description xml:lang="en">South Sudan</common:Description>
+          <common:Description xml:lang="fr">Soudan du Sud</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL051_1">
+          <common:Name xml:lang="en">Swaziland</common:Name>
+          <common:Name xml:lang="fr">Swaziland</common:Name>
+          <common:Description xml:lang="en">Swaziland</common:Description>
+          <common:Description xml:lang="fr">Swaziland</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL052">
+          <common:Name xml:lang="en">Tanzania</common:Name>
+          <common:Name xml:lang="fr">Tanzanie</common:Name>
+          <common:Description xml:lang="en">Tanzania</common:Description>
+          <common:Description xml:lang="fr">Tanzanie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL053">
+          <common:Name xml:lang="en">Tchad</common:Name>
+          <common:Name xml:lang="fr">Tchad</common:Name>
+          <common:Description xml:lang="en">Tchad</common:Description>
+          <common:Description xml:lang="fr">Tchad</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL054">
+          <common:Name xml:lang="en">Togo</common:Name>
+          <common:Name xml:lang="fr">Togo</common:Name>
+          <common:Description xml:lang="en">Togo</common:Description>
+          <common:Description xml:lang="fr">Togo</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL055">
+          <common:Name xml:lang="en">Tunesia</common:Name>
+          <common:Name xml:lang="fr">Tunisie</common:Name>
+          <common:Description xml:lang="en">Tunesia</common:Description>
+          <common:Description xml:lang="fr">Tunisie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL056">
+          <common:Name xml:lang="en">Zambia</common:Name>
+          <common:Name xml:lang="fr">Zambie</common:Name>
+          <common:Description xml:lang="en">Zambia</common:Description>
+          <common:Description xml:lang="fr">Zambie</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL057">
+          <common:Name xml:lang="en">Zimbabwe</common:Name>
+          <common:Name xml:lang="fr">Zimbabwe</common:Name>
+          <common:Description xml:lang="en">Zimbabwe</common:Description>
+          <common:Description xml:lang="fr">Zimbabwe</common:Description>
+          <structure:Parent>
+            <Ref id="L03" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL058">
+          <common:Name xml:lang="en">North America</common:Name>
+          <common:Name xml:lang="fr">Amérique du Nord</common:Name>
+          <common:Description xml:lang="en">North America</common:Description>
+          <common:Description xml:lang="fr">Amérique du Nord</common:Description>
+          <structure:Parent>
+            <Ref id="L04" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL059">
+          <common:Name xml:lang="en">Central America</common:Name>
+          <common:Name xml:lang="fr">Amérique Centrale</common:Name>
+          <common:Description xml:lang="en">Central America</common:Description>
+          <common:Description xml:lang="fr">Amérique Centrale</common:Description>
+          <structure:Parent>
+            <Ref id="L04" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL060">
+          <common:Name xml:lang="en">South America</common:Name>
+          <common:Name xml:lang="fr">Amérique du Sud</common:Name>
+          <common:Description xml:lang="en">South America</common:Description>
+          <common:Description xml:lang="fr">Amérique du Sud</common:Description>
+          <structure:Parent>
+            <Ref id="L04" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL061">
+          <common:Name xml:lang="en">Afghanistan</common:Name>
+          <common:Name xml:lang="fr">Afghanistan</common:Name>
+          <common:Description xml:lang="en">Afghanistan</common:Description>
+          <common:Description xml:lang="fr">Afghanistan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL062">
+          <common:Name xml:lang="en">Saudi Arabia</common:Name>
+          <common:Name xml:lang="fr">Arabie saoudite</common:Name>
+          <common:Description xml:lang="en">Saudi Arabia</common:Description>
+          <common:Description xml:lang="fr">Arabie saoudite</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL063">
+          <common:Name xml:lang="en">Armenia</common:Name>
+          <common:Name xml:lang="fr">Arménie</common:Name>
+          <common:Description xml:lang="en">Armenia</common:Description>
+          <common:Description xml:lang="fr">Arménie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL064">
+          <common:Name xml:lang="en">Azerbaijan</common:Name>
+          <common:Name xml:lang="fr">Azerbaïdjan</common:Name>
+          <common:Description xml:lang="en">Azerbaijan</common:Description>
+          <common:Description xml:lang="fr">Azerbaïdjan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL065">
+          <common:Name xml:lang="en">Bahrain</common:Name>
+          <common:Name xml:lang="fr">Bahrein</common:Name>
+          <common:Description xml:lang="en">Bahrain</common:Description>
+          <common:Description xml:lang="fr">Bahrein</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL066">
+          <common:Name xml:lang="en">Bangladesh</common:Name>
+          <common:Name xml:lang="fr">Bangladesh</common:Name>
+          <common:Description xml:lang="en">Bangladesh</common:Description>
+          <common:Description xml:lang="fr">Bangladesh</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL067">
+          <common:Name xml:lang="en">Bhutan</common:Name>
+          <common:Name xml:lang="fr">Bhoutan</common:Name>
+          <common:Description xml:lang="en">Bhutan</common:Description>
+          <common:Description xml:lang="fr">Bhoutan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL068">
+          <common:Name xml:lang="en">Brunei</common:Name>
+          <common:Name xml:lang="fr">Brunei</common:Name>
+          <common:Description xml:lang="en">Brunei</common:Description>
+          <common:Description xml:lang="fr">Brunei</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL069">
+          <common:Name xml:lang="en">Cambodia</common:Name>
+          <common:Name xml:lang="fr">Cambodge</common:Name>
+          <common:Description xml:lang="en">Cambodia</common:Description>
+          <common:Description xml:lang="fr">Cambodge</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL070">
+          <common:Name xml:lang="en">China</common:Name>
+          <common:Name xml:lang="fr">Chine</common:Name>
+          <common:Description xml:lang="en">China</common:Description>
+          <common:Description xml:lang="fr">Chine</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL071">
+          <common:Name xml:lang="en">North Korea</common:Name>
+          <common:Name xml:lang="fr">Corée du Nord</common:Name>
+          <common:Description xml:lang="en">North Korea</common:Description>
+          <common:Description xml:lang="fr">Corée du Nord</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL072">
+          <common:Name xml:lang="en">South Korea</common:Name>
+          <common:Name xml:lang="fr">Corée du Sud</common:Name>
+          <common:Description xml:lang="en">South Korea</common:Description>
+          <common:Description xml:lang="fr">Corée du Sud</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL073">
+          <common:Name xml:lang="en">United Arab Emirates</common:Name>
+          <common:Name xml:lang="fr">Emirats Arabes Unis</common:Name>
+          <common:Description xml:lang="en">United Arab Emirates</common:Description>
+          <common:Description xml:lang="fr">Emirats Arabes Unis</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL074">
+          <common:Name xml:lang="en">Georgia</common:Name>
+          <common:Name xml:lang="fr">Géorgie</common:Name>
+          <common:Description xml:lang="en">Georgia</common:Description>
+          <common:Description xml:lang="fr">Géorgie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL075">
+          <common:Name xml:lang="en">India</common:Name>
+          <common:Name xml:lang="fr">Inde</common:Name>
+          <common:Description xml:lang="en">India</common:Description>
+          <common:Description xml:lang="fr">Inde</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL076">
+          <common:Name xml:lang="en">Indonesia</common:Name>
+          <common:Name xml:lang="fr">Indonésie</common:Name>
+          <common:Description xml:lang="en">Indonesia</common:Description>
+          <common:Description xml:lang="fr">Indonésie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL077">
+          <common:Name xml:lang="en">Iran</common:Name>
+          <common:Name xml:lang="fr">Iran</common:Name>
+          <common:Description xml:lang="en">Iran</common:Description>
+          <common:Description xml:lang="fr">Iran</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL078">
+          <common:Name xml:lang="en">Irak</common:Name>
+          <common:Name xml:lang="fr">Iraq</common:Name>
+          <common:Description xml:lang="en">Irak</common:Description>
+          <common:Description xml:lang="fr">Iraq</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL079">
+          <common:Name xml:lang="en">Israel</common:Name>
+          <common:Name xml:lang="fr">Israël</common:Name>
+          <common:Description xml:lang="en">Israel</common:Description>
+          <common:Description xml:lang="fr">Israël</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL080">
+          <common:Name xml:lang="en">Japan</common:Name>
+          <common:Name xml:lang="fr">Japon</common:Name>
+          <common:Description xml:lang="en">Japan</common:Description>
+          <common:Description xml:lang="fr">Japon</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL081">
+          <common:Name xml:lang="en">Jordania</common:Name>
+          <common:Name xml:lang="fr">Jordanie</common:Name>
+          <common:Description xml:lang="en">Jordania</common:Description>
+          <common:Description xml:lang="fr">Jordanie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL082">
+          <common:Name xml:lang="en">Kazakhstan</common:Name>
+          <common:Name xml:lang="fr">Kazakhstan</common:Name>
+          <common:Description xml:lang="en">Kazakhstan</common:Description>
+          <common:Description xml:lang="fr">Kazakhstan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL083">
+          <common:Name xml:lang="en">Kirghizia</common:Name>
+          <common:Name xml:lang="fr">Kirghizstan</common:Name>
+          <common:Description xml:lang="en">Kirghizia</common:Description>
+          <common:Description xml:lang="fr">Kirghizstan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL084">
+          <common:Name xml:lang="en">Kuwait</common:Name>
+          <common:Name xml:lang="fr">Koweït</common:Name>
+          <common:Description xml:lang="en">Kuwait</common:Description>
+          <common:Description xml:lang="fr">Koweït</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL085">
+          <common:Name xml:lang="en">Laos</common:Name>
+          <common:Name xml:lang="fr">Laos</common:Name>
+          <common:Description xml:lang="en">Laos</common:Description>
+          <common:Description xml:lang="fr">Laos</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL086">
+          <common:Name xml:lang="en">Lebanon</common:Name>
+          <common:Name xml:lang="fr">Liban</common:Name>
+          <common:Description xml:lang="en">Lebanon</common:Description>
+          <common:Description xml:lang="fr">Liban</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL087">
+          <common:Name xml:lang="en">Malaysia</common:Name>
+          <common:Name xml:lang="fr">Malaisie</common:Name>
+          <common:Description xml:lang="en">Malaysia</common:Description>
+          <common:Description xml:lang="fr">Malaisie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL088">
+          <common:Name xml:lang="en">Myanmar</common:Name>
+          <common:Name xml:lang="fr">Myanmar</common:Name>
+          <common:Description xml:lang="en">Myanmar</common:Description>
+          <common:Description xml:lang="fr">Myanmar</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL089">
+          <common:Name xml:lang="en">Mongolia</common:Name>
+          <common:Name xml:lang="fr">Mongolie</common:Name>
+          <common:Description xml:lang="en">Mongolia</common:Description>
+          <common:Description xml:lang="fr">Mongolie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL090">
+          <common:Name xml:lang="en">Nepal</common:Name>
+          <common:Name xml:lang="fr">Népal</common:Name>
+          <common:Description xml:lang="en">Nepal</common:Description>
+          <common:Description xml:lang="fr">Népal</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL091">
+          <common:Name xml:lang="en">Uzbekistan</common:Name>
+          <common:Name xml:lang="fr">Ouzbékistan</common:Name>
+          <common:Description xml:lang="en">Uzbekistan</common:Description>
+          <common:Description xml:lang="fr">Ouzbékistan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL091_1">
+          <common:Name xml:lang="en">Oman</common:Name>
+          <common:Name xml:lang="fr">Oman</common:Name>
+          <common:Description xml:lang="en">Oman</common:Description>
+          <common:Description xml:lang="fr">Oman</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL092">
+          <common:Name xml:lang="en">Pakistan</common:Name>
+          <common:Name xml:lang="fr">Pakistan</common:Name>
+          <common:Description xml:lang="en">Pakistan</common:Description>
+          <common:Description xml:lang="fr">Pakistan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL093">
+          <common:Name xml:lang="en">Palestine</common:Name>
+          <common:Name xml:lang="fr">Palestine</common:Name>
+          <common:Description xml:lang="en">Palestine</common:Description>
+          <common:Description xml:lang="fr">Palestine</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL094">
+          <common:Name xml:lang="en">Philippines</common:Name>
+          <common:Name xml:lang="fr">Philippines</common:Name>
+          <common:Description xml:lang="en">Philippines</common:Description>
+          <common:Description xml:lang="fr">Philippines</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL095">
+          <common:Name xml:lang="en">Qatar</common:Name>
+          <common:Name xml:lang="fr">Qatar</common:Name>
+          <common:Description xml:lang="en">Qatar</common:Description>
+          <common:Description xml:lang="fr">Qatar</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL096">
+          <common:Name xml:lang="en">Singapore</common:Name>
+          <common:Name xml:lang="fr">Singapour</common:Name>
+          <common:Description xml:lang="en">Singapore</common:Description>
+          <common:Description xml:lang="fr">Singapour</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL097">
+          <common:Name xml:lang="en">Sri Lanka</common:Name>
+          <common:Name xml:lang="fr">Sri Lanka</common:Name>
+          <common:Description xml:lang="en">Sri Lanka</common:Description>
+          <common:Description xml:lang="fr">Sri Lanka</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL098">
+          <common:Name xml:lang="en">Syria</common:Name>
+          <common:Name xml:lang="fr">Syrie</common:Name>
+          <common:Description xml:lang="en">Syria</common:Description>
+          <common:Description xml:lang="fr">Syrie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL099">
+          <common:Name xml:lang="en">Tadjikistan</common:Name>
+          <common:Name xml:lang="fr">Tadjikistan</common:Name>
+          <common:Description xml:lang="en">Tadjikistan</common:Description>
+          <common:Description xml:lang="fr">Tadjikistan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL100">
+          <common:Name xml:lang="en">Taiwan, province of China</common:Name>
+          <common:Name xml:lang="fr">Taïwan, province de Chine</common:Name>
+          <common:Description xml:lang="en">Taiwan, province of China</common:Description>
+          <common:Description xml:lang="fr">Taïwan, province de Chine</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL101">
+          <common:Name xml:lang="en">Thailand</common:Name>
+          <common:Name xml:lang="fr">Thaïlande</common:Name>
+          <common:Description xml:lang="en">Thailand</common:Description>
+          <common:Description xml:lang="fr">Thaïlande</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL102">
+          <common:Name xml:lang="en">Turkmanistan</common:Name>
+          <common:Name xml:lang="fr">Turkménistan</common:Name>
+          <common:Description xml:lang="en">Turkmanistan</common:Description>
+          <common:Description xml:lang="fr">Turkménistan</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL103">
+          <common:Name xml:lang="en">Turkey</common:Name>
+          <common:Name xml:lang="fr">Turquie</common:Name>
+          <common:Description xml:lang="en">Turkey</common:Description>
+          <common:Description xml:lang="fr">Turquie</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL104">
+          <common:Name xml:lang="en">Vietnam</common:Name>
+          <common:Name xml:lang="fr">Viêt Nam</common:Name>
+          <common:Description xml:lang="en">Vietnam</common:Description>
+          <common:Description xml:lang="fr">Viêt Nam</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL105">
+          <common:Name xml:lang="en">Yemen</common:Name>
+          <common:Name xml:lang="fr">Yémen</common:Name>
+          <common:Description xml:lang="en">Yemen</common:Description>
+          <common:Description xml:lang="fr">Yémen</common:Description>
+          <structure:Parent>
+            <Ref id="L05" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL106">
+          <common:Name xml:lang="en">Australia</common:Name>
+          <common:Name xml:lang="fr">Australie</common:Name>
+          <common:Description xml:lang="en">Australia</common:Description>
+          <common:Description xml:lang="fr">Australie</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL106_1">
+          <common:Name xml:lang="en">Fidji</common:Name>
+          <common:Name xml:lang="fr">Fidji</common:Name>
+          <common:Description xml:lang="en">Fidji</common:Description>
+          <common:Description xml:lang="fr">Fidji</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL107">
+          <common:Name xml:lang="en">Solomon Islands</common:Name>
+          <common:Name xml:lang="fr">Îles Salomon</common:Name>
+          <common:Description xml:lang="en">Solomon Islands</common:Description>
+          <common:Description xml:lang="fr">Îles Salomon</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL108">
+          <common:Name xml:lang="en">French Polynesia</common:Name>
+          <common:Name xml:lang="fr">Polynésie française</common:Name>
+          <common:Description xml:lang="en">French Polynesia</common:Description>
+          <common:Description xml:lang="fr">Polynésie française</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL109">
+          <common:Name xml:lang="en">New Zealand</common:Name>
+          <common:Name xml:lang="fr">Nouvelle-Zélande</common:Name>
+          <common:Description xml:lang="en">New Zealand</common:Description>
+          <common:Description xml:lang="fr">Nouvelle-Zélande</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL110">
+          <common:Name xml:lang="en">Samoa</common:Name>
+          <common:Name xml:lang="fr">Samoa</common:Name>
+          <common:Description xml:lang="en">Samoa</common:Description>
+          <common:Description xml:lang="fr">Samoa</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL111">
+          <common:Name xml:lang="en">Vanuatu</common:Name>
+          <common:Name xml:lang="fr">Vanuatu</common:Name>
+          <common:Description xml:lang="en">Vanuatu</common:Description>
+          <common:Description xml:lang="fr">Vanuatu</common:Description>
+          <structure:Parent>
+            <Ref id="L06" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SL112">
+          <common:Name xml:lang="en">British overseas</common:Name>
+          <common:Name xml:lang="fr">Britannique d'outre mer</common:Name>
+          <common:Description xml:lang="en">British overseas</common:Description>
+          <common:Description xml:lang="fr">Britannique d'outre mer</common:Description>
+          <structure:Parent>
+            <Ref id="L07" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL01">
+          <common:Name xml:lang="en">Germany</common:Name>
+          <common:Name xml:lang="fr">Allemagne</common:Name>
+          <common:Description xml:lang="en">Germany</common:Description>
+          <common:Description xml:lang="fr">Allemagne</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL02">
+          <common:Name xml:lang="en">Austria</common:Name>
+          <common:Name xml:lang="fr">Autriche</common:Name>
+          <common:Description xml:lang="en">Austria</common:Description>
+          <common:Description xml:lang="fr">Autriche</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL03">
+          <common:Name xml:lang="en">Belgium</common:Name>
+          <common:Name xml:lang="fr">Belgique</common:Name>
+          <common:Description xml:lang="en">Belgium</common:Description>
+          <common:Description xml:lang="fr">Belgique</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL04">
+          <common:Name xml:lang="en">Bulgaria</common:Name>
+          <common:Name xml:lang="fr">Bulgarie</common:Name>
+          <common:Description xml:lang="en">Bulgaria</common:Description>
+          <common:Description xml:lang="fr">Bulgarie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL05">
+          <common:Name xml:lang="en">Cyprus</common:Name>
+          <common:Name xml:lang="fr">Chypre</common:Name>
+          <common:Description xml:lang="en">Cyprus</common:Description>
+          <common:Description xml:lang="fr">Chypre</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL06">
+          <common:Name xml:lang="en">Croatia</common:Name>
+          <common:Name xml:lang="fr">Croatie</common:Name>
+          <common:Description xml:lang="en">Croatia</common:Description>
+          <common:Description xml:lang="fr">Croatie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL07">
+          <common:Name xml:lang="en">Danmark</common:Name>
+          <common:Name xml:lang="fr">Danemark</common:Name>
+          <common:Description xml:lang="en">Danmark</common:Description>
+          <common:Description xml:lang="fr">Danemark</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL08">
+          <common:Name xml:lang="en">Spain</common:Name>
+          <common:Name xml:lang="fr">Espagne</common:Name>
+          <common:Description xml:lang="en">Spain</common:Description>
+          <common:Description xml:lang="fr">Espagne</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL09">
+          <common:Name xml:lang="en">Estonia</common:Name>
+          <common:Name xml:lang="fr">Estonie</common:Name>
+          <common:Description xml:lang="en">Estonia</common:Description>
+          <common:Description xml:lang="fr">Estonie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL10">
+          <common:Name xml:lang="en">Finland</common:Name>
+          <common:Name xml:lang="fr">Finlande</common:Name>
+          <common:Description xml:lang="en">Finland</common:Description>
+          <common:Description xml:lang="fr">Finlande</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL11">
+          <common:Name xml:lang="en">France</common:Name>
+          <common:Name xml:lang="fr">France</common:Name>
+          <common:Description xml:lang="en">France</common:Description>
+          <common:Description xml:lang="fr">France</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL12">
+          <common:Name xml:lang="en">Greece</common:Name>
+          <common:Name xml:lang="fr">Grèce</common:Name>
+          <common:Description xml:lang="en">Greece</common:Description>
+          <common:Description xml:lang="fr">Grèce</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL13">
+          <common:Name xml:lang="en">Hungary</common:Name>
+          <common:Name xml:lang="fr">Hongrie</common:Name>
+          <common:Description xml:lang="en">Hungary</common:Description>
+          <common:Description xml:lang="fr">Hongrie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL14">
+          <common:Name xml:lang="en">Ireland</common:Name>
+          <common:Name xml:lang="fr">Irlande</common:Name>
+          <common:Description xml:lang="en">Ireland</common:Description>
+          <common:Description xml:lang="fr">Irlande</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL15">
+          <common:Name xml:lang="en">Italy</common:Name>
+          <common:Name xml:lang="fr">Italie</common:Name>
+          <common:Description xml:lang="en">Italy</common:Description>
+          <common:Description xml:lang="fr">Italie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL16">
+          <common:Name xml:lang="en">Latvia</common:Name>
+          <common:Name xml:lang="fr">Lettonie</common:Name>
+          <common:Description xml:lang="en">Latvia</common:Description>
+          <common:Description xml:lang="fr">Lettonie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL17">
+          <common:Name xml:lang="en">Lithuania</common:Name>
+          <common:Name xml:lang="fr">Lituanie</common:Name>
+          <common:Description xml:lang="en">Lithuania</common:Description>
+          <common:Description xml:lang="fr">Lituanie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL18">
+          <common:Name xml:lang="en">Malta</common:Name>
+          <common:Name xml:lang="fr">Malte</common:Name>
+          <common:Description xml:lang="en">Malta</common:Description>
+          <common:Description xml:lang="fr">Malte</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL19">
+          <common:Name xml:lang="en">Netherlands</common:Name>
+          <common:Name xml:lang="fr">Pays-Bas</common:Name>
+          <common:Description xml:lang="en">Netherlands</common:Description>
+          <common:Description xml:lang="fr">Pays-Bas</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL20">
+          <common:Name xml:lang="en">Poland</common:Name>
+          <common:Name xml:lang="fr">Pologne</common:Name>
+          <common:Description xml:lang="en">Poland</common:Description>
+          <common:Description xml:lang="fr">Pologne</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL21">
+          <common:Name xml:lang="en">Portugal</common:Name>
+          <common:Name xml:lang="fr">Portugal</common:Name>
+          <common:Description xml:lang="en">Portugal</common:Description>
+          <common:Description xml:lang="fr">Portugal</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL22">
+          <common:Name xml:lang="en">Czech Republic</common:Name>
+          <common:Name xml:lang="fr">République tchèque</common:Name>
+          <common:Description xml:lang="en">Czech Republic</common:Description>
+          <common:Description xml:lang="fr">République tchèque</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL23">
+          <common:Name xml:lang="en">Romania</common:Name>
+          <common:Name xml:lang="fr">Roumanie</common:Name>
+          <common:Description xml:lang="en">Romania</common:Description>
+          <common:Description xml:lang="fr">Roumanie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL24">
+          <common:Name xml:lang="en">United Kingdom</common:Name>
+          <common:Name xml:lang="fr">Royaume-Uni</common:Name>
+          <common:Description xml:lang="en">United Kingdom</common:Description>
+          <common:Description xml:lang="fr">Royaume-Uni</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL25">
+          <common:Name xml:lang="en">Slovakia</common:Name>
+          <common:Name xml:lang="fr">Slovaquie</common:Name>
+          <common:Description xml:lang="en">Slovakia</common:Description>
+          <common:Description xml:lang="fr">Slovaquie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL26">
+          <common:Name xml:lang="en">Slovenia</common:Name>
+          <common:Name xml:lang="fr">Slovénie</common:Name>
+          <common:Description xml:lang="en">Slovenia</common:Description>
+          <common:Description xml:lang="fr">Slovénie</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL27">
+          <common:Name xml:lang="en">Sweden</common:Name>
+          <common:Name xml:lang="fr">Suède</common:Name>
+          <common:Description xml:lang="en">Sweden</common:Description>
+          <common:Description xml:lang="fr">Suède</common:Description>
+          <structure:Parent>
+            <Ref id="SL003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL28">
+          <common:Name xml:lang="en">Albania</common:Name>
+          <common:Name xml:lang="fr">Albanie</common:Name>
+          <common:Description xml:lang="en">Albania</common:Description>
+          <common:Description xml:lang="fr">Albanie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL29">
+          <common:Name xml:lang="en">Former Yugoslav Republic of Macedonia</common:Name>
+          <common:Name xml:lang="fr">Ancienne République yougoslave de Macédoine</common:Name>
+          <common:Description xml:lang="en">Former Yugoslav Republic of Macedonia</common:Description>
+          <common:Description xml:lang="fr">Ancienne République yougoslave de Macédoine</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL30">
+          <common:Name xml:lang="en">Yugoslavia</common:Name>
+          <common:Name xml:lang="fr">Yougoslavie</common:Name>
+          <common:Description xml:lang="en">Yugoslavia</common:Description>
+          <common:Description xml:lang="fr">Yougoslavie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL31">
+          <common:Name xml:lang="en">Andorra</common:Name>
+          <common:Name xml:lang="fr">Andorre</common:Name>
+          <common:Description xml:lang="en">Andorra</common:Description>
+          <common:Description xml:lang="fr">Andorre</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL32">
+          <common:Name xml:lang="en">Belarus</common:Name>
+          <common:Name xml:lang="fr">Belarus</common:Name>
+          <common:Description xml:lang="en">Belarus</common:Description>
+          <common:Description xml:lang="fr">Belarus</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL33">
+          <common:Name xml:lang="en">Bosnia and Herzegovina</common:Name>
+          <common:Name xml:lang="fr">Bosnie-et-Herzégovine</common:Name>
+          <common:Description xml:lang="en">Bosnia and Herzegovina</common:Description>
+          <common:Description xml:lang="fr">Bosnie-et-Herzégovine</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL34">
+          <common:Name xml:lang="en">Russian Federation</common:Name>
+          <common:Name xml:lang="fr">Fédération de Russie</common:Name>
+          <common:Description xml:lang="en">Russian Federation</common:Description>
+          <common:Description xml:lang="fr">Fédération de Russie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL35">
+          <common:Name xml:lang="en">Iceland</common:Name>
+          <common:Name xml:lang="fr">Islande</common:Name>
+          <common:Description xml:lang="en">Iceland</common:Description>
+          <common:Description xml:lang="fr">Islande</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL36">
+          <common:Name xml:lang="en">Kosovo</common:Name>
+          <common:Name xml:lang="fr">Kosovo</common:Name>
+          <common:Description xml:lang="en">Kosovo</common:Description>
+          <common:Description xml:lang="fr">Kosovo</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL37">
+          <common:Name xml:lang="en">Liechtenstein</common:Name>
+          <common:Name xml:lang="fr">Liechtenstein</common:Name>
+          <common:Description xml:lang="en">Liechtenstein</common:Description>
+          <common:Description xml:lang="fr">Liechtenstein</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL38">
+          <common:Name xml:lang="en">Moldova</common:Name>
+          <common:Name xml:lang="fr">Moldavie</common:Name>
+          <common:Description xml:lang="en">Moldova</common:Description>
+          <common:Description xml:lang="fr">Moldavie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL39">
+          <common:Name xml:lang="en">Monaco</common:Name>
+          <common:Name xml:lang="fr">Monaco</common:Name>
+          <common:Description xml:lang="en">Monaco</common:Description>
+          <common:Description xml:lang="fr">Monaco</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL40">
+          <common:Name xml:lang="en">Montenegro</common:Name>
+          <common:Name xml:lang="fr">Monténégro</common:Name>
+          <common:Description xml:lang="en">Montenegro</common:Description>
+          <common:Description xml:lang="fr">Monténégro</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL41">
+          <common:Name xml:lang="en">Norway</common:Name>
+          <common:Name xml:lang="fr">Norvège</common:Name>
+          <common:Description xml:lang="en">Norway</common:Description>
+          <common:Description xml:lang="fr">Norvège</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL42">
+          <common:Name xml:lang="en">United Kingdom</common:Name>
+          <common:Name xml:lang="fr">Royaume-Uni</common:Name>
+          <common:Description xml:lang="en">United Kingdom</common:Description>
+          <common:Description xml:lang="fr">Royaume-Uni</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL43">
+          <common:Name xml:lang="en">San Marino</common:Name>
+          <common:Name xml:lang="fr">Saint Marin</common:Name>
+          <common:Description xml:lang="en">San Marino</common:Description>
+          <common:Description xml:lang="fr">Saint Marin</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL44">
+          <common:Name xml:lang="en">Serbia</common:Name>
+          <common:Name xml:lang="fr">Serbie</common:Name>
+          <common:Description xml:lang="en">Serbia</common:Description>
+          <common:Description xml:lang="fr">Serbie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL45">
+          <common:Name xml:lang="en">Switzerland</common:Name>
+          <common:Name xml:lang="fr">Suisse</common:Name>
+          <common:Description xml:lang="en">Switzerland</common:Description>
+          <common:Description xml:lang="fr">Suisse</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL45_1">
+          <common:Name xml:lang="en">Turkey</common:Name>
+          <common:Name xml:lang="fr">Turquie</common:Name>
+          <common:Description xml:lang="en">Turkey</common:Description>
+          <common:Description xml:lang="fr">Turquie</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL46">
+          <common:Name xml:lang="en">Ukraine</common:Name>
+          <common:Name xml:lang="fr">Ukraine</common:Name>
+          <common:Description xml:lang="en">Ukraine</common:Description>
+          <common:Description xml:lang="fr">Ukraine</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL47">
+          <common:Name xml:lang="en">Soviet Union</common:Name>
+          <common:Name xml:lang="fr">Union soviétique</common:Name>
+          <common:Description xml:lang="en">Soviet Union</common:Description>
+          <common:Description xml:lang="fr">Union soviétique</common:Description>
+          <structure:Parent>
+            <Ref id="SL004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL48">
+          <common:Name xml:lang="en">United States of Ameria</common:Name>
+          <common:Name xml:lang="fr">États-Unis</common:Name>
+          <common:Description xml:lang="en">United States of Ameria</common:Description>
+          <common:Description xml:lang="fr">États-Unis</common:Description>
+          <structure:Parent>
+            <Ref id="SL058" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL49">
+          <common:Name xml:lang="en">Canada</common:Name>
+          <common:Name xml:lang="fr">Canada</common:Name>
+          <common:Description xml:lang="en">Canada</common:Description>
+          <common:Description xml:lang="fr">Canada</common:Description>
+          <structure:Parent>
+            <Ref id="SL058" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL50">
+          <common:Name xml:lang="en">Antigua and Barbuda</common:Name>
+          <common:Name xml:lang="fr">Antigua-et-Barbuda</common:Name>
+          <common:Description xml:lang="en">Antigua and Barbuda</common:Description>
+          <common:Description xml:lang="fr">Antigua-et-Barbuda</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL51">
+          <common:Name xml:lang="en">Bahamas</common:Name>
+          <common:Name xml:lang="fr">Bahamas</common:Name>
+          <common:Description xml:lang="en">Bahamas</common:Description>
+          <common:Description xml:lang="fr">Bahamas</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL52">
+          <common:Name xml:lang="en">Barbados</common:Name>
+          <common:Name xml:lang="fr">Barbados</common:Name>
+          <common:Description xml:lang="en">Barbados</common:Description>
+          <common:Description xml:lang="fr">Barbados</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL53">
+          <common:Name xml:lang="en">Belize</common:Name>
+          <common:Name xml:lang="fr">Belize</common:Name>
+          <common:Description xml:lang="en">Belize</common:Description>
+          <common:Description xml:lang="fr">Belize</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL54">
+          <common:Name xml:lang="en">Costa Rica</common:Name>
+          <common:Name xml:lang="fr">Costa Rica</common:Name>
+          <common:Description xml:lang="en">Costa Rica</common:Description>
+          <common:Description xml:lang="fr">Costa Rica</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL55">
+          <common:Name xml:lang="en">Cuba</common:Name>
+          <common:Name xml:lang="fr">Cuba</common:Name>
+          <common:Description xml:lang="en">Cuba</common:Description>
+          <common:Description xml:lang="fr">Cuba</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL56">
+          <common:Name xml:lang="en">Dominica</common:Name>
+          <common:Name xml:lang="fr">Dominiques (Iles)</common:Name>
+          <common:Description xml:lang="en">Dominica</common:Description>
+          <common:Description xml:lang="fr">Dominiques (Iles)</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL57">
+          <common:Name xml:lang="en">El Salvador</common:Name>
+          <common:Name xml:lang="fr">El Salvador</common:Name>
+          <common:Description xml:lang="en">El Salvador</common:Description>
+          <common:Description xml:lang="fr">El Salvador</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL58">
+          <common:Name xml:lang="en">Grenada</common:Name>
+          <common:Name xml:lang="fr">Grenade</common:Name>
+          <common:Description xml:lang="en">Grenada</common:Description>
+          <common:Description xml:lang="fr">Grenade</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL59">
+          <common:Name xml:lang="en">Guatemala</common:Name>
+          <common:Name xml:lang="fr">Guatemala</common:Name>
+          <common:Description xml:lang="en">Guatemala</common:Description>
+          <common:Description xml:lang="fr">Guatemala</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL60">
+          <common:Name xml:lang="en">Haiti</common:Name>
+          <common:Name xml:lang="fr">Haïti</common:Name>
+          <common:Description xml:lang="en">Haiti</common:Description>
+          <common:Description xml:lang="fr">Haïti</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL61">
+          <common:Name xml:lang="en">Honduras</common:Name>
+          <common:Name xml:lang="fr">Honduras</common:Name>
+          <common:Description xml:lang="en">Honduras</common:Description>
+          <common:Description xml:lang="fr">Honduras</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL62">
+          <common:Name xml:lang="en">Jamaica</common:Name>
+          <common:Name xml:lang="fr">Jamaïque</common:Name>
+          <common:Description xml:lang="en">Jamaica</common:Description>
+          <common:Description xml:lang="fr">Jamaïque</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL63">
+          <common:Name xml:lang="en">Mexico</common:Name>
+          <common:Name xml:lang="fr">Mexique</common:Name>
+          <common:Description xml:lang="en">Mexico</common:Description>
+          <common:Description xml:lang="fr">Mexique</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL64">
+          <common:Name xml:lang="en">Nicaragua</common:Name>
+          <common:Name xml:lang="fr">Nicaragua</common:Name>
+          <common:Description xml:lang="en">Nicaragua</common:Description>
+          <common:Description xml:lang="fr">Nicaragua</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL65">
+          <common:Name xml:lang="en">Pananma</common:Name>
+          <common:Name xml:lang="fr">Panama</common:Name>
+          <common:Description xml:lang="en">Pananma</common:Description>
+          <common:Description xml:lang="fr">Panama</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL66">
+          <common:Name xml:lang="en">Dominican Republic</common:Name>
+          <common:Name xml:lang="fr">République dominicaine</common:Name>
+          <common:Description xml:lang="en">Dominican Republic</common:Description>
+          <common:Description xml:lang="fr">République dominicaine</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL67">
+          <common:Name xml:lang="en">Saint Kitts and Nevis</common:Name>
+          <common:Name xml:lang="fr">Saint Kitts et Nevis</common:Name>
+          <common:Description xml:lang="en">Saint Kitts and Nevis</common:Description>
+          <common:Description xml:lang="fr">Saint Kitts et Nevis</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL68">
+          <common:Name xml:lang="en">Saint Lucia</common:Name>
+          <common:Name xml:lang="fr">Sainte-Lucie</common:Name>
+          <common:Description xml:lang="en">Saint Lucia</common:Description>
+          <common:Description xml:lang="fr">Sainte-Lucie</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL69">
+          <common:Name xml:lang="en">Saint Vincent and the Grenadines</common:Name>
+          <common:Name xml:lang="fr">Saint-Vincent et les Grenadines</common:Name>
+          <common:Description xml:lang="en">Saint Vincent and the Grenadines</common:Description>
+          <common:Description xml:lang="fr">Saint-Vincent et les Grenadines</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL70">
+          <common:Name xml:lang="en">Trinidad and Tobago</common:Name>
+          <common:Name xml:lang="fr">Trinidad-et-Tobago</common:Name>
+          <common:Description xml:lang="en">Trinidad and Tobago</common:Description>
+          <common:Description xml:lang="fr">Trinidad-et-Tobago</common:Description>
+          <structure:Parent>
+            <Ref id="SL059" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL71">
+          <common:Name xml:lang="en">Argentina</common:Name>
+          <common:Name xml:lang="fr">Argentine</common:Name>
+          <common:Description xml:lang="en">Argentina</common:Description>
+          <common:Description xml:lang="fr">Argentine</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL72">
+          <common:Name xml:lang="en">Bolivia</common:Name>
+          <common:Name xml:lang="fr">Bolivie</common:Name>
+          <common:Description xml:lang="en">Bolivia</common:Description>
+          <common:Description xml:lang="fr">Bolivie</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL73">
+          <common:Name xml:lang="en">Brazil</common:Name>
+          <common:Name xml:lang="fr">Brésil</common:Name>
+          <common:Description xml:lang="en">Brazil</common:Description>
+          <common:Description xml:lang="fr">Brésil</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL74">
+          <common:Name xml:lang="en">Chile</common:Name>
+          <common:Name xml:lang="fr">Chili</common:Name>
+          <common:Description xml:lang="en">Chile</common:Description>
+          <common:Description xml:lang="fr">Chili</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL75">
+          <common:Name xml:lang="en">Colombia</common:Name>
+          <common:Name xml:lang="fr">Colombie</common:Name>
+          <common:Description xml:lang="en">Colombia</common:Description>
+          <common:Description xml:lang="fr">Colombie</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL76">
+          <common:Name xml:lang="en">Ecuador</common:Name>
+          <common:Name xml:lang="fr">Équateur</common:Name>
+          <common:Description xml:lang="en">Ecuador</common:Description>
+          <common:Description xml:lang="fr">Équateur</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL77">
+          <common:Name xml:lang="en">Guyana</common:Name>
+          <common:Name xml:lang="fr">Guyana</common:Name>
+          <common:Description xml:lang="en">Guyana</common:Description>
+          <common:Description xml:lang="fr">Guyana</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL78">
+          <common:Name xml:lang="en">Paraguay</common:Name>
+          <common:Name xml:lang="fr">Paraguay</common:Name>
+          <common:Description xml:lang="en">Paraguay</common:Description>
+          <common:Description xml:lang="fr">Paraguay</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL79">
+          <common:Name xml:lang="en">Peru</common:Name>
+          <common:Name xml:lang="fr">Pérou</common:Name>
+          <common:Description xml:lang="en">Peru</common:Description>
+          <common:Description xml:lang="fr">Pérou</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL80">
+          <common:Name xml:lang="en">Suriname</common:Name>
+          <common:Name xml:lang="fr">Suriname</common:Name>
+          <common:Description xml:lang="en">Suriname</common:Description>
+          <common:Description xml:lang="fr">Suriname</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL81">
+          <common:Name xml:lang="en">Uruguay</common:Name>
+          <common:Name xml:lang="fr">Uruguay</common:Name>
+          <common:Description xml:lang="en">Uruguay</common:Description>
+          <common:Description xml:lang="fr">Uruguay</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="SSL82">
+          <common:Name xml:lang="en">Venezuela</common:Name>
+          <common:Name xml:lang="fr">Venezuela</common:Name>
+          <common:Description xml:lang="en">Venezuela</common:Description>
+          <common:Description xml:lang="fr">Venezuela</common:Description>
+          <structure:Parent>
+            <Ref id="SL060" />
+          </structure:Parent>
+        </structure:Code>
+      </structure:Codelist>
+    </structure:Codelists>
+  </message:Structures>
+</message:Structure>

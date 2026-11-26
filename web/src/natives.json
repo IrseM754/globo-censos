@@ -571,6 +571,19 @@
    "unranked": []
   }
  },
+ "luxembourg/statec_lustat": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Luxembourg"
+   ],
+   "neutral": [
+    "APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "monaco/imsee_census2025": {
   "citizenship_country": {
    "foreign_only": false,

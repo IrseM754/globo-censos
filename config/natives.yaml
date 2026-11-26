@@ -143,6 +143,8 @@ sources:
     citizenship_country: {native: ["Denmark"]}
   danmark/dst_bef5:
     country_of_birth: {native: ["Denmark"]}
+  luxembourg/statec_lustat:   # STATEC LUSTAT DF_B1113, population by nationality on 1 Jan 2026 (Q58)
+    citizenship_country: {native: ["Luxembourg"], neutral: ["APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE"]}
   island/hagstofa:
     country_of_birth: {native: ["Iceland"]}
     citizenship_country: {native: ["Iceland"]}

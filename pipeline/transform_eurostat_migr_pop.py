@@ -28,7 +28,9 @@ RESIDUALS = ["RNC", "STLS", "OTH", "UNK"]
 VERSION = "NUTS2024"
 # Countries downloaded for one dataset only: the other one comes from the national office (same reference date),
 # so here they get the explicit `no data` row like every uncovered country.
-SKIP = {"migr_pop1ctz": {"SI"}}   # SI citizenship: SURS 05E1008S (transform_surs_slovenia_register.py)
+# SI citizenship: SURS 05E1008S (transform_surs_slovenia_register.py); LU citizenship: STATEC DF_B1113, 1 Jan 2026
+# (transform_statec_luxembourg.py), newer than Eurostat's year.
+SKIP = {"migr_pop1ctz": {"SI", "LU"}}
 
 
 def raw_path(dataset: str) -> Path:
