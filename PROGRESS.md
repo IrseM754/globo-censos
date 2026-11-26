@@ -811,3 +811,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Polonia**: solo investigada; la API pública de la UdSC (`migracje.gov.pl/wp-json/udscmap/v1/`, documentos de residencia en vigor por oficina de voivodato y país) está anotada en su línea para retomarla. No cuenta como tarea hecha.
 - Sin verificación visual en el navegador (datos comprobados en los ficheros de modo regenerados de `web/public/dev/`). Validador verde en cada commit, pytest 278/278. Sin preguntas nuevas.
 - Siguiente: Polonia (UdSC), Hungría, Rumanía, Bulgaria, Croacia, Eslovenia, Lituania; Finlandia/Estonia/Letonia; Luxemburgo/Malta/Liechtenstein/Chipre; Canadá (Fase 0c).
+
+### 2026-11-26 05:52–06:55 — turno nocturno (Fase 0c: Polonia, Hungría; Q67)
+- Sin respuestas nuevas en QUESTIONS.md. No había tareas «EN CURSO (sesión interactiva)» ni cambios sin commit (solo `.claude/launch.json`, que no es de este turno).
+- **Polonia** (`6655c4e`): descargado el stock diario de la Oficina de Extranjeros (UdSC, API pública, CC0) de documentos de residencia en vigor por ciudadanía y voivodato, a 26 nov 2026 (2 296 608). Excluye la protección temporal y los registros de ciudadanos UE → **Q67**, Polonia BLOQUEADA (aviso enviado).
+- **Hungría** (`5b573d5`): KSH no publica nada más nuevo por región; nacionalidad y país de nacimiento nacionales a 1 ene 2025 de Eurostat (migr_pop1ctz/migr_pop3ctb), con scripts genéricos reutilizables para otros países (lista `COUNTRIES`). Corregido de paso: faltaba la sonda de `polska/udsc_statuses` en `update_checks.yaml` (el test de cobertura fallaba tras el commit de Polonia; arreglado en el de Hungría).
+- Validador verde, pytest 280/280, web tests OK. Sin verificación visual en el navegador (comprobado en los ficheros de modo regenerados de `web/public/dev/europe_NUTS0/`).
+- Siguiente: Rumanía, Bulgaria, Croacia, Eslovenia, Lituania (mirar la oficina nacional; si nada más nuevo, añadirlos a `download_eurostat_migr_pop.py`); Finlandia/Estonia/Letonia; Luxemburgo/Malta/Liechtenstein/Chipre; Canadá (Fase 0c).
