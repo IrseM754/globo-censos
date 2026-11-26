@@ -104,7 +104,11 @@ candidates:
     status: done
     searched: statistik.at population stock pages and the OGD portal data.statistik.gv.at (2026-11-26); OGD has no citizenship stock by municipality, the 2026 workbook is the newest (published 29 Jun 2026)
   - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
-  - {country: EL, modes: [birthplace, nationality], source: "ELSTAT estimates or registers newer than the 2021 census", status: unknown}
+  - country: EL
+    modes: [birthplace, nationality]
+    source: "ELSTAT, Population and Housing Census 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3) stays the newest breakdown by country"
+    status: none-newer
+    searched: "2026-11-26: ELSTAT annual population estimates (1 Jan 2025, released Dec 2025) give NUTS 2 regions by sex and age only, no citizenship or country of birth; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Greece as a whole in a few broad overlapping groups (EU27, EFTA, candidate countries, non-EU27, reporting country), not countries; Greece has no population register by citizenship"
   - country: "NO"
     modes: [nationality]
     source: SSB StatBank table 11366, population by citizenship (M)
