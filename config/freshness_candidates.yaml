@@ -214,6 +214,37 @@ candidates:
     status: done
     foreign_only: true
     searched: "ČSÚ local open data catalogue (lkod_ld.seznam, 2026-11-26): the newest edition of 290038 is 2024 (290038r25, modified 2 Jul 2025); no 2025 edition yet (catalogue record for 2025 empty). Czech citizens by region: nothing newer than the 2021 census, which stays as the whole-population variant"
+  - country: LI
+    modes: [nationality]
+    source: "Amt für Statistik Liechtenstein, Bevölkerungsstand 31. Dezember, table 2.1.5 (permanent population by citizenship and municipality)"
+    url: https://www.statistikportal.li/de/themen/bevoelkerung/bevoelkerungsstand
+    published: 2026-09-25
+    reference: 2025-12-31
+    level: country, municipalities (11)
+    status: done
+    searched: "statistikportal.li release page (2026-11-26): the final December 2025 tables are the newest; the workbook has no country of birth (birthplace stays the 2021 census)"
+  - country: MT
+    modes: [birthplace, nationality]
+    source: "NSO Malta, World Population Day release NR 120/2026 (population at end 2025)"
+    url: https://nso.gov.mt/world-population-day-11-july-2026/
+    reference: 2025-12-31
+    status: todo
+    searched: "2026-11-26: nso.gov.mt answers scripts with HTTP 403 (pages and PDFs), not bypassed; Eurostat migr_pop1ctz / migr_pop3ctb have no breakdown for MT. To check by hand whether the release has citizenship by country"
+  - country: IM
+    modes: [birthplace, nationality, ethnicity, language, religion]
+    source: "Isle of Man Government, interim Census 2026 (census night 26 April 2026)"
+    url: https://www.gov.im/news/2026/may/22/households-must-complete-and-return-their-census-form/
+    reference: 2026-04-26
+    status: unknown
+    searched: "2026-11-26: no results published yet (the 2021 report came eight months after census night); the 2021 census stays"
+  - country: FO
+    modes: [birthplace, nationality]
+    source: "Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026"
+    url: https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01
+    reference: 2026-10-01
+    level: whole Faroe Islands only (no sýslur)
+    status: todo
+    searched: "2026-11-26: Hagstova PxWeb API; needs a whole-Faroe geometry at a level other than the sýslur (QUESTIONS.md Q69)"
   - country: PL
     modes: [nationality]
     source: "UdSC (Office for Foreigners): persons holding a valid residence document, by citizenship and issuing voivode office"

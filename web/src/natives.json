@@ -631,6 +631,17 @@
    "unranked": []
   }
  },
+ "liechtenstein/statistik_bevoelkerungsstand": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Liechtenstein"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "lietuva/lsd_register": {
   "citizenship_country": {
    "foreign_only": false,

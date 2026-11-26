@@ -630,3 +630,12 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante de nacionalidad c
 3. No usarlos (como ahora): censo 2021.
 **Recomendación**: 1 — visible y con su año, sin perder el detalle por país del censo. Se aplicaría igual a Grecia.
 Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en Croacia y Grecia; el censo 2021 sigue siendo la principal.
+
+## Q69 — Islas Feroe: registro mensual 2026 (país de nacimiento y ciudadanía) solo para el conjunto del archipiélago (no bloquea) · ABIERTA · 2026-11-26
+**Contexto**: Feroe se ve hoy con el **censo 2011** por sýsla (6 regiones, nivel ADM1). Hagstova publica en su banco de datos (PxWeb, API pública) el registro de población **mensual hasta octubre de 2026**: IB01041 «Population by birth country» e IB01051 «Population by citizenship» (todos los países), pero **solo para Feroe entero**, sin sýslur ni municipios. Para mostrarlo hace falta un polígono de Feroe entero (unión de las 6 sýslur de OSM, geometría derivada documentada) en otro nivel distinto del ADM1, porque en ADM1 se solaparía con las sýslur; hoy los países «solo ADM1» (Feroe, Andorra, Groenlandia…) se dibujan con ese nivel en todas las opciones de detalle.
+**Opciones**:
+1. Añadir un nivel «país» para Feroe (polígono unido) con el registro 2026 como dato principal del nivel país; con «Newest data» Feroe se vería entero con el dato de 2026 y en «Regions»/«Municipalities» seguiría el censo 2011 por sýsla.
+2. Igual que 1, pero el registro 2026 solo como **variante** (el censo 2011 por sýsla sigue siendo lo que se ve por defecto).
+3. No añadirlo: Feroe se queda con el censo 2011.
+**Recomendación**: 1 — es el dato oficial más nuevo (Q58) y no se reparte nada: cada nivel muestra lo suyo.
+Respuesta:

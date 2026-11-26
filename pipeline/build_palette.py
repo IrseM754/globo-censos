@@ -106,6 +106,9 @@ def variable_of(key: str) -> str:
     return variable[: -len(NATIONAL_SUFFIX)] if variable.endswith(NATIONAL_SUFFIX) else variable
 
 
+ORIGINAL = "original:"
+
+
 def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
     families = cfg["families"]
     variable = variable_of(key)
@@ -113,7 +116,11 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     if not cats:
         raise ValueError(f"{key}: no categories found for sources {mode['sources']}")
     residual_rx = [re.compile(p, re.I) for p in flatten(cfg.get("residual", []) + mode.get("residual", []))]
-    rules = [(re.compile(p, re.I), t) for p, t in flatten(mode.get("rules", []), pairs=True)]
+    # A pattern starting with "original:" matches the category name as published instead of its English name
+    # (to tell apart sources whose English names coincide, e.g. "Schweiz" of Liechtenstein, foreign there, and
+    # "Switzerland" of the Swiss register, native there).
+    rules = [(re.compile(p.removeprefix(ORIGINAL), re.I), t, p.startswith(ORIGINAL))
+             for p, t in flatten(mode.get("rules", []), pairs=True)]
     search = mode.get("match", "full") == "search"
 
     def hit(rx: re.Pattern, names: tuple[str, ...], use_search: bool) -> bool:
@@ -127,7 +134,7 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             residual.append(cat)
             continue
         names = (en or cat,)
-        target = next((t for rx, t in rules if hit(rx, names, search)), mode.get("default"))
+        target = next((t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)), mode.get("default"))
         if target is None:
             errors.append(f"{key}: no rule for category {cat!r}")
         elif not HEX.fullmatch(target) and target not in families:

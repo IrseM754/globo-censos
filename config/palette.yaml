@@ -729,10 +729,13 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
   culture__citizenship_country__national:   # Hungary (Eurostat migr_pop1ctz), Ireland (PEA25), Portugal, Luxembourg (STATEC), Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023]
+    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023, liechtenstein/statistik_bevoelkerungsstand]
     residual: ["Stateless persons and foreigners with no indication of nationality", "Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown", "Citizenship unknown"]
     rules:
       - *insee_rules
+      # Amt für Statistik Liechtenstein (German names; "Schweiz" is foreign there, unlike "Switzerland" of the Swiss register)
+      - - ["original:Liechtenstein", home]
+        - ["original:Schweiz|Lettland|Irland|Estland|Zypern|Luxemburg|Finnland|Andorra", europe]   # German names of countries that are "home" of other national sources
       # STATEC DF_B1113 (Luxembourg): English names of its code list as published
       - - ["Luxembourg", home]
         - ["State of Eritrea|Comoros( .the.)?|Democratic Republic of Congo", africa]

@@ -1042,11 +1042,11 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2025",
+     "kind": "population register (Office of Statistics), 31 Dec",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+     "source_id": "liechtenstein/statistik_bevoelkerungsstand",
+     "levels": "LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1)"
     }
    ]
   },
