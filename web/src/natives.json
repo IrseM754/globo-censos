@@ -573,6 +573,19 @@
    "unranked": []
   }
  },
+ "portugal/ine_estimativas": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Portugal"
+   ],
+   "neutral": [
+    "Desconhecido"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

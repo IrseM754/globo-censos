@@ -1,0 +1,2516 @@
+[
+{
+"IndicadorCod": "0006029",
+"IndicadorNome": "Resident population (No.) by Sex, Age group and Nationality (País); Annual - Statistics Portugal, Annual estimates of resident population",
+"Periodic": "Annual",
+"PrimeiroPeriodo": "2008",
+"UltimoPeriodo": "2025",
+"UnidadeMedida": "Number (No.)",
+"Potencia10": "0",
+"PrecisaoDecimal": "0",
+"Lingua": "EN",
+"DataUltimaAtualizacao": "2026-06-22",
+"DataExtracao": "2026-11-26T03:46:19.256Z",
+"Dimensoes": {
+"Descricao_Dim": [
+{
+"dim_num": "1",
+"abrv": "Data reference period",
+"versao": "XXXXX",
+"nota_dsg": "From 2021 onwards, the Annual Resident Population Estimates are based on administrative sources. Until 2020, the Annual Resident Population Estimates are final and based on previous population censuses. The interpretation of the evolution from 2020 to 2021 should take this methodological change into consideration."
+},
+{
+"dim_num": "2",
+"abrv": "Place of residence (Portugal)",
+"versao": "05361"
+},
+{
+"dim_num": "3",
+"abrv": "Sex",
+"versao": "00305"
+},
+{
+"dim_num": "4",
+"abrv": "Age group",
+"versao": "00708"
+},
+{
+"dim_num": "5",
+"abrv": "Nationality (País)",
+"versao": "03517"
+}
+],
+"Categoria_Dim": [
+{
+"Dim_Num1_S7A2008": [
+{
+"dim_num": "1",
+"cat_id": "S7A2008",
+"categ_cod": "S7A2008",
+"categ_dsg": "2008",
+"categ_ord": "20080101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2009": [
+{
+"dim_num": "1",
+"cat_id": "S7A2009",
+"categ_cod": "S7A2009",
+"categ_dsg": "2009",
+"categ_ord": "20090101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2010": [
+{
+"dim_num": "1",
+"cat_id": "S7A2010",
+"categ_cod": "S7A2010",
+"categ_dsg": "2010",
+"categ_ord": "20100101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2011": [
+{
+"dim_num": "1",
+"cat_id": "S7A2011",
+"categ_cod": "S7A2011",
+"categ_dsg": "2011",
+"categ_ord": "20110101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2012": [
+{
+"dim_num": "1",
+"cat_id": "S7A2012",
+"categ_cod": "S7A2012",
+"categ_dsg": "2012",
+"categ_ord": "20120101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2013": [
+{
+"dim_num": "1",
+"cat_id": "S7A2013",
+"categ_cod": "S7A2013",
+"categ_dsg": "2013",
+"categ_ord": "20130101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2014": [
+{
+"dim_num": "1",
+"cat_id": "S7A2014",
+"categ_cod": "S7A2014",
+"categ_dsg": "2014",
+"categ_ord": "20140101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2015": [
+{
+"dim_num": "1",
+"cat_id": "S7A2015",
+"categ_cod": "S7A2015",
+"categ_dsg": "2015",
+"categ_ord": "20150101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2016": [
+{
+"dim_num": "1",
+"cat_id": "S7A2016",
+"categ_cod": "S7A2016",
+"categ_dsg": "2016",
+"categ_ord": "20160101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2017": [
+{
+"dim_num": "1",
+"cat_id": "S7A2017",
+"categ_cod": "S7A2017",
+"categ_dsg": "2017",
+"categ_ord": "20170101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2018": [
+{
+"dim_num": "1",
+"cat_id": "S7A2018",
+"categ_cod": "S7A2018",
+"categ_dsg": "2018",
+"categ_ord": "20180101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2019": [
+{
+"dim_num": "1",
+"cat_id": "S7A2019",
+"categ_cod": "S7A2019",
+"categ_dsg": "2019",
+"categ_ord": "20190101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2020": [
+{
+"dim_num": "1",
+"cat_id": "S7A2020",
+"categ_cod": "S7A2020",
+"categ_dsg": "2020",
+"categ_ord": "20200101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2021": [
+{
+"dim_num": "1",
+"cat_id": "S7A2021",
+"categ_cod": "S7A2021",
+"categ_dsg": "2021",
+"categ_ord": "20210101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2022": [
+{
+"dim_num": "1",
+"cat_id": "S7A2022",
+"categ_cod": "S7A2022",
+"categ_dsg": "2022",
+"categ_ord": "20220101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2023": [
+{
+"dim_num": "1",
+"cat_id": "S7A2023",
+"categ_cod": "S7A2023",
+"categ_dsg": "2023",
+"categ_ord": "20230101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2024": [
+{
+"dim_num": "1",
+"cat_id": "S7A2024",
+"categ_cod": "S7A2024",
+"categ_dsg": "2024",
+"categ_ord": "20240101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2025": [
+{
+"dim_num": "1",
+"cat_id": "S7A2025",
+"categ_cod": "S7A2025",
+"categ_dsg": "2025",
+"categ_ord": "20250101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num2_PT": [
+{
+"dim_num": "2",
+"cat_id": "PT",
+"categ_cod": "PT",
+"categ_dsg": "Portugal",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num3_T": [
+{
+"dim_num": "3",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "MF",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num3_1": [
+{
+"dim_num": "3",
+"cat_id": "1",
+"categ_cod": "1",
+"categ_dsg": "M",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num3_2": [
+{
+"dim_num": "3",
+"cat_id": "2",
+"categ_cod": "2",
+"categ_dsg": "F",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_T": [
+{
+"dim_num": "4",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "Total",
+"categ_ord": "10",
+"categ_nivel": "1"
+}
+],
+"Dim_Num4_11": [
+{
+"dim_num": "4",
+"cat_id": "11",
+"categ_cod": "11",
+"categ_dsg": "0 - 4 years",
+"categ_ord": "20",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_12": [
+{
+"dim_num": "4",
+"cat_id": "12",
+"categ_cod": "12",
+"categ_dsg": "5 - 9 years",
+"categ_ord": "80",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_21": [
+{
+"dim_num": "4",
+"cat_id": "21",
+"categ_cod": "21",
+"categ_dsg": "10 - 14 years",
+"categ_ord": "140",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_22": [
+{
+"dim_num": "4",
+"cat_id": "22",
+"categ_cod": "22",
+"categ_dsg": "15 - 19 years",
+"categ_ord": "200",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_31": [
+{
+"dim_num": "4",
+"cat_id": "31",
+"categ_cod": "31",
+"categ_dsg": "20 - 24 years",
+"categ_ord": "260",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_32": [
+{
+"dim_num": "4",
+"cat_id": "32",
+"categ_cod": "32",
+"categ_dsg": "25 - 29 years",
+"categ_ord": "320",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_41": [
+{
+"dim_num": "4",
+"cat_id": "41",
+"categ_cod": "41",
+"categ_dsg": "30 - 34 years",
+"categ_ord": "380",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_42": [
+{
+"dim_num": "4",
+"cat_id": "42",
+"categ_cod": "42",
+"categ_dsg": "35 - 39 years",
+"categ_ord": "440",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_51": [
+{
+"dim_num": "4",
+"cat_id": "51",
+"categ_cod": "51",
+"categ_dsg": "40 - 44 years",
+"categ_ord": "500",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_52": [
+{
+"dim_num": "4",
+"cat_id": "52",
+"categ_cod": "52",
+"categ_dsg": "45 - 49 years",
+"categ_ord": "560",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_61": [
+{
+"dim_num": "4",
+"cat_id": "61",
+"categ_cod": "61",
+"categ_dsg": "50 - 54 years",
+"categ_ord": "620",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_62": [
+{
+"dim_num": "4",
+"cat_id": "62",
+"categ_cod": "62",
+"categ_dsg": "55 - 59 years",
+"categ_ord": "680",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_71": [
+{
+"dim_num": "4",
+"cat_id": "71",
+"categ_cod": "71",
+"categ_dsg": "60 - 64 years",
+"categ_ord": "740",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_72": [
+{
+"dim_num": "4",
+"cat_id": "72",
+"categ_cod": "72",
+"categ_dsg": "65 - 69 years",
+"categ_ord": "800",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_81": [
+{
+"dim_num": "4",
+"cat_id": "81",
+"categ_cod": "81",
+"categ_dsg": "70 - 74 years",
+"categ_ord": "860",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_82": [
+{
+"dim_num": "4",
+"cat_id": "82",
+"categ_cod": "82",
+"categ_dsg": "75 - 79 years",
+"categ_ord": "920",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_91": [
+{
+"dim_num": "4",
+"cat_id": "91",
+"categ_cod": "91",
+"categ_dsg": "80 - 84 years",
+"categ_ord": "980",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_92": [
+{
+"dim_num": "4",
+"cat_id": "92",
+"categ_cod": "92",
+"categ_dsg": "85 and more years",
+"categ_ord": "1040",
+"categ_nivel": "2"
+}
+],
+"Dim_Num5_T": [
+{
+"dim_num": "5",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "Total",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num5_PT": [
+{
+"dim_num": "5",
+"cat_id": "PT",
+"categ_cod": "PT",
+"categ_dsg": "Portugal",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num5_EST": [
+{
+"dim_num": "5",
+"cat_id": "EST",
+"categ_cod": "EST",
+"categ_dsg": "Foreign",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num5_AT": [
+{
+"dim_num": "5",
+"cat_id": "AT",
+"categ_cod": "AT",
+"categ_dsg": "Austria",
+"categ_ord": "4",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BE": [
+{
+"dim_num": "5",
+"cat_id": "BE",
+"categ_cod": "BE",
+"categ_dsg": "Belgium",
+"categ_ord": "5",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BG": [
+{
+"dim_num": "5",
+"cat_id": "BG",
+"categ_cod": "BG",
+"categ_dsg": "Bulgaria",
+"categ_ord": "6",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CY": [
+{
+"dim_num": "5",
+"cat_id": "CY",
+"categ_cod": "CY",
+"categ_dsg": "Cyprus",
+"categ_ord": "7",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CZ": [
+{
+"dim_num": "5",
+"cat_id": "CZ",
+"categ_cod": "CZ",
+"categ_dsg": "Czechia",
+"categ_ord": "8",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DE": [
+{
+"dim_num": "5",
+"cat_id": "DE",
+"categ_cod": "DE",
+"categ_dsg": "Germany",
+"categ_ord": "9",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DK": [
+{
+"dim_num": "5",
+"cat_id": "DK",
+"categ_cod": "DK",
+"categ_dsg": "Denmark",
+"categ_ord": "10",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_EE": [
+{
+"dim_num": "5",
+"cat_id": "EE",
+"categ_cod": "EE",
+"categ_dsg": "Estonia",
+"categ_ord": "11",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ES": [
+{
+"dim_num": "5",
+"cat_id": "ES",
+"categ_cod": "ES",
+"categ_dsg": "Spain",
+"categ_ord": "12",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_FI": [
+{
+"dim_num": "5",
+"cat_id": "FI",
+"categ_cod": "FI",
+"categ_dsg": "Finland",
+"categ_ord": "13",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_FR": [
+{
+"dim_num": "5",
+"cat_id": "FR",
+"categ_cod": "FR",
+"categ_dsg": "France",
+"categ_ord": "14",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GB": [
+{
+"dim_num": "5",
+"cat_id": "GB",
+"categ_cod": "GB",
+"categ_dsg": "United Kingdom of Great Britain and Northern Ireland (the)",
+"categ_ord": "15",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GR": [
+{
+"dim_num": "5",
+"cat_id": "GR",
+"categ_cod": "GR",
+"categ_dsg": "Greece",
+"categ_ord": "16",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_HR": [
+{
+"dim_num": "5",
+"cat_id": "HR",
+"categ_cod": "HR",
+"categ_dsg": "Croatia",
+"categ_ord": "17",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_HU": [
+{
+"dim_num": "5",
+"cat_id": "HU",
+"categ_cod": "HU",
+"categ_dsg": "Hungary",
+"categ_ord": "18",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IE": [
+{
+"dim_num": "5",
+"cat_id": "IE",
+"categ_cod": "IE",
+"categ_dsg": "Ireland",
+"categ_ord": "19",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IT": [
+{
+"dim_num": "5",
+"cat_id": "IT",
+"categ_cod": "IT",
+"categ_dsg": "Italy",
+"categ_ord": "20",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LT": [
+{
+"dim_num": "5",
+"cat_id": "LT",
+"categ_cod": "LT",
+"categ_dsg": "Lithuania",
+"categ_ord": "21",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LU": [
+{
+"dim_num": "5",
+"cat_id": "LU",
+"categ_cod": "LU",
+"categ_dsg": "Luxembourg",
+"categ_ord": "22",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LV": [
+{
+"dim_num": "5",
+"cat_id": "LV",
+"categ_cod": "LV",
+"categ_dsg": "Latvia",
+"categ_ord": "23",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MT": [
+{
+"dim_num": "5",
+"cat_id": "MT",
+"categ_cod": "MT",
+"categ_dsg": "Malta",
+"categ_ord": "24",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NL": [
+{
+"dim_num": "5",
+"cat_id": "NL",
+"categ_cod": "NL",
+"categ_dsg": "Netherlands (Kingdom of the)",
+"categ_ord": "25",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PL": [
+{
+"dim_num": "5",
+"cat_id": "PL",
+"categ_cod": "PL",
+"categ_dsg": "Poland",
+"categ_ord": "26",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_RO": [
+{
+"dim_num": "5",
+"cat_id": "RO",
+"categ_cod": "RO",
+"categ_dsg": "Romania",
+"categ_ord": "27",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SE": [
+{
+"dim_num": "5",
+"cat_id": "SE",
+"categ_cod": "SE",
+"categ_dsg": "Sweden",
+"categ_ord": "28",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SI": [
+{
+"dim_num": "5",
+"cat_id": "SI",
+"categ_cod": "SI",
+"categ_dsg": "Slovenia",
+"categ_ord": "29",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SK": [
+{
+"dim_num": "5",
+"cat_id": "SK",
+"categ_cod": "SK",
+"categ_dsg": "Slovakia",
+"categ_ord": "30",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ex_XCS": [
+{
+"dim_num": "5",
+"cat_id": "ex_XCS",
+"categ_cod": "ex_XCS",
+"categ_dsg": "Former Czechoslovakia",
+"categ_ord": "31",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AD": [
+{
+"dim_num": "5",
+"cat_id": "AD",
+"categ_cod": "AD",
+"categ_dsg": "Andorra",
+"categ_ord": "32",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AE": [
+{
+"dim_num": "5",
+"cat_id": "AE",
+"categ_cod": "AE",
+"categ_dsg": "United Arab Emirates (the)",
+"categ_ord": "33",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AF": [
+{
+"dim_num": "5",
+"cat_id": "AF",
+"categ_cod": "AF",
+"categ_dsg": "Afghanistan",
+"categ_ord": "34",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AG": [
+{
+"dim_num": "5",
+"cat_id": "AG",
+"categ_cod": "AG",
+"categ_dsg": "Antigua and Barbuda",
+"categ_ord": "35",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AL": [
+{
+"dim_num": "5",
+"cat_id": "AL",
+"categ_cod": "AL",
+"categ_dsg": "Albania",
+"categ_ord": "36",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AM": [
+{
+"dim_num": "5",
+"cat_id": "AM",
+"categ_cod": "AM",
+"categ_dsg": "Armenia",
+"categ_ord": "37",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AO": [
+{
+"dim_num": "5",
+"cat_id": "AO",
+"categ_cod": "AO",
+"categ_dsg": "Angola",
+"categ_ord": "38",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AR": [
+{
+"dim_num": "5",
+"cat_id": "AR",
+"categ_cod": "AR",
+"categ_dsg": "Argentina",
+"categ_ord": "39",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AU": [
+{
+"dim_num": "5",
+"cat_id": "AU",
+"categ_cod": "AU",
+"categ_dsg": "Australia",
+"categ_ord": "40",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_AZ": [
+{
+"dim_num": "5",
+"cat_id": "AZ",
+"categ_cod": "AZ",
+"categ_dsg": "Azerbaijan",
+"categ_ord": "41",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BA": [
+{
+"dim_num": "5",
+"cat_id": "BA",
+"categ_cod": "BA",
+"categ_dsg": "Bosnia and Herzegovina",
+"categ_ord": "42",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BB": [
+{
+"dim_num": "5",
+"cat_id": "BB",
+"categ_cod": "BB",
+"categ_dsg": "Barbados",
+"categ_ord": "43",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BD": [
+{
+"dim_num": "5",
+"cat_id": "BD",
+"categ_cod": "BD",
+"categ_dsg": "Bangladesh",
+"categ_ord": "44",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BF": [
+{
+"dim_num": "5",
+"cat_id": "BF",
+"categ_cod": "BF",
+"categ_dsg": "Burkina Faso",
+"categ_ord": "45",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BH": [
+{
+"dim_num": "5",
+"cat_id": "BH",
+"categ_cod": "BH",
+"categ_dsg": "Bahrain",
+"categ_ord": "46",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BI": [
+{
+"dim_num": "5",
+"cat_id": "BI",
+"categ_cod": "BI",
+"categ_dsg": "Burundi",
+"categ_ord": "47",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BJ": [
+{
+"dim_num": "5",
+"cat_id": "BJ",
+"categ_cod": "BJ",
+"categ_dsg": "Benin",
+"categ_ord": "48",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BN": [
+{
+"dim_num": "5",
+"cat_id": "BN",
+"categ_cod": "BN",
+"categ_dsg": "Brunei Darussalam",
+"categ_ord": "49",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BO": [
+{
+"dim_num": "5",
+"cat_id": "BO",
+"categ_cod": "BO",
+"categ_dsg": "Bolivia (Plurinational State of)",
+"categ_ord": "50",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BR": [
+{
+"dim_num": "5",
+"cat_id": "BR",
+"categ_cod": "BR",
+"categ_dsg": "Brazil",
+"categ_ord": "51",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BS": [
+{
+"dim_num": "5",
+"cat_id": "BS",
+"categ_cod": "BS",
+"categ_dsg": "Bahamas (the)",
+"categ_ord": "52",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BT": [
+{
+"dim_num": "5",
+"cat_id": "BT",
+"categ_cod": "BT",
+"categ_dsg": "Bhutan",
+"categ_ord": "53",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BW": [
+{
+"dim_num": "5",
+"cat_id": "BW",
+"categ_cod": "BW",
+"categ_dsg": "Botswana",
+"categ_ord": "54",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BY": [
+{
+"dim_num": "5",
+"cat_id": "BY",
+"categ_cod": "BY",
+"categ_dsg": "Belarus",
+"categ_ord": "55",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_BZ": [
+{
+"dim_num": "5",
+"cat_id": "BZ",
+"categ_cod": "BZ",
+"categ_dsg": "Belize",
+"categ_ord": "56",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CA": [
+{
+"dim_num": "5",
+"cat_id": "CA",
+"categ_cod": "CA",
+"categ_dsg": "Canada",
+"categ_ord": "57",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CD": [
+{
+"dim_num": "5",
+"cat_id": "CD",
+"categ_cod": "CD",
+"categ_dsg": "Congo (the Democratic Republic of the)",
+"categ_ord": "58",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CF": [
+{
+"dim_num": "5",
+"cat_id": "CF",
+"categ_cod": "CF",
+"categ_dsg": "Central African Republic (the)",
+"categ_ord": "59",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CG": [
+{
+"dim_num": "5",
+"cat_id": "CG",
+"categ_cod": "CG",
+"categ_dsg": "Congo (the)",
+"categ_ord": "60",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CH": [
+{
+"dim_num": "5",
+"cat_id": "CH",
+"categ_cod": "CH",
+"categ_dsg": "Switzerland",
+"categ_ord": "61",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CI": [
+{
+"dim_num": "5",
+"cat_id": "CI",
+"categ_cod": "CI",
+"categ_dsg": "Côte d'Ivoire",
+"categ_ord": "62",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CL": [
+{
+"dim_num": "5",
+"cat_id": "CL",
+"categ_cod": "CL",
+"categ_dsg": "Chile",
+"categ_ord": "63",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CM": [
+{
+"dim_num": "5",
+"cat_id": "CM",
+"categ_cod": "CM",
+"categ_dsg": "Cameroon",
+"categ_ord": "64",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CN": [
+{
+"dim_num": "5",
+"cat_id": "CN",
+"categ_cod": "CN",
+"categ_dsg": "China",
+"categ_ord": "65",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CO": [
+{
+"dim_num": "5",
+"cat_id": "CO",
+"categ_cod": "CO",
+"categ_dsg": "Colombia",
+"categ_ord": "66",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CR": [
+{
+"dim_num": "5",
+"cat_id": "CR",
+"categ_cod": "CR",
+"categ_dsg": "Costa Rica",
+"categ_ord": "67",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CU": [
+{
+"dim_num": "5",
+"cat_id": "CU",
+"categ_cod": "CU",
+"categ_dsg": "Cuba",
+"categ_ord": "68",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_CV": [
+{
+"dim_num": "5",
+"cat_id": "CV",
+"categ_cod": "CV",
+"categ_dsg": "Cabo Verde",
+"categ_ord": "69",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DJ": [
+{
+"dim_num": "5",
+"cat_id": "DJ",
+"categ_cod": "DJ",
+"categ_dsg": "Djibouti",
+"categ_ord": "70",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DM": [
+{
+"dim_num": "5",
+"cat_id": "DM",
+"categ_cod": "DM",
+"categ_dsg": "Dominica",
+"categ_ord": "71",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DO": [
+{
+"dim_num": "5",
+"cat_id": "DO",
+"categ_cod": "DO",
+"categ_dsg": "Dominican Republic (the)",
+"categ_ord": "72",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_DZ": [
+{
+"dim_num": "5",
+"cat_id": "DZ",
+"categ_cod": "DZ",
+"categ_dsg": "Algeria",
+"categ_ord": "73",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_EC": [
+{
+"dim_num": "5",
+"cat_id": "EC",
+"categ_cod": "EC",
+"categ_dsg": "Ecuador",
+"categ_ord": "74",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_EG": [
+{
+"dim_num": "5",
+"cat_id": "EG",
+"categ_cod": "EG",
+"categ_dsg": "Egypt",
+"categ_ord": "75",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ER": [
+{
+"dim_num": "5",
+"cat_id": "ER",
+"categ_cod": "ER",
+"categ_dsg": "Eritrea",
+"categ_ord": "76",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ET": [
+{
+"dim_num": "5",
+"cat_id": "ET",
+"categ_cod": "ET",
+"categ_dsg": "Ethiopia",
+"categ_ord": "77",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_FJ": [
+{
+"dim_num": "5",
+"cat_id": "FJ",
+"categ_cod": "FJ",
+"categ_dsg": "Fiji",
+"categ_ord": "78",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_FM": [
+{
+"dim_num": "5",
+"cat_id": "FM",
+"categ_cod": "FM",
+"categ_dsg": "Micronesia (Federated States of)",
+"categ_ord": "79",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GA": [
+{
+"dim_num": "5",
+"cat_id": "GA",
+"categ_cod": "GA",
+"categ_dsg": "Gabon",
+"categ_ord": "80",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GD": [
+{
+"dim_num": "5",
+"cat_id": "GD",
+"categ_cod": "GD",
+"categ_dsg": "Grenada",
+"categ_ord": "81",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GE": [
+{
+"dim_num": "5",
+"cat_id": "GE",
+"categ_cod": "GE",
+"categ_dsg": "Georgia",
+"categ_ord": "82",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GH": [
+{
+"dim_num": "5",
+"cat_id": "GH",
+"categ_cod": "GH",
+"categ_dsg": "Ghana",
+"categ_ord": "83",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GM": [
+{
+"dim_num": "5",
+"cat_id": "GM",
+"categ_cod": "GM",
+"categ_dsg": "Gambia (the)",
+"categ_ord": "84",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GN": [
+{
+"dim_num": "5",
+"cat_id": "GN",
+"categ_cod": "GN",
+"categ_dsg": "Guinea",
+"categ_ord": "85",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GQ": [
+{
+"dim_num": "5",
+"cat_id": "GQ",
+"categ_cod": "GQ",
+"categ_dsg": "Equatorial Guinea",
+"categ_ord": "86",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GT": [
+{
+"dim_num": "5",
+"cat_id": "GT",
+"categ_cod": "GT",
+"categ_dsg": "Guatemala",
+"categ_ord": "87",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GW": [
+{
+"dim_num": "5",
+"cat_id": "GW",
+"categ_cod": "GW",
+"categ_dsg": "Guinea-Bissau",
+"categ_ord": "88",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_GY": [
+{
+"dim_num": "5",
+"cat_id": "GY",
+"categ_cod": "GY",
+"categ_dsg": "Guyana",
+"categ_ord": "89",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_HN": [
+{
+"dim_num": "5",
+"cat_id": "HN",
+"categ_cod": "HN",
+"categ_dsg": "Honduras",
+"categ_ord": "90",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_HT": [
+{
+"dim_num": "5",
+"cat_id": "HT",
+"categ_cod": "HT",
+"categ_dsg": "Haiti",
+"categ_ord": "91",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ID": [
+{
+"dim_num": "5",
+"cat_id": "ID",
+"categ_cod": "ID",
+"categ_dsg": "Indonesia",
+"categ_ord": "92",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IL": [
+{
+"dim_num": "5",
+"cat_id": "IL",
+"categ_cod": "IL",
+"categ_dsg": "Israel",
+"categ_ord": "93",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IN": [
+{
+"dim_num": "5",
+"cat_id": "IN",
+"categ_cod": "IN",
+"categ_dsg": "India",
+"categ_ord": "94",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IQ": [
+{
+"dim_num": "5",
+"cat_id": "IQ",
+"categ_cod": "IQ",
+"categ_dsg": "Iraq",
+"categ_ord": "95",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IR": [
+{
+"dim_num": "5",
+"cat_id": "IR",
+"categ_cod": "IR",
+"categ_dsg": "Iran (Islamic Republic of)",
+"categ_ord": "96",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_IS": [
+{
+"dim_num": "5",
+"cat_id": "IS",
+"categ_cod": "IS",
+"categ_dsg": "Iceland",
+"categ_ord": "97",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_JM": [
+{
+"dim_num": "5",
+"cat_id": "JM",
+"categ_cod": "JM",
+"categ_dsg": "Jamaica",
+"categ_ord": "98",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_JO": [
+{
+"dim_num": "5",
+"cat_id": "JO",
+"categ_cod": "JO",
+"categ_dsg": "Jordan",
+"categ_ord": "99",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_JP": [
+{
+"dim_num": "5",
+"cat_id": "JP",
+"categ_cod": "JP",
+"categ_dsg": "Japan",
+"categ_ord": "100",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KE": [
+{
+"dim_num": "5",
+"cat_id": "KE",
+"categ_cod": "KE",
+"categ_dsg": "Kenya",
+"categ_ord": "101",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KG": [
+{
+"dim_num": "5",
+"cat_id": "KG",
+"categ_cod": "KG",
+"categ_dsg": "Kyrgyzstan",
+"categ_ord": "102",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KH": [
+{
+"dim_num": "5",
+"cat_id": "KH",
+"categ_cod": "KH",
+"categ_dsg": "Cambodia",
+"categ_ord": "103",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KI": [
+{
+"dim_num": "5",
+"cat_id": "KI",
+"categ_cod": "KI",
+"categ_dsg": "Kiribati",
+"categ_ord": "104",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KM": [
+{
+"dim_num": "5",
+"cat_id": "KM",
+"categ_cod": "KM",
+"categ_dsg": "Comoros (the)",
+"categ_ord": "105",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KN": [
+{
+"dim_num": "5",
+"cat_id": "KN",
+"categ_cod": "KN",
+"categ_dsg": "Saint Kitts and Nevis",
+"categ_ord": "106",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KP": [
+{
+"dim_num": "5",
+"cat_id": "KP",
+"categ_cod": "KP",
+"categ_dsg": "Korea (the Democratic People's Republic of)",
+"categ_ord": "107",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KR": [
+{
+"dim_num": "5",
+"cat_id": "KR",
+"categ_cod": "KR",
+"categ_dsg": "Korea (the Republic of)",
+"categ_ord": "108",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KW": [
+{
+"dim_num": "5",
+"cat_id": "KW",
+"categ_cod": "KW",
+"categ_dsg": "Kuwait",
+"categ_ord": "109",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_KZ": [
+{
+"dim_num": "5",
+"cat_id": "KZ",
+"categ_cod": "KZ",
+"categ_dsg": "Kazakhstan",
+"categ_ord": "110",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LA": [
+{
+"dim_num": "5",
+"cat_id": "LA",
+"categ_cod": "LA",
+"categ_dsg": "Lao People's Democratic Republic (the)",
+"categ_ord": "111",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LB": [
+{
+"dim_num": "5",
+"cat_id": "LB",
+"categ_cod": "LB",
+"categ_dsg": "Lebanon",
+"categ_ord": "112",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LC": [
+{
+"dim_num": "5",
+"cat_id": "LC",
+"categ_cod": "LC",
+"categ_dsg": "Saint Lucia",
+"categ_ord": "113",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LI": [
+{
+"dim_num": "5",
+"cat_id": "LI",
+"categ_cod": "LI",
+"categ_dsg": "Liechtenstein",
+"categ_ord": "114",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LK": [
+{
+"dim_num": "5",
+"cat_id": "LK",
+"categ_cod": "LK",
+"categ_dsg": "Sri Lanka",
+"categ_ord": "115",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LR": [
+{
+"dim_num": "5",
+"cat_id": "LR",
+"categ_cod": "LR",
+"categ_dsg": "Liberia",
+"categ_ord": "116",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LS": [
+{
+"dim_num": "5",
+"cat_id": "LS",
+"categ_cod": "LS",
+"categ_dsg": "Lesotho",
+"categ_ord": "117",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_LY": [
+{
+"dim_num": "5",
+"cat_id": "LY",
+"categ_cod": "LY",
+"categ_dsg": "Libya",
+"categ_ord": "118",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MA": [
+{
+"dim_num": "5",
+"cat_id": "MA",
+"categ_cod": "MA",
+"categ_dsg": "Morocco",
+"categ_ord": "119",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MC": [
+{
+"dim_num": "5",
+"cat_id": "MC",
+"categ_cod": "MC",
+"categ_dsg": "Monaco",
+"categ_ord": "120",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MD": [
+{
+"dim_num": "5",
+"cat_id": "MD",
+"categ_cod": "MD",
+"categ_dsg": "Moldova (the Republic of)",
+"categ_ord": "121",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ME": [
+{
+"dim_num": "5",
+"cat_id": "ME",
+"categ_cod": "ME",
+"categ_dsg": "Montenegro",
+"categ_ord": "122",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MG": [
+{
+"dim_num": "5",
+"cat_id": "MG",
+"categ_cod": "MG",
+"categ_dsg": "Madagascar",
+"categ_ord": "123",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MH": [
+{
+"dim_num": "5",
+"cat_id": "MH",
+"categ_cod": "MH",
+"categ_dsg": "Marshall Islands (the)",
+"categ_ord": "124",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MK": [
+{
+"dim_num": "5",
+"cat_id": "MK",
+"categ_cod": "MK",
+"categ_dsg": "North Macedonia",
+"categ_ord": "125",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ML": [
+{
+"dim_num": "5",
+"cat_id": "ML",
+"categ_cod": "ML",
+"categ_dsg": "Mali",
+"categ_ord": "126",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MM": [
+{
+"dim_num": "5",
+"cat_id": "MM",
+"categ_cod": "MM",
+"categ_dsg": "Myanmar",
+"categ_ord": "127",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MN": [
+{
+"dim_num": "5",
+"cat_id": "MN",
+"categ_cod": "MN",
+"categ_dsg": "Mongolia",
+"categ_ord": "128",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MR": [
+{
+"dim_num": "5",
+"cat_id": "MR",
+"categ_cod": "MR",
+"categ_dsg": "Mauritania",
+"categ_ord": "129",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MU": [
+{
+"dim_num": "5",
+"cat_id": "MU",
+"categ_cod": "MU",
+"categ_dsg": "Mauritius",
+"categ_ord": "130",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MV": [
+{
+"dim_num": "5",
+"cat_id": "MV",
+"categ_cod": "MV",
+"categ_dsg": "Maldives",
+"categ_ord": "131",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MW": [
+{
+"dim_num": "5",
+"cat_id": "MW",
+"categ_cod": "MW",
+"categ_dsg": "Malawi",
+"categ_ord": "132",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MX": [
+{
+"dim_num": "5",
+"cat_id": "MX",
+"categ_cod": "MX",
+"categ_dsg": "Mexico",
+"categ_ord": "133",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MY": [
+{
+"dim_num": "5",
+"cat_id": "MY",
+"categ_cod": "MY",
+"categ_dsg": "Malaysia",
+"categ_ord": "134",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_MZ": [
+{
+"dim_num": "5",
+"cat_id": "MZ",
+"categ_cod": "MZ",
+"categ_dsg": "Mozambique",
+"categ_ord": "135",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NA": [
+{
+"dim_num": "5",
+"cat_id": "NA",
+"categ_cod": "NA",
+"categ_dsg": "Namibia",
+"categ_ord": "136",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NE": [
+{
+"dim_num": "5",
+"cat_id": "NE",
+"categ_cod": "NE",
+"categ_dsg": "Niger (the)",
+"categ_ord": "137",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NG": [
+{
+"dim_num": "5",
+"cat_id": "NG",
+"categ_cod": "NG",
+"categ_dsg": "Nigeria",
+"categ_ord": "138",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NI": [
+{
+"dim_num": "5",
+"cat_id": "NI",
+"categ_cod": "NI",
+"categ_dsg": "Nicaragua",
+"categ_ord": "139",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NO": [
+{
+"dim_num": "5",
+"cat_id": "NO",
+"categ_cod": "NO",
+"categ_dsg": "Norway",
+"categ_ord": "140",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NP": [
+{
+"dim_num": "5",
+"cat_id": "NP",
+"categ_cod": "NP",
+"categ_dsg": "Nepal",
+"categ_ord": "141",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NR": [
+{
+"dim_num": "5",
+"cat_id": "NR",
+"categ_cod": "NR",
+"categ_dsg": "Nauru",
+"categ_ord": "142",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_NZ": [
+{
+"dim_num": "5",
+"cat_id": "NZ",
+"categ_cod": "NZ",
+"categ_dsg": "New Zealand",
+"categ_ord": "143",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_OM": [
+{
+"dim_num": "5",
+"cat_id": "OM",
+"categ_cod": "OM",
+"categ_dsg": "Oman",
+"categ_ord": "144",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PA": [
+{
+"dim_num": "5",
+"cat_id": "PA",
+"categ_cod": "PA",
+"categ_dsg": "Panama",
+"categ_ord": "145",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PE": [
+{
+"dim_num": "5",
+"cat_id": "PE",
+"categ_cod": "PE",
+"categ_dsg": "Peru",
+"categ_ord": "146",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PG": [
+{
+"dim_num": "5",
+"cat_id": "PG",
+"categ_cod": "PG",
+"categ_dsg": "Papua New Guinea",
+"categ_ord": "147",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PH": [
+{
+"dim_num": "5",
+"cat_id": "PH",
+"categ_cod": "PH",
+"categ_dsg": "Philippines (the)",
+"categ_ord": "148",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PK": [
+{
+"dim_num": "5",
+"cat_id": "PK",
+"categ_cod": "PK",
+"categ_dsg": "Pakistan",
+"categ_ord": "149",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PS": [
+{
+"dim_num": "5",
+"cat_id": "PS",
+"categ_cod": "PS",
+"categ_dsg": "Palestine, State of",
+"categ_ord": "150",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PW": [
+{
+"dim_num": "5",
+"cat_id": "PW",
+"categ_cod": "PW",
+"categ_dsg": "Palau",
+"categ_ord": "151",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_PY": [
+{
+"dim_num": "5",
+"cat_id": "PY",
+"categ_cod": "PY",
+"categ_dsg": "Paraguay",
+"categ_ord": "152",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_QA": [
+{
+"dim_num": "5",
+"cat_id": "QA",
+"categ_cod": "QA",
+"categ_dsg": "Qatar",
+"categ_ord": "153",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_RS": [
+{
+"dim_num": "5",
+"cat_id": "RS",
+"categ_cod": "RS",
+"categ_dsg": "Serbia",
+"categ_ord": "154",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_RU": [
+{
+"dim_num": "5",
+"cat_id": "RU",
+"categ_cod": "RU",
+"categ_dsg": "Russian Federation (the)",
+"categ_ord": "155",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_RW": [
+{
+"dim_num": "5",
+"cat_id": "RW",
+"categ_cod": "RW",
+"categ_dsg": "Rwanda",
+"categ_ord": "156",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SA": [
+{
+"dim_num": "5",
+"cat_id": "SA",
+"categ_cod": "SA",
+"categ_dsg": "Saudi Arabia",
+"categ_ord": "157",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SB": [
+{
+"dim_num": "5",
+"cat_id": "SB",
+"categ_cod": "SB",
+"categ_dsg": "Solomon Islands",
+"categ_ord": "158",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SC": [
+{
+"dim_num": "5",
+"cat_id": "SC",
+"categ_cod": "SC",
+"categ_dsg": "Seychelles",
+"categ_ord": "159",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SD": [
+{
+"dim_num": "5",
+"cat_id": "SD",
+"categ_cod": "SD",
+"categ_dsg": "Sudan (the)",
+"categ_ord": "160",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SG": [
+{
+"dim_num": "5",
+"cat_id": "SG",
+"categ_cod": "SG",
+"categ_dsg": "Singapore",
+"categ_ord": "161",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SL": [
+{
+"dim_num": "5",
+"cat_id": "SL",
+"categ_cod": "SL",
+"categ_dsg": "Sierra Leone",
+"categ_ord": "162",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SM": [
+{
+"dim_num": "5",
+"cat_id": "SM",
+"categ_cod": "SM",
+"categ_dsg": "San Marino",
+"categ_ord": "163",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SN": [
+{
+"dim_num": "5",
+"cat_id": "SN",
+"categ_cod": "SN",
+"categ_dsg": "Senegal",
+"categ_ord": "164",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SO": [
+{
+"dim_num": "5",
+"cat_id": "SO",
+"categ_cod": "SO",
+"categ_dsg": "Somalia",
+"categ_ord": "165",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SR": [
+{
+"dim_num": "5",
+"cat_id": "SR",
+"categ_cod": "SR",
+"categ_dsg": "Suriname",
+"categ_ord": "166",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SS": [
+{
+"dim_num": "5",
+"cat_id": "SS",
+"categ_cod": "SS",
+"categ_dsg": "South Sudan",
+"categ_ord": "167",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ST": [
+{
+"dim_num": "5",
+"cat_id": "ST",
+"categ_cod": "ST",
+"categ_dsg": "Sao Tome and Principe",
+"categ_ord": "168",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SV": [
+{
+"dim_num": "5",
+"cat_id": "SV",
+"categ_cod": "SV",
+"categ_dsg": "El Salvador",
+"categ_ord": "169",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SY": [
+{
+"dim_num": "5",
+"cat_id": "SY",
+"categ_cod": "SY",
+"categ_dsg": "Syrian Arab Republic (the)",
+"categ_ord": "170",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_SZ": [
+{
+"dim_num": "5",
+"cat_id": "SZ",
+"categ_cod": "SZ",
+"categ_dsg": "Eswatini",
+"categ_ord": "171",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TD": [
+{
+"dim_num": "5",
+"cat_id": "TD",
+"categ_cod": "TD",
+"categ_dsg": "Chad",
+"categ_ord": "172",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TG": [
+{
+"dim_num": "5",
+"cat_id": "TG",
+"categ_cod": "TG",
+"categ_dsg": "Togo",
+"categ_ord": "173",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TH": [
+{
+"dim_num": "5",
+"cat_id": "TH",
+"categ_cod": "TH",
+"categ_dsg": "Thailand",
+"categ_ord": "174",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TJ": [
+{
+"dim_num": "5",
+"cat_id": "TJ",
+"categ_cod": "TJ",
+"categ_dsg": "Tajikistan",
+"categ_ord": "175",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TL": [
+{
+"dim_num": "5",
+"cat_id": "TL",
+"categ_cod": "TL",
+"categ_dsg": "Timor-Leste",
+"categ_ord": "176",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TM": [
+{
+"dim_num": "5",
+"cat_id": "TM",
+"categ_cod": "TM",
+"categ_dsg": "Turkmenistan",
+"categ_ord": "177",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TN": [
+{
+"dim_num": "5",
+"cat_id": "TN",
+"categ_cod": "TN",
+"categ_dsg": "Tunisia",
+"categ_ord": "178",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TO": [
+{
+"dim_num": "5",
+"cat_id": "TO",
+"categ_cod": "TO",
+"categ_dsg": "Tonga",
+"categ_ord": "179",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TR": [
+{
+"dim_num": "5",
+"cat_id": "TR",
+"categ_cod": "TR",
+"categ_dsg": "Türkiye",
+"categ_ord": "180",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TT": [
+{
+"dim_num": "5",
+"cat_id": "TT",
+"categ_cod": "TT",
+"categ_dsg": "Trinidad and Tobago",
+"categ_ord": "181",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TV": [
+{
+"dim_num": "5",
+"cat_id": "TV",
+"categ_cod": "TV",
+"categ_dsg": "Tuvalu",
+"categ_ord": "182",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_TZ": [
+{
+"dim_num": "5",
+"cat_id": "TZ",
+"categ_cod": "TZ",
+"categ_dsg": "Tanzania the United Republic of",
+"categ_ord": "183",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_UA": [
+{
+"dim_num": "5",
+"cat_id": "UA",
+"categ_cod": "UA",
+"categ_dsg": "Ukraine",
+"categ_ord": "184",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_UG": [
+{
+"dim_num": "5",
+"cat_id": "UG",
+"categ_cod": "UG",
+"categ_dsg": "Uganda",
+"categ_ord": "185",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_US": [
+{
+"dim_num": "5",
+"cat_id": "US",
+"categ_cod": "US",
+"categ_dsg": "United States of America (the)",
+"categ_ord": "186",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_UY": [
+{
+"dim_num": "5",
+"cat_id": "UY",
+"categ_cod": "UY",
+"categ_dsg": "Uruguay",
+"categ_ord": "187",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_UZ": [
+{
+"dim_num": "5",
+"cat_id": "UZ",
+"categ_cod": "UZ",
+"categ_dsg": "Uzbekistan",
+"categ_ord": "188",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_VA": [
+{
+"dim_num": "5",
+"cat_id": "VA",
+"categ_cod": "VA",
+"categ_dsg": "Holy See (the)",
+"categ_ord": "189",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_VC": [
+{
+"dim_num": "5",
+"cat_id": "VC",
+"categ_cod": "VC",
+"categ_dsg": "Saint Vincent and the Grenadines",
+"categ_ord": "190",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_VE": [
+{
+"dim_num": "5",
+"cat_id": "VE",
+"categ_cod": "VE",
+"categ_dsg": "Venezuela (Bolivarian Republic of)",
+"categ_ord": "191",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_VN": [
+{
+"dim_num": "5",
+"cat_id": "VN",
+"categ_cod": "VN",
+"categ_dsg": "Viet Nam",
+"categ_ord": "192",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_VU": [
+{
+"dim_num": "5",
+"cat_id": "VU",
+"categ_cod": "VU",
+"categ_dsg": "Vanuatu",
+"categ_ord": "193",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_WS": [
+{
+"dim_num": "5",
+"cat_id": "WS",
+"categ_cod": "WS",
+"categ_dsg": "Samoa",
+"categ_ord": "194",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_XK": [
+{
+"dim_num": "5",
+"cat_id": "XK",
+"categ_cod": "XK",
+"categ_dsg": "Kosovo",
+"categ_ord": "195",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_YE": [
+{
+"dim_num": "5",
+"cat_id": "YE",
+"categ_cod": "YE",
+"categ_dsg": "Yemen",
+"categ_ord": "196",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ZA": [
+{
+"dim_num": "5",
+"cat_id": "ZA",
+"categ_cod": "ZA",
+"categ_dsg": "South Africa",
+"categ_ord": "197",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ZM": [
+{
+"dim_num": "5",
+"cat_id": "ZM",
+"categ_cod": "ZM",
+"categ_dsg": "Zambia",
+"categ_ord": "198",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ZW": [
+{
+"dim_num": "5",
+"cat_id": "ZW",
+"categ_cod": "ZW",
+"categ_dsg": "Zimbabwe",
+"categ_ord": "199",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ex_SU": [
+{
+"dim_num": "5",
+"cat_id": "ex_SU",
+"categ_cod": "ex_SU",
+"categ_dsg": "Former URSS",
+"categ_ord": "200",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ex_CS": [
+{
+"dim_num": "5",
+"cat_id": "ex_CS",
+"categ_cod": "ex_CS",
+"categ_dsg": "Former Serbia and Montenegro",
+"categ_ord": "201",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_ex_YU": [
+{
+"dim_num": "5",
+"cat_id": "ex_YU",
+"categ_cod": "ex_YU",
+"categ_dsg": "Former Yugoslavia",
+"categ_ord": "202",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_APA": [
+{
+"dim_num": "5",
+"cat_id": "APA",
+"categ_cod": "APA",
+"categ_dsg": "Stateless",
+"categ_ord": "203",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_2ZZ": [
+{
+"dim_num": "5",
+"cat_id": "2ZZ",
+"categ_cod": "2ZZ",
+"categ_dsg": "Other",
+"categ_ord": "204",
+"categ_nivel": "3"
+}
+],
+"Dim_Num5_99": [
+{
+"dim_num": "5",
+"cat_id": "99",
+"categ_cod": "99",
+"categ_dsg": "Unknown",
+"categ_ord": "205",
+"categ_nivel": "2"
+}
+]
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]

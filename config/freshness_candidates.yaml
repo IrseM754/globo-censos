@@ -103,7 +103,14 @@ candidates:
     level: country, NUTS 2, NUTS 3 and every municipality (groups of countries with selected single countries); political districts not drawn
     status: done
     searched: statistik.at population stock pages and the OGD portal data.statistik.gv.at (2026-11-26); OGD has no citizenship stock by municipality, the 2026 workbook is the newest (published 29 Jun 2026)
-  - {country: PT, modes: [nationality], source: "INE estimates; AIMA RIFA (foreign residents by district)", status: unknown, foreign_only: true}
+  - country: PT
+    modes: [nationality]
+    source: "INE (Statistics Portugal), Annual estimates of resident population: indicator 0006029, resident population by sex, age group and nationality (country)"
+    url: https://www.ine.pt/xurl/indx/0006029
+    reference: 2025-12-31
+    level: country only (whole resident population, Portuguese included); regions keep the 2021 census
+    status: done
+    searched: "INE JSON API catalogue (xml_indic.jsp, 2026-11-26): 0006029 is the newest by nationality (2025, published 22 Jun 2026); birthplace in the estimates (0006031) is only Portugal / foreign / unknown, so country of birth keeps the 2021 census; by municipality the newest is 0013219, foreign residents with legal status (AIMA) by nationality, 2023, foreign residents only (candidate for the municipal level)"
   - country: EL
     modes: [birthplace, nationality]
     source: "ELSTAT, Population and Housing Census 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3) stays the newest breakdown by country"

@@ -126,6 +126,8 @@ sources:
   osterreich/statistik_austria_bevstand:   # Statistik Austria population register statistics, 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Österreich"], neutral: ["unbekannt, ungeklärt, staatenlos"]}
     country_of_birth: {native: ["Österreich"], neutral: ["unbekannt"]}
+  portugal/ine_estimativas:   # INE annual estimates of resident population, 31 Dec 2025 (Q58)
+    citizenship_country: {native: ["Portugal"], neutral: ["Desconhecido"]}
   danmark/dst_folk1b:
     citizenship_country: {native: ["Denmark"]}
   danmark/dst_bef5:

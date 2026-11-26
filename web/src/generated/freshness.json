@@ -1318,11 +1318,11 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2025",
+     "kind": "official population estimate (INE), 31 Dec",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (25)"
+     "source_id": "portugal/ine_estimativas",
+     "levels": "NUTS0 (1)"
     }
    ]
   },

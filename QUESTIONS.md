@@ -600,3 +600,12 @@ Opciones:
 Recomendación: B (no se reparte nada: es la cifra publicada sobre la unión exacta de las unidades que cubre).
 Nota: el nombre inglés de «Palästinensische Gebiete» sale de la lista CITIZEN de Eurostat («Palestine*», como en el resto del mapa); el original alemán se ve en el panel.
 Respuesta:
+
+## Q66 — Portugal: ¿país de nacimiento 2025 con solo «Portugal / extranjero / desconocido»? (no bloquea) · ABIERTA · 2026-11-26
+Contexto: la nacionalidad de Portugal ya sale de las **estimaciones anuales de población del INE a 31 dic 2025** (indicador 0006029, toda la población, todas las nacionalidades, solo nivel país). Para el lugar de nacimiento, las mismas estimaciones 2025 (indicador 0006031) solo publican **tres categorías** a nivel país: nacidos en Portugal, nacidos en el extranjero, desconocido. Lo más nuevo con desglose por país de nacimiento sigue siendo el censo 2021 (Eurostat, por NUTS 3). Con la opción «Newest data» (F3), si se añade la de 2025, Portugal se vería en el modo país de nacimiento como un solo polígono con 3 categorías (casi todo «Portugal»), en vez del desglose 2021 por región.
+Opciones:
+- A) No añadirla: el país de nacimiento de Portugal se queda con el censo 2021 (desglose por país y por NUTS 3).
+- B) Añadirla como variable principal a nivel país (2025, 3 categorías); el censo 2021 queda en los niveles regionales y como variante.
+- C) Añadirla solo como variante (seleccionable), sin que sea la principal.
+Recomendación: C (no se pierde el dato más nuevo, pero el mapa por defecto no cambia un desglose por países por uno de 3 categorías).
+Respuesta:
