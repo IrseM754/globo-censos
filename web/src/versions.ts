@@ -27,5 +27,6 @@ export function versionFor(col: VersionedCollection<VersionedFeature>, modeKey: 
 export function visibleFeatures<F extends VersionedFeature>(col: VersionedCollection<F>, modeKey: string): F[] {
   const v = versionFor(col, modeKey);
   if (v === null) return col.features;
-  return col.features.filter((f) => f.properties?.boundary_version === v);
+  // Features without a version (pipeline COMPLEMENTARY_VERSIONS: regions outside NUTS) complete every version.
+  return col.features.filter((f) => f.properties?.boundary_version == null || f.properties.boundary_version === v);
 }

@@ -93,7 +93,10 @@ AREAS: dict[str, dict] = {
     "europe": {
         "files": lambda p: not p.name.startswith(NON_EUROPE),
         "levels": {
-            "NUTS0": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
+            # The whole Faroe Islands (FOADM2026, union of the sýslur) carry the national register (Q69), drawn
+            # with the countries in every mode (COMPLEMENTARY_VERSIONS).
+            "NUTS0": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021"),
+                      ("FOADM2026.geojson", "FOADM2026")],
             "NUTS2": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
             "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
             "LAU": [
@@ -132,6 +135,10 @@ LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.
 OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
+# Files of an overlapping level that complete every version instead of being one (regions outside NUTS): their
+# features carry no `boundary_version` property, so the web draws them in every mode, and their rows do not count
+# for `mode_versions`.
+COMPLEMENTARY_VERSIONS = {"FOADM2026"}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
@@ -309,7 +316,10 @@ def build_level(area: str, level: str) -> Path:
                 feats, part = apply_nuts_partial(feats, part, nuts_partial())
             if overlapping:
                 for f in feats:
-                    f["properties"]["boundary_version"] = version
+                    if version in COMPLEMENTARY_VERSIONS:
+                        f["properties"].pop("boundary_version", None)
+                    else:
+                        f["properties"]["boundary_version"] = version
         parts.append((feats, part))
     # One coverage per simplification: each version of an overlapping level on its own; the
     # complementary files of a level (LAU + merged municipalities + Kosovo) together, so their
@@ -326,7 +336,7 @@ def build_level(area: str, level: str) -> Path:
     gj = {"type": "FeatureCollection", "features": features}
     if overlapping:
         gj["default_version"] = geoms[0][1]
-        gj["mode_versions"] = mode_versions(data)
+        gj["mode_versions"] = mode_versions(data[~data["boundary_version"].astype(str).isin(COMPLEMENTARY_VERSIONS)])
     attach_population(features)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)

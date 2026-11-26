@@ -435,6 +435,26 @@
    "unranked": []
   }
  },
+ "faroe/hagstova_register": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Faroe Islands"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "france/insee_rp2023": {
   "citizenship": {
    "foreign_only": false,

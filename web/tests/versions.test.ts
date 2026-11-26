@@ -24,3 +24,9 @@ test("a single-geometry collection is drawn whole", () => {
   assert.equal(versionFor(single, "culture__ethnicity"), null);
   assert.equal(visibleFeatures(single, "x").length, 1);
 });
+
+test("features without a boundary version complete every version", () => {
+  const withFo = { ...col, features: [...col.features, { properties: { region_id: "FO" } }] };
+  assert.deepEqual(visibleFeatures(withFo, "culture__country_of_birth").map((x) => x.properties.region_id), ["PT191", "FO"]);
+  assert.equal(visibleFeatures(withFo, "culture__ethnicity").length, 3);
+});

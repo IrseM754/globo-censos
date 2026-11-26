@@ -638,4 +638,4 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en 
 2. Igual que 1, pero el registro 2026 solo como **variante** (el censo 2011 por sýsla sigue siendo lo que se ve por defecto).
 3. No añadirlo: Feroe se queda con el censo 2011.
 **Recomendación**: 1 — es el dato oficial más nuevo (Q58) y no se reparte nada: cada nivel muestra lo suyo.
-Respuesta:
+Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe con el registro 2026. **Aplicada** (2026-11-26 noche): polígono FOADM2026 (unión de las sýslur) en el nivel país con nacimiento y ciudadanía de octubre de 2026; las sýslur conservan el censo 2011.

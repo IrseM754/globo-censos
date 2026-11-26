@@ -50,7 +50,7 @@ SOURCE_MD = """# Faroe Islands regions (sýslur) — OpenStreetMap
   Streymoy.
 - **Files** (not versioned; regenerate with `pipeline/download_boundaries_faroe_regions.py`):
 {files}
-- **Transform**: `pipeline/transform_boundaries_faroe_regions.py` -> `data/boundaries/FOSYS2026.*`.
+- **Transform**: `pipeline/transform_boundaries_faroe_regions.py` -> `data/boundaries/FOSYS2026.*` and the whole-Faroe polygon `FOADM2026.*` (union of the sýslur).
 """
 
 

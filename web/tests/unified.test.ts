@@ -45,3 +45,14 @@ test("every configured key is a mode of its area, and every area mode is in its 
   }
   assert.equal(allKindKeys("religion", ["europe", "us"]).length, 2);
 });
+
+test("a feature without boundary version (whole Faroe Islands) is drawn in either version, only where it has a payload", () => {
+  const fo = {
+    props: [{ country: "FO" }],
+    hasData: (k: string) => k === "national",
+    hasPayload: (k: string) => k === "national",
+    versionOf: (k: string) => versions[k] ?? null,
+  };
+  assert.deepEqual(resolveKeys({ ...fo, keys: ["national", "eurostat"] }), ["national"]);
+  assert.deepEqual(resolveKeys({ ...fo, keys: ["eurostat"] }), [null]);
+});

@@ -242,9 +242,9 @@ candidates:
     source: "Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026"
     url: https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01
     reference: 2026-10-01
-    level: whole Faroe Islands only (no sýslur)
-    status: todo
-    searched: "2026-11-26: Hagstova PxWeb API; needs a whole-Faroe geometry at a level other than the sýslur (QUESTIONS.md Q69)"
+    level: whole Faroe Islands only (no sýslur), drawn on a whole-Faroe polygon at the country level (Q69 = 1)
+    status: done
+    searched: "2026-11-26: Hagstova PxWeb API, October 2026 the newest month; the 2011 census stays on the sýslur"
   - country: PL
     modes: [nationality]
     source: "UdSC (Office for Foreigners): persons holding a valid residence document, by citizenship and issuing voivode office"

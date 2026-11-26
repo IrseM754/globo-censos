@@ -193,6 +193,9 @@ sources:
   faroe/hagstova_census2011:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Faroese/Danish", "Dual Faroese/Danish and other"]}
+  faroe/hagstova_register:   # monthly register, whole Faroe Islands (Q69); Faroese hold Danish citizenship
+    country_of_birth: {native: ["Faroe Islands"]}
+    citizenship_country: {native: ["Denmark"]}
   greenland/statgl_bexst8g:
     country_of_birth: {native: ["Greenland"]}
   cyprus/cystat_census2021:

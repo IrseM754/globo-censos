@@ -136,7 +136,7 @@ export function computePaint(
   paint: (payload: ModePayload | null) => Omit<FeaturePaint, "v">,
 ): FeaturePaint[] {
   return payloads.map((props, i) => {
-    if (version !== null && props.boundary_version !== version) return { ...EMPTY_PAINT };
+    if (version !== null && props.boundary_version != null && props.boundary_version !== version) return { ...EMPTY_PAINT };
     return { ...paint(cache.get(i, modeKey, props[modeKey])), v: 1 };
   });
 }

@@ -62,14 +62,17 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   });
   const inVersion = (key: string, i: number): boolean => {
     const v = versionOf(key);
-    return v === null || props[i].boundary_version === v;
+    return v === null || props[i].boundary_version == null || props[i].boundary_version === v;
   };
+  // A feature completing every version (no `boundary_version`: the whole Faroe Islands at the country level) is
+  // drawn only in the modes it has figures for, so it never hides its country's finer regions under "no data".
+  const unversioned = (key: string, i: number): boolean => versionOf(key) !== null && props[i].boundary_version == null;
   for (const members of groups.values()) {
     const chosen =
       keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??
       keys[0];
-    for (const i of members) if (inVersion(chosen, i)) out[i] = chosen;
+    for (const i of members) if (inVersion(chosen, i) && (!unversioned(chosen, i) || hasPayload(chosen, i))) out[i] = chosen;
   }
   return out;
 }

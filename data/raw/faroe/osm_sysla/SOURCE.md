@@ -17,4 +17,4 @@
   - `sysla_3729343.osm.xml` — https://api.openstreetmap.org/api/0.6/relation/3729343/full (2639909 bytes, SHA-256 2d63832f3e8acdd567dac5bb4b7d4fb5e24efb331665e3e9021191c8c46ddf5a)
   - `sysla_3729247.osm.xml` — https://api.openstreetmap.org/api/0.6/relation/3729247/full (2337562 bytes, SHA-256 b090e79549782dd4388e40ba2451535775d28163fa8db63b8c6c092b193e550b)
   - `sysla_3729300.osm.xml` — https://api.openstreetmap.org/api/0.6/relation/3729300/full (1725666 bytes, SHA-256 116f40282fb07b77729210f6137035a7bf9806dc61360bed08f203d0cb1e964a)
-- **Transform**: `pipeline/transform_boundaries_faroe_regions.py` -> `data/boundaries/FOSYS2026.*`.
+- **Transform**: `pipeline/transform_boundaries_faroe_regions.py` -> `data/boundaries/FOSYS2026.*` and the whole-Faroe polygon `FOADM2026.*` (union of the sýslur).

@@ -626,6 +626,13 @@
      "variable": "country_of_birth",
      "source_id": "faroe/hagstova_census2011",
      "levels": "region (6)"
+    },
+    {
+     "years": "2026",
+     "kind": "population register (Statistics Faroe Islands), Oct",
+     "variable": "country_of_birth",
+     "source_id": "faroe/hagstova_register",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -635,6 +642,13 @@
      "variable": "citizenship_country",
      "source_id": "faroe/hagstova_census2011",
      "levels": "region (6)"
+    },
+    {
+     "years": "2026",
+     "kind": "population register (Statistics Faroe Islands), Oct",
+     "variable": "citizenship_country",
+     "source_id": "faroe/hagstova_register",
+     "levels": "NUTS0 (1)"
     }
    ],
    "language": [
