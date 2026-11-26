@@ -1,4 +1,4 @@
-"""Download ACS 5-year tables (Census Bureau Table-Based Summary File) as published.
+"""Download ACS 5-year or 1-year tables (Census Bureau Table-Based Summary File) as published.
 
 The api.census.gov API requires a key (it redirects to missing_key.html), so the bulk
 Summary File downloads are used instead; they need no key. Each table carries ALL
@@ -21,12 +21,19 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-YEAR = 2024  # ACS 5-year 2020-2024
-BASE = f"https://www2.census.gov/programs-surveys/acs/summary_file/{YEAR}/table-based-SF"
-OUT_DIR = ROOT / "data" / "raw" / "eeuu" / f"acs5_{YEAR}"
-COMMON = [f"documentation/Geos{YEAR}5YR.txt", f"documentation/ACS{YEAR}5YR_Table_Shells.txt"]
+PRODUCTS = {5: 2024, 1: 2025}   # product (5-year / 1-year) -> newest release year
 
-SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-Year Estimates {year} (2020-2024), Table-Based Summary File
+
+def paths(product: int) -> tuple[int, str, Path, list[str]]:
+    year = PRODUCTS[product]
+    base = f"https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF"
+    out = ROOT / "data" / "raw" / "eeuu" / f"acs{product}_{year}"
+    common = [f"documentation/Geos{year}{product}YR.txt", f"documentation/ACS{year}{product}YR_Table_Shells.txt"]
+    return year, base, out, common
+
+
+SOURCE_MD = {
+    5: """# U.S. Census Bureau — American Community Survey 5-Year Estimates {year} (2020-2024), Table-Based Summary File
 
 - **Base URL**: {base}/ (`data/5YRData/` and `documentation/`)
 - **Tables downloaded**: {tablas}
@@ -37,12 +44,27 @@ SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-Year Estimat
 - **Levels**: county (priority) and state, both inside each `.dat`; they are separated using `Geos{year}5YR.txt`.
 - **Files**: `acsdt5y{year}-<table>.dat` (data), `Geos{year}5YR.txt` (geographies),
   `ACS{year}5YR_Table_Shells.txt` (official variable labels).
-"""
+- **Use**: counties without a newer 1-year estimate (see `data/raw/eeuu/acs1_2025/`).
+""",
+    1: """# U.S. Census Bureau — American Community Survey 1-Year Estimates {year}, Table-Based Summary File
+
+- **Base URL**: {base}/ (`data/1YRData/` and `documentation/`)
+- **Tables downloaded**: {tablas}
+- **Download date**: {fecha}
+- **Licence**: public domain (U.S. Government Work).
+- **Reference year**: {year} (calendar year {year}, 1-year estimates; released September {next}).
+- **Coverage**: only geographies with 65,000 people or more (every state, the larger counties). Smaller counties keep
+  the 5-year estimates 2020-2024 (`data/raw/eeuu/acs5_2024/`): the newest official figure of each region wins
+  (QUESTIONS.md Q58), with its year and kind shown in the map.
+- **Files**: `acsdt1y{year}-<table>.dat` (data), `Geos{year}1YR.txt` (geographies),
+  `ACS{year}1YR_Table_Shells.txt` (official variable labels).
+""",
+}
 
 
-def fetch(rel: str, dest: Path) -> None:
+def fetch(base: str, rel: str, dest: Path) -> None:
     print(f"Downloading {rel} ...")
-    with requests.get(f"{BASE}/{rel}", stream=True, timeout=300) as r:
+    with requests.get(f"{base}/{rel}", stream=True, timeout=300) as r:
         r.raise_for_status()
         with open(dest, "wb") as fh:
             for chunk in r.iter_content(1 << 20):
@@ -50,20 +72,23 @@ def fetch(rel: str, dest: Path) -> None:
     print(f"  -> {dest.name} ({dest.stat().st_size / 1e6:.1f} MB)")
 
 
-def main(tables: list[str]) -> int:
+def main(args: list[str]) -> int:
+    product = 1 if "--one-year" in args else 5
+    tables = [a for a in args if not a.startswith("--")]
     if not tables:
         print(__doc__)
         return 2
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for rel in COMMON:
-        fetch(rel, OUT_DIR / Path(rel).name)
+    year, base, out_dir, common = paths(product)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for rel in common:
+        fetch(base, rel, out_dir / Path(rel).name)
     for t in tables:
-        name = f"acsdt5y{YEAR}-{t.lower()}.dat"
-        fetch(f"data/5YRData/{name}", OUT_DIR / name)
-    present = sorted(p.stem.split("-")[1].upper() for p in OUT_DIR.glob("acsdt5y*.dat"))
-    (OUT_DIR / "SOURCE.md").write_text(
-        SOURCE_MD.format(year=YEAR, base=BASE, tablas=", ".join(present),
-                         fecha=date.today().isoformat()),
+        name = f"acsdt{product}y{year}-{t.lower()}.dat"
+        fetch(base, f"data/{product}YRData/{name}", out_dir / name)
+    present = sorted(p.stem.split("-")[1].upper() for p in out_dir.glob(f"acsdt{product}y*.dat"))
+    (out_dir / "SOURCE.md").write_text(
+        SOURCE_MD[product].format(year=year, next=year + 1, base=base, tablas=", ".join(present),
+                                  fecha=date.today().isoformat()),
         encoding="utf-8")
     return 0
 

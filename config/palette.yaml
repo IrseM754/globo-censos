@@ -295,7 +295,7 @@ _birthplace_national_rules: &birthplace_national_rules
 
 modes:
   culture__race_hispanic_origin:   # ACS B03002: one colour per published category (Q8)
-    sources: [eeuu/acs5_2024]
+    sources: [eeuu/acs5_2024, eeuu/acs1_2025]
     rules:
       - ["Hispanic or Latino", "#c8372d"]
       - [".*White alone", "#d9c9a3"]
@@ -307,7 +307,7 @@ modes:
       - [".*Two or more races", "#9a9a9a"]
 
   culture__ancestry:   # ACS B04006, families of Q8
-    sources: [eeuu/acs5_2024]
+    sources: [eeuu/acs5_2024, eeuu/acs1_2025]
     residual: ["Other groups", "Unclassified or not reported"]
     rules:
       - ["Arab: .*|Armenian|Assyrian/Chaldean/Syriac|Iranian|Israeli|Turkish|Afghan", anc_mena]
@@ -320,7 +320,7 @@ modes:
       - ["German|Dutch|Belgian|Luxembourger|Swiss|Austrian|Danish|Norwegian|Swedish|Icelander|Scandinavian|Northern European|Pennsylvania German|German Russian|Alsatian|Finnish|Estonian", anc_germanic]
 
   culture__foreign_born_place_of_birth:   # ACS B05006: continent of the Census hierarchy (Q8)
-    sources: [eeuu/acs5_2024]
+    sources: [eeuu/acs5_2024, eeuu/acs1_2025]
     rules:
       - ["Europe: .*", europe]
       - ["Asia: .*", asia]
@@ -329,7 +329,7 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__nativity_place_of_birth:   # ACS B05012 "Native" + B05006 countries (same scale as Europe, S1)
-    sources: [eeuu/acs5_2024]
+    sources: [eeuu/acs5_2024, eeuu/acs1_2025]
     rules:
       - ["Native", home]
       - ["Europe: .*", europe]
@@ -339,7 +339,7 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
-    sources: [canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, estonia/stat_census2021, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022]
+    sources: [canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022]
     residual: ["Citizenship unknown", "No response"]
     rules:
       - ["Canadian citizens|Citizens of Latvia|Citizenship of Montenegro|Citizenship of the Republic of Serbia|Croatian, all|Estonian citizenship|Only Republic of North Macedonia|Kosovo", home]

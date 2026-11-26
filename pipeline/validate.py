@@ -90,11 +90,19 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
             if unknown:
                 errors.append(f"{len(unknown)} invalid region_id in ({bv}, {lv}): "
                               f"{sorted(unknown)[:5]}")
-            for (layer, var, year), gg in g.groupby(["layer", "variable", "year"]):
+            # Each region carries the newest release published for it (QUESTIONS.md Q58), so the years of one
+            # variable may differ between regions (e.g. ACS 1-year 2025 for large counties, 5-year 2020-2024 for
+            # the rest): coverage is checked over all years, and each region must have exactly one year.
+            for (layer, var), gg in g.groupby(["layer", "variable"]):
                 missing = valid - set(gg["region_id"])
                 if missing:
                     errors.append(f"{len(missing)} regions with neither data nor a 'no data' mark in "
-                                  f"({bv}, {lv}, {layer}, {var}, {year}): {sorted(missing)[:5]}")
+                                  f"({bv}, {lv}, {layer}, {var}): {sorted(missing)[:5]}")
+                years = gg.groupby("region_id")["year"].nunique()
+                mixed = sorted(years[years > 1].index)
+                if mixed:
+                    errors.append(f"{len(mixed)} regions with more than one year in ({bv}, {lv}, {layer}, {var}): "
+                                  f"{mixed[:5]}")
     return errors
 
 

@@ -1,9 +1,15 @@
-"""ACS 5-year (raw Table-Based Summary File) -> common long format (data/processed/).
+"""ACS 1-year 2025 and 5-year 2020-2024 (raw Table-Based Summary Files) -> common long format (data/processed/).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/transform_acs.py [B03002 ...]   (no args: all configured tables)
 
-Reads data/raw/eeuu/acs5_2024/{acsdt5y2024-<table>.dat, ACS20245YR_Table_Shells.txt}
-Writes data/processed/eeuu_acs5_<table>.{csv,parquet} with the county and state levels (Q3).
+Reads data/raw/eeuu/acs1_2025/ and data/raw/eeuu/acs5_2024/ ({acsdt<1|5>y<year>-<table>.dat, Table_Shells}).
+Writes data/processed/eeuu_acs_<table>.{csv,parquet} with the county and state levels (Q3).
+
+Newest data first (QUESTIONS.md Q58): each region gets the 1-year 2025 estimate when the Census publishes one
+for it (every state and the counties of 65,000 people or more, with every leaf of the table present); the
+other counties keep the 5-year 2020-2024 estimate. Same tables, same labels and universes (checked: the
+2025 1-year and 2024 5-year table shells are identical for every table used); `year` and `source_id` tell
+each region's release. Figures are never mixed within a region.
 
 Categories are the table leaves under the name published by the Census (rule 3),
 prefixed by the chain of parent branches exactly as published. Nothing is grouped.
@@ -19,10 +25,18 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
-YEAR = 2024
-RAW = schema.RAW_DIR / "eeuu" / f"acs5_{YEAR}"
+# (product, release year), newest first: 1-year 2025 where published, else 5-year 2020-2024.
+PRODUCTS = [(1, 2025), (5, 2024)]
 BOUNDARY_VERSION = "CB2024"
-SOURCE_ID = f"eeuu/acs5_{YEAR}"
+
+
+def raw_dir(product: int, year: int) -> Path:
+    return schema.RAW_DIR / "eeuu" / f"acs{product}_{year}"
+
+
+def source_id(product: int, year: int) -> str:
+    return f"eeuu/acs{product}_{year}"
+
 LEVELS = {"county": "0500000US", "state": "0400000US"}  # GEO_ID prefix
 TOTAL = 1
 
@@ -94,10 +108,10 @@ TABLES = {
 }
 
 
-def load_labels(table: str) -> dict[int, tuple[str, int]]:
+def load_labels(table: str, product: int = 5, year: int = 2024) -> dict[int, tuple[str, int]]:
     """num -> (label, indentation) from Table_Shells."""
     out = {}
-    with open(RAW / f"ACS{YEAR}5YR_Table_Shells.txt", encoding="utf-8") as fh:
+    with open(raw_dir(product, year) / f"ACS{year}{product}YR_Table_Shells.txt", encoding="utf-8") as fh:
         for line in fh:
             parts = line.rstrip("\n").split("|")
             if parts[0] == table:
@@ -126,25 +140,49 @@ def category_names(labels: dict[int, tuple[str, int]], leaves: list[int]) -> dic
     return names
 
 
-def read_part(table: str, leaves_cfg) -> tuple[pd.DataFrame, list[str], dict[str, str], str]:
+def read_part(table: str, leaves_cfg, product: int, year: int) -> tuple[pd.DataFrame, list[str], dict[str, str], str]:
     """Raw columns of one table: (frame with GEO_ID, total and leaf columns, leaf columns, names, total column)."""
-    labels = load_labels(table)
+    labels = load_labels(table, product, year)
     leaves = auto_leaves(labels) if leaves_cfg == "auto" else leaves_cfg
     names = category_names(labels, leaves)
     assert len(set(names.values())) == len(leaves), "duplicate category names"
     tcol = f"{table}_E{TOTAL:03d}"
     lcols = [f"{table}_E{n:03d}" for n in leaves]
-    raw = pd.read_csv(RAW / f"acsdt5y{YEAR}-{table.lower()}.dat", sep="|", dtype=str,
+    raw = pd.read_csv(raw_dir(product, year) / f"acsdt{product}y{year}-{table.lower()}.dat", sep="|", dtype=str,
                       usecols=["GEO_ID", tcol] + lcols)
     return raw, lcols, {f"{table}_E{n:03d}": names[n] for n in leaves}, tcol
 
 
 def transform(table: str) -> pd.DataFrame:
+    """Newest release per region (PRODUCTS order); regions without any release -> 'no data'."""
+    frames, done, valid_all = [], {lvl: set() for lvl in LEVELS}, {lvl: set() for lvl in LEVELS}
+    for k, (product, year) in enumerate(PRODUCTS):
+        if not (raw_dir(product, year) / f"acsdt{product}y{year}-{table.split('_')[0].lower()}.dat").exists():
+            continue
+        df = transform_release(table, product, year, strict=k < len(PRODUCTS) - 1)
+        for level in LEVELS:
+            d = df[df["level"] == level]
+            valid_all[level].update(d["region_id"])
+            real = d[(d["category"] != schema.NO_DATA_CATEGORY) & ~d["region_id"].isin(done[level])]
+            frames.append(real)
+            done[level] |= set(real["region_id"])
+    for level in LEVELS:
+        missing = sorted(valid_all[level] - done[level])
+        frames.append(pd.DataFrame({"region_id": missing, "level": level, "boundary_version": BOUNDARY_VERSION,
+                                    "year": PRODUCTS[-1][1], "layer": TABLES[table]["layer"],
+                                    "variable": TABLES[table]["variable"], "category": schema.NO_DATA_CATEGORY,
+                                    "value": float("nan"), "share": float("nan"),
+                                    "source_id": source_id(*PRODUCTS[-1])}))
+    return pd.concat(frames, ignore_index=True)[schema.COLUMNS]
+
+
+def transform_release(table: str, product: int, year: int, strict: bool = False) -> pd.DataFrame:
+    """One release. strict: a region counts only when every leaf is published (else it falls to the next release)."""
     cfg = TABLES[table]
     parts = cfg.get("parts") or [(table, cfg["leaves"])]
     raw, lcols, colnames, tcol = None, [], {}, None
     for t, leaves_cfg in parts:
-        r, lc, cn, tc = read_part(t, leaves_cfg)
+        r, lc, cn, tc = read_part(t, leaves_cfg, product, year)
         if raw is None:
             raw, tcol = r, tc
         else:
@@ -167,6 +205,8 @@ def transform(table: str) -> pd.DataFrame:
         else:
             total = pd.to_numeric(sub[tcol], errors="coerce")
         ok = total.notna() & (total > 0)
+        if strict:
+            ok &= sub[lcols].apply(pd.to_numeric, errors="coerce").notna().all(axis=1)
         wide = sub.loc[ok, ["region_id"] + lcols].copy()
         wide.columns = ["region_id"] + [colnames[c] for c in lcols]
         long = wide.melt(id_vars="region_id", var_name="category", value_name="value")
@@ -178,10 +218,10 @@ def transform(table: str) -> pd.DataFrame:
         part = pd.concat([long, nodata], ignore_index=True)
         part["level"] = level
         part["boundary_version"] = BOUNDARY_VERSION
-        part["year"] = YEAR
+        part["year"] = year
         part["layer"] = cfg["layer"]
         part["variable"] = cfg["variable"]
-        part["source_id"] = SOURCE_ID
+        part["source_id"] = source_id(product, year)
         frames.append(part)
     return pd.concat(frames, ignore_index=True)[schema.COLUMNS]
 
@@ -190,13 +230,15 @@ def main(argv: list[str]) -> int:
     schema.PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     for table in argv or list(TABLES):
         df = transform(table)
-        out = schema.PROCESSED_DIR / f"eeuu_acs5_{table}.{TABLES[table]['fmt']}"
+        out = schema.PROCESSED_DIR / f"eeuu_acs_{table}.{TABLES[table]['fmt']}"
         if out.suffix == ".parquet":
             schema.coerce(df).to_parquet(out, index=False)
         else:
             df.to_csv(out, index=False)
+        real = df[df["category"] != schema.NO_DATA_CATEGORY]
         print(f"Saved: {out} ({len(df)} rows, {df['region_id'].nunique()} regions, "
-              f"{out.stat().st_size / 1e6:.1f} MB)")
+              f"{out.stat().st_size / 1e6:.1f} MB); regions by release:",
+              real.drop_duplicates(["level", "region_id"]).groupby(["level", "year"]).size().to_dict())
     return 0
 
 

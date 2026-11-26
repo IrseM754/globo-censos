@@ -88,3 +88,13 @@ def test_bad_layer_and_missing_columns(raw):
     df["layer"] = "wealth"
     assert any("invalid layers" in e for e in v.validate(df, None, raw))
     assert any("Missing" in e for e in v.validate(good().drop(columns=["share"]), None, raw))
+
+
+def test_regions_may_have_different_years_but_one_each(raw):
+    """Newest release per region (Q58): 01001 from 2025, 01003 from 2022 is fine; one region in two years is not."""
+    cat = {("TIGER2020", "county"): {"01001", "01003"}}
+    newer = pd.DataFrame([row(region="01003", cat="A", year=2025, share=0.5, value=5),
+                          row(region="01003", cat="B", year=2025, share=0.5, value=5)])
+    assert v.validate(pd.concat([good(), newer]), cat, raw) == []
+    both = pd.concat([good(), good().assign(year=2025)])
+    assert any("more than one year" in e for e in v.validate(both, cat, raw))

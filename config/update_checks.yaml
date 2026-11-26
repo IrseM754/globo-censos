@@ -16,6 +16,13 @@ sources:
       note: new ACS 5-year release (new year folder)
     - kind: http
       url: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b03002.dat
+  eeuu/acs1_2025:
+    - kind: links   # a new 1-year release appears as a new year folder (every September)
+      url: https://www2.census.gov/programs-surveys/acs/summary_file/
+      pattern: '^20\d\d/$'
+      note: new ACS 1-year release (new year folder)
+    - kind: http
+      url: https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b03002.dat
   eeuu/asarb_usrc2020:
     - kind: links
       url: https://www.usreligioncensus.org/node/1639
