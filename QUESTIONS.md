@@ -573,3 +573,21 @@ Opciones:
 - B) Lo mismo pero como variable **principal** (es lo más nuevo, Q58), con el censo como variante; las autoridades con celdas suprimidas → `no data` en esa variable.
 - C) No usarla: el censo sigue siendo lo último con desglose por país; anotarlo en la matriz como `none-newer` con lo buscado.
 Recomendación: A — mezcla etnia y nacimiento en 4 casillas gruesas con error muestral; como principal taparía el detalle del censo (decenas de países) con algo mucho menos informativo, pero como variante deja ver el cambio reciente. Si prefieres B, es fácil de cambiar en la config.
+
+## Q63 — Bélgica: Statbel no deja descargar por script y su dato abierto solo distingue belga / extranjero (BLOQUEA solo Bélgica) · ABIERTA · 2026-11-26
+Contexto: Fase 0c, Bélgica. El catálogo DCAT de Statbel (descargado) solo tiene por municipio «Population by place of residence, nationality, marital status, age and sex» (TF_SOC_POP_STRUCT_2026), cuya nacionalidad es, hasta donde documenta Statbel, belga / no belga; la nacionalidad por país y el país de nacimiento detallados están en be.STAT (consulta interactiva). Además, al bajar el ZIP desde el script, statbel.fgov.be devuelve una página de verificación antibot en vez del fichero. No intento saltarla.
+Opciones:
+- A) Bajas tú a mano desde be.STAT la tabla de población por nacionalidad (país) y municipio a 1 ene 2026 (y, si existe, la de país de nacimiento) en CSV y la dejas en `data/raw/belgique/statbel_bestat/`; yo escribo el script que la lee y su SOURCE.md.
+- B) Bajas solo el ZIP TF_SOC_POP_STRUCT_2026 (belga / extranjero por municipio) y lo publico como variante «Belgian / non-Belgian» a 1 ene 2026.
+- C) Bélgica se queda con Eurostat 2021 por ahora.
+Recomendación: A (es lo único que da 2026 con países); B como mínimo.
+Respuesta:
+
+## Q64 — Países Bajos: ¿añadir el «herkomstland» de CBS (origen propio o de los padres) como variante del modo etnicidad? (no bloquea) · ABIERTA · 2026-11-26
+Contexto: ya están en el mapa la nacionalidad y el país de nacimiento de CBS a 1 ene 2026 (municipios). La misma tabla 85458NED publica el **herkomstland** de toda la población: el país de nacimiento propio si se nació fuera; si no, el de la madre, o el del padre. Es el concepto oficial neerlandés de origen migratorio (segunda generación incluida), lo más parecido a «etnicidad» que publica Países Bajos, que hoy no tiene modo de etnicidad.
+Opciones:
+- A) Añadirlo como variable propia `country_of_origin` («Country of origin (own or parents' country of birth, CBS)») dentro del modo **Ethnicity** solo para Países Bajos, con su nota.
+- B) Añadirlo como variante del modo país de nacimiento (no como etnicidad).
+- C) No añadirlo.
+Recomendación: A (es dato oficial reciente y responde a la pregunta «de dónde viene la población», pero no se mezcla con el país de nacimiento).
+Respuesta:
