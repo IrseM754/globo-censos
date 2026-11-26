@@ -84,7 +84,9 @@ def test_write_mode_files_moves_breakdowns_out_of_features(tmp_path):
 
 def test_bosnia_entities_fill_the_nuts3_level():
     extra, rules = bd.fill_down("europe", "NUTS3")
-    assert rules == [("NUTS2", {"BA"})]
-    assert set(extra["region_id"].astype(str)) <= {"BA01", "BA02", "BA03"}
-    assert not extra.empty
+    assert rules == [("NUTS2", {"BA", "ES53", "ES70"})]
+    assert set(extra["region_id"].astype(str)) <= {"BA01", "BA02", "BA03", "ES53", "ES70"}
+    assert {"BA01", "BA02", "BA03"} <= set(extra["region_id"].astype(str))
+    # Spain's island communities replace their island NUTS 3 units (register published by province only)
+    assert bd.replaced_prefixes(rules) == {"ES53", "ES70"}
     assert bd.fill_down("europe", "NUTS2")[0].empty

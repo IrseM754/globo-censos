@@ -48,6 +48,9 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+  espana/ine_ecp:   # INE Continuous Population Statistics, 1 Jan 2026 (Q58)
+    citizenship_country: {native: ["Española"], neutral: [], unranked: []}
+    country_of_birth: {native: ["España"]}
   canada/census2021_profile:
     immigrant_place_of_birth: {foreign_only: true}
     # Non-permanent residents: not native, but their country of birth is not published -> they count in

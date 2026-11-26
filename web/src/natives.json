@@ -224,6 +224,26 @@
    "unranked": []
   }
  },
+ "espana/ine_ecp": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Española"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "España"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "estonia/stat_census2021": {
   "citizenship": {
    "foreign_only": false,

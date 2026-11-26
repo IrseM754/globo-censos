@@ -23,6 +23,13 @@ sources:
       note: new ACS 1-year release (new year folder)
     - kind: http
       url: https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b03002.dat
+  eeuu/census_pep2025:
+    - kind: links   # a new vintage appears as a new folder 2020-20YY (every spring)
+      url: https://www2.census.gov/programs-surveys/popest/datasets/
+      pattern: '^2020-20\d\d/$'
+      note: new Population Estimates vintage (new 2020-20YY folder)
+    - kind: http
+      url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv
   eeuu/asarb_usrc2020:
     - kind: links
       url: https://www.usreligioncensus.org/node/1639
@@ -40,6 +47,10 @@ sources:
     - kind: hash
       url: https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer?f=json
 
+  espana/ine_ecp:
+    - kind: hash   # list of the ECP tables with their Ultima_Modificacion dates: changes with each release
+      url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ECP
+      note: new ECP release (quarterly; the 1 January figures become final in the autumn)
   # ---------------------------------------------------------------- Europe-wide
   europa/eurostat_cens_21cob_r3:
     - kind: json

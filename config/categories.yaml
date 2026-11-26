@@ -8309,6 +8309,414 @@ eslovenia/surs_register:
   - en: Switzerland
     original: Švica
     status: ok
+espana/ine_ecp:
+  citizenship_country:
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: Stateless
+    original: Apátridas
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Africa
+    original: De Africa
+    status: ok
+  - en: North America
+    original: De América del Norte
+    status: ok
+  - en: Asia
+    original: De Asia
+    status: ok
+  - en: Central America and the Caribbean
+    original: De Centro América y Caribe
+    status: ok
+  - en: Oceania
+    original: De Oceanía
+    status: ok
+  - en: South America
+    original: De Sudamérica
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Spanish
+    original: Española
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: Other Asian countries
+    original: Otro país de Asia
+    status: ok
+  - en: Other South American countries
+    original: Otro país de Sudamérica
+    status: ok
+  - en: Other countries of the European Union
+    original: Otro país de la Unión Europea sin España
+    status: ok
+  - en: Other African countries
+    original: Otro país de África
+    status: ok
+  - en: Other countries of the rest of Europe
+    original: Otro país del resto de Europa
+    status: ok
+  - en: Other countries of Central America and the Caribbean
+    original: Otros países de Centro América y Caribe
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: European country outside the EU-27 (2020)
+    original: País de Europa menos UE27_2020
+    status: ok
+  - en: Country of the EU-27 (2020) other than Spain
+    original: País de la UE27_2020 sin España
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  country_of_birth:
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: North America
+    original: América del Norte
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Asia
+    original: Asia
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Central America and the Caribbean
+    original: Centro América y Caribe
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Spain
+    original: España
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Europe outside the EU-27 (2020)
+    original: Europa menos UE27_2020
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: Oceania
+    original: Oceanía
+    status: ok
+  - en: Other Asian countries
+    original: Otro país de Asia
+    status: ok
+  - en: Other South American countries
+    original: Otro país de Sudamérica
+    status: ok
+  - en: Other countries of the European Union
+    original: Otro país de la Unión Europea sin España
+    status: ok
+  - en: Other African countries
+    original: Otro país de África
+    status: ok
+  - en: Other countries of the rest of Europe
+    original: Otro país del resto de Europa
+    status: ok
+  - en: Other countries of Central America and the Caribbean
+    original: Otros países de Centro América y Caribe
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: South America
+    original: Sudamérica
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: EU-27 (2020) other than Spain
+    original: UE27_2020 sin España
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Africa
+    original: África
+    status: ok
 estonia/stat_census2021:
   citizenship:
   - en: Estonian citizenship

@@ -143,7 +143,20 @@ WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 # Countries without regions at a level, shown there with their next coarser level (geometry and data of that level,
 # never split): Bosnia and Herzegovina has no NUTS 3, so its three entities (NUTS 2, BHAS 2013) also fill the NUTS 3
 # level, under which the municipalities level draws too (U4).
-FILL_DOWN = {("europe", "NUTS3"): [("NUTS2", {"BA"})]}
+# Entries are region-code prefixes: a 2-letter country code fills a country that has no regions at the level; a
+# longer prefix (a NUTS 2 code) replaces that region's own finer units at the level, because its newest figures
+# exist only for the whole of it: Spain's Balearic (ES53) and Canary Islands (ES70) are NUTS 3 islands, but the
+# INE register (ECP 2026) is published by province and community, never by island (QUESTIONS.md Q58).
+FILL_DOWN = {("europe", "NUTS3"): [("NUTS2", {"BA", "ES53", "ES70"})]}
+
+
+def _has_prefix(region_id: str, prefixes: set[str]) -> bool:
+    return any(str(region_id).startswith(p) for p in prefixes)
+
+
+def replaced_prefixes(rules: list[tuple[str, set[str]]]) -> set[str]:
+    """Region prefixes whose finer units are replaced by the coarser region (longer than a country code)."""
+    return {p for _, prefixes in rules for p in prefixes if len(p) > 2}
 
 
 def nuts_partial() -> dict[str, dict]:
@@ -249,15 +262,18 @@ def fill_down(area: str, level: str) -> tuple[pd.DataFrame, list[tuple[str, set[
     """Data rows of the coarser levels shown at this level (FILL_DOWN), and the (level, countries) pairs."""
     rules = FILL_DOWN.get((area, level), [])
     frames = []
-    for src_level, countries in rules:
+    for src_level, prefixes in rules:
         df = load_level_data(area, src_level)
-        frames.append(df[df["region_id"].astype(str).str[:2].isin(countries)])
+        frames.append(df[df["region_id"].astype(str).map(lambda r: _has_prefix(r, prefixes))])
     return (pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=schema.COLUMNS)), rules
 
 
 def build_level(area: str, level: str) -> Path:
     data = load_level_data(area, level)
     extra, fill_rules = fill_down(area, level)
+    replaced = replaced_prefixes(fill_rules)
+    if replaced:
+        data = data[~data["region_id"].astype(str).map(lambda r: _has_prefix(r, replaced))]
     if not extra.empty:
         data = pd.concat([data, extra], ignore_index=True)
     geoms = AREAS[area]["levels"][level]
@@ -276,8 +292,10 @@ def build_level(area: str, level: str) -> Path:
         levels = LEVEL_ALIASES.get((area, level), {level})
         feats = [
             f for f in geometry["features"]
-            if f["properties"].get("level", level) in levels
-            or any(f["properties"].get("level") == src and f["properties"].get("country") in cc for src, cc in fill_rules)
+            if (f["properties"].get("level", level) in levels
+                and not _has_prefix(f["properties"].get("region_id", ""), replaced))
+            or any(f["properties"].get("level") == src and _has_prefix(f["properties"].get("region_id", ""), cc)
+                   for src, cc in fill_rules)
         ]
         part = data
         if version is not None:

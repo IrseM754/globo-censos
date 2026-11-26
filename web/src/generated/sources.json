@@ -392,6 +392,28 @@
    ]
   },
   {
+   "source_id": "espana/ine_ecp",
+   "title": "INE (Spain) — Estadística Continua de Población (ECP), population at 2026-01-01",
+   "downloaded": "2026-11-26",
+   "reference": "2026-01-01 (latest period served by the API on the download date).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "estonia/stat_census2021",
    "title": "Statistics Estonia — Population and Housing Census 2021 (REL2021)",
    "downloaded": "2026-11-18",
@@ -1284,6 +1306,15 @@
    "reference": "2024 (CB2024).",
    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
    "raw_versioned": true
+  },
+  {
+   "source_id": "eeuu/census_pep2025",
+   "title": "U.S. Census Bureau — Population Estimates Program (PEP), Vintage 2025",
+   "downloaded": "2026-11-26",
+   "licence": "public domain (U.S. Government Work).",
+   "reference": "resident population on 1 July 2025 (Vintage 2025, released March 2026 for states and counties). The next vintage (2026) is expected in March 2027.",
+   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/",
+   "raw_versioned": false
   },
   {
    "source_id": "estonia/ehak_counties",
