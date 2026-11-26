@@ -193,6 +193,12 @@ sources:
   faroe/hagstova_census2011:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Faroese/Danish", "Dual Faroese/Danish and other"]}
+  moldova/bns_rpl2024_migration:   # 2024 census, whole enumerated territory
+    country_of_birth:
+      native: ["born in the country with both parents also born in the country",
+               "born in the country with one parent born in another country",
+               "born in the country with both parents born in another country"]
+    citizenship_country: {native: ["Republic of Moldova", "Republic of Moldova and another country"]}
   faroe/hagstova_register:   # monthly register, whole Faroe Islands (Q69); Faroese hold Danish citizenship
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Denmark"]}

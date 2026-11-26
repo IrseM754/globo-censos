@@ -1202,6 +1202,15 @@
    ]
   },
   "MD": {
+   "birthplace": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "moldova/bns_rpl2024_migration",
+     "levels": "NUTS0 (1)"
+    }
+   ],
    "ethnicity": [
     {
      "years": "2024",
@@ -1209,6 +1218,15 @@
      "variable": "ethnicity",
      "source_id": "moldova/bns_rpl2024",
      "levels": "raion (35)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "moldova/bns_rpl2024_migration",
+     "levels": "NUTS0 (1)"
     }
    ],
    "language": [

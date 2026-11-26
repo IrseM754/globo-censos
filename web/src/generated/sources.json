@@ -1246,6 +1246,27 @@
    ]
   },
   {
+   "source_id": "moldova/bns_rpl2024_migration",
+   "title": "BNS Moldova — Population and Housing Census 2024 (RPL 2024): migration characteristics (English edition)",
+   "reference": "8 April 2024 (census reference date). Usually resident population of the localities actually enumerated: without the administrative-territorial units on the left bank of the Dniester, Bender municipality and some localities of Căușeni and Dubăsari districts (footnote 1 of every sheet).",
+   "downloaded": "2026-11-26",
+   "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2024"
+   ],
+   "boundary_versions": [
+    "MDADM2024"
+   ]
+  },
+  {
    "source_id": "monaco/imsee_census2025",
    "title": "IMSEE (Monaco) — population census 2025: residents by nationality",
    "downloaded": "2026-11-25",

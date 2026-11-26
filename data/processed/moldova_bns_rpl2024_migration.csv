@@ -1,0 +1,32 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,born in the country with both parents also born in the country,2148241.0,0.8916797103777301,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,born in the country with one parent born in another country,106643.0,0.0442647725994487,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,born in the country with both parents born in another country,26618.0,0.011048448721923853,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Ucraina,52360.0,0.021733292323988764,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Rusia,32554.0,0.013512329990739692,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Kazahstan,4300.0,0.0017848196522756243,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Belarus,1778.0,0.0007380021724990837,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Italia,1743.0,0.0007234745706782357,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,România,1581.0,0.0006562325279645958,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Germania,1369.0,0.0005682367683640301,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Azerbaidjan,804.0,0.0003337197675417679,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Marea Britanie,762.0,0.0003162866453567502,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Franţa,761.0,0.00031587157101901165,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Alte,8706.0,0.0036136371843515313,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,country_of_birth,Not declared,20987.0,0.008711165126118262,moldova/bns_rpl2024_migration
+MD-BD,NUTS0,MDADM2024,2024,culture,country_of_birth,no data,,,moldova/bns_rpl2024_migration
+MD-SN,NUTS0,MDADM2024,2024,culture,country_of_birth,no data,,,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Republic of Moldova,1993791.0,0.8275714789140161,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Republic of Moldova and another country,389281.0,0.16158055326918774,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Ucraina,18877.0,0.00783535827348999,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Rusia,2040.0,0.0008467516489865753,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,India,1055.0,0.00043790342631413575,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,România,945.0,0.0003922452491628988,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Turcia,402.0,0.00016685988377088394,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Israel,314.0,0.00013033334204989443,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Azerbaijan,197.0,8.17696445344879e-05,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Italia,195.0,8.093949585901087e-05,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,SUA,195.0,8.093949585901087e-05,moldova/bns_rpl2024_migration
+MD,NUTS0,MDADM2024,2024,culture,citizenship_country,Other countries,1915.0,0.0007948673567692606,moldova/bns_rpl2024_migration
+MD-BD,NUTS0,MDADM2024,2024,culture,citizenship_country,no data,,,moldova/bns_rpl2024_migration
+MD-SN,NUTS0,MDADM2024,2024,culture,citizenship_country,no data,,,moldova/bns_rpl2024_migration

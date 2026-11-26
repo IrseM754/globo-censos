@@ -2408,6 +2408,28 @@
    "Staroveri (Ortodoxă Rusă de rit vechi)": "Old Believers (Russian Old-Rite Orthodox)"
   }
  },
+ "moldova/bns_rpl2024_migration": {
+  "citizenship_country": {
+   "Italia": "Italy",
+   "România": "Romania",
+   "Rusia": "Russia",
+   "SUA": "United States",
+   "Turcia": "Türkiye",
+   "Ucraina": "Ukraine"
+  },
+  "country_of_birth": {
+   "Alte": "Other countries",
+   "Azerbaidjan": "Azerbaijan",
+   "Franţa": "France",
+   "Germania": "Germany",
+   "Italia": "Italy",
+   "Kazahstan": "Kazakhstan",
+   "Marea Britanie": "United Kingdom",
+   "România": "Romania",
+   "Rusia": "Russia",
+   "Ucraina": "Ukraine"
+  }
+ },
  "monaco/imsee_census2025": {
   "citizenship_country": {
    "Albanais(e)": "Albanian",

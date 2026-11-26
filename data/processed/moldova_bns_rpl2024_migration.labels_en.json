@@ -1,0 +1,33 @@
+{
+ "citizenship_country": {
+  "Azerbaijan": "Azerbaijan",
+  "India": "India",
+  "Israel": "Israel",
+  "Italia": "Italy",
+  "Other countries": "Other countries",
+  "Republic of Moldova": "Republic of Moldova",
+  "Republic of Moldova and another country": "Republic of Moldova and another country",
+  "România": "Romania",
+  "Rusia": "Russia",
+  "SUA": "United States",
+  "Turcia": "Türkiye",
+  "Ucraina": "Ukraine"
+ },
+ "country_of_birth": {
+  "Alte": "Other countries",
+  "Azerbaidjan": "Azerbaijan",
+  "Belarus": "Belarus",
+  "Franţa": "France",
+  "Germania": "Germany",
+  "Italia": "Italy",
+  "Kazahstan": "Kazakhstan",
+  "Marea Britanie": "United Kingdom",
+  "Not declared": "Not declared",
+  "România": "Romania",
+  "Rusia": "Russia",
+  "Ucraina": "Ukraine",
+  "born in the country with both parents also born in the country": "born in the country with both parents also born in the country",
+  "born in the country with both parents born in another country": "born in the country with both parents born in another country",
+  "born in the country with one parent born in another country": "born in the country with one parent born in another country"
+ }
+}

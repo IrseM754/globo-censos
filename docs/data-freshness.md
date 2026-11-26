@@ -8,9 +8,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 48 | 2001 | 2026 |
+| Country of birth | 49 | 2001 | 2026 |
 | Ethnicity | 28 | 2001 | 2026 |
-| Nationality | 45 | 2011 | 2026 |
+| Nationality | 46 | 2011 | 2026 |
 | Language | 31 | 2001 | 2025 |
 | Religion | 28 | 2002 | 2025 |
 
@@ -190,7 +190,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LV | Nationality | *variant* | `citizenship` | 2026 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register` |
 | LV | Language | **main** | `language_at_home` | 2011 | census | NUTS0 (1), NUTS2 (1) | `latvija/csp_census2011` |
 | MC | Nationality | **main** | `citizenship_country` | 2025 | register-based census | country (1) | `monaco/imsee_census2025` |
+| MD | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
 | MD | Ethnicity | **main** | `ethnicity` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
+| MD | Nationality | **main** | `citizenship_country` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
 | MD | Language | **main** | `mother_tongue` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
 | MD | Language | *variant* | `language_usually_spoken` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
 | MD | Religion | **main** | `religion` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
@@ -330,7 +332,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LU | Ethnicity, Language, Religion |
 | LV | Religion |
 | MC | Country of birth, Ethnicity, Language, Religion |
-| MD | Country of birth, Nationality |
 | ME | Country of birth |
 | MT | Ethnicity, Language, Religion |
 | NL | Ethnicity, Language, Religion |

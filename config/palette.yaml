@@ -646,10 +646,13 @@ modes:
     default: world_other
 
   culture__country_of_birth__national:   # Hungary (Eurostat migr_pop3ctb), Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
-    sources: [europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register]
-    residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown"]
+    sources: [europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration]
+    residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown", "Not declared"]
     rules:
       - *insee_rules
+      # BNS Moldova 2024 census (sheet 3.1 columns; the rest of the world in sheet 3.5 is "Alte")
+      - - ["original:born in the country with .*", home]
+        - ["original:Alte", status_foreign]
       # Statistics Estonia register RV069U: rests of its two groups (English labels as published)
       - - ["EU country \\(excl\\. Estonia\\) \\(not listed separately\\)", europe]
         - ["Non-EU country \\(not listed separately\\)", status_foreign]
@@ -729,10 +732,14 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
   culture__citizenship_country__national:   # Hungary (Eurostat migr_pop1ctz), Ireland (PEA25), Portugal, Luxembourg (STATEC), Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023, liechtenstein/statistik_bevoelkerungsstand, faroe/hagstova_register]
+    sources: [europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, nederland/cbs_statline, sverige/scb, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023, liechtenstein/statistik_bevoelkerungsstand, faroe/hagstova_register, moldova/bns_rpl2024_migration]
     residual: ["Stateless persons and foreigners with no indication of nationality", "Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown", "Citizenship unknown", "Unknown citizenship"]
     rules:
       - *insee_rules
+      # BNS Moldova 2024 census (sheets 3.1 and 3.8)
+      - - ["original:Republic of Moldova", home]
+        - ["original:Republic of Moldova and another country", status_dual]
+        - ["original:Other countries", status_foreign]
       # Amt für Statistik Liechtenstein (German names; "Schweiz" is foreign there, unlike "Switzerland" of the Swiss register)
       - - ["original:Liechtenstein", home]
         - ["original:Schweiz|Lettland|Irland|Estland|Zypern|Luxemburg|Finnland|Andorra", europe]   # German names of countries that are "home" of other national sources

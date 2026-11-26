@@ -217,6 +217,9 @@ sources:
   moldova/bns_rpl2024:
     - kind: http   # ETag / Last-Modified of the ethno-cultural annex (a correction replaces the file)
       url: https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx
+  moldova/bns_rpl2024_migration:
+    - kind: http   # ETag / Last-Modified of the migration annex, English edition (a correction replaces the file)
+      url: https://statistica.gov.md/files/files/serii_de_timp/recensamant_2024/date_finale/Anexa_Caracteristici_Migra%C8%9Bionale_RPL2024_en.xlsx
   moldova/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/

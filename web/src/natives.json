@@ -697,6 +697,29 @@
    "unranked": []
   }
  },
+ "moldova/bns_rpl2024_migration": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Republic of Moldova",
+    "Republic of Moldova and another country"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "born in the country with both parents also born in the country",
+    "born in the country with one parent born in another country",
+    "born in the country with both parents born in another country"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "monaco/imsee_census2025": {
   "citizenship_country": {
    "foreign_only": false,

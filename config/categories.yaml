@@ -20212,6 +20212,90 @@ moldova/bns_rpl2024:
   - en: Old Believers (Russian Old-Rite Orthodox)
     original: Staroveri (Ortodoxă Rusă de rit vechi)
     status: ok
+moldova/bns_rpl2024_migration:
+  citizenship_country:
+  - en: Azerbaijan
+    original: Azerbaijan
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Other countries
+    original: Other countries
+    status: ok
+  - en: Republic of Moldova
+    original: Republic of Moldova
+    status: ok
+  - en: Republic of Moldova and another country
+    original: Republic of Moldova and another country
+    status: ok
+  - en: Romania
+    original: România
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: United States
+    original: SUA
+    status: ok
+  - en: Türkiye
+    original: Turcia
+    status: ok
+  - en: Ukraine
+    original: Ucraina
+    status: ok
+  country_of_birth:
+  - en: Other countries
+    original: Alte
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaidjan
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: France
+    original: Franţa
+    status: ok
+  - en: Germany
+    original: Germania
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Kazakhstan
+    original: Kazahstan
+    status: ok
+  - en: United Kingdom
+    original: Marea Britanie
+    status: ok
+  - en: Not declared
+    original: Not declared
+    status: ok
+  - en: Romania
+    original: România
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Ukraine
+    original: Ucraina
+    status: ok
+  - en: born in the country with both parents also born in the country
+    original: born in the country with both parents also born in the country
+    status: ok
+  - en: born in the country with both parents born in another country
+    original: born in the country with both parents born in another country
+    status: ok
+  - en: born in the country with one parent born in another country
+    original: born in the country with one parent born in another country
+    status: ok
 monaco/imsee_census2025:
   citizenship_country:
   - en: Albanian
