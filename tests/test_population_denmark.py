@@ -25,3 +25,15 @@ def test_sum_and_quarter_checks():
         pd_.build(Q, {"000": 31.0, "101": 20.0, "851": 10.0}, {"DK_101", "DK_851"})
     with pytest.raises(SystemExit):
         pd_.build("2020K1", {"000": 30.0, "101": 20.0, "851": 10.0}, {"DK_101", "DK_851"})
+
+
+def test_nuts_levels():
+    totals = {"000": 30.0, "081": 10.0, "084": 20.0, "101": 20.0, "851": 10.0}
+    links = {"DK_101": "DK011", "DK_851": "DK050"}
+    df = pd_.build(Q, totals, {"DK_101", "DK_851"}, links)
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["DK", "NUTS0", 30], ["DK01", "NUTS2", 20], ["DK011", "NUTS3", 20], ["DK05", "NUTS2", 10],
+        ["DK050", "NUTS3", 10]]
+    with pytest.raises(SystemExit):   # NUTS 2 sums differ from the published regions
+        pd_.build(Q, {**totals, "081": 11.0}, {"DK_101", "DK_851"}, links)

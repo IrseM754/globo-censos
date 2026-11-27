@@ -13,7 +13,11 @@ quarter. The tooltip text (popsource.danmark/dst_folk1b in web/src/i18n/en.json)
 this script, like transform_dst_denmark.py, stops when the quarter is not transform_dst_denmark.EXPECTED_QUARTER.
 
 Geography: municipality code xxx -> LAU 2024 DK_xxx (checked one to one). Check: the municipalities add up exactly
-to the published "All Denmark".
+to the published "All Denmark". Denmark itself (NUTS 0 DK) gets the published total; the 11 provinces (landsdele,
+NUTS 3) and 5 regions (NUTS 2) = sums of their municipalities through the GISCO LAU 2024 -> NUTS 2024 table
+(pipeline/population_nuts.py; nothing is split), checked against the five published region totals (08x). These are
+newer than Eurostat's NUTS figures (1 January 2025), and national files win over the Eurostat ones in
+build_dev_geojson.load_population.
 
 Writes:
   data/processed/population/danmark_dst_folk1b.csv   region_id, level, boundary_version, year, population, source_id
@@ -29,6 +33,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import population_nuts  # noqa: E402
 import schema  # noqa: E402
 import transform_dst_denmark as dk  # noqa: E402
 
@@ -37,8 +42,10 @@ OUT = schema.PROCESSED_DIR / "population" / "danmark_dst_folk1b.csv"
 POP_COLUMNS = ["region_id", "level", "boundary_version", "year", "population", "source_id"]
 
 
-def build(quarter: str, totals: dict[str, float], lau_ids: set[str]) -> pd.DataFrame:
-    """totals: {region code: published total} ("000" = Denmark, 08x = regions, >= "100" = municipalities)."""
+def build(quarter: str, totals: dict[str, float], lau_ids: set[str],
+          links: dict[str, str] | None = None) -> pd.DataFrame:
+    """totals: {region code: published total} ("000" = Denmark, 08x = regions, >= "100" = municipalities);
+    links: {LAU 2024 id: NUTS 3} (None = municipalities only)."""
     if quarter != dk.EXPECTED_QUARTER:
         raise SystemExit(f"FOLK1B quarter {quarter}: update EXPECTED_QUARTER and the popsource/sourcekind texts")
     munis = {k: v for k, v in totals.items() if k >= "100"}
@@ -49,7 +56,16 @@ def build(quarter: str, totals: dict[str, float], lau_ids: set[str]) -> pd.DataF
         raise SystemExit(f"municipalities {sum(munis.values())} != All Denmark {totals['000']}")
     rows = [{"region_id": f"DK_{k}", "level": "LAU", "boundary_version": "LAU2024", "year": int(quarter[:4]),
              "population": int(v), "source_id": SOURCE_ID} for k, v in munis.items()]
-    return pd.DataFrame(rows, columns=POP_COLUMNS).sort_values("region_id").reset_index(drop=True)
+    if links is not None:
+        sums = population_nuts.nuts_sums({f"DK_{k}": v for k, v in munis.items()}, links)
+        published = sorted(v for k, v in totals.items() if k.startswith("08"))
+        if sorted(v for _, lvl, v in sums if lvl == "NUTS2") != published:
+            raise SystemExit("NUTS 2 sums differ from the published regions")
+        rows += [{"region_id": r, "level": lvl, "boundary_version": "NUTS2024", "year": int(quarter[:4]),
+                  "population": int(v), "source_id": SOURCE_ID} for r, lvl, v in [("DK", "NUTS0", totals["000"]),
+                                                                                   *sums]]
+    return (pd.DataFrame(rows, columns=POP_COLUMNS).sort_values(["boundary_version", "region_id"])
+            .reset_index(drop=True))
 
 
 def main() -> int:
@@ -60,10 +76,11 @@ def main() -> int:
         raise SystemExit("FOLK1B: a region has two totals")
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     out = build(quarter, dict(zip(t["OMRÅDE_code"], t["INDHOLD"])),
-                set(lau.loc[lau["region_id"].str.startswith("DK_"), "region_id"]))
+                set(lau.loc[lau["region_id"].str.startswith("DK_"), "region_id"]), population_nuts.lau_nuts3("DK_"))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT, index=False)
-    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} municipalities, quarter {quarter}")
+    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, quarter {quarter}, "
+          f"by level {out.groupby('level').size().to_dict()}")
     return 0
 
 
