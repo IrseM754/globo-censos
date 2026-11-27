@@ -964,3 +964,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia: belstat.gov.by (y dataportal) siguen cortando la conexión al script; sin cambios.
 - Validador verde (hook de commit); pytest completo verde. **Sin verificación visual** (no se arrancó el servidor de desarrollo; el GeoJSON de desarrollo se regenera con `build_dev_geojson.py`; comprobado que `load_population` recoge las tres cifras nuevas).
 - Siguiente: F2 Brčko (`BA03`, Zavod za statistiku / Vlada Brčko distrikta), Isla de Man (Q46), LAU; luego Georgia a nivel país (Fase 5d) si la Fase 0c no tiene nada más libre.
+
+### 2026-11-27 05:04 → 05:25 — turno nocturno (tarea programada) · 3 tareas hechas (F2)
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- **F2 Bosnia — Brčko** — boletín anual de la BHAS (sucursal de Brčko) «Demografija u Brčko distriktu 2021–2025»: Brčko a **31 dic 2025** = 79 949 (base censo 2013, sin migración exterior), `BA03`; PDF sin versionar (sin licencia abierta) (`600bb07`). Las tres unidades de Bosnia tienen ya población; `BA` entero no (no se suman fuentes).
+- **F2 Estonia** — condados (EHAK2017) y 78 de 79 municipios (LAU2024) a **1 ene 2026** desde RV068 ya versionada; Toila se publica vacío y queda sin población (`a68b6d3`).
+- **F2 Finlandia** — 308 municipios (LAU2024 + FIMERGE2026) a **31 dic 2025** desde StatFin 11rh ya versionada (`f162285`).
+- Validador verde (hook de commit); pytest completo 367/367. **Sin verificación visual** (comprobado que `load_population` recoge las cifras nuevas: 5908 regiones con población).
+- Siguiente en F2 (población LAU con datos ya descargados): Letonia (LVMERGE2025), Austria (ATMERGE2026), Suiza (CHMERGE2025), Suecia, Dinamarca, Noruega, Países Bajos, España (municipios) desde sus tablas versionadas; Chipre por distrito (CYDIST2021); Isla de Man (gov.im bloquea scripts: las estimaciones trimestrales de Statistics Isle of Man necesitarían descarga a mano, posible pregunta nueva).
