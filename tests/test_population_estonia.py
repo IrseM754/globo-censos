@@ -20,16 +20,19 @@ def sample():
     return place_en, geo, pops
 
 
-def test_counties_and_municipalities_only():
+def test_counties_municipalities_and_nuts():
     place_en, geo, pops = sample()
     df = pe.build(2026, pops, place_en, geo)
-    assert df.to_dict("records") == [
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["EE", "NUTS0", 110], ["EE00", "NUTS2", 110], ["EE001", "NUTS3", 90]]
+    assert df[df["boundary_version"] != "NUTS2024"].to_dict("records") == [
         {"region_id": "EE_0037", "level": "county", "boundary_version": "EHAK2017", "year": 2026,
          "population": 90, "source_id": "estonia/stat_register"},
         {"region_id": "EE_0039", "level": "county", "boundary_version": "EHAK2017", "year": 2026,
          "population": 10, "source_id": "estonia/stat_register"},
         {"region_id": "EE_0784", "level": "LAU", "boundary_version": "LAU2024", "year": 2026,
-         "population": 100, "source_id": "estonia/stat_register"}]  # NUTS 3 skipped, empty Toila skipped
+         "population": 100, "source_id": "estonia/stat_register"}]  # empty Toila skipped
 
 
 def test_check_needs_fifteen_counties():
