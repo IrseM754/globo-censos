@@ -930,3 +930,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Candidato anotado (Q58): el modo de ciudadanía de San Marino usa la columna anual (dic 2025) aunque el mismo libro trae ya sep 2026.
 - Validador verde (hook de commit); pytest completo 339/339. **Sin verificación visual** (GeoJSON de desarrollo no regenerado). Sin preguntas nuevas.
 - Siguiente: San Marino ciudadanía al último mes; F2 de Bosnia, dependencias de la Corona y Gibraltar; población LAU de los países con NUTS.
+
+### 2026-11-27 03:04–03:25 — turno nocturno (Fase 0c: San Marino al último mes; F2 de Jersey y Guernsey)
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q70, Q71 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- **San Marino** — el modo de ciudadanía pasa de la columna anual (dic 2025) a la **última columna mensual (sep 2026)** del mismo libro del Ufficio Nazionale di Statistica, con `EXPECTED_MONTH` y texto «population register, Sep {year}» (`feddc0a`).
+- F2 (población total): **Jersey** — Statistics Jersey, estimación provisional a fin de 2025 = 104 490, CC BY 4.0, página versionada (`41a2261`); **Guernsey** — Rolling Electronic Census, 31 dic 2023 = 64 781 (lo último publicado en gov.gg), `GG-GSY`; Alderney y Sark sin población (`645cae4`).
+- pytest completo 342/342 (antes de Guernsey; luego sus 3 tests + población 11/11); validador verde (hook de commit). **Sin verificación visual** (GeoJSON de desarrollo no regenerado). Sin preguntas nuevas.
+- Siguiente: F2 de Bosnia (FBiH/RS/Brčko), Gibraltar, Alderney; población LAU de los países con NUTS; Malta (403 a scripts).
