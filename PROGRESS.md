@@ -1004,3 +1004,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Polonia** — descarga nueva GUS BDL variable 60641: país y 2475 de 2477 gminas a **31 dic 2025**; suman exactamente Polonia; Kamienica y Supraśl (cedieron territorio a las gminas nuevas Szczawa y Grabówka en 2025) quedan sin población (`754f1c1`).
 - Validador verde (hook de commit); pytest completo 388/388 tras Noruega; tests de población y sondas 98/98 al final. **Sin verificación visual** (turno desatendido).
 - Siguiente en F2: municipios de Eslovaquia, Hungría, Rumanía, Bulgaria, Lituania, Irlanda, Francia y Alemania; NUTS 2/3 de Polonia desde BDL; cantones suizos; Canadá espera Q60.
+
+### 2026-11-27 07:35 — turno nocturno (tarea programada) · 1 tarea
+- Arrancó a las 07:34 (después del fin de la ventana de las 07:30): se hizo una sola tarea y se cerró. Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q69–Q72 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- **F2 Eslovaquia** — descarga nueva STATdata om7101rr (SOURCE.md, sonda): 2927 municipios a **1 ene 2025** (último año del cubo), suman exactamente Eslovaquia; país, NUTS 2 y kraje a **31 dic 2025** desde la fila «Total» del cubo om7003rr ya versionado (`4ac998c`). `sources.json` regenerado (arrastra también las fichas de Chequia, Eslovenia, Noruega y Polonia de sesiones anteriores).
+- Validador verde (hook de commit); pytest completo 394/394; tests web 81/81. **Sin verificación visual** (turno desatendido).
+- Siguiente en F2: municipios de Hungría, Rumanía, Bulgaria, Lituania, Irlanda, Francia y Alemania; NUTS 2/3 de Polonia desde BDL; cantones suizos; Canadá espera Q60.
