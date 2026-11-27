@@ -907,3 +907,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Noruega, país de nacimiento** — SSB solo tiene a 2026 los nacidos fuera (05185 nacional; 07109 municipal por 8 regiones); pregunta nueva **Q71** (no bloquea), aviso enviado — `183292a`.
 - Validador verde, pytest 314/314, web 81/81, tsc limpio. Sin verificación visual en el navegador (solo comprobado el fichero de modo LAU generado).
 - Solo 2 tareas: lo que queda de la Fase 0c son partes de tareas `[~]` grandes (F2: población LAU y países fuera de NUTS; Canadá Q60) o bloqueadas (Italia ATASCADA, Reino Unido Q62, Bélgica Q63, Malta 403). Siguiente: F2 población por municipio de países fuera de NUTS / LAU.
+
+### 2026-11-27 01:44–02:10 — turno nocturno (Fase 0c F2: población de Groenlandia, Feroe y Moldavia)
+- Sin respuestas nuevas en QUESTIONS.md (las RESPONDIDAS ya estaban aplicadas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- F2 (población total de la región), países fuera de NUTS, un script por oficina nacional, cada uno con SOURCE.md, sonda en `update_checks.yaml`, texto `popsource.*` en `en.json`, test y comprobación de que las unidades suman el total publicado: **Groenlandia** — Statistics Greenland BEXSTB, registro a 1 ene 2026, 6 unidades (`5259681`); **Feroe** — Hagstova IB01035 serie «Observed», oct 2026, país + 6 sýslur con Streymoy = norte + sur (Q41 = A) (`2807b73`); **Moldavia** — BNS POP010400rclreg, 1 ene 2026, país + 35 unidades; Transnistria y Bender sin población (la BNS no las estima) (`d45ea83`).
+- Comprobado con `load_population()` que las tres se cargan con la versión de fronteras correcta; tests de población 13/13. **Sin verificación visual** (el GeoJSON de desarrollo no se ha regenerado en este turno; se hace con `build_dev_geojson.py`).
+- `sources.json` regenerado: corrige de paso `raw_versioned` de España (censo anual; los JSON de categorías sí están versionados).
+- Siguiente: F2 de Georgia (Geostat, 1 ene 2026), Armenia (Armstat), Kosovo (KAS 2025), Andorra, Ucrania; población LAU de los países con NUTS.
