@@ -25,3 +25,19 @@ def test_checks():
         pa.build(2026, {"AT": 31.0, "90001": 20.0, "10101": 6.0, "62280": 4.0}, LAU, DERIVED)
     with pytest.raises(SystemExit):   # unknown code
         pa.build(2026, {"AT": 5.0, "99999": 5.0}, LAU, DERIVED)
+
+
+def test_nuts_levels_published_and_checked():
+    totals = {"AT": 30.0, "AT1": 30.0, "AT13": 20.0, "AT130": 20.0, "AT22": 10.0, "AT224": 10.0,
+              "90001": 20.0, "10101": 6.0, "62280": 4.0}
+    links = {"AT_90001": "AT130", "AT_10101": "AT224", "AT_62280": "AT224"}
+    ids = {"AT", "AT1", "AT13", "AT130", "AT22", "AT224"}
+    df = pa.build(2026, totals, LAU, DERIVED, links, ids)
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["AT", "NUTS0", 30], ["AT13", "NUTS2", 20], ["AT130", "NUTS3", 20], ["AT22", "NUTS2", 10],
+        ["AT224", "NUTS3", 10]]
+    with pytest.raises(SystemExit):   # published NUTS 3 differs from its municipalities
+        pa.build(2026, {**totals, "AT224": 11.0}, LAU, DERIVED, links, ids)
+    with pytest.raises(SystemExit):   # code not in NUTS 2024
+        pa.build(2026, totals, LAU, DERIVED, links, ids - {"AT224"})
