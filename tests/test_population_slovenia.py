@@ -27,3 +27,13 @@ def test_checks():
         ps.build(2026, VALUES, {**LAU, "SI_002": "Beltinci"})
     with pytest.raises(SystemExit):   # name mismatch
         ps.build(2026, VALUES, {**LAU, "SI_001": "Bled"})
+
+
+def test_nuts_sums():
+    links = {"SI_001": "SI044", "SI_213": "SI044"}
+    df = ps.build(2026, VALUES, LAU, links)
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["SI", "NUTS0", 30], ["SI04", "NUTS2", 30], ["SI044", "NUTS3", 30]]
+    with pytest.raises(SystemExit):   # a municipality without a NUTS 3 region
+        ps.build(2026, VALUES, LAU, {"SI_001": "SI044"})

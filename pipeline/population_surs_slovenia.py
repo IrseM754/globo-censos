@@ -12,9 +12,12 @@ half-year, H2 = 1 July), downloaded and versioned by pipeline/download_surs_popu
 Geography: SURS municipality code <ccc> -> GISCO LAU 2024 SI_<ccc>, name checked (SURS writes the official bilingual
 names, e.g. "Ankaran/Ancarano", "Koper/Capodistria": the part before "/" must equal the LAU name or the whole label
 must). Slovenia itself (NUTS 0 SI) gets the published total, newer than Eurostat (national files win over the
-Eurostat ones in build_dev_geojson.load_population). The statistical regions (NUTS 3) keep Eurostat: this table has no
-regions, and municipalities are never summed into them here. Checks: every LAU 2024 municipality is in the table and
-vice versa, and the municipalities add up exactly to Slovenia.
+Eurostat ones in build_dev_geojson.load_population). This table has no regions: the 12 statistical regions (NUTS 3)
+and the 2 cohesion regions (NUTS 2) get the sums of their municipalities through the GISCO LAU 2024 -> NUTS 2024
+table (pipeline/population_nuts.py, as for the Netherlands and Finland). That is exact because every LAU 2024
+municipality has a published figure (checked below) and LAU units nest in NUTS 3: nothing is split or estimated, and
+the sums are newer than Eurostat's NUTS figures (1 January 2025). Checks: every LAU 2024 municipality is in the table
+and vice versa, and the municipalities add up exactly to Slovenia.
 
 Writes:
   data/processed/population/slovenija_surs_05c4004s.csv   region_id, level, boundary_version, year, population, source_id
@@ -32,6 +35,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import population_nuts  # noqa: E402
 import schema  # noqa: E402
 
 SOURCE_ID = "eslovenia/surs_population"
@@ -70,8 +74,10 @@ def read() -> tuple[str, dict[str, tuple[str, int]]]:
     return period, {c: (cat["label"][c], int(sl["value"][i])) for c, i in cat["index"].items()}
 
 
-def build(year: int, values: dict[str, tuple[str, int]], lau: dict[str, str]) -> pd.DataFrame:
-    """values: {SURS code: (label, population)} incl. COUNTRY; lau: {LAU 2024 region_id: name}."""
+def build(year: int, values: dict[str, tuple[str, int]], lau: dict[str, str],
+          links: dict[str, str] | None = None) -> pd.DataFrame:
+    """values: {SURS code: (label, population)} incl. COUNTRY; lau: {LAU 2024 region_id: name};
+    links: {LAU 2024 id: NUTS 3} for the NUTS 3 / NUTS 2 sums (None = country and municipalities only)."""
     munis = {c: v for c, v in values.items() if c != COUNTRY}
     ids = {f"SI_{c}": c for c in munis}
     if set(ids) != set(lau):
@@ -83,6 +89,9 @@ def build(year: int, values: dict[str, tuple[str, int]], lau: dict[str, str]) ->
         raise SystemExit(f"municipalities {sum(p for _, p in munis.values())} != Slovenia {values[COUNTRY][1]}")
     rows = [("SI", "NUTS0", "NUTS2024", values[COUNTRY][1])]
     rows += [(rid, "LAU", "LAU2024", munis[c][1]) for rid, c in ids.items()]
+    if links is not None:
+        rows += [(rid, lvl, "NUTS2024", v)
+                 for rid, lvl, v in population_nuts.nuts_sums({rid: munis[c][1] for rid, c in ids.items()}, links)]
     df = pd.DataFrame([{"region_id": rid, "level": lvl, "boundary_version": bv, "year": year,
                         "population": int(v), "source_id": SOURCE_ID} for rid, lvl, bv, v in rows],
                       columns=POP_COLUMNS)
@@ -95,10 +104,11 @@ def main() -> int:
         raise SystemExit(f"latest half-year {period} is not {EXPECTED_HALF}: update the popsource text in en.json")
     cat = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     lau = cat[cat["region_id"].str.startswith("SI_")].set_index("region_id")["name"].to_dict()
-    out = build(int(period[:4]), values, lau)
+    out = build(int(period[:4]), values, lau, population_nuts.lau_nuts3("SI_"))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT, index=False)
-    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, half-year {period}; Slovenia {values[COUNTRY][1]}")
+    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, half-year {period}, by level "
+          f"{out.groupby('level').size().to_dict()}; Slovenia {values[COUNTRY][1]}")
     return 0
 
 
