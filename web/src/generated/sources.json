@@ -1872,6 +1872,14 @@
    "raw_versioned": false
   },
   {
+   "source_id": "bih/rzs_rs_population",
+   "title": "RZS RS — mid-year population estimate of Republika Srpska, 2025",
+   "reference": "mid-year 2025 (the average estimated population of 2025, as the release defines the mid-year estimate); sheet \"Tabela_1\", newest year column. Estimates based on the 2013 census plus births, deaths and internal migration.",
+   "downloaded": "2026-11-27",
+   "licence": "the release states \"These data can be used provided the source is acknowledged\" → versioned.",
+   "raw_versioned": false
+  },
+  {
    "source_id": "canada/statcan_cbf2021",
    "title": "Statistics Canada — 2021 Census Cartographic Boundary Files (census divisions, provinces/territories)",
    "downloaded": "2026-11-22",
