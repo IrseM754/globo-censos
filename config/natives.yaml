@@ -55,6 +55,9 @@ sources:
   espana/ine_ecp:   # INE Continuous Population Statistics, 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Española"], neutral: [], unranked: []}
     country_of_birth: {native: ["España"]}
+  espana/ine_censo_anual:   # INE annual Population Census, municipalities, 1 Jan 2026 (Q58)
+    citizenship_country: {native: ["Española"], neutral: [], unranked: []}
+    country_of_birth: {native: ["España"]}
   canada/census2021_profile:
     immigrant_place_of_birth: {foreign_only: true}
     # Non-permanent residents: not native, but their country of birth is not published -> they count in

@@ -100,8 +100,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Country of birth | *variant* | `country_of_birth_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
 | EL | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (13), NUTS3 (52) | `europa/eurostat_cens_21ctz_r3` |
 | EL | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
+| ES | Country of birth | **main** | `country_of_birth` | 2026 | annual census (INE, register-based), 1 Jan | LAU (8132) | `espana/ine_censo_anual` |
 | ES | Country of birth | **main** | `country_of_birth` | 2026 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp` |
 | ES | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21cob_r3` |
+| ES | Nationality | **main** | `citizenship_country` | 2026 | annual census (INE, register-based), 1 Jan | LAU (8132) | `espana/ine_censo_anual` |
 | ES | Nationality | **main** | `citizenship_country` | 2026 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp` |
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |

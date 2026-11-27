@@ -1,0 +1,572 @@
+[
+{
+"Id": 16420,
+"FK_Variable": 141,
+"Nombre": "Total",
+"Codigo": "000"
+},
+{
+"Id": 21386,
+"FK_Variable": 141,
+"Nombre": "Spanish",
+"Codigo": "1",
+"FK_JerarquiaPadres": [
+16439,
+21387
+]
+},
+{
+"Id": 9980,
+"FK_Variable": 141,
+"Nombre": "Belgium",
+"Codigo": "103",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23242,
+"FK_Variable": 141,
+"Nombre": "Bulgaria",
+"Codigo": "104",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 9981,
+"FK_Variable": 141,
+"Nombre": "Denmark",
+"Codigo": "107",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9982,
+"FK_Variable": 141,
+"Nombre": "Finland",
+"Codigo": "109",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9983,
+"FK_Variable": 141,
+"Nombre": "France",
+"Codigo": "110",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9986,
+"FK_Variable": 141,
+"Nombre": "Ireland",
+"Codigo": "113",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9987,
+"FK_Variable": 141,
+"Nombre": "Italy",
+"Codigo": "115",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9985,
+"FK_Variable": 141,
+"Nombre": "Netherlands",
+"Codigo": "121",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9996,
+"FK_Variable": 141,
+"Nombre": "Poland",
+"Codigo": "122",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9989,
+"FK_Variable": 141,
+"Nombre": "Portugal",
+"Codigo": "123",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9978,
+"FK_Variable": 141,
+"Nombre": "Germany",
+"Codigo": "126",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23259,
+"FK_Variable": 141,
+"Nombre": "Romania",
+"Codigo": "128",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 9991,
+"FK_Variable": 141,
+"Nombre": "Sweden",
+"Codigo": "131",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23263,
+"FK_Variable": 141,
+"Nombre": "Lithuania",
+"Codigo": "142",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 292909,
+"FK_Variable": 141,
+"Nombre": "Other countries within the European Union",
+"Codigo": "198"
+},
+{
+"Id": 9995,
+"FK_Variable": 141,
+"Nombre": "Norway",
+"Codigo": "120",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9990,
+"FK_Variable": 141,
+"Nombre": "United Kingdom",
+"Codigo": "125",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9998,
+"FK_Variable": 141,
+"Nombre": "Switzerland",
+"Codigo": "132",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23276,
+"FK_Variable": 141,
+"Nombre": "Ukraine",
+"Codigo": "135",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 23277,
+"FK_Variable": 141,
+"Nombre": "Moldova",
+"Codigo": "137",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 10000,
+"FK_Variable": 141,
+"Nombre": "Russia",
+"Codigo": "154",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 405103,
+"FK_Variable": 141,
+"Nombre": "Other European countries",
+"Codigo": "199"
+},
+{
+"Id": 23287,
+"FK_Variable": 141,
+"Nombre": "Algeria",
+"Codigo": "203",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23300,
+"FK_Variable": 141,
+"Nombre": "The Gambia",
+"Codigo": "216",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23301,
+"FK_Variable": 141,
+"Nombre": "GHANA",
+"Codigo": "217",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23302,
+"FK_Variable": 141,
+"Nombre": "Guinea",
+"Codigo": "218",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23304,
+"FK_Variable": 141,
+"Nombre": "Equatorial Guinea",
+"Codigo": "220",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23311,
+"FK_Variable": 141,
+"Nombre": "Mali",
+"Codigo": "227",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23312,
+"FK_Variable": 141,
+"Nombre": "Morocco",
+"Codigo": "228",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23314,
+"FK_Variable": 141,
+"Nombre": "Mauritania",
+"Codigo": "230",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23318,
+"FK_Variable": 141,
+"Nombre": "Nigeria",
+"Codigo": "234",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23323,
+"FK_Variable": 141,
+"Nombre": "Senegal",
+"Codigo": "239",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 405104,
+"FK_Variable": 141,
+"Nombre": "Other African countries",
+"Codigo": "299"
+},
+{
+"Id": 9961,
+"FK_Variable": 141,
+"Nombre": "Canada",
+"Codigo": "301",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 10005,
+"FK_Variable": 141,
+"Nombre": "United States of America",
+"Codigo": "302",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 9960,
+"FK_Variable": 141,
+"Nombre": "Mexico",
+"Codigo": "303",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 23346,
+"FK_Variable": 141,
+"Nombre": "Cuba",
+"Codigo": "315",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23352,
+"FK_Variable": 141,
+"Nombre": "Honduras",
+"Codigo": "321",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23354,
+"FK_Variable": 141,
+"Nombre": "Nicaragua",
+"Codigo": "323",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23357,
+"FK_Variable": 141,
+"Nombre": "Dominican Republic",
+"Codigo": "326",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 292911,
+"FK_Variable": 141,
+"Nombre": "Other Central American and Caribbean countries",
+"Codigo": "399",
+"FK_JerarquiaPadres": [
+292918
+]
+},
+{
+"Id": 10003,
+"FK_Variable": 141,
+"Nombre": "Argentina",
+"Codigo": "340",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23362,
+"FK_Variable": 141,
+"Nombre": "Bolivia",
+"Codigo": "341",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 10004,
+"FK_Variable": 141,
+"Nombre": "Brazil",
+"Codigo": "342",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23364,
+"FK_Variable": 141,
+"Nombre": "Colombia",
+"Codigo": "343",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23365,
+"FK_Variable": 141,
+"Nombre": "Chile",
+"Codigo": "344",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23366,
+"FK_Variable": 141,
+"Nombre": "Ecuador",
+"Codigo": "345",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23368,
+"FK_Variable": 141,
+"Nombre": "Paraguay",
+"Codigo": "347",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23369,
+"FK_Variable": 141,
+"Nombre": "Peru",
+"Codigo": "348",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23371,
+"FK_Variable": 141,
+"Nombre": "Uruguay",
+"Codigo": "350",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 9962,
+"FK_Variable": 141,
+"Nombre": "Venezuela",
+"Codigo": "351",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 292913,
+"FK_Variable": 141,
+"Nombre": "Other South African countries",
+"Codigo": "398"
+},
+{
+"Id": 23376,
+"FK_Variable": 141,
+"Nombre": "Bangladesh",
+"Codigo": "404",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23378,
+"FK_Variable": 141,
+"Nombre": "China",
+"Codigo": "407",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23380,
+"FK_Variable": 141,
+"Nombre": "Philippines",
+"Codigo": "409",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23381,
+"FK_Variable": 141,
+"Nombre": "India",
+"Codigo": "410",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23397,
+"FK_Variable": 141,
+"Nombre": "Pakistan",
+"Codigo": "426",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 405106,
+"FK_Variable": 141,
+"Nombre": "Other Asian countries",
+"Codigo": "499"
+},
+{
+"Id": 16438,
+"FK_Variable": 141,
+"Nombre": "Oceania",
+"Codigo": "599",
+"FK_JerarquiaPadres": [
+16420
+]
+},
+{
+"Id": 23440,
+"FK_Variable": 141,
+"Nombre": "Stateless persons",
+"Codigo": "555"
+}
+]

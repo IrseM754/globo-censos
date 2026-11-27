@@ -293,6 +293,26 @@
    "unranked": []
   }
  },
+ "espana/ine_censo_anual": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Española"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "España"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "espana/ine_ecp": {
   "citizenship_country": {
    "foreign_only": false,

@@ -1,0 +1,565 @@
+[
+{
+"Id": 16420,
+"FK_Variable": 432,
+"Nombre": "Total",
+"Codigo": "000"
+},
+{
+"Id": 274511,
+"FK_Variable": 432,
+"Nombre": "España",
+"Codigo": "108",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 9980,
+"FK_Variable": 432,
+"Nombre": "Bélgica",
+"Codigo": "103",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23242,
+"FK_Variable": 432,
+"Nombre": "Bulgaria",
+"Codigo": "104",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 9981,
+"FK_Variable": 432,
+"Nombre": "Dinamarca",
+"Codigo": "107",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9982,
+"FK_Variable": 432,
+"Nombre": "Finlandia",
+"Codigo": "109",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9983,
+"FK_Variable": 432,
+"Nombre": "Francia",
+"Codigo": "110",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9986,
+"FK_Variable": 432,
+"Nombre": "Irlanda",
+"Codigo": "113",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9987,
+"FK_Variable": 432,
+"Nombre": "Italia",
+"Codigo": "115",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9985,
+"FK_Variable": 432,
+"Nombre": "Países Bajos",
+"Codigo": "121",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9996,
+"FK_Variable": 432,
+"Nombre": "Polonia",
+"Codigo": "122",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9989,
+"FK_Variable": 432,
+"Nombre": "Portugal",
+"Codigo": "123",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9978,
+"FK_Variable": 432,
+"Nombre": "Alemania",
+"Codigo": "126",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23259,
+"FK_Variable": 432,
+"Nombre": "Rumanía",
+"Codigo": "128",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 9991,
+"FK_Variable": 432,
+"Nombre": "Suecia",
+"Codigo": "131",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23263,
+"FK_Variable": 432,
+"Nombre": "Lituania",
+"Codigo": "142",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 292909,
+"FK_Variable": 432,
+"Nombre": "Otros países de la Unión Europea",
+"Codigo": "198"
+},
+{
+"Id": 9995,
+"FK_Variable": 432,
+"Nombre": "Noruega",
+"Codigo": "120",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9990,
+"FK_Variable": 432,
+"Nombre": "Reino Unido",
+"Codigo": "125",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 9998,
+"FK_Variable": 432,
+"Nombre": "Suiza",
+"Codigo": "132",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 23276,
+"FK_Variable": 432,
+"Nombre": "Ucrania",
+"Codigo": "135",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 23277,
+"FK_Variable": 432,
+"Nombre": "Moldavia",
+"Codigo": "137",
+"FK_JerarquiaPadres": [
+16439
+]
+},
+{
+"Id": 10000,
+"FK_Variable": 432,
+"Nombre": "Rusia",
+"Codigo": "154",
+"FK_JerarquiaPadres": [
+9975,
+16439
+]
+},
+{
+"Id": 405103,
+"FK_Variable": 432,
+"Nombre": "Otros países de Europa",
+"Codigo": "199"
+},
+{
+"Id": 23287,
+"FK_Variable": 432,
+"Nombre": "Argelia",
+"Codigo": "203",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23300,
+"FK_Variable": 432,
+"Nombre": "Gambia",
+"Codigo": "216",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23301,
+"FK_Variable": 432,
+"Nombre": "Ghana",
+"Codigo": "217",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23302,
+"FK_Variable": 432,
+"Nombre": "Guinea",
+"Codigo": "218",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23304,
+"FK_Variable": 432,
+"Nombre": "Guinea Ecuatorial",
+"Codigo": "220",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23311,
+"FK_Variable": 432,
+"Nombre": "Mali",
+"Codigo": "227",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23312,
+"FK_Variable": 432,
+"Nombre": "Marruecos",
+"Codigo": "228",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23314,
+"FK_Variable": 432,
+"Nombre": "Mauritania",
+"Codigo": "230",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23318,
+"FK_Variable": 432,
+"Nombre": "Nigeria",
+"Codigo": "234",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 23323,
+"FK_Variable": 432,
+"Nombre": "Senegal",
+"Codigo": "239",
+"FK_JerarquiaPadres": [
+9947
+]
+},
+{
+"Id": 405104,
+"FK_Variable": 432,
+"Nombre": "Otros países de África",
+"Codigo": "299"
+},
+{
+"Id": 9961,
+"FK_Variable": 432,
+"Nombre": "Canadá",
+"Codigo": "301",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 10005,
+"FK_Variable": 432,
+"Nombre": "Estados Unidos de América",
+"Codigo": "302",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 9960,
+"FK_Variable": 432,
+"Nombre": "México",
+"Codigo": "303",
+"FK_JerarquiaPadres": [
+9965,
+292919
+]
+},
+{
+"Id": 23346,
+"FK_Variable": 432,
+"Nombre": "Cuba",
+"Codigo": "315",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23352,
+"FK_Variable": 432,
+"Nombre": "Honduras",
+"Codigo": "321",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23354,
+"FK_Variable": 432,
+"Nombre": "Nicaragua",
+"Codigo": "323",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 23357,
+"FK_Variable": 432,
+"Nombre": "República Dominicana",
+"Codigo": "326",
+"FK_JerarquiaPadres": [
+9965,
+292918
+]
+},
+{
+"Id": 292911,
+"FK_Variable": 432,
+"Nombre": "Otro país de Centro América y Caribe",
+"Codigo": "399",
+"FK_JerarquiaPadres": [
+292918
+]
+},
+{
+"Id": 10003,
+"FK_Variable": 432,
+"Nombre": "Argentina",
+"Codigo": "340",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23362,
+"FK_Variable": 432,
+"Nombre": "Bolivia",
+"Codigo": "341",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 10004,
+"FK_Variable": 432,
+"Nombre": "Brasil",
+"Codigo": "342",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23364,
+"FK_Variable": 432,
+"Nombre": "Colombia",
+"Codigo": "343",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23365,
+"FK_Variable": 432,
+"Nombre": "Chile",
+"Codigo": "344",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23366,
+"FK_Variable": 432,
+"Nombre": "Ecuador",
+"Codigo": "345",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23368,
+"FK_Variable": 432,
+"Nombre": "Paraguay",
+"Codigo": "347",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23369,
+"FK_Variable": 432,
+"Nombre": "Perú",
+"Codigo": "348",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 23371,
+"FK_Variable": 432,
+"Nombre": "Uruguay",
+"Codigo": "350",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 9962,
+"FK_Variable": 432,
+"Nombre": "Venezuela",
+"Codigo": "351",
+"FK_JerarquiaPadres": [
+9965,
+16435
+]
+},
+{
+"Id": 292913,
+"FK_Variable": 432,
+"Nombre": "Otros países de Sudamérica",
+"Codigo": "398"
+},
+{
+"Id": 23376,
+"FK_Variable": 432,
+"Nombre": "Bangladesh",
+"Codigo": "404",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23378,
+"FK_Variable": 432,
+"Nombre": "China",
+"Codigo": "407",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23381,
+"FK_Variable": 432,
+"Nombre": "India",
+"Codigo": "410",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23380,
+"FK_Variable": 432,
+"Nombre": "Filipinas",
+"Codigo": "409",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 23397,
+"FK_Variable": 432,
+"Nombre": "Pakistán",
+"Codigo": "426",
+"FK_JerarquiaPadres": [
+9966
+]
+},
+{
+"Id": 405106,
+"FK_Variable": 432,
+"Nombre": "Otros países de Asia",
+"Codigo": "499"
+},
+{
+"Id": 16438,
+"FK_Variable": 432,
+"Nombre": "Oceanía",
+"Codigo": "599",
+"FK_JerarquiaPadres": [
+16420
+]
+}
+]

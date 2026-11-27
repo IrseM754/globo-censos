@@ -564,6 +564,13 @@
    "birthplace": [
     {
      "years": "2026",
+     "kind": "annual census (INE, register-based), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "espana/ine_censo_anual",
+     "levels": "LAU (8132)"
+    },
+    {
+     "years": "2026",
      "kind": "population register (INE ECP), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "espana/ine_ecp",
@@ -571,6 +578,13 @@
     }
    ],
    "nationality": [
+    {
+     "years": "2026",
+     "kind": "annual census (INE, register-based), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "espana/ine_censo_anual",
+     "levels": "LAU (8132)"
+    },
     {
      "years": "2026",
      "kind": "population register (INE ECP), 1 Jan",
