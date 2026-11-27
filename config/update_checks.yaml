@@ -298,6 +298,11 @@ sources:
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
       pattern: 'R%C3%A9partition%20nationalit%C3%A9s\.xlsx'
       note: new yearly census (register-based since 2023)
+  jersey/statsjersey_population:
+    - kind: links   # a new "Population and migration <year>: total population" report each autumn (and revisions)
+      url: https://stats.je/publications/?search_query=population+and+migration+total+population
+      pattern: 'population-and-migration-\d{4}-total-population'
+      note: new yearly population estimate (re-run download_statsjersey_population.py)
   monaco/imsee_population:
     - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
