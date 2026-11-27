@@ -187,6 +187,7 @@
   "popsource.georgia/geostat_population": "1 Jan {year}, Geostat estimate",
   "popsource.armenia/armstat_population": "{year}, Armstat quarterly estimate, published in thousands",
   "popsource.kosovo/kas_population": "31 Dec {year}, KAS estimate",
+  "popsource.andorra/estadistica_population": "{year}, Andorra Statistics Department (parish councils)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",

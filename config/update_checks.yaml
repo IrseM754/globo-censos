@@ -335,6 +335,10 @@ sources:
     - kind: hash   # the API answer changes when the Departament adds a year or revises the table
       url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
       note: new yearly population figures (division 798; 1094 and 1137 are updated with it)
+  andorra/estadistica_population:
+    - kind: hash   # same table as estadistica_poblacio; listed so the population field is re-downloaded too
+      url: "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data?file=json-stat&idDivision=798&startDate=2000&endDate=2100&language=ca"
+      note: new yearly population by parish (re-run download_estadistica_andorra_population.py)
   san_marino/statistica_cittadinanza:
     - kind: http   # the workbook is replaced every month (new monthly column; a new yearly column each January)
       url: "https://www.statistica.sm/pub1/StatisticaSM/dam/jcr:b2d2abbf-304e-47f0-a0c8-6e4d083471d3/popolazione_presente_per_cittadinanza.xlsx"

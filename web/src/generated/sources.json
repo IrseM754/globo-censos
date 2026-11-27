@@ -1825,6 +1825,15 @@
  ],
  "reference_sources": [
   {
+   "source_id": "andorra/estadistica_population",
+   "title": "Departament d'Estadística (Andorra) — total population by parish, 2025",
+   "reference": "year 2025 (yearly figure; the table does not state the day).",
+   "downloaded": "2026-11-27",
+   "licence": "no licence statement found (as for the other Andorra tables, QUESTIONS.md Q39): raw extracts not versioned, regenerate them with pipeline/download_estadistica_andorra_population.py. Source cited as: Departament d'Estadística del Govern d'Andorra.",
+   "url": "https://sig.govern.ad/Sigdde.Public/estadistiquesdades/api/data",
+   "raw_versioned": false
+  },
+  {
    "source_id": "andorra/geoboundaries_adm1",
    "title": "Andorra parishes — geoBoundaries gbOpen AND ADM1",
    "downloaded": "2026-11-24",
