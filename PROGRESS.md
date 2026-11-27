@@ -1022,3 +1022,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commit: a35ac2f.
 - Pendiente: Q73 (municipios de Rumanía: domicilio 2026 o censo 2021). Sin comprobación visual en el navegador (solo datos de los props).
 - Después (mismo día, «adelante»): cantones suizos y NUTS 2/3 de Polonia a 31 dic 2025 (ver F2). Niveles NUTS 3/2 reconstruidos y comprobados en los props; sin comprobación visual.
+
+### 2026-11-27 23:05 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q70–Q73 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]` (regiones NUTS que aún mostraban Eurostat 1 ene 2025 teniendo dato nacional más nuevo).
+- **F2 España NUTS** — `ES`, 59 NUTS 3 y 19 NUTS 2 a **1 ene 2026** (sumas de municipios del censo anual del INE; provincias comprobadas) (`7c5abb6`).
+- **F2 Países Bajos NUTS** — `NL`, 40 COROP y 12 provincias a **1 ene 2026**; helper nuevo `pipeline/population_nuts.py` (sumas LAU 2024 → NUTS 2024) (`9f286c7`).
+- **F2 Dinamarca NUTS** — `DK`, 11 landsdele y 5 regiones a **1 oct 2026**; NUTS 2 = totales regionales publicados (`5f9cf7e`).
+- Validador verde (hook de commit); pytest completo 418/418. **Sin verificación visual** (turno desatendido).
+- Siguiente en F2: NUTS de Suecia, Austria, Finlandia, Letonia, Estonia (NUTS 3), Eslovenia (NUTS 2/3) y Noruega (NUTS 2) con `population_nuts.py`; Canadá espera Q60; municipios de Rumanía esperan Q73.
