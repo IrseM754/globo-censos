@@ -1,5 +1,6 @@
 """Download the All-Ukrainian Population Census 2001 tables "distribution of the population by nationality and
-mother tongue" and "distribution of the population by place of birth" for Ukraine, the Autonomous Republic of
+mother tongue", "distribution of the population by place of birth" and "distribution of the population by
+citizenship and age" for Ukraine, the Autonomous Republic of
 Crimea, the 24 oblasts, Kyiv city and Sevastopol.
 
 Source: State Statistics Committee of Ukraine (Derzhkomstat, today State Statistics Service of Ukraine,
@@ -20,9 +21,16 @@ Crimea, each oblast, Kyiv and Sevastopol, "other countries" (with the CIS countr
 row whose label the English edition leaves blank; the Ukrainian edition (20 rows per page) labels it «не вказали
 місце народження» (place of birth not stated), so its pages for Ukraine (00) are saved too.
 
+Citizenship: section "Nationality and citizenship" -> "The distribution of the population by citizenship and age"
+(table 5.3W), same territories, total population (`rz=1_1`), both sexes (`rz_b=2_1`), one page per territory:
+total population, citizens of Ukraine, citizens of other countries, of which citizens of the CIS states (each CIS
+country listed), and persons without citizenship, by age group (only the "Total" column is used). The English
+edition is used: the Ukrainian edition leaves out some rows (e.g. Kyrgyzstan, Tajikistan, Turkmenistan in Kyiv).
+
 Saves every page as served (windows-1251 HTML) to data/raw/ukraine/ukrstat_census2001/
   nationality_language_<k_t>_p<offset>.html
   birthplace_<k_t>_p<offset>.html, birthplace_uk_00_p<offset>.html
+  citizenship_<k_t>_p<offset>.html
 plus a SOURCE.md with the SHA-256 of each page. Ukrstat states no reuse licence on the census site (only
 "(c) 2003-2004, State Statistics Committee of Ukraine"), so, as CLAUDE.md requires for sources without a clear
 licence, the raw pages are not versioned (.gitignore) and the data are shown citing the source.
@@ -51,8 +59,12 @@ BIRTHPLACE_SELECT = BASE + "/eng/results/migration/m1/"
 BIRTHPLACE_TABLE = BASE + "/eng/results/migration/m1/m_61/"
 BIRTHPLACE_TABLE_UK = BASE + "/results/migration/migration_1/select_61/"
 BIRTHPLACE_PAGE_SIZE = {"en": 22, "uk": 20}
-# "Page <b>1</b>&nbsp;&nbsp;of&nbsp;&nbsp;<b>2</b>" (English) / "... <b>1</b>&nbsp;&nbsp;із&nbsp;&nbsp;<b>2</b>" (Ukrainian)
-PAGE_COUNT_RE = r"<b>\d*</b>(?:&nbsp;|\s)*(?:of|із)(?:&nbsp;|\s)*<b>(\d+)</b>"
+CITIZENSHIP_SELECT = BASE + "/eng/results/nationality_population/nationality_3/"
+CITIZENSHIP_TABLE = BASE + "/eng/results/nationality_population/nationality_3/s53/"
+CITIZENSHIP_PAGE_SIZE = 25  # one page per territory (16 rows)
+# "Page <b>1</b>&nbsp;&nbsp;of&nbsp;&nbsp;<b>2</b>" (English) / "... <b>1</b>&nbsp;&nbsp;із&nbsp;&nbsp;<b>2</b>" (Ukrainian);
+# the English table 5.3W writes the Russian «из».
+PAGE_COUNT_RE = r"<b>\d*</b>(?:&nbsp;|\s)*(?:of|із|из)(?:&nbsp;|\s)*<b>(\d+)</b>"
 # Territory codes (k_t) of the selector on SELECT_PAGE: 00 = Ukraine, then KOATUU first two digits.
 TERRITORIES = {
     "00": "UKRAINE", "01": "AUTONOMOUS REPUBLIC OF CRIMEA", "05": "VINNYTSIA REGION", "07": "VOLYN' REGION",
@@ -66,7 +78,7 @@ TERRITORIES = {
 OUT_DIR = schema.RAW_DIR / "ukraine" / "ukrstat_census2001"
 HEADERS = {"User-Agent": "census-globe-pipeline"}
 
-SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, and place of birth, by region
+SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, place of birth and citizenship, by region
 
 - **Publisher**: State Statistics Committee of Ukraine (Державний комітет статистики України; today the State
   Statistics Service of Ukraine, Ukrstat), census website <{base}/eng/>.
@@ -85,6 +97,13 @@ SOURCE_MD = """# Ukrstat — All-Ukrainian Population Census 2001: nationality a
   the English edition leaves blank. The Ukrainian edition (`{bp_table_uk}?botton=cens_db&box=6.1W&k_t=00&p=<offset>`,
   20 rows per page) labels that row «не вказали місце народження» (place of birth not stated); its pages for
   Ukraine (00) are saved to read that label.
+- **Table 3**: "The distribution of the population by citizenship and age" (box 5.3W), section "Nationality and
+  citizenship" — selection page {ct_select}. Query: `{ct_table}?botton=cens_db&box=5.3W&k_t=<code>&p=0&rz=1_1&rz_b=2_1`
+  (permanent population, total population, both sexes; one page per territory). Rows: total population, citizens of
+  Ukraine, citizens of other countries, of which citizens of the CIS states (Azerbaijan, Belarus, Armenia, Georgia,
+  Kazakhstan, Kyrgyzstan, Moldova, Russian Federation, Tajikistan, Turkmenistan, Uzbekistan), persons without
+  citizenship; columns: total and nine age groups (only the total is used). The published rows do not add up to the
+  total population: the difference (persons whose citizenship was not recorded) has no row of its own.
 - **Reference date**: 5 December 2001 (census day); permanent population.
 - **Download date**: {date}
 - **Licence**: no reuse licence is stated on the census website (footer "© 2003-2004, State Statistics Committee
@@ -183,9 +202,17 @@ def main() -> int:
                        {"box": "6.1W", "rz": "", "rz_b": " "},
                        PAGE_COUNT_RE, lines)
     print("00 place of birth (Ukrainian edition):", pages, "pages", flush=True)
+    ct_select = get(s, CITIZENSHIP_SELECT).decode("cp1251")
+    if 'value="5.3W"' not in ct_select:
+        raise ValueError(f"table 5.3W not offered on {CITIZENSHIP_SELECT}")
+    for code in TERRITORIES:
+        pages = save_pages(s, CITIZENSHIP_TABLE, "citizenship", code, CITIZENSHIP_PAGE_SIZE,
+                           {"box": "5.3W", "rz": "1_1", "rz_b": "2_1"}, PAGE_COUNT_RE, lines)
+        print(code, TERRITORIES[code], "citizenship:", pages, "pages", flush=True)
     (OUT_DIR / "SOURCE.md").write_text(
         SOURCE_MD.format(base=BASE, select=SELECT_PAGE, table=TABLE, n_terr=len(TERRITORIES),
                          bp_select=BIRTHPLACE_SELECT, bp_table=BIRTHPLACE_TABLE, bp_table_uk=BIRTHPLACE_TABLE_UK,
+                         ct_select=CITIZENSHIP_SELECT, ct_table=CITIZENSHIP_TABLE,
                          date=dt.date.today().isoformat(), n_files=len(lines), files="\n".join(lines)),
         encoding="utf-8")
     return 0

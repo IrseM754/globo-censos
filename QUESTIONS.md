@@ -658,3 +658,12 @@ Respuesta:
 3. Nada: esperar a que SSB publique el desglose completo; anotar `none-newer` salvo los nacidos fuera.
 **Recomendación**: 1 (solo 05185 al principio) — misma regla que los registros de solo extranjeros (Q58.3): se publica tal cual, nunca se resta ni se suma de otra tabla.
 Respuesta:
+
+## Q72 — Ucrania: la ciudadanía 2001 (tabla 5.3W) no cierra como partición en 11 de los 27 territorios (BLOQUEA solo la ciudadanía de Ucrania) · ABIERTA · 2026-11-27
+**Contexto** (Fase 5d, tarea «Ucrania: ciudadanía 2001»): la tabla 5.3W del censo 2001 (edición inglesa, columna «Total», 28 páginas descargadas con `download_ukrstat_ukraine.py`, SOURCE.md actualizado) publica por territorio: población total, ciudadanos de Ucrania, ciudadanos de otros países (de ellos, de la CEI con 11 países desglosados; la suma de los países sí cuadra con el subtotal CEI en todos) y apátridas. No hay fila de «no indicado». La idea de la tarea era el criterio Q16 = B: «no indicado = total − filas publicadas». Pero esa diferencia es **positiva en 16 territorios** (p. ej. Kiev 365, Sumy 7 791, Crimea 5 234; Ucrania entera 39 226) y **negativa en 11**: las filas publicadas **superan** el total en Vinnytsia (12), Volyn (10), Dnipropetrovsk (4), Zhytomyr (48), Zakarpattia (36), Kirovohrad (12), Odesa (47), Poltava (31), Rivne (16), Chernivtsi (21). Máximo ≈ 0,004 % de la población. La suma de las 27 unidades sí da exactamente la tabla de Ucrania. Ukrstat no explica la diferencia (quizá personas contadas en dos filas, p. ej. doble ciudadanía, pero no está documentado).
+**Opciones**:
+- **A)** Usarla con las cifras tal como se publican, porcentajes sobre la población total; «citizenship not stated (total minus the published rows)» solo donde la diferencia es positiva; donde es negativa, las proporciones suman hasta 1,00004 (dentro de la tolerancia 0,005 del validador) y una nota de fuente explica que en esos 11 territorios las filas superan el total en 4–48 personas.
+- **B)** Igual que A pero con los porcentajes sobre la suma de las filas publicadas (sin «not stated»), de modo que siempre sumen 1.
+- **C)** No usarla: Ucrania sigue sin modo de nacionalidad (solo etnicidad, lengua y lugar de nacimiento).
+**Recomendación**: A — todas las cifras mostradas son oficiales, nada se reparte ni se inventa, y la anomalía queda a la vista en la nota.
+Respuesta:

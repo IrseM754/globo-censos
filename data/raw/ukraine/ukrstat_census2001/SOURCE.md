@@ -1,4 +1,4 @@
-# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, and place of birth, by region
+# Ukrstat — All-Ukrainian Population Census 2001: nationality and mother tongue, place of birth and citizenship, by region
 
 - **Publisher**: State Statistics Committee of Ukraine (Державний комітет статистики України; today the State
   Statistics Service of Ukraine, Ukrstat), census website <http://2001.ukrcensus.gov.ua/eng/>.
@@ -17,13 +17,20 @@
   the English edition leaves blank. The Ukrainian edition (`http://2001.ukrcensus.gov.ua/results/migration/migration_1/select_61/?botton=cens_db&box=6.1W&k_t=00&p=<offset>`,
   20 rows per page) labels that row «не вказали місце народження» (place of birth not stated); its pages for
   Ukraine (00) are saved to read that label.
+- **Table 3**: "The distribution of the population by citizenship and age" (box 5.3W), section "Nationality and
+  citizenship" — selection page http://2001.ukrcensus.gov.ua/eng/results/nationality_population/nationality_3/. Query: `http://2001.ukrcensus.gov.ua/eng/results/nationality_population/nationality_3/s53/?botton=cens_db&box=5.3W&k_t=<code>&p=0&rz=1_1&rz_b=2_1`
+  (permanent population, total population, both sexes; one page per territory). Rows: total population, citizens of
+  Ukraine, citizens of other countries, of which citizens of the CIS states (Azerbaijan, Belarus, Armenia, Georgia,
+  Kazakhstan, Kyrgyzstan, Moldova, Russian Federation, Tajikistan, Turkmenistan, Uzbekistan), persons without
+  citizenship; columns: total and nine age groups (only the total is used). The published rows do not add up to the
+  total population: the difference (persons whose citizenship was not recorded) has no row of its own.
 - **Reference date**: 5 December 2001 (census day); permanent population.
-- **Download date**: 2026-11-26
+- **Download date**: 2026-11-27
 - **Licence**: no reuse licence is stated on the census website (footer "© 2003-2004, State Statistics Committee
   of Ukraine"). Shown citing "State Statistics Committee of Ukraine, All-Ukrainian Population Census 2001"; the raw
   pages are **not versioned** (CLAUDE.md: sources without a clear licence); regenerate them with
   `pipeline/download_ukrstat_ukraine.py`.
-- **Files** (226 pages, windows-1251 HTML as served):
+- **Files** (254 pages, windows-1251 HTML as served):
   - `nationality_language_00_p000.html` (27371 bytes, SHA-256 47b9fb833e36b52d4ba877ad095fed63954941a15c8eaf7d337e1180a3d24e92)
   - `nationality_language_00_p025.html` (27275 bytes, SHA-256 1ae472e8f3da989d3783a9c9ea3a90f33182706a5d6f15219f2da9aa446c1e6b)
   - `nationality_language_00_p050.html` (27310 bytes, SHA-256 a5b6abe19aa1d9c922218d4278bf80d7690fbae60ccf69133e6e8b521090bb97)
@@ -250,4 +257,32 @@
   - `birthplace_85_p022.html` (31420 bytes, SHA-256 afa5cc2be82485b5f534bddc598b0d1c9885674ad1ae7940a7913af90c72f753)
   - `birthplace_uk_00_p000.html` (33734 bytes, SHA-256 aaa56dd284ec1e982f3f054508e6b0b21f0dcae13d8efb09a44037ae4e3fcbf1)
   - `birthplace_uk_00_p020.html` (34636 bytes, SHA-256 f2b74e3d5bc711ec40ba443cb57afd943533bbac115a1ea1d43e3f03cbfeb125)
+  - `citizenship_00_p000.html` (29767 bytes, SHA-256 5a896766623767e60c7bb601683b58cef624381953408368f768b5bfad61bb90)
+  - `citizenship_01_p000.html` (29661 bytes, SHA-256 a05ec1ba94df6a6a7b0ed9e265218b61a494cfcd61e78aedaa37ce6c0c88a553)
+  - `citizenship_05_p000.html` (29577 bytes, SHA-256 d2f2dd0355f97abb1a35ee41b7c9b921ae103a1c240a459ce97be17612bcb48b)
+  - `citizenship_07_p000.html` (29533 bytes, SHA-256 8fd71797fd61eacb4a02f2de7819f88890d66f953105c61219c19ed4652138c6)
+  - `citizenship_12_p000.html` (29637 bytes, SHA-256 7d8d2fd3e9af075ef7eb9879702933e71ce1532416cec033c1bb0f2823cd013a)
+  - `citizenship_14_p000.html` (29639 bytes, SHA-256 28baa6b95776c2e45518863885936970eca2f9eee27aecb22b7dae7188764cac)
+  - `citizenship_18_p000.html` (29577 bytes, SHA-256 3185d6c7f4d57df5dcdf46842c73ea23e4a795c1fd5a180c6ce3bb78170052d9)
+  - `citizenship_21_p000.html` (29524 bytes, SHA-256 f1efef55ed727051afd340b2bdff97953ab42244b17e2aec507eb20765ab4ede)
+  - `citizenship_23_p000.html` (29614 bytes, SHA-256 c173fcb1a0fdc99394bad12d7856dc42293bd4f89ea58565d6499ce37902eb93)
+  - `citizenship_26_p000.html` (29552 bytes, SHA-256 f8840e255e98cfc6b5002bc19d7550bdad8d90f48b1c454d5e974f7bcfa797d8)
+  - `citizenship_32_p000.html` (29585 bytes, SHA-256 8d86240a6061ddf8cac3d865d295dc1538c1748d083cffd851a872e1bedf34d9)
+  - `citizenship_35_p000.html` (29597 bytes, SHA-256 133abf4248bc5c1e06f1847a684c0fca0e23b6fb1555d5e948dd7a85ee6e85dd)
+  - `citizenship_44_p000.html` (29594 bytes, SHA-256 24217db2d2aa44f9a8302a38ff311a357a8872b4c482b4fd04a9a7ccc351b295)
+  - `citizenship_46_p000.html` (29547 bytes, SHA-256 141a7171cf54c1b5e8e011a8cc54eb29daa06ce277e10427c8f60043f2d919a5)
+  - `citizenship_48_p000.html` (29619 bytes, SHA-256 7b89f12c47f9d87e4bf2d03688ee2344140d8a3838dc56b1e1c120589676fa08)
+  - `citizenship_51_p000.html` (29639 bytes, SHA-256 a2ac596971fc6a2cda1859f311b9754869c2fd64f7ba28bebf36faf137a1b609)
+  - `citizenship_53_p000.html` (29596 bytes, SHA-256 6737eb4738ce61b58c1a127cc86df478f627e23d70743bee032e6c3e32009200)
+  - `citizenship_56_p000.html` (29534 bytes, SHA-256 592fac1763ee3e20288bbf0ddccaae2e1cb485ebf5a594d037c5ac9ac62dd9ff)
+  - `citizenship_59_p000.html` (29579 bytes, SHA-256 96d0c5e9d2b0f21f27db0c783c45a767a8e716edef1e2ba8a33a8e5b0adec91e)
+  - `citizenship_61_p000.html` (29514 bytes, SHA-256 de33a42b7c79885ce7745c317b1da13fe24508931e556ee425323738a47d6b8d)
+  - `citizenship_63_p000.html` (29631 bytes, SHA-256 14c3d0521b495fd699ec0d6d2147a91f5a0d0463787fca2780cf53f79c364617)
+  - `citizenship_65_p000.html` (29603 bytes, SHA-256 9d9e4cd1e18e5e71e79954b84c0f370994f8bed66858177b7f4dd5d8ba830a82)
+  - `citizenship_68_p000.html` (29583 bytes, SHA-256 3c8947615c89fd5588f679fb977fe58829a56c87d80df21ab116ea7861aab70e)
+  - `citizenship_71_p000.html` (29584 bytes, SHA-256 ed651b9cbbbcf176923601c3aa448795c2413277cd2ddd8f61f00afc90cecfe0)
+  - `citizenship_73_p000.html` (29544 bytes, SHA-256 f12c17db0496288761af05a346bad941c7a64fd6b1da0d91849ff96820ea0d75)
+  - `citizenship_74_p000.html` (29578 bytes, SHA-256 a09a8d5ff69bc66c009ae372acbe71452be8221d3fd10d440947b51b19bcee20)
+  - `citizenship_80_p000.html` (29624 bytes, SHA-256 95bd41140c1172c65385a638c79bcbc6d5454cdc6fc1d6e1003c54d00ff78aa8)
+  - `citizenship_85_p000.html` (29573 bytes, SHA-256 9932054761a8e42aea5bc9f0aa57b1098c2d5e254977995fe20d9b41405bc6a9)
 - Transform: `pipeline/transform_ukrstat_ukraine.py`.
