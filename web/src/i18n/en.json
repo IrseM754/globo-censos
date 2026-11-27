@@ -207,6 +207,7 @@
   "popsource.espana/ine_censo_anual": "1 Jan {year}, INE annual Population Census",
   "popsource.latvija/csp_register": "1 Jan {year}, Central Statistical Bureau of Latvia (population statistics)",
   "popsource.liechtenstein/statistik_bevoelkerungsstand": "31 Dec {year}, Office of Statistics Liechtenstein (population register)",
+  "popsource.switzerland/bfs_statpop": "31 Dec {year}, Swiss Federal Statistical Office (STATPOP register)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",
