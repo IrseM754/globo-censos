@@ -19,7 +19,7 @@ def test_country_counties_and_municipalities():
     df = pn.build(2026, VALUES, LAU, COUNTIES)
     assert df[["region_id", "level", "population"]].values.tolist() == [
         ["NO_0301", "LAU", 20], ["NO_3114", "LAU", 10],
-        ["NO", "NUTS0", 30], ["NO081", "NUTS3", 20], ["NO082", "NUTS3", 10]]
+        ["NO", "NUTS0", 30], ["NO08", "NUTS2", 30], ["NO081", "NUTS3", 20], ["NO082", "NUTS3", 10]]
     assert set(df["year"]) == {2026}
 
 

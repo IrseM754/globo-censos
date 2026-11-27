@@ -14,7 +14,9 @@ to exactly one NUTS 3 unit and vice versa); the 357 municipalities (four-digit c
 checked (SSB separates the Norwegian, Sami and Kven forms with " - ", GISCO with "/": at least one form must be
 shared, ignoring a parenthesised county qualifier such as "Våler (Østfold)" / "Våler (Viken)").
 Historical codes without figures for the year are ignored. All three are newer than Eurostat (national files win in
-build_dev_geojson.load_population). NUTS 2 keeps Eurostat: counties are never summed into it here. Checks: the
+build_dev_geojson.load_population). NUTS 2 (the 6 mainland regions) = sums of the published totals of its counties (each county is
+exactly one NUTS 3 unit, so nothing is split; as for Sweden), also newer than Eurostat's 1 January 2025;
+NO0B (Svalbard and Jan Mayen, no county or municipality in 07459) keeps Eurostat. Checks: the
 counties and the municipalities each add up exactly to Norway.
 
 Writes:
@@ -93,6 +95,10 @@ def build(year: int, values: dict[str, tuple[str, int]], lau: dict[str, str],
             raise SystemExit(f"{name} {sum(p for _, p in part.values())} != Norway {total}")
     rows = [("NO", "NUTS0", "NUTS2024", total)]
     rows += [(county_nuts3[c], "NUTS3", "NUTS2024", p) for c, (_, p) in counties.items()]
+    n2: dict[str, int] = {}
+    for c, (_, p) in counties.items():
+        n2[county_nuts3[c][:4]] = n2.get(county_nuts3[c][:4], 0) + p
+    rows += [(r, "NUTS2", "NUTS2024", p) for r, p in sorted(n2.items())]
     rows += [(rid, "LAU", "LAU2024", munis[c][1]) for rid, c in ids.items()]
     df = pd.DataFrame([{"region_id": rid, "level": lvl, "boundary_version": bv, "year": year,
                         "population": int(v), "source_id": SOURCE_ID} for rid, lvl, bv, v in rows],
