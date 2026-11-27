@@ -108,6 +108,8 @@ sources:
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
   cesko/czso_cizinci:   # ČSÚ local open data catalogue: a new yearly edition of dataset 290038 (290038r<NN>) appears about July
     - {kind: http, url: "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2025", note: "new ČSÚ edition of foreigners by citizenship (2025); empty answer = not yet published"}
+  cesko/czso_population:   # DataStat catalogue record of OBY02A: the end of its temporal coverage moves with each yearly release (F2 total population)
+    - {kind: text, url: "https://data.csu.gov.cz/opendata/sady/OBY02A", pattern: '"konec": "[0-9-]+"', note: new ČSÚ population year (1 January)}
   liechtenstein/statistik_bevoelkerungsstand:   # the release page links each year's final December tables (...-YYYYdez-tabellen.xlsx)
     - {kind: links, url: "https://www.statistikportal.li/de/themen/bevoelkerung/bevoelkerungsstand", pattern: 'bevoelkerungsstand-\d{4}dez-tabellen\.xlsx', note: new final December population tables}
   polska/udsc_statuses:   # UdSC stock of valid residence documents: changes every day (live stock); the status totals show when the coverage changes (Q67)

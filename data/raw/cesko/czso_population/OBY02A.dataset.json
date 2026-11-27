@@ -1,0 +1,122 @@
+{
+  "@context": "https://ofn.gov.cz/dcat-ap-cz-rozhraní-katalogů-otevřených-dat/2024-05-28/kontexty/rozhraní-katalogů-otevřených-dat.jsonld",
+  "iri": "https://data.csu.gov.cz/opendata/sady/OBY02A",
+  "typ": "Datová sada",
+  "název": {
+    "cs": "Počet obyvatel podle pohlaví"
+  },
+  "popis": {
+    "cs": "Počet obyvatel podle pohlaví k 1. 1., 1. 7. a 31. 12., v územním třídění až do úrovně obcí od roku 2000."
+  },
+  "prvek_rúian": [
+    "https://linked.cuzk.cz/resource/ruian/stat/1"
+  ],
+  "časové_pokrytí": {
+    "typ": "Časový interval",
+    "začátek": "2000-01-01",
+    "konec": "2026-01-01"
+  },
+  "klíčové_slovo": {
+    "cs": [
+    "obyvatelstvo",
+    "počet obyvatel",
+    "střední stav"
+    ]
+  },
+  "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
+  "dokumentace": "https://data.csu.gov.cz/datastat/info/SADA/OBY02A",
+  "téma": [
+    "http://publications.europa.eu/resource/authority/data-theme/SOCI"
+  ],
+  "specifikace": [
+    "https://opendata.gov.cz/standardy:technicke-standardy-pro-datove-sady-na-stupni-3"
+  ],
+  "kontaktní_bod": {
+    "typ": "Organizace",
+    "jméno": {
+      "cs": "Havel Radek, "
+    },
+    "e-mail": "mailto:radek.havel@csu.gov.cz"
+  },
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/00025593",
+  "distribuce": [
+    {
+      "typ": "Distribuce",
+      "iri": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv",
+      "název": {
+        "cs": "Počet obyvatel podle pohlaví"
+      },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "soubor_ke_stažení": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv",
+      "přístupové_url": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv",
+      "typ_média": "http://www.iana.org/assignments/media-types/text/csv",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/CSV",
+      "schéma": "https://data.csu.gov.cz/opendata/sady/OBY02A/schema/csv"    },
+    {
+      "typ": "Distribuce",
+      "iri": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/json",
+      "název": {
+        "cs": "Počet obyvatel podle pohlaví"
+      },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "soubor_ke_stažení": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/json",
+      "přístupové_url": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/json",
+      "typ_média": "http://www.iana.org/assignments/media-types/application/json",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/JSON",
+      "schéma": "https://json-stat.org/format/schema/2.0/"    },
+    {
+      "typ": "Distribuce",
+      "iri": "https://data.csu.gov.cz/api/katalog/v1/sady/OBY02A/vybery",
+      "název": {
+        "cs": "Veřejné rozhraní datových sad a výběrů v DataStatu",
+        "en": "Public API for datasets and selections in DataStat"
+      },
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "přístupové_url": "https://data.csu.gov.cz/api/katalog/v1/sady/OBY02A/vybery",
+      "přístupová_služba": {
+        "iri": "https://data.csu.gov.cz/api/katalog/v1/sady/OBY02A/vybery",
+        "typ": "Datová služba",
+        "název": {
+          "cs": "Veřejné rozhraní datových sad a výběrů v DataStatu",
+          "en": "Public API for datasets and selections in DataStat"
+        },
+        "specifikace": [
+          "https://json-stat.org/full/"
+        ],
+        "dokumentace": [
+          "https://csu.gov.cz/zakladni-informace-pro-pouziti-api-datastatu",
+          "https://data.csu.gov.cz/api/katalog/v1/swagger-ui/index.html",
+          "https://data.csu.gov.cz/api/dotaz/v1/swagger-ui/index.html"
+        ],
+        "kontaktní_bod": {
+        "typ": "Organizace",
+        "jméno": {
+          "cs": "Český statistický úřad",
+          "en": "Czech Statistical Office"
+        },
+        "e-mail": "mailto:DataStat@csu.gov.cz"
+        },
+        "přístupový_bod": "https://data.csu.gov.cz/api/katalog/v1/sady/OBY02A/vybery",
+        "popis_přístupového_bodu": "https://data.csu.gov.cz/api/katalog/v1/swagger-ui/index.html"
+      }
+    }
+  ]
+}
