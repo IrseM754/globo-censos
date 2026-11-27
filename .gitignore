@@ -212,3 +212,5 @@ data/raw/nederland/cbs_statline/*.data.json
 data/raw/france/insee_rp2023/DS_RP_TD_NAT_AGESEX_PRINC_2023.parquet
 data/raw/france/insee_rp2023/DS_RP_TD_IMMI_AGESEXEMPSTA_PRINC_2023.parquet
 data/raw/deutschland/destatis_mz2025/*.xlsx
+# pipeline/download_kas_population.py (no licence stated by KAS)
+data/raw/kosovo/kas_population/*.json

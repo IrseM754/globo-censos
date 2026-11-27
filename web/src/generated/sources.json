@@ -2034,6 +2034,15 @@
    "raw_versioned": true
   },
   {
+   "source_id": "kosovo/kas_population",
+   "title": "KAS — estimated population of Kosovo by municipality, 31 December 2025",
+   "reference": "31 December 2025 (variable \"Kosovo's total population estimated (31 December of the chosen year)\"). Table last updated 2026-08-31T13:35:34.",
+   "downloaded": "2026-11-27",
+   "licence": "not stated by KAS (as for the census tables): the raw extract is not versioned, regenerate it with pipeline/download_kas_population.py. Source cited as: Kosovo Agency of Statistics (KAS), population estimates.",
+   "url": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Population/Estimate,%20projection%20and%20structure%20of%20population/Population%20estimate/tab03.px",
+   "raw_versioned": false
+  },
+  {
    "source_id": "moldova/bns_population",
    "title": "National Bureau of Statistics of the Republic of Moldova — usually resident population by districts, 1 January 2026",
    "reference": "1 January 2026. Usually resident population (estimate based on the census and on vital and migration statistics), without the Left Bank of the Dniester and Bender municipality.",

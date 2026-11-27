@@ -289,6 +289,8 @@ sources:
       url: "https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01/fo_tr_md_t.px"
       fields: [title]
       note: new month of the regional population (re-run download_hagstova_population.py)
+  kosovo/kas_population:
+    - {kind: pxweb, url: "https://askdata.rks-gov.net/api/v1/en/ASKdata/Population/Estimate,%20projection%20and%20structure%20of%20population/Population%20estimate/", table: tab03.px, note: yearly population estimate by municipality (31 December)}
   moldova/bns_population:
     - {kind: pxweb, url: "https://statbank.statistica.md/PxWeb/api/v1/en/20%20Populatia%20si%20procesele%20demografice/POP010/POPro/", table: POP010400rclreg, note: yearly estimate of the usually resident population by district (1 January)}
   monaco/imsee_census2025:
