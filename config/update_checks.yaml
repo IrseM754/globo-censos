@@ -75,6 +75,10 @@ sources:
     - kind: hash   # table 11366 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/11366
       note: new SSB population-by-citizenship year (each spring)
+  norge/ssb_population:   # total population by municipality, 1 January (F2 total population)
+    - kind: hash   # table 07459 metadata: its year list grows with each 1 January release
+      url: https://data.ssb.no/api/v0/en/table/07459
+      note: new SSB population year (each spring)
   luxembourg/statec_lustat:   # newest reference date of the total population series of DF_B1113 (1 January)
     - {kind: text, url: "https://lustat.statec.lu/rest/data/LU1,DF_B1113,1.2/L01.A?lastNObservations=1", pattern: 'TIME_PERIOD" value="[0-9-]+"'}
   island/hagstofa:
