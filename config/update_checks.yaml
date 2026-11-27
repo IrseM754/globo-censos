@@ -347,7 +347,7 @@ sources:
   san_marino/statistica_cittadinanza:
     - kind: http   # the workbook is replaced every month (new monthly column; a new yearly column each January)
       url: "https://www.statistica.sm/pub1/StatisticaSM/dam/jcr:b2d2abbf-304e-47f0-a0c8-6e4d083471d3/popolazione_presente_per_cittadinanza.xlsx"
-      note: new monthly figures; a new yearly column (December) is what changes the map
+      note: new monthly figures change the map (update EXPECTED_MONTH in transform_statistica_sanmarino.py and sourcekind.san_marino/statistica_cittadinanza)
     - kind: links   # the link carries a repository id that may change when the file is replaced
       url: https://www.statistica.sm/pub1/StatisticaSM/Dati-statistici/Popolazione/Struttura-Demografica.html
       pattern: 'popolazione_presente_per_cittadinanza\.xlsx$'

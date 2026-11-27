@@ -8,8 +8,8 @@
   ("Popolazione con Residenza anagrafica") by citizenship (Sammarinesi, Italiani, Altri) and sex, and holders of a
   stay permit ("Popolazione Soggiornante"); yearly columns (2016-) and the months of the last two years. Whole
   country only (no breakdown by castello).
-- **Reference date used**: the latest yearly column (its figures equal the December column of the monthly
-  series), i.e. the register at the end of the year.
+- **Reference date used**: the latest monthly column, September 2026 (newest official figure, QUESTIONS.md Q58),
+  i.e. the register at the end of that month (applied 2026-11-27; before, the yearly December 2025 column).
 - **Download date**: 2026-11-24
 - **Licence**: as printed in the workbook: "I dati elaborati sono patrimonio della collettività: è consentito il
   loro utilizzo e la loro pubblicazione con la citazione della fonte" (use and publication allowed, citing the

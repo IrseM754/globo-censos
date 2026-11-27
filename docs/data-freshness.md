@@ -266,7 +266,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (4), NUTS3 (8) | `europa/eurostat_cens_21ctz_r3` |
 | SK | Language | **main** | `mother_tongue` | 2021 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census2021` |
 | SK | Religion | **main** | `religion` | 2021 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census2021` |
-| SM | Nationality | **main** | `citizenship_country` | 2025 | population register, Dec | country (1) | `san_marino/statistica_cittadinanza` |
+| SM | Nationality | **main** | `citizenship_country` | 2026 | population register, Sep | country (1) | `san_marino/statistica_cittadinanza` |
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
 | UA | Country of birth | **main** | `place_of_birth` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
 | UA | Ethnicity | **main** | `ethnicity` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |

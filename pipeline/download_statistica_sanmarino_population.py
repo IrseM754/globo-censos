@@ -36,13 +36,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from download_statistica_sanmarino import FILE_NAME, PAGE, find_link, get  # noqa: E402
 from transform_boundaries_sanmarino_country import BOUNDARY_VERSION, LEVEL, REGION_ID  # noqa: E402
-from transform_statistica_sanmarino import GROUPS, RESIDENT_BLOCK, TOTAL, read_sheet  # noqa: E402
+from transform_statistica_sanmarino import (GROUPS, TOTAL, latest_month, read_sheet,  # noqa: E402
+                                            resident_totals)
 
 SOURCE_ID = "san_marino/statistica_population"
 RAW = schema.RAW_DIR / "san_marino" / "statistica_population"
 OUT = schema.PROCESSED_DIR / "population" / "san_marino_statistica_population.csv"
 POP_COLUMNS = ["region_id", "level", "boundary_version", "year", "population", "source_id"]
-MONTHS = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
              "November", "December"]
 
@@ -66,34 +66,6 @@ SOURCE_MD = """# Ufficio Nazionale di Statistica (San Marino) — resident popul
 - **Reproduce**: `pipeline/download_statistica_sanmarino_population.py` →
   `data/processed/population/san_marino_statistica_population.csv`.
 """
-
-
-def latest_month(cells: dict[int, dict[int, object]]) -> tuple[int, int, int]:
-    """(column, year, month 1-12) of the last monthly column."""
-    rows = sorted(cells)
-    month_row = next(r for r in rows if "Dic" in cells[r].values())
-    year_row = month_row - 1
-    col = max(c for c, v in cells[month_row].items() if v in MONTHS)
-    year_cols = [c for c, v in cells[year_row].items() if isinstance(v, float) and c <= col]
-    if not year_cols:
-        raise SystemExit("no year above the monthly columns")
-    return col, int(cells[year_row][max(year_cols)]), MONTHS.index(cells[month_row][col]) + 1
-
-
-def resident_totals(cells: dict[int, dict[int, object]], col: int) -> dict[str, float]:
-    """{group or "Totale": both-sexes total} of the resident block in column `col`."""
-    rows = sorted(cells)
-    labels_a = sorted((r, cells[r][1]) for r in rows if isinstance(cells[r].get(1), str))
-    start = next(r for r, v in labels_a if v == RESIDENT_BLOCK)
-    end = min([r for r, _ in labels_a if r > start] + [max(rows) + 1])
-    out, group = {}, None
-    for r in range(start, end):
-        row = cells.get(r, {})
-        if isinstance(row.get(2), str):
-            group = row[2]
-        if row.get(3) == TOTAL:
-            out[group] = row.get(col)
-    return out
 
 
 def parse(cells: dict[int, dict[int, object]]) -> tuple[pd.DataFrame, int]:

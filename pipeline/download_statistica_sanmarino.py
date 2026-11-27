@@ -48,8 +48,8 @@ SOURCE_MD = """# Ufficio Nazionale di Statistica (San Marino) — population by 
   ("Popolazione con Residenza anagrafica") by citizenship (Sammarinesi, Italiani, Altri) and sex, and holders of a
   stay permit ("Popolazione Soggiornante"); yearly columns (2016-) and the months of the last two years. Whole
   country only (no breakdown by castello).
-- **Reference date used**: the latest yearly column (its figures equal the December column of the monthly
-  series), i.e. the register at the end of the year.
+- **Reference date used**: the latest monthly column (newest official figure, QUESTIONS.md Q58), i.e. the
+  register at the end of that month.
 - **Download date**: {date}
 - **Licence**: as printed in the workbook: "I dati elaborati sono patrimonio della collettività: è consentito il
   loro utilizzo e la loro pubblicazione con la citazione della fonte" (use and publication allowed, citing the

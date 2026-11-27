@@ -10,10 +10,11 @@ on the map; the stay-permit holders are left out (they are not residents).
 
 Mode (rule 3: categories as published, gaps never estimated):
   - culture/citizenship_country   Sammarinesi, Italiani, Altri (the three published groups), whole country as one
-                                  unit (QUESTIONS.md Q40 = A), latest yearly column.
-The yearly column is used, not the latest month: the yearly figures are the December figures (checked against the
-December column when the monthly series has it), so the reference date is the end of the year, which the map can
-show with the year alone ("population register, Dec {year}").
+                                  unit (QUESTIONS.md Q40 = A), latest monthly column.
+The latest monthly column is used, not the latest yearly one (newest official figure, QUESTIONS.md Q58; the yearly
+columns are the December figures). The tooltip text of the source (sourcekind.san_marino/statistica_cittadinanza in
+web/src/i18n/en.json) names the month; EXPECTED_MONTH makes the transform stop when a newer month is downloaded, so
+that text is updated with it (same pattern as Denmark's EXPECTED_QUARTER).
 The three groups must add up to the published resident total (checked). The variable name is shared with the
 Eurostat census hub, so build_dev_geojson.py gives it the "__national" suffix (own mode).
 
@@ -42,7 +43,8 @@ LAYER, VARIABLE = "culture", "citizenship_country"
 RESIDENT_BLOCK = "Popolazione con Residenza anagrafica"
 GROUPS = ["Sammarinesi", "Italiani", "Altri"]
 TOTAL = "Totale"
-DECEMBER = "Dic"
+MONTHS = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
+EXPECTED_MONTH = (2026, 9)   # = "Sep {year}" in sourcekind.san_marino/statistica_cittadinanza
 
 
 def clean(s: str) -> str:
@@ -75,39 +77,41 @@ def read_sheet(path: Path) -> dict[int, dict[int, object]]:
     return cells
 
 
-def transform() -> tuple[pd.DataFrame, int]:
-    cells = read_sheet(RAW)
-    # Header rows: the first row with years (yearly columns), the next ones with the year and month of the monthly columns.
+def latest_month(cells: dict[int, dict[int, object]]) -> tuple[int, int, int]:
+    """(column, year, month 1-12) of the last monthly column."""
     rows = sorted(cells)
-    year_row = next(r for r in rows if sum(isinstance(v, float) and 2000 < v < 2100 for v in cells[r].values()) >= 3)
-    years = {c: int(v) for c, v in cells[year_row].items() if isinstance(v, float)}
-    month_row = next(r for r in rows if r > year_row and DECEMBER in cells[r].values())
-    month_year_row = month_row - 1
-    first_month_col = min(c for c, v in cells[month_row].items() if isinstance(v, str))
-    yearly = {c: y for c, y in years.items() if c < first_month_col}
-    col = max(yearly, key=lambda c: (yearly[c], -c))
-    year = yearly[col]
-    # December column of that year in the monthly series, when present.
-    dec_col, current_year = None, None
-    for c in sorted(cells[month_row]):
-        if isinstance(cells[month_year_row].get(c), float):
-            current_year = int(cells[month_year_row][c])
-        if cells[month_row][c] == DECEMBER and current_year == year:
-            dec_col = c
+    month_row = next(r for r in rows if "Dic" in cells[r].values())
+    year_row = month_row - 1
+    col = max(c for c, v in cells[month_row].items() if v in MONTHS)
+    year_cols = [c for c, v in cells[year_row].items() if isinstance(v, float) and c <= col]
+    if not year_cols:
+        raise ValueError("no year above the monthly columns")
+    return col, int(cells[year_row][max(year_cols)]), MONTHS.index(cells[month_row][col]) + 1
 
-    # Resident block: from its label row to the next block label (column A).
-    labels_a = sorted((r, cells[r][1]) for r in rows if isinstance(cells[r].get(1), str) and r > month_row)
+
+def resident_totals(cells: dict[int, dict[int, object]], col: int) -> dict[str, float]:
+    """{group or "Totale": both-sexes total} of the resident block in column `col`."""
+    rows = sorted(cells)
+    labels_a = sorted((r, cells[r][1]) for r in rows if isinstance(cells[r].get(1), str))
     start = next(r for r, v in labels_a if v == RESIDENT_BLOCK)
     end = min([r for r, _ in labels_a if r > start] + [max(rows) + 1])
-    values, group = {}, None
+    out, group = {}, None
     for r in range(start, end):
         row = cells.get(r, {})
         if isinstance(row.get(2), str):
             group = row[2]
         if row.get(3) == TOTAL:
-            values[group] = row.get(col)
-            if dec_col is not None and row.get(dec_col) != row.get(col):
-                raise ValueError(f"{group}: yearly {year} figure {row.get(col)} differs from December {row.get(dec_col)}")
+            out[group] = row.get(col)
+    return out
+
+
+def transform() -> tuple[pd.DataFrame, int]:
+    cells = read_sheet(RAW)
+    col, year, month = latest_month(cells)
+    if (year, month) != EXPECTED_MONTH:
+        raise ValueError(f"latest month {year}-{month:02d}: update EXPECTED_MONTH and "
+                         "sourcekind.san_marino/statistica_cittadinanza")
+    values = resident_totals(cells, col)
     if set(values) != {*GROUPS, TOTAL} or any(not isinstance(v, float) for v in values.values()):
         raise ValueError(f"unexpected resident block: {values}")
     total = values.pop(TOTAL)
