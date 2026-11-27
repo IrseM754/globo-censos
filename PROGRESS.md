@@ -996,3 +996,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Eslovenia** — descarga nueva SiStat 05C4004S (SOURCE.md, sonda): país (`SI`) + 212 municipios a **1 jul 2026**; suman exactamente Eslovenia (`a11fd3e`).
 - Validador verde (hook de commit); pytest completo 385/385. **Sin verificación visual** (turno desatendido).
 - Siguiente en F2: cantones suizos (NUTS 3) desde STATPOP; Noruega necesita otra tabla de SSB; Canadá espera Q60.
+
+### 2026-11-27 07:04 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q69–Q72 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Noruega** — descarga nueva SSB 07459 (SOURCE.md, sonda): país, 15 condados (NUTS 3) y 357 municipios a **1 ene 2026**; suman exactamente Noruega (`b238935`).
+- **F2 Chequia** — descarga nueva ČSÚ DataStat OBY02A (CSV de 195 MB en gzip sin versionar; la publicación municipal anual terminó en 2025): país, 8 NUTS 2, 14 kraje y 6258 municipios a **1 ene 2026**; suman exactamente Chequia (`f25de18`).
+- **F2 Polonia** — descarga nueva GUS BDL variable 60641: país y 2475 de 2477 gminas a **31 dic 2025**; suman exactamente Polonia; Kamienica y Supraśl (cedieron territorio a las gminas nuevas Szczawa y Grabówka en 2025) quedan sin población (`754f1c1`).
+- Validador verde (hook de commit); pytest completo 388/388 tras Noruega; tests de población y sondas 98/98 al final. **Sin verificación visual** (turno desatendido).
+- Siguiente en F2: municipios de Eslovaquia, Hungría, Rumanía, Bulgaria, Lituania, Irlanda, Francia y Alemania; NUTS 2/3 de Polonia desde BDL; cantones suizos; Canadá espera Q60.
