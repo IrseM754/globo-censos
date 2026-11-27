@@ -955,3 +955,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Sark** — censo de Sark 2022 (27 abr 2022, 562 residentes), fuente nueva `guernsey/sark_census2022`, PDF sin versionar; `sources.json` regenerado (`ed05755`).
 - Validador verde (hook de commit); pytest 350/350. **Sin verificación visual** (no se arrancó el servidor de desarrollo).
 - Siguiente: F2 Bosnia (boletín «Demografska statistika» de la FZS, RZS RS, Brčko) y Alderney; luego Georgia a nivel país (Fase 5d) si la Fase 0c no tiene nada más libre.
+
+### 2026-11-27 04:35 → 05:15 — turno nocturno (tarea programada) · 3 tareas hechas (F2)
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- **F2 Alderney** — Alderney Electronic Census (States of Alderney / Data and Analysis de Guernsey), 31 mar 2023 = 2 167 (lo último publicado), `GG-ALD`; xlsx sin versionar (`f3bb9a9`). La Bailía de Guernsey ya tiene población en sus tres islas.
+- **F2 Bosnia — Federación** — FZS, comunicado anual 14.2.1 (encontrado por el calendario de publicaciones 2026 y la API de medios de WordPress): FBiH a **30 jun 2026** = 2 133 059, `BA01`, cantones comprobados; xls sin versionar (`2fc3220`).
+- **F2 Bosnia — Republika Srpska** — RZS RS, comunicado 185/26: RS a mitad de 2025 = 1 105 469, `BA02`; xlsx versionado (uso libre citando) (`4b7f443`).
+- Bielorrusia: belstat.gov.by (y dataportal) siguen cortando la conexión al script; sin cambios.
+- Validador verde (hook de commit); pytest completo verde. **Sin verificación visual** (no se arrancó el servidor de desarrollo; el GeoJSON de desarrollo se regenera con `build_dev_geojson.py`; comprobado que `load_population` recoge las tres cifras nuevas).
+- Siguiente: F2 Brčko (`BA03`, Zavod za statistiku / Vlada Brčko distrikta), Isla de Man (Q46), LAU; luego Georgia a nivel país (Fase 5d) si la Fase 0c no tiene nada más libre.
