@@ -938,3 +938,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - F2 (población total): **Jersey** — Statistics Jersey, estimación provisional a fin de 2025 = 104 490, CC BY 4.0, página versionada (`41a2261`); **Guernsey** — Rolling Electronic Census, 31 dic 2023 = 64 781 (lo último publicado en gov.gg), `GG-GSY`; Alderney y Sark sin población (`645cae4`).
 - pytest completo 342/342 (antes de Guernsey; luego sus 3 tests + población 11/11); validador verde (hook de commit). **Sin verificación visual** (GeoJSON de desarrollo no regenerado). Sin preguntas nuevas.
 - Siguiente: F2 de Bosnia (FBiH/RS/Brčko), Gibraltar, Alderney; población LAU de los países con NUTS; Malta (403 a scripts).
+
+### 2026-11-27 03:35–03:55 — turno nocturno (Fase 5d: Ucrania ciudadanía, U3 Bielorrusia, U3 Georgia)
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- Fase 0c: sus `[ ]` (Italia ATASCADA, Reino Unido Q62, Bélgica Q63) siguen bloqueadas; F2 está `[~]` (en curso, no `[ ]`) → se pasó a la primera `[ ]` libre de la Fase 5d. **Nota para la siguiente sesión**: el registro anterior proponía seguir con F2 (Bosnia, Gibraltar, Alderney); si se considera tarea libre, retomarla antes que la Fase 5d.
+- **Ucrania, ciudadanía 2001** — `download_ukrstat_ukraine.py` baja la tabla 5.3W (28 páginas, SOURCE.md actualizado); la partición no cierra: «total − filas publicadas» es positiva en 17 territorios y **negativa en 10** (4–48 personas) → **Q72**, tarea BLOQUEADA, transform sin cambios (`cda132b`). Aviso enviado.
+- **U3 Bielorrusia** — el boletín de migración del censo 2019 (copia del Archive con SHA-1 verificado) no trae país de nacimiento, solo país de residencia anterior de los migrantes externos → sin datos (`18680a7`). PDF sin texto cirílico extraíble: leído renderizando páginas con PyMuPDF instalado en el scratchpad (no en `.venv`). El navegador integrado no pudo abrir web.archive.org (aprobación imposible en turno desatendido).
+- **U3 Georgia** — el censo 2024 publica país de nacimiento y ciudadanía (particiones exactas) **solo para todo el país** → tarea nueva de implementación a nivel país como Moldavia (`91d87ce`).
+- Validador verde (hook de commit); sin cambios en datos procesados ni en la web, pytest no relanzado. **Sin verificación visual**.
+- Siguiente: F2 (si procede) o Georgia a nivel país; U3 Armenia; U3 etnicidad en Europa occidental (metodología).
