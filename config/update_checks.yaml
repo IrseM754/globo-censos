@@ -245,6 +245,11 @@ sources:
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-geo
       fields: [result.last_modified]
       note: new OCHA COD-AB release of the Georgia administrative units
+  armenia/armstat_population:
+    - kind: text   # the publication list names each quarterly release (new quarter = new title)
+      url: https://armstat.am/en/?nid=82
+      pattern: 'Permanent Population[^<]*as of\s+1\s+(?:January|April|July|October)\s+in\s+\d{4}'
+      note: new quarterly permanent population by marz (re-run download_armstat_population.py)
   armenia/armstat_census2022:
     - kind: manual
       reason: The 2022 census tables by marz are final. Check whether Armstat publishes a new census or an English edition of the marz tables (https://www.armstat.am/am/?nid=945 to 957).

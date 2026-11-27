@@ -1832,6 +1832,15 @@
    "raw_versioned": true
   },
   {
+   "source_id": "armenia/armstat_population",
+   "title": "Armstat — permanent population of the Republic of Armenia by marz, as of 1 October 2026",
+   "reference": "1 October 2026. Permanent population, current statistics on the base of the 2022 population census.",
+   "downloaded": "2026-11-27",
+   "licence": "no open licence. The website states \"By using the website, please refer to Statistical Committee RA. All rights reserved.\" The figures are shown citing Armstat; the raw archive is not versioned (CLAUDE.md: sources without a clear licence), regenerate it with pipeline/download_armstat_population.py.",
+   "url": "https://armstat.am/en/?nid=82&id=2848",
+   "raw_versioned": false
+  },
+  {
    "source_id": "armenia/ocha_cod_ab",
    "title": "Armenia marzes — OCHA COD-AB (source: Government of Armenia)",
    "downloaded": "2026-11-24",
