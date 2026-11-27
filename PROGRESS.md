@@ -1030,3 +1030,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Dinamarca NUTS** — `DK`, 11 landsdele y 5 regiones a **1 oct 2026**; NUTS 2 = totales regionales publicados (`5f9cf7e`).
 - Validador verde (hook de commit); pytest completo 418/418. **Sin verificación visual** (turno desatendido).
 - Siguiente en F2: NUTS de Suecia, Austria, Finlandia, Letonia, Estonia (NUTS 3), Eslovenia (NUTS 2/3) y Noruega (NUTS 2) con `population_nuts.py`; Canadá espera Q60; municipios de Rumanía esperan Q73.
+
+### 2026-11-27 23:35 → 2026-11-28 00:15 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q70–Q73 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Suecia NUTS** — `SE`, 21 län (NUTS 3 = cifra publicada del condado, uno a uno) y 8 NUTS 2 a **31 dic 2025** (`4c61ffd`).
+- **F2 Austria NUTS** — `AT`, 9 NUTS 2 y 35 NUTS 3 a **1 ene 2026**, cifras publicadas por Statistik Austria y comprobadas contra los municipios (`20ce948`).
+- **F2 Finlandia NUTS** — `FI`, 19 NUTS 3 y 5 NUTS 2 a **31 dic 2025** (sumas de municipios; cambios de territorio dentro de FI1DA) (`c3e1c52`).
+- Validador verde (hook de commit); tests de población verdes. **Sin verificación visual** (turno desatendido).
+- Siguiente en F2: NUTS de Letonia, Estonia (NUTS 3), Eslovenia (NUTS 2/3) y Noruega (NUTS 2) con `population_nuts.py`; Canadá espera Q60; municipios de Rumanía esperan Q73.
