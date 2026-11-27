@@ -98,6 +98,10 @@ sources:
       url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland
       pattern: 'Bev_Staatsangeh_Geburtsland_Gebietseinheiten_\d{4}\.ods$'
       note: new Statistik Austria population by citizenship and country of birth (each June, reference 1 January)
+  france/insee_estimations:   # INSEE Melodi catalogue: "modified" changes with each release of the estimates (January/June)
+    - {kind: json, url: "https://api.insee.fr/melodi/catalog/DS_ESTIMATION_POPULATION", fields: ["modified"], note: new INSEE population estimates by department (1 January)}
+  france/insee_populations_legales:   # INSEE Melodi catalogue: legal populations by commune (next census year each December)
+    - {kind: json, url: "https://api.insee.fr/melodi/catalog/DS_POPULATIONS_REFERENCE", fields: ["modified"], note: new legal populations by commune (next census year each December)}
   france/insee_rp2023:   # INSEE census pages of the RP 2023 (a corrected or added file changes the link set; a new RP gets new pages)
     - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005345", pattern: 'statistiques/fichier/9005345/', note: corrected or new files of "Nationalité en 2023" (next RP each October)}
     - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005331", pattern: 'statistiques/fichier/9005331/', note: corrected or new files of "Immigration en 2023"}
@@ -118,6 +122,10 @@ sources:
     - {kind: hash, url: "https://migracje.gov.pl/wp-json/udscmap/v1/statuses/poland?fields=total,status&groupBy=status", note: "UdSC stock by status changed (daily; also when temporary protection or EU registrations are added)"}
   eire/cso_pea25:   # CSO PxStat table PEA25: "updated" changes with each yearly Population and Migration Estimates release (August)
     - {kind: json, url: "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA25/JSON-stat/2.0/en", fields: ["updated"], note: new CSO annual estimate of the population by citizenship}
+  eire/cso_pea04:   # CSO PxStat table PEA04 (population by region, April): "updated" changes with each yearly release (August)
+    - {kind: json, url: "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA04/JSON-stat/2.0/en", fields: ["updated"], note: new CSO annual estimate of the population by region}
+  romania/ins_pop105a:   # TEMPO-Online matrix POP105A (resident population by county, 1 January): "ultimaActualizare" changes with each release
+    - {kind: json, url: "http://statistici.insse.ro:8077/tempo-ins/matrix/POP105A", fields: ["ultimaActualizare"], note: new INS resident population by county (1 January)}
   portugal/ine_estimativas:   # INE indicators 0006029 / 0006031 metadata: last period and last update date change with each yearly release (June)
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006029&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE annual estimate of resident population by nationality}
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0006031&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE annual estimate of resident population by birthplace}
@@ -446,6 +454,8 @@ sources:
   eslovenia/surs_foreigners:   # foreigners by groups of citizenship, statistical and cohesion regions (1 January)
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1018S}
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1014S}
+  balgariya/nsi_population:   # time series by district and municipality; a new yearly sheet (31 Dec) changes the file
+    - {kind: http, url: "https://www.nsi.bg/sites/default/files/files/data/timeseries/Pop_6.1.1_Pop_DR_EN.xlsx", note: new yearly population by municipality (31 Dec)}
   balgariya/nsi_census2021:
     - kind: links
       url: https://www.nsi.bg/en/statistical-data/151/1349
@@ -461,6 +471,8 @@ sources:
     - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010503", pattern: 'Was renewed: [0-9-]+'}
     - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010509", pattern: 'Was renewed: [0-9-]+'}
     - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R778_GBS010306_1", pattern: 'Was renewed: [0-9-]+'}
+  lietuva/lsd_population:   # population by municipality, 1 January (F2 total population)
+    - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R167_M3010202", pattern: 'Was renewed: [0-9-]+'}
   lietuva/lsd_register:   # SDMX dataflow metadata: "(Was renewed: <date>)" in the description
     - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R167_M3010215_1", pattern: 'Was renewed: [0-9-]+'}
     - {kind: text, url: "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml/dataflow/LSD/S3R167_M3010216", pattern: 'Was renewed: [0-9-]+'}
@@ -507,6 +519,11 @@ sources:
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_12_SR_SK0_KR.json"}
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_14_SR_SK0_KR.json"}
     - {kind: hash, url: "https://www.scitanie.sk/themes/web-sodb/assets/public/disem/data/Z01_15_SR_SK0_KR.json"}
+  magyarorszag/ksh_gazetteer:   # gazetteer of Hungary, one workbook per yearly edition (settlements on 1 January)
+    - kind: links
+      url: "https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&p_sablon=LETOLTES"
+      pattern: 'hnt_letoltes_\d{4}\.xlsx'
+      note: new yearly gazetteer edition (population by settlement on 1 January)
   magyarorszag/ksh_census2022:
     - kind: json    # version of the census database API (changes with any database update)
       url: https://nepszamlalas2022.ksh.hu/api/version

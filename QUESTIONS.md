@@ -667,3 +667,12 @@ Respuesta:
 - **C)** No usarla: Ucrania sigue sin modo de nacionalidad (solo etnicidad, lengua y lugar de nacimiento).
 **Recomendación**: A — todas las cifras mostradas son oficiales, nada se reparte ni se inventa, y la anomalía queda a la vista en la nota.
 Respuesta:
+
+## Q73 — Rumanía: población por municipio (LAU) — ¿por domicilio a 1 ene 2026 o residente del censo 2021? (no bloquea) · ABIERTA · 2026-11-27
+**Contexto** (Fase 0c F2, población total por región): el INS publica la población **residente** (residencia habitual, el concepto de Eurostat y del resto de países) a 1 ene 2026 solo por país, región y județ (TEMPO POP105A, ya usada: Rumanía 19 041 322). Por municipio (3 181 UAT de LAU 2024) solo publica la población **por domicilio** a 1 ene 2026 (TEMPO POP107D), un concepto distinto: cuenta a quien tiene el domicilio legal aunque viva en el extranjero, por lo que suma bastante más que la residente. La única cifra residente por municipio es la del **censo 2021** (RPL 2021, definitivos).
+**Opciones**:
+- **A)** Municipios con la población residente del censo 2021 (año 2021 visible, como los LEA de Irlanda con el censo 2022); județ y superiores con 1 ene 2026.
+- **B)** Municipios con la población por domicilio a 1 ene 2026 (POP107D), marcada «by domicile» en el tooltip; no es comparable con el nivel de județ.
+- **C)** Municipios sin población propia por ahora.
+**Recomendación**: A — mismo concepto en todos los niveles; la diferencia de año queda a la vista, y la cifra por domicilio sobrestimaría mucho los municipios con emigración.
+Respuesta:

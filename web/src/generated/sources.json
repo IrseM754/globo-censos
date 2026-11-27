@@ -1857,6 +1857,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "balgariya/nsi_population",
+   "title": "NSI Bulgaria — population by districts, municipalities, place of residence and sex (31 December 2025)",
+   "downloaded": "2026-11-27",
+   "licence": "NSI \"License to use statistical information\" (https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485): free reproduction and use indicating the source (Source: National Statistical Institute), no derivative works. Treated as restrictive (CLAUDE.md): the workbook is not versioned; regenerate it with the script.",
+   "reference": "31 December 2025 (newest sheet); administrative division as of 31.12. of the year.",
+   "raw_versioned": false
+  },
+  {
    "source_id": "belarus/geoboundaries_adm1",
    "title": "Belarus oblasts and Minsk city — geoBoundaries gbOpen BLR ADM1",
    "downloaded": "2026-11-23",
@@ -1905,7 +1913,7 @@
   {
    "source_id": "deutschland/destatis_gv_population",
    "title": "Destatis — Gemeindeverzeichnis, municipalities by area and population on 31 December 2025",
-   "downloaded": "2026-11-26",
+   "downloaded": "2026-11-27",
    "licence": "\"Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet\" (reproduction and distribution allowed with the source cited); source: Statistisches Bundesamt (Destatis).",
    "reference": "31 December 2025; population on the basis of the 2022 census (Zensus 2022).",
    "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx",
@@ -1928,6 +1936,15 @@
    "reference": "resident population on 1 July 2025 (Vintage 2025, released March 2026 for states and counties). The next vintage (2026) is expected in March 2027.",
    "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/",
    "raw_versioned": true
+  },
+  {
+   "source_id": "eire/cso_pea04",
+   "title": "CSO — Population and Migration Estimates: estimated population by region, April 2026 (Central Statistics Office, Ireland)",
+   "downloaded": "2026-11-27",
+   "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (\"Statistical information on this website is accessible free of charge and licensed under Creative Commons Attribution (CC BY 4.0)\"). Source to cite: Central Statistics Office, Population and Migration Estimates.",
+   "reference": "April 2026 (persons in April; newest year of the table).",
+   "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA04/JSON-stat/2.0/en",
+   "raw_versioned": false
   },
   {
    "source_id": "eslovenia/surs_population",
@@ -2002,6 +2019,24 @@
    "downloaded": "2026-11-24",
    "licence": "Open Data Commons Open Database License 1.0 (https://www.openstreetmap.org/copyright). Cited as \"© OpenStreetMap contributors (ODbL)\".",
    "url": "https://api.openstreetmap.org/api/0.6",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "france/insee_estimations",
+   "title": "INSEE — local population estimates, 1 January 2026 (France, departments)",
+   "downloaded": "2026-11-27",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Estimations de population.",
+   "reference": "1 January 2026.",
+   "url": "https://api.insee.fr/melodi/file/DS_ESTIMATION_POPULATION/DS_ESTIMATION_POPULATION_CSV_FR",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "france/insee_populations_legales",
+   "title": "INSEE — legal populations (population municipale) by commune, census RP 2023",
+   "downloaded": "2026-11-27",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, populations légales; Insee, Code officiel géographique 2025.",
+   "reference": "1 January 2023.",
+   "url": "https://api.insee.fr/melodi/file/DS_POPULATIONS_REFERENCE/DS_POPULATIONS_REFERENCE_2023_CSV_FR",
    "raw_versioned": false
   },
   {
@@ -2123,6 +2158,24 @@
    "raw_versioned": false
   },
   {
+   "source_id": "lietuva/lsd_population",
+   "title": "Statistics Lithuania (State Data Agency) — resident population at the beginning of the year by municipality",
+   "downloaded": "2026-11-27",
+   "reference": "1 January 2026 (newest year); sex \"Males and females\", age total.",
+   "licence": "not verified — the terms page is on the portal, not reachable from scripts. Figures are shown citing the source: State Data Agency (Statistics Lithuania), Official Statistics Portal. Raw files not versioned (CLAUDE.md): regenerate with pipeline/download_lsd_population.py.",
+   "url": "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "magyarorszag/ksh_gazetteer",
+   "title": "KSH — Gazetteer of Hungary (Magyarország helységnévtára), settlements on 1 January 2026",
+   "downloaded": "2026-11-27",
+   "licence": "not verified (the terms of www.ksh.hu could not be found from scripts). Shown citing the source: Központi Statisztikai Hivatal, Magyarország helységnévtára. Raw files not versioned (CLAUDE.md): regenerate with pipeline/download_ksh_population.py.",
+   "reference": "1 January 2026.",
+   "url": "https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2026.xlsx",
+   "raw_versioned": false
+  },
+  {
    "source_id": "moldova/bns_population",
    "title": "National Bureau of Statistics of the Republic of Moldova — usually resident population by districts, 1 January 2026",
    "reference": "1 January 2026. Usually resident population (estimate based on the census and on vital and migration statistics), without the Left Bank of the Dniester and Bender municipality.",
@@ -2172,6 +2225,15 @@
    "raw_versioned": true
   },
   {
+   "source_id": "romania/ins_pop105a",
+   "title": "INS — TEMPO-Online POP105A: usually resident population on 1 January by county (Romania)",
+   "downloaded": "2026-11-27",
+   "licence": "no reuse licence found for INS data; shown citing the source (Institutul National de Statistica, TEMPO-Online). Raw files not versioned (CLAUDE.md): regenerate with pipeline/download_ins_population.py.",
+   "reference": "1 January 2026 (usually resident population).",
+   "url": "http://statistici.insse.ro:8077/tempo-ins/matrix/POP105A",
+   "raw_versioned": false
+  },
+  {
    "source_id": "russia/geoboundaries_adm1",
    "title": "Russia federal subjects — geoBoundaries gbOpen RUS ADM1; Natural Earth geography regions",
    "downloaded": "2026-11-23",
@@ -2200,7 +2262,7 @@
    "licence": "open data of the Statistical Office of the Slovak Republic, Creative Commons Attribution 4.0 (CC BY 4.0) — https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (\"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). Source to cite: Statistical Office of the Slovak Republic, STATdata.",
    "reference": "1 January 2025 (newest year of the cube; the start-of-year stock of the register-based population statistics, equal to the end of the previous year).",
    "url": "https://statdata.statistics.sk/public/api/dc",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "uk/nisra_dt0021",

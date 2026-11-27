@@ -85,6 +85,20 @@ def test_destatis_population_adds_up():
         return
     df = pd.read_csv(f, dtype={"region_id": str})
     n = df.groupby("level").size().to_dict()
-    assert n == {"NUTS0": 1, "NUTS2": 38, "NUTS3": 400}
+    assert {k: v for k, v in n.items() if k != "LAU"} == {"NUTS0": 1, "NUTS2": 38, "NUTS3": 400}
     de = df.loc[df["level"] == "NUTS0", "population"].iat[0]
     assert df.loc[df["level"] == "NUTS3", "population"].sum() == de == df.loc[df["level"] == "NUTS2", "population"].sum()
+    lau = df[df["level"] == "LAU"]
+    assert lau["boundary_version"].eq("LAU2024").all() and lau["region_id"].str.fullmatch(r"DE_\d{8}").all()
+    assert len(lau) > 10_500 and lau["population"].sum() <= de
+
+
+def test_destatis_municipalities_with_changed_area_get_no_population():
+    import download_destatis_population as ddp
+    new = pd.DataFrame({"ags": ["01001000", "01002000", "01003000"], "population": [100, 200, 300],
+                        "area": [10.0, 20.0, 30.0]})
+    old = pd.DataFrame({"ags": ["01001000", "01002000"], "population": [90, 150], "area": [10.05, 15.0]})
+    rows, notes = ddp.lau_rows(2025, new, old, {"DE_01001000", "DE_01002000", "DE_01003000"})
+    # Population change alone is not a territorial change (the reference edition has another census basis).
+    assert rows["region_id"].tolist() == ["DE_01001000"] and rows["population"].tolist() == [100]
+    assert len(notes) == 2
