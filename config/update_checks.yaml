@@ -312,6 +312,10 @@ sources:
       url: https://stats.je/publications/?search_query=population+and+migration+total+population
       pattern: 'population-and-migration-\d{4}-total-population'
       note: new yearly population estimate (re-run download_statsjersey_population.py)
+  guernsey/sark_census2022:
+    - kind: hash   # Government of Sark "Census 2022" page: a revised or new census report would change it
+      url: https://www.sarkgov.co.uk/census-2022
+      note: new Sark census report (re-run download_sark_census2022_population.py)
   monaco/imsee_population:
     - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
