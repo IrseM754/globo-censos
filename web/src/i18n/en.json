@@ -195,6 +195,7 @@
   "popsource.gibraltar/census2022": "14 Nov {year}, Census of Gibraltar (newest official count)",
   "popsource.guernsey/sark_census2022": "27 Apr {year}, Sark Census (newest official count)",
   "popsource.guernsey/alderney_ecensus_population": "31 Mar {year}, Alderney Electronic Census (newest published figure)",
+  "popsource.bih/fzs_population": "30 Jun {year}, FZS estimate (Federation of BiH)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",

@@ -224,3 +224,5 @@ data/raw/kosovo/kas_population/*.json
 data/raw/guernsey/sark_census2022/*.pdf
 # pipeline/download_alderney_ecensus_population.py (no licence declared on alderney.gov.gg)
 data/raw/guernsey/alderney_ecensus_population/*.xlsx
+# pipeline/download_fzs_fbih_population.py (no licence declared on fzs.ba)
+data/raw/bih/fzs_population/*.xls

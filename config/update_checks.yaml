@@ -321,6 +321,11 @@ sources:
       url: https://alderney.gov.gg/data
       pattern: 'Population up to March \d{4}'
       note: new Alderney Electronic Census figure (re-run download_alderney_ecensus_population.py)
+  bih/fzs_population:
+    - kind: text   # FZS WordPress media library: each year's first release 14.2.1 (PDF + XLS) is uploaded under that title
+      url: https://fzs.ba/index.php/wp-json/wp/v2/media?search=14.2.1&per_page=100
+      pattern: 'uploads\\?/\d{4}\\?/\d{2}\\?/14\.2\.1\.xls'
+      note: new FBiH population estimate (re-run download_fzs_fbih_population.py)
   monaco/imsee_population:
     - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
