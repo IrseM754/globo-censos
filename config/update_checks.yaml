@@ -298,6 +298,11 @@ sources:
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
       pattern: 'R%C3%A9partition%20nationalit%C3%A9s\.xlsx'
       note: new yearly census (register-based since 2023)
+  guernsey/ecensus_population:
+    - kind: links   # the link text names the latest quarter ("Supplementary Data (Population Up To <Month> <year>, ...")
+      url: https://www.gov.gg/population
+      pattern: 'CHttpHandler\.ashx\?id=\d+'
+      note: new quarterly e-census spreadsheet (re-run download_gov_guernsey_population.py; a quarter other than December needs popsource.guernsey/ecensus_population updated)
   jersey/statsjersey_population:
     - kind: links   # a new "Population and migration <year>: total population" report each autumn (and revisions)
       url: https://stats.je/publications/?search_query=population+and+migration+total+population

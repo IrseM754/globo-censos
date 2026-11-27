@@ -191,6 +191,7 @@
   "popsource.san_marino/statistica_population": "{year}, latest month of the San Marino civil register",
   "popsource.monaco/imsee_population": "31 Dec {year}, IMSEE population census",
   "popsource.jersey/statsjersey_population": "end of {year}, provisional Statistics Jersey estimate",
+  "popsource.guernsey/ecensus_population": "31 Dec {year}, Guernsey Rolling Electronic Census",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",
