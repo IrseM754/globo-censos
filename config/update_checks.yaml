@@ -298,6 +298,11 @@ sources:
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
       pattern: 'R%C3%A9partition%20nationalit%C3%A9s\.xlsx'
       note: new yearly census (register-based since 2023)
+  monaco/imsee_population:
+    - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
+      url: https://imsee.mc/thematiques/population/recensement-de-la-population
+      pattern: 'Rapport%20Recensement%20\d{4}\.pdf'
+      note: new yearly census report (re-run download_imsee_monaco_population.py)
   monaco/geoboundaries_adm0:
     - kind: json
       url: https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM0/
