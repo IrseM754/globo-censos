@@ -274,6 +274,11 @@ sources:
       url: "https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01/fo_rikisb_t.px"
       fields: [title]
       note: new month of the register tables (re-run download_hagstova_register.py, update EXPECTED_MONTH and the web label)
+  faroe/hagstova_population:
+    - kind: json   # table metadata: the month list grows with every monthly release
+      url: "https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01/fo_tr_md_t.px"
+      fields: [title]
+      note: new month of the regional population (re-run download_hagstova_population.py)
   monaco/imsee_census2025:
     - kind: links   # the census page links each year's workbook (new release = new link id/version)
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
