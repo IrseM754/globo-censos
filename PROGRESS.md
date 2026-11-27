@@ -1016,3 +1016,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **R6 teselas vectoriales + feature-state**: primer mapa 13,8 s → 2,2 s; cambio de modo 0,2–0,4 s (colores) / 0,5–0,7 s (rayado); 60 FPS (detalle en R6).
 - Tests: web 84/84, pytest 396/396, tsc OK. Verificación visual con capturas de Chromium headless (el panel del navegador integrado estaba oculto; sin errores de consola en él).
 - `.claude/launch.json` sigue sin versionar (no tocado).
+
+### 2026-11-27 — sesión con el usuario · F2 población (6 países)
+- Hecho: población por municipio y/o región, cada nivel con su dato más nuevo — Alemania (municipios, 31 dic 2025), Bulgaria (31 dic 2025), Lituania (1 ene 2026), Irlanda (abril 2026; áreas locales del censo 2022), Hungría (1 ene 2026), Rumanía (județe y regiones, 1 ene 2026), Francia (departamentos 1 ene 2026 provisional; municipios población legal 2023). Niveles europeos de desarrollo reconstruidos y comprobados en los props.
+- Commit: a35ac2f.
+- Pendiente: Q73 (municipios de Rumanía: domicilio 2026 o censo 2021). Sin comprobación visual en el navegador (solo datos de los props).
