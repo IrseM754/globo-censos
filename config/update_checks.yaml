@@ -112,6 +112,8 @@ sources:
     - {kind: text, url: "https://data.csu.gov.cz/opendata/sady/OBY02A", pattern: '"konec": "[0-9-]+"', note: new ČSÚ population year (1 January)}
   liechtenstein/statistik_bevoelkerungsstand:   # the release page links each year's final December tables (...-YYYYdez-tabellen.xlsx)
     - {kind: links, url: "https://www.statistikportal.li/de/themen/bevoelkerung/bevoelkerungsstand", pattern: 'bevoelkerungsstand-\d{4}dez-tabellen\.xlsx', note: new final December population tables}
+  polska/gus_bdl_population:   # BDL variable 60641 metadata: its year list grows with each yearly release (F2 total population)
+    - {kind: text, url: "https://bdl.stat.gov.pl/api/v1/variables/60641?lang=en&format=json", pattern: '"years":\[[0-9,]+\]', note: new GUS population year (31 December)}
   polska/udsc_statuses:   # UdSC stock of valid residence documents: changes every day (live stock); the status totals show when the coverage changes (Q67)
     - {kind: hash, url: "https://migracje.gov.pl/wp-json/udscmap/v1/statuses/poland?fields=total,status&groupBy=status", note: "UdSC stock by status changed (daily; also when temporary protection or EU registrations are added)"}
   eire/cso_pea25:   # CSO PxStat table PEA25: "updated" changes with each yearly Population and Migration Estimates release (August)

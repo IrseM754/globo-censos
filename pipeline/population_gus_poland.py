@@ -1,0 +1,139 @@
+r"""Total population of Poland and its gminas at 31 December (GUS BDL variable 60641) for the F2 field.
+
+Phase 0c, F2 (QUESTIONS.md Q58.3): tooltip and panel show the total population of each region from the most
+recent official population statistic, as a separate field never mixed with the shares of the map modes. Eurostat
+`demo_r_pjanaggr3` gives Poland's NUTS regions at 1 January 2025; the 2477 gminas (LAU 2024) had no population.
+
+Source: GUS Local Data Bank, variable 60641 (actual place of residence, 31 December, total), newest year and the year
+before, downloaded and versioned by pipeline/download_gus_bdl_population.py (data/raw/polska/gus_bdl_population/).
+
+Geography: BDL gmina-level unit ids (12 digits) carry the voivodeship in digits 3-4, the powiat in 8-9, the gmina
+number in 10-11 and the gmina type in 12 (1 urban, 2 rural, 3 urban-rural; 4/5 = town and rural parts of an
+urban-rural gmina and 8 = Warsaw districts are sub-units and are skipped). GISCO LAU 2024 codes PL_<13 digits> carry
+the same voivodeship, powiat and gmina number in digits 5-6, 10-11 and 12-13 (as in transform_gus_poland.py).
+Checks and exclusions:
+  - the gminas (types 1-3) add up exactly to Poland;
+  - a gmina that changed type (e.g. rural -> urban-rural with town rights) appears under two unit ids, one per
+    year: they are joined into one series;
+  - names must match the LAU name, except the listed renames (BDL's "M.st.Warszawa od 2002", "Wałbrzych od 2013";
+    Bratian and Redzikowo, the 2025 names of the rural gminas Nowe Miasto Lubawskie and Słupsk, same codes);
+  - territorial changes after LAU 2024: a BDL gmina with no LAU 2024 unit is new and is not drawn; a gmina whose
+    population changed by more than CHANGE between the two years (i.e. lost territory to a new gmina) is skipped,
+    since its LAU 2024 polygon no longer matches the figure (nothing is reallocated). Every new gmina must have such
+    a changed gmina in its powiat, or the script stops.
+Poland (NUTS 0) gets the published total, newer than Eurostat. NUTS 2 and NUTS 3 keep Eurostat (BDL publishes them
+under its own unit ids; gminas are never summed here).
+
+Writes:
+  data/processed/population/polska_gus_bdl_60641.csv   region_id, level, boundary_version, year, population, source_id
+
+Usage:
+  .venv\Scripts\python.exe pipeline/population_gus_poland.py
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+
+SOURCE_ID = "polska/gus_bdl_population"
+RAW = schema.RAW_DIR / "polska" / "gus_bdl_population"
+VARIABLE = 60641
+GMINA_TYPES = {"1", "2", "3"}
+CHANGE = 0.10   # relative change in one year that marks a territorial change
+RENAMES = {"146501": ("M.st.Warszawa od 2002", "Warszawa"), "026501": ("Wałbrzych od 2013", "Wałbrzych"),
+           "281205": ("Bratian", "Nowe Miasto Lubawskie"), "221208": ("Redzikowo", "Słupsk")}
+OUT = schema.PROCESSED_DIR / "population" / "polska_gus_bdl_60641.csv"
+POP_COLUMNS = ["region_id", "level", "boundary_version", "year", "population", "source_id"]
+
+
+def values(unit: dict) -> dict[int, int]:
+    return {int(v["year"]): int(v["val"]) for v in unit["values"] if v.get("val") is not None}
+
+
+def read() -> tuple[int, int, list[dict]]:
+    """(newest year, Poland's population that year, gmina-level units)."""
+    meta = json.loads((RAW / f"{VARIABLE}.variable.json").read_text(encoding="utf-8"))
+    year = max(meta["years"])
+    (pl,) = json.loads((RAW / f"{VARIABLE}.level0.json").read_text(encoding="utf-8"))
+    units = json.loads((RAW / f"{VARIABLE}.level6.json").read_text(encoding="utf-8"))
+    return year, values(pl)[year], units
+
+
+def lau_keys(lau: dict[str, str]) -> dict[str, tuple[str, str]]:
+    out: dict[str, tuple[str, str]] = {}
+    for rid, name in lau.items():
+        d = rid[3:]
+        if len(d) != 13 or not d.isdigit():
+            raise SystemExit(f"unexpected Polish LAU code {rid}")
+        key = d[4:6] + d[9:11] + d[11:13]
+        if key in out:
+            raise SystemExit(f"LAU key {key} not unique")
+        out[key] = (rid, name)
+    return out
+
+
+def build(year: int, total: int, units: list[dict], lau: dict[str, str]) -> tuple[pd.DataFrame, list[str]]:
+    """Returns (rows, notes on the skipped gminas). lau: {LAU 2024 region_id: name} of Poland."""
+    by_key = lau_keys(lau)
+    gminas: dict[str, tuple[str, dict[int, int]]] = {}
+    for u in units:
+        uid = u["id"]
+        if len(uid) != 12 or uid[11] not in GMINA_TYPES:
+            continue
+        key = uid[2:4] + uid[7:9] + uid[9:11]
+        vals = values(u)
+        if key in gminas:   # same gmina under a new type (e.g. rural -> urban-rural with town rights): one series
+            name, old = gminas[key]
+            if set(old) & set(vals):
+                raise SystemExit(f"two gminas with key {key} in the same year")
+            gminas[key] = (u["name"] if max(vals, default=0) > max(old, default=0) else name, {**old, **vals})
+            continue
+        gminas[key] = (u["name"], vals)
+    if sum(v[year] for _, v in gminas.values()) != total:
+        raise SystemExit(f"gminas {sum(v[year] for _, v in gminas.values())} != Poland {total}")
+    new = sorted(set(gminas) - set(by_key))
+    if set(by_key) - set(gminas):
+        raise SystemExit(f"LAU 2024 gminas missing from BDL: {sorted(set(by_key) - set(gminas))}")
+    changed = sorted(k for k in by_key if year - 1 in gminas[k][1]
+                     and abs(gminas[k][1][year] / gminas[k][1][year - 1] - 1) > CHANGE)
+    orphans = [k for k in new if not any(c[:4] == k[:4] for c in changed)]
+    if orphans:
+        raise SystemExit(f"new gminas without a changed gmina in their powiat: {orphans}")
+    bad = []
+    for key, (rid, lau_name) in by_key.items():
+        name = gminas[key][0]
+        if name != lau_name and RENAMES.get(key) != (name, lau_name):
+            bad.append((key, name, lau_name))
+    if bad:
+        raise SystemExit(f"names differ: {bad}")
+    rows = [("PL", "NUTS0", "NUTS2024", total)]
+    rows += [(by_key[k][0], "LAU", "LAU2024", gminas[k][1][year]) for k in by_key if k not in changed]
+    notes = [f"new gmina {k} {gminas[k][0]} ({gminas[k][1][year]}), not in LAU 2024" for k in new]
+    notes += [f"skipped {by_key[k][0]} {gminas[k][0]}: {gminas[k][1][year - 1]} -> {gminas[k][1][year]}"
+              for k in changed]
+    df = pd.DataFrame([{"region_id": rid, "level": lvl, "boundary_version": bv, "year": year,
+                        "population": int(v), "source_id": SOURCE_ID} for rid, lvl, bv, v in rows],
+                      columns=POP_COLUMNS)
+    return df.sort_values(["boundary_version", "region_id"]).reset_index(drop=True), notes
+
+
+def main() -> int:
+    year, total, units = read()
+    cat = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
+    lau = cat[cat["region_id"].str.startswith("PL_")].set_index("region_id")["name"].to_dict()
+    out, notes = build(year, total, units, lau)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    out.to_csv(OUT, index=False)
+    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, 31 Dec {year}; Poland {total}")
+    print("\n".join(notes))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
