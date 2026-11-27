@@ -2016,6 +2016,15 @@
    "raw_versioned": true
   },
   {
+   "source_id": "moldova/bns_population",
+   "title": "National Bureau of Statistics of the Republic of Moldova — usually resident population by districts, 1 January 2026",
+   "reference": "1 January 2026. Usually resident population (estimate based on the census and on vital and migration statistics), without the Left Bank of the Dniester and Bender municipality.",
+   "downloaded": "2026-11-27",
+   "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
+   "url": "https://statbank.statistica.md/PxWeb/api/v1/en/20%20Populatia%20si%20procesele%20demografice/POP010/POPro/POP010400rclreg.px",
+   "raw_versioned": false
+  },
+  {
    "source_id": "moldova/geoboundaries_adm1",
    "title": "Moldova raioane and municipalities — geoBoundaries gbOpen MDA ADM1",
    "downloaded": "2026-11-23",

@@ -279,6 +279,8 @@ sources:
       url: "https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01/fo_tr_md_t.px"
       fields: [title]
       note: new month of the regional population (re-run download_hagstova_population.py)
+  moldova/bns_population:
+    - {kind: pxweb, url: "https://statbank.statistica.md/PxWeb/api/v1/en/20%20Populatia%20si%20procesele%20demografice/POP010/POPro/", table: POP010400rclreg, note: yearly estimate of the usually resident population by district (1 January)}
   monaco/imsee_census2025:
     - kind: links   # the census page links each year's workbook (new release = new link id/version)
       url: https://imsee.mc/thematiques/population/recensement-de-la-population
