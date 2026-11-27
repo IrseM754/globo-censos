@@ -235,6 +235,11 @@ sources:
     - kind: links   # data-file links of the census results page (a new or corrected table appears here)
       url: https://www.geostat.ge/en/modules/categories/910/demographic-and-social-characteristics
       pattern: '[.]xlsx$'
+  georgia/geostat_population:
+    - kind: links   # the Population page links the 1 January workbook (new release = new media id)
+      url: https://www.geostat.ge/en/modules/categories/41/population
+      pattern: 'population-by-self-governed-unit\.xlsx'
+      note: new 1 January population by region and self-governed unit (re-run download_geostat_georgia_population.py)
   georgia/ocha_cod_ab:
     - kind: json   # HDX CKAN record of the COD-AB dataset (Geostat administrative units)
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-geo

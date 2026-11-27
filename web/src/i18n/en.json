@@ -184,6 +184,7 @@
   "popsource.greenland/statgl_bexstb": "1 Jan {year}, Statistics Greenland register",
   "popsource.faroe/hagstova_population": "{year}, Hagstova Føroya monthly register",
   "popsource.moldova/bns_population": "1 Jan {year}, BNS estimate",
+  "popsource.georgia/geostat_population": "1 Jan {year}, Geostat estimate",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",

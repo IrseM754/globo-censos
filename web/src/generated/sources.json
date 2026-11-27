@@ -1948,6 +1948,15 @@
    "raw_versioned": false
   },
   {
+   "source_id": "georgia/geostat_population",
+   "title": "Geostat — population as of 1 January 2026 by regions and self-governed units",
+   "reference": "1 January 2026. Estimate based on the 2024 General Population Census plus natural and migration movement; no figures for the occupied territories (Abkhazia, Tskhinvali region / South Ossetia).",
+   "downloaded": "2026-11-27",
+   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): free reuse for any purpose, citing \"Source: National Statistics Office of Georgia (Geostat)\".",
+   "url": "https://www.geostat.ge/en/modules/categories/41/population",
+   "raw_versioned": true
+  },
+  {
    "source_id": "georgia/ocha_cod_ab",
    "title": "Georgia regions — OCHA COD-AB (source: Geostat)",
    "downloaded": "2026-11-24",
@@ -2022,7 +2031,7 @@
    "downloaded": "2026-11-27",
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
    "url": "https://statbank.statistica.md/PxWeb/api/v1/en/20%20Populatia%20si%20procesele%20demografice/POP010/POPro/POP010400rclreg.px",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "moldova/geoboundaries_adm1",
