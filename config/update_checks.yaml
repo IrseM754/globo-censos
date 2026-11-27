@@ -316,6 +316,11 @@ sources:
     - kind: hash   # Government of Sark "Census 2022" page: a revised or new census report would change it
       url: https://www.sarkgov.co.uk/census-2022
       note: new Sark census report (re-run download_sark_census2022_population.py)
+  guernsey/alderney_ecensus_population:
+    - kind: text   # alderney.gov.gg "Facts & Figures": the link "Supplementary Data (Population up to March <year>, ...)" changes with a new figure
+      url: https://alderney.gov.gg/data
+      pattern: 'Population up to March \d{4}'
+      note: new Alderney Electronic Census figure (re-run download_alderney_ecensus_population.py)
   monaco/imsee_population:
     - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
       url: https://imsee.mc/thematiques/population/recensement-de-la-population

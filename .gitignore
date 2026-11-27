@@ -222,3 +222,5 @@ data/raw/deutschland/destatis_mz2025/*.xlsx
 data/raw/kosovo/kas_population/*.json
 # pipeline/download_sark_census2022_population.py (no licence declared on sarkgov.co.uk)
 data/raw/guernsey/sark_census2022/*.pdf
+# pipeline/download_alderney_ecensus_population.py (no licence declared on alderney.gov.gg)
+data/raw/guernsey/alderney_ecensus_population/*.xlsx
