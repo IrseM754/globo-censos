@@ -1046,3 +1046,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Eslovenia NUTS** — 12 NUTS 3 y 2 NUTS 2 a **1 jul 2026**, sumas de los 212 municipios de 05C4004S (`18312e0`).
 - Validador verde (hook de commit); pytest completo 421/421 y tests de población 117/117. **Sin verificación visual** (turno desatendido).
 - Siguiente en F2: Noruega NUTS 2 (sumas de condados de SSB 07459, como Suecia); Canadá espera Q60; municipios de Rumanía esperan Q73.
+
+### 2026-11-28 00:35 → 01:15 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q69–Q73 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Noruega NUTS 2** — 6 NUTS 2 continentales a **1 ene 2026** como sumas de los totales de condado de SSB 07459; NO0B sigue con Eurostat (`02bc3d3`).
+- **F2 Islandia** — `IS`, `IS00`, IS001 e IS002 a **1 ene 2026** desde el «Total» de Hagstofa MAN04203 ya versionado (`cd468b9`).
+- **F2 Luxemburgo** — `LU`, `LU00`, `LU000` a **1 ene 2026** desde L01 de STATEC DF_B1113 ya versionado (`23e640e`).
+- Validador verde (hook de commit); pytest completo 427/427. **Sin verificación visual** (turno desatendido; no se regeneró el GeoJSON de desarrollo).
+- Países que aún muestran Eurostat 1 ene 2025 en NUTS: AL, BE (Q63), CY, EL, HR, IT, ME, MK, MT, PT, RS, TR. Siguiente en F2: Portugal NUTS 2/3 (buscar el indicador INE de estimaciones anuales por NUTS 2024), Malta, Croacia, Serbia; Canadá espera Q60; municipios de Rumanía esperan Q73.
