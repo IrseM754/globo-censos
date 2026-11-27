@@ -649,3 +649,12 @@ Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe
 3. No usarla (es encuesta y por grupos): anotar `none-newer` y esperar al censo 2022 por marz.
 **Recomendación**: 1 — mismo criterio que Croacia/Grecia (Q68): visible con su año, sin tapar el detalle por país del censo.
 Respuesta:
+
+## Q71 — Noruega: país de nacimiento a 1 ene 2026 solo existe para los nacidos fuera (SSB 05185) (no bloquea) · ABIERTA · 2026-11-27
+**Contexto** (Fase 0c, Q58): la nacionalidad de Noruega ya es del registro a 1 ene 2026 (país, condados, municipios). Para **país de nacimiento** el mapa sigue con el censo 2021. Lo más nuevo de SSB (comprobado en la API, 2026-11-27): **05185** «Foreign-born, by sex, country background» — los **nacidos fuera** por país de nacimiento (~275 países), **solo Noruega entera**, último año **2026** (1 ene); **07109** — nacidos fuera por municipio, pero solo en 8 **regiones del mundo**; los **nacidos en Noruega** no están en esas tablas. La tabla 12548 da la población por «categoría de inmigración en tres generaciones» (31 categorías y porcentajes), no un «nacidos en Noruega» directo: sacarlo exigiría sumar categorías (agregación, regla 3).
+**Opciones**:
+1. Variante nacional **«foreign-born only»** con 05185 tal cual (base = nacidos fuera; % sobre la población total de Noruega aparte, como los registros de solo extranjeros de Q58.3); el censo 2021 sigue de principal. Opcional: 07109 por municipio (8 regiones del mundo, también «foreign-born only») como otra variante.
+2. Variable principal nacional = 05185 + los nacidos en Noruega sumando las categorías de 12548 de SSB (dos tablas del mismo registro y fecha; supone agregar categorías).
+3. Nada: esperar a que SSB publique el desglose completo; anotar `none-newer` salvo los nacidos fuera.
+**Recomendación**: 1 (solo 05185 al principio) — misma regla que los registros de solo extranjeros (Q58.3): se publica tal cual, nunca se resta ni se suma de otra tabla.
+Respuesta:
