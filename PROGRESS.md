@@ -988,3 +988,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Letonia** — 41 LAU2024 + Madona fusionada (LVMERGE2025) a **1 ene 2026** desde CSP IRV031 ya versionada; suman exactamente Letonia (`7b97e18`).
 - Validador verde (hook de commit); pytest completo 379/379. **Sin verificación visual** (turno desatendido).
 - Siguiente en F2: Eslovenia, Liechtenstein, Suiza (CHMERGE2025) desde sus tablas versionadas; Noruega necesita otra tabla de SSB.
+
+### 2026-11-27 06:34 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q70–Q72 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Liechtenstein** — país (LI/LI00/LI000) + 11 municipios a **31 dic 2025** desde la tabla 2.1.5 ya versionada; suman exactamente el país (`d868908`).
+- **F2 Suiza** — país (`CH`) + 2097 comunas LAU 2024 + 16 unidades CHMERGE2025 a **31 dic 2025** desde STATPOP ya versionado; suman exactamente Suiza (`a91b49c`).
+- **F2 Eslovenia** — descarga nueva SiStat 05C4004S (SOURCE.md, sonda): país (`SI`) + 212 municipios a **1 jul 2026**; suman exactamente Eslovenia (`a11fd3e`).
+- Validador verde (hook de commit); pytest completo 385/385. **Sin verificación visual** (turno desatendido).
+- Siguiente en F2: cantones suizos (NUTS 3) desde STATPOP; Noruega necesita otra tabla de SSB; Canadá espera Q60.
