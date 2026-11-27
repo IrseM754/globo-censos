@@ -1864,6 +1864,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "bih/bhas_brcko_population",
+   "title": "BHAS — population estimate of Brčko District, 31 Dec 2025",
+   "reference": "31 December 2025 (age table \"Procjena na dan 31.12.2025\"); table \"Procjena broja stanovnika 2005-2025. godina na osnovu rezultata Popisa stanovništva, domaćinstava i stanova u BiH 2013. godine (bez podataka o vanjskim migracijama)\", newest year row. The bulletin's preface: estimates based on the 2013 census (30 Sep 2013), vital statistics and internal migration in Brčko District; without external migration data.",
+   "downloaded": "2026-11-27",
+   "licence": "no open licence stated; the bulletin requires citing the source (\"Obavezni ste da prilikom dozvoljenih radnji, u svom proizvodu ili aplikaciji navedete izvor podataka\") → shown citing BHAS; the PDF is not versioned (regenerate it with the script).",
+   "raw_versioned": false
+  },
+  {
    "source_id": "bih/fzs_population",
    "title": "FZS — estimate of the total population of the Federation of BiH, 30 June 2026 (first release 14.2.1)",
    "reference": "30 June 2026 (sheet 1, table 1, newest year column).",
@@ -1877,7 +1885,7 @@
    "reference": "mid-year 2025 (the average estimated population of 2025, as the release defines the mid-year estimate); sheet \"Tabela_1\", newest year column. Estimates based on the 2013 census plus births, deaths and internal migration.",
    "downloaded": "2026-11-27",
    "licence": "the release states \"These data can be used provided the source is acknowledged\" → versioned.",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "canada/statcan_cbf2021",

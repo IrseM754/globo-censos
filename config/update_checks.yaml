@@ -331,6 +331,10 @@ sources:
       url: https://www.rzs.rs.ba/static/uploads/saopstenja/stanovnistvo/procene_stanovnistva/
       pattern: '^2013-\d{4}/$'
       note: new Republika Srpska population estimate (re-run download_rzs_rs_population.py)
+  bih/bhas_brcko_population:
+    - kind: http   # next yearly Brcko demography bulletin: today a 6-byte HTML page (status 200); its length changes when the PDF appears
+      url: https://bhas.gov.ba/data/Publikacije/Bilteni/2027/BRC_07_2026_Y4_1_BS.pdf
+      note: new Brcko District population estimate (re-run download_bhas_brcko_population.py, then move this URL one year on)
   monaco/imsee_population:
     - kind: links   # a new "Rapport Recensement <year>.pdf" appears on the census page each year
       url: https://imsee.mc/thematiques/population/recensement-de-la-population

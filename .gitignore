@@ -226,3 +226,5 @@ data/raw/guernsey/sark_census2022/*.pdf
 data/raw/guernsey/alderney_ecensus_population/*.xlsx
 # pipeline/download_fzs_fbih_population.py (no licence declared on fzs.ba)
 data/raw/bih/fzs_population/*.xls
+# pipeline/download_bhas_brcko_population.py (no open licence stated by BHAS)
+data/raw/bih/bhas_brcko_population/*.pdf
