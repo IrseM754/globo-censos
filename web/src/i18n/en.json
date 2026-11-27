@@ -202,6 +202,7 @@
   "popsource.suomi/statfi_vaerak": "31 Dec {year}, Statistics Finland (population register)",
   "popsource.sverige/scb": "31 Dec {year}, Statistics Sweden (population register)",
   "popsource.danmark/dst_folk1b": "1 Oct {year}, Statistics Denmark (population register)",
+  "popsource.osterreich/statistik_austria_bevstand": "1 Jan {year}, Statistik Austria (population register)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",
