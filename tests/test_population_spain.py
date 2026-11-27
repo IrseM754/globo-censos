@@ -27,3 +27,22 @@ def test_checks():
         ps.build(2026, {**TOTALS, "00": 61.0}, LAU)
     with pytest.raises(SystemExit):   # municipality missing from LAU
         ps.build(2026, TOTALS, LAU | {"ES_41091"})
+
+
+NUTS3 = {"ES_28079": "ES300", "ES_28005": "ES300", "ES_08019": "ES511"}
+
+
+def test_nuts_levels():
+    df = ps.build(2026, TOTALS, LAU, NUTS3)
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["ES", "NUTS0", 60], ["ES30", "NUTS2", 30], ["ES300", "NUTS3", 30], ["ES51", "NUTS2", 30],
+        ["ES511", "NUTS3", 30]]
+    assert len(df[df["level"] == "LAU"]) == 3
+
+
+def test_nuts_checks():
+    with pytest.raises(SystemExit):   # a NUTS 3 region across two provinces
+        ps.build(2026, TOTALS, LAU, {**NUTS3, "ES_08019": "ES300"})
+    with pytest.raises(SystemExit):   # municipality without NUTS 3
+        ps.build(2026, TOTALS, LAU, {k: v for k, v in NUTS3.items() if k != "ES_08019"})

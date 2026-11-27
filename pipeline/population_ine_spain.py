@@ -11,8 +11,13 @@ Source: INE operation 463 "Censo de Población" (yearly census built from the mu
 "Total" (sex Total) is the total resident population of each municipality. The same reader as
 transform_ine_spain_censo_anual.py is used.
 
-Geography: INE five-digit municipality code -> LAU 2024 ES_<code> (checked one to one). Checks: the municipalities
-add up exactly to their provinces and to Spain, as published.
+Geography: INE five-digit municipality code -> LAU 2024 ES_<code> (checked one to one). Spain itself (NUTS 0 ES)
+gets the published national total. NUTS 3 regions (provinces, and the islands of the Balearic and Canary provinces)
+= sum of their municipalities through the GISCO LAU 2024 -> NUTS 2024 table (LAU units nest exactly in NUTS 3, so
+nothing is split); NUTS 2 = sum of its NUTS 3 regions. These are newer (1 January 2026) than Eurostat's 1 January
+2025, and national files win over the Eurostat ones in build_dev_geojson.load_population. Checks: the municipalities
+add up exactly to their provinces and to Spain, as published; every NUTS 3 lies within one province, and a NUTS 3
+that is a whole province equals the published province total.
 
 Writes:
   data/processed/population/espana_ine_censo_anual.csv   region_id, level, boundary_version, year, population, source_id
@@ -37,8 +42,35 @@ OUT = schema.PROCESSED_DIR / "population" / "espana_ine_censo_anual.csv"
 POP_COLUMNS = ["region_id", "level", "boundary_version", "year", "population", "source_id"]
 
 
-def build(year: int, totals: dict[str, float], lau_ids: set[str]) -> pd.DataFrame:
-    """totals: {INE code: published Total} ("00" = Spain, two digits = provinces, five digits = municipalities)."""
+def nuts_rows(munis: dict[str, float], provs: dict[str, float], lau_nuts3: dict[str, str]) -> list[dict]:
+    """NUTS 3 = sum of its municipalities (lau_nuts3: {LAU id: NUTS 3}), NUTS 2 = sum of its NUTS 3 regions."""
+    n3: dict[str, float] = {}
+    n3_provs: dict[str, set[str]] = {}
+    for k, v in munis.items():
+        nid = lau_nuts3.get(f"ES_{k}")
+        if nid is None:
+            raise SystemExit(f"municipality {k} has no NUTS 3 region")
+        n3[nid] = n3.get(nid, 0.0) + v
+        n3_provs.setdefault(nid, set()).add(k[:2])
+    prov_n3: dict[str, set[str]] = {}
+    for nid, ps in n3_provs.items():
+        if len(ps) != 1:
+            raise SystemExit(f"NUTS 3 {nid} spans provinces {sorted(ps)}")
+        prov_n3.setdefault(next(iter(ps)), set()).add(nid)
+    for p, nids in prov_n3.items():
+        if len(nids) == 1 and abs(n3[next(iter(nids))] - provs[p]) > 0.5:
+            raise SystemExit(f"NUTS 3 {nids} != province {p}")
+    n2: dict[str, float] = {}
+    for nid, v in n3.items():
+        n2[nid[:4]] = n2.get(nid[:4], 0.0) + v
+    return ([{"region_id": r, "level": "NUTS3", "value": v} for r, v in n3.items()]
+            + [{"region_id": r, "level": "NUTS2", "value": v} for r, v in n2.items()])
+
+
+def build(year: int, totals: dict[str, float], lau_ids: set[str],
+          lau_nuts3: dict[str, str] | None = None) -> pd.DataFrame:
+    """totals: {INE code: published Total} ("00" = Spain, two digits = provinces, five digits = municipalities);
+    lau_nuts3: {LAU 2024 id: NUTS 2024 NUTS 3 code} (None = municipalities only)."""
     munis = {k: v for k, v in totals.items() if len(k) == 5}
     provs = {k: v for k, v in totals.items() if len(k) == 2 and k != "00"}
     ids = {f"ES_{k}" for k in munis}
@@ -53,7 +85,16 @@ def build(year: int, totals: dict[str, float], lau_ids: set[str]) -> pd.DataFram
         raise SystemExit(f"municipalities {sum(munis.values())} != Spain {totals['00']}")
     rows = [{"region_id": f"ES_{k}", "level": "LAU", "boundary_version": "LAU2024", "year": year,
              "population": int(v), "source_id": SOURCE_ID} for k, v in munis.items()]
-    return pd.DataFrame(rows, columns=POP_COLUMNS).sort_values("region_id").reset_index(drop=True)
+    if lau_nuts3 is not None:
+        nuts = [{"region_id": "ES", "level": "NUTS0", "value": totals["00"]}, *nuts_rows(munis, provs, lau_nuts3)]
+        rows += [{"region_id": r["region_id"], "level": r["level"], "boundary_version": "NUTS2024", "year": year,
+                  "population": int(r["value"]), "source_id": SOURCE_ID} for r in nuts]
+    return (pd.DataFrame(rows, columns=POP_COLUMNS).sort_values(["boundary_version", "region_id"])
+            .reset_index(drop=True))
+
+
+def totals_es(out: pd.DataFrame) -> float:
+    return out.loc[out["region_id"] == "ES", "population"].sum()
 
 
 def main() -> int:
@@ -65,12 +106,15 @@ def main() -> int:
     if t["geo"].duplicated().any():
         raise SystemExit(f"table {TABLE}: a region has two totals")
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
+    links = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str, keep_default_na=False)
+    links = links[links["lau_id"].str.startswith("ES_")]
     out = build(year, dict(zip(t["geo"], t["value"])),
-                set(lau.loc[lau["region_id"].str.startswith("ES_"), "region_id"]))
+                set(lau.loc[lau["region_id"].str.startswith("ES_"), "region_id"]),
+                dict(zip(links["lau_id"], links["nuts3"])))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT, index=False)
-    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} municipalities, year {year}, "
-          f"total {out['population'].sum()}")
+    print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, year {year}, by level "
+          f"{out.groupby('level').size().to_dict()}; Spain {int(totals_es(out))}")
     return 0
 
 
