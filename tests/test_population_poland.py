@@ -4,6 +4,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
@@ -40,3 +41,18 @@ def test_checks():
     with pytest.raises(SystemExit):   # new gmina with no changed gmina in its powiat
         pp.build(2025, 230, [u for u in UNITS if u["name"] != "Kamienica"]
                  + [unit("011212207052", "Kamienica", y2024=60, y2025=60)], LAU)
+
+
+def test_bdl_regions_and_subregions_matched_to_nuts_by_name_and_summed():
+    nuts = pd.DataFrame({"region_id": ["PL91", "PL92", "PL911", "PL912", "PL921"],
+                         "level": ["NUTS2", "NUTS2", "NUTS3", "NUTS3", "NUTS3"],
+                         "name": ["Warszawski stołeczny", "Mazowiecki regionalny", "Miasto Warszawa",
+                                  "Warszawski wschodni", "Radomski"]})
+    unit = lambda name, v: {"name": name, "values": [{"year": "2025", "val": v}]}   # noqa: E731
+    regions = [unit("REGION WARSZAWSKI STOŁECZNY", 30), unit("REGION MAZOWIECKI REGIONALNY", 5)]
+    subs = [unit("PODREGION MIASTO WARSZAWA", 20), unit("PODREGION WARSZAWSKI WSCHODNI", 10),
+            unit("PODREGION RADOMSKI", 5)]
+    rows = {r[0]: r[3] for r in pp.nuts_rows(2025, 35, regions, subs, nuts)}
+    assert rows == {"PL91": 30, "PL92": 5, "PL911": 20, "PL912": 10, "PL921": 5}
+    with pytest.raises(SystemExit):
+        pp.nuts_rows(2025, 35, regions, subs[:2] + [unit("PODREGION RADOMSKI", 6)], nuts)

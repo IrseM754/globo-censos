@@ -3,6 +3,9 @@ r"""Total population of Poland and its gminas at 31 December (GUS BDL variable 6
 Phase 0c, F2 (QUESTIONS.md Q58.3): tooltip and panel show the total population of each region from the most
 recent official population statistic, as a separate field never mixed with the shares of the map modes. Eurostat
 `demo_r_pjanaggr3` gives Poland's NUTS regions at 1 January 2025; the 2477 gminas (LAU 2024) had no population.
+The BDL regions (unit level 3, "REGION <name>") and subregions (level 4, "PODREGION <name>") are the NUTS 2 and
+NUTS 3 regions: matched by name with the NUTS 2024 catalogue (case ignored), one to one; the subregions must add up
+exactly to their region (by the matched NUTS code) and the regions to Poland.
 
 Source: GUS Local Data Bank, variable 60641 (actual place of residence, 31 December, total), newest year and the year
 before, downloaded and versioned by pipeline/download_gus_bdl_population.py (data/raw/polska/gus_bdl_population/).
@@ -65,6 +68,34 @@ def read() -> tuple[int, int, list[dict]]:
     return year, values(pl)[year], units
 
 
+def nuts_rows(year: int, total: int, regions: list[dict], subregions: list[dict],
+              nuts: pd.DataFrame) -> list[tuple]:
+    """NUTS 2 and NUTS 3 rows from the BDL regions and subregions, matched by name."""
+    out = []
+    for level, units, prefix in (("NUTS2", regions, "REGION "), ("NUTS3", subregions, "PODREGION ")):
+        cat = nuts[(nuts["level"] == level) & nuts["region_id"].str.startswith("PL")]
+        by_name = {n.strip().casefold(): r for r, n in zip(cat["region_id"], cat["name"])}
+        got = {}
+        for u in units:
+            if not u["name"].startswith(prefix):
+                raise SystemExit(f"unexpected {level} unit name {u['name']!r}")
+            rid = by_name.get(u["name"][len(prefix):].strip().casefold())
+            if rid is None or rid in got:
+                raise SystemExit(f"{u['name']!r} not matched to one {level} region")
+            got[rid] = values(u)[year]
+        if set(got) != set(cat["region_id"]):
+            raise SystemExit(f"{level}: BDL units and NUTS 2024 differ: {set(got) ^ set(cat['region_id'])}")
+        out.append(got)
+    n2, n3 = out
+    if sum(n2.values()) != total:
+        raise SystemExit("regions do not add up to Poland")
+    for r, v in n2.items():
+        if sum(x for k, x in n3.items() if k[:4] == r) != v:
+            raise SystemExit(f"{r}: subregions do not add up to the region")
+    return ([(r, "NUTS2", "NUTS2024", v) for r, v in sorted(n2.items())]
+            + [(r, "NUTS3", "NUTS2024", v) for r, v in sorted(n3.items())])
+
+
 def lau_keys(lau: dict[str, str]) -> dict[str, tuple[str, str]]:
     out: dict[str, tuple[str, str]] = {}
     for rid, name in lau.items():
@@ -78,7 +109,8 @@ def lau_keys(lau: dict[str, str]) -> dict[str, tuple[str, str]]:
     return out
 
 
-def build(year: int, total: int, units: list[dict], lau: dict[str, str]) -> tuple[pd.DataFrame, list[str]]:
+def build(year: int, total: int, units: list[dict], lau: dict[str, str],
+          extra: list[tuple] = ()) -> tuple[pd.DataFrame, list[str]]:
     """Returns (rows, notes on the skipped gminas). lau: {LAU 2024 region_id: name} of Poland."""
     by_key = lau_keys(lau)
     gminas: dict[str, tuple[str, dict[int, int]]] = {}
@@ -112,7 +144,7 @@ def build(year: int, total: int, units: list[dict], lau: dict[str, str]) -> tupl
             bad.append((key, name, lau_name))
     if bad:
         raise SystemExit(f"names differ: {bad}")
-    rows = [("PL", "NUTS0", "NUTS2024", total)]
+    rows = [("PL", "NUTS0", "NUTS2024", total), *extra]
     rows += [(by_key[k][0], "LAU", "LAU2024", gminas[k][1][year]) for k in by_key if k not in changed]
     notes = [f"new gmina {k} {gminas[k][0]} ({gminas[k][1][year]}), not in LAU 2024" for k in new]
     notes += [f"skipped {by_key[k][0]} {gminas[k][0]}: {gminas[k][1][year - 1]} -> {gminas[k][1][year]}"
@@ -127,7 +159,9 @@ def main() -> int:
     year, total, units = read()
     cat = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     lau = cat[cat["region_id"].str.startswith("PL_")].set_index("region_id")["name"].to_dict()
-    out, notes = build(year, total, units, lau)
+    level = {lv: json.loads((RAW / f"{VARIABLE}.level{lv}.json").read_text(encoding="utf-8")) for lv in (3, 4)}
+    nuts = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    out, notes = build(year, total, units, lau, nuts_rows(year, total, level[3], level[4], nuts))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT, index=False)
     print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, 31 Dec {year}; Poland {total}")
