@@ -2089,6 +2089,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "san_marino/statistica_population",
+   "title": "Ufficio Nazionale di Statistica (San Marino) — resident population, September 2026",
+   "reference": "September 2026 (latest monthly column of the workbook \"Popolazione presente per cittadinanza\"; register population of the month).",
+   "downloaded": "2026-11-27",
+   "licence": "as printed in the workbook: \"I dati elaborati sono patrimonio della collettività: è consentito il loro utilizzo e la loro pubblicazione con la citazione della fonte\" (use and publication allowed, citing the source). File versioned. Cited as \"Ufficio Nazionale di Statistica della Repubblica di San Marino\".",
+   "raw_versioned": false
+  },
+  {
    "source_id": "uk/nisra_dt0021",
    "title": "NISRA Census 2021 — DT-0021 Country of Birth (12 Categories) by Passports Held (18 Categories)",
    "downloaded": "2026-11-25",

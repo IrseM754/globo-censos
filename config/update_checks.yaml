@@ -346,6 +346,10 @@ sources:
     - kind: links   # the link carries a repository id that may change when the file is replaced
       url: https://www.statistica.sm/pub1/StatisticaSM/Dati-statistici/Popolazione/Struttura-Demografica.html
       pattern: 'popolazione_presente_per_cittadinanza\.xlsx$'
+  san_marino/statistica_population:
+    - kind: http   # same monthly workbook as statistica_cittadinanza; every new month changes the population field
+      url: "https://www.statistica.sm/pub1/StatisticaSM/dam/jcr:b2d2abbf-304e-47f0-a0c8-6e4d083471d3/popolazione_presente_per_cittadinanza.xlsx"
+      note: new monthly resident population (re-run download_statistica_sanmarino_population.py)
   san_marino/geoboundaries_adm0:
     - kind: json
       url: https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM0/
