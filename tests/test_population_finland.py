@@ -23,3 +23,21 @@ def test_mapping_lau_and_derived_unit():
 def test_name_must_match_lau():
     with pytest.raises(SystemExit):
         pf.build(2025, {"091": 700}, {"091": "Espoo"}, LAU, merged=set(), derived={})
+
+
+def test_nuts_levels():
+    names = {"091": "Helsinki", "507": "Mäntyharju", "049": "Espoo", "999": "X"}
+    totals = {"091": 700, "507": 7, "049": 300, "999": 5}
+    links = {"FI_091": "FI1B1", "FI_049": "FI1B1", "FI_507": "FI1DA", "FI_999": "FI1DA"}
+    df = pf.build(2025, totals, names, LAU, merged={"507", "999"}, derived={"507": "FI_507M"},
+                  country=1012, links=links)
+    nuts = df[df["boundary_version"] == "NUTS2024"]
+    assert nuts[["region_id", "level", "population"]].values.tolist() == [
+        ["FI", "NUTS0", 1012], ["FI1B", "NUTS2", 1000], ["FI1B1", "NUTS3", 1000], ["FI1D", "NUTS2", 12],
+        ["FI1DA", "NUTS3", 12]]
+    with pytest.raises(SystemExit):   # territory change across NUTS 3 borders
+        pf.build(2025, totals, names, LAU, merged={"507", "999"}, derived={"507": "FI_507M"}, country=1012,
+                 links={**links, "FI_999": "FI1B1"})
+    with pytest.raises(SystemExit):   # does not add up to the country
+        pf.build(2025, totals, names, LAU, merged={"507", "999"}, derived={"507": "FI_507M"}, country=1013,
+                 links=links)
