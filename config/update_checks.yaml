@@ -437,6 +437,8 @@ sources:
   slovensko/susr_register:   # STATdata cube metadata: date of the last data change
     - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7003rr/info", pattern: '"lastDataChange":"[^"]+"'}
     - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7001rr/info", pattern: '"lastDataChange":"[^"]+"'}
+  slovensko/susr_population:   # population by municipality, 1 January (F2 total population)
+    - {kind: text, url: "https://statdata.statistics.sk/public/api/dc/public/om7101rr/info", pattern: '"lastDataChange":"[^"]+"'}
   eslovenia/surs_register:
     - {kind: pxweb, url: "https://pxweb.stat.si/SiStatData/api/v1/en/Data", table: 05E1008S}
   eslovenia/surs_population:   # population by municipality, half-yearly (F2 total population)

@@ -1896,6 +1896,13 @@
    "raw_versioned": false
   },
   {
+   "source_id": "cesko/czso_population",
+   "title": "ČSÚ — Population by sex (DataStat open dataset OBY02A), newest year 2026-01-01",
+   "downloaded": "2026-11-27",
+   "url": "https://csu.gov.cz/produkty/spv_oby02_cr",
+   "raw_versioned": true
+  },
+  {
    "source_id": "deutschland/destatis_gv_population",
    "title": "Destatis — Gemeindeverzeichnis, municipalities by area and population on 31 December 2025",
    "downloaded": "2026-11-26",
@@ -1920,6 +1927,14 @@
    "licence": "public domain (U.S. Government Work).",
    "reference": "resident population on 1 July 2025 (Vintage 2025, released March 2026 for states and counties). The next vintage (2026) is expected in March 2027.",
    "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "eslovenia/surs_population",
+   "title": "SURS — population by municipality, 2026H2 (SiStat 05C4004S)",
+   "downloaded": "2026-11-27",
+   "licence": "listed as Creative Commons Attribution 4.0 International (CC BY 4.0) in the Slovenian interoperability portal catalogue (https://nio.gov.si/nio/asset/sistat+podatkovna+baza?lang=en); SURS notices state that use and publication of data is allowed provided the source is acknowledged. Source: Statistical Office of the Republic of Slovenia (SURS).",
+   "reference": "half-year 2026H2 (table note: \"H1 as of 1. 1., H2 as of 1. 7.\"), i.e. 1 July 2026; population statistics of SURS based on the Central Population Register (statistical definition of population since 2008).",
    "raw_versioned": true
   },
   {
@@ -2139,6 +2154,24 @@
    "raw_versioned": false
   },
   {
+   "source_id": "norge/ssb_population",
+   "title": "SSB (Statistics Norway) — total population, 1 January 2026",
+   "downloaded": "2026-11-27",
+   "reference": "1 January 2026 (persons registered as residents in Norway).",
+   "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
+   "url": "https://data.ssb.no/api/v0/en/table/07459",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "polska/gus_bdl_population",
+   "title": "GUS — Population at 31 December by gmina (Local Data Bank, variable 60641), 2025",
+   "downloaded": "2026-11-27",
+   "reference": "31 December 2025.",
+   "licence": "GUS copyright notice (https://stat.gov.pl/copyright): no objection to copying files and pages, including into own works, on condition that the source is given. Source to cite: Statistics Poland (GUS), Local Data Bank. Raw files versioned.",
+   "url": "https://bdl.stat.gov.pl/",
+   "raw_versioned": true
+  },
+  {
    "source_id": "russia/geoboundaries_adm1",
    "title": "Russia federal subjects — geoBoundaries gbOpen RUS ADM1; Natural Earth geography regions",
    "downloaded": "2026-11-23",
@@ -2159,6 +2192,15 @@
    "downloaded": "2026-11-27",
    "licence": "as printed in the workbook: \"I dati elaborati sono patrimonio della collettività: è consentito il loro utilizzo e la loro pubblicazione con la citazione della fonte\" (use and publication allowed, citing the source). File versioned. Cited as \"Ufficio Nazionale di Statistica della Repubblica di San Marino\".",
    "raw_versioned": true
+  },
+  {
+   "source_id": "slovensko/susr_population",
+   "title": "Statistical Office of the Slovak Republic — population by municipality, 1 January 2025 (STATdata om7101rr)",
+   "downloaded": "2026-11-27",
+   "licence": "open data of the Statistical Office of the Slovak Republic, Creative Commons Attribution 4.0 (CC BY 4.0) — https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (\"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). Source to cite: Statistical Office of the Slovak Republic, STATdata.",
+   "reference": "1 January 2025 (newest year of the cube; the start-of-year stock of the register-based population statistics, equal to the end of the previous year).",
+   "url": "https://statdata.statistics.sk/public/api/dc",
+   "raw_versioned": false
   },
   {
    "source_id": "uk/nisra_dt0021",
