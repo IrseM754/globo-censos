@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { dataConfig, devGeojsonUrl, devModeUrl, tilesUrl, tilesUrlProblem } from "../src/data-urls.ts";
+import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devTilesUrl, tilesUrl, tilesUrlProblem } from "../src/data-urls.ts";
 import { EUROPE_LEVELS, US_LEVELS } from "../src/levels.ts";
 
 test("without VITE_TILES_URL there is no tiles URL and dev GeoJSON uses the base path", () => {
@@ -36,4 +36,10 @@ test("every level has a distinct file stem", () => {
 
 test("each mode of a level has its own breakdown file next to the GeoJSON", () => {
   assert.equal(devModeUrl("us_county", "culture__ancestry", dataConfig({})), "/dev/us_county/culture__ancestry.json");
+});
+
+test("tiled development levels: properties JSON and absolute pmtiles:// URL under the base path", () => {
+  const cfg = dataConfig({ BASE_URL: "/globe/" });
+  assert.equal(devPropsUrl("europe_LAU", cfg), "/globe/dev/europe_LAU.props.json");
+  assert.equal(devTilesUrl("europe_LAU", cfg, "http://localhost:5173"), "pmtiles://http://localhost:5173/globe/dev/europe_LAU.pmtiles");
 });

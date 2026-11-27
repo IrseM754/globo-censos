@@ -26,11 +26,16 @@ function interpolate(stops: [number, number][]): ExpressionSpecification {
   return ["interpolate", ["linear"], ["zoom"], ...stops.flat()] as ExpressionSpecification;
 }
 
-export function regionOutlinePaint(): { "line-color": string; "line-width": ExpressionSpecification; "line-opacity": ExpressionSpecification } {
+/**
+ * Region outline paint. `stateGated`: the opacity is multiplied by the feature-state `v` (1 = drawn in the current
+ * mode), for tiled levels whose undrawn features stay in the tiles (R6).
+ */
+export function regionOutlinePaint(stateGated = false): { "line-color": string; "line-width": ExpressionSpecification; "line-opacity": ExpressionSpecification } {
+  const opacity = (o: number): unknown => (stateGated ? ["*", o, ["number", ["coalesce", ["feature-state", "v"], 0]]] : o);
   return {
     "line-color": OUTLINE_COLOR,
     "line-width": interpolate(REGION_OUTLINE_STOPS.map(([z, w]) => [z, w])),
-    "line-opacity": interpolate(REGION_OUTLINE_STOPS.map(([z, , o]) => [z, o])),
+    "line-opacity": ["interpolate", ["linear"], ["zoom"], ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, opacity(o)])] as ExpressionSpecification,
   };
 }
 

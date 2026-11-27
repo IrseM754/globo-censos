@@ -1,7 +1,8 @@
 r"""Build the development GeoJSON used by the web UI while PMTiles are unavailable.
 
 Joins the geometry of an area's level with every mode of that level from data/processed/
-and writes web/public/dev/<area>_<level>.geojson (git-ignored; regenerate with this script).
+and writes web/public/dev/<area>_<level>.geojson (git-ignored; regenerate with this script), then its vector tiles
+and properties file (build_dev_tiles.py, needs Docker), which the web reads.
 
 Areas (see web/src/areas.ts):
   us       counties / states (ACS, ASARB)
@@ -56,6 +57,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from build_tiles import build_geojson  # noqa: E402
+import build_dev_tiles  # noqa: E402
 from simplify import simplify_features  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -497,6 +499,8 @@ def main(argv: list[str]) -> int:
             continue
         area, level = target.split("_", 1)
         build_level(area, level)
+        # The web draws the level from vector tiles + a properties file (R6 performance, build_dev_tiles.py).
+        build_dev_tiles.build(target)
     return 0
 
 

@@ -110,14 +110,16 @@ export function decodeMode(enc: EncodedMode): (ModePayload | null)[] {
 
 /** Parsed mode breakdowns, one parse per (feature, mode). */
 export class PayloadCache {
-  private cache = new Map<string, ModePayload | null>();
+  // One array per mode, indexed by feature id (no string key per lookup: R6, 78k municipalities per repaint).
+  private cache = new Map<string, (ModePayload | null | undefined)[]>();
 
   get(featureId: number, modeKey: string, raw: unknown): ModePayload | null {
-    const key = `${featureId}|${modeKey}`;
-    let hit = this.cache.get(key);
+    let byFeature = this.cache.get(modeKey);
+    if (!byFeature) this.cache.set(modeKey, (byFeature = []));
+    let hit = byFeature[featureId];
     if (hit === undefined) {
       hit = parse(raw);
-      this.cache.set(key, hit);
+      byFeature[featureId] = hit;
     }
     return hit;
   }
@@ -149,4 +151,87 @@ function parse(raw: unknown): ModePayload | null {
   } catch {
     return null;
   }
+}
+
+/**
+ * Region properties of a tiled level (pipeline/build_dev_tiles.py, `<file>.props.json`): version info, mode list
+ * and every feature's properties in columns; feature i is the tile feature with id i.
+ */
+export interface PropsFile {
+  default_version?: string;
+  mode_versions?: Record<string, string>;
+  modes?: string[];
+  count: number;
+  properties: { columns: string[]; rows: unknown[][] };
+}
+
+/** One properties object per feature (absent properties left out), in tile id order. */
+export function propsFromColumns(file: PropsFile): Record<string, unknown>[] {
+  const { columns, rows } = file.properties;
+  return rows.map((row) => {
+    const out: Record<string, unknown> = {};
+    row.forEach((v, c) => {
+      if (v !== null && v !== undefined) out[columns[c]] = v;
+    });
+    return out;
+  });
+}
+
+/**
+ * Tiled levels (R6 performance): the geometry comes from vector tiles and the paint lives in MapLibre
+ * feature-state (fill colour, drawn flag, hatch opacity), which changes without re-parsing the tiles. The hatch
+ * pattern cannot read feature-state, so the hatch layer gets a filter and pattern as expressions on the feature
+ * id, rebuilt only when the hatched features or their patterns change.
+ */
+export interface TileLayerExpressions {
+  /** Filter of the hatch layer: drawn features with a pattern. */
+  hatched: unknown;
+  /** `fill-pattern` value: pattern id per feature id. */
+  pattern: unknown;
+  /** Drawn features (0: the layers can be hidden, so their tiles are not even fetched) and hatched ones. */
+  count: number;
+  hatchCount: number;
+  /** Identity of the hatch expressions, to skip re-sending them (and re-parsing the tiles) when unchanged. */
+  signature: string;
+}
+
+const NONE: unknown = ["==", ["id"], -1];
+
+export function tileLayerExpressions(paint: FeaturePaint[]): TileLayerExpressions {
+  let count = 0;
+  const byPattern = new Map<string, number[]>();
+  paint.forEach((p, i) => {
+    if (p.v !== 1) return;
+    count++;
+    if (!p.pattern) return;
+    const list = byPattern.get(p.pattern);
+    if (list) list.push(i);
+    else byPattern.set(p.pattern, [i]);
+  });
+  const groups = [...byPattern.entries()];
+  const hatchedIds = groups.flatMap(([, ids]) => ids).sort((a, b) => a - b);
+  let pattern: unknown = "";
+  if (groups.length === 1) pattern = groups[0][0];
+  else if (groups.length > 1) pattern = ["match", ["id"], ...groups.flatMap(([id, ids]) => [ids, id]), groups[0][0]];
+  return {
+    hatched: hatchedIds.length ? ["match", ["id"], hatchedIds, true, false] : NONE,
+    pattern,
+    count,
+    hatchCount: hatchedIds.length,
+    signature: JSON.stringify(groups),
+  };
+}
+
+/** Features whose feature-state (fill, hatch opacity) must change; updates `current` in place. */
+export function stateChanges(current: FeaturePaint[], next: FeaturePaint[]): number[] {
+  const out: number[] = [];
+  for (let i = 0; i < next.length; i++) {
+    const a = current[i];
+    const b = next[i];
+    if (!a || a.fill !== b.fill || a.hatchOpacity !== b.hatchOpacity || a.pattern !== b.pattern || a.v !== b.v) {
+      out.push(i);
+      current[i] = { ...b };
+    }
+  }
+  return out;
 }

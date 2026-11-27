@@ -64,3 +64,13 @@ export function tilesUrl(file: string, cfg: DataConfig): string | null {
 export function devModeUrl(file: string, key: string, cfg: DataConfig): string {
   return `${cfg.appBase}dev/${file}/${encodeURIComponent(key)}.json`;
 }
+
+/** Region properties of a tiled level (pipeline/build_dev_tiles.py), relative to the app base path. */
+export function devPropsUrl(file: string, cfg: DataConfig): string {
+  return `${cfg.appBase}dev/${file}.props.json`;
+}
+
+/** `pmtiles://` URL of a level's development tiles; `origin` = page origin (the protocol needs an absolute URL). */
+export function devTilesUrl(file: string, cfg: DataConfig, origin: string): string {
+  return `pmtiles://${origin}${cfg.appBase}dev/${file}.pmtiles`;
+}

@@ -18,12 +18,19 @@ export function lineWidthForLevel(level: number): number {
   return 1 + (l - 1) * 1.5;
 }
 
+// One reusable CPU-backed canvas (R6): a new GPU canvas per pattern made every getImageData a GPU read-back,
+// about 10 ms each, so the first visit to a mode with many hatch colours froze the page for a second.
+let shared: CanvasRenderingContext2D | null = null;
+
 /** Draw a transparent tile with diagonal stripes of `color`. */
 export function drawHatch(color: string, level: number, size = PATTERN_SIZE): ImageData {
-  const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = size;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("2D canvas not available");
+  if (!shared) {
+    shared = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+    if (!shared) throw new Error("2D canvas not available");
+  }
+  const ctx = shared;
+  if (ctx.canvas.width !== size) ctx.canvas.width = ctx.canvas.height = size;
+  ctx.clearRect(0, 0, size, size);
   ctx.strokeStyle = color;
   ctx.lineWidth = lineWidthForLevel(level);
   ctx.beginPath();

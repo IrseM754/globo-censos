@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type GeoJSONSource, type ExpressionSpecification, type MapGeoJSONFeature, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type MapGeoJSONFeature, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -11,7 +11,7 @@ import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
-import { dataConfig, devGeojsonUrl, devModeUrl } from "./data-urls";
+import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devTilesUrl } from "./data-urls";
 import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
@@ -32,7 +32,7 @@ import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { resolveKeys } from "./unified";
 import { pickNewestLevels } from "./newest";
-import { EMPTY_PAINT, PayloadCache, decodeMode, paintDiff, splitCollection, type EncodedMode, type FeaturePaint, type SplitCollection } from "./devdata";
+import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
@@ -129,6 +129,8 @@ addProtocol("pmtiles", protocol.tile);
 // countries without a data layer yet) sits below one source per drawn (area, level) layer.
 const WORLD_SOURCE = "world";
 const WORLD_FILE = "world_admin0";
+/** Source layer of the level tiles (pipeline/build_dev_tiles.py). */
+const TILE_LAYER = "regions";
 // Data locations (data-urls.ts). DATA.tilesBase (VITE_TILES_URL) is set in deployment builds; the
 // switch from the development GeoJSON to those PMTiles is the pending Phase 4 tiles task.
 const DATA = dataConfig(import.meta.env);
@@ -154,36 +156,31 @@ let threshold = DEFAULT_THRESHOLD;
 /** R2: place-of-birth / citizenship modes show the non-native population unless this is on. */
 let includeNatives = false;
 const nonNativeActive = (): boolean => !includeNatives && hasNonNativeView({ kind: currentKind });
-interface DevCollection {
-  type: "FeatureCollection";
-  features: { type: "Feature"; geometry: unknown; properties: Record<string, unknown> }[];
-  /** Overlapping boundary versions (European NUTS: 2021 for Eurostat, 2024 national); see versions.ts. */
-  default_version?: string;
-  mode_versions?: Record<string, string>;
-  /** Modes whose breakdowns live in `<file>/<mode>.json`, loaded on demand (R6). */
-  modes?: string[];
-}
-/** A loaded development GeoJSON: version info, slim copy for MapLibre, breakdowns kept here (R6, devdata.ts). */
+/**
+ * A loaded level (R6): version info and the properties of every feature (`<file>.props.json`, feature i = tile
+ * feature id i); the geometry is drawn from `<file>.pmtiles` and the breakdowns are fetched per mode.
+ */
 interface LoadedCollection {
   file: string;
+  /** Overlapping boundary versions (European NUTS: 2021 for Eurostat, 2024 national); see versions.ts. */
   meta: { default_version?: string; mode_versions?: Record<string, string>; features: [] };
-  split: SplitCollection;
+  split: { payloads: Record<string, unknown>[] };
   cache: PayloadCache;
   /** Modes with a breakdown file, and the ones already fetched into `split.payloads`. */
   modes: Set<string>;
   loadedModes: Map<string, Promise<void>>;
 }
-/** Development GeoJSON per file stem, loaded once and kept (switching back is instant). */
+/** Level properties per file stem, loaded once and kept (switching back is instant). */
 const collections = new Map<string, Promise<LoadedCollection>>();
 function loadCollection(file: string): Promise<LoadedCollection> {
   let p = collections.get(file);
   if (!p) {
-    p = fetch(devGeojsonUrl(file, DATA))
-      .then((r) => r.json() as Promise<DevCollection>)
+    p = fetch(devPropsUrl(file, DATA))
+      .then((r) => r.json() as Promise<PropsFile>)
       .then((col) => ({
         file,
-        meta: { default_version: col.default_version, mode_versions: col.mode_versions, features: [] },
-        split: splitCollection(col.features),
+        meta: { default_version: col.default_version, mode_versions: col.mode_versions, features: [] as [] },
+        split: { payloads: propsFromColumns(col) },
         cache: new PayloadCache(),
         modes: new Set(col.modes ?? []),
         loadedModes: new Map(),
@@ -219,9 +216,12 @@ interface DrawnLayer {
   keys: (string | null)[];
   /** Reference year drawn by each feature in the current mode (null = not drawn or no data), F1. */
   years?: (number | null)[];
+  /** Signature of the hatch layer's filter and pattern expressions. */
+  hatchSig?: string;
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
+if (PERF) (window as unknown as { perfMap: MapLibreMap }).perfMap = map;
 const SOURCE_TITLES = new Map((sourcesData as SourcesFile).data_sources.map((s) => [s.source_id, s.title]));
 let drawn: DrawnLayer[] = [];
 const registered = new Set<string>();
@@ -308,14 +308,19 @@ function repaint(): void {
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
   resolveAll();
+  const t1 = performance.now();
+  let tPaint = 0;
   for (const d of drawn) {
+    const tp = performance.now();
     const next = paintLayer(d);
-    // Only the changed paint properties go to the worker; the geometry was sent once (addRegionLayers).
-    const update = paintDiff(d.state, next);
-    changed += update.length;
-    if (update.length) void (map.getSource(d.id) as GeoJSONSource | undefined)?.updateData({ update });
+    tPaint += performance.now() - tp;
+    changed += applyPaint(d, next);
   }
-  if (PERF) console.info(`[perf] repaint ${key}: ${changed} features changed, ${(performance.now() - t0).toFixed(1)} ms`);
+  if (PERF) {
+    const total = performance.now() - t0;
+    console.info(`[perf] repaint ${key}: ${changed} features changed, ${total.toFixed(1)} ms ` +
+      `(resolve ${(t1 - t0).toFixed(0)}, paint ${tPaint.toFixed(0)}, apply ${(total - (t1 - t0) - tPaint).toFixed(0)})`);
+  }
   updateYears();
 }
 
@@ -343,29 +348,66 @@ function scheduleRepaint(): void {
   });
 }
 
+/**
+ * Paint of a tiled layer (R6). Fill colour, outline and hatch opacity live in feature-state, so a mode switch
+ * never re-parses the fill tiles. The hatch pattern cannot read feature-state: the hatch layer (its own source
+ * of the same tiles, `<id>-h`) gets a filter and pattern as id expressions, sent only when they change, so only
+ * the hatched features are laid out again. Layers are never hidden or shown: in MapLibre any layout change
+ * (visibility included) re-parses every tile of the source. Returns the number of features whose paint changed.
+ */
+function applyPaint(d: DrawnLayer, next: FeaturePaint[]): number {
+  const changed = stateChanges(d.state, next);
+  for (const i of changed) {
+    const p = d.state[i];
+    map.setFeatureState({ source: d.id, sourceLayer: TILE_LAYER, id: i }, { fill: p.fill, v: p.v });
+    map.setFeatureState({ source: `${d.id}-h`, sourceLayer: TILE_LAYER, id: i }, { hatchOpacity: p.hatchOpacity });
+  }
+  const ex = tileLayerExpressions(d.state);
+  if (ex.signature !== d.hatchSig) {
+    d.hatchSig = ex.signature;
+    map.setFilter(`${d.id}-hatch`, ex.hatched as FilterSpecification);
+    map.setPaintProperty(`${d.id}-hatch`, "fill-pattern", (ex.pattern || NODATA_PATTERN_ID) as ExpressionSpecification);
+  }
+  return changed.length;
+}
+
 function addRegionLayers(d: DrawnLayer): void {
   const id = d.id;
-  // Geometry goes to the worker once per level, already carrying the current paint (d.state): an
-  // updateData sent right after addSource can be lost before the worker has loaded the data, which left
-  // every covered region blank until the first mode change. Later repaints only send property diffs (R6).
-  const slim = d.data.split.slim;
-  const data = { ...slim, features: slim.features.map((f, i) => ({ ...f, properties: { ...d.state[i] } })) };
-  map.addSource(id, { type: "geojson", data: data as Parameters<GeoJSONSource["setData"]>[0] });
-  const shown: ExpressionSpecification = ["==", ["get", "v"], 1];
-  map.addLayer({ id: `${id}-fill`, type: "fill", source: id, filter: shown, paint: { "fill-color": ["get", "fill"] } });
+  // Geometry from the level's vector tiles: only the tiles in view are fetched, already simplified per zoom.
+  const url = devTilesUrl(d.data.file, DATA, location.origin);
+  map.addSource(id, { type: "vector", url });
+  map.addSource(`${id}-h`, { type: "vector", url });
+  map.addLayer({
+    id: `${id}-fill`,
+    type: "fill",
+    source: id,
+    "source-layer": TILE_LAYER,
+    paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "fill"], "rgba(0,0,0,0)"]] },
+  });
+  // The paint (feature-state, hatch expressions) goes in before the hatch layer exists, so its first layout
+  // already has the right filter and the tiles are parsed once.
+  const next = d.state;
+  d.state = [];
+  const ex = tileLayerExpressions(next);
+  d.hatchSig = ex.signature;
   map.addLayer({
     id: `${id}-hatch`,
     type: "fill",
-    source: id,
-    filter: ["all", shown, ["!=", ["get", "pattern"], ""]],
-    paint: { "fill-pattern": ["get", "pattern"], "fill-opacity": ["get", "hatchOpacity"] },
+    source: `${id}-h`,
+    "source-layer": TILE_LAYER,
+    filter: ex.hatched as FilterSpecification,
+    paint: {
+      "fill-pattern": (ex.pattern || NODATA_PATTERN_ID) as ExpressionSpecification,
+      "fill-opacity": ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]],
+    },
   });
-  map.addLayer({ id: `${id}-outline`, type: "line", source: id, filter: shown, paint: regionOutlinePaint() });
+  map.addLayer({ id: `${id}-outline`, type: "line", source: id, "source-layer": TILE_LAYER, paint: regionOutlinePaint(true) });
+  applyPaint(d, next);
 }
 
-function removeRegionLayers(id: string): void {
-  for (const suffix of ["outline", "hatch", "fill"]) if (map.getLayer(`${id}-${suffix}`)) map.removeLayer(`${id}-${suffix}`);
-  if (map.getSource(id)) map.removeSource(id);
+function removeRegionLayers(d: DrawnLayer): void {
+  for (const suffix of ["outline", "hatch", "fill"]) if (map.getLayer(`${d.id}-${suffix}`)) map.removeLayer(`${d.id}-${suffix}`);
+  for (const src of [d.id, `${d.id}-h`]) if (map.getSource(src)) map.removeSource(src);
 }
 
 /** Draw every area at the equivalent level(s) of a world level (R4), replacing the previous layers. */
@@ -385,7 +427,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
     if (seq !== levelSeq) return;
   }
   const t1 = performance.now();
-  for (const d of drawn) removeRegionLayers(d.id);
+  for (const d of drawn) removeRegionLayers(d);
   drawn = specs.map((spec, i) => ({
     id: `regions-${spec.area}-${spec.level.id}`,
     spec,
@@ -902,8 +944,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
 /** Topmost data region under a point (Europe's municipalities above NUTS 3), with its layer. */
 function regionAt(point: { x: number; y: number }): { id: number; props: Record<string, unknown>; layer: DrawnLayer } | null {
   const ids = drawn.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
-  const hit = ids.length ? map.queryRenderedFeatures([point.x, point.y], { layers: ids })[0] : undefined;
-  const layer = hit && drawn.find((d) => hit.layer.id === `${d.id}-fill`);
+  // Features not drawn in the current mode stay in the tiles (transparent, feature-state): skip them.
+  const drawnHit = (f: MapGeoJSONFeature) => {
+    const l = drawn.find((d) => f.layer.id === `${d.id}-fill`);
+    return l && typeof f.id === "number" && l.keys[f.id] != null ? l : undefined;
+  };
+  const hit = ids.length ? map.queryRenderedFeatures([point.x, point.y], { layers: ids }).find(drawnHit) : undefined;
+  const layer = hit && drawnHit(hit);
   if (!hit || !layer || typeof hit.id !== "number") return null;
   // Full properties (names, breakdowns) stay on the main thread (R6).
   const props = layer.data.split.payloads[hit.id];
@@ -913,6 +960,24 @@ function regionAt(point: { x: number; y: number }): { id: number; props: Record<
 function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
   return map.queryRenderedFeatures([point.x, point.y], { layers: ["world-fill"] })[0];
 }
+
+/** Start fetching a level's properties and one mode's breakdowns (no drawing). */
+function prefetch(level: WorldLevel, kind: ModeKind): Promise<unknown> {
+  return Promise.all(
+    layersFor(level).map((spec) => loadCollection(spec.level.file).then((data) => ensureKind([{ data, area: spec.area }], kind))),
+  );
+}
+
+/** Once the first map is drawn, fetch the other modes' breakdowns of the drawn levels one by one (R6). */
+async function prefetchOtherKinds(): Promise<void> {
+  for (const kind of MODE_KINDS) {
+    if (kind === currentKind) continue;
+    await ensureKind(drawn.map((d) => ({ data: d.data, area: d.spec.area })), kind);
+  }
+}
+
+// R6: the default level's data is fetched while the map style and world background load.
+void prefetch(currentLevel, currentKind);
 
 map.on("load", async () => {
   map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
@@ -989,6 +1054,7 @@ map.on("load", async () => {
   buildModeRail();
   buildLegendCard();
   await loadLevel(currentLevel);
+  map.once("idle", () => void prefetchOtherKinds());
   if (PERF) {
     // Frames per second while panning 60 degrees east for 3 s (R6 measurement).
     (window as unknown as { measureFps: () => Promise<number> }).measureFps = () =>

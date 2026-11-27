@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { EMPTY_PAINT, PayloadCache, computePaint, decodeMode, paintDiff, splitCollection } from "../src/devdata.ts";
+import { EMPTY_PAINT, PayloadCache, computePaint, decodeMode, paintDiff, propsFromColumns, splitCollection, stateChanges, tileLayerExpressions } from "../src/devdata.ts";
 
 const feats = [
   { type: "Feature" as const, geometry: { type: "Point", coordinates: [0, 0] }, properties: { region_id: "A", boundary_version: "V1", m: '{"cats":[["x",1,10]]}' } },
@@ -50,4 +50,32 @@ test("decodeMode restores the breakdown payloads written by the pipeline", () =>
     null,
     { year: 2011, source_id: "s2", nodata: true },
   ]);
+});
+
+test("columnar region properties come back as one object per tile feature id", () => {
+  const payloads = propsFromColumns({
+    count: 2,
+    properties: { columns: ["region_id", "country"], rows: [["A", "DE"], ["B", null]] },
+  });
+  assert.deepEqual(payloads, [{ region_id: "A", country: "DE" }, { region_id: "B" }]);
+});
+
+test("tiled layers: id filters and hatch pattern from the drawn features, feature-state changes only", () => {
+  const p = (fill: string, pattern = "", v = 1) => ({ fill, pattern, hatchOpacity: pattern ? 0.5 : 0, v });
+  const paint = [p("#111", "h1"), { ...EMPTY_PAINT }, p("#222", "h2"), p("#333", "h1"), p("#444")];
+  const ex = tileLayerExpressions(paint);
+  assert.equal(ex.count, 4);
+  assert.equal(ex.hatchCount, 3);
+  assert.deepEqual(ex.hatched, ["match", ["id"], [0, 2, 3], true, false]);
+  assert.deepEqual(ex.pattern, ["match", ["id"], [0, 3], "h1", [2], "h2", "h1"]);
+  // One pattern: a constant; nothing drawn: a filter that matches no feature.
+  assert.equal(tileLayerExpressions([p("#111", "h1")]).pattern, "h1");
+  const none = tileLayerExpressions([{ ...EMPTY_PAINT }]);
+  assert.equal(none.count, 0);
+  assert.deepEqual(none.hatched, ["==", ["id"], -1]);
+  assert.equal(tileLayerExpressions(paint).signature, ex.signature);
+  const state: ReturnType<typeof p>[] = [];
+  assert.deepEqual(stateChanges(state, paint), [0, 1, 2, 3, 4]);
+  assert.deepEqual(stateChanges(state, paint), []);
+  assert.deepEqual(stateChanges(state, [...paint.slice(0, 4), p("#555")]), [4]);
 });
