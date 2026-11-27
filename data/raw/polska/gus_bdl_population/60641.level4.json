@@ -1,0 +1,1170 @@
+[
+{
+"id": "011212000000",
+"name": "PODREGION KRAKOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 774757,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 776032,
+"attrId": 1
+}
+]
+},
+{
+"id": "011212100000",
+"name": "PODREGION MIASTO KRAKÓW",
+"values": [
+{
+"year": "2024",
+"val": 809168,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 816614,
+"attrId": 1
+}
+]
+},
+{
+"id": "011212200000",
+"name": "PODREGION NOWOSĄDECKI",
+"values": [
+{
+"year": "2024",
+"val": 530915,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 529078,
+"attrId": 1
+}
+]
+},
+{
+"id": "011212300000",
+"name": "PODREGION OŚWIĘCIMSKI",
+"values": [
+{
+"year": "2024",
+"val": 527533,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 523866,
+"attrId": 1
+}
+]
+},
+{
+"id": "011212400000",
+"name": "PODREGION TARNOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 447835,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 445615,
+"attrId": 1
+}
+]
+},
+{
+"id": "011216900000",
+"name": "PODREGION NOWOTARSKI",
+"values": [
+{
+"year": "2024",
+"val": 338876,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 338137,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414400000",
+"name": "PODREGION BIELSKI",
+"values": [
+{
+"year": "2024",
+"val": 651810,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 649011,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414500000",
+"name": "PODREGION BYTOMSKI",
+"values": [
+{
+"year": "2024",
+"val": 410938,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 407943,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414600000",
+"name": "PODREGION CZĘSTOCHOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 483201,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 479182,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414700000",
+"name": "PODREGION GLIWICKI",
+"values": [
+{
+"year": "2024",
+"val": 433661,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 430409,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414800000",
+"name": "PODREGION KATOWICKI",
+"values": [
+{
+"year": "2024",
+"val": 685677,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 680526,
+"attrId": 1
+}
+]
+},
+{
+"id": "012414900000",
+"name": "PODREGION RYBNICKI",
+"values": [
+{
+"year": "2024",
+"val": 597456,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 593694,
+"attrId": 1
+}
+]
+},
+{
+"id": "012415000000",
+"name": "PODREGION SOSNOWIECKI",
+"values": [
+{
+"year": "2024",
+"val": 637494,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 631133,
+"attrId": 1
+}
+]
+},
+{
+"id": "012415100000",
+"name": "PODREGION TYSKI",
+"values": [
+{
+"year": "2024",
+"val": 391204,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 389894,
+"attrId": 1
+}
+]
+},
+{
+"id": "020811300000",
+"name": "PODREGION GORZOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 368292,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 365688,
+"attrId": 1
+}
+]
+},
+{
+"id": "020811400000",
+"name": "PODREGION ZIELONOGÓRSKI",
+"values": [
+{
+"year": "2024",
+"val": 601527,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 597913,
+"attrId": 1
+}
+]
+},
+{
+"id": "023015700000",
+"name": "PODREGION KALISKI",
+"values": [
+{
+"year": "2024",
+"val": 646602,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 643380,
+"attrId": 1
+}
+]
+},
+{
+"id": "023015800000",
+"name": "PODREGION KONIŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 631674,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 628053,
+"attrId": 1
+}
+]
+},
+{
+"id": "023015900000",
+"name": "PODREGION LESZCZYŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 546760,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 544787,
+"attrId": 1
+}
+]
+},
+{
+"id": "023016000000",
+"name": "PODREGION PILSKI",
+"values": [
+{
+"year": "2024",
+"val": 393231,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 390449,
+"attrId": 1
+}
+]
+},
+{
+"id": "023016100000",
+"name": "PODREGION POZNAŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 725568,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 730394,
+"attrId": 1
+}
+]
+},
+{
+"id": "023016200000",
+"name": "PODREGION MIASTO POZNAŃ",
+"values": [
+{
+"year": "2024",
+"val": 536151,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 534239,
+"attrId": 1
+}
+]
+},
+{
+"id": "023216300000",
+"name": "PODREGION KOSZALIŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 342370,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 340531,
+"attrId": 1
+}
+]
+},
+{
+"id": "023216400000",
+"name": "PODREGION SZCZECINECKO-PYRZYCKI",
+"values": [
+{
+"year": "2024",
+"val": 391990,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 388217,
+"attrId": 1
+}
+]
+},
+{
+"id": "023216500000",
+"name": "PODREGION MIASTO SZCZECIN",
+"values": [
+{
+"year": "2024",
+"val": 386706,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 383786,
+"attrId": 1
+}
+]
+},
+{
+"id": "023216600000",
+"name": "PODREGION SZCZECIŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 501694,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 500146,
+"attrId": 1
+}
+]
+},
+{
+"id": "030210100000",
+"name": "PODREGION JELENIOGÓRSKI",
+"values": [
+{
+"year": "2024",
+"val": 525934,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 520985,
+"attrId": 1
+}
+]
+},
+{
+"id": "030210200000",
+"name": "PODREGION LEGNICKO-GŁOGOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 425520,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 422580,
+"attrId": 1
+}
+]
+},
+{
+"id": "030210300000",
+"name": "PODREGION WAŁBRZYSKI",
+"values": [
+{
+"year": "2024",
+"val": 599244,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 592920,
+"attrId": 1
+}
+]
+},
+{
+"id": "030210400000",
+"name": "PODREGION WROCŁAWSKI",
+"values": [
+{
+"year": "2024",
+"val": 644662,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 648187,
+"attrId": 1
+}
+]
+},
+{
+"id": "030210500000",
+"name": "PODREGION MIASTO WROCŁAW",
+"values": [
+{
+"year": "2024",
+"val": 672882,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 672601,
+"attrId": 1
+}
+]
+},
+{
+"id": "031613100000",
+"name": "PODREGION NYSKI",
+"values": [
+{
+"year": "2024",
+"val": 347230,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 344319,
+"attrId": 1
+}
+]
+},
+{
+"id": "031613200000",
+"name": "PODREGION OPOLSKI",
+"values": [
+{
+"year": "2024",
+"val": 583066,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 579217,
+"attrId": 1
+}
+]
+},
+{
+"id": "040410600000",
+"name": "PODREGION BYDGOSKO-TORUŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 760631,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 758320,
+"attrId": 1
+}
+]
+},
+{
+"id": "040410700000",
+"name": "PODREGION GRUDZIĄDZKI",
+"values": [
+{
+"year": "2024",
+"val": 368830,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 366220,
+"attrId": 1
+}
+]
+},
+{
+"id": "040410800000",
+"name": "PODREGION WŁOCŁAWSKI",
+"values": [
+{
+"year": "2024",
+"val": 333540,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 330113,
+"attrId": 1
+}
+]
+},
+{
+"id": "040416700000",
+"name": "PODREGION INOWROCŁAWSKI",
+"values": [
+{
+"year": "2024",
+"val": 341724,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 338759,
+"attrId": 1
+}
+]
+},
+{
+"id": "040416800000",
+"name": "PODREGION ŚWIECKI",
+"values": [
+{
+"year": "2024",
+"val": 179754,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 178479,
+"attrId": 1
+}
+]
+},
+{
+"id": "042214000000",
+"name": "PODREGION GDAŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 645465,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 650292,
+"attrId": 1
+}
+]
+},
+{
+"id": "042214100000",
+"name": "PODREGION SŁUPSKI",
+"values": [
+{
+"year": "2024",
+"val": 320369,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 318550,
+"attrId": 1
+}
+]
+},
+{
+"id": "042214200000",
+"name": "PODREGION STAROGARDZKI",
+"values": [
+{
+"year": "2024",
+"val": 413084,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 410679,
+"attrId": 1
+}
+]
+},
+{
+"id": "042214300000",
+"name": "PODREGION TRÓJMIEJSKI",
+"values": [
+{
+"year": "2024",
+"val": 760179,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 759245,
+"attrId": 1
+}
+]
+},
+{
+"id": "042217200000",
+"name": "PODREGION CHOJNICKI",
+"values": [
+{
+"year": "2024",
+"val": 220396,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 219643,
+"attrId": 1
+}
+]
+},
+{
+"id": "042815400000",
+"name": "PODREGION ELBLĄSKI",
+"values": [
+{
+"year": "2024",
+"val": 493140,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 488979,
+"attrId": 1
+}
+]
+},
+{
+"id": "042815500000",
+"name": "PODREGION EŁCKI",
+"values": [
+{
+"year": "2024",
+"val": 269647,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 267698,
+"attrId": 1
+}
+]
+},
+{
+"id": "042815600000",
+"name": "PODREGION OLSZTYŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 586385,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 582821,
+"attrId": 1
+}
+]
+},
+{
+"id": "051011500000",
+"name": "PODREGION ŁÓDZKI",
+"values": [
+{
+"year": "2024",
+"val": 389773,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 389214,
+"attrId": 1
+}
+]
+},
+{
+"id": "051011600000",
+"name": "PODREGION MIASTO ŁÓDŹ",
+"values": [
+{
+"year": "2024",
+"val": 645693,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 639890,
+"attrId": 1
+}
+]
+},
+{
+"id": "051011700000",
+"name": "PODREGION PIOTRKOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 550187,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 545663,
+"attrId": 1
+}
+]
+},
+{
+"id": "051011800000",
+"name": "PODREGION SIERADZKI",
+"values": [
+{
+"year": "2024",
+"val": 422602,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 419431,
+"attrId": 1
+}
+]
+},
+{
+"id": "051011900000",
+"name": "PODREGION SKIERNIEWICKI",
+"values": [
+{
+"year": "2024",
+"val": 337669,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 334627,
+"attrId": 1
+}
+]
+},
+{
+"id": "052615200000",
+"name": "PODREGION KIELECKI",
+"values": [
+{
+"year": "2024",
+"val": 713591,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 707577,
+"attrId": 1
+}
+]
+},
+{
+"id": "052615300000",
+"name": "PODREGION SANDOMIERSKO-JĘDRZEJOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 444400,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 439716,
+"attrId": 1
+}
+]
+},
+{
+"id": "060610900000",
+"name": "PODREGION BIALSKI",
+"values": [
+{
+"year": "2024",
+"val": 279348,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 276880,
+"attrId": 1
+}
+]
+},
+{
+"id": "060611000000",
+"name": "PODREGION CHEŁMSKO-ZAMOJSKI",
+"values": [
+{
+"year": "2024",
+"val": 572676,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 566013,
+"attrId": 1
+}
+]
+},
+{
+"id": "060611100000",
+"name": "PODREGION LUBELSKI",
+"values": [
+{
+"year": "2024",
+"val": 701571,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 699393,
+"attrId": 1
+}
+]
+},
+{
+"id": "060611200000",
+"name": "PODREGION PUŁAWSKI",
+"values": [
+{
+"year": "2024",
+"val": 442845,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 438486,
+"attrId": 1
+}
+]
+},
+{
+"id": "061813300000",
+"name": "PODREGION KROŚNIEŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 457182,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 453781,
+"attrId": 1
+}
+]
+},
+{
+"id": "061813400000",
+"name": "PODREGION PRZEMYSKI",
+"values": [
+{
+"year": "2024",
+"val": 368450,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 365135,
+"attrId": 1
+}
+]
+},
+{
+"id": "061813500000",
+"name": "PODREGION RZESZOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 649640,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 650913,
+"attrId": 1
+}
+]
+},
+{
+"id": "061813600000",
+"name": "PODREGION TARNOBRZESKI",
+"values": [
+{
+"year": "2024",
+"val": 587725,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 583931,
+"attrId": 1
+}
+]
+},
+{
+"id": "062013700000",
+"name": "PODREGION BIAŁOSTOCKI",
+"values": [
+{
+"year": "2024",
+"val": 510148,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 509730,
+"attrId": 1
+}
+]
+},
+{
+"id": "062013800000",
+"name": "PODREGION ŁOMŻYŃSKI",
+"values": [
+{
+"year": "2024",
+"val": 366578,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 363036,
+"attrId": 1
+}
+]
+},
+{
+"id": "062013900000",
+"name": "PODREGION SUWALSKI",
+"values": [
+{
+"year": "2024",
+"val": 255915,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 253913,
+"attrId": 1
+}
+]
+},
+{
+"id": "071412800000",
+"name": "PODREGION MIASTO WARSZAWA",
+"values": [
+{
+"year": "2024",
+"val": 1863845,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 1866729,
+"attrId": 1
+}
+]
+},
+{
+"id": "071412900000",
+"name": "PODREGION WARSZAWSKI WSCHODNI",
+"values": [
+{
+"year": "2024",
+"val": 697026,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 700001,
+"attrId": 1
+}
+]
+},
+{
+"id": "071413000000",
+"name": "PODREGION WARSZAWSKI ZACHODNI",
+"values": [
+{
+"year": "2024",
+"val": 721581,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 727962,
+"attrId": 1
+}
+]
+},
+{
+"id": "071422500000",
+"name": "PODREGION CIECHANOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 321842,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 319461,
+"attrId": 1
+}
+]
+},
+{
+"id": "071422600000",
+"name": "PODREGION OSTROŁĘCKI",
+"values": [
+{
+"year": "2024",
+"val": 365995,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 363719,
+"attrId": 1
+}
+]
+},
+{
+"id": "071422700000",
+"name": "PODREGION RADOMSKI",
+"values": [
+{
+"year": "2024",
+"val": 575125,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 570653,
+"attrId": 1
+}
+]
+},
+{
+"id": "071427000000",
+"name": "PODREGION PŁOCKI",
+"values": [
+{
+"year": "2024",
+"val": 308657,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 305879,
+"attrId": 1
+}
+]
+},
+{
+"id": "071427100000",
+"name": "PODREGION SIEDLECKI",
+"values": [
+{
+"year": "2024",
+"val": 399800,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 397795,
+"attrId": 1
+}
+]
+},
+{
+"id": "071427300000",
+"name": "PODREGION ŻYRARDOWSKI",
+"values": [
+{
+"year": "2024",
+"val": 254451,
+"attrId": 1
+},
+{
+"year": "2025",
+"val": 253658,
+"attrId": 1
+}
+]
+}
+]
