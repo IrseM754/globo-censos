@@ -270,6 +270,10 @@ sources:
     - kind: hash   # list of census reports: a new census or revised report would appear here
       url: "https://www.gibraltar.gov.gi/statistics/census/census-reports"
       note: new census report (2022 is the latest)
+    - kind: text   # key indicators page: its Population row is the census count; a change means a newer figure
+      url: https://www.gibraltar.gov.gi/statistics/key-indicators
+      pattern: 'Population</th>\s*<td>[0-9,]+'
+      note: new official population of Gibraltar (find its source, then update transform_gibraltar_population.py)
   gibraltar/geoboundaries_adm0:
     - kind: json
       url: https://www.geoboundaries.org/api/current/gbOpen/GIB/ADM0/
