@@ -26,3 +26,9 @@
   (no codes). "-" = zero, "*" = confidential value (`valoare confidentiala`). Categories in Romanian only.
   Table 1.6 (.xls): sheet 1.6.2 has ROMANIA, county and municipality rows by name, without indentation.
 - Transform: `pipeline/transform_ins_romania.py`.
+- **Methodology note ("Informatie nedisponibila")**: the national metadata file that INS sent to Eurostat for the
+  2021 census, <https://ec.europa.eu/eurostat/cache/metadata/EN/cens_21_esmscs21_ro.htm> (metadata last certified
+  16 May 2025, posted 19 May 2025; read 2026-11-28), section 18.5 "Data compilation": non-enumerated persons were
+  added from administrative sources ("indirect data collection"), and because those sources do not hold them,
+  the answer "Not available" is left for ethnic group, mother tongue and religion (among other variables).
+  This explains the published category; it is only cited in the source note (`note.ins2021`), no figure is taken from it.
