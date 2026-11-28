@@ -231,6 +231,7 @@
   "popsource.turkey/tuik_adnks_t4": "31 Dec {year}, Turkish Statistical Institute (address-based population register)",
   "popsource.severna_makedonija/makstat_population": "31 Dec {year}, State Statistical Office of North Macedonia (estimate)",
   "popsource.italia/istat_posas": "1 Jan {year}, Istat (estimate)",
+  "popsource.europa/eurostat_demo_gind": "1 Jan {year}, Eurostat (national total, may be provisional)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",

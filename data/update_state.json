@@ -152,6 +152,13 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "europa/eurostat_demo_gind": {
+    "json:https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?geo=MT&indic_de=JAN&lang=en": {
+      "checked": "2026-11-28T01:37:54Z",
+      "fingerprint": "2026-11-26T11:00:00+0100",
+      "since": "2026-11-28T01:37:54Z"
+    }
+  },
   "europa/eurostat_lau_nuts": {
     "links:https://ec.europa.eu/eurostat/web/nuts/local-administrative-units#\\.xlsx": {
       "checked": "2026-11-20T01:41:51Z",

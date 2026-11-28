@@ -1,0 +1,10 @@
+region_id,level,boundary_version,year,population,source_id
+BA,NUTS0,NUTS2024,2026,3396134,europa/eurostat_demo_gind
+BE,NUTS0,NUTS2024,2026,11955308,europa/eurostat_demo_gind
+CY,NUTS0,NUTS2024,2026,996571,europa/eurostat_demo_gind
+EL,NUTS0,NUTS2024,2026,10366586,europa/eurostat_demo_gind
+MT,NUTS0,NUTS2024,2026,588254,europa/eurostat_demo_gind
+RS,NUTS0,NUTS2024,2026,6532019,europa/eurostat_demo_gind
+CY00,NUTS2,NUTS2024,2026,996571,europa/eurostat_demo_gind
+MT00,NUTS2,NUTS2024,2026,588254,europa/eurostat_demo_gind
+CY000,NUTS3,NUTS2024,2026,996571,europa/eurostat_demo_gind
