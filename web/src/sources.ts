@@ -117,6 +117,22 @@ function freshnessTable(): HTMLElement {
   return s;
 }
 
+/** U3: for each mode, the covered countries with no official data for it on the map (generated/freshness.json),
+ *  with a short explanation of why such gaps exist (many censuses do not ask the question). */
+function gapsSection(): HTMLElement {
+  const s = section("gaps-h", "about.gaps.heading", t("about.gaps.body"));
+  const countries = (freshnessData as FreshnessFile).countries;
+  const dl = el("dl", undefined, "gaps");
+  for (const kind of MODE_KINDS) {
+    const missing = Object.keys(countries).filter((code) => (countries[code][kind] ?? []).length === 0)
+      .map(countryName).sort((a, b) => a.localeCompare(b, "en"));
+    dl.append(el("dt", t(`kind.${kind}` as MessageKey)),
+      el("dd", missing.length ? missing.join(", ") : t("about.gaps.none")));
+  }
+  s.append(dl);
+  return s;
+}
+
 const main = document.getElementById("page")!;
 const header = el("header");
 const back = el("a", t("nav.map"), "back");
@@ -136,6 +152,7 @@ main.append(
   section("levels-h", "about.levels.heading", t("about.levels.body")),
   section("years-h", "about.years.heading", t("about.years.body")),
   freshnessTable(),
+  gapsSection(),
   section("categories-h", "about.categories.heading", t("about.categories.body")),
   section("updates-h", "about.updates.heading", t("about.updates.body")),
   sourceList("sources-h", "about.sources.heading", "about.sources.help", sources.data_sources),

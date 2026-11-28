@@ -28,3 +28,7 @@ table.freshness { border-collapse: collapse; font-size: 13px; width: 100%; }
 table.freshness th, table.freshness td { border-bottom: 1px solid #33485c; padding: 4px 8px; text-align: left; vertical-align: top; }
 table.freshness thead th { color: #9aa0a6; font-weight: 600; white-space: nowrap; }
 table.freshness tbody th { font-weight: 500; white-space: nowrap; }
+dl.gaps { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; font-size: 13px; margin: 8px 0 0; }
+dl.gaps dt { color: #9aa0a6; font-weight: 600; }
+dl.gaps dd { margin: 0; }
+@media (max-width: 600px) { dl.gaps { grid-template-columns: 1fr; } dl.gaps dd { margin-bottom: 6px; } }
