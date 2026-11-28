@@ -59,7 +59,7 @@
   "natives.help": "Off: the map shows the population born abroad or with a foreign citizenship. On: the majority category, natives included.",
   "legend.nonnative.colour": "Fill colour: largest group born abroad / with a foreign citizenship",
   "legend.nonnative.shade": "Shade: share of non-natives in the region",
-  "legend.nonnative.hatch": "Hatching: second non-native group; denser as its share of the non-natives grows (from {share})",
+  "legend.nonnative.hatch": "Hatching: second non-native group; denser as its share of the population grows (from {share})",
   "legend.nonnative.foreignonly": "Tables that only cover the foreign-born population are drawn at full strength.",
   "legend.nonnative.allnative": "No non-native population",
   "dev.loading": "Loading development data…",

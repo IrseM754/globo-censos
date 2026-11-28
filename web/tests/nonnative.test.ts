@@ -21,17 +21,20 @@ test("natives are left out: colour = family of the largest foreign group, shade 
   assert.deepEqual(s.groups.map((g) => g[0]), ["Romania", "Morocco"]);
   const p = nonNativePaint(raw, 0.1, COB)!;
   assert.equal(p.fill, mix(NON_NATIVE_RAMP.low_color, colorFor(COB, "Romania"), rampPosition(0.1 / 0.98)));
-  // Morocco is 40 % of the non-natives (>= 10 %): hatched with its colour.
-  assert.equal(p.hatchColor, colorFor(COB, "Morocco"));
-  assert.ok(p.pattern.startsWith("hatch:"));
+  // Morocco is 4 % of the population: no hatch at 10 %, hatched with its colour at 3 %.
+  assert.equal(p.pattern, "");
+  const q = nonNativePaint(raw, 0.03, COB)!;
+  assert.equal(q.hatchColor, colorFor(COB, "Morocco"));
+  assert.ok(q.pattern.startsWith("hatch:"));
 });
 
-test("hatch threshold is computed over the non-natives", () => {
-  const raw = eurostat([["Reporting country", 0.5, 500], ["Romania", 0.47, 470], ["Morocco", 0.03, 30]]);
-  // Morocco = 6 % of the non-natives: below a 10 % threshold even though…
-  assert.equal(nonNativePaint(raw, 0.1, COB)!.pattern, "");
-  // …and above a 5 % one.
-  assert.notEqual(nonNativePaint(raw, 0.05, COB)!.pattern, "");
+test("hatch threshold is computed over the whole population, not the non-natives", () => {
+  // Morocco = 40 % of the non-natives but only 1 % of the population (user report: a 97.7 % native county was striped)
+  const small = eurostat([["Reporting country", 0.975, 975], ["Canada", 0.015, 15], ["Morocco", 0.01, 10]]);
+  assert.equal(nonNativePaint(small, 0.1, COB)!.pattern, "");
+  // 12 % of the population: hatched
+  const big = eurostat([["Reporting country", 0.6, 600], ["Romania", 0.28, 280], ["Morocco", 0.12, 120]]);
+  assert.notEqual(nonNativePaint(big, 0.1, COB)!.pattern, "");
 });
 
 test("shade grows with the non-native share and saturates at full_share", () => {

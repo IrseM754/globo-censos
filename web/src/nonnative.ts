@@ -5,7 +5,9 @@
  * majority rule paints everything the same colour. In these modes, by default:
  *   fill  = family colour of the largest non-native category, mixed with a light neutral by the
  *           share of non-natives (sequential ramp, config/palette.yaml `non_native`);
- *   hatch = second non-native category, once it reaches the threshold *of the non-natives*.
+ *   hatch = second non-native category, once it reaches the threshold *of the whole population* (as in every
+ *           other mode; 2026-11-28, user report: a county with 2.3 % foreign-born was striped because its second
+ *           group was 10 % of the foreigners, while a 4.1 % one was flat).
  * Native / neutral categories of each source: config/natives.yaml (-> natives.json). Sources whose
  * table only covers the foreign-born population (`foreign_only`) are shaded by their people's share of the
  * region's total population (official population statistic) when it is known, otherwise at full strength.
@@ -194,10 +196,13 @@ export function nonNativePaint(
   const base = colorFor(modeKey, s.groups[0][0], payload.source_id);
   const fill = mix(NON_NATIVE_RAMP.low_color, base, rampPosition(s.foreignShare));
   const second = s.groups[1];
-  if (!second || second[2] < threshold) {
+  // Share of the population: share of the non-natives x non-native share (foreign-only tables without a known
+  // population have foreignShare 1, i.e. their table share).
+  const popShare = second ? second[2] * s.foreignShare : 0;
+  if (!second || popShare < threshold) {
     return { fill, pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
   }
-  const intensity = hatchIntensity(second[2], threshold);
+  const intensity = hatchIntensity(popShare, threshold);
   const level = Math.min(HATCH_LEVELS, 1 + Math.floor(intensity * HATCH_LEVELS));
   const hatchColor = colorFor(modeKey, second[0], payload.source_id);
   return { fill, pattern: patternId(hatchColor, level), hatchOpacity: 0.3 + 0.7 * intensity, hatchColor, hatchLevel: level };
