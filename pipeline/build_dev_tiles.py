@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEV = ROOT / "web" / "public" / "dev"
-SKIP = {"world_admin0", "us_states"}
+SKIP = {"world_admin0", "world_lakes", "us_states"}
 MAX_ZOOM = 10
 TIPPECANOE_OPTIONS = ["-Z0", f"-z{MAX_ZOOM}", "--force", "--detect-shared-borders", "--no-tile-size-limit",
                       "--no-feature-limit", "--simplification=2", "--low-detail=10", "-l", "regions"]

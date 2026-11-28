@@ -162,6 +162,12 @@ addProtocol("pmtiles", protocol.tile);
 // countries without a data layer yet) sits below one source per drawn (area, level) layer.
 const WORLD_SOURCE = "world";
 const WORLD_FILE = "world_admin0";
+// Lakes (Natural Earth 1:10m + Europe / North America supplements) drawn as water above every region: census
+// divisions, NUTS regions and counties include inland water (2026-11-28, user report: Canada's lakes missing).
+const LAKES_SOURCE = "lakes";
+const LAKES_FILE = "world_lakes";
+const LAKES_LAYER = "lakes-fill";
+const WATER_COLOR = "#0a1a2a";
 /** Source layer of the level tiles (pipeline/build_dev_tiles.py). */
 const TILE_LAYER = "regions";
 // Data locations (data-urls.ts). DATA.tilesBase (VITE_TILES_URL) is set in deployment builds; the
@@ -172,7 +178,7 @@ const style: StyleSpecification = {
   version: 8,
   projection: { type: "mercator" },
   sources: {},
-  layers: [{ id: "background", type: "background", paint: { "background-color": "#0a1a2a" } }],
+  layers: [{ id: "background", type: "background", paint: { "background-color": WATER_COLOR } }],
 };
 
 const startView = SMALL_SCREEN.matches ? SMALL_SCREEN_VIEW : INITIAL_VIEW;
@@ -454,7 +460,8 @@ function addRegionLayers(d: DrawnLayer): void {
   map.addSource(`${id}-h`, { type: "vector", url });
   // Every level's fills and hatches go below every level's outlines, so a region's outline (the selected one in
   // white, outline.ts) is never covered by the fill of a finer level drawn above it in "Newest data".
-  const below = drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l));
+  const lakes = map.getLayer(LAKES_LAYER) ? LAKES_LAYER : undefined;
+  const below = drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l)) ?? lakes;
   map.addLayer({
     id: `${id}-fill`,
     type: "fill",
@@ -490,7 +497,7 @@ function addRegionLayers(d: DrawnLayer): void {
     "source-layer": TILE_LAYER,
     minzoom: OUTLINE_MINZOOM[d.spec.level.id] ?? 0,
     paint: regionOutlinePaint(true),
-  });
+  }, lakes);
   applyPaint(d, next);
 }
 
@@ -1095,7 +1102,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
 // Layer of the last region found: the next lookup (the pointer has usually moved a few pixels) tries it alone first.
 let lastHitLayer: DrawnLayer | null = null;
 /** Data region drawn under a point, with its layer. */
+/** Whether a screen point is on a lake (drawn as water above the regions: no tooltip or panel there). */
+function onLake(point: { x: number; y: number }): boolean {
+  return !!map.getLayer(LAKES_LAYER) && map.queryRenderedFeatures([point.x, point.y], { layers: [LAKES_LAYER] }).length > 0;
+}
+
 function regionAt(point: { x: number; y: number }): { id: number; props: Record<string, unknown>; layer: DrawnLayer } | null {
+  if (onLake(point)) return null;
   // Features not drawn in the current mode stay in the tiles (transparent, feature-state): skip them.
   const find = (layers: DrawnLayer[]) => {
     const ids = layers.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
@@ -1119,6 +1132,7 @@ function regionAt(point: { x: number; y: number }): { id: number; props: Record<
 }
 
 function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
+  if (onLake(point)) return undefined;
   return map.queryRenderedFeatures([point.x, point.y], { layers: ["world-fill"] })[0];
 }
 
@@ -1186,6 +1200,9 @@ map.on("load", async () => {
     paint: { "fill-pattern": ["case", covered, NODATA_PATTERN_ID, NOT_COVERED_PATTERN_ID] },
   });
   map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: worldOutlinePaint() });
+  // Region layers are inserted below this one (addRegionLayers), so lakes stay on top of every level.
+  map.addSource(LAKES_SOURCE, { type: "geojson", data: devGeojsonUrl(LAKES_FILE, DATA) });
+  map.addLayer({ id: LAKES_LAYER, type: "fill", source: LAKES_SOURCE, paint: { "fill-color": WATER_COLOR } });
   map.on("click", (e) => {
     const hit = regionAt(e.point);
     if (hit) showDetail(hit.props, hit.layer, hit.id);

@@ -524,11 +524,48 @@ def build_world() -> Path:
     return out
 
 
+LAKES_DIR = ROOT / "data" / "raw" / "world" / "natural_earth_lakes"
+LAKES_FILES = ["ne_10m_lakes.zip", "ne_10m_lakes_europe.zip", "ne_10m_lakes_north_america.zip"]
+# Finer than the world background: lake shores sit next to the detailed region borders.
+LAKES_TOLERANCE = 0.002
+LAKES_MIN_PART_AREA = 1e-5
+
+
+def build_lakes() -> Path:
+    """Natural Earth lakes (target `world_lakes`), drawn as water above the regions: statistical units include
+    inland water (pipeline/download_natural_earth_lakes.py). Geometry only, no figures."""
+    import geopandas as gpd
+
+    features = []
+    for name in LAKES_FILES:
+        for row in gpd.read_file(LAKES_DIR / name).itertuples():
+            if row.geometry is None or row.geometry.is_empty:
+                continue
+            features.append({
+                "type": "Feature",
+                "geometry": row.geometry.__geo_interface__,
+                "properties": {"name": getattr(row, "name", None) or ""},
+            })
+    simplify_features(features, LAKES_TOLERANCE, LAKES_MIN_PART_AREA)
+    features = [f for f in features if f["geometry"] and f["geometry"].get("coordinates")]
+    for f in features:
+        f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
+    out = OUT_DIR / "world_lakes.geojson"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False,
+                              separators=(",", ":")), encoding="utf-8")
+    print(f"{out} ({len(features)} lakes, {out.stat().st_size / 1e6:.1f} MB)")
+    return out
+
+
 def main(argv: list[str]) -> int:
-    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]] + ["world_admin0"]
+    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]] + ["world_admin0", "world_lakes"]
     for target in targets:
         if target == "world_admin0":
             build_world()
+            continue
+        if target == "world_lakes":
+            build_lakes()
             continue
         area, level = target.split("_", 1)
         build_level(area, level)
