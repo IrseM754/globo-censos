@@ -1054,3 +1054,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **F2 Luxemburgo** — `LU`, `LU00`, `LU000` a **1 ene 2026** desde L01 de STATEC DF_B1113 ya versionado (`23e640e`).
 - Validador verde (hook de commit); pytest completo 427/427. **Sin verificación visual** (turno desatendido; no se regeneró el GeoJSON de desarrollo).
 - Países que aún muestran Eurostat 1 ene 2025 en NUTS: AL, BE (Q63), CY, EL, HR, IT, ME, MK, MT, PT, RS, TR. Siguiente en F2: Portugal NUTS 2/3 (buscar el indicador INE de estimaciones anuales por NUTS 2024), Malta, Croacia, Serbia; Canadá espera Q60; municipios de Rumanía esperan Q73.
+
+### 2026-11-28 01:05 → 02:10 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q51, Q52, Q54, Q56, Q59, Q60, Q62–Q65, Q70–Q73 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Portugal NUTS 0/2** — indicador INE 0012903 (NUTS 2024, **31 dic 2025**): PT, 9 NUTS 2 y las 5 NUTS 3 que son una NUTS 2 entera (`75ae898`). El resto de NUTS 3 sigue con Eurostat: INE solo da medias anuales por NUTS 3/municipio.
+- **F2 Croacia NUTS 0/2/3** — DZS hoja 7.4.4, condados a **31 dic 2025** (`816566d`).
+- **F2 Macedonia del Norte NUTS 0/2/3 + LAU** — MakStat a **31 dic 2025**, regiones y 80 municipios publicados (`a52d421`).
+- Serbia: todos los dominios de la RZS responden 403 a scripts (no se esquiva), sigue Eurostat. Un barrido de códigos de INE provocó 502 temporales: no repetirlo.
+- Validador verde (hook de commit); pytest completo 431/431 tras Portugal, más los tests nuevos de Croacia y Macedonia del Norte (verdes). **Sin verificación visual** (turno desatendido; no se regeneró el GeoJSON de desarrollo).
+- Países que aún muestran Eurostat 1 ene 2025 en NUTS: AL, BE (Q63), CY, EL, IT, ME, MT, RS (403), TR, y las NUTS 3 de Portugal salvo las 5 de una sola región. Siguiente en F2: Albania (INSTAT), Grecia, Montenegro, Turquía (TÜİK, solo Tracia); Canadá espera Q60; municipios de Rumanía esperan Q73.
