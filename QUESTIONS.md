@@ -687,3 +687,12 @@ Respuesta:
 - **D)** Nada: Malta sigue con el censo 2021 (Eurostat) y la población de Eurostat.
 **Recomendación**: C — descargar a mano un xlsx publicado no es scraping, y la petición deja resuelta la automatización.
 Respuesta:
+
+## Q75 — Alemania: país de nacimiento por Kreis/municipio del Zensus 2022 solo está en la Zensusdatenbank (BLOQUEA solo esa parte de Alemania) · ABIERTA · 2026-11-28
+**Contexto** (Fase 0c, Alemania): en Kreise y Regiones el modo país de nacimiento sigue con el hub censal de Eurostat (referencia 31 dic 2021, grupos amplios de `cens_21cob_r3`); a nivel país ya está el Mikrozensus 2025. Lo único más nuevo por Kreis/municipio es el **Zensus 2022** (15 may 2022). Comprobado el 2026-11-28: en destatis.de/zensus2022 los ficheros de descarga libre con país de nacimiento o ciudadanía son **solo por celdas de cuadrícula** (`Zensus2022_Geburtsland_Gruppen_in_Gitterzellen.zip`, etc.; agregarlas a Kreise sería repartir geometría → no se hace) y la `Regionaltabelle_Bevoelkerung.xlsx` (Bund → Gemeinde) solo trae la población total. Las tablas por Kreis/Gemeinde están en la **Zensusdatenbank** (ergebnisse.zensus2022.de): consulta sin registro en la web, pero las tablas de más de 20 000 valores y el acceso por API **exigen cuenta registrada** (una sesión anterior probó el acceso invitado GAST de la API: «no autorizado»). El agente no crea cuentas ni introduce credenciales.
+**Opciones**:
+- **A)** Tú te registras (gratis) en la Zensusdatenbank y descargas a mano la tabla de país de nacimiento (la más detallada disponible) por Kreis y por Gemeinde a `data/raw/deutschland/destatis_zensus2022_cob/`; el pipeline solo lee el fichero local (sin versionar si las condiciones no lo permiten) y Kreise/municipios pasan a 2022.
+- **B)** Igual que A, pero guardas tú un token de API en una variable de entorno (`ZENSUS_TOKEN`, nunca en el repositorio) y escribo un descargador reproducible que lo use.
+- **C)** Nada: Kreise y Regiones se quedan con el hub de Eurostat (2021); la ganancia es de solo unos 5 meses.
+**Recomendación**: C por ahora (ganancia mínima frente al coste), salvo que quieras también el detalle municipal del Zensus 2022, que hoy no hay: entonces B.
+Respuesta:
