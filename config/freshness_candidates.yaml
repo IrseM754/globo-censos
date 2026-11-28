@@ -100,7 +100,6 @@ candidates:
     level: country, departments (NUTS 3), communes (French / foreign)
     status: done
     searched: INSEE census pages (RP 2023 released 20 October 2026, the newest RP); no register of the population by nationality exists in France
-  - {country: IT, modes: [nationality], source: "ISTAT, foreign residents by citizenship and municipality (demo.istat.it)", status: unknown, foreign_only: true}
   - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}
   - country: NL
     modes: [birthplace, nationality]
@@ -265,13 +264,13 @@ candidates:
     searched: "2026-11-26: Statbel be.STAT behind an anti-bot page (QUESTIONS.md Q63); Eurostat 1 Jan 2025 has every citizenship and country of birth, partition = TOTAL"
   - country: IT
     modes: [nationality, birthplace]
-    source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from ISTAT)"
-    url: https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table
+    source: "ISTAT, Popolazione residente per cittadinanza o paese di nascita (RCS, demo.istat.it), municipal registers"
+    url: https://demo.istat.it/app/?i=RCS&l=it
     reference: 2025-01-01
-    published: 2026-11-19
-    level: country only (whole population, Italians included); NUTS 2/3 keep the 2021 census
+    published: 2025-12-15
+    level: country, regions (NUTS 2), provinces (NUTS 3), municipalities (whole population, Italians included)
     status: done
-    searched: "2026-11-26: ISTAT foreign residents by municipality downloaded (transform stuck on English country names); no annual country of birth for everybody; Eurostat 1 Jan 2025 full breakdown"
+    searched: "2026-11-28: RCS 1 January 2026 files not published yet (404); 1 January 2025 is the newest breakdown by country, replaces Eurostat migr_pop (country only)"
   - country: CZ
     modes: [birthplace]
     source: "Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from ČSÚ)"

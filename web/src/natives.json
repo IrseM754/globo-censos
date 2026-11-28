@@ -668,6 +668,26 @@
    "unranked": []
   }
  },
+ "italia/istat_rcs": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Italia"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Italia"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "jersey/statsjersey_census2021_report": {
   "country_of_birth": {
    "foreign_only": false,

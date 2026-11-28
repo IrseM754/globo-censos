@@ -135,6 +135,7 @@
   "sourcekind.espana/ine_ecp": "population register (INE ECP), 1 Jan {year}",
   "sourcekind.espana/ine_censo_anual": "annual census (INE, register-based), 1 Jan {year}",
   "sourcekind.nederland/cbs_statline": "population register (CBS), 1 Jan {year}",
+  "sourcekind.italia/istat_rcs": "population register (ISTAT), 1 Jan {year}",
   "sourcekind.sverige/scb": "population register (SCB), 31 Dec {year}",
   "sourcekind.norge/ssb": "population register (SSB), 1 Jan {year}",
   "sourcekind.island/hagstofa": "population register (Statistics Iceland), 1 Jan {year}",

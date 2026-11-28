@@ -1043,34 +1043,20 @@
   "IT": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
-     "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
-    },
-    {
      "years": "2025",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "kind": "?",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_migr_pop3ctb",
-     "levels": "NUTS0 (1)"
+     "source_id": "italia/istat_rcs",
+     "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
     }
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (21), NUTS3 (107)"
-    },
-    {
      "years": "2025",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "kind": "?",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_migr_pop1ctz",
-     "levels": "NUTS0 (1)"
+     "source_id": "italia/istat_rcs",
+     "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
     }
    ]
   },

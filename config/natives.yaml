@@ -126,6 +126,9 @@ sources:
   nederland/cbs_statline:
     country_of_birth: {native: ["Nederland"]}
     citizenship_country: {native: ["Nederlands"]}
+  italia/istat_rcs:
+    country_of_birth: {native: ["Italia"]}
+    citizenship_country: {native: ["Italia"]}
   sverige/scb:
     country_of_birth: {native: ["Sweden"]}
     citizenship_country: {native: ["Swedish citizenship"]}

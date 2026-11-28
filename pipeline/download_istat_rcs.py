@@ -14,7 +14,9 @@ regions (2 digits), 5 macro-areas (1 digit) and Italy.
 
 Writes:
   data/raw/italia/istat_rcs/Dati_RCS_cittadinanza_<year>.zip
-  data/raw/italia/istat_rcs/Dati_RCS_nascita_<year>.zip  (+ SOURCE.md)
+  data/raw/italia/istat_rcs/Dati_RCS_nascita_<year>.zip
+  data/raw/italia/istat_rcs/situas_paesi_esteri_<year>.json  (ISTAT country codes with official English names)
+  (+ SOURCE.md)
 
 The transform into the common long format is a separate step (PROGRESS.md, Phase 0c, Italy).
 
@@ -39,6 +41,8 @@ import schema  # noqa: E402
 PAGE = "https://demo.istat.it/app/?i=RCS&l=it"
 DATA = "https://demo.istat.it/data/rcs/"
 RAW = schema.RAW_DIR / "italia" / "istat_rcs"
+SITUAS = "https://situas-servizi.istat.it/publish/reportspooljson"
+SITUAS_REPORT = 466
 UA = {"User-Agent": "Mozilla/5.0 (globo-censos data pipeline)"}
 
 SOURCE_MD = """# ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)
@@ -56,6 +60,9 @@ SOURCE_MD = """# ISTAT — Popolazione residente per cittadinanza o paese di nas
   Denominazione, Codice stato, Stato, Zona, Continente, Maschi, Femmine, Totale. Territories: municipalities
   (6-digit ISTAT code), provinces (3 digits), regions (2 digits), macro-areas (1 digit) and Italy.
   Citizenship includes «Apolide» (stateless).
+- **Country names**: ISTAT SITUAS (https://situas.istat.it), report «Elenco codici e denominazioni delle
+  unità territoriali estere» (`{situas}?pfun={report}&pdata=01/01/{year}`): ISTAT country code, Italian and
+  official English name, ISO 3166 codes. Same licence (CC BY 4.0, Istat). Used for the English labels.
 - **Files**:
 {files}
 - **Reproduce**: `pipeline/download_istat_rcs.py`.
@@ -85,8 +92,19 @@ def main() -> int:
         sha = hashlib.sha256(r.content).hexdigest()
         lines.append(f"  - `{name}` ({len(r.content)} bytes, SHA-256 {sha}; contains `{members[0]}`)")
         print(f"{name}: {len(r.content)} bytes")
+    # Official English names of the countries, by ISTAT country code (SITUAS report 466, valid on 1 January).
+    r = requests.get(SITUAS, params={"pfun": SITUAS_REPORT, "pdata": f"01/01/{year}"}, timeout=120, headers=UA)
+    r.raise_for_status()
+    if not r.json().get("resultset"):
+        raise RuntimeError("SITUAS report 466: empty resultset")
+    name = f"situas_paesi_esteri_{year}.json"
+    (RAW / name).write_bytes(r.content)
+    sha = hashlib.sha256(r.content).hexdigest()
+    lines.append(f"  - `{name}` ({len(r.content)} bytes, SHA-256 {sha}; SITUAS report {SITUAS_REPORT}, "
+                 f"«Elenco codici e denominazioni delle unità territoriali estere», reference date 01/01/{year})")
+    print(f"{name}: {len(r.content)} bytes")
     (RAW / "SOURCE.md").write_text(SOURCE_MD.format(
-        page=PAGE, data=DATA, downloaded=dt.date.today().isoformat(), year=year, next_year=year + 1,
+        page=PAGE, data=DATA, downloaded=dt.date.today().isoformat(), year=year, situas=SITUAS, report=SITUAS_REPORT, next_year=year + 1,
         files="\n".join(lines)), encoding="utf-8")
     print(f"wrote {RAW / 'SOURCE.md'} (reference year {year})")
     return 0

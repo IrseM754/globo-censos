@@ -1041,6 +1041,31 @@
    ]
   },
   {
+   "source_id": "italia/istat_rcs",
+   "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)",
+   "downloaded": "2026-11-28",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
+   "reference": "1 January 2025. Whole resident population (Italian citizens included), from the municipal population registers made consistent with the permanent population census. Newest year with a breakdown by country on the download date (for 1 January 2026 only foreign residents by sex and age are published so far).",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "jersey/statsjersey_census2021_report",
    "title": "Statistics Jersey — Census 2021 report",
    "reference": "census day 21 March 2021 (Jersey residents, including those absent on census day).",
@@ -2189,14 +2214,6 @@
    "downloaded": "2026-11-28",
    "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
    "reference": "1 January 2026. Resident population; the page states that the population by age and sex at 1 January 2026 is an estimate consistent with the census results and the provisional demographic balance of 2025, and that its territorial distribution follows that balance.",
-   "raw_versioned": true
-  },
-  {
-   "source_id": "italia/istat_rcs",
-   "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)",
-   "downloaded": "2026-11-26",
-   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
-   "reference": "1 January 2025. Whole resident population (Italian citizens included), from the municipal population registers made consistent with the permanent population census. Newest year with a breakdown by country on the download date (for 1 January 2026 only foreign residents by sex and age are published so far).",
    "raw_versioned": true
   },
   {
