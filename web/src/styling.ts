@@ -59,10 +59,12 @@ export function classifyRegion(
   threshold = DEFAULT_THRESHOLD,
   isResidual: (category: string) => boolean = isResidualDefault,
 ): RegionStyle {
-  if (!payload || payload.nodata || !payload.cats || payload.cats.length === 0) {
+  // `cats` may be decoded on each read (devdata.ts EncodedPayload): read it once.
+  const all = payload && !payload.nodata ? payload.cats : undefined;
+  if (!all || all.length === 0) {
     return { kind: "nodata" };
   }
-  const cats = payload.cats.filter(([c]) => !isResidual(c));
+  const cats = all.filter(([c]) => !isResidual(c));
   if (cats.length === 0) return { kind: "nodata" };
   const [primary, primaryShare] = cats[0];
   let hatch: Hatch | null = null;

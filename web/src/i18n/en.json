@@ -44,6 +44,8 @@
   "panel.nodata": "No official data for this variable in this region.",
   "panel.close": "Close",
   "panel.about": "About this data",
+  "panel.more": "Show more",
+  "panel.less": "Show less",
   "threshold.heading": "Hatch activation threshold",
   "threshold.help": "A region is hatched with its second category once that category reaches this share.",
   "legend.heading": "Legend",

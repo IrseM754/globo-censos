@@ -14,7 +14,7 @@
  *    the property `v` (1 = drawn in the current mode) is part of the paint and the layers filter on it.
  *  - `PayloadCache` parses each breakdown string at most once.
  */
-import type { ModePayload } from "./styling.ts";
+import type { CategoryRow, ModePayload } from "./styling.ts";
 
 export interface FeaturePaint {
   fill: string;
@@ -91,20 +91,45 @@ export interface EncodedMode {
   rows: ([number, number, number, number[]] | null)[];
 }
 
+/**
+ * A breakdown kept in its encoded form (one flat number array per region): `cats` is decoded on each read and
+ * never stored. Decoding every prefetched mode up front made millions of [name, share, value] arrays (over
+ * 500 MB of JS heap with the municipalities, long GC pauses while panning); readers take what they need from
+ * the rows they get and drop them.
+ */
+class EncodedPayload implements ModePayload {
+  readonly year: number;
+  readonly source_id: string;
+  private readonly flat: number[];
+  private readonly names: string[];
+
+  constructor(year: number, sourceId: string, flat: number[], names: string[]) {
+    this.year = year;
+    this.source_id = sourceId;
+    this.flat = flat;
+    this.names = names;
+  }
+
+  get cats(): CategoryRow[] {
+    const { flat, names } = this;
+    const out = new Array<CategoryRow>(flat.length / 3);
+    for (let i = 0, j = 0; i < flat.length; i += 3, j++) out[j] = [names[flat[i]], flat[i + 1], flat[i + 2]];
+    return out;
+  }
+
+  toJSON(): ModePayload {
+    return { year: this.year, source_id: this.source_id, cats: this.cats };
+  }
+}
+
 /** Back to one ModePayload (or null) per feature, the same shape the breakdown strings had. */
 export function decodeMode(enc: EncodedMode): (ModePayload | null)[] {
+  const sources = enc.sources;
   return enc.rows.map((row) => {
     if (!row) return null;
     const [year, src, nodata, flat] = row;
-    const payload: ModePayload = { year, source_id: enc.sources[src] };
-    if (nodata) {
-      payload.nodata = true;
-      return payload;
-    }
-    const cats: [string, number, number][] = [];
-    for (let i = 0; i < flat.length; i += 3) cats.push([enc.names[flat[i]], flat[i + 1], flat[i + 2]]);
-    payload.cats = cats as ModePayload["cats"];
-    return payload;
+    if (nodata) return { year, source_id: sources[src], nodata: true };
+    return new EncodedPayload(year, sources[src], flat, enc.names);
   });
 }
 
@@ -114,6 +139,9 @@ export class PayloadCache {
   private cache = new Map<string, (ModePayload | null | undefined)[]>();
 
   get(featureId: number, modeKey: string, raw: unknown): ModePayload | null {
+    // Breakdowns of the per-mode files are already objects (decodeMode): nothing to parse or remember.
+    if (raw == null) return null;
+    if (typeof raw !== "string") return raw as ModePayload;
     let byFeature = this.cache.get(modeKey);
     if (!byFeature) this.cache.set(modeKey, (byFeature = []));
     let hit = byFeature[featureId];

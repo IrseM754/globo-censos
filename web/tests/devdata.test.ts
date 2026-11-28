@@ -45,11 +45,17 @@ test("decodeMode restores the breakdown payloads written by the pipeline", () =>
     sources: ["s1", "s2"],
     rows: [[2021, 0, 0, [0, 0.75, 3, 1, 0.25, 1]], null, [2011, 1, 1, []]],
   });
-  assert.deepEqual(out, [
+  assert.deepEqual(JSON.parse(JSON.stringify(out)), [
     { year: 2021, source_id: "s1", cats: [["X", 0.75, 3], ["Y", 0.25, 1]] },
     null,
     { year: 2011, source_id: "s2", nodata: true },
   ]);
+  const p = out[0]!;
+  assert.equal(p.year, 2021);
+  assert.equal(p.source_id, "s1");
+  assert.equal(p.nodata, undefined);
+  assert.deepEqual(p.cats, [["X", 0.75, 3], ["Y", 0.25, 1]]);
+  assert.notEqual(p.cats, p.cats, "rows are decoded on each read, never stored");
 });
 
 test("columnar region properties come back as one object per tile feature id", () => {

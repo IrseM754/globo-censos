@@ -32,13 +32,24 @@ export interface NewestResult {
 
 const groupOf = (area: string, country: string | null | undefined): string => `${area}:${country ?? ""}`;
 
+// Group key of every feature, per countries array and area (callers that keep the array get it built once).
+const GROUP_KEYS = new WeakMap<(string | null | undefined)[], Map<string, string[]>>();
+function groupKeys(area: string, countries: (string | null | undefined)[]): string[] {
+  let byArea = GROUP_KEYS.get(countries);
+  if (!byArea) GROUP_KEYS.set(countries, (byArea = new Map()));
+  let keys = byArea.get(area);
+  if (!keys) byArea.set(area, (keys = countries.map((c) => groupOf(area, c))));
+  return keys;
+}
+
 export function pickNewestLevels(layers: NewestLayerInput[], tieOrder: Record<string, string[]>): NewestResult {
   // group -> level -> {drawn, year}
   const stats = new Map<string, Map<string, { drawn: boolean; year: number | null }>>();
   for (const l of layers) {
+    const groups = groupKeys(l.area, l.countries);
     l.keys.forEach((key, i) => {
       if (key === null) return;
-      const g = groupOf(l.area, l.countries[i]);
+      const g = groups[i];
       let byLevel = stats.get(g);
       if (!byLevel) stats.set(g, (byLevel = new Map()));
       const s = byLevel.get(l.levelId) ?? { drawn: true, year: null };
@@ -69,8 +80,9 @@ export function pickNewestLevels(layers: NewestLayerInput[], tieOrder: Record<st
     }
     if (best !== null) chosen.set(g, best);
   }
-  const keep = layers.map((l) =>
-    l.keys.map((key, i) => key !== null && chosen.get(groupOf(l.area, l.countries[i])) === l.levelId),
-  );
+  const keep = layers.map((l) => {
+    const groups = groupKeys(l.area, l.countries);
+    return l.keys.map((key, i) => key !== null && chosen.get(groups[i]) === l.levelId);
+  });
   return { chosen, keep };
 }

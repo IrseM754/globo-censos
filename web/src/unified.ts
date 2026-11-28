@@ -49,17 +49,30 @@ export interface ResolveInput {
  * Key drawn by each feature, or null when the feature is not drawn (another boundary version of its
  * country, or no candidate key at all).
  */
+// Features of each country, per properties array (they never change once loaded; resolveKeys runs on every repaint).
+const GROUPS = new WeakMap<Record<string, unknown>[], number[][]>();
+function countryGroups(props: Record<string, unknown>[]): number[][] {
+  let out = GROUPS.get(props);
+  if (!out) {
+    const groups = new Map<string, number[]>();
+    props.forEach((p, i) => {
+      const g = String(p.country ?? "");
+      const list = groups.get(g);
+      if (list) list.push(i);
+      else groups.set(g, [i]);
+    });
+    out = [...groups.values()];
+    GROUPS.set(props, out);
+  }
+  return out;
+}
+
 export function resolveKeys(input: ResolveInput): (string | null)[] {
-  const { props, keys, hasData, hasPayload, versionOf } = input;
-  const out: (string | null)[] = props.map(() => null);
+  const { props, keys, hasData, hasPayload } = input;
+  const out: (string | null)[] = new Array(props.length).fill(null);
   if (keys.length === 0) return out;
-  const groups = new Map<string, number[]>();
-  props.forEach((p, i) => {
-    const g = String(p.country ?? "");
-    const list = groups.get(g);
-    if (list) list.push(i);
-    else groups.set(g, [i]);
-  });
+  const versions = new Map(keys.map((k) => [k, input.versionOf(k)]));
+  const versionOf = (key: string) => versions.get(key) ?? null;
   const inVersion = (key: string, i: number): boolean => {
     const v = versionOf(key);
     return v === null || props[i].boundary_version == null || props[i].boundary_version === v;
@@ -67,7 +80,7 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   // A feature completing every version (no `boundary_version`: the whole Faroe Islands at the country level) is
   // drawn only in the modes it has figures for, so it never hides its country's finer regions under "no data".
   const unversioned = (key: string, i: number): boolean => versionOf(key) !== null && props[i].boundary_version == null;
-  for (const members of groups.values()) {
+  for (const members of countryGroups(props)) {
     const chosen =
       keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??

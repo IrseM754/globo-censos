@@ -109,6 +109,7 @@ setSheet("closed");
 let focusBeforeDetail: HTMLElement | null = null;
 function closeDetail(): void {
   if (sheetState === "closed") return;
+  selected = markFeature(selected, null, "sel");
   setSheet("closed");
   focusBeforeDetail?.focus();
   focusBeforeDetail = null;
@@ -219,6 +220,8 @@ interface DrawnLayer {
   years?: (number | null)[];
   /** Signature of the hatch layer's filter and pattern expressions. */
   hatchSig?: string;
+  /** Features that have a feature-state entry in the fill / hatch source (see applyPaint). */
+  stateSet?: { fill: Uint8Array; hatch: Uint8Array };
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
@@ -231,6 +234,23 @@ function ensurePattern(id: string, color: string, level: number): void {
   if (registered.has(id) || map.hasImage(id)) return;
   map.addImage(id, drawHatch(color, level));
   registered.add(id);
+}
+
+/** A tiled feature outlined through feature-state (outline.ts): the region whose panel is open, the hovered one. */
+type Marked = { source: string; id: number } | null;
+let selected: Marked = null;
+let hovered: Marked = null;
+function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
+  if (prev && next && prev.source === next.source && prev.id === next.id) return prev;
+  if (prev && map.getSource(prev.source)) map.setFeatureState({ source: prev.source, sourceLayer: TILE_LAYER, id: prev.id }, { [key]: false });
+  if (next) {
+    map.setFeatureState({ source: next.source, sourceLayer: TILE_LAYER, id: next.id }, { [key]: true });
+    // The outlines of finer levels drawn above would cover the selected region's light outline on shared borders:
+    // bring its level's outline layer to the top (draw order only, the tiles are not parsed again). The hover
+    // outline does not move layers, so it never covers the selection.
+    if (key === "sel" && map.getStyle().layers.at(-1)?.id !== `${next.source}-outline`) map.moveLayer(`${next.source}-outline`);
+  }
+  return next;
 }
 
 /** Official region code of a feature (partly-native categories are looked up by it in the non-native view). */
@@ -259,6 +279,14 @@ function resolveLayer(d: DrawnLayer): void {
   });
 }
 
+/** Country code of every feature of a collection, built once (newest.ts caches its group keys by this array). */
+const COUNTRIES = new WeakMap<LoadedCollection, (string | null)[]>();
+function countriesOf(data: LoadedCollection): (string | null)[] {
+  let c = COUNTRIES.get(data);
+  if (!c) COUNTRIES.set(data, (c = data.split.payloads.map((p) => (typeof p.country === "string" ? p.country : null))));
+  return c;
+}
+
 /**
  * Resolve every drawn layer; in the "Newest data" level (F3) keep each country only at the level with
  * its newest figures in the current mode (newest.ts), the other levels of that country are not drawn.
@@ -270,7 +298,7 @@ function resolveAll(): void {
     drawn.map((d) => ({
       area: d.spec.area,
       levelId: d.spec.level.id,
-      countries: d.data.split.payloads.map((p) => (typeof p.country === "string" ? p.country : null)),
+      countries: countriesOf(d.data),
       keys: d.keys,
       years: d.years ?? [],
     })),
@@ -358,10 +386,20 @@ function scheduleRepaint(): void {
  */
 function applyPaint(d: DrawnLayer, next: FeaturePaint[]): number {
   const changed = stateChanges(d.state, next);
+  // MapLibre copies a source's whole feature-state table into every tile it loads (initializeTileState), and an
+  // entry once set is never dropped: a feature that was never drawn gets no entry (the layers' coalesce defaults
+  // already paint it transparent), else panning over the municipalities copied ~86k entries per tile (R6).
+  const st = (d.stateSet ??= { fill: new Uint8Array(next.length), hatch: new Uint8Array(next.length) });
   for (const i of changed) {
     const p = d.state[i];
-    map.setFeatureState({ source: d.id, sourceLayer: TILE_LAYER, id: i }, { fill: p.fill, v: p.v });
-    map.setFeatureState({ source: `${d.id}-h`, sourceLayer: TILE_LAYER, id: i }, { hatchOpacity: p.hatchOpacity });
+    if (p.v === 1 || st.fill[i]) {
+      st.fill[i] = 1;
+      map.setFeatureState({ source: d.id, sourceLayer: TILE_LAYER, id: i }, { fill: p.fill, v: p.v });
+    }
+    if (p.hatchOpacity > 0 || st.hatch[i]) {
+      st.hatch[i] = 1;
+      map.setFeatureState({ source: `${d.id}-h`, sourceLayer: TILE_LAYER, id: i }, { hatchOpacity: p.hatchOpacity });
+    }
   }
   const ex = tileLayerExpressions(d.state);
   if (ex.signature !== d.hatchSig) {
@@ -378,17 +416,21 @@ function addRegionLayers(d: DrawnLayer): void {
   const url = devTilesUrl(d.data.file, DATA, location.origin);
   map.addSource(id, { type: "vector", url });
   map.addSource(`${id}-h`, { type: "vector", url });
+  // Every level's fills and hatches go below every level's outlines, so a region's outline (the selected one in
+  // white, outline.ts) is never covered by the fill of a finer level drawn above it in "Newest data".
+  const below = drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l));
   map.addLayer({
     id: `${id}-fill`,
     type: "fill",
     source: id,
     "source-layer": TILE_LAYER,
     paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "fill"], "rgba(0,0,0,0)"]] },
-  });
+  }, below);
   // The paint (feature-state, hatch expressions) goes in before the hatch layer exists, so its first layout
   // already has the right filter and the tiles are parsed once.
   const next = d.state;
   d.state = [];
+  d.stateSet = undefined; // new sources start with an empty feature-state table
   const ex = tileLayerExpressions(next);
   d.hatchSig = ex.signature;
   map.addLayer({
@@ -401,7 +443,7 @@ function addRegionLayers(d: DrawnLayer): void {
       "fill-pattern": (ex.pattern || NODATA_PATTERN_ID) as ExpressionSpecification,
       "fill-opacity": ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]],
     },
-  });
+  }, below);
   map.addLayer({ id: `${id}-outline`, type: "line", source: id, "source-layer": TILE_LAYER, paint: regionOutlinePaint(true) });
   applyPaint(d, next);
 }
@@ -429,6 +471,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   }
   const t1 = performance.now();
   for (const d of drawn) removeRegionLayers(d);
+  selected = hovered = null; // their sources are gone
   drawn = specs.map((spec, i) => ({
     id: `regions-${spec.area}-${spec.level.id}`,
     spec,
@@ -860,8 +903,34 @@ function buildDetailHandle(): HTMLButtonElement {
   return handle;
 }
 
+/**
+ * Long variable descriptions (up to eight lines) pushed the breakdown out of view, worst in the mobile sheet: show two
+ * lines and a toggle for the rest (visual review 2026-11-28). The full text stays in the DOM for screen readers.
+ */
+function clampLong(dd: HTMLElement): void {
+  dd.classList.add("clamp");
+  requestAnimationFrame(() => {
+    if (dd.scrollHeight <= dd.clientHeight + 1) {
+      dd.classList.remove("clamp");
+      return;
+    }
+    const more = el("button", t("panel.more"), "more");
+    more.type = "button";
+    more.setAttribute("aria-expanded", "false");
+    more.addEventListener("click", () => {
+      const open = !dd.classList.toggle("clamp");
+      more.textContent = t(open ? "panel.less" : "panel.more");
+      more.setAttribute("aria-expanded", String(open));
+    });
+    const row = el("dd", undefined, "more-row");
+    row.append(more);
+    dd.after(row);
+  });
+}
+
 function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number): void {
   const box = detailBox;
+  selected = markFeature(selected, { source: layer.id, id }, "sel");
   const key = layer.keys[id] ?? kindKeys(currentKind, layer.spec.area)[0] ?? "";
   const mode = areaMode(layer.spec.area, key) ?? fallbackMode();
   const variable = modeVariable(key);
@@ -882,6 +951,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const dl = el("dl");
   const add = (k: string, v: string): void => void dl.append(el("dt", k), el("dd", v));
   add(t("panel.variable"), t(mode.variableLabel));
+  clampLong(dl.lastElementChild as HTMLElement);
   // F2 (Q58.3): total population from the official population statistic, its own year and source.
   const pop = populationOf(props);
   if (pop) {
@@ -977,11 +1047,35 @@ function prefetch(level: WorldLevel, kind: ModeKind): Promise<unknown> {
   );
 }
 
-/** Once the first map is drawn, fetch the other modes' breakdowns of the drawn levels one by one (R6). */
+/** Resolves when the browser is idle and the map is not moving (background work must not cost frames). */
+function whenIdle(): Promise<void> {
+  return new Promise((resolve) => {
+    const wait = () => {
+      if (map.isMoving()) {
+        map.once("moveend", () => setTimeout(wait, 300));
+        return;
+      }
+      if ("requestIdleCallback" in window) requestIdleCallback(() => resolve(), { timeout: 2000 });
+      else setTimeout(resolve, 50);
+    };
+    wait();
+  });
+}
+
+/**
+ * Once the first map is drawn, fetch the other modes' breakdowns of the drawn levels (R6): one file at a time,
+ * each when the browser is idle and the map still, so parsing a large file never lands in the middle of a pan.
+ */
 async function prefetchOtherKinds(): Promise<void> {
   for (const kind of MODE_KINDS) {
     if (kind === currentKind) continue;
-    await ensureKind(drawn.map((d) => ({ data: d.data, area: d.spec.area })), kind);
+    for (const d of [...drawn]) {
+      for (const key of kindKeys(kind, d.spec.area)) {
+        if (!d.data.modes.has(key) || d.data.loadedModes.has(key)) continue;
+        await whenIdle();
+        await ensureMode(d.data, key);
+      }
+    }
   }
 }
 
@@ -1032,6 +1126,7 @@ map.on("load", async () => {
     // is left floating over the map behind it.
     if (NO_HOVER.matches) return;
     const hit = regionAt(e.point);
+    hovered = markFeature(hovered, hit ? { source: hit.layer.id, id: hit.id } : null, "hover");
     const world = hit ? undefined : worldAt(e.point);
     const props = hit?.props ?? world?.properties;
     map.getCanvas().style.cursor = hit ? "pointer" : "";
@@ -1059,6 +1154,7 @@ map.on("load", async () => {
     }
   });
   map.on("mouseout", () => {
+    hovered = markFeature(hovered, null, "hover");
     hoverKey = "";
     hover.remove();
   });

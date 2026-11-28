@@ -8,6 +8,9 @@
 import type { ExpressionSpecification } from "maplibre-gl";
 
 export const OUTLINE_COLOR = "#0a1a2a";
+/** Outline of the region whose panel is open (feature-state `sel`) and of the region under the pointer (`hover`). */
+export const SELECTED_OUTLINE = { color: "#ffffff", width: 2.2, opacity: 1 };
+export const HOVER_OUTLINE = { color: "#dfe9f7", width: 1.3, opacity: 0.85 };
 
 /** [zoom, width px, opacity] stops for region outlines. */
 export const REGION_OUTLINE_STOPS: [number, number, number][] = [
@@ -27,15 +30,32 @@ function interpolate(stops: [number, number][]): ExpressionSpecification {
 }
 
 /**
- * Region outline paint. `stateGated`: the opacity is multiplied by the feature-state `v` (1 = drawn in the current
- * mode), for tiled levels whose undrawn features stay in the tiles (R6).
+ * Region outline paint. `stateGated` (tiled levels, R6): the opacity is multiplied by the feature-state `v` (1 = drawn
+ * in the current mode; undrawn features stay in the tiles), and the feature-states `sel` / `hover` draw the selected
+ * and hovered region with a light outline (feature-state: no re-tiling when they change).
  */
-export function regionOutlinePaint(stateGated = false): { "line-color": string; "line-width": ExpressionSpecification; "line-opacity": ExpressionSpecification } {
-  const opacity = (o: number): unknown => (stateGated ? ["*", o, ["number", ["coalesce", ["feature-state", "v"], 0]]] : o);
+export function regionOutlinePaint(stateGated = false): {
+  "line-color": string | ExpressionSpecification;
+  "line-width": ExpressionSpecification;
+  "line-opacity": ExpressionSpecification;
+} {
+  if (!stateGated) {
+    return {
+      "line-color": OUTLINE_COLOR,
+      "line-width": interpolate(REGION_OUTLINE_STOPS.map(([z, w]) => [z, w])),
+      "line-opacity": interpolate(REGION_OUTLINE_STOPS.map(([z, , o]) => [z, o])),
+    };
+  }
+  const sel = ["boolean", ["feature-state", "sel"], false];
+  const hover = ["boolean", ["feature-state", "hover"], false];
+  const drawnFlag = ["number", ["coalesce", ["feature-state", "v"], 0]];
+  const pick = (s: unknown, h: unknown, base: unknown): unknown => ["case", sel, s, hover, h, base];
   return {
-    "line-color": OUTLINE_COLOR,
-    "line-width": interpolate(REGION_OUTLINE_STOPS.map(([z, w]) => [z, w])),
-    "line-opacity": ["interpolate", ["linear"], ["zoom"], ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, opacity(o)])] as ExpressionSpecification,
+    "line-color": pick(SELECTED_OUTLINE.color, HOVER_OUTLINE.color, OUTLINE_COLOR) as ExpressionSpecification,
+    "line-width": ["interpolate", ["linear"], ["zoom"],
+      ...REGION_OUTLINE_STOPS.flatMap(([z, w]) => [z, pick(SELECTED_OUTLINE.width, HOVER_OUTLINE.width, w)])] as ExpressionSpecification,
+    "line-opacity": ["interpolate", ["linear"], ["zoom"],
+      ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, ["*", drawnFlag, pick(SELECTED_OUTLINE.opacity, HOVER_OUTLINE.opacity, o)]])] as ExpressionSpecification,
   };
 }
 
