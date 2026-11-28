@@ -1115,7 +1115,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Fase 7 · IMSEE** (`7d3a2d4`): borrador de petición de permiso inglés + francés en `docs/permission-requests/imsee-monaco.md` y fila en el README.
 - Validador verde (hook). Siguiente libre: U6 (necesita navegador) y el reintento de Rusia (Q49) otro día.
 
-### 2026-11-28 05:35 → 06:00 — turno nocturno (tarea programada) · 1 tarea hecha, 2 intentadas
+### 2026-11-28 05:35 → 05:45 — turno nocturno (tarea programada) · 1 tarea hecha, 2 intentadas
 - Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c sin `[ ]`/`[~]` libres (Italia ATASCADA; Reino Unido, Bélgica, Alemania, Noruega, Malta y F2 pendientes de preguntas).
 - **U6 señales visuales**: no hecha; `web-dev` denegado otra vez (no se insiste).
 - **Rusia (Q49)**: reintento del Internet Archive, web.archive.org sigue cortando el handshake TLS (curl exit 35).
