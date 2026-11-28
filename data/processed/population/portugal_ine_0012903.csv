@@ -1,0 +1,16 @@
+region_id,level,boundary_version,year,population,source_id
+PT,NUTS0,NUTS2024,2025,11424031,portugal/ine_estimativas
+PT11,NUTS2,NUTS2024,2025,3790554,portugal/ine_estimativas
+PT15,NUTS2,NUTS2024,2025,578032,portugal/ine_estimativas
+PT19,NUTS2,NUTS2024,2025,1771259,portugal/ine_estimativas
+PT1A,NUTS2,NUTS2024,2025,2415261,portugal/ine_estimativas
+PT1B,NUTS2,NUTS2024,2025,937678,portugal/ine_estimativas
+PT1C,NUTS2,NUTS2024,2025,514386,portugal/ine_estimativas
+PT1D,NUTS2,NUTS2024,2025,905403,portugal/ine_estimativas
+PT20,NUTS2,NUTS2024,2025,245328,portugal/ine_estimativas
+PT30,NUTS2,NUTS2024,2025,266130,portugal/ine_estimativas
+PT150,NUTS3,NUTS2024,2025,578032,portugal/ine_estimativas
+PT1A0,NUTS3,NUTS2024,2025,2415261,portugal/ine_estimativas
+PT1B0,NUTS3,NUTS2024,2025,937678,portugal/ine_estimativas
+PT200,NUTS3,NUTS2024,2025,245328,portugal/ine_estimativas
+PT300,NUTS3,NUTS2024,2025,266130,portugal/ine_estimativas

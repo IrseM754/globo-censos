@@ -1,0 +1,151 @@
+[
+{
+"IndicadorCod": "0012903",
+"IndicadorDsg": "População residente (N.º) por Local de residência (NUTS - 2024), Sexo e Idade; Anual - INE, Estimativas anuais da população residente",
+"MetaInfUrl": "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012903&lingua=PT",
+"DataExtracao": "2026-11-28T00:18:22.204Z",
+"DataUltimoAtualizacao": "2026-06-22",
+"UltimoPref": "2025",
+"Dados": {
+"2025": [
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "245 328",
+"valor": "245328"
+},
+{
+"geocod": "20",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "245 328",
+"valor": "245328"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "266 130",
+"valor": "266130"
+},
+{
+"geocod": "30",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "266 130",
+"valor": "266130"
+},
+{
+"geocod": "1C",
+"geodsg": "Alentejo",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "514 386",
+"valor": "514386"
+},
+{
+"geocod": "15",
+"geodsg": "Algarve",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "578 032",
+"valor": "578032"
+},
+{
+"geocod": "1D",
+"geodsg": "Oeste e Vale do Tejo",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "905 403",
+"valor": "905403"
+},
+{
+"geocod": "1B",
+"geodsg": "Península de Setúbal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "937 678",
+"valor": "937678"
+},
+{
+"geocod": "19",
+"geodsg": "Centro",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "1 771 259",
+"valor": "1771259"
+},
+{
+"geocod": "1A",
+"geodsg": "Grande Lisboa",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "2 415 261",
+"valor": "2415261"
+},
+{
+"geocod": "11",
+"geodsg": "Norte",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "3 790 554",
+"valor": "3790554"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "10 912 573",
+"valor": "10912573"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "HM",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "11 424 031",
+"valor": "11424031"
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]
