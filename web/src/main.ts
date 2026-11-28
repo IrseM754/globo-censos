@@ -39,7 +39,7 @@ import { OUTLINE_MINZOOM, regionOutlinePaint, worldOutlinePaint } from "./outlin
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { hasNonNativeView, mix, nativeSpec, nonNativePaint, rampPosition } from "./nonnative";
-import { NON_NATIVE_RAMP } from "./palette";
+import { NON_NATIVE_RAMP, LEGEND_SAMPLE } from "./palette";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -923,7 +923,7 @@ function renderLegend(legend: HTMLElement): void {
     for (const share of [0, 0.05, 0.1, 0.2, NON_NATIVE_RAMP.full_share]) {
       const wrap = el("figure");
       const sw = el("span", undefined, "swatch");
-      sw.style.background = mix(NON_NATIVE_RAMP.low_color, "#3f6fb5", rampPosition(share));
+      sw.style.background = mix(NON_NATIVE_RAMP.low_color, LEGEND_SAMPLE.fill, rampPosition(share));
       const cap = el("figcaption", share >= NON_NATIVE_RAMP.full_share ? `≥${formatPercent(share)}` : formatPercent(share));
       wrap.append(sw, cap);
       shades.append(wrap);
@@ -939,7 +939,7 @@ function renderLegend(legend: HTMLElement): void {
   for (const step of hatchSteps(threshold)) {
     const wrap = el("figure");
     wrap.style.opacity = String(step.opacity);
-    wrap.append(swatch(drawHatch("#d9c9a3", step.level), "#3f6fb5"), el("figcaption", formatPercent(step.fromShare)));
+    wrap.append(swatch(drawHatch(LEGEND_SAMPLE.hatch, step.level), LEGEND_SAMPLE.fill), el("figcaption", formatPercent(step.fromShare)));
     ramp.append(wrap);
   }
   legend.append(ramp);

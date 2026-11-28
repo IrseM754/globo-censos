@@ -23,11 +23,19 @@ test("residual categories never paint or hatch", () => {
   assert.equal(p.hatchColor, colorFor("culture__ancestry", "Irish"));
 });
 
-test("members of one family share the hue but not the exact colour", () => {
+test("religion modes paint one colour per religion (EU4 religion map)", () => {
   const a = colorFor("religion__religious_adherents", "Reform Judaism");
   const b = colorFor("religion__religious_adherents", "Orthodox Judaism");
-  assert.notEqual(a, b);
+  assert.equal(a, b);
+  assert.equal(colorFor("religion__religion", "Katolici"), colorFor("religion__religion", "Catolică"));
   assert.ok(familiesFor("religion__religious_adherents").some(([label]) => label === "Jewish"));
+});
+
+test("culture groups: related groups differ, one group keeps its colour across census languages", () => {
+  const key = "culture__ethnicity";
+  assert.notEqual(colorFor(key, "Czechs"), colorFor(key, "Lenkai")); // Czechs vs Poles (Lithuanian census)
+  assert.equal(colorFor(key, "Cehi"), colorFor(key, "Czechs"));
+  assert.equal(colorFor(key, "Lietuviai"), colorFor(key, "Lithuanians"));
 });
 
 test("a country's own name is 'home' only in that country's sources", () => {

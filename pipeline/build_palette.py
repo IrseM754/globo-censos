@@ -42,11 +42,14 @@ HEX = re.compile(r"#[0-9a-fA-F]{6}")
 HOME = "home"   # family of the reporting country itself
 
 
+LIGHTNESS_RANGE = (0.30, 0.76)   # shades stay readable on the dark map: no near-black or washed-out members
+
+
 def shade(color: str, offset: float, hue_offset: float = 0.0) -> str:
-    """Shift the HLS lightness of a hex colour by offset (clamped to 0.18..0.85) and its hue by hue_offset (turns)."""
+    """Shift the HLS lightness of a hex colour by offset (clamped to LIGHTNESS_RANGE) and its hue by hue_offset (turns)."""
     r, g, b = (int(color[i:i + 2], 16) / 255 for i in (1, 3, 5))
     h, lum, s = colorsys.rgb_to_hls(r, g, b)
-    lum = min(0.85, max(0.18, lum + offset))
+    lum = min(LIGHTNESS_RANGE[1], max(LIGHTNESS_RANGE[0], lum + offset))
     h = (h + hue_offset) % 1.0
     r, g, b = colorsys.hls_to_rgb(h, lum, s)
     return "#" + "".join(f"{round(c * 255):02x}" for c in (r, g, b))
@@ -112,6 +115,15 @@ def variable_of(key: str) -> str:
 ORIGINAL = "original:"
 
 
+def identity(cat: str, en: str) -> str:
+    """Key of the group a category names, across censuses and languages: "Czechs", "Cehi" (en "Czechs") and
+    "czeska" (en "Czech") are one key, so the same group gets the same shade in every country (EU4-style: a
+    culture or religion has one colour on the whole map). Colours only; categories stay separate in the data."""
+    name = re.sub(r"\(.*?\)", " ", (en or cat).lower())
+    words = re.sub(r"[^\w ]+", " ", name).split()
+    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words) or cat
+
+
 def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
     families = cfg["families"]
     variable = variable_of(key)
@@ -153,8 +165,9 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
                 if away:
                     abroad[cat] = away
     colors, family = {}, {}
-    spread = float(cfg.get("lightness_spread", 0.3))
-    hue_spread = float(cfg.get("hue_spread", 0.0))
+    # Per-mode overrides: religion modes use 0 (one colour per religion, as in EU4's religion map).
+    spread = float(mode.get("lightness_spread", cfg.get("lightness_spread", 0.3)))
+    hue_spread = float(mode.get("hue_spread", cfg.get("hue_spread", 0.0)))
     abroad_colors, abroad_family = {}, {}
     for fam in sorted(set(assigned.values()) | set(abroad.values())):
         # Members: (category, is the abroad colour of a home category). Abroad members take their own shade
@@ -166,14 +179,21 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
                 (abroad_colors if away else colors)[c] = fam.lower()
             continue
         base = families[fam]["color"]
-        n = len(members)
-        points = spread_points(n) if hue_spread else [(0.0, i / (n - 1) - 0.5 if n > 1 else 0.0) for i in range(n)]
-        # Most populous categories first, so they get the most distinct shades (user request 2026-11-26:
-        # same-continent countries such as the United Kingdom, Italy and France looked identical).
+        # One shade per group identity (identity()), not per census spelling.
         weight = WEIGHTS.get(variable, {})
-        for (c, away), (hu, lu) in zip(sorted(members, key=lambda m: (-weight.get(m[0], 0.0), m)), points):
-            (abroad_colors if away else colors)[c] = base.lower() if n == 1 else shade(base, spread * lu, hue_spread * hu)
-            (abroad_family if away else family)[c] = fam
+        groups: dict[str, list[tuple[str, bool]]] = {}
+        for c, away in members:
+            groups.setdefault(identity(c, cats.get(c, "")), []).append((c, away))
+        n = len(groups)
+        points = spread_points(n) if hue_spread else [(0.0, i / (n - 1) - 0.5 if n > 1 else 0.0) for i in range(n)]
+        # Most populous groups first, so they get the most distinct shades (user request 2026-11-26:
+        # same-continent countries such as the United Kingdom, Italy and France looked identical).
+        order = sorted(groups, key=lambda k: (-sum(weight.get(c, 0.0) for c, _ in groups[k]), k))
+        for key, (hu, lu) in zip(order, points):
+            color = base.lower() if n == 1 or (spread == 0 and hue_spread == 0) else shade(base, spread * lu, hue_spread * hu)
+            for c, away in groups[key]:
+                (abroad_colors if away else colors)[c] = color
+                (abroad_family if away else family)[c] = fam
     out = {"colors": colors, "family": family, "residual": residual}
     if abroad_colors:
         out["abroad_colors"] = abroad_colors

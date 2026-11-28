@@ -83,3 +83,6 @@ export function familyColorFor(modeKey: string | undefined, category: string, so
 
 /** Shade ramp of the non-native view (config/palette.yaml `non_native`). */
 export const NON_NATIVE_RAMP: NonNativeRamp = PALETTE.non_native;
+
+/** Sample colours for the legend's ramp and hatching swatches (families "europe" and "home" of config/palette.yaml). */
+export const LEGEND_SAMPLE = { fill: PALETTE.families.europe.color, hatch: PALETTE.families.home.color };
