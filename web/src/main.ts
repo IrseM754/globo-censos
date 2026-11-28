@@ -18,6 +18,7 @@ import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
 import {
   INITIAL_VIEW,
+  SMALL_SCREEN_VIEW,
   WORLD_LEVELS,
   defaultWorldLevel,
   NEWEST_TIE_ORDER,
@@ -144,7 +145,8 @@ const style: StyleSpecification = {
   layers: [{ id: "background", type: "background", paint: { "background-color": "#0a1a2a" } }],
 };
 
-const map = new MapLibreMap({ container: "map", style, center: INITIAL_VIEW.center, zoom: INITIAL_VIEW.zoom, minZoom: 0 });
+const startView = SMALL_SCREEN.matches ? SMALL_SCREEN_VIEW : INITIAL_VIEW;
+const map = new MapLibreMap({ container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0 });
 
 const MODES: WorldMode[] = worldModes();
 let currentLevel: WorldLevel = defaultWorldLevel();

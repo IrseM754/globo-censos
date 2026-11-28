@@ -87,6 +87,9 @@ export const WORLD_LEVELS: WorldLevel[] = [
 
 /** Initial view: the North Atlantic, with the United States, Canada and Europe at once. */
 export const INITIAL_VIEW = { center: [-40, 50] as [number, number], zoom: 1.8 };
+/** Initial view on phone-sized screens (<= 640 px wide): the North Atlantic view leaves mostly ocean in the middle
+ * of a portrait screen, so it opens on Europe; North America is a pan away. Design decision, revisable. */
+export const SMALL_SCREEN_VIEW = { center: [14, 53] as [number, number], zoom: 2.2 };
 
 /** Order of the areas when listing modes and naming a shared mode (first area wins the label). */
 export const MODE_AREA_ORDER: AreaId[] = ["europe", "uk", "canada", "us"];
