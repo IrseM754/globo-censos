@@ -39,3 +39,13 @@ def test_processed_france_population_adds_up():
     fr = df.loc[df["level"] == "NUTS0", "population"].iat[0]
     for level in ("NUTS2", "NUTS3"):
         assert df.loc[df["level"] == level, "population"].sum() == fr
+
+
+def test_merger_on_the_lau_date_counts_when_lau_still_draws_the_absorbed_commune():
+    mvt = pd.DataFrame({"MOD": ["32", "32", "32", "32"],
+                        "DATE_EFF": ["2024-01-01", "2024-01-01", "2024-01-01", "2024-01-01"],
+                        "COM_AV": ["08053", "08294", "11111", "22222"],
+                        "COM_AP": ["08053", "08053", "11111", "11111"]})
+    # Bazeilles absorbed La Moncelle, but LAU 2024 still has La Moncelle: both excluded.
+    # 11111 absorbed 22222 and LAU 2024 already shows the merged commune: 11111 keeps its figure.
+    assert insee.changed_communes(mvt, {"08053", "08294", "11111"}) == {"08053", "08294"}

@@ -8,8 +8,10 @@ r"""France's total population per region (Phase 0c F2), each level with its newe
   "Populations de référence", measure PMUN = population municipale, newest edition: census RP 2023, reference date
   1 January 2023, geography of 1 January 2025). LAU 2024 polygons show the communes of 1 January 2024, so a commune
   gets its population only if its code is in both and no change other than a renaming (COG movement 10) touched it
-  after 1 January 2024 (COG 2025 file of commune movements, v_mvt_commune_2025.csv). Merged communes keep no
-  population: nothing is reallocated. Never scaled to the estimates.
+  after 1 January 2024 (COG 2025 file of commune movements, v_mvt_commune_2025.csv). Changes dated exactly
+  1 January 2024 count too when LAU 2024 still draws one of the absorbed communes on its own (GISCO kept some
+  pre-merger polygons, e.g. La Moncelle beside Bazeilles): the merged commune's figure would not match its polygon.
+  Merged communes keep no population: nothing is reallocated. Never scaled to the estimates.
 
 Departments are matched to NUTS 2024 through the GISCO LAU 2024 -> NUTS 2024 table of their communes (department =
 first two characters of the commune code, three for the overseas departments 97x), which must give one NUTS 3 code
@@ -155,6 +157,18 @@ def legal() -> tuple[int, pd.DataFrame]:
     return int(years.pop()), r.assign(population=r["OBS_VALUE"].astype(int))[["GEO", "population"]]
 
 
+def changed_communes(mvt: pd.DataFrame, lau_codes: set[str]) -> set[str]:
+    """Commune codes whose territory differs between the LAU 2024 polygons and the legal populations' geography."""
+    m = mvt[mvt["MOD"] != RENAME]
+    date = pd.to_datetime(m["DATE_EFF"])
+    after = m[date > pd.Timestamp(LAU_DATE)]
+    changed = set(after["COM_AV"]) | set(after["COM_AP"])
+    for ap, g in m[date == pd.Timestamp(LAU_DATE)].groupby("COM_AP"):
+        if any(av != ap and av in lau_codes for av in g["COM_AV"]):   # LAU 2024 still has the pre-change units
+            changed |= set(g["COM_AV"]) | {ap}
+    return changed
+
+
 def department(code: str) -> str:
     return code[:3] if code.startswith("97") else code[:2]
 
@@ -184,8 +198,7 @@ def build(year: int, est: pd.DataFrame, ref_year: int, com: pd.DataFrame, mvt: p
     rows = [("FR", "NUTS0", "NUTS2024", year, total, SOURCE_ID)]
     rows += [(r, "NUTS2", "NUTS2024", year, v, SOURCE_ID) for r, v in sorted(n2.items())]
     rows += [(r, "NUTS3", "NUTS2024", year, v, SOURCE_ID) for r, v in sorted(n3.items())]
-    m = mvt[(pd.to_datetime(mvt["DATE_EFF"]) > pd.Timestamp(LAU_DATE)) & (mvt["MOD"] != RENAME)]
-    changed = set(m["COM_AV"]) | set(m["COM_AP"])
+    changed = changed_communes(mvt, {rid[3:] for rid in lau_ids})
     pop = dict(zip(com["GEO"], com["population"]))
     notes = []
     for rid in sorted(lau_ids):
