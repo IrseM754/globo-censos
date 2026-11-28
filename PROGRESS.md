@@ -1114,3 +1114,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **U6 señales visuales**: no hecha; la vista previa (`web-dev`) se denegó. Notas para retomarla en la tarea.
 - **Fase 7 · IMSEE** (`7d3a2d4`): borrador de petición de permiso inglés + francés en `docs/permission-requests/imsee-monaco.md` y fila en el README.
 - Validador verde (hook). Siguiente libre: U6 (necesita navegador) y el reintento de Rusia (Q49) otro día.
+
+### 2026-11-28 05:35 → 06:00 — turno nocturno (tarea programada) · 1 tarea hecha, 2 intentadas
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c sin `[ ]`/`[~]` libres (Italia ATASCADA; Reino Unido, Bélgica, Alemania, Noruega, Malta y F2 pendientes de preguntas).
+- **U6 señales visuales**: no hecha; `web-dev` denegado otra vez (no se insiste).
+- **Rusia (Q49)**: reintento del Internet Archive, web.archive.org sigue cortando el handshake TLS (curl exit 35).
+- **Paleta: «home» solo en las fuentes del propio país** (`0670d80`, tarea añadida a partir del límite conocido anotado en Luxemburgo): «Estonia», «Ireland», «Finland»… ya no salen en beige «home» donde son extranjeros (p. ej. Finlandia); color propio de su continente según `config/natives.yaml`. pytest 473/473, web 85/85, tsc limpio, validador verde. Sin verificación visual.
+- Siguiente libre: ninguna `[ ]` que se pueda hacer sin navegador ni respuestas (U6 necesita la vista previa; reintento de Rusia otro día).
