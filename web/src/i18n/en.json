@@ -195,6 +195,7 @@
   "popsource.georgia/geostat_population": "1 Jan {year}, Geostat estimate",
   "popsource.armenia/armstat_population": "{year}, Armstat quarterly estimate, published in thousands",
   "popsource.kosovo/kas_population": "31 Dec {year}, KAS estimate",
+  "popsource.cyprus/cystat_population": "end of {year}, CYSTAT estimate, rounded to hundreds",
   "popsource.andorra/estadistica_population": "{year}, Andorra Statistics Department (parish councils)",
   "popsource.san_marino/statistica_population": "{year}, latest month of the San Marino civil register",
   "popsource.monaco/imsee_population": "31 Dec {year}, IMSEE population census",

@@ -1431,7 +1431,7 @@
   {
    "source_id": "portugal/ine_estimativas",
    "title": "Statistics Portugal (INE) — resident population by nationality and by birthplace, annual estimates 2025",
-   "downloaded": "2026-11-26",
+   "downloaded": "2026-11-28",
    "reference": "31 December 2025 (annual estimates of resident population; from 2021 onwards based on administrative sources, series revised in June 2026).",
    "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\"); the terms page could not be read by script during the download (the portal answers scripts with an anti-bot check), so the exact terms are to be confirmed (Phase 7). The figures are shown citing INE.",
    "raw_versioned": true,
@@ -1825,6 +1825,15 @@
  ],
  "reference_sources": [
   {
+   "source_id": "albania/instat_population",
+   "title": "INSTAT — Population on first January by prefecture and sex (Institute of Statistics, Albania)",
+   "downloaded": "2026-11-28",
+   "reference": "1 January of the newest year (see pipeline/population_instat_albania.py output).",
+   "licence": "not clear (see data/raw/albania/instat_census2023/SOURCE.md: INSTAT says its statistics may be used and shared free of charge citing the source, but some publications require prior written permission). Shown citing \"Source: INSTAT – Institute of Statistics\"; raw file not versioned (regenerate with pipeline/download_instat_population.py); permission to be requested before launch (Phase 7).",
+   "url": "https://www.instat.gov.al/media/qqofjboc/popullsia-m%C3%AB-1-janar-sipas-qarkut-dhe-gjinis%C3%AB.xlsx",
+   "raw_versioned": false
+  },
+  {
    "source_id": "andorra/estadistica_population",
    "title": "Departament d'Estadística (Andorra) — total population by parish, 2025",
    "reference": "year 2025 (yearly figure; the table does not state the day).",
@@ -1911,6 +1920,24 @@
    "raw_versioned": true
   },
   {
+   "source_id": "crna_gora/monstat_population",
+   "title": "MONSTAT — Population estimates and main demographic indicators (Statistical Office of Montenegro)",
+   "downloaded": "2026-11-28",
+   "reference": "31 December 2025.",
+   "licence": "no reuse licence is stated (site footer \"All Rights Reserved by MONSTAT\"; same situation as the 2023 Census tables, QUESTIONS.md Q14 = B). Shown citing \"Source: Statistical Office of Montenegro (MONSTAT)\"; raw file not versioned (regenerate with pipeline/download_monstat_population.py).",
+   "url": "https://www.monstat.org/uploads/files/demografija/osnovni%20demografski%20pokazatelji/2025/Procjene%20stanovnistva%20i%20osnovni%20demografski%20indikatori_excel.xlsx",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "cyprus/cystat_population",
+   "title": "CYSTAT — end-of-year de jure population by district, 31 December 2024",
+   "reference": "end of 2024 (31 December). Table last updated 2025-12-19T12:31:51.",
+   "downloaded": "2026-11-28",
+   "licence": "not stated by CYSTAT-DB (QUESTIONS.md Q36): the raw extract is not versioned, regenerate it with pipeline/download_cystat_population.py. Source cited as: Statistical Service of Cyprus (CYSTAT), demographic statistics.",
+   "url": "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Population/1820055E.px",
+   "raw_versioned": false
+  },
+  {
    "source_id": "deutschland/destatis_gv_population",
    "title": "Destatis — Gemeindeverzeichnis, municipalities by area and population on 31 December 2025",
    "downloaded": "2026-11-27",
@@ -1944,7 +1971,7 @@
    "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (\"Statistical information on this website is accessible free of charge and licensed under Creative Commons Attribution (CC BY 4.0)\"). Source to cite: Central Statistics Office, Population and Migration Estimates.",
    "reference": "April 2026 (persons in April; newest year of the table).",
    "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PEA04/JSON-stat/2.0/en",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "eslovenia/surs_population",
@@ -1961,6 +1988,14 @@
    "licence": "CC BY 4.0 — service statement: data without layer-specific terms are published under https://creativecommons.org/licenses/by/4.0/ citing the Ministry of Climate as the source; derived works should cite the data owner (Estonian Land Board).",
    "reference": "county boundaries in force on the download date. Every one of the 15 county versions began between 2013 and 2017 (vers_algus) and has not ended (vers_lopp empty), so they are the boundaries in force on the 2021 census moment (31 December 2021). The transform checks this.",
    "raw_versioned": false
+  },
+  {
+   "source_id": "europa/eurostat_demo_gind",
+   "title": "Eurostat — demo_gind: Population change, demographic balance at national level (indicator JAN)",
+   "downloaded": "2026-11-28 (dataset updated by Eurostat on 2026-11-26)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&indic_de=JAN&sinceTimePeriod=2024",
+   "raw_versioned": true
   },
   {
    "source_id": "europa/eurostat_demo_r_pjanaggr3",
@@ -2028,7 +2063,7 @@
    "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Estimations de population.",
    "reference": "1 January 2026.",
    "url": "https://api.insee.fr/melodi/file/DS_ESTIMATION_POPULATION/DS_ESTIMATION_POPULATION_CSV_FR",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "france/insee_populations_legales",
@@ -2037,7 +2072,7 @@
    "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, populations légales; Insee, Code officiel géographique 2025.",
    "reference": "1 January 2023.",
    "url": "https://api.insee.fr/melodi/file/DS_POPULATIONS_REFERENCE/DS_POPULATIONS_REFERENCE_2023_CSV_FR",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "georgia/geostat_population",
@@ -2110,10 +2145,27 @@
    "raw_versioned": false
   },
   {
+   "source_id": "hrvatska/dzs_population",
+   "title": "DZS — Population estimate: overview by counties (Croatian Bureau of Statistics)",
+   "downloaded": "2026-11-28",
+   "reference": "31 December of the newest year (see pipeline/population_dzs_croatia.py output).",
+   "licence": "the workbook states \"Users are kindly requested to state the source.\" Shown citing DZS.",
+   "url": "https://podaci.dzs.hr/media/ueajlqe5/stanovnistvo-pregled-po-zupanijama.xlsx",
+   "raw_versioned": true
+  },
+  {
    "source_id": "isle_of_man/geoboundaries_adm0",
    "title": "Isle of Man (country outline) — geoBoundaries gbOpen IMN ADM0",
    "downloaded": "2026-11-25",
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice). Cited as \"geoBoundaries (Sentinel-2 land cover, CC BY 4.0)\".",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "italia/istat_posas",
+   "title": "ISTAT — Popolazione residente per età e sesso al 1° gennaio (demo.istat.it, POSAS)",
+   "downloaded": "2026-11-28",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
+   "reference": "1 January 2026. Resident population; the page states that the population by age and sex at 1 January 2026 is an estimate consistent with the census results and the provisional demographic balance of 2025, and that its territorial distribution follows that balance.",
    "raw_versioned": true
   },
   {
@@ -2152,7 +2204,7 @@
    "source_id": "kosovo/kas_population",
    "title": "KAS — estimated population of Kosovo by municipality, 31 December 2025",
    "reference": "31 December 2025 (variable \"Kosovo's total population estimated (31 December of the chosen year)\"). Table last updated 2026-08-31T13:35:34.",
-   "downloaded": "2026-11-27",
+   "downloaded": "2026-11-28",
    "licence": "not stated by KAS (as for the census tables): the raw extract is not versioned, regenerate it with pipeline/download_kas_population.py. Source cited as: Kosovo Agency of Statistics (KAS), population estimates.",
    "url": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Population/Estimate,%20projection%20and%20structure%20of%20population/Population%20estimate/tab03.px",
    "raw_versioned": false
@@ -2256,12 +2308,28 @@
    "raw_versioned": true
   },
   {
+   "source_id": "severna_makedonija/makstat_population",
+   "title": "MakStat — Population estimates on 31 December based on the Census 2021 (State Statistical Office of the Republic of North Macedonia)",
+   "downloaded": "2026-11-28",
+   "reference": "31 December 2025.",
+   "licence": "SSO terms of use — see QUESTIONS.md Q15 (to be confirmed).",
+   "raw_versioned": false
+  },
+  {
    "source_id": "slovensko/susr_population",
    "title": "Statistical Office of the Slovak Republic — population by municipality, 1 January 2025 (STATdata om7101rr)",
    "downloaded": "2026-11-27",
    "licence": "open data of the Statistical Office of the Slovak Republic, Creative Commons Attribution 4.0 (CC BY 4.0) — https://slovak.statistics.sk/wps/portal/ext/Databases/Open_data/ (\"All information is subject to the license terms of the Creative Commons Attribution License (cc-by) 4.0\"). Source to cite: Statistical Office of the Slovak Republic, STATdata.",
    "reference": "1 January 2025 (newest year of the cube; the start-of-year stock of the register-based population statistics, equal to the end of the previous year).",
    "url": "https://statdata.statistics.sk/public/api/dc",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "srbija/rzs_population",
+   "title": "SORS — Estimates of population by age and sex (beginning, middle and end of year), table 18010403",
+   "downloaded": "2026-11-28",
+   "licence": "SORS terms of use (https://www.stat.gov.rs/en-us/copyright/): data \"may be downloaded, reproduced, distributed, shared, and used for commercial and non-commercial purposes (unless otherwise indicated), provided that any changes to the data are clearly indicated\" and SORS is cited.",
+   "reference": "population estimates on 1 January 2025 and on 31 December 2025. The page notes: \"since 1999 without data for AP Kosovo and Metohija\".",
    "raw_versioned": true
   },
   {
