@@ -229,7 +229,7 @@ candidates:
     url: https://nso.gov.mt/world-population-day-11-july-2026/
     reference: 2025-12-31
     status: todo
-    searched: "2026-11-26: nso.gov.mt answers scripts with HTTP 403 (pages and PDFs), not bypassed; Eurostat migr_pop1ctz / migr_pop3ctb have no breakdown for MT. To check by hand whether the release has citizenship by country"
+    searched: "2026-11-26: nso.gov.mt answered scripts with HTTP 403. 2026-11-28: reachable; tables 10-11 of the release give only broad citizenship (Maltese / Foreign) and total population by district and by locality (68 = LAU 2024) at 31 Dec 2025, no country breakdown; Eurostat migr_pop1ctz / migr_pop3ctb have no breakdown for MT. NSO terms of use forbid automated extraction without written consent: QUESTIONS.md Q74"
   - country: IM
     modes: [birthplace, nationality, ethnicity, language, religion]
     source: "Isle of Man Government, interim Census 2026 (census night 26 April 2026)"

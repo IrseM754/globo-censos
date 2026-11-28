@@ -676,3 +676,14 @@ Respuesta:
 - **C)** Municipios sin población propia por ahora.
 **Recomendación**: A — mismo concepto en todos los niveles; la diferencia de año queda a la vista, y la cifra por domicilio sobrestimaría mucho los municipios con emigración.
 Respuesta:
+
+## Q74 — Malta: las condiciones de uso de NSO prohíben la descarga automatizada; el comunicado 2025 trae población y «maltés / extranjero» por localidad (BLOQUEA solo Malta) · ABIERTA · 2026-11-28
+**Contexto** (Fase 0c, F2 y nacionalidad): nso.gov.mt ya no responde 403. El comunicado *World Population Day: 11 July 2026* (NR 120/2026, https://nso.gov.mt/world-population-day-11-july-2026/) publica en xlsx, a **31 dic 2025**: tabla 10 = población por **distrito** (6) y ciudadanía amplia (**Maltese / Foreign**); tabla 11 = lo mismo por **localidad** (las 68 localidades, que coinciden una a una y en el mismo orden con las LAU 2024 de GISCO; Malta 588 254 = Eurostat 1 ene 2026). No hay desglose por país de ciudadanía ni de nacimiento (el texto lo confirma: 68,9 % malteses, 31,1 % extranjeros). Daría: (1) **población total** por localidad y NUTS 3 a 31 dic 2025 (hoy Eurostat 1 ene 2025 en NUTS 3 y nada en LAU); (2) una **variante** «Maltese / Foreign» 2025 del modo nacionalidad, como Portugal (Q66 = C) y Croacia/Grecia (Q68 = 1), con el censo 2021 por país como principal.
+**El problema**: los *Terms of use* de nso.gov.mt dicen que NSO se reserva todos los derechos y que **la extracción automatizada de contenido («web scraping») sin consentimiento previo por escrito está prohibida** (piden solicitarlo por correo). Un script de descarga como los demás iría contra eso. Lo descubrí al investigar (bajé una vez la página y las tablas para verlas y no guardé nada en el proyecto); no he escrito descargador ni datos.
+**Opciones**:
+- **A)** Tú descargas a mano las tablas 10 y 11 (y en cada edición nueva) a `data/raw/malta/nso_wpd/`; el pipeline solo lee esos ficheros locales (sin versionarlos, como MONSTAT/IMSEE) y la sonda de actualización queda `manual`. Población F2 + variante «Maltese / Foreign».
+- **B)** Redacto en `docs/permission-requests/` la petición de consentimiento escrito a NSO (la envías tú) y Malta espera a la respuesta.
+- **C)** A y B a la vez (A ahora; B para poder automatizar en la Fase 6).
+- **D)** Nada: Malta sigue con el censo 2021 (Eurostat) y la población de Eurostat.
+**Recomendación**: C — descargar a mano un xlsx publicado no es scraping, y la petición deja resuelta la automatización.
+Respuesta:
