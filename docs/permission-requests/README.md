@@ -18,6 +18,7 @@ versioned (they are regenerated with each `pipeline/download_*.py` script; see `
 | [kas-kosovo.md](kas-kosovo.md) | KAS (Kosovo) | Census 2024 | Q18 |
 | [nsi-bulgaria.md](nsi-bulgaria.md) | NSI (Bulgaria) | Census 2021 | — |
 | [ins-romania.md](ins-romania.md) | INS (Romania) | Census 2021 | Q20 |
+| [imsee-monaco.md](imsee-monaco.md) | IMSEE (Monaco) | Census 2025 (nationality, population) | Q42 |
 
 Recipients are not filled in: except for MONSTAT (address noted in QUESTIONS.md Q14), each draft points
 to the institution's website, where the current contact address should be checked before sending.
