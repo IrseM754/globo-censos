@@ -580,3 +580,6 @@ sources:
     - {kind: manual, reason: "www.instat.gov.al resets connections from the update checker's User-Agent (2026-11-28); re-run pipeline/download_instat_population.py each spring (1 January release, usually April-June)"}
   crna_gora/monstat_population:   # the Releases page links one workbook per year folder
     - {kind: links, url: "https://www.monstat.org/eng/page.php?id=2000&pageid=48", pattern: 'osnovni%20demografski%20pokazatelji/\d{4}/', note: new MONSTAT population estimates (31 Dec)}
+  italia/istat_posas:   # the POS page links the newest year's zips (POSAS_<year>_it_*.zip); the http probe catches corrections
+    - {kind: links, url: "https://demo.istat.it/app/?i=POS&l=it", pattern: 'POSAS_\d{4}_it_Comuni\.zip', note: new ISTAT population at 1 January}
+    - {kind: http, url: "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"}

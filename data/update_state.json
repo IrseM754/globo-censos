@@ -185,6 +185,18 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "italia/istat_posas": {
+    "http:https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip": {
+      "checked": "2026-11-28T01:32:28Z",
+      "fingerprint": "etag=\"45e156-64e44d760c3cb\"; last-modified=Mon, 30 Mar 2026 21:50:38 GMT; content-length=4579670",
+      "since": "2026-11-28T01:32:28Z"
+    },
+    "links:https://demo.istat.it/app/?i=POS&l=it#POSAS_\\d{4}_it_Comuni\\.zip": {
+      "checked": "2026-11-28T01:32:28Z",
+      "fingerprint": "1 links sha256:a069d50566800857",
+      "since": "2026-11-28T01:32:28Z"
+    }
+  },
   "kosovo/geoboundaries_adm2": {
     "json:https://www.geoboundaries.org/api/current/gbOpen/XKX/ADM2/": {
       "checked": "2026-11-20T05:43:16Z",
