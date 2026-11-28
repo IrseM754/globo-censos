@@ -225,6 +225,7 @@
   "popsource.slovensko/susr_register": "31 Dec {year}, Statistical Office of the Slovak Republic (population balance)",
   "popsource.slovensko/susr_population": "1 Jan {year}, Statistical Office of the Slovak Republic (STATdata)",
   "popsource.portugal/ine_estimativas": "31 Dec {year}, Statistics Portugal (INE annual estimates)",
+  "popsource.hrvatska/dzs_population": "31 Dec {year}, Croatian Bureau of Statistics (estimate)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",
   "about.freshness.help": "Year and type of the data each map mode draws in each country (the main variable of the mode; the variants are listed with each source below). The map always uses the newest official figure available for each country, so dates differ between countries.",
