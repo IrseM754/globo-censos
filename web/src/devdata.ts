@@ -82,14 +82,21 @@ export function paintDiff(current: FeaturePaint[], next: FeaturePaint[]): Proper
 }
 
 /**
- * One mode's breakdowns as written by pipeline/build_dev_geojson.py (`<file>/<mode>.json`): names and
- * source ids once, then per feature null or [year, source index, nodata flag, [name, share, value, ...]].
+ * One mode's breakdowns as written by pipeline/build_dev_geojson.py (`<file>/<mode>.json`): names and source ids
+ * once, then one row per feature.
+ *  - v1: null or [year, source index, nodata flag, [name, share, value, ...]]
+ *  - v2 (encode_mode, 2026-11-28): null | [year, source] ("no data") | [year, source, [name, count, ...]] (shares
+ *    derived from the counts, in millionths) | [year, source, [name, millionths, count, ...], 1] (shares as published)
  */
 export interface EncodedMode {
+  v?: number;
   names: string[];
   sources: string[];
-  rows: ([number, number, number, number[]] | null)[];
+  rows: (unknown[] | null)[];
 }
+
+/** Shares travel as integer millionths (pipeline SHARE_SCALE). */
+const SHARE_SCALE = 1_000_000;
 
 /**
  * A breakdown kept in its encoded form (one flat number array per region): `cats` is decoded on each read and
@@ -102,18 +109,34 @@ class EncodedPayload implements ModePayload {
   readonly source_id: string;
   private readonly flat: number[];
   private readonly names: string[];
+  /** 3: [name, share, value] triples (share as a fraction, v1; in millionths, v2); 2: [name, count] pairs (v2). */
+  private readonly stride: 2 | 3;
+  private readonly millionths: boolean;
 
-  constructor(year: number, sourceId: string, flat: number[], names: string[]) {
+  constructor(year: number, sourceId: string, flat: number[], names: string[], stride: 2 | 3 = 3, millionths = false) {
     this.year = year;
     this.source_id = sourceId;
     this.flat = flat;
     this.names = names;
+    this.stride = stride;
+    this.millionths = millionths;
   }
 
   get cats(): CategoryRow[] {
     const { flat, names } = this;
+    if (this.stride === 2) {
+      // Shares re-derived from the counts exactly as the pipeline checked them (Math.round of millionths).
+      let total = 0;
+      for (let i = 1; i < flat.length; i += 2) total += flat[i];
+      const out = new Array<CategoryRow>(flat.length / 2);
+      for (let i = 0, j = 0; i < flat.length; i += 2, j++) {
+        out[j] = [names[flat[i]], Math.round((flat[i + 1] / total) * SHARE_SCALE) / SHARE_SCALE, flat[i + 1]];
+      }
+      return out;
+    }
+    const scale = this.millionths ? SHARE_SCALE : 1;
     const out = new Array<CategoryRow>(flat.length / 3);
-    for (let i = 0, j = 0; i < flat.length; i += 3, j++) out[j] = [names[flat[i]], flat[i + 1], flat[i + 2]];
+    for (let i = 0, j = 0; i < flat.length; i += 3, j++) out[j] = [names[flat[i]], flat[i + 1] / scale, flat[i + 2]];
     return out;
   }
 
@@ -125,11 +148,18 @@ class EncodedPayload implements ModePayload {
 /** Back to one ModePayload (or null) per feature, the same shape the breakdown strings had. */
 export function decodeMode(enc: EncodedMode): (ModePayload | null)[] {
   const sources = enc.sources;
+  const v2 = enc.v === 2;
   return enc.rows.map((row) => {
     if (!row) return null;
-    const [year, src, nodata, flat] = row;
-    if (nodata) return { year, source_id: sources[src], nodata: true };
-    return new EncodedPayload(year, sources[src], flat, enc.names);
+    const year = row[0] as number;
+    const source = sources[row[1] as number];
+    if (v2) {
+      if (row.length === 2) return { year, source_id: source, nodata: true };
+      const published = row.length > 3 && row[3] === 1;
+      return new EncodedPayload(year, source, row[2] as number[], enc.names, published ? 3 : 2, published);
+    }
+    if (row[2]) return { year, source_id: source, nodata: true };
+    return new EncodedPayload(year, source, row[3] as number[], enc.names);
   });
 }
 
@@ -190,19 +220,64 @@ export interface PropsFile {
   mode_versions?: Record<string, string>;
   modes?: string[];
   count: number;
-  properties: { columns: string[]; rows: unknown[][] };
+  /** v1: rows of cells; v2 (pipeline/build_dev_tiles.py encode_props): one encoded column per property. */
+  properties: { columns: string[]; rows: unknown[][] } | { v: 2; columns: Record<string, EncodedColumn> };
+}
+
+/** One property column of a v2 props file (pipeline/build_dev_tiles.py, encode_column). */
+export type EncodedColumn =
+  | { k: "const"; value: unknown }
+  | { k: "sparse"; idx: number[]; of: EncodedColumn }
+  | { k: "tuple"; fields: EncodedColumn[] }
+  | { k: "dict"; values: unknown[]; codes: (number | null)[] }
+  | { k: "plain"; values: unknown[] };
+
+/** The cells of one encoded column (null = absent). */
+export function decodeColumn(col: EncodedColumn, count: number): unknown[] {
+  switch (col.k) {
+    case "const":
+      return new Array(count).fill(col.value);
+    case "plain":
+      return col.values;
+    case "dict":
+      return col.codes.map((c) => (c === null ? null : col.values[c]));
+    case "sparse": {
+      const out = new Array<unknown>(count).fill(null);
+      const cells = decodeColumn(col.of, col.idx.length);
+      col.idx.forEach((i, j) => void (out[i] = cells[j]));
+      return out;
+    }
+    case "tuple": {
+      const fields = col.fields.map((f) => decodeColumn(f, count));
+      const out = new Array<unknown>(count);
+      for (let i = 0; i < count; i++) {
+        const cell = fields.map((f) => f[i] ?? null);
+        out[i] = cell.every((x) => x === null) ? null : cell;
+      }
+      return out;
+    }
+  }
 }
 
 /** One properties object per feature (absent properties left out), in tile id order. */
 export function propsFromColumns(file: PropsFile): Record<string, unknown>[] {
-  const { columns, rows } = file.properties;
-  return rows.map((row) => {
-    const out: Record<string, unknown> = {};
-    row.forEach((v, c) => {
-      if (v !== null && v !== undefined) out[columns[c]] = v;
+  const p = file.properties;
+  if ("rows" in p) {
+    return p.rows.map((row) => {
+      const out: Record<string, unknown> = {};
+      row.forEach((v, c) => {
+        if (v !== null && v !== undefined) out[p.columns[c]] = v;
+      });
+      return out;
     });
-    return out;
-  });
+  }
+  const out: Record<string, unknown>[] = Array.from({ length: file.count }, () => ({}));
+  for (const [name, col] of Object.entries(p.columns)) {
+    decodeColumn(col, file.count).forEach((v, i) => {
+      if (v !== null && v !== undefined) out[i][name] = v;
+    });
+  }
+  return out;
 }
 
 /**

@@ -49,6 +49,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -399,13 +400,30 @@ def is_mode_key(key: str) -> bool:
     return "__" in key
 
 
-def encode_mode(payloads: list[str | None]) -> dict:
-    """Compact form of one mode's breakdowns, aligned with the features (R6).
+SHARE_SCALE = 1_000_000  # shares travel as integer millionths (6 decimals)
 
-    Category names and source ids are stored once in `names` / `sources`; each row is null (no
-    breakdown) or [year, source index, nodata flag, [name index, share, value, ...]]. The web app
-    (devdata.ts, decodeMode) turns it back into the same payloads build_tiles.mode_properties makes,
-    so no figure changes: shares are rounded to 6 decimals only for transport.
+
+def _js_round(x: float) -> int:
+    """JavaScript's Math.round (floor(x + 0.5)): the web must re-derive exactly the same millionths."""
+    return math.floor(x + 0.5)
+
+
+def _count(v):
+    """Integral counts without the '.0' (JSON size); other values as they are."""
+    return int(v) if isinstance(v, float) and v.is_integer() else v
+
+
+def encode_mode(payloads: list[str | None]) -> dict:
+    """Compact form of one mode's breakdowns, aligned with the features (R6; format v2, 2026-11-28).
+
+    Category names and source ids are stored once in `names` / `sources`. Each row is:
+      null                                    no breakdown for this feature
+      [year, source]                          "no data"
+      [year, source, [name, count, ...]]      shares = count / sum of the row's counts, in millionths
+      [year, source, [name, millionths, count, ...], 1]   shares as published (when they are not that)
+    The web app (devdata.ts, decodeMode) turns it back into the payloads build_tiles.mode_properties makes, with the
+    shares rounded to 6 decimals for transport (as in format v1): a row only drops its shares when re-deriving them
+    from its counts gives exactly the same millionths, so no figure changes.
     """
     names: dict[str, int] = {}
     sources: dict[str, int] = {}
@@ -416,11 +434,25 @@ def encode_mode(payloads: list[str | None]) -> dict:
             continue
         p = json.loads(raw)
         src = sources.setdefault(p["source_id"], len(sources))
-        flat: list = []
-        for cat, share, value in p.get("cats", []):
-            flat += [names.setdefault(cat, len(names)), round(share, 6), value]
-        rows.append([p["year"], src, 1 if p.get("nodata") else 0, flat])
-    return {"names": list(names), "sources": list(sources), "rows": rows}
+        if p.get("nodata"):
+            rows.append([p["year"], src])
+            continue
+        cats = p.get("cats", [])
+        idx = [names.setdefault(cat, len(names)) for cat, _, _ in cats]
+        # round(share, 6) first: exactly the 6-decimal shares of format v1 (round(share * 1e6) can differ on halves).
+        millionths = [round(round(share, 6) * SHARE_SCALE) for _, share, _ in cats]
+        values = [v for _, _, v in cats]
+        total = 0.0
+        derivable = bool(cats) and all(isinstance(v, (int, float)) for v in values)
+        if derivable:
+            for v in values:
+                total += v
+            derivable = total > 0 and all(_js_round(v / total * SHARE_SCALE) == m for v, m in zip(values, millionths))
+        if derivable:
+            rows.append([p["year"], src, [x for i, v in zip(idx, values) for x in (i, _count(v))]])
+        else:
+            rows.append([p["year"], src, [x for i, m, v in zip(idx, millionths, values) for x in (i, m, _count(v))], 1])
+    return {"v": 2, "names": list(names), "sources": list(sources), "rows": rows}
 
 
 def write_mode_files(features: list[dict], folder: Path) -> list[str]:

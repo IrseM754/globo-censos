@@ -41,10 +41,56 @@ def columnar(props: list[dict]) -> dict:
     return {"columns": cols, "rows": [[p.get(c) for c in cols] for p in props]}
 
 
+# Below this share of filled cells a column is stored sparse; a string column with at most this share of distinct
+# values is stored as a dictionary.
+SPARSE_SHARE = 0.1
+DICT_SHARE = 0.5
+DICT_MAX_INTS = 100
+
+
+def encode_column(cells: list) -> dict:
+    """One property column in its most compact form (decoded by web/src/devdata.ts, decodeColumn):
+      {"k": "const", "value": x}                      every cell the same
+      {"k": "sparse", "idx": [...], "of": column}     few cells filled (the others absent)
+      {"k": "tuple", "fields": [column, ...]}         fixed-length lists (e.g. population [value, year, source]),
+                                                      one column per position; absent cells absent in every field
+      {"k": "dict", "values": [...], "codes": [...]}  repeated strings or a few distinct integers (code null = absent)
+      {"k": "plain", "values": [...]}
+    """
+    n = len(cells)
+    filled = [i for i, c in enumerate(cells) if c is not None]
+    if n and len(filled) == n and all(json.dumps(c) == json.dumps(cells[0]) for c in cells):
+        return {"k": "const", "value": cells[0]}
+    if n >= 20 and len(filled) < SPARSE_SHARE * n:
+        return {"k": "sparse", "idx": filled, "of": encode_column([cells[i] for i in filled])}
+    values = [cells[i] for i in filled]
+    if values and all(isinstance(v, list) for v in values) and len({len(v) for v in values}) == 1 and values[0]:
+        width = len(values[0])
+        return {"k": "tuple", "fields": [encode_column([None if c is None else c[j] for c in cells])
+                                         for j in range(width)]}
+    strings = values and all(isinstance(v, str) for v in values) and len(set(values)) <= DICT_SHARE * len(values)
+    # Integers with few distinct values (reference years) as well.
+    ints = (values and all(type(v) is int for v in values)
+            and len(set(values)) <= min(DICT_MAX_INTS, DICT_SHARE * len(values)))
+    if strings or ints:
+        index: dict = {}
+        codes = [None if c is None else index.setdefault(c, len(index)) for c in cells]
+        return {"k": "dict", "values": list(index), "codes": codes}
+    return {"k": "plain", "values": cells}
+
+
+def encode_props(props: list[dict]) -> dict:
+    """Region properties, format v2 (2026-11-28): {"v": 2, "columns": {name: encoded column}} (see encode_column);
+    the property order of the first appearance is kept. A tuple field with nothing absent never makes a cell absent."""
+    table = columnar(props)
+    return {"v": 2, "columns": {c: encode_column([row[i] for row in table["rows"]])
+                                for i, c in enumerate(table["columns"])}}
+
+
 def write_props(gj: dict, out: Path) -> None:
     meta = {k: v for k, v in gj.items() if k not in ("type", "features")}
     meta["count"] = len(gj["features"])
-    meta["properties"] = columnar([f.get("properties") or {} for f in gj["features"]])
+    meta["properties"] = encode_props([f.get("properties") or {} for f in gj["features"]])
     out.write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 

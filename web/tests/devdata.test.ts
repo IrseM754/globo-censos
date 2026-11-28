@@ -58,6 +58,49 @@ test("decodeMode restores the breakdown payloads written by the pipeline", () =>
   assert.notEqual(p.cats, p.cats, "rows are decoded on each read, never stored");
 });
 
+test("decodeMode v2: no-data rows, shares derived from counts, published shares in millionths", () => {
+  const out = decodeMode({
+    v: 2,
+    names: ["X", "Y"],
+    sources: ["s1", "s2"],
+    rows: [[2024, 0, [0, 2, 1, 1]], null, [2011, 1], [2025, 1, [0, 600000, 59, 1, 400000, 40], 1]],
+  });
+  assert.deepEqual(JSON.parse(JSON.stringify(out)), [
+    { year: 2024, source_id: "s1", cats: [["X", 0.666667, 2], ["Y", 0.333333, 1]] },
+    null,
+    { year: 2011, source_id: "s2", nodata: true },
+    { year: 2025, source_id: "s2", cats: [["X", 0.6, 59], ["Y", 0.4, 40]] },
+  ]);
+});
+
+test("v2 region properties: const, dict, sparse and tuple columns", () => {
+  const payloads = propsFromColumns({
+    count: 3,
+    properties: {
+      v: 2,
+      columns: {
+        region_id: { k: "plain", values: ["A", "B", "C"] },
+        level: { k: "const", value: "LAU" },
+        country: { k: "dict", values: ["DE", "AT"], codes: [0, 1, null] },
+        derived: { k: "sparse", idx: [2], of: { k: "plain", values: [true] } },
+        population: {
+          k: "tuple",
+          fields: [
+            { k: "plain", values: [5, null, 7] },
+            { k: "dict", values: [2026], codes: [0, null, 0] },
+            { k: "dict", values: ["s"], codes: [0, null, 0] },
+          ],
+        },
+      },
+    },
+  });
+  assert.deepEqual(payloads, [
+    { region_id: "A", level: "LAU", country: "DE", population: [5, 2026, "s"] },
+    { region_id: "B", level: "LAU", country: "AT" },
+    { region_id: "C", level: "LAU", derived: true, population: [7, 2026, "s"] },
+  ]);
+});
+
 test("columnar region properties come back as one object per tile feature id", () => {
   const payloads = propsFromColumns({
     count: 2,
