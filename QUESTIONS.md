@@ -696,3 +696,12 @@ Respuesta:
 - **C)** Nada: Kreise y Regiones se quedan con el hub de Eurostat (2021); la ganancia es de solo unos 5 meses.
 **Recomendación**: C por ahora (ganancia mínima frente al coste), salvo que quieras también el detalle municipal del Zensus 2022, que hoy no hay: entonces B.
 Respuesta:
+
+## Q76 — Armenia: lugar de nacimiento 2022 por marz con la fila «Nagorno Karabakh» (no bloquea) · ABIERTA · 2026-11-28
+**Contexto** (Fase 5d, U3 Armenia, ya en el mapa): la sección 6 de cada publicación por marz del censo 2022 de Armstat trae el **lugar de nacimiento** (marz de Armenia donde se nació, una fila «Ծննդավայրը` Լեռնային Ղարաբաղի հանրապետություն» —literalmente «lugar de nacimiento: República de Nagorno Karabaj»—, y los países listados + «Otro») y la **ciudadanía**. En la edición inglesa nacional Armstat la llama «Birthplace- Nagorno Karabakh» (en la armenia nacional, la abreviatura «ԼՂՀ»). Hice: categoría = etiqueta armenia tal como se publica en cada marz (regla 3); inglés mostrado = **«Nagorno Karabakh»** (la etiqueta inglesa de Armstat sin el prefijo «Birthplace-»); en la vista de no nativos cuenta como **nacido fuera de Armenia** (Armstat la separa del subtotal «Birthplace RA»); color propio neutro (`#a8946a`), ni «home» ni «Asia». Son 22 309 personas en todo el país (0,8 %).
+**Opciones**:
+1. Dejarlo así (etiqueta inglesa de Armstat, no nativo, color neutro propio).
+2. Mostrarla como «Nagorno-Karabakh» (con guion, forma inglesa habitual) — mismo tratamiento.
+3. Contarla como nativa en la vista de no nativos (como si fuera Armenia).
+**Recomendación**: 1 (o 2 si prefieres la grafía con guion): es la etiqueta oficial de la fuente y el tratamiento sigue la estructura de su tabla.
+Respuesta:

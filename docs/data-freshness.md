@@ -8,9 +8,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 50 | 2001 | 2026 |
+| Country of birth | 51 | 2001 | 2026 |
 | Ethnicity | 28 | 2001 | 2026 |
-| Nationality | 47 | 2011 | 2026 |
+| Nationality | 48 | 2011 | 2026 |
 | Language | 31 | 2001 | 2025 |
 | Religion | 28 | 2002 | 2025 |
 
@@ -25,7 +25,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AL | Nationality | **main** | `citizenship_country` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AL | Language | **main** | `language_at_home` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AL | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
+| AM | Country of birth | **main** | `place_of_birth` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
 | AM | Ethnicity | **main** | `ethnicity` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
+| AM | Nationality | **main** | `citizenship_country` | 2022 | census | marz (10) | `armenia/armstat_census2022` |
 | AM | Religion | **main** | `religion` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
 | AT | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
 | AT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
@@ -312,7 +314,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Country | Modes without any official data on the map |
 |---|---|
 | AD | Ethnicity, Language, Religion |
-| AM | Country of birth, Nationality, Language |
+| AM | Language |
 | AT | Ethnicity, Language, Religion |
 | BA | Nationality |
 | BE | Ethnicity, Language, Religion |
@@ -352,8 +354,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Country | Modes | Newest official source | Reference date | Published | Level | Status | What was searched |
 |---|---|---|---|---|---|---|---|
 | AL | Country of birth, Ethnicity, Nationality, Language, Religion | Institute of Statistics (INSTAT), Population and Housing Census 2023 stays the newest breakdown |  |  |  | none-newer | 2026-11-27: INSTAT 'Population of Albania on 1st January 2026' (released 2 Jun 2026): resident population regardless of citizenship, by prefecture, age and sex only. INSTAT PX-Web search (databaza.instat.gov.al:8083) for citizenship, foreign and birth: only the 2011 and 2001 census tables and border arrivals/departures (flows, to 2021); no register or estimate by citizenship, country of birth, ethnicity, language or religion after the 2023 census. Eurostat migr_pop1ctz/migr_pop3ctb hold only the total for AL. The 2023 census (ethnicity, language, religion, country of birth and citizenship by prefecture) is on the map |
-| AM | Country of birth | [Armstat, Migration Snapshot of the Republic of Armenia, 2024 (Integrated Living Conditions Survey 2024, Table 5: permanent resident population by country of birth, grouped)](https://armstat.am/file/article/migration_profile__2024_en.pdf) | 2024 | 2026 | country only; survey (5 184 households, weighted), 10 published groups including 'Karabakh' and sub-rows for Yerevan / marzes | todo | 2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Country of birth from the 2022 census is not on the map yet (PROGRESS.md U3 Armenia) |
-| AM | Ethnicity, Nationality, Language, Religion | Statistical Committee of the Republic of Armenia (Armstat), 2022 Population Census stays the newest breakdown |  |  |  | none-newer | 2026-11-27: Armstat publications list (armstat.am/en/?nid=82): the newest demographic releases (permanent population on 1 Jan, 1 Apr, 1 Jul and 1 Oct 2026; age and sex by marz 2012-2022 recalculated on the 2022 census; Social Situation of RA in 2025) give totals, age and sex only, with no ethnicity, citizenship, language or religion. The Migration and Citizenship Service only reports residence statuses granted in a period (flows, by citizenship, nationwide), no stock of foreign residents. Ethnicity and religion by marz from the 2022 census are on the map |
+| AM | Country of birth | [Armstat, Migration Snapshot of the Republic of Armenia, 2024 (Integrated Living Conditions Survey 2024, Table 5: permanent resident population by country of birth, grouped)](https://armstat.am/file/article/migration_profile__2024_en.pdf) | 2024 | 2026 | country only; survey (5 184 households, weighted), 10 published groups including 'Karabakh' and sub-rows for Yerevan / marzes | todo | 2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Place of birth and citizenship by marz from the 2022 census are on the map since 2026-11-28 (section 6 of each marz publication) |
+| AM | Ethnicity, Nationality, Language, Religion | Statistical Committee of the Republic of Armenia (Armstat), 2022 Population Census stays the newest breakdown |  |  |  | none-newer | 2026-11-27: Armstat publications list (armstat.am/en/?nid=82): the newest demographic releases (permanent population on 1 Jan, 1 Apr, 1 Jul and 1 Oct 2026; age and sex by marz 2012-2022 recalculated on the 2022 census; Social Situation of RA in 2025) give totals, age and sex only, with no ethnicity, citizenship, language or religion. The Migration and Citizenship Service only reports residence statuses granted in a period (flows, by citizenship, nationwide), no stock of foreign residents. Ethnicity, religion and (since 2026-11-28) citizenship by marz from the 2022 census are on the map |
 | AT | Country of birth, Nationality | [Statistik Austria, Bevölkerung am 01.01.2026 nach Staatsangehörigkeit, Geburtsland ... und administrativen Gebietseinheiten (population register statistics)](https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland) | 2026-01-01 |  | country, NUTS 2, NUTS 3 and every municipality (groups of countries with selected single countries); political districts not drawn | done | statistik.at population stock pages and the OGD portal data.statistik.gv.at (2026-11-26); OGD has no citizenship stock by municipality, the 2026 workbook is the newest (published 29 Jun 2026) |
 | BA | Country of birth, Ethnicity, Nationality, Language, Religion | Agency for Statistics of Bosnia and Herzegovina (BHAS), 2013 Census of Population stays the newest breakdown |  |  |  | none-newer | 2026-11-26: no census since 2013 (BHAS 2025 work report: the European Commission asked for a roadmap for the next census); BHAS demography releases (DEM_01 quarterly, DEM_02 2025, demography bulletin 2024) give vital statistics and totals and repeat 2013 census tables for structure, with no ethnicity, citizenship, language, religion or country of birth. Eurostat migr_pop1ctz/migr_pop3ctb have no data for BA. The Ministry of Security 'Migration Profile of BiH for 2024' (Immigration Sector, March 2025) only gives temporary residence permits issued during the year by country (top 15 plus 'other'), a flow, not a stock of foreign residents, so it is not usable for nationality |
 | BE | Nationality, Country of birth | [Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from Statbel)](https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table) | 2025-01-01 | 2026-11-19 | country only (whole population); NUTS 2/3 keep the 2021 census | done | 2026-11-26: Statbel be.STAT behind an anti-bot page (QUESTIONS.md Q63); Eurostat 1 Jan 2025 has every citizenship and country of birth, partition = TOTAL |

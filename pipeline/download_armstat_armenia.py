@@ -1,15 +1,19 @@
 """Download the 2022 Population Census of Armenia (Armstat), section 5 "Ethnic structure, fluency in languages and
-religious belief of permanent population", for Yerevan city and each of the 10 marzes, plus the national section 5
-in Armenian and English (the source of the English category labels).
+religious belief of permanent population" and section 6 "Permanent population movement (migration)", for Yerevan
+city and each of the 10 marzes, plus the national sections 5 and 6 in Armenian and English (the source of the
+English category labels).
 
 Where the tables are:
   - The English pages "Figures of marz of ..." of the 2022 census (https://www.armstat.am/en/?nid=945..957) list no
     files; the Armenian pages (https://www.armstat.am/am/?nid=<n>) list one .7z archive per section of the marz
     publication under ../file/doc/<id>.7z. The section-5 archive is recognised by its content (it holds
     "table 5.1"), not by its position on the page. When a page links two section-5 archives (Ararat, nid 947) the
-    one with the highest id (the latest upload) is kept and the other is recorded in SOURCE.md.
-  - National section 5: publication "The Results of 2022 Population Census of RA"
-    (https://www.armstat.am/en/?nid=82&id=2623): ../file/article/sector_5.7z (Armenian) and section_5.7z (English).
+    one with the highest id (the latest upload) is kept and the other is recorded in SOURCE.md. The section-6
+    archive is recognised the same way (it holds "table 6.1"; in the marz publications 6.2 = citizenship and
+    6.3 = birthplace).
+  - National sections 5 and 6: publication "The Results of 2022 Population Census of RA"
+    (https://www.armstat.am/en/?nid=82&id=2623): ../file/article/sector_<n>.7z (Armenian) and section_<n>.7z
+    (English); section 6 holds the national tables 6.4 (citizenship) and 6.6 (birthplace).
     These national tables are only used to pair each Armenian label with Armstat's own English label (same rows
     and columns in both editions); their figures are not used.
 
@@ -18,10 +22,10 @@ reserved." -> no open licence: the figures are shown citing Armstat and the raw 
 (CLAUDE.md, sources without a clear licence); this script regenerates them. SHA-256 recorded in SOURCE.md.
 
 Saves to data/raw/armenia/armstat_census2022/:
-  marz_<nid>.7z (11 archives), national_hy.7z, national_en.7z, pages/am_<nid>.html (the listing pages, as-is),
-  SOURCE.md.
+  marz_<nid>.7z and marz6_<nid>.7z (sections 5 and 6, 11 archives each), national_hy.7z, national_en.7z,
+  national6_hy.7z, national6_en.7z, pages/am_<nid>.html (the listing pages, as-is), SOURCE.md.
 
-Requires 7-Zip (C:\\Program Files\\7-Zip\\7z.exe or `7z` on PATH) to recognise the section-5 archives.
+Requires 7-Zip (C:\\Program Files\\7-Zip\\7z.exe or `7z` on PATH) to recognise the section archives.
 
 Usage: python download_armstat_armenia.py
 """
@@ -58,9 +62,12 @@ MARZ_PAGES = {
     956: "Vayots Dzor",
     957: "Tavush",
 }
-NATIONAL = {"national_hy.7z": f"{BASE}/file/article/sector_5.7z", "national_en.7z": f"{BASE}/file/article/section_5.7z"}
+NATIONAL = {"national_hy.7z": f"{BASE}/file/article/sector_5.7z", "national_en.7z": f"{BASE}/file/article/section_5.7z",
+            "national6_hy.7z": f"{BASE}/file/article/sector_6.7z", "national6_en.7z": f"{BASE}/file/article/section_6.7z"}
+# Section number -> saved name prefix of the marz archive.
+SECTIONS = {5: "marz", 6: "marz6"}
 
-SOURCE_MD = """# Armstat — 2022 Population Census of Armenia: ethnicity and religion by marz
+SOURCE_MD = """# Armstat — 2022 Population Census of Armenia: ethnicity, religion, birthplace and citizenship by marz
 
 - **Publisher**: Statistical Committee of the Republic of Armenia (Armstat).
 - **Census**: 2022 Population Census of the Republic of Armenia (reference year 2022); permanent population.
@@ -69,9 +76,12 @@ SOURCE_MD = """# Armstat — 2022 Population Census of Armenia: ethnicity and re
   list no files. Each page links one .7z per section; section 5 = "Ethnic structure, fluency in languages and
   religious belief of permanent population" (tables 5.1 ethnicity × age, 5.2 ethnicity × mother tongue
   "language of own ethnicity / other", 5.3 fluency in other languages, 5.4 education, 5.5 ethnicity × religion;
-  labels in Armenian).
+  labels in Armenian); section 6 = "Permanent population movement (migration)" (tables 6.1 continuity of
+  residence, 6.2 population by country of citizenship, residence status and duration, 6.3 population by
+  birthplace, sex and age).
 - **National tables used only for the English labels**: publication "The Results of 2022 Population Census of RA",
-  https://www.armstat.am/en/?nid=82&id=2623 (section 5 in Armenian `sector_5.7z` and English `section_5.7z`).
+  https://www.armstat.am/en/?nid=82&id=2623 (sections 5 and 6 in Armenian `sector_<n>.7z` and English
+  `section_<n>.7z`).
 - **Download date**: {date}
 - **Licence**: no open licence. The website states "By using the website, please refer to Statistical Committee
   RA" and "All rights reserved". The figures are shown citing Armstat; **these files are not versioned**
@@ -97,13 +107,17 @@ def seven_zip() -> str:
     raise FileNotFoundError("7-Zip not found (C:\\Program Files\\7-Zip\\7z.exe or 7z on PATH)")
 
 
-def is_section5(z: str, content: bytes) -> bool:
+def section_of(z: str, content: bytes) -> int | None:
+    """Section number (5 or 6) of a marz archive, recognised by its first table; None for the other sections."""
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp) / "a.7z"
         p.write_bytes(content)
         listing = subprocess.run([z, "l", str(p)], capture_output=True, text=True, encoding="utf-8",
                                  errors="replace").stdout
-    return re.search(r"table 5\.1(?!\d)", listing, re.I) is not None
+    for n in SECTIONS:
+        if re.search(rf"table {n}\.1(?!\d)", listing, re.I):
+            return n
+    return None
 
 
 def main() -> int:
@@ -121,19 +135,21 @@ def main() -> int:
         page = get(page_url)
         save(f"pages/am_{nid}.html", page, page_url)
         ids = sorted({int(m) for m in re.findall(rb"file/doc/(\d+)\.7z", page)})
-        found = []
+        found: dict[int, list] = {n: [] for n in SECTIONS}
         for i in ids:
             url = f"{BASE}/file/doc/{i}.7z"
             content = get(url)
-            if is_section5(z, content):
-                found.append((i, url, content))
-        if not found:
-            raise ValueError(f"{unit} (nid {nid}): no section-5 archive among {ids}")
-        i, url, content = found[-1]
-        save(f"marz_{nid}.7z", content, url)
-        if len(found) > 1:
-            notes.append(f"  - {unit} (nid {nid}) links {len(found)} section-5 archives "
-                         f"({', '.join(str(f[0]) for f in found)}); the latest upload ({i}) is used.")
+            n = section_of(z, content)
+            if n is not None:
+                found[n].append((i, url, content))
+        for n, prefix in SECTIONS.items():
+            if not found[n]:
+                raise ValueError(f"{unit} (nid {nid}): no section-{n} archive among {ids}")
+            i, url, content = found[n][-1]
+            save(f"{prefix}_{nid}.7z", content, url)
+            if len(found[n]) > 1:
+                notes.append(f"  - {unit} (nid {nid}) links {len(found[n])} section-{n} archives "
+                             f"({', '.join(str(f[0]) for f in found[n])}); the latest upload ({i}) is used.")
     for name, url in NATIONAL.items():
         save(name, get(url), url)
 

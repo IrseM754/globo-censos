@@ -68,6 +68,15 @@
    ]
   },
   "AM": {
+   "birthplace": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "armenia/armstat_census2022",
+     "levels": "marz (11)"
+    }
+   ],
    "ethnicity": [
     {
      "years": "2022",
@@ -75,6 +84,15 @@
      "variable": "ethnicity",
      "source_id": "armenia/armstat_census2022",
      "levels": "marz (11)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "armenia/armstat_census2022",
+     "levels": "marz (10)"
     }
    ],
    "religion": [

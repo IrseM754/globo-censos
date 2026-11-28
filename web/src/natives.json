@@ -39,6 +39,36 @@
    "unranked": []
   }
  },
+ "armenia/armstat_census2022": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Հայաստան"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "ք. Երևան",
+    "Արագածոտն",
+    "Արարատ",
+    "Արմավիր",
+    "Գեղարքունիք",
+    "Լոռի",
+    "Կոտայք",
+    "Շիրակ",
+    "Սյունիք",
+    "Վայոց ձոր",
+    "Տավուշ"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "bih/bhas_census2013": {
   "place_of_birth": {
    "foreign_only": false,

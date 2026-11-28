@@ -202,6 +202,11 @@ sources:
                "born in the country with one parent born in another country",
                "born in the country with both parents born in another country"]
     citizenship_country: {native: ["Republic of Moldova", "Republic of Moldova and another country"]}
+  armenia/armstat_census2022:   # 2022 census by marz: born in any marz of Armenia / Armenian citizens
+    place_of_birth:
+      native: ["ք. Երևան", "Արագածոտն", "Արարատ", "Արմավիր", "Գեղարքունիք", "Լոռի", "Կոտայք", "Շիրակ", "Սյունիք",
+               "Վայոց ձոր", "Տավուշ"]
+    citizenship_country: {native: ["Հայաստան"]}
   georgia/geostat_census2024_migration:   # 2024 census, whole of Georgia (occupied territories not enumerated)
     country_of_birth: {native: ["საქართველო"]}
     citizenship_country: {native: ["საქართველო", "ორმაგი მოქალაქეობა"]}   # dual citizenship = native, as in Moldova

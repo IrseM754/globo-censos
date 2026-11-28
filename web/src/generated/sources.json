@@ -48,12 +48,14 @@
   },
   {
    "source_id": "armenia/armstat_census2022",
-   "title": "Armstat — 2022 Population Census of Armenia: ethnicity and religion by marz",
-   "downloaded": "2026-11-24",
+   "title": "Armstat — 2022 Population Census of Armenia: ethnicity, religion, birthplace and citizenship by marz",
+   "downloaded": "2026-11-28",
    "licence": "no open licence. The website states \"By using the website, please refer to Statistical Committee RA\" and \"All rights reserved\". The figures are shown citing Armstat; these files are not versioned (CLAUDE.md: sources without a clear licence), regenerate them with pipeline/download_armstat_armenia.py. Asking Armstat for permission is left to Phase 7.",
    "raw_versioned": false,
    "variables": [
+    "culture/citizenship_country",
     "culture/ethnicity",
+    "culture/place_of_birth",
     "religion/religion"
    ],
    "levels": [
@@ -886,7 +888,7 @@
    "reference": "14 November 2024 (census moment, \"as of November 14, 2024\" in every table). The census did not cover the occupied territories (Abkhazia and the Tskhinvali region / South Ossetia): \"Does not include occupied territories of Georgia\".",
    "downloaded": "2026-11-28",
    "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): free reuse for any purpose, citing \"Source: National Statistics Office of Georgia (Geostat)\".",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"

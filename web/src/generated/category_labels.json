@@ -91,6 +91,19 @@
   }
  },
  "armenia/armstat_census2022": {
+  "citizenship_country": {
+   "ԱՄՆ": "United States",
+   "Այլ": "Other",
+   "Իրան": "Iran",
+   "Լիբանան": "Lebanon",
+   "Հայաստան": "Armenia",
+   "Հնդկաստան": "India",
+   "Ուկրաինա": "Ukraine",
+   "Ռուսաստան": "Russia",
+   "Սիրիա": "Syria",
+   "Վրաստան": "Georgia",
+   "Քաղաքացիություն չունեցողներ": "Stateless"
+  },
   "ethnicity": {
    "Այլ": "Other",
    "Ասորի": "Assyrian",
@@ -104,6 +117,37 @@
    "Ռուս": "Russian",
    "Վրացի": "Georgian",
    "Քուրդ": "Kurd"
+  },
+  "place_of_birth": {
+   "ԱՄՆ": "United States",
+   "Ադրբեջան": "Azerbaijan",
+   "Այլ": "Other",
+   "Արագածոտն": "Aragatsotn",
+   "Արարատ": "Ararat",
+   "Արմավիր": "Armavir",
+   "Գեղարքունիք": "Gegharkunik",
+   "Գերմանիա": "Germany",
+   "Թուրքիա": "Turkey",
+   "Թուրքմենիա": "Turkmenistan",
+   "Իրան": "Iran",
+   "Լիբանան": "Lebanon",
+   "Լոռի": "Lori",
+   "Ծննդավայրը` Լեռնային Ղարաբաղի Հանրապետություն": "Nagorno Karabakh",
+   "Ծննդավայրը` Լեռնային Ղարաբաղի հանրապետություն": "Nagorno Karabakh",
+   "Կոտայք": "Kotayk",
+   "Հնդկաստան": "India",
+   "Հունաստան": "Greece",
+   "Ղազախստան": "Kazakhstan",
+   "Շիրակ": "Shirak",
+   "Ուզբեկստան": "Uzbekistan",
+   "Ուկրաինա": "Ukraine",
+   "Ռուսաստան": "Russia",
+   "Սիրիա": "Syria",
+   "Սյունիք": "Syunik",
+   "Վայոց ձոր": "Vayots Dzor",
+   "Վրաստան": "Georgia",
+   "Տավուշ": "Tavush",
+   "ք. Երևան": "Yerevan"
   },
   "religion": {
    "Այլ": "Other religious groups",

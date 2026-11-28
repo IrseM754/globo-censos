@@ -227,6 +227,43 @@ andorra/estadistica_poblacio:
     original: PORTUGAL
     status: ok
 armenia/armstat_census2022:
+  citizenship_country:
+  - en: Not published (published total minus the listed citizenships)
+    original: Not published (published total minus the listed citizenships)
+    status: ok
+  - en: United States
+    original: ԱՄՆ
+    status: ok
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Iran
+    original: Իրան
+    status: ok
+  - en: Lebanon
+    original: Լիբանան
+    status: ok
+  - en: Armenia
+    original: Հայաստան
+    status: ok
+  - en: India
+    original: Հնդկաստան
+    status: ok
+  - en: Ukraine
+    original: Ուկրաինա
+    status: ok
+  - en: Russia
+    original: Ռուսաստան
+    status: ok
+  - en: Syria
+    original: Սիրիա
+    status: ok
+  - en: Georgia
+    original: Վրաստան
+    status: ok
+  - en: Stateless
+    original: Քաղաքացիություն չունեցողներ
+    status: ok
   ethnicity:
   - en: Other
     original: Այլ
@@ -263,6 +300,97 @@ armenia/armstat_census2022:
     status: ok
   - en: Kurd
     original: Քուրդ
+    status: ok
+  place_of_birth:
+  - en: 'Not published (born in another country: published subtotal minus the listed countries)'
+    original: 'Not published (born in another country: published subtotal minus the listed countries)'
+    status: ok
+  - en: United States
+    original: ԱՄՆ
+    status: ok
+  - en: Azerbaijan
+    original: Ադրբեջան
+    status: ok
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Aragatsotn
+    original: Արագածոտն
+    status: ok
+  - en: Ararat
+    original: Արարատ
+    status: ok
+  - en: Armavir
+    original: Արմավիր
+    status: ok
+  - en: Gegharkunik
+    original: Գեղարքունիք
+    status: ok
+  - en: Germany
+    original: Գերմանիա
+    status: ok
+  - en: Turkey
+    original: Թուրքիա
+    status: ok
+  - en: Turkmenistan
+    original: Թուրքմենիա
+    status: ok
+  - en: Iran
+    original: Իրան
+    status: ok
+  - en: Lebanon
+    original: Լիբանան
+    status: ok
+  - en: Lori
+    original: Լոռի
+    status: ok
+  - en: Nagorno Karabakh
+    original: Ծննդավայրը` Լեռնային Ղարաբաղի Հանրապետություն
+    status: ok
+  - en: Nagorno Karabakh
+    original: Ծննդավայրը` Լեռնային Ղարաբաղի հանրապետություն
+    status: ok
+  - en: Kotayk
+    original: Կոտայք
+    status: ok
+  - en: India
+    original: Հնդկաստան
+    status: ok
+  - en: Greece
+    original: Հունաստան
+    status: ok
+  - en: Kazakhstan
+    original: Ղազախստան
+    status: ok
+  - en: Shirak
+    original: Շիրակ
+    status: ok
+  - en: Uzbekistan
+    original: Ուզբեկստան
+    status: ok
+  - en: Ukraine
+    original: Ուկրաինա
+    status: ok
+  - en: Russia
+    original: Ռուսաստան
+    status: ok
+  - en: Syria
+    original: Սիրիա
+    status: ok
+  - en: Syunik
+    original: Սյունիք
+    status: ok
+  - en: Vayots Dzor
+    original: Վայոց ձոր
+    status: ok
+  - en: Georgia
+    original: Վրաստան
+    status: ok
+  - en: Tavush
+    original: Տավուշ
+    status: ok
+  - en: Yerevan
+    original: ք. Երևան
     status: ok
   religion:
   - en: Other religious groups

@@ -453,7 +453,7 @@ candidates:
     modes: [ethnicity, nationality, language, religion]
     source: "Statistical Committee of the Republic of Armenia (Armstat), 2022 Population Census stays the newest breakdown"
     status: none-newer
-    searched: "2026-11-27: Armstat publications list (armstat.am/en/?nid=82): the newest demographic releases (permanent population on 1 Jan, 1 Apr, 1 Jul and 1 Oct 2026; age and sex by marz 2012-2022 recalculated on the 2022 census; Social Situation of RA in 2025) give totals, age and sex only, with no ethnicity, citizenship, language or religion. The Migration and Citizenship Service only reports residence statuses granted in a period (flows, by citizenship, nationwide), no stock of foreign residents. Ethnicity and religion by marz from the 2022 census are on the map"
+    searched: "2026-11-27: Armstat publications list (armstat.am/en/?nid=82): the newest demographic releases (permanent population on 1 Jan, 1 Apr, 1 Jul and 1 Oct 2026; age and sex by marz 2012-2022 recalculated on the 2022 census; Social Situation of RA in 2025) give totals, age and sex only, with no ethnicity, citizenship, language or religion. The Migration and Citizenship Service only reports residence statuses granted in a period (flows, by citizenship, nationwide), no stock of foreign residents. Ethnicity, religion and (since 2026-11-28) citizenship by marz from the 2022 census are on the map"
   - country: AM
     modes: [birthplace]
     source: "Armstat, Migration Snapshot of the Republic of Armenia, 2024 (Integrated Living Conditions Survey 2024, Table 5: permanent resident population by country of birth, grouped)"
@@ -462,7 +462,7 @@ candidates:
     published: 2026
     level: country only; survey (5 184 households, weighted), 10 published groups including 'Karabakh' and sub-rows for Yerevan / marzes
     status: todo
-    searched: "2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Country of birth from the 2022 census is not on the map yet (PROGRESS.md U3 Armenia)"
+    searched: "2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Place of birth and citizenship by marz from the 2022 census are on the map since 2026-11-28 (section 6 of each marz publication)"
   - country: GE
     modes: [birthplace, ethnicity, nationality, language, religion]
     source: "National Statistics Office of Georgia (Geostat), 2024 Population and Agricultural Census stays the newest breakdown"

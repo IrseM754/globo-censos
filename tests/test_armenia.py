@@ -62,9 +62,54 @@ def test_processed():
     df = schema.coerce(schema.read_table(PROCESSED))
     cat = pd.read_csv(CATALOG, dtype=str)
     assert set(df["region_id"]) == set(cat["region_id"])
-    assert set(zip(df["layer"], df["variable"])) == {("culture", "ethnicity"), ("religion", "religion")}
+    assert set(zip(df["layer"], df["variable"])) == {("culture", "ethnicity"), ("religion", "religion"),
+                                                     ("culture", "place_of_birth"), ("culture", "citizenship_country")}
+    nd = df[df["category"] == schema.NO_DATA_CATEGORY]
+    assert set(zip(nd["region_id"], nd["variable"])) == {("AM02", "citizenship_country")}   # Aragatsotn: no table
+    df = df[df["category"] != schema.NO_DATA_CATEGORY]
     totals = df.groupby(["region_id", "variable"])["value"].sum().unstack()
-    # both modes add up to the same permanent population of each unit, and to Armenia's 2 932 731
+    # every mode adds up to the same permanent population of each unit, and to Armenia's 2 932 731
     assert (totals["ethnicity"] == totals["religion"]).all()
+    assert (totals["ethnicity"] == totals["place_of_birth"]).all()
+    cit = totals["citizenship_country"].dropna()
+    assert (cit == totals.loc[cit.index, "ethnicity"]).all() and len(cit) == 10
     assert totals["ethnicity"].sum() == 2932731
     assert (df.groupby(["region_id", "variable"])["share"].sum() - 1).abs().max() < 1e-9
+    # the published subtotals never appear as categories
+    assert not df["category"].isin([ta.BIRTH_RA, ta.BIRTH_ABROAD]).any()
+
+
+T63 = [
+    ("Աղյուսակ 6.3 Բնակչությունն ըստ ծննդավայրի", None),
+    ("Լոռու մարզ", 100),
+    (ta.BIRTH_RA, 80),
+    *[(f"marz {i}", 70 if i == 0 else 1) for i in range(11)],
+    ("Ծննդավայրը` Լեռնային Ղարաբաղի հանրապետություն", 5),
+    (ta.BIRTH_ABROAD, 15),
+    ("Ռուսաստան", 10),
+    ("Այլ", 3),
+]
+T62 = [
+    ("Լոռու մարզի բնակչությունն ըստ քաղաքացիության երկրի", 100),
+    ("Հայաստան", 95),
+    ("Ռուսաստան", 4),
+    ("Ծննդյան օրվանից տվյալ բնակավայրում անընդհատ բնակվող բնակչություն", 50),
+    ("Հայաստան", 50),
+]
+
+
+def test_birthplace():
+    unit, total, items = ta.birthplace(T63)
+    assert unit == "Լոռու մարզ" and total == 100
+    assert [r for r, *_ in items].count("ra") == 11 and items[11][0] == "karabakh"
+    # the listed countries add up to 13 of the published 15: the difference is the "Not published" residual
+    assert items[-1] == ("abroad", ta.NOT_PUBLISHED_ABROAD, 2)
+    with pytest.raises(ValueError):
+        ta.birthplace(T63[:3] + T63[4:])   # a marz missing: unexpected layout
+
+
+def test_citizenship():
+    unit, total, items = ta.citizenship(T62)
+    assert total == 100
+    # stops at the next block; 1 person short of the total -> "Not published"
+    assert items == [("Հայաստան", 95), ("Ռուսաստան", 4), (ta.NOT_PUBLISHED_CITIZENSHIP, 1)]
