@@ -1132,3 +1132,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c sin `[ ]`/`[~]` libres (Italia ATASCADA; Reino Unido, Bélgica, Alemania, Noruega, Malta y F2 pendientes de preguntas); Fase 5 (Rusia, Andorra) ATASCADAS.
 - **Rusia (Q49)** no reintentada: el último intento fue a las 06:05 y la tarea pide días distintos. **U6** no intentada: `web-dev` ya se denegó dos veces esta noche (no se insiste). Despliegue: preparación hecha, publicar exige al usuario.
 - El resumen de la noche ya se envió a las 06:10; no se repite.
+
+### 2026-11-28 07:05 → 07:08 — turno nocturno (tarea programada) · sin tareas hechas
+- Sin respuestas nuevas en QUESTIONS.md (último cambio 05:00). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c sin `[ ]`/`[~]` libres (Italia ATASCADA; Reino Unido Q62, Bélgica Q63 y el resto pendientes de preguntas); Fase 5 (Rusia, Andorra) ATASCADAS; Ucrania ciudadanía (Q72) BLOQUEADA.
+- **Rusia (Q49)** no reintentada (última prueba 06:05; la tarea pide días distintos). **U6** no intentada (`web-dev` denegado dos veces esta noche). Despliegue: preparación hecha, publicar exige al usuario.
+- El resumen de la noche ya se envió a las 06:10; no se repite.
