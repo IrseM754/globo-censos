@@ -8,9 +8,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 49 | 2001 | 2026 |
+| Country of birth | 50 | 2001 | 2026 |
 | Ethnicity | 28 | 2001 | 2026 |
-| Nationality | 46 | 2011 | 2026 |
+| Nationality | 47 | 2011 | 2026 |
 | Language | 31 | 2001 | 2025 |
 | Religion | 28 | 2002 | 2025 |
 
@@ -124,7 +124,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FR | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (26), NUTS3 (100) | `europa/eurostat_cens_21ctz_r3` |
 | FR | Nationality | *variant* | `citizenship` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | LAU (34841) | `france/insee_rp2023` |
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (7), NUTS3 (52) | `france/insee_rp2023` |
+| GE | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
 | GE | Ethnicity | **main** | `ethnicity` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Nationality | **main** | `citizenship_country` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
 | GE | Language | **main** | `mother_tongue` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
 | GE | Religion | **main** | `religion` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
 | GG | Country of birth | **main** | `country_of_birth` | 2023 | population register, 31 Mar | island (1) | `guernsey/ecensus` |
@@ -324,7 +326,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FI | Ethnicity |
 | FO | Ethnicity, Religion |
 | FR | Ethnicity, Language, Religion |
-| GE | Country of birth, Nationality |
 | GG | Ethnicity, Nationality, Language, Religion |
 | GI | Ethnicity |
 | GL | Ethnicity, Nationality, Language, Religion |
@@ -376,7 +377,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FI | Country of birth, Nationality, Language, Religion | [Statistics Finland StatFin vaerak 11rh, 11rq, 11rl, 11rm, 11rx (population structure, Population Information System)](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak) | 2025-12-31 |  | country, NUTS 3, municipalities (as published per table) | done | StatFin vaerak table list (2026-11-26): every table used ends in 2025 (31 Dec 2025), which is on the map; 31 Dec 2026 is due in spring 2027 |
 | FO | Country of birth, Nationality | [Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026](https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01) | 2026-10-01 |  | whole Faroe Islands only (no sýslur), drawn on a whole-Faroe polygon at the country level (Q69 = 1) | done | 2026-11-26: Hagstova PxWeb API, October 2026 the newest month; the 2011 census stays on the sýslur |
 | FR | Country of birth, Nationality | [INSEE, recensement de la population RP 2023 (Nationalité en 2023, Immigration en 2023, DS_RP_TD_* datasets)](https://www.insee.fr/fr/statistiques/9005345) | 2023-01-01 | 2026-10-20 | country, departments (NUTS 3), communes (French / foreign) | done | INSEE census pages (RP 2023 released 20 October 2026, the newest RP); no register of the population by nationality exists in France |
-| GE | Country of birth, Ethnicity, Nationality, Language, Religion | National Statistics Office of Georgia (Geostat), 2024 Population and Agricultural Census stays the newest breakdown |  |  |  | none-newer | 2026-11-27: Geostat 'Number of Population as of January 1, 2026' (released 24 Apr 2026, downloaded and read): totals by region and urban/rural, age and sex only, based on the 2024 census plus 2025 natural and migration movement; no ethnicity, citizenship, language, religion or country of birth. The statistical population register is only at the roadmap stage (Geostat with UNFPA). Migration figures are yearly flows, not stocks. Ethnicity, mother tongue and religion by region and municipality from the 2024 census are on the map; country of birth and citizenship from that census are not yet (PROGRESS.md U3 Georgia) |
+| GE | Country of birth, Ethnicity, Nationality, Language, Religion | National Statistics Office of Georgia (Geostat), 2024 Population and Agricultural Census stays the newest breakdown |  |  |  | none-newer | 2026-11-27: Geostat 'Number of Population as of January 1, 2026' (released 24 Apr 2026, downloaded and read): totals by region and urban/rural, age and sex only, based on the 2024 census plus 2025 natural and migration movement; no ethnicity, citizenship, language, religion or country of birth. The statistical population register is only at the roadmap stage (Geostat with UNFPA). Migration figures are yearly flows, not stocks. Ethnicity, mother tongue and religion by region and municipality from the 2024 census are on the map; country of birth and citizenship from that census are on the map since 2026-11-28 for the whole of Georgia only (Geostat international-migration tables 1 and 2, country level GEADM2024; Geostat publishes no regional breakdown of them) |
 | GL | Country of birth | [Statistics Greenland, table BEXST8G (population register)](https://bank.stat.gl/pxweb/en/Greenland/Greenland__BE__BE01__BE0125/BEXST8G.px/) | 2026-01-01 |  | municipalities | done | Register figures at 1 Jan 2026 downloaded 2026-11-24 (data/raw/greenland/statgl_bexst8g/SOURCE.md). |
 | HR | Country of birth, Nationality | [Eurostat migr_pop1ctz / migr_pop3ctb, population on 1 January by broad groups only (reporting country, other EU27, non-EU27, stateless, unknown)](https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table) | 2025-01-01 |  | country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q68) | done | 2026-11-26: newest national figures exist only in these groups (see the census entry of this country) |
 | HR | Country of birth, Nationality | DZS, Census of Population 2021 (Eurostat census hub cens_21cob_r3 / cens_21ctz_r3 and DZS census tables) stays the newest breakdown by country |  |  |  | none-newer | 2026-11-26: DZS annual population estimates give counties by sex and age only, no citizenship or country of birth; MUP (Ministry of the Interior) monthly statistics (Oct 2026) count residence-and-work permits issued in the year (flow, top 10 citizenships, by police administration), and its open-data stocks of foreigners by citizenship on data.gov.hr stop at 31 Dec 2020; Eurostat migr_pop1ctz / migr_pop3ctb (1 Jan 2025, updated 19 Nov 2026) give Croatia only in broad groups (reporting country, EU27, non-EU27, stateless, unknown: an exact partition of the total, but no countries). Using those groups is QUESTIONS.md Q68 |

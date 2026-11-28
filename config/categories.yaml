@@ -16633,6 +16633,93 @@ georgia/geostat_census2024:
   - en: Refusal
     original: უარი პასუხზე
     status: ok
+georgia/geostat_census2024_migration:
+  citizenship_country:
+  - en: Azerbaijan
+    original: აზერბაიჯანი
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: Belarus
+    original: ბელარუსი
+    status: ok
+  - en: Turkey
+    original: თურქეთი
+    status: ok
+  - en: India
+    original: ინდოეთი
+    status: ok
+  - en: Jordan
+    original: იორდანია
+    status: ok
+  - en: Iran
+    original: ირანი
+    status: ok
+  - en: Israel
+    original: ისრაელი
+    status: ok
+  - en: Stateless
+    original: მოქალაქეობის არმქონე
+    status: ok
+  - en: Dual citizenship
+    original: ორმაგი მოქალაქეობა
+    status: ok
+  - en: Russia
+    original: რუსეთი
+    status: ok
+  - en: Georgia
+    original: საქართველო
+    status: ok
+  - en: Armenia
+    original: სომხეთი
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Ukraine
+    original: უკრაინა
+    status: ok
+  country_of_birth:
+  - en: Azerbaijan
+    original: აზერბაიჯანი
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: Belarus
+    original: ბელარუსი
+    status: ok
+  - en: Germany
+    original: გერმანია
+    status: ok
+  - en: Turkey
+    original: თურქეთი
+    status: ok
+  - en: India
+    original: ინდოეთი
+    status: ok
+  - en: Iran
+    original: ირანი
+    status: ok
+  - en: Russia
+    original: რუსეთი
+    status: ok
+  - en: Georgia
+    original: საქართველო
+    status: ok
+  - en: Armenia
+    original: სომხეთი
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Ukraine
+    original: უკრაინა
+    status: ok
+  - en: Kazakhstan
+    original: ყაზახეთი
+    status: ok
 gibraltar/census2022:
   citizenship_country:
   - en: Gibraltarian

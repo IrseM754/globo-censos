@@ -1,0 +1,34 @@
+{
+ "citizenship_country": {
+  "აზერბაიჯანი": "Azerbaijan",
+  "არ არის მითითებული": "Not stated",
+  "ბელარუსი": "Belarus",
+  "თურქეთი": "Turkey",
+  "ინდოეთი": "India",
+  "იორდანია": "Jordan",
+  "ირანი": "Iran",
+  "ისრაელი": "Israel",
+  "მოქალაქეობის არმქონე": "Stateless",
+  "ორმაგი მოქალაქეობა": "Dual citizenship",
+  "რუსეთი": "Russia",
+  "საქართველო": "Georgia",
+  "სომხეთი": "Armenia",
+  "სხვა": "Other",
+  "უკრაინა": "Ukraine"
+ },
+ "country_of_birth": {
+  "აზერბაიჯანი": "Azerbaijan",
+  "არ არის მითითებული": "Not stated",
+  "ბელარუსი": "Belarus",
+  "გერმანია": "Germany",
+  "თურქეთი": "Turkey",
+  "ინდოეთი": "India",
+  "ირანი": "Iran",
+  "რუსეთი": "Russia",
+  "საქართველო": "Georgia",
+  "სომხეთი": "Armenia",
+  "სხვა": "Other",
+  "უკრაინა": "Ukraine",
+  "ყაზახეთი": "Kazakhstan"
+ }
+}

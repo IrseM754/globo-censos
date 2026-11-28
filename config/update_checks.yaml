@@ -256,6 +256,10 @@ sources:
     - kind: links   # data-file links of the census results page (a new or corrected table appears here)
       url: https://www.geostat.ge/en/modules/categories/910/demographic-and-social-characteristics
       pattern: '[.]xlsx$'
+  georgia/geostat_census2024_migration:
+    - kind: links   # data-file links of the international-migration page (a new or corrected table appears here)
+      url: https://www.geostat.ge/en/modules/categories/914/international-migration
+      pattern: '[.]xlsx$'
   georgia/geostat_population:
     - kind: links   # the Population page links the 1 January workbook (new release = new media id)
       url: https://www.geostat.ge/en/modules/categories/41/population

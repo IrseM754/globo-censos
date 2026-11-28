@@ -696,6 +696,15 @@
    ]
   },
   "GE": {
+   "birthplace": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "georgia/geostat_census2024_migration",
+     "levels": "NUTS0 (1)"
+    }
+   ],
    "ethnicity": [
     {
      "years": "2024",
@@ -703,6 +712,15 @@
      "variable": "ethnicity",
      "source_id": "georgia/geostat_census2024",
      "levels": "municipality (63), region (11)"
+    }
+   ],
+   "nationality": [
+    {
+     "years": "2024",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "georgia/geostat_census2024_migration",
+     "levels": "NUTS0 (1)"
     }
    ],
    "language": [

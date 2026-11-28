@@ -524,6 +524,27 @@
    "unranked": []
   }
  },
+ "georgia/geostat_census2024_migration": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "საქართველო",
+    "ორმაგი მოქალაქეობა"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "საქართველო"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "gibraltar/census2022": {
   "citizenship_country": {
    "foreign_only": false,

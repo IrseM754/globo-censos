@@ -1,0 +1,33 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,საქართველო,3715227.0,0.9454511816908724,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,რუსეთი,58460.0,0.014876904178842477,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,ინდოეთი,22063.0,0.00561459351518648,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,უკრაინა,14263.0,0.0036296490643658954,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,აზერბაიჯანი,11112.0,0.0028277824022459393,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,სომხეთი,10676.0,0.0027168290970462244,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,თურქეთი,6158.0,0.001567088195917071,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,ბელარუსი,4769.0,0.0012136153956363287,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,ირანი,4460.0,0.0011349810577768978,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,ყაზახეთი,3558.0,0.0009054400456435432,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,გერმანია,2384.0,0.0006066804577892655,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,სხვა,32984.0,0.008393770226393094,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,country_of_birth,არ არის მითითებული,43467.0,0.011061484672284398,georgia/geostat_census2024_migration
+GE12,NUTS0,GEADM2024,2024,culture,country_of_birth,no data,,,georgia/geostat_census2024_migration
+GE48,NUTS0,GEADM2024,2024,culture,country_of_birth,no data,,,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,საქართველო,3766550.0,0.958511861697214,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,რუსეთი,37715.0,0.009597715379833118,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,ინდოეთი,23925.0,0.006088435382805444,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,უკრაინა,11542.0,0.0029372088270988687,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,აზერბაიჯანი,8309.0,0.0021144748002395164,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,სომხეთი,5381.0,0.0013693571910084051,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,თურქეთი,5262.0,0.0013390740641305015,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,ბელარუსი,4473.0,0.0011382892985282655,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,ირანი,4322.0,0.0010998628098008415,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,ისრაელი,3244.0,0.0008255333074951248,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,იორდანია,3037.0,0.00077285593553104,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,სხვა,26647.0,0.0067811301001302685,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,ორმაგი მოქალაქეობა,8865.0,0.0022559657123749324,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,მოქალაქეობის არმქონე,1063.0,0.0002705123014387539,georgia/geostat_census2024_migration
+GE,NUTS0,GEADM2024,2024,culture,citizenship_country,არ არის მითითებული,19246.0,0.0048977231923708914,georgia/geostat_census2024_migration
+GE12,NUTS0,GEADM2024,2024,culture,citizenship_country,no data,,,georgia/geostat_census2024_migration
+GE48,NUTS0,GEADM2024,2024,culture,citizenship_country,no data,,,georgia/geostat_census2024_migration

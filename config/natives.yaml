@@ -202,6 +202,9 @@ sources:
                "born in the country with one parent born in another country",
                "born in the country with both parents born in another country"]
     citizenship_country: {native: ["Republic of Moldova", "Republic of Moldova and another country"]}
+  georgia/geostat_census2024_migration:   # 2024 census, whole of Georgia (occupied territories not enumerated)
+    country_of_birth: {native: ["საქართველო"]}
+    citizenship_country: {native: ["საქართველო", "ორმაგი მოქალაქეობა"]}   # dual citizenship = native, as in Moldova
   faroe/hagstova_register:   # monthly register, whole Faroe Islands (Q69); Faroese hold Danish citizenship
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Denmark"]}
