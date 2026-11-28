@@ -13,9 +13,9 @@ Written only where it is newer and nothing national is: for each country code of
     gets the same figure (same territory, as for Luxembourg); nothing is ever split between regions;
   - any (boundary_version, region_id) already given by a national population file of data/processed/population/
     (all files except the europa_* fallbacks and this one) is skipped, so national figures always win.
-On 2026-11-28 this gives Belgium, Greece, Cyprus, Malta and Serbia at 1 January 2026 (their national offices'
-newer files could not be read: Statbel and Malta's NSO refuse scripts, ELSTAT publishes no newer regional stock,
-Serbia's site answers 403), and Bosnia and Herzegovina as a whole (BA, which no national file covers: its three
+On 2026-11-28 this gives Belgium, Greece, Cyprus and Malta at 1 January 2026 (their national offices' newer files
+could not be read: Statbel and Malta's NSO refuse scripts, ELSTAT publishes no newer regional stock; Serbia is
+covered by population_rzs_serbia.py), and Bosnia and Herzegovina as a whole (BA, which no national file covers: its three
 units have their own figures from BHAS, FZS and RZS, never added up). Re-run after adding a national population
 file.
 Check: Italy's demo_gind 2026 equals ISTAT's POSAS total (58 942 828), as a consistency test (tests).

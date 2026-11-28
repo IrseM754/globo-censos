@@ -588,3 +588,5 @@ sources:
   italia/istat_posas:   # the POS page links the newest year's zips (POSAS_<year>_it_*.zip); the http probe catches corrections
     - {kind: links, url: "https://demo.istat.it/app/?i=POS&l=it", pattern: 'POSAS_\d{4}_it_Comuni\.zip', note: new ISTAT population at 1 January}
     - {kind: http, url: "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"}
+  srbija/rzs_population:   # the database page shows the table's last update and its newest period
+    - {kind: text, url: "https://data.stat.gov.rs/Home/Result/18010403?languageCode=en-US", pattern: 'Last updated on:\s*[0-9/]+', note: new SORS population estimates (table 18010403)}
