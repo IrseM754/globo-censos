@@ -1127,3 +1127,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Rusia (Q49)**: reintento del Internet Archive; web.archive.org sigue cortando la conexión (https: exit 35; http: respuesta vacía, exit 52). Sin cambios.
 - **U6 señales visuales**: no intentada; `web-dev` se denegó dos veces esta noche (no se insiste).
 - Siguiente libre: ninguna `[ ]` que se pueda hacer sin navegador ni respuestas (U6 necesita la vista previa; reintento de Rusia otro día). Resumen de la noche enviado por notify.ps1.
+
+### 2026-11-28 06:35 → 06:40 — turno nocturno (tarea programada) · sin tareas hechas
+- Sin respuestas nuevas en QUESTIONS.md. Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c sin `[ ]`/`[~]` libres (Italia ATASCADA; Reino Unido, Bélgica, Alemania, Noruega, Malta y F2 pendientes de preguntas); Fase 5 (Rusia, Andorra) ATASCADAS.
+- **Rusia (Q49)** no reintentada: el último intento fue a las 06:05 y la tarea pide días distintos. **U6** no intentada: `web-dev` ya se denegó dos veces esta noche (no se insiste). Despliegue: preparación hecha, publicar exige al usuario.
+- El resumen de la noche ya se envió a las 06:10; no se repite.
