@@ -238,3 +238,5 @@ data/raw/bih/fzs_population/*.xls
 # pipeline/download_bhas_brcko_population.py (no open licence stated by BHAS)
 data/raw/bih/bhas_brcko_population/*.pdf
 data/raw/severna_makedonija/makstat_population/*.json
+# pipeline/download_instat_population.py (INSTAT licence unclear, as the census tables)
+data/raw/albania/instat_population/*.xlsx
