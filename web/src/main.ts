@@ -34,6 +34,7 @@ import { versionFor } from "./versions";
 import { resolveKeys } from "./unified";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
+import { detectSoftwareRendering } from "./gpu";
 import { OUTLINE_MINZOOM, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
@@ -87,6 +88,35 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, text?: string, cls?: 
 }
 
 /** An icon-only button with an accessible name (and the same text as hover hint). */
+/**
+ * Notice when the browser draws WebGL without the graphics card (gpu.ts): the map is then slow whatever the page
+ * does, and the visitor can fix it in the browser settings. Dismissing it is remembered in this browser only.
+ */
+const SOFTWARE_NOTICE_KEY = "orbis.softwareNoticeDismissed";
+function showSoftwareNotice(): void {
+  try {
+    if (localStorage.getItem(SOFTWARE_NOTICE_KEY) === "1") return;
+  } catch {
+    // storage blocked: show it
+  }
+  if (!detectSoftwareRendering()) return;
+  const box = el("div", undefined, "sw-notice glass");
+  box.setAttribute("role", "status");
+  const text = el("div");
+  text.append(el("strong", t("notice.software.title")), el("p", t("notice.software.body")));
+  const close = iconButton("close", t("notice.dismiss"), "icon-btn");
+  close.addEventListener("click", () => {
+    box.remove();
+    try {
+      localStorage.setItem(SOFTWARE_NOTICE_KEY, "1");
+    } catch {
+      // not remembered: it shows again next time
+    }
+  });
+  box.append(text, close);
+  document.body.append(box);
+}
+
 function iconButton(name: IconName, label: string, cls: string): HTMLButtonElement {
   const b = el("button", undefined, cls);
   b.type = "button";
@@ -1242,6 +1272,7 @@ map.on("load", async () => {
   buildTopBar();
   buildModeRail();
   buildLegendCard();
+  showSoftwareNotice();
   await loadLevel(currentLevel);
   map.once("idle", () => void prefetchOtherKinds());
   if (PERF) {
