@@ -39,3 +39,20 @@ def test_municipalities_must_add_up_within_tolerance():
 def test_name_out_of_order_fails():
     with pytest.raises(SystemExit):
         xk.parse(_ds(labels=("Gjakovë", "Deçan", "Zveçan", "Total")), UNITS)
+
+
+def test_nuts3_are_sums_of_whole_municipalities():
+    df = xk.parse(_ds(), UNITS)
+    n3 = xk.nuts3_rows(df, {"XK_01": "XK003", "XK_02": "XK007", "XK_03": "XK003"})
+    got = {r.region_id: r.population for r in n3.itertuples()}
+    assert got == {"XK003": 150, "XK007": 200}
+    assert set(n3["level"]) == {"NUTS3"} and set(n3["boundary_version"]) == {"NUTS2024"}
+    assert set(n3["year"]) == {2025}
+    with pytest.raises(SystemExit):
+        xk.nuts3_rows(df, {"XK_01": "XK003"})
+
+
+def test_real_correspondence_covers_every_municipality():
+    corr = xk.correspondence()
+    assert set(corr) == set(xk.catalog())
+    assert set(corr.values()) == {f"XK00{i}" for i in range(1, 8)}

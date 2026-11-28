@@ -13,7 +13,10 @@ Geography: the 38 municipalities -> XKMUN2017 `XK_<nn>` (the KAS item order = th
 transform_kas_kosovo.py; each position is checked against the geometry name, NAME_ALIASES for spelling); the
 KOSOVA row -> NUTS 2024 `XK` (NUTS0) and `XK00` (NUTS2), the same territory, as the census. The municipalities add
 up to the KOSOVA row only within a few persons (independent rounding of the estimates; checked, tolerance
-TOLERANCE); the published figures are written as they are.
+TOLERANCE); the published figures are written as they are. KAS publishes no figure for the 7 NUTS 2024 regions
+(XK001-XK007, the level the census uses for "Regions"): their population is the sum of the published figures of
+their municipalities with data/boundaries/XKMUN2017.nuts2024.csv, the same assignment transform_kas_kosovo.py uses to
+sum the census (same source and date; only totals of whole municipalities are added, nothing is split).
 
 Licence: none stated by KAS (as for the census tables, download_kas_kosovo.py): the raw extract is NOT versioned;
 the figures are shown citing KAS.
@@ -21,6 +24,7 @@ the figures are shown citing KAS.
 Writes:
   data/raw/kosovo/kas_population/tab03_<year>.json (not versioned) + SOURCE.md
   data/processed/population/kosovo_kas_population.csv   region_id, level, boundary_version, year, population, source_id
+                                                       (KOSOVA as NUTS0/NUTS2, 7 NUTS3 sums, 38 municipalities)
 
 Usage:
   .venv\Scripts\python.exe pipeline/download_kas_population.py [--offline]
@@ -67,7 +71,9 @@ SOURCE_MD = """# KAS — estimated population of Kosovo by municipality, 31 Dece
 - **Variable**: total population. Shown as the region's total population in the tooltip and panel (Phase 0c F2,
   QUESTIONS.md Q58.3), never mixed with the shares of the map modes.
 - **Geography**: 38 municipalities -> XKMUN2017; KOSOVA -> NUTS 2024 XK and XK00. The municipalities add up to the
-  KOSOVA row within {tol} persons (independent rounding; checked).
+  KOSOVA row within {tol} persons (independent rounding; checked). KAS publishes no figure for the 7 NUTS 2024
+  regions (XK001-XK007): their population is the sum of their municipalities' published figures, with the
+  assignment of `data/boundaries/XKMUN2017.nuts2024.csv` (the one used to sum the census 2024 tables).
 - **File**: `{file}` ({size} bytes, SHA-256 {sha}).
 - **Reproduce**: `pipeline/download_kas_population.py` → `data/processed/population/kosovo_kas_population.csv`.
 """
@@ -145,6 +151,26 @@ def parse(ds: dict, units: dict[str, str]) -> pd.DataFrame:
     return df[POP_COLUMNS]
 
 
+def nuts3_rows(df: pd.DataFrame, corr: dict[str, str]) -> pd.DataFrame:
+    """The 7 NUTS 2024 regions as sums of the published municipality figures (KAS has no regional figure)."""
+    mun = df[df["level"] == "municipality"]
+    missing = sorted(set(mun["region_id"]) - set(corr))
+    if missing:
+        raise SystemExit(f"municipalities without NUTS3: {missing}")
+    sums = mun.groupby(mun["region_id"].map(corr))["population"].sum()
+    out = pd.DataFrame({"region_id": sums.index, "level": "NUTS3", "boundary_version": "NUTS2024",
+                        "population": sums.values.astype(int)})
+    out["year"] = df["year"].iloc[0]
+    out["source_id"] = SOURCE_ID
+    return out[POP_COLUMNS]
+
+
+def correspondence() -> dict[str, str]:
+    """{XK_<nn>: NUTS3 2024 code} (XKMUN2017.nuts2024.csv, as in transform_kas_kosovo.py)."""
+    corr = pd.read_csv(schema.BOUNDARIES_DIR / "XKMUN2017.nuts2024.csv", dtype=str)
+    return dict(zip(corr["region_id"], corr["nuts3"]))
+
+
 def main(argv: list[str]) -> int:
     if "--offline" in argv:
         files = sorted(RAW.glob("tab03_*.json"))
@@ -155,6 +181,8 @@ def main(argv: list[str]) -> int:
     else:
         path = download()
     df = parse(json.loads(path.read_bytes().decode("utf-8-sig")), catalog())
+    country, mun = df[df["level"] != "municipality"], df[df["level"] == "municipality"]
+    df = pd.concat([country, nuts3_rows(df, correspondence()), mun], ignore_index=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
     print(f"{OUT.relative_to(schema.ROOT)}: {len(df)} units, 31 Dec {df['year'].iloc[0]}, "

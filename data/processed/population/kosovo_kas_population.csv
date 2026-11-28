@@ -1,6 +1,13 @@
 region_id,level,boundary_version,year,population,source_id
 XK,NUTS0,NUTS2024,2025,1582322,kosovo/kas_population
 XK00,NUTS2,NUTS2024,2025,1582322,kosovo/kas_population
+XK001,NUTS3,NUTS2024,2025,511281,kosovo/kas_population
+XK002,NUTS3,NUTS2024,2025,186510,kosovo/kas_population
+XK003,NUTS3,NUTS2024,2025,169165,kosovo/kas_population
+XK004,NUTS3,NUTS2024,2025,224038,kosovo/kas_population
+XK005,NUTS3,NUTS2024,2025,180291,kosovo/kas_population
+XK006,NUTS3,NUTS2024,2025,150451,kosovo/kas_population
+XK007,NUTS3,NUTS2024,2025,160584,kosovo/kas_population
 XK_01,municipality,XKMUN2017,2025,27201,kosovo/kas_population
 XK_02,municipality,XKMUN2017,2025,76598,kosovo/kas_population
 XK_03,municipality,XKMUN2017,2025,45881,kosovo/kas_population
