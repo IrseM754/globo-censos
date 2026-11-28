@@ -240,3 +240,5 @@ data/raw/bih/bhas_brcko_population/*.pdf
 data/raw/severna_makedonija/makstat_population/*.json
 # pipeline/download_instat_population.py (INSTAT licence unclear, as the census tables)
 data/raw/albania/instat_population/*.xlsx
+# pipeline/download_monstat_population.py (no reuse licence stated by MONSTAT, Q14 = B)
+data/raw/crna_gora/monstat_population/*.xlsx
