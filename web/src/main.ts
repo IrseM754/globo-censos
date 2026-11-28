@@ -75,6 +75,7 @@ detailBox.setAttribute("aria-label", t("a11y.detail"));
 detailBox.tabIndex = -1;
 
 const SMALL_SCREEN = window.matchMedia("(max-width: 640px)");
+const NO_HOVER = window.matchMedia("(hover: none)");
 
 /** Element creation helper: tag, optional text and class. */
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, text?: string, cls?: string): HTMLElementTagNameMap[K] {
@@ -487,6 +488,14 @@ function buildTopBar(): void {
     });
     levels.append(b);
   }
+  // Small screens scroll the level buttons sideways: fade the edge that has more buttons behind it.
+  const edges = (): void => {
+    levels.classList.toggle("more-right", levels.scrollLeft + levels.clientWidth < levels.scrollWidth - 2);
+    levels.classList.toggle("more-left", levels.scrollLeft > 2);
+  };
+  levels.addEventListener("scroll", edges, { passive: true });
+  window.addEventListener("resize", edges);
+  requestAnimationFrame(edges);
   const help = el("p", t("levels.help"), "sr-only");
   help.id = "levels-help";
 
@@ -1019,6 +1028,9 @@ map.on("load", async () => {
     hover.setLngLat(at).setDOMContent(box).addTo(map);
   };
   map.on("mousemove", (e) => {
+    // Touch-only screens: a tap opens the region panel (same details, year and source), so no hover tooltip
+    // is left floating over the map behind it.
+    if (NO_HOVER.matches) return;
     const hit = regionAt(e.point);
     const world = hit ? undefined : worldAt(e.point);
     const props = hit?.props ?? world?.properties;
