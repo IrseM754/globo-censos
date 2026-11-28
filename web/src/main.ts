@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type MapGeoJSONFeature, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type MapGeoJSONFeature, type MapMouseEvent, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -34,7 +34,7 @@ import { versionFor } from "./versions";
 import { resolveKeys } from "./unified";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
-import { regionOutlinePaint, worldOutlinePaint } from "./outline";
+import { OUTLINE_MINZOOM, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { hasNonNativeView, mix, nativeSpec, nonNativePaint, rampPosition } from "./nonnative";
@@ -54,7 +54,7 @@ import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPer
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
 import { formatYearSpan, yearSpan } from "./years";
-import { populationLine, populationOf, populationWhen } from "./population";
+import { formatCount, populationLine, populationOf, populationWhen } from "./population";
 import type { ModeKind } from "./modes";
 
 document.title = t("app.title");
@@ -224,12 +224,15 @@ interface DrawnLayer {
   hatchSig?: string;
   /** Features that have a feature-state entry in the fill / hatch source (see applyPaint). */
   stateSet?: { fill: Uint8Array; hatch: Uint8Array };
+  /** Whether its sources and layers are on the map (only while it draws at least one feature, see syncLayer). */
+  onMap?: boolean;
 }
 // R6 measurements: with ?perf in the URL, timings go to the console and window.measureFps() is available.
 const PERF = new URLSearchParams(location.search).has("perf");
 if (PERF) (window as unknown as { perfMap: MapLibreMap }).perfMap = map;
 const SOURCE_TITLES = new Map((sourcesData as SourcesFile).data_sources.map((s) => [s.source_id, s.title]));
 let drawn: DrawnLayer[] = [];
+if (PERF) (window as unknown as { perfDrawn: () => DrawnLayer[] }).perfDrawn = () => drawn;
 const registered = new Set<string>();
 
 function ensurePattern(id: string, color: string, level: number): void {
@@ -250,7 +253,8 @@ function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
     // The outlines of finer levels drawn above would cover the selected region's light outline on shared borders:
     // bring its level's outline layer to the top (draw order only, the tiles are not parsed again). The hover
     // outline does not move layers, so it never covers the selection.
-    if (key === "sel" && map.getStyle().layers.at(-1)?.id !== `${next.source}-outline`) map.moveLayer(`${next.source}-outline`);
+    // (getLayersOrder: ids only; getStyle() would serialize the whole style on every click.)
+    if (key === "sel" && map.getLayersOrder().at(-1) !== `${next.source}-outline`) map.moveLayer(`${next.source}-outline`);
   }
   return next;
 }
@@ -345,7 +349,7 @@ function repaint(): void {
     const tp = performance.now();
     const next = paintLayer(d);
     tPaint += performance.now() - tp;
-    changed += applyPaint(d, next);
+    changed += syncLayer(d, next);
   }
   if (PERF) {
     const total = performance.now() - t0;
@@ -426,7 +430,9 @@ function addRegionLayers(d: DrawnLayer): void {
     type: "fill",
     source: id,
     "source-layer": TILE_LAYER,
-    paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "fill"], "rgba(0,0,0,0)"]] },
+    // fill-antialias off: the antialiased edge is a second pass along every polygon border, undrawn (transparent)
+    // features included; the outline layer above draws the borders anyway (GPU cost, 2026-11-28).
+    paint: { "fill-color": ["to-color", ["coalesce", ["feature-state", "fill"], "rgba(0,0,0,0)"]], "fill-antialias": false },
   }, below);
   // The paint (feature-state, hatch expressions) goes in before the hatch layer exists, so its first layout
   // already has the right filter and the tiles are parsed once.
@@ -444,10 +450,47 @@ function addRegionLayers(d: DrawnLayer): void {
     paint: {
       "fill-pattern": (ex.pattern || NODATA_PATTERN_ID) as ExpressionSpecification,
       "fill-opacity": ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]],
+      "fill-antialias": false,
     },
   }, below);
-  map.addLayer({ id: `${id}-outline`, type: "line", source: id, "source-layer": TILE_LAYER, paint: regionOutlinePaint(true) });
+  map.addLayer({
+    id: `${id}-outline`,
+    type: "line",
+    source: id,
+    "source-layer": TILE_LAYER,
+    minzoom: OUTLINE_MINZOOM[d.spec.level.id] ?? 0,
+    paint: regionOutlinePaint(true),
+  });
   applyPaint(d, next);
+}
+
+/**
+ * Performance: a level that draws no feature in the current mode is not on the map at all. In "Newest data" up to
+ * ten levels are stacked, and several draw nothing in a mode (U.S. states, U.K. ITL 1; Europe's ~86 000
+ * municipalities in Ethnicity and Religion), yet their tiles were fetched, parsed and drawn (transparent) every frame.
+ * Adding a level back costs only its tiles in view, as when changing level. Returns the features whose paint changed.
+ */
+function syncLayer(d: DrawnLayer, next: FeaturePaint[]): number {
+  const draws = next.some((p) => p.v === 1 || p.hatchOpacity > 0);
+  if (draws && !d.onMap) {
+    d.state = next;
+    addRegionLayers(d);
+    d.onMap = true;
+    return next.length;
+  }
+  if (!draws) {
+    if (d.onMap) {
+      removeRegionLayers(d);
+      if (selected?.source === d.id) selected = null;
+      if (hovered?.source === d.id) hovered = null;
+    }
+    d.onMap = false;
+    d.state = [];
+    d.stateSet = undefined;
+    d.hatchSig = undefined;
+    return 0;
+  }
+  return applyPaint(d, next);
 }
 
 function removeRegionLayers(d: DrawnLayer): void {
@@ -482,10 +525,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
     keys: [] as (string | null)[],
   }));
   resolveAll();
-  for (const d of drawn) {
-    d.state = paintLayer(d);
-    addRegionLayers(d);
-  }
+  for (const d of drawn) syncLayer(d, paintLayer(d));
   if (PERF) {
     map.once("idle", () =>
       console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
@@ -963,7 +1003,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(pop.sourceId)}`);
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noopener");
-    dd.append(`${pop.value.toLocaleString("en-US")} (`, link, ")");
+    dd.append(`${formatCount(pop.value)} (`, link, ")");
   }
   if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
   if (model.sourceId) {
@@ -1022,20 +1062,30 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   box.focus({ preventScroll: true });
 }
 
-/** Topmost data region under a point (Europe's municipalities above NUTS 3), with its layer. */
+// Layer of the last region found: the next lookup (the pointer has usually moved a few pixels) tries it alone first.
+let lastHitLayer: DrawnLayer | null = null;
+/** Data region drawn under a point, with its layer. */
 function regionAt(point: { x: number; y: number }): { id: number; props: Record<string, unknown>; layer: DrawnLayer } | null {
-  const ids = drawn.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
   // Features not drawn in the current mode stay in the tiles (transparent, feature-state): skip them.
-  const drawnHit = (f: MapGeoJSONFeature) => {
-    const l = drawn.find((d) => f.layer.id === `${d.id}-fill`);
-    return l && typeof f.id === "number" && l.keys[f.id] != null ? l : undefined;
+  const find = (layers: DrawnLayer[]) => {
+    const ids = layers.map((d) => `${d.id}-fill`).filter((id) => map.getLayer(id));
+    if (!ids.length) return null;
+    for (const f of map.queryRenderedFeatures([point.x, point.y], { layers: ids })) {
+      const l = layers.find((d) => f.layer.id === `${d.id}-fill`);
+      if (!l || typeof f.id !== "number" || l.keys[f.id] == null) continue;
+      // Full properties (names, breakdowns) stay on the main thread (R6).
+      const props = l.data.split.payloads[f.id];
+      if (props) return { id: f.id, props, layer: l };
+    }
+    return null;
   };
-  const hit = ids.length ? map.queryRenderedFeatures([point.x, point.y], { layers: ids }).find(drawnHit) : undefined;
-  const layer = hit && drawnHit(hit);
-  if (!hit || !layer || typeof hit.id !== "number") return null;
-  // Full properties (names, breakdowns) stay on the main thread (R6).
-  const props = layer.data.split.payloads[hit.id];
-  return props ? { id: hit.id, props, layer } : null;
+  // Performance: "Newest data" draws up to five levels per area; querying them all decodes every candidate
+  // feature of every level. Drawn regions of different layers never overlap, so a hit in the last layer is the
+  // answer; only a miss queries the other layers.
+  const last = lastHitLayer && drawn.includes(lastHitLayer) ? lastHitLayer : null;
+  const hit = (last && find([last])) ?? find(last ? drawn.filter((d) => d !== last) : drawn);
+  lastHitLayer = hit?.layer ?? lastHitLayer;
+  return hit;
 }
 
 function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
@@ -1112,21 +1162,51 @@ map.on("load", async () => {
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
+  // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";
+  const tipBox = document.createElement("div");
+  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-pop"].map((cls) => {
+    const line = document.createElement("div");
+    line.className = cls;
+    tipBox.append(line);
+    return line;
+  });
+  hover.setDOMContent(tipBox);
   const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0]): void => {
-    const box = document.createElement("div");
-    for (const [cls, text] of lines) {
-      const line = document.createElement("div");
-      line.className = cls;
-      line.textContent = text;
-      box.append(line);
+    for (const line of tipLines) {
+      const text = lines.find(([cls]) => cls === line.className)?.[1];
+      line.textContent = text ?? "";
+      line.hidden = text === undefined;
     }
-    hover.setLngLat(at).setDOMContent(box).addTo(map);
+    hover.setLngLat(at);
+    if (!hover.isOpen()) hover.addTo(map);
   };
+  const clearHover = (): void => {
+    hovered = markFeature(hovered, null, "hover");
+    hoverKey = "";
+    hover.remove();
+  };
+  // Performance: at most one lookup per frame (the latest pointer position; mice report up to 1000 moves/s), and
+  // none while the map is dragged or zoomed (the tooltip would only trail the pointer, and every lookup decodes
+  // tile features on the main thread). The hover comes back with the next move once the map stops.
+  let pendingMove: MapMouseEvent | null = null;
+  map.on("movestart", () => {
+    pendingMove = null;
+    clearHover();
+    map.getCanvas().style.cursor = "";
+  });
   map.on("mousemove", (e) => {
     // Touch-only screens: a tap opens the region panel (same details, year and source), so no hover tooltip
     // is left floating over the map behind it.
-    if (NO_HOVER.matches) return;
+    if (NO_HOVER.matches || map.isMoving()) return;
+    if (pendingMove === null) requestAnimationFrame(() => {
+      const ev = pendingMove;
+      pendingMove = null;
+      if (ev && !map.isMoving()) onHover(ev);
+    });
+    pendingMove = e;
+  });
+  const onHover = (e: MapMouseEvent): void => {
     const hit = regionAt(e.point);
     hovered = markFeature(hovered, hit ? { source: hit.layer.id, id: hit.id } : null, "hover");
     const world = hit ? undefined : worldAt(e.point);
@@ -1154,11 +1234,10 @@ map.on("load", async () => {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
       showTooltip([["tt-region", String(props.name ?? "")], ["tt-detail", status]], e.lngLat);
     }
-  });
+  };
   map.on("mouseout", () => {
-    hovered = markFeature(hovered, null, "hover");
-    hoverKey = "";
-    hover.remove();
+    pendingMove = null;
+    clearHover();
   });
   buildTopBar();
   buildModeRail();

@@ -22,4 +22,12 @@ test("tiled outlines: selected and hovered regions from feature-state, gated by 
     assert.equal(stop[0], "*");
     assert.deepEqual(stop[1], ["number", ["coalesce", ["feature-state", "v"], 0]]);
   }
+  // The base width too (zero-width lines cost no GPU fill); selected and hovered widths stay as they are.
+  const width = p["line-width"] as unknown[];
+  for (let i = 3; i < width.length; i += 2) {
+    const stop = width[i + 1] as unknown[];
+    assert.deepEqual(stop.slice(0, 5), ["case", ["boolean", ["feature-state", "sel"], false], SELECTED_OUTLINE.width,
+      ["boolean", ["feature-state", "hover"], false], HOVER_OUTLINE.width]);
+    assert.deepEqual((stop[5] as unknown[]).slice(0, 2), ["*", ["number", ["coalesce", ["feature-state", "v"], 0]]]);
+  }
 });

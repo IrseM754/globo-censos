@@ -19,6 +19,14 @@ export const REGION_OUTLINE_STOPS: [number, number, number][] = [
   [7, 0.6, 0.9],
 ];
 
+/**
+ * Zoom from which a level's outline layer is drawn (default 0). Below it a municipality is a few pixels and its
+ * 0.3 px borders only darken the fills (the colours already separate the regions), but its ~86 000 polygons made the
+ * outline layer the largest GPU cost per frame (vertex processing, measured on an integrated GPU, 2026-11-28).
+ * The selected / hovered outline of these levels shows from this zoom on; the tooltip and panel work at any zoom.
+ */
+export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 6 };
+
 /** [zoom, width px] stops for the world background's country borders. */
 export const WORLD_OUTLINE_STOPS: [number, number][] = [
   [2, 0.4],
@@ -52,8 +60,11 @@ export function regionOutlinePaint(stateGated = false): {
   const pick = (s: unknown, h: unknown, base: unknown): unknown => ["case", sel, s, hover, h, base];
   return {
     "line-color": pick(SELECTED_OUTLINE.color, HOVER_OUTLINE.color, OUTLINE_COLOR) as ExpressionSpecification,
+    // Undrawn features get width 0, not only opacity 0: a zero-width line has no area, so the GPU rasterizes nothing
+    // for it. In "Newest data" up to four of five overlapping levels are undrawn at any place, and their invisible
+    // outlines were half of the GPU time per frame on an integrated GPU (2026-11-28).
     "line-width": ["interpolate", ["linear"], ["zoom"],
-      ...REGION_OUTLINE_STOPS.flatMap(([z, w]) => [z, pick(SELECTED_OUTLINE.width, HOVER_OUTLINE.width, w)])] as ExpressionSpecification,
+      ...REGION_OUTLINE_STOPS.flatMap(([z, w]) => [z, pick(SELECTED_OUTLINE.width, HOVER_OUTLINE.width, ["*", drawnFlag, w])])] as ExpressionSpecification,
     "line-opacity": ["interpolate", ["linear"], ["zoom"],
       ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, ["*", drawnFlag, pick(SELECTED_OUTLINE.opacity, HOVER_OUTLINE.opacity, o)]])] as ExpressionSpecification,
   };

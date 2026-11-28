@@ -8,6 +8,14 @@
  */
 import { t, tMaybe } from "./i18n.ts";
 
+// One formatter for every count: toLocaleString builds a new one on each call (slow in hover tooltips and long panels).
+const COUNT_FORMAT = new Intl.NumberFormat("en-US");
+
+/** "7,113,886" (en-US grouping). */
+export function formatCount(value: number): string {
+  return COUNT_FORMAT.format(value);
+}
+
 export interface Population {
   value: number;
   year: number;
@@ -36,5 +44,5 @@ export function populationWhen(pop: Population): string {
 
 /** "Population: 7,113,886 (1 Jan 2025, Eurostat)". */
 export function populationLine(pop: Population): string {
-  return `${t("population.label")}: ${pop.value.toLocaleString("en-US")} (${populationWhen(pop)})`;
+  return `${t("population.label")}: ${formatCount(pop.value)} (${populationWhen(pop)})`;
 }

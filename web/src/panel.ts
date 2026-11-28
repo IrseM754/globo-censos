@@ -3,6 +3,7 @@
  * plus year and source. Nothing is grouped or truncated here (rule 3).
  */
 import { parsePayload } from "./modes.ts";
+import { formatCount } from "./population.ts";
 
 export interface PanelRow {
   category: string;
@@ -54,7 +55,7 @@ export function panelModel(
         category: label(p.source_id, category),
         share: formatShare(of),
         fraction: of,
-        value: Math.round(value).toLocaleString("en-US"),
+        value: formatCount(Math.round(value)),
         ...(population !== null ? { groupShare: formatShare(share) } : {}),
       };
     }),
