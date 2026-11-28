@@ -228,6 +228,7 @@
   "popsource.hrvatska/dzs_population": "31 Dec {year}, Croatian Bureau of Statistics (estimate)",
   "popsource.albania/instat_population": "1 Jan {year}, INSTAT – Institute of Statistics, Albania (estimate)",
   "popsource.crna_gora/monstat_population": "31 Dec {year}, Statistical Office of Montenegro (MONSTAT estimate)",
+  "popsource.turkey/tuik_adnks_t4": "31 Dec {year}, Turkish Statistical Institute (address-based population register)",
   "popsource.severna_makedonija/makstat_population": "31 Dec {year}, State Statistical Office of North Macedonia (estimate)",
   "years.differ": "dates differ by country; each region shows its own year and source type in the tooltip and panel",
   "about.freshness.heading": "Data years by country",

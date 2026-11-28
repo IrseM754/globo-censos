@@ -1,0 +1,8 @@
+region_id,level,boundary_version,year,population,source_id
+TR,NUTS0,NUTS2024,2025,86092168,turkey/tuik_adnks_t4
+TR10,NUTS2,NUTS2024,2025,15754053,turkey/tuik_adnks_t4
+TR21,NUTS2,NUTS2024,2025,2010474,turkey/tuik_adnks_t4
+TR100,NUTS3,NUTS2024,2025,15754053,turkey/tuik_adnks_t4
+TR211,NUTS3,NUTS2024,2025,1208441,turkey/tuik_adnks_t4
+TR212,NUTS3,NUTS2024,2025,422438,turkey/tuik_adnks_t4
+TR213,NUTS3,NUTS2024,2025,379595,turkey/tuik_adnks_t4
