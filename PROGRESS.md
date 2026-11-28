@@ -1063,3 +1063,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Serbia: todos los dominios de la RZS responden 403 a scripts (no se esquiva), sigue Eurostat. Un barrido de códigos de INE provocó 502 temporales: no repetirlo.
 - Validador verde (hook de commit); pytest completo 431/431 tras Portugal, más los tests nuevos de Croacia y Macedonia del Norte (verdes). **Sin verificación visual** (turno desatendido; no se regeneró el GeoJSON de desarrollo).
 - Países que aún muestran Eurostat 1 ene 2025 en NUTS: AL, BE (Q63), CY, EL, IT, ME, MT, RS (403), TR, y las NUTS 3 de Portugal salvo las 5 de una sola región. Siguiente en F2: Albania (INSTAT), Grecia, Montenegro, Turquía (TÜİK, solo Tracia); Canadá espera Q60; municipios de Rumanía esperan Q73.
+
+### 2026-11-28 01:47 → 02:30 — turno nocturno (tarea programada) · 3 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q59, Q60, Q62–Q65, Q70–Q73 siguen abiertas). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado). Fase 0c: las `[ ]` siguen BLOQUEADAS/ATASCADAS (Italia, Reino Unido, Bélgica); se sigue con F2 `[~]`.
+- **F2 Albania NUTS 0/2/3** — INSTAT, 12 qarqe a **1 ene 2026** (crudo sin versionar, licencia poco clara) (`32df9ce`).
+- **F2 Montenegro NUTS 0/2/3** — MONSTAT «Tab 2», **31 dic 2025** = 622 902 en ME/ME00/ME000 (crudo sin versionar, Q14 = B) (`06dddad`).
+- **F2 Turquía (Tracia + Estambul)** — ADNKS 2025 (extracto T4 ya descargado) = **31 dic 2025**, comprobado contra Eurostat 1 ene 2025 (`77d85df`).
+- `tests/test_check_updates.py::test_real_config_covers_every_source` fallaba: faltaban sondas para `hrvatska/dzs_population` y `severna_makedonija/makstat_population` (sesión anterior) y las dos nuevas. Añadidas en `config/update_checks.yaml` y probadas; Albania queda `manual` (www.instat.gov.al corta la conexión al User-Agent del comprobador). Commit aparte con este registro.
+- pytest completo: 448/449 antes del arreglo (solo ese test); tras el arreglo, `test_check_updates.py` 9/9 y los tests de población nuevos verdes. Validador verde (hook). **Sin verificación visual** (turno desatendido; no se regeneró el GeoJSON de desarrollo).
+- Países que aún muestran Eurostat 1 ene 2025 en NUTS: BE (Q63), CY, EL, IT, MT (403), RS (403) y las NUTS 3 de Portugal salvo las 5 de una sola región. Siguiente en F2: Grecia (ELSTAT), Chipre (CYSTAT); Canadá espera Q60; municipios de Rumanía esperan Q73.

@@ -570,3 +570,13 @@ sources:
       url: https://dam-api.bfs.admin.ch/hub/api/dam/assets
       params: {orderNr: je-d-01.08.02.02, limit: 5}
       fields: [data.0.ids.damId, data.0.bfs.embargo]
+  # ---------------------------------------------------------------- F2 total population (2026-11-28)
+  hrvatska/dzs_population:   # the Population estimate page links the county workbook (new edition = new media folder)
+    - {kind: links, url: "https://podaci.dzs.hr/en/statistics/population/population-estimate/", pattern: 'stanovnistvo-pregled-po-zupanijama\.xlsx', note: new DZS county population estimate (31 Dec)}
+  severna_makedonija/makstat_population:   # PxWeb tables of the 31 December estimates (a new year updates them)
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Naselenie/ProcenkiNaselenie/ProcenkiPopis2021/Proceni31Dekemvri", table: 31122021_MKD_Za_PX.px}
+    - {kind: pxweb, url: "https://makstat.stat.gov.mk/PXWeb/api/v1/en/MakStat/Naselenie/ProcenkiNaselenie/ProcenkiPopis2021/Proceni31Dekemvri", table: 31122021_Ops_Za_PX.px}
+  albania/instat_population:   # the Population page links the 1 January prefecture workbook (new edition = new media id)
+    - {kind: manual, reason: "www.instat.gov.al resets connections from the update checker's User-Agent (2026-11-28); re-run pipeline/download_instat_population.py each spring (1 January release, usually April-June)"}
+  crna_gora/monstat_population:   # the Releases page links one workbook per year folder
+    - {kind: links, url: "https://www.monstat.org/eng/page.php?id=2000&pageid=48", pattern: 'osnovni%20demografski%20pokazatelji/\d{4}/', note: new MONSTAT population estimates (31 Dec)}
