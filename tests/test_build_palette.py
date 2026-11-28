@@ -73,3 +73,20 @@ def test_rules_ignore_census_language_when_english_exists():
     cats = {"s/a": {"ethnicity": [{"original": "slovenská", "en": "Slovak"}]}}
     out, errors = bp.build(cfg, cats)
     assert errors == [] and out["modes"]["culture__ethnicity"]["family"] == {"slovenská": "w"}
+
+
+def test_home_category_keeps_a_colour_for_where_it_is_abroad():
+    cfg = {
+        "lightness_spread": 0.3,
+        "families": {"home": {"color": "#d9c9a3", "label": "Home"}, "eu": {"color": "#3f6fb5", "label": "Europe"}},
+        "modes": {"culture__cob": {"sources": ["s/a"], "rules": [["Estonia|Home", "home"], ["Estonia|Spain|France", "eu"]]}},
+    }
+    cats = {"s/a": {"cob": [{"original": c} for c in ("Home", "Estonia", "Spain", "France")]}}
+    out, errors = bp.build(cfg, cats)
+    assert errors == []
+    m = out["modes"]["culture__cob"]
+    assert m["family"]["Estonia"] == "home"
+    assert m["abroad_family"] == {"Estonia": "eu"}   # "Home" matches no later family: no abroad colour
+    assert m["abroad_colors"]["Estonia"] not in (m["colors"]["Spain"], m["colors"]["France"])
+    # Modes without home categories carry no abroad keys
+    assert "abroad_colors" not in bp.build(CFG, CATS)[0]["modes"]["culture__cob"]

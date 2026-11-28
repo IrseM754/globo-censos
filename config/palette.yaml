@@ -15,9 +15,11 @@
 #   Patterns are tried on the census name AND its English name (config/categories.yaml).
 #   A mode key is shared by every area that has it (e.g. religion__religion = Europe, Canada,
 #   UK), so its `sources` list all of them; national modes clashing with Eurostat end in
-#   "__national" (pipeline/build_dev_geojson.py). Known limitation: the colour is per category
-#   name, not per source, so in the national birthplace/citizenship modes a country's own name
-#   ("Estonia", "Ireland"...) is painted as "home" also where it is a foreign country.
+#   "__national" (pipeline/build_dev_geojson.py). The colour is per category name, not per
+#   source: a country's own name ("Estonia", "Ireland"...) matched by a `home` rule also gets the
+#   colour of the next non-home rule it matches (`abroad_colors` in palette.json), which the web uses
+#   for every source whose native list (config/natives.yaml) does not include it (e.g. Estonia in
+#   Finland's register). Sources without a native list keep the home colour.
 #   3. `default`: family for categories no rule matched (omit to make unmatched ones an error).
 # Members of the same family get the family hue with lightness spread over `lightness_spread` and hue over `hue_spread`
 # (sorted by name, so the result is stable). Literal "#rrggbb" targets are used as they are.

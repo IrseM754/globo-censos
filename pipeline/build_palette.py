@@ -9,7 +9,9 @@ to an unknown family.
 Output: {"families": {id: {color, label}},
          "modes": {mode_key: {"colors": {category: "#rrggbb"},
                               "family": {category: family_id},
-                              "residual": [category, ...]}},
+                              "residual": [category, ...],
+                              "abroad_colors": {category: "#rrggbb"},   # only home categories, see below
+                              "abroad_family": {category: family_id}}},
          "non_native": {...}}   (copied from palette.yaml)
 
 Also writes config/natives.yaml to web/src/natives.json
@@ -37,6 +39,7 @@ OUT = schema.ROOT / "web" / "src" / "palette.json"
 NATIVES_FILE = schema.ROOT / "config" / "natives.yaml"
 NATIVES_OUT = schema.ROOT / "web" / "src" / "natives.json"
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
+HOME = "home"   # family of the reporting country itself
 
 
 def shade(color: str, offset: float, hue_offset: float = 0.0) -> str:
@@ -126,7 +129,7 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     def hit(rx: re.Pattern, names: tuple[str, ...], use_search: bool) -> bool:
         return any((rx.search(n) if use_search else rx.fullmatch(n)) for n in names if n)
 
-    errors, residual, assigned = [], [], {}
+    errors, residual, assigned, abroad = [], [], {}, {}
     for cat, en in cats.items():
         # Residual patterns see both names; rules see the English name when there is one
         # (stems such as "\bPol" must not hit words of the census language by chance).
@@ -134,21 +137,33 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             residual.append(cat)
             continue
         names = (en or cat,)
-        target = next((t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)), mode.get("default"))
+        matched = [t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)]
+        target = matched[0] if matched else mode.get("default")
         if target is None:
             errors.append(f"{key}: no rule for category {cat!r}")
         elif not HEX.fullmatch(target) and target not in families:
             errors.append(f"{key}: unknown family {target!r}")
         else:
             assigned[cat] = target
+            # A country's own name ("Estonia", "Ireland"...) is "home" only in that country's sources: keep the
+            # colour it gets where it is a foreign country (next matching family that is not home), for the web
+            # to use with sources that do not list it as native (config/natives.yaml).
+            if target == HOME:
+                away = next((t for t in matched[1:] if t != HOME and (HEX.fullmatch(t) or t in families)), None)
+                if away:
+                    abroad[cat] = away
     colors, family = {}, {}
     spread = float(cfg.get("lightness_spread", 0.3))
     hue_spread = float(cfg.get("hue_spread", 0.0))
-    for fam in sorted(set(assigned.values())):
-        members = sorted(c for c, t in assigned.items() if t == fam)
+    abroad_colors, abroad_family = {}, {}
+    for fam in sorted(set(assigned.values()) | set(abroad.values())):
+        # Members: (category, is the abroad colour of a home category). Abroad members take their own shade
+        # in the family spread, so "Estonia" abroad differs from its European neighbours.
+        members = sorted([(c, False) for c, t in assigned.items() if t == fam]
+                         + [(c, True) for c, t in abroad.items() if t == fam])
         if HEX.fullmatch(fam):
-            for c in members:
-                colors[c] = fam.lower()
+            for c, away in members:
+                (abroad_colors if away else colors)[c] = fam.lower()
             continue
         base = families[fam]["color"]
         n = len(members)
@@ -156,10 +171,14 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
         # Most populous categories first, so they get the most distinct shades (user request 2026-11-26:
         # same-continent countries such as the United Kingdom, Italy and France looked identical).
         weight = WEIGHTS.get(variable, {})
-        for c, (hu, lu) in zip(sorted(members, key=lambda c: (-weight.get(c, 0.0), c)), points):
-            colors[c] = base.lower() if n == 1 else shade(base, spread * lu, hue_spread * hu)
-            family[c] = fam
-    return {"colors": colors, "family": family, "residual": residual}, errors
+        for (c, away), (hu, lu) in zip(sorted(members, key=lambda m: (-weight.get(m[0], 0.0), m)), points):
+            (abroad_colors if away else colors)[c] = base.lower() if n == 1 else shade(base, spread * lu, hue_spread * hu)
+            (abroad_family if away else family)[c] = fam
+    out = {"colors": colors, "family": family, "residual": residual}
+    if abroad_colors:
+        out["abroad_colors"] = abroad_colors
+        out["abroad_family"] = abroad_family
+    return out, errors
 
 
 def build(cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:

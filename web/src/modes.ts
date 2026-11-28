@@ -110,8 +110,9 @@ export function parsePayload(raw: unknown): ModePayload | null {
 
 /** Paint properties of one region for one mode (pure; colours from config/palette.yaml). */
 export function paintFor(raw: unknown, threshold: number, modeKey?: string): PaintProps {
-  const style = classifyRegion(parsePayload(raw), threshold, residualFor(modeKey));
-  const color = (category: string): string => colorFor(modeKey, category);
+  const payload = parsePayload(raw);
+  const style = classifyRegion(payload, threshold, residualFor(modeKey));
+  const color = (category: string): string => colorFor(modeKey, category, payload?.source_id);
   if (style.kind === "nodata") {
     return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, hatchColor: "", hatchLevel: 0 };
   }

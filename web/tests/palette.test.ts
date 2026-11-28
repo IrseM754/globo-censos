@@ -29,3 +29,18 @@ test("members of one family share the hue but not the exact colour", () => {
   assert.notEqual(a, b);
   assert.ok(familiesFor("religion__religious_adherents").some(([label]) => label === "Jewish"));
 });
+
+test("a country's own name is 'home' only in that country's sources", () => {
+  const key = "culture__citizenship_country__national";
+  const home = colorFor(key, "Estonia");
+  // Finland's register: Estonia is a foreign country (natives.yaml lists only "Finland")
+  const inFinland = colorFor(key, "Estonia", "suomi/statfi_vaerak");
+  assert.notEqual(inFinland, home);
+  // Ireland's census: Ireland is native, keeps the home colour
+  assert.equal(colorFor(key, "Ireland", "eire/cso_saps2022"), colorFor(key, "Ireland"));
+  assert.notEqual(colorFor(key, "Ireland", "suomi/statfi_vaerak"), colorFor(key, "Ireland"));
+  // Sources without a native list keep the home colour
+  assert.equal(colorFor(key, "Estonia", "no/such_source"), home);
+  const raw = JSON.stringify({ year: 2025, source_id: "suomi/statfi_vaerak", cats: [["Finland", 0.9, 90], ["Estonia", 0.1, 10]] });
+  assert.equal(paintFor(raw, 0.1, key).hatchColor, inFinland);
+});
