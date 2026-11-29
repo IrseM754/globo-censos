@@ -1,0 +1,11 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Yerevan,871769.0,0.28163107601563464,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,RA Regions (Marzes),1958726.0,0.6327801412986698,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Karabakh,137961.0,0.04456926648939452,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Russian Federation,22184.0,0.007166696441753308,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Ukraine,3591.0,0.0011600976795138897,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Other CIS Countries,50534.0,0.016325362332652436,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Georgia,31983.0,0.010332331964325462,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Other European Countries,821.0,0.00026522979528847214,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Syrian Arab Republic,8815.0,0.002847747436623486,armenia/armstat_ilcs2024
+AM,NUTS0,AMADM2024,2024,culture,country_of_birth_group,Other Countries,9045.0,0.002922050546144008,armenia/armstat_ilcs2024

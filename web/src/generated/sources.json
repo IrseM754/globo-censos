@@ -69,6 +69,26 @@
    ]
   },
   {
+   "source_id": "armenia/armstat_ilcs2024",
+   "title": "Armstat — Migration Snapshot of the Republic of Armenia, 2024 (ILCS 2024), table 5",
+   "reference": "2024.",
+   "downloaded": "2026-11-29",
+   "licence": "no open licence. The website states \"By using the website, please refer to Statistical Committee RA\" and \"All rights reserved\". The figures are shown citing Armstat; the PDF and its text are not versioned (CLAUDE.md: sources without a clear licence), regenerate them with this script. Asking Armstat for permission is left to Phase 7.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth_group"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2024"
+   ],
+   "boundary_versions": [
+    "AMADM2024"
+   ]
+  },
+  {
    "source_id": "balgariya/nsi_census2021",
    "title": "NSI — Census 2021: ethnocultural characteristics (National Statistical Institute, Bulgaria)",
    "downloaded": "2026-11-19",
@@ -1414,7 +1434,7 @@
    "reference": "1 January 2026 (persons registered as residents in Norway).",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
    "url": "https://data.ssb.no/api/v0/en/table/05185",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/foreign_born_country_of_birth"
    ],

@@ -69,6 +69,18 @@
    "unranked": []
   }
  },
+ "armenia/armstat_ilcs2024": {
+  "country_of_birth_group": {
+   "foreign_only": false,
+   "native": [
+    "Yerevan",
+    "RA Regions (Marzes)"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "bih/bhas_census2013": {
   "place_of_birth": {
    "foreign_only": false,

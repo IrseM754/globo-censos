@@ -444,6 +444,38 @@ armenia/armstat_census2022:
   - en: Transcendental Meditation
     original: Տրանսցենդետալ մեդիտացիա
     status: ok
+armenia/armstat_ilcs2024:
+  country_of_birth_group:
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Karabakh
+    original: Karabakh
+    status: ok
+  - en: Other CIS Countries
+    original: Other CIS Countries
+    status: ok
+  - en: Other Countries
+    original: Other Countries
+    status: ok
+  - en: Other European Countries
+    original: Other European Countries
+    status: ok
+  - en: RA Regions (Marzes)
+    original: RA Regions (Marzes)
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Syrian Arab Republic
+    original: Syrian Arab Republic
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Yerevan
+    original: Yerevan
+    status: ok
 balgariya/nsi_census2021:
   ethnicity:
   - en: English

@@ -460,8 +460,8 @@ candidates:
     reference: 2024
     published: 2026
     level: country only; survey (5 184 households, weighted), 10 published groups including 'Karabakh' and sub-rows for Yerevan / marzes
-    status: todo
-    searched: "2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. Whether and how to show it is QUESTIONS.md Q70. Place of birth and citizenship by marz from the 2022 census are on the map since 2026-11-28 (section 6 of each marz publication)"
+    status: done
+    searched: "2026-11-27: the only official source newer than the 2022 census with a country-of-birth breakdown; national level only, broad groups, sample survey. QUESTIONS.md Q70 = 1 (2026-11-29): on the map since 2026-11-29 as a national variant 'Country of birth (broad groups)' (pipeline/download_armstat_ilcs2024.py + transform_armstat_ilcs2024.py, Armenia drawn as one unit AMADM2024); the 2022 census place of birth by marz stays the main variable. Place of birth and citizenship by marz from the 2022 census are on the map since 2026-11-28 (section 6 of each marz publication)"
   - country: GE
     modes: [birthplace, ethnicity, nationality, language, religion]
     source: "National Statistics Office of Georgia (Geostat), 2024 Population and Agricultural Census stays the newest breakdown"

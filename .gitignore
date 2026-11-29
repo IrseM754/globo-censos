@@ -246,3 +246,7 @@ data/raw/severna_makedonija/makstat_population/*.json
 data/raw/albania/instat_population/*.xlsx
 # pipeline/download_monstat_population.py (no reuse licence stated by MONSTAT, Q14 = B)
 data/raw/crna_gora/monstat_population/*.xlsx
+# Armstat Migration Snapshot 2024 (ILCS, no open licence: shown citing the source, never redistributed); regenerated
+# by pipeline/download_armstat_ilcs2024.py
+data/raw/armenia/armstat_ilcs2024/*.pdf
+data/raw/armenia/armstat_ilcs2024/*.txt

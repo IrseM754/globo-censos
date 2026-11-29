@@ -969,11 +969,18 @@ modes:
       - ["Non-EU27 countries .from 2020. nor reporting country", status_foreign]
       - ["Stateless", status_other]
 
-  culture__country_of_birth_group:   # broad groups only: Eurostat 1 Jan 2025 (Croatia, Greece, Cyprus, Q68), INE 31 Dec 2025 (Portugal, Q66)
-    sources: [europa/eurostat_migr_pop_groups, portugal/ine_estimativas]
+  culture__country_of_birth_group:   # broad groups only: Eurostat 1 Jan 2025 (Croatia, Greece, Cyprus, Q68), INE 31 Dec 2025 (Portugal, Q66), Armstat ILCS 2024 (Armenia, Q70)
+    sources: [europa/eurostat_migr_pop_groups, portugal/ine_estimativas, armenia/armstat_ilcs2024]
     residual: ["Unknown"]
     rules:
       - ["Reporting country|Portugal", home]
+      # Armstat ILCS 2024 (DESIGN DECISION): Yerevan and the marzes in the home tones; Karabakh with the neutral colour
+      # of Nagorno-Karabakh in the census birthplace table (Q76); countries as Eurostat places them
+      - ["Yerevan|RA Regions .Marzes.", home]
+      - ["Karabakh", "#a8946a"]
+      - ["Russian Federation|Ukraine|Other European Countries", europe]
+      - ["Georgia|Syrian Arab Republic", asia]
+      - ["Other CIS Countries|Other Countries", status_foreign]
       - ["EU27 countries .from 2020. except reporting country", europe]
       - ["Non-EU27 countries .from 2020. nor reporting country|Foreign|Abroad", status_foreign]
 

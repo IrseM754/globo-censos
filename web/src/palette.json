@@ -6486,16 +6486,35 @@
    "colors": {
     "EU27 countries (from 2020) except reporting country": "#3566c8",
     "Estrangeiro": "#c23a32",
+    "Georgia": "#b23c4c",
+    "Karabakh": "#a8946a",
     "Non-EU27 countries (from 2020) nor reporting country": "#8d244b",
+    "Other CIS Countries": "#d6608b",
+    "Other Countries": "#8d5624",
+    "Other European Countries": "#277994",
     "Portugal": "#3a7fd6",
-    "Reporting country": "#d9c9a3"
+    "RA Regions (Marzes)": "#c68b74",
+    "Reporting country": "#d9c9a3",
+    "Russian Federation": "#2f6b3b",
+    "Syrian Arab Republic": "#c9a77a",
+    "Ukraine": "#e8a838",
+    "Yerevan": "#dbb7a8"
    },
    "family": {
     "EU27 countries (from 2020) except reporting country": "europe",
     "Estrangeiro": "status_foreign",
+    "Georgia": "nation",
     "Non-EU27 countries (from 2020) nor reporting country": "status_foreign",
+    "Other CIS Countries": "status_foreign",
+    "Other Countries": "status_foreign",
+    "Other European Countries": "europe",
     "Portugal": "nation",
-    "Reporting country": "home"
+    "RA Regions (Marzes)": "home",
+    "Reporting country": "home",
+    "Russian Federation": "nation",
+    "Syrian Arab Republic": "nation",
+    "Ukraine": "nation",
+    "Yerevan": "home"
    },
    "residual": [
     "Desconhecido",

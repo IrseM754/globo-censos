@@ -285,6 +285,11 @@ sources:
   armenia/armstat_census2022:
     - kind: manual
       reason: The 2022 census tables by marz are final. Check whether Armstat publishes a new census or an English edition of the marz tables (https://www.armstat.am/am/?nid=945 to 957).
+  armenia/armstat_ilcs2024:
+    - kind: text   # the publication list names each yearly Migration Snapshot (a 2025 edition = a new title)
+      url: https://armstat.am/en/?nid=82
+      pattern: 'Migration Snapshot[^<]*\d{4}'
+      note: new Migration Snapshot (ILCS); re-run download_armstat_ilcs2024.py and update YEAR in the transform
   armenia/ocha_cod_ab:
     - kind: json   # HDX CKAN record of the COD-AB dataset (Government of Armenia administrative units)
       url: https://data.humdata.org/api/3/action/package_show?id=cod-ab-arm
