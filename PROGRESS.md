@@ -1262,3 +1262,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Arrancó a las 07:34, después del fin de la ventana de las 07:30. Sin respuestas nuevas en QUESTIONS.md (último cambio 2026-11-28 05:00). Sin tareas «EN CURSO (sesión interactiva)»; solo queda sin commit `.claude/launch.json` (no se toca).
 - Ninguna `[ ]` libre: Fase 0c — Reino Unido (Q62), Bélgica (Q63); `[~]` de Alemania (Q65/Q75), Noruega (Q71), Malta (Q74) y F2 pendientes de preguntas. Fase 5 — Rusia censo y Andorra geometría ATASCADAS, Rusia reintento del Archive ATASCADA hasta el 2026-11-30 (no se reintentó), Ucrania ciudadanía BLOQUEADA (Q72). Fase 7 — publicar el despliegue lo hace el usuario.
 - Resumen de la noche ya enviado a las 06:04; no se repite.
+
+### 2026-11-29 23:05 → 00:05 — turno nocturno (tarea programada) · 3 tareas
+- Respuestas del 2026-11-29 revisadas: Q59, Q62, Q64, Q65, Q71, Q72 y Q76 ya aplicadas por la sesión interactiva; Q73 espera confirmación; Q74 y Q60/Q63 esperan descargas a mano del usuario. Sin tareas «EN CURSO (sesión interactiva)»; solo `.claude/launch.json` sin commit (no se toca).
+- **Q70 Armenia (ILCS 2024)** aplicada sin `pypdf`: `pdftotext` (Xpdf 4.00) de Git for Windows convierte el PDF; variante nacional «Country of birth (broad groups)» sobre el polígono nuevo AMADM2024. Commit `f28731a`.
+- **Tests rojos heredados** de la sesión interactiva arreglados: `test_natives` no conocía `foreign_born_country_of_birth`, `country_of_origin`, `country_of_birth_aps`, `citizenship_aps`; `test_check_updates` pedía sonda para `norge/ssb_05185` (hash de la tabla 05185) y `europa/eurostat_nuts_changes` (manual). Commit `3a06e2f`. pytest completo antes del arreglo: 487 pasados, solo esos 2 fallos.
+- **Q75 Alemania (B)**: descargador de la Zensusdatenbank escrito, nunca ejecutado contra los datos; espera `ZENSUS_TOKEN`. Línea de Noruega pasada a `[x]` (Q71 hecha). Commit `e9285d3`.
+- Validador verde en cada commit (hook). Sin verificación en el navegador (no se generó el GeoJSON de desarrollo). Quedan tareas bloqueadas por el usuario: token Q75, descargas Q60/Q63/Q74, confirmación Q73.
