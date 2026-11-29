@@ -52,5 +52,7 @@ def test_labels(result):
     df, labels = result
     sk = df[(df["region_id"] == "SK") & (df["category"] == "Slovenská republika")]
     assert len(sk) == 2 and (sk["share"] > 0.9).all()
-    assert labels["citizenship_country"]["Slovenská republika"] == "Slovak Republic"
+    # Q56 = B: short Eurostat names by ISO code instead of STATdata's long official names
+    assert labels["citizenship_country"]["Slovenská republika"] == "Slovakia"
+    assert labels["citizenship_country"]["Nemecká spolková republika"] == "Germany"
     assert labels["country_of_birth"]["Nezistené"] == "Unknown"

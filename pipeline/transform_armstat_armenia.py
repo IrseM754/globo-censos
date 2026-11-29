@@ -79,7 +79,7 @@ NO_BELIEF = "Չունեն կրոնական դավանանք"
 REFUSED = "Հրաժարվել են պատասխանել"
 BIRTH_RA, BIRTH_ABROAD = "Ծննդավայրը` ՀՀ", "Ծննդավայրը` այլ երկիր"   # subtotal rows of the birthplace table
 # English labels of section 6 (Armstat English edition) -> display label.
-EN6_FIXES = {"c. Yerevan": "Yerevan", "Birthplace- Nagorno Karabakh": "Nagorno Karabakh", "USA": "United States",
+EN6_FIXES = {"c. Yerevan": "Yerevan", "Birthplace- Nagorno Karabakh": "Nagorno-Karabakh", "USA": "United States",
              "No citizenship": "Stateless"}
 NO_CITIZENSHIP_TABLE = {"Aragatsotn"}
 # Where the listed countries of birth add up to less than the published "birthplace other country" subtotal
@@ -218,7 +218,7 @@ def citizenship(rows: list[tuple]) -> tuple[str, float, list[tuple[str, float]]]
 
 def english_labels6(hy: Path, en: Path) -> dict[str, dict[str, str]]:
     """{place_of_birth | citizenship_country: {Armenian label (compact): English label}} from the national section 6;
-    the key "@karabakh" holds the English label of the Nagorno Karabakh row."""
+    the key "@karabakh" holds the English label of the Nagorno-Karabakh row."""
     out: dict[str, dict[str, str]] = {}
     for var, word_hy, word_en in (("place_of_birth", "ըստ ծննդավայրի", "by birthplace"),
                                   ("citizenship_country", "ըստ քաղաքացիության երկրի",

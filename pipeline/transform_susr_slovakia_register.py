@@ -13,7 +13,11 @@ merged); the 2021 census keeps ethnicity, mother tongue and religion (the nation
 the total).
 
 Categories: `category` = Slovak label as published (lang=SK); English label of the same code from the English
-edition (lang=EN) -> sidecar. The "Total" row (code TOTAL) is not a category; the countries must add up exactly to
+edition (lang=EN) -> sidecar. STATdata's English edition uses the long official names ("Federal Republic of Germany",
+"Hellenic Republic (NUTS 2006)"...); QUESTIONS.md Q56 = B: the sidecar shows instead the short English name Eurostat
+publishes for the same ISO code (dimension `citizen` of data/raw/europa/eurostat_migr_pop1ctz, EL/UK for GR/GB,
+Eurostat's footnote asterisk dropped), "Palestine" for PS as in the rest of the map, and STATdata's own English name
+where Eurostat has no label for the code. The Slovak original stays the stored category. The "Total" row (code TOTAL) is not a category; the countries must add up exactly to
 it in every territory, and the kraje to the country (checked). Countries with 0 people are dropped. Shares =
 value / published total. Every other region of the levels used gets an explicit 'no data' row.
 """
@@ -38,6 +42,22 @@ CUBES = {"om7003rr": "citizenship_country", "om7001rr": "country_of_birth"}
 INDICATOR = "U_OM_0005"  # permanently resident population on 31 December
 TOTAL = "TOTAL"
 BOUNDARY = "NUTS2024"
+EUROSTAT_LABELS = schema.RAW_DIR / "europa" / "eurostat_migr_pop1ctz" / "migr_pop1ctz.json"
+EUROSTAT_CODE = {"GR": "EL", "GB": "UK"}       # ISO 3166 -> Eurostat country code
+SHORT_NAME_OVERRIDES = {"PS": "Palestine"}     # Q56: as the rest of the map names it
+
+
+def short_names() -> dict[str, str]:
+    """Eurostat English country names by Eurostat code (dimension `citizen`)."""
+    j = json.loads(EUROSTAT_LABELS.read_text(encoding="utf-8"))
+    return {k: v.rstrip("*").strip() for k, v in j["dimension"]["citizen"]["category"]["label"].items()}
+
+
+def short_en(code, published: str, names: dict[str, str]) -> str:
+    """Short English name of an ISO country code (Q56), else the name STATdata publishes."""
+    if not isinstance(code, str):
+        return published
+    return SHORT_NAME_OVERRIDES.get(code) or names.get(EUROSTAT_CODE.get(code, code)) or published
 
 
 def level_of(code: str) -> str | None:
@@ -79,6 +99,7 @@ def cube_table(cube: str) -> tuple[int, pd.DataFrame]:
 
 def transform() -> tuple[pd.DataFrame, dict]:
     rows, labels, year = [], {}, None
+    names = short_names()
     for cube, variable in CUBES.items():
         y, m = cube_table(cube)
         if year not in (None, y):
@@ -99,7 +120,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if lv is None:
                 continue
             for _, r in g[g["value"] > 0].iterrows():
-                labels[variable][r["cat"]] = r["cat_en"]
+                labels[variable][r["cat"]] = short_en(r["e_country_code"], r["cat_en"], names)
                 rows.append(dict(region_id=region_id(code), level=lv, boundary_version=BOUNDARY, year=y,
                                  layer=LAYER, variable=variable, category=r["cat"], value=r["value"],
                                  share=r["value"] / totals[code], source_id=SOURCE_ID))
