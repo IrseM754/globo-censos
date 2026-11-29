@@ -882,6 +882,23 @@ modes:
       - *eurostat_rules
     default: world_other
 
+  culture__foreign_born_country_of_birth:   # SSB 05185 (Norway, Q71 = 1): foreign-born only, countries as in the national modes
+    sources: [norge/ssb_05185]
+    residual: ["Unknown"]
+    rules:
+      - ["Stateless", status_other]
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
+  culture__country_of_origin:   # CBS herkomstland (Netherlands, Q64 = A): countries coloured as in the country-of-birth modes
+    sources: [nederland/cbs_statline]
+    rules:
+      - ["original:Nederland", home]
+      - *birthplace_national_rules
+      - *eurostat_rules
+    default: world_other
+
   culture__country_of_birth__national:   # Hungary (Eurostat migr_pop3ctb), Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
     sources: [europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration, georgia/geostat_census2024_migration]
     residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown", "Not declared"]

@@ -10,6 +10,11 @@ unified modes prefer):
   country_of_birth     country of birth (table 85458NED): "Nederland" = persons born in the Netherlands
                        (Geboorteland "Persoon geboren in Nederland"); persons born abroad by their herkomstland, which
                        CBS defines as the person's own country of birth when born abroad.
+  country_of_origin    herkomstland of the whole population (table 85458NED, Geboorteland total): the person's own
+                       country of birth if born abroad, otherwise the mother's, otherwise the father's; "Nederland" =
+                       both born in the Netherlands (or the person and the parents). CBS's official notion of
+                       migration origin, second generation included: shown in the Ethnicity mode for the Netherlands
+                       only, never merged with the country of birth (QUESTIONS.md Q64 = A).
 
 Categories (rule 3): the leaves of CBS's own hierarchy, checked to add up exactly to the published total in every
 region. Each table lists about 50 single countries inside the continental groups it publishes ("Europa (exclusief
@@ -137,7 +142,7 @@ def counts() -> tuple[dict, int]:
     years |= {r["Perioden"][:4] for r in nat_rows} | {r["Perioden"][:4] for r in birth_rows}
     if len(years) != 1:
         raise ValueError(f"periods of different years: {sorted(years)}")
-    out = {"citizenship_country": {}, "country_of_birth": {}}
+    out = {"citizenship_country": {}, "country_of_birth": {}, "country_of_origin": {}}
     for reg, vals in region_values(nat_rows, "Nationaliteit").items():
         out["citizenship_country"][reg] = leaves(NAT, vals)
     abroad = region_values(birth_rows, "Herkomstland", {"Geboorteland": BORN_ABROAD})
@@ -149,6 +154,11 @@ def counts() -> tuple[dict, int]:
         if abs(sum(lv.values()) - total[reg][ORIGIN_TOTAL]) > 0.5:
             raise ValueError(f"{reg}: born in NL + abroad != total")
         out["country_of_birth"][reg] = lv
+        origin = leaves(BIRTH, total[reg])
+        origin["1012600"] = total[reg]["1012600"]
+        if abs(sum(origin.values()) - total[reg][ORIGIN_TOTAL]) > 0.5:
+            raise ValueError(f"{reg}: herkomstland leaves != total")
+        out["country_of_origin"][reg] = origin
     return out, int(years.pop())
 
 
@@ -160,7 +170,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
     rows, labels = [], {}
     birth_nl, birth_en = names(BIRTH)
     birth_nl["1012600"], birth_en["1012600"] = "Nederland", "The Netherlands"  # born in the Netherlands
-    name_of = {"citizenship_country": names(NAT), "country_of_birth": (birth_nl, birth_en)}
+    name_of = {"citizenship_country": names(NAT), "country_of_birth": (birth_nl, birth_en),
+               "country_of_origin": names(BIRTH)}
     for variable, regs in data.items():
         nl, en = name_of[variable]
         gms = {k: v for k, v in regs.items() if k.startswith("GM")}

@@ -22,12 +22,16 @@ def result():
 def test_levels_and_partitions(result):
     df, labels = result
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    assert set(d["variable"]) == {"citizenship_country", "country_of_birth"}
+    assert set(d["variable"]) == {"citizenship_country", "country_of_birth", "country_of_origin"}   # Q64 = A
     assert d["year"].nunique() == 1
     per_level = d.drop_duplicates(["level", "region_id"]).groupby("level").size().to_dict()
     assert per_level == {"NUTS0": 1, "NUTS2": 12, "NUTS3": 40, "LAU": 342}
     sums = d.groupby(["level", "region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
+    # herkomstland of the whole population: same total as the country of birth in every region
+    pops = d[d["variable"] != "citizenship_country"].groupby(["region_id", "variable"])["value"].sum().unstack()
+    assert ((pops["country_of_origin"] - pops["country_of_birth"]).abs() < 0.5).all()
+    assert labels["country_of_origin"]["Nederland"] == "The Netherlands"
     assert set(labels["country_of_birth"]) >= set(d.loc[d["variable"] == "country_of_birth", "category"])
 
 

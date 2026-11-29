@@ -844,6 +844,15 @@
    "neutral": [],
    "partly_native": [],
    "unranked": []
+  },
+  "country_of_origin": {
+   "foreign_only": false,
+   "native": [
+    "Nederland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
   }
  },
  "norge/ssb": {
@@ -852,6 +861,15 @@
    "native": [
     "Norway"
    ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "norge/ssb_05185": {
+  "foreign_born_country_of_birth": {
+   "foreign_only": true,
+   "native": [],
    "neutral": [],
    "partly_native": [],
    "unranked": []

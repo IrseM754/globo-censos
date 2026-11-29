@@ -22668,6 +22668,160 @@ nederland/cbs_statline:
   - en: South Africa
     original: Zuid-Afrika
     status: ok
+  country_of_origin:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Africa (excluding Morocco), other (not listed separately)
+    original: Afrika (exclusief Marokko), overig (niet apart vermeld)
+    status: ok
+  - en: Americas and Oceania (excluding Suriname and Dutch Caribbean), other (not listed separately)
+    original: Amerika en Oceanië (exclusief Suriname en Nederlandse Cariben), overig (niet apart vermeld)
+    status: ok
+  - en: Aruba
+    original: Aruba
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Asia (excluding Indonesia and Turkey), other (not listed separately)
+    original: Azië (exclusief Indonesië en Turkije), overig (niet apart vermeld)
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnië-Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Bulgaria
+    original: Bulgarije
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Curaçao
+    original: Curaçao
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Europe (excluding the Netherlands), other (not listed separately)
+    original: Europa (exclusief Nederland), overig (niet apart vermeld)
+    status: ok
+  - en: Philippines
+    original: Filippijnen
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Cape Verde
+    original: Kaapverdië
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: The Netherlands
+    original: Nederland
+    status: ok
+  - en: Dutch Caribbean, other (not listed separately)
+    original: Nederlandse Cariben, overig (niet apart vermeld)
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Ukraine
+    original: Oekraïne
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roemenië
+    status: ok
+  - en: Russian Federation
+    original: Rusland
+    status: ok
+  - en: Serbia
+    original: Servië
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Syria
+    original: Syrië
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten van Amerika
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
 norge/ssb:
   citizenship_country:
   - en: Afghanistan
@@ -23224,6 +23378,668 @@ norge/ssb:
     status: ok
   - en: Vietnam
     original: Vietnam
+    status: ok
+  - en: Yemen
+    original: Yemen
+    status: ok
+  - en: Zambia
+    original: Zambia
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+norge/ssb_05185:
+  foreign_born_country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Algeria
+    original: Algeria
+    status: ok
+  - en: American Samoa
+    original: American Samoa
+    status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Antigua and Barbuda
+    original: Antigua and Barbuda
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Aruba
+    original: Aruba
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaijan
+    status: ok
+  - en: Bahamas
+    original: Bahamas
+    status: ok
+  - en: Bahrain
+    original: Bahrain
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Barbados
+    original: Barbados
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bermuda
+    original: Bermuda
+    status: ok
+  - en: Bhutan
+    original: Bhutan
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Bonaire, Sint Eustatius and Saba
+    original: Bonaire, Sint Eustatius and Saba
+    status: ok
+  - en: Bosnia-Herzegovina
+    original: Bosnia-Herzegovina
+    status: ok
+  - en: Botswana
+    original: Botswana
+    status: ok
+  - en: Brazil
+    original: Brazil
+    status: ok
+  - en: British Indian Ocean Territory
+    original: British Indian Ocean Territory
+    status: ok
+  - en: British Virgin Islands
+    original: British Virgin Islands
+    status: ok
+  - en: Brunei
+    original: Brunei
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Cambodia
+    original: Cambodia
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Cape Verde
+    original: Cape Verde
+    status: ok
+  - en: Cayman Islands
+    original: Cayman Islands
+    status: ok
+  - en: Central African Republic
+    original: Central African Republic
+    status: ok
+  - en: Chad
+    original: Chad
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Christmas Island
+    original: Christmas Island
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Comoros
+    original: Comoros
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Congo-Brazzaville
+    original: Congo-Brazzaville
+    status: ok
+  - en: Cook Islands
+    original: Cook Islands
+    status: ok
+  - en: Costa Rica
+    original: Costa Rica
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Curaçao
+    original: Curaçao
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czech Republic
+    original: Czech Republic
+    status: ok
+  - en: Côte d'Ivore
+    original: Côte d'Ivore
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Djibouti
+    original: Djibouti
+    status: ok
+  - en: Dominica
+    original: Dominica
+    status: ok
+  - en: Dominican Republic
+    original: Dominican Republic
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Equatorial Guinea
+    original: Equatorial Guinea
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Eswatini
+    original: Eswatini
+    status: ok
+  - en: Ethiopia
+    original: Ethiopia
+    status: ok
+  - en: Faroe Islands
+    original: Faroe Islands
+    status: ok
+  - en: Fiji
+    original: Fiji
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: French Guiana
+    original: French Guiana
+    status: ok
+  - en: French Polynesia
+    original: French Polynesia
+    status: ok
+  - en: Gabon
+    original: Gabon
+    status: ok
+  - en: Gambia
+    original: Gambia
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Gibraltar
+    original: Gibraltar
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Greenland
+    original: Greenland
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Guadeloupe
+    original: Guadeloupe
+    status: ok
+  - en: Guam
+    original: Guam
+    status: ok
+  - en: Guatemala
+    original: Guatemala
+    status: ok
+  - en: Guernsey
+    original: Guernsey
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Guinea-Bissau
+    original: Guinea-Bissau
+    status: ok
+  - en: Guyana
+    original: Guyana
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Iceland
+    original: Iceland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesia
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Jersey
+    original: Jersey
+    status: ok
+  - en: Jordan
+    original: Jordan
+    status: ok
+  - en: Kazakhstan
+    original: Kazakhstan
+    status: ok
+  - en: Kenya
+    original: Kenya
+    status: ok
+  - en: Kiribati
+    original: Kiribati
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Kuwait
+    original: Kuwait
+    status: ok
+  - en: Kyrgyzstan
+    original: Kyrgyzstan
+    status: ok
+  - en: Laos
+    original: Laos
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lesotho
+    original: Lesotho
+    status: ok
+  - en: Liberia
+    original: Liberia
+    status: ok
+  - en: Libya
+    original: Libya
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Macao
+    original: Macao
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Malawi
+    original: Malawi
+    status: ok
+  - en: Malaysia
+    original: Malaysia
+    status: ok
+  - en: Maldives
+    original: Maldives
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Martinique
+    original: Martinique
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Moldova
+    original: Moldova
+    status: ok
+  - en: Monaco
+    original: Monaco
+    status: ok
+  - en: Mongolia
+    original: Mongolia
+    status: ok
+  - en: Montenegro
+    original: Montenegro
+    status: ok
+  - en: Montserrat
+    original: Montserrat
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Mozambique
+    original: Mozambique
+    status: ok
+  - en: Myanmar
+    original: Myanmar
+    status: ok
+  - en: Namibia
+    original: Namibia
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: New Caledonia
+    original: New Caledonia
+    status: ok
+  - en: New Zealand
+    original: New Zealand
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Korea
+    original: North Korea
+    status: ok
+  - en: North Macedonia
+    original: North Macedonia
+    status: ok
+  - en: Oman
+    original: Oman
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Palau
+    original: Palau
+    status: ok
+  - en: Palestine
+    original: Palestine
+    status: ok
+  - en: Panama
+    original: Panama
+    status: ok
+  - en: Papua New Guinea
+    original: Papua New Guinea
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Puerto Rico
+    original: Puerto Rico
+    status: ok
+  - en: Qatar
+    original: Qatar
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: Réunion
+    original: Réunion
+    status: ok
+  - en: Saint Helena
+    original: Saint Helena
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Kitts and Nevis
+    status: ok
+  - en: Saint Lucia
+    original: Saint Lucia
+    status: ok
+  - en: Saint Vincent and the Grenadines
+    original: Saint Vincent and the Grenadines
+    status: ok
+  - en: Samoa
+    original: Samoa
+    status: ok
+  - en: San Marino
+    original: San Marino
+    status: ok
+  - en: Sao Tome and Principe
+    original: Sao Tome and Principe
+    status: ok
+  - en: Saudi Arabia
+    original: Saudi Arabia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Seychelles
+    original: Seychelles
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapore
+    status: ok
+  - en: Sint Maarten
+    original: Sint Maarten
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Slovenia
+    original: Slovenia
+    status: ok
+  - en: Solomon Islands
+    original: Solomon Islands
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: South Korea
+    original: South Korea
+    status: ok
+  - en: South Sudan
+    original: South Sudan
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sudan
+    original: Sudan
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Taiwan
+    original: Taiwan
+    status: ok
+  - en: Tajikistan
+    original: Tajikistan
+    status: ok
+  - en: Tanzania
+    original: Tanzania
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Timor-Leste
+    original: Timor-Leste
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Tonga
+    original: Tonga
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trinidad and Tobago
+    status: ok
+  - en: Tunisia
+    original: Tunisia
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Türkiye
+    original: Türkiye
+    status: ok
+  - en: Uganda
+    original: Uganda
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Arab Emirates
+    original: United Arab Emirates
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
+  - en: United States Virgin Islands
+    original: United States Virgin Islands
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistan
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: Western Sahara
+    original: Western Sahara
     status: ok
   - en: Yemen
     original: Yemen

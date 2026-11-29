@@ -9,7 +9,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
 | Country of birth | 51 | 2001 | 2026 |
-| Ethnicity | 28 | 2001 | 2026 |
+| Ethnicity | 29 | 2001 | 2026 |
 | Nationality | 49 | 2001 | 2026 |
 | Language | 31 | 2001 | 2025 |
 | Religion | 29 | 2002 | 2025 |
@@ -221,10 +221,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MT | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | NL | Country of birth | **main** | `country_of_birth` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21cob_r3` |
+| NL | Ethnicity | **main** | `country_of_origin` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Nationality | **main** | `citizenship_country` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21ctz_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
+| NO | Country of birth | *variant* | `foreign_born_country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1) | `norge/ssb_05185` |
 | NO | Nationality | **main** | `citizenship_country` | 2026 | population register (SSB), 1 Jan | LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15) | `norge/ssb` |
 | NO | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | PL | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (17), NUTS3 (73) | `europa/eurostat_cens_21cob_r3` |
@@ -345,7 +347,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MC | Country of birth, Ethnicity, Language, Religion |
 | ME | Country of birth |
 | MT | Ethnicity, Language, Religion |
-| NL | Ethnicity, Language, Religion |
+| NL | Language, Religion |
 | NO | Ethnicity, Language, Religion |
 | PT | Ethnicity, Language, Religion |
 | SE | Ethnicity, Language, Religion |
