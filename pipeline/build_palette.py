@@ -113,6 +113,22 @@ def variable_of(key: str) -> str:
 
 
 ORIGINAL = "original:"
+NATION = "nation"   # pseudo-family of the categories coloured by the nation table (config/palette.yaml `nations`)
+
+
+def nation_matchers(cfg: dict) -> list[tuple[str, re.Pattern]]:
+    return [(nid, re.compile(spec["match"], re.I)) for nid, spec in (cfg.get("nations") or {}).items()]
+
+
+def nation_of(name: str, matchers: list[tuple[str, re.Pattern]], exceptions: list[re.Pattern] = ()) -> str | None:
+    """Nation named by a category's English name (None when it names none). Only the part after the last ": " counts
+    ("Asian, Asian British or Asian Welsh: Indian" -> India; "Europe: Southern Europe: Spain" -> Spain), and the nation
+    mentioned FIRST wins ("Asian - Chinese, Chinese Manx" -> China, "Scotch-Irish" -> Scotland), ties by table order."""
+    if any(rx.fullmatch(name) for rx in exceptions):
+        return None
+    part = name.rsplit(": ", 1)[-1]
+    hits = [(m.start(), i, nid) for i, (nid, rx) in enumerate(matchers) if (m := rx.search(part))]
+    return min(hits)[2] if hits else None
 
 
 def identity(cat: str, en: str) -> str:
@@ -141,12 +157,19 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     def hit(rx: re.Pattern, names: tuple[str, ...], use_search: bool) -> bool:
         return any((rx.search(n) if use_search else rx.fullmatch(n)) for n in names if n)
 
-    errors, residual, assigned, abroad = [], [], {}, {}
+    # Nation table (EU4-style country colours): every mode except religion, unless the mode sets `nations: false`.
+    matchers = nation_matchers(cfg) if mode.get("nations", not key.startswith("religion__")) else []
+    exceptions = [re.compile(x, re.I) for x in cfg.get("nation_exceptions", [])]
+    errors, residual, assigned, abroad, by_nation = [], [], {}, {}, {}
     for cat, en in cats.items():
         # Residual patterns see both names; rules see the English name when there is one
         # (stems such as "\bPol" must not hit words of the census language by chance).
         if any(hit(rx, (cat, en), False) for rx in residual_rx):
             residual.append(cat)
+            continue
+        nid = nation_of(en or cat, matchers, exceptions) if matchers else None
+        if nid:
+            by_nation[cat] = nid
             continue
         names = (en or cat,)
         matched = [t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)]
@@ -194,6 +217,9 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             for c, away in groups[key]:
                 (abroad_colors if away else colors)[c] = color
                 (abroad_family if away else family)[c] = fam
+    for c, nid in by_nation.items():
+        colors[c] = cfg["nations"][nid]["color"].lower()
+        family[c] = NATION
     out = {"colors": colors, "family": family, "residual": residual}
     if abroad_colors:
         out["abroad_colors"] = abroad_colors
@@ -202,7 +228,16 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
 
 
 def build(cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
-    out = {"families": cfg["families"], "modes": {}, "non_native": cfg.get("non_native", {})}
+    families = dict(cfg["families"])
+    if cfg.get("nations"):
+        # Legend entry of the nation-coloured categories (the swatch is a CSS gradient of a few nation colours).
+        sample = [cfg["nations"][n]["color"] for n in ("england", "france", "spain", "ireland") if n in cfg["nations"]]
+        stops = ", ".join(f"{c} {i * 100 // len(sample)}% {(i + 1) * 100 // len(sample)}%" for i, c in enumerate(sample))
+        families[NATION] = {"color": f"linear-gradient(90deg, {stops})",
+                            "label": "Countries and peoples: own colour in every mode"}
+    out = {"families": families, "modes": {}, "non_native": cfg.get("non_native", {}),
+           "nations": {nid: spec["color"].lower() for nid, spec in (cfg.get("nations") or {}).items()},
+           "source_nations": cfg.get("source_nations") or {}}
     errors: list[str] = []
     for key, mode in cfg["modes"].items():
         out["modes"][key], errs = resolve_mode(key, mode, cfg, cats_cfg)

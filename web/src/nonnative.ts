@@ -193,7 +193,7 @@ export function nonNativePaint(
   }
   // The category's own shade, not the family base: neighbours whose largest group is another country
   // of the same continent (e.g. United Kingdom vs Italy) must look different (user request 2026-11-26).
-  const base = colorFor(modeKey, s.groups[0][0], payload.source_id);
+  const base = colorFor(modeKey, s.groups[0][0], payload.source_id, regionId);
   const fill = mix(NON_NATIVE_RAMP.low_color, base, rampPosition(s.foreignShare));
   const second = s.groups[1];
   // Share of the population: share of the non-natives x non-native share (foreign-only tables without a known
@@ -204,6 +204,6 @@ export function nonNativePaint(
   }
   const intensity = hatchIntensity(popShare, threshold);
   const level = Math.min(HATCH_LEVELS, 1 + Math.floor(intensity * HATCH_LEVELS));
-  const hatchColor = colorFor(modeKey, second[0], payload.source_id);
+  const hatchColor = colorFor(modeKey, second[0], payload.source_id, regionId);
   return { fill, pattern: patternId(hatchColor, level), hatchOpacity: 0.3 + 0.7 * intensity, hatchColor, hatchLevel: level };
 }

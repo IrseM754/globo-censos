@@ -38,17 +38,30 @@ test("culture groups: related groups differ, one group keeps its colour across c
   assert.equal(colorFor(key, "Lietuviai"), colorFor(key, "Lithuanians"));
 });
 
-test("a country's own name is 'home' only in that country's sources", () => {
+test("EU4-style nations: one colour per nation in every mode, source and country", () => {
+  // User examples (2026-11-29): US light blue, Canada light red, Spain yellow, England red, Ireland green, Germany grey
+  const usa = colorFor("culture__ancestry", "American");
+  assert.equal(colorFor("culture__ethnic_origin", "American"), usa); // "American" in Canada = in the US
+  assert.equal(colorFor("culture__ancestry", "Irish"), colorFor("culture__ethnic_origin", "Irish")); // Irish, US = Canada
+  assert.equal(colorFor("culture__ethnic_origin", "Canadian"), colorFor("culture__foreign_born_place_of_birth",
+    "Americas: Northern America: Canada"));
+  assert.equal(colorFor("culture__ethnicity", "Lietuviai"), colorFor("culture__country_of_birth", "Lithuania"));
+  assert.equal(colorFor("culture__ancestry", "English"), colorFor("language__main_language", "English"));
+  assert.notEqual(colorFor("culture__ancestry", "German"), colorFor("culture__ancestry", "Irish"));
+  // A country's own name keeps its nation colour at home and abroad
   const key = "culture__citizenship_country__national";
-  const home = colorFor(key, "Estonia");
-  // Finland's register: Estonia is a foreign country (natives.yaml lists only "Finland")
-  const inFinland = colorFor(key, "Estonia", "suomi/statfi_vaerak");
-  assert.notEqual(inFinland, home);
-  // Ireland's census: Ireland is native, keeps the home colour
-  assert.equal(colorFor(key, "Ireland", "eire/cso_saps2022"), colorFor(key, "Ireland"));
-  assert.notEqual(colorFor(key, "Ireland", "suomi/statfi_vaerak"), colorFor(key, "Ireland"));
-  // Sources without a native list keep the home colour
-  assert.equal(colorFor(key, "Estonia", "no/such_source"), home);
-  const raw = JSON.stringify({ year: 2025, source_id: "suomi/statfi_vaerak", cats: [["Finland", 0.9, 90], ["Estonia", 0.1, 10]] });
-  assert.equal(paintFor(raw, 0.1, key).hatchColor, inFinland);
+  assert.equal(colorFor(key, "Estonia", "suomi/statfi_vaerak"), colorFor(key, "Estonia", "estonia/stat_register"));
+  // Not every mention is the nation: Balkan Egyptians, "Asian or Asian Irish", "American Indian"
+  assert.notEqual(colorFor("culture__ethnicity", "Egyptians"), colorFor("culture__country_of_birth", "Egypt"));
+  assert.notEqual(colorFor("culture__race_hispanic_origin", "American Indian and Alaska Native alone"), usa);
+});
+
+test("home categories without a nation name take the source country's colour", () => {
+  const usa = colorFor("culture__ancestry", "American");
+  assert.equal(colorFor("culture__nativity_place_of_birth", "Native", "eeuu/acs5_2024"), usa);
+  // Eurostat covers many countries: the country comes from the NUTS code
+  const spain = colorFor("culture__country_of_birth", "Spain");
+  assert.equal(colorFor("culture__country_of_birth", "Reporting country", "europa/eurostat_cens_21cob_r3", "ES300"), spain);
+  const raw = JSON.stringify({ year: 2021, source_id: "europa/eurostat_cens_21cob_r3", cats: [["Reporting country", 0.9, 90], ["Morocco", 0.1, 10]] });
+  assert.equal(paintFor(raw, 0.1, "culture__country_of_birth", "ES300").fill, spain);
 });

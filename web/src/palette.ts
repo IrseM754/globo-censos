@@ -29,6 +29,10 @@ interface Palette {
   families: Record<string, { color: string; label: string }>;
   modes: Record<string, ModePalette>;
   non_native: NonNativeRamp;
+  /** EU4-style colour of each nation (config/palette.yaml `nations`). */
+  nations?: Record<string, string>;
+  /** Source folder -> nation, or {region code prefix: nation} for sources covering several countries. */
+  source_nations?: Record<string, string | Record<string, string>>;
 }
 
 const PALETTE = palette as Palette;
@@ -54,10 +58,29 @@ const residualSets = new Map<string, Set<string>>(
  * Colour of a category in a mode; categories missing from the palette get a stable fallback hue.
  * With `sourceId`, a country's own name is painted "home" only where that source counts it as native.
  */
-export function colorFor(modeKey: string | undefined, category: string, sourceId?: string): string {
+export function colorFor(modeKey: string | undefined, category: string, sourceId?: string, regionId?: string): string {
   if (modeKey && isAbroad(modeKey, category, sourceId)) return PALETTE.modes[modeKey].abroad_colors![category];
-  const c = modeKey ? PALETTE.modes[modeKey]?.colors[category] : undefined;
-  return c ?? provisionalColor(category);
+  const m = modeKey ? PALETTE.modes[modeKey] : undefined;
+  // Home categories that do not name the nation ("Reporting country", "Native"...): the source country's colour.
+  if (m?.family[category] === "home") {
+    const home = homeNationColor(sourceId, regionId);
+    if (home) return home;
+  }
+  return m?.colors[category] ?? provisionalColor(category);
+}
+
+/** Nation colour of the country a source (and, for multi-country sources, a region code) belongs to. */
+export function homeNationColor(sourceId: string | undefined, regionId?: string): string | undefined {
+  if (!sourceId) return undefined;
+  const spec = PALETTE.source_nations?.[sourceId.split("/")[0]];
+  let nation: string | undefined;
+  if (typeof spec === "string") nation = spec;
+  else if (spec && regionId) {
+    let best = "";
+    for (const prefix of Object.keys(spec)) if (regionId.startsWith(prefix) && prefix.length > best.length) best = prefix;
+    nation = best ? spec[best] : undefined;
+  }
+  return nation ? PALETTE.nations?.[nation] : undefined;
 }
 
 /** Predicate of the categories that never paint or hatch a region in this mode. */
@@ -78,7 +101,8 @@ export function familiesFor(modeKey: string | undefined): [string, string][] {
 export function familyColorFor(modeKey: string | undefined, category: string, sourceId?: string): string {
   const m = modeKey ? PALETTE.modes[modeKey] : undefined;
   const fam = modeKey && isAbroad(modeKey, category, sourceId) ? m?.abroad_family?.[category] : m?.family[category];
-  return fam ? PALETTE.families[fam].color : colorFor(modeKey, category, sourceId);
+  // Nation-coloured categories have no family hue: their own colour (the "nation" family colour is a legend gradient).
+  return fam && fam !== "nation" && fam !== "home" ? PALETTE.families[fam].color : colorFor(modeKey, category, sourceId);
 }
 
 /** Shade ramp of the non-native view (config/palette.yaml `non_native`). */

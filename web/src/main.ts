@@ -362,7 +362,7 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
     if (key === null) return { ...EMPTY_PAINT };
     const payload = payloadOf(key, i);
     const p = (nonNative && nonNativePaint(payload, threshold, key, regionIdOf(payloads[i]), populationOf(payloads[i])?.value))
-      || paintFor(payload, threshold, key);
+      || paintFor(payload, threshold, key, regionIdOf(payloads[i]));
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });
