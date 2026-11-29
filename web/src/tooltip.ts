@@ -7,10 +7,10 @@
 import { t, tMaybe } from "./i18n.ts";
 import { classifyRegion } from "./styling.ts";
 import { parsePayload, type MapMode } from "./modes.ts";
-import { residualFor } from "./palette.ts";
-import { formatShare, sharesOfPopulation } from "./panel.ts";
+import { residualFor, REST_CATEGORY } from "./palette.ts";
+import { formatShare } from "./panel.ts";
 import { populationOf } from "./population.ts";
-import { nativeSpec } from "./nonnative.ts";
+import { rankedOverPopulation, wholePopulationPayload } from "./nonnative.ts";
 import { categoryLabel, modeVariable } from "./categories.ts";
 
 /** "census 2021", "population register, 1 Jan 2026"... for a source and year. */
@@ -34,16 +34,19 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const kind = t(`kind.${mode.kind}` as const);
   // No year for "no data": its source is often just another country's padding (see panelModel).
   const when = payload && !payload.nodata ? ` (${sourceKind(payload.source_id, payload.year)})` : "";
-  const style = classifyRegion(payload, 0.1, residualFor(mode.key));
+  // Whole population (user decision 2026-11-29): foreign-only tables are ranked over the region's total population,
+  // with the people they do not cover as one group (named, never given a figure: see nonnative.ts).
+  const population = populationOf(props)?.value;
+  const overPopulation = rankedOverPopulation(payload, mode.key, population);
+  const ranked = parsePayload(wholePopulationPayload(payload, mode.key, population));
+  const style = classifyRegion(ranked, 0.1, residualFor(mode.key));
   let detail = t("legend.nodata");
   if (style.kind !== "nodata") {
-    // Foreign-only sources: share of the region's total population when it is known (user request 2026-11-26).
-    const denominator = sharesOfPopulation(!!nativeSpec(payload?.source_id, mode.key)?.foreign_only, populationOf(props)?.value);
-    const value = payload?.cats?.find(([c]) => c === style.primary)?.[2];
-    const share = denominator !== null && typeof value === "number"
-      ? `${formatShare(value / denominator)} ${t("tooltip.ofpopulation")}`
-      : formatShare(style.primaryShare);
-    detail = `${t("tooltip.largest")}: ${categoryLabel(payload?.source_id, modeVariable(mode.key), style.primary)} ${share}`;
+    if (style.primary === REST_CATEGORY) detail = `${t("tooltip.largest")}: ${t("tooltip.rest")}`;
+    else {
+      const share = overPopulation ? `${formatShare(style.primaryShare)} ${t("tooltip.ofpopulation")}` : formatShare(style.primaryShare);
+      detail = `${t("tooltip.largest")}: ${categoryLabel(payload?.source_id, modeVariable(mode.key), style.primary)} ${share}`;
+    }
   }
   return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail };
 }

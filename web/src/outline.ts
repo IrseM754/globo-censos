@@ -27,6 +27,25 @@ export const REGION_OUTLINE_STOPS: [number, number, number][] = [
  */
 export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 6 };
 
+/**
+ * Country borders above every level and mode (user request 2026-11-29: "I must still see the border between France and
+ * Spain and Andorra clearly" in the municipalities level): a dark casing with a light core, readable on any fill colour,
+ * from Austria's white to Germany's grey. [zoom, width px] stops.
+ */
+export const COUNTRY_BORDER = {
+  casing: { color: "#101820", opacity: 0.9, stops: [[2, 1.8], [5, 2.8], [8, 4]] as [number, number][] },
+  core: { color: "#f6f0e1", opacity: 0.9, stops: [[2, 0.6], [5, 1.1], [8, 1.7]] as [number, number][] },
+};
+
+function widthStops(stops: [number, number][]): ExpressionSpecification {
+  return ["interpolate", ["linear"], ["zoom"], ...stops.flat()] as unknown as ExpressionSpecification;
+}
+
+export function countryBorderPaint(part: "casing" | "core"): Record<string, unknown> {
+  const p = COUNTRY_BORDER[part];
+  return { "line-color": p.color, "line-opacity": p.opacity, "line-width": widthStops(p.stops) };
+}
+
 /** [zoom, width px] stops for the world background's country borders. */
 export const WORLD_OUTLINE_STOPS: [number, number][] = [
   [2, 0.4],

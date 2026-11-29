@@ -5,7 +5,7 @@
  */
 :root {
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --ocean: #0a1a2a;
+  --ocean: #1d3f62;
   --glass: rgba(14, 20, 28, 0.72);
   --glass-strong: rgba(14, 20, 28, 0.86);
   --glass-border: rgba(255, 255, 255, 0.09);

@@ -35,11 +35,11 @@ import { resolveKeys } from "./unified";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
-import { OUTLINE_MINZOOM, regionOutlinePaint, worldOutlinePaint } from "./outline";
+import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
-import { hasNonNativeView, mix, nativeSpec, nonNativePaint, rampPosition } from "./nonnative";
-import { NON_NATIVE_RAMP, LEGEND_SAMPLE } from "./palette";
+import { nativeSpec, wholePopulationPayload } from "./nonnative";
+import { LEGEND_SAMPLE } from "./palette";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -167,7 +167,13 @@ const WORLD_FILE = "world_admin0";
 const LAKES_SOURCE = "lakes";
 const LAKES_FILE = "world_lakes";
 const LAKES_LAYER = "lakes-fill";
-const WATER_COLOR = "#0a1a2a";
+// Water (user request 2026-11-29: "make the lakes and the oceans have a certain blue tone"): a deep sea blue, lakes a
+// shade lighter as on painted maps. Design decision, easy to change (also --ocean in style.css and sources.css).
+const WATER_COLOR = "#1d3f62";
+const LAKE_COLOR = "#28537c";
+// Country borders (world_borders, pipeline/build_dev_geojson.py): land borders of every covered country.
+const BORDERS_SOURCE = "borders";
+const BORDERS_FILE = "world_borders";
 /** Source layer of the level tiles (pipeline/build_dev_tiles.py). */
 const TILE_LAYER = "regions";
 // Data locations (data-urls.ts). DATA.tilesBase (VITE_TILES_URL) is set in deployment builds; the
@@ -193,9 +199,6 @@ let currentKind: ModeKind = MODE_KINDS[0];
 const variants: Partial<Record<ModeKind, string | null>> = {};
 const currentVariant = (): string | null => variants[currentKind] ?? null;
 let threshold = DEFAULT_THRESHOLD;
-/** R2: place-of-birth / citizenship modes show the non-native population unless this is on. */
-let includeNatives = false;
-const nonNativeActive = (): boolean => !includeNatives && hasNonNativeView({ kind: currentKind });
 /**
  * A loaded level (R6): version info and the properties of every feature (`<file>.props.json`, feature i = tile
  * feature id i); the geometry is drawn from `<file>.pmtiles` and the breakdowns are fetched per mode.
@@ -354,15 +357,14 @@ function resolveAll(): void {
 
 /** Paint of every feature of one resolved layer for the current mode and threshold. */
 function paintLayer(d: DrawnLayer): FeaturePaint[] {
-  const nonNative = nonNativeActive();
   const { payloads } = d.data.split;
   const cache = d.data.cache;
   const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
-    const payload = payloadOf(key, i);
-    const p = (nonNative && nonNativePaint(payload, threshold, key, regionIdOf(payloads[i]), populationOf(payloads[i])?.value))
-      || paintFor(payload, threshold, key, regionIdOf(payloads[i]));
+    // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
+    const payload = wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value);
+    const p = paintFor(payload, threshold, key, regionIdOf(payloads[i]));
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });
@@ -770,7 +772,7 @@ function buildModeRail(): void {
   setFlyout(SMALL_SCREEN.matches ? null : currentKind);
 }
 
-/** Bottom-left card: legend plus the settings that change it (natives toggle, hatch threshold). */
+/** Bottom-left card: legend plus the setting that changes it (hatch threshold). */
 const legendBox = el("div");
 legendBox.id = "legend";
 function setLegendOpen(open: boolean): void {
@@ -809,7 +811,6 @@ function buildLegendCard(): void {
   body.id = "legend-body";
   const settings = el("div", undefined, "settings");
   settings.append(el("h2", t("settings.heading")));
-  buildNativesToggle(settings);
   buildThresholdControl(settings);
   body.append(legendBox, settings);
   legendCard.append(toggle, body);
@@ -843,27 +844,9 @@ function swatch(image: ImageData, base: string): HTMLCanvasElement {
   return c;
 }
 
-function buildNativesToggle(parent: HTMLElement): void {
-  const label = el("label", undefined, "switch");
-  const box = el("input");
-  box.type = "checkbox";
-  box.setAttribute("role", "switch");
-  box.checked = includeNatives;
-  box.setAttribute("aria-describedby", "natives-help");
-  box.addEventListener("change", () => {
-    includeNatives = box.checked;
-    renderLegend(legendBox);
-    repaint();
-  });
-  label.append(box, el("span", undefined, "switch-track"), el("span", t("natives.toggle")));
-  const help = el("p", t("natives.help"), "help");
-  help.id = "natives-help";
-  // Shown only in the place-of-birth / citizenship modes (renderLegend updates it).
-  const wrap = el("div");
-  wrap.id = "natives-wrap";
-  wrap.hidden = !hasNonNativeView({ kind: currentKind });
-  wrap.append(label, help);
-  parent.append(wrap);
+/** Whether the current mode draws a foreign-only table somewhere (legend note on the whole-population ranking). */
+function kindHasForeignOnly(): boolean {
+  return currentKind === "birthplace" || currentKind === "nationality";
 }
 
 function buildThresholdControl(parent: HTMLElement): void {
@@ -911,10 +894,7 @@ function renderLegend(legend: HTMLElement): void {
     d.append(...swatches, el("span", text));
     legend.append(d);
   };
-  const toggle = document.getElementById("natives-wrap");
-  if (toggle) toggle.hidden = !hasNonNativeView({ kind: currentKind });
-  const nonNative = nonNativeActive();
-  row(t(nonNative ? "legend.nonnative.colour" : "legend.majority"));
+  row(t("legend.majority"));
   const families = el("div", undefined, "legend-families");
   for (const [label, color] of legendFamilies()) {
     const d = el("div", undefined, "legend-row");
@@ -924,24 +904,8 @@ function renderLegend(legend: HTMLElement): void {
     families.append(d);
   }
   legend.append(families);
-  if (nonNative) {
-    row(t("legend.nonnative.shade"));
-    const shades = el("div", undefined, "legend-ramp");
-    for (const share of [0, 0.05, 0.1, 0.2, NON_NATIVE_RAMP.full_share]) {
-      const wrap = el("figure");
-      const sw = el("span", undefined, "swatch");
-      sw.style.background = mix(NON_NATIVE_RAMP.low_color, LEGEND_SAMPLE.fill, rampPosition(share));
-      const cap = el("figcaption", share >= NON_NATIVE_RAMP.full_share ? `≥${formatPercent(share)}` : formatPercent(share));
-      wrap.append(sw, cap);
-      shades.append(wrap);
-    }
-    legend.append(shades);
-    const allNative = el("span", undefined, "swatch");
-    allNative.style.background = NON_NATIVE_RAMP.all_native_color;
-    row(t("legend.nonnative.allnative"), allNative);
-    row(t("legend.nonnative.foreignonly"));
-  }
-  row(t(nonNative ? "legend.nonnative.hatch" : "legend.hatch").replace("{share}", formatPercent(threshold)));
+  if (kindHasForeignOnly()) row(t("legend.foreignonly"));
+  row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
   const ramp = el("div", undefined, "legend-ramp");
   for (const step of hatchSteps(threshold)) {
     const wrap = el("figure");
@@ -1202,7 +1166,13 @@ map.on("load", async () => {
   map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: worldOutlinePaint() });
   // Region layers are inserted below this one (addRegionLayers), so lakes stay on top of every level.
   map.addSource(LAKES_SOURCE, { type: "geojson", data: devGeojsonUrl(LAKES_FILE, DATA) });
-  map.addLayer({ id: LAKES_LAYER, type: "fill", source: LAKES_SOURCE, paint: { "fill-color": WATER_COLOR } });
+  map.addLayer({ id: LAKES_LAYER, type: "fill", source: LAKES_SOURCE, paint: { "fill-color": LAKE_COLOR } });
+  // Country borders above the lakes and every region level (those are inserted below the lakes).
+  map.addSource(BORDERS_SOURCE, { type: "geojson", data: devGeojsonUrl(BORDERS_FILE, DATA) });
+  map.addLayer({ id: "borders-casing", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
+    paint: countryBorderPaint("casing") as never });
+  map.addLayer({ id: "borders-core", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
+    paint: countryBorderPaint("core") as never });
   map.on("click", (e) => {
     const hit = regionAt(e.point);
     if (hit) showDetail(hit.props, hit.layer, hit.id);

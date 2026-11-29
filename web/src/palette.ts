@@ -16,19 +16,9 @@ interface ModePalette {
   abroad_family?: Record<string, string>;
 }
 
-export interface NonNativeRamp {
-  low_color: string;
-  full_share: number;
-  gamma: number;
-  all_native_color: string;
-  /** Minimum mix towards the category colour once a region has any non-natives (keeps the hue readable). */
-  min_mix?: number;
-}
-
 interface Palette {
   families: Record<string, { color: string; label: string }>;
   modes: Record<string, ModePalette>;
-  non_native: NonNativeRamp;
   /** EU4-style colour of each nation (config/palette.yaml `nations`). */
   nations?: Record<string, string>;
   /** Source folder -> nation, or {region code prefix: nation} for sources covering several countries. */
@@ -58,7 +48,11 @@ const residualSets = new Map<string, Set<string>>(
  * Colour of a category in a mode; categories missing from the palette get a stable fallback hue.
  * With `sourceId`, a country's own name is painted "home" only where that source counts it as native.
  */
+/** Pseudo-category of foreign-only tables ranked over the whole population: the people the table does not cover. */
+export const REST_CATEGORY = "__rest_of_population__";
+
 export function colorFor(modeKey: string | undefined, category: string, sourceId?: string, regionId?: string): string {
+  if (category === REST_CATEGORY) return homeNationColor(sourceId, regionId) ?? PALETTE.families.home.color;
   if (modeKey && isAbroad(modeKey, category, sourceId)) return PALETTE.modes[modeKey].abroad_colors![category];
   const m = modeKey ? PALETTE.modes[modeKey] : undefined;
   // Home categories that do not name the nation ("Reporting country", "Native"...): the source country's colour.
@@ -104,9 +98,6 @@ export function familyColorFor(modeKey: string | undefined, category: string, so
   // Nation-coloured categories have no family hue: their own colour (the "nation" family colour is a legend gradient).
   return fam && fam !== "nation" && fam !== "home" ? PALETTE.families[fam].color : colorFor(modeKey, category, sourceId);
 }
-
-/** Shade ramp of the non-native view (config/palette.yaml `non_native`). */
-export const NON_NATIVE_RAMP: NonNativeRamp = PALETTE.non_native;
 
 /** Sample colours for the legend's ramp and hatching swatches (families "europe" and "home" of config/palette.yaml). */
 export const LEGEND_SAMPLE = { fill: PALETTE.families.europe.color, hatch: PALETTE.families.home.color };

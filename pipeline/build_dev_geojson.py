@@ -558,14 +558,83 @@ def build_lakes() -> Path:
     return out
 
 
+# Country borders drawn above every level (target `world_borders`, user request 2026-11-29: "the borders of the
+# countries must be discernible even when we are in a map mode that isn't the one from country"): each covered
+# country's outline, dissolved from the coarsest level of its area (same official geometries as the regions).
+# The United Kingdom is split into its four nations (each has its own colour in the nation palette).
+BORDER_SOURCES = [
+    # (dev GeoJSON, function feature properties -> border unit or None to skip)
+    ("europe_NUTS0", lambda p: p.get("country") if p.get("boundary_version") == "NUTS2024" else None),
+    ("europe_ADM1", lambda p: p.get("country")),
+    ("uk_ITL1", lambda p: {"TLL": "UK-WLS", "TLM": "UK-SCT", "TLN": "UK-NIR"}.get(p["region_id"], "UK-ENG")),
+    ("us_state", lambda p: "US"),
+    ("canada_census_division", lambda p: "CA"),
+]
+BORDERS_TOLERANCE = 0.002
+
+
+BORDER_SNAP = 0.02   # degrees (~2 km): neighbours from different sources (NUTS / national / Natural Earth) never align exactly
+
+
+def build_borders() -> Path:
+    """Land borders only: each unit's outline where it touches another unit or a world-background country (coasts are
+    already visible against the water and made the file ~10 MB)."""
+    import geopandas as gpd
+    from shapely.geometry import box, mapping
+    from shapely.ops import unary_union
+    from shapely.strtree import STRtree
+
+    units: dict[str, object] = {}
+    for name, unit_of in BORDER_SOURCES:
+        gdf = gpd.read_file(OUT_DIR / f"{name}.geojson")
+        props = gdf.drop(columns="geometry").to_dict("records")
+        gdf["unit"] = [unit_of(pr) for pr in props]
+        gdf = gdf[gdf["unit"].notna()]
+        gdf["geometry"] = gdf.geometry.buffer(0)
+        for unit, geom in gdf.dissolve(by="unit").geometry.items():
+            units[unit] = geom
+    # Countries of the world background (not covered / covered without data) count as neighbours too
+    world = gpd.read_file(OUT_DIR / "world_admin0.geojson")
+    others = [g.buffer(0) for g in world.geometry if g is not None]
+    names = list(units)
+    geoms = [units[n] for n in names] + others
+    # Neighbours are only a mask: simplified (~1 km) and buffered coarsely, which keeps the job to seconds.
+    masks = [g.simplify(0.01) for g in geoms]
+    tree = STRtree(masks)
+    features = []
+    for i, unit in enumerate(names):
+        geom = units[unit]
+        minx, miny, maxx, maxy = geom.bounds
+        near = [j for j in tree.query(box(minx - BORDER_SNAP, miny - BORDER_SNAP, maxx + BORDER_SNAP, maxy + BORDER_SNAP))
+                if j != i and masks[j].distance(masks[i]) <= BORDER_SNAP]
+        if not near:
+            continue
+        neighbours = unary_union([masks[j].buffer(BORDER_SNAP, resolution=2) for j in near])
+        line = geom.boundary.intersection(neighbours)
+        if line.is_empty:
+            continue
+        line = line.simplify(BORDERS_TOLERANCE, preserve_topology=False)
+        features.append({"type": "Feature", "geometry": json.loads(json.dumps(mapping(line))), "properties": {"unit": unit}})
+    for f in features:
+        f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"]) if "coordinates" in f["geometry"] else None
+    features = [f for f in features if f["geometry"].get("coordinates")]
+    out = OUT_DIR / "world_borders.geojson"
+    out.write_text(json.dumps({"type": "FeatureCollection", "features": features}, separators=(",", ":")), encoding="utf-8")
+    print(f"{out} ({len(features)} countries, {out.stat().st_size / 1e6:.1f} MB)")
+    return out
+
+
 def main(argv: list[str]) -> int:
-    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]] + ["world_admin0", "world_lakes"]
+    targets = argv or [f"{a}_{lvl}" for a, cfg in AREAS.items() for lvl in cfg["levels"]] + ["world_admin0", "world_lakes", "world_borders"]
     for target in targets:
         if target == "world_admin0":
             build_world()
             continue
         if target == "world_lakes":
             build_lakes()
+            continue
+        if target == "world_borders":
+            build_borders()
             continue
         area, level = target.split("_", 1)
         build_level(area, level)
