@@ -16,3 +16,9 @@ test("populationLine shows the total with its date and source", () => {
     "Population: 7,113,886 (1 Jan 2025, Eurostat)");
   assert.equal(populationLine({ value: 5, year: 2020, sourceId: "unknown/source" }), "Population: 5 (2020)");
 });
+
+test("a population copied from the NUTS 2024 region with the same boundary says so (Q59)", () => {
+  const pop = populationOf({ population: [1000, 2025, "europa/eurostat_demo_r_pjanaggr3", "NUTS2024"] });
+  assert.equal(pop?.from, "NUTS2024");
+  assert.match(populationLine(pop!), /NUTS 2024 region with the same boundary/);
+});

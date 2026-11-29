@@ -102,3 +102,24 @@ def test_destatis_municipalities_with_changed_area_get_no_population():
     # Population change alone is not a territorial change (the reference edition has another census basis).
     assert rows["region_id"].tolist() == ["DE_01001000"] and rows["population"].tolist() == [100]
     assert len(notes) == 2
+
+
+def test_same_boundary_copies_nuts2024_population_to_nuts2021(tmp_path):
+    """Q59 = A: only codes listed as the same territory, marked with their source version, never overriding."""
+    same = tmp_path / "same.csv"
+    same.write_text("level,region_id,overlap\nNUTS2,DE11,0.9987\nNUTS2,FR10,0.9993\n", encoding="utf-8")
+    pop = {("NUTS2024", "DE11"): [4_200_000, 2025, "x"], ("NUTS2024", "DEG0"): [2_100_000, 2025, "x"],
+           ("NUTS2024", "FR10"): [12_000_000, 2025, "x"], ("NUTS2021", "FR10"): [11_000_000, 2021, "y"]}
+    out = bdg.add_same_boundary(pop, same)
+    assert out[("NUTS2021", "DE11")] == [4_200_000, 2025, "x", "NUTS2024"]
+    assert ("NUTS2021", "DEG0") not in out
+    assert out[("NUTS2021", "FR10")] == [11_000_000, 2021, "y"]
+
+
+def test_same_boundary_list_follows_eurostat_changes():
+    import nuts_same_boundary as nsb
+    if not nsb.CHANGES.is_file():
+        return
+    codes = nsb.unchanged_codes()
+    assert {"DE11", "DE111", "DEG0", "FR10"} <= codes
+    assert not {"DEG04", "NL33", "ITH5", "AT224", "LV003"} & codes

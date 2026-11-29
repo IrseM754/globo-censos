@@ -380,7 +380,24 @@ def load_population(folder: Path = POPULATION_DIR) -> dict[tuple[str, str], list
             if not fallback:
                 national.add(key)
             out[key] = [int(r.population), int(r.year), r.source_id]
-    return out
+    return add_same_boundary(out)
+
+
+SAME_BOUNDARY = BOUNDARIES / "NUTS2021_same_as_NUTS2024.csv"
+
+
+def add_same_boundary(population: dict[tuple[str, str], list], path: Path = SAME_BOUNDARY) -> dict:
+    """QUESTIONS.md Q59 = A: a NUTS 2024 population also on the NUTS 2021 region with the same code when Eurostat's list
+    of changes says it is the same territory (pipeline/nuts_same_boundary.py). The copy carries a 4th element
+    "NUTS2024" so the web says where the figure comes from; a population given for NUTS 2021 itself wins."""
+    if not path.is_file():
+        return population
+    same = pd.read_csv(path, dtype=str)
+    for rid in same["region_id"]:
+        src = population.get(("NUTS2024", rid))
+        if src is not None and ("NUTS2021", rid) not in population:
+            population[("NUTS2021", rid)] = [*src[:3], "NUTS2024"]
+    return population
 
 
 def attach_population(features: list[dict], population: dict[tuple[str, str], list] | None = None) -> int:

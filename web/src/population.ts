@@ -20,6 +20,8 @@ export interface Population {
   value: number;
   year: number;
   sourceId: string;
+  /** Boundary version the figure was published for, when it is not the region's own (Q59: NUTS 2024 on NUTS 2021). */
+  from?: string;
 }
 
 export function populationOf(props: Record<string, unknown>): Population | null {
@@ -32,14 +34,15 @@ export function populationOf(props: Record<string, unknown>): Population | null 
     }
   }
   if (!Array.isArray(raw) || raw.length < 3) return null;
-  const [value, year, sourceId] = raw;
+  const [value, year, sourceId, from] = raw;
   if (typeof value !== "number" || typeof year !== "number" || typeof sourceId !== "string") return null;
-  return { value, year, sourceId };
+  return typeof from === "string" ? { value, year, sourceId, from } : { value, year, sourceId };
 }
 
 /** "1 Jan 2025, Eurostat" (UI text "popsource.<source_id>" with "{year}"; the bare year otherwise). */
 export function populationWhen(pop: Population): string {
-  return (tMaybe(`popsource.${pop.sourceId}`) ?? "{year}").replace("{year}", String(pop.year));
+  const when = (tMaybe(`popsource.${pop.sourceId}`) ?? "{year}").replace("{year}", String(pop.year));
+  return pop.from ? `${when}; ${tMaybe(`popfrom.${pop.from}`) ?? pop.from}` : when;
 }
 
 /** "Population: 7,113,886 (1 Jan 2025, Eurostat)". */
