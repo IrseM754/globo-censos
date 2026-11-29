@@ -1,4 +1,40 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+FO-NO,region,FOSYS2026,2011,religion,religion,Christianity,4153.0,0.9113451832345841,faroe/hagstova_census2011
+FO-NO,region,FOSYS2026,2011,religion,religion,Other belief,16.0,0.003511081852095677,faroe/hagstova_census2011
+FO-NO,region,FOSYS2026,2011,religion,religion,More than one religous belief,6.0,0.0013166556945358788,faroe/hagstova_census2011
+FO-NO,region,FOSYS2026,2011,religion,religion,No religous belief,71.0,0.015580425718674566,faroe/hagstova_census2011
+FO-NO,region,FOSYS2026,2011,religion,religion,Did not state relgion,213.0,0.0467412771560237,faroe/hagstova_census2011
+FO-NO,region,FOSYS2026,2011,religion,religion,Not queried,98.0,0.021505376344086023,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,Christianity,7670.0,0.9080146797679649,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,Other belief,43.0,0.005090564697525749,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,More than one religous belief,16.0,0.001894163608381674,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,No religous belief,151.0,0.017876169054102047,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,Did not state relgion,373.0,0.044157689120397775,faroe/hagstova_census2011
+FO-EY,region,FOSYS2026,2011,religion,religion,Not queried,194.0,0.022966733751627798,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,Christianity,14742.0,0.8235294117647058,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,Other belief,165.0,0.00921736215853863,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,More than one religous belief,50.0,0.0027931400480420087,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,No religous belief,1023.0,0.0571476453829395,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,Did not state relgion,1252.0,0.0699402268029719,faroe/hagstova_census2011
+FO-ST,region,FOSYS2026,2011,religion,religion,Not queried,669.0,0.03737221384280208,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,Christianity,2137.0,0.8971452560873215,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,Other belief,13.0,0.0054575986565911,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,More than one religous belief,2.0,0.0008396305625524769,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,No religous belief,60.0,0.02518891687657431,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,Did not state relgion,122.0,0.051217464315701094,faroe/hagstova_census2011
+FO-VA,region,FOSYS2026,2011,religion,religion,Not queried,48.0,0.020151133501259445,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,Christianity,964.0,0.9051643192488263,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,Other belief,6.0,0.005633802816901409,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,More than one religous belief,1.0,0.0009389671361502347,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,No religous belief,18.0,0.016901408450704224,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,Did not state relgion,53.0,0.04976525821596244,faroe/hagstova_census2011
+FO-SA,region,FOSYS2026,2011,religion,religion,Not queried,23.0,0.0215962441314554,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,Christianity,3352.0,0.8841994196781852,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,Other belief,30.0,0.007913479293062516,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,More than one religous belief,10.0,0.002637826431020839,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,No religous belief,74.0,0.019519915589554206,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,Did not state relgion,197.0,0.05196518069111052,faroe/hagstova_census2011
+FO-SU,region,FOSYS2026,2011,religion,religion,Not queried,128.0,0.03376417831706674,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,country_of_birth,Faroe Islands,5361.0,0.9271878242822553,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,country_of_birth,Denmark,269.0,0.046523694223452094,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,country_of_birth,Greenland,16.0,0.002767208578346593,faroe/hagstova_census2011

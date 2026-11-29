@@ -12,7 +12,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Ethnicity | 28 | 2001 | 2026 |
 | Nationality | 48 | 2011 | 2026 |
 | Language | 31 | 2001 | 2025 |
-| Religion | 28 | 2002 | 2025 |
+| Religion | 29 | 2002 | 2025 |
 
 ## What the map shows today
 
@@ -119,6 +119,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FO | Nationality | **main** | `citizenship_country` | 2011 | census | region (6) | `faroe/hagstova_census2011` |
 | FO | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Faroe Islands), Oct | NUTS0 (1) | `faroe/hagstova_register` |
 | FO | Language | **main** | `first_language` | 2011 | census | region (6) | `faroe/hagstova_census2011` |
+| FO | Religion | **main** | `religion` | 2011 | census | region (6) | `faroe/hagstova_census2011` |
 | FR | Country of birth | **main** | `country_of_birth` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (26), NUTS3 (100) | `france/insee_rp2023` |
 | FR | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (26), NUTS3 (100) | `europa/eurostat_cens_21cob_r3` |
 | FR | Country of birth | *variant* | `country_of_birth_detailed` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (7), NUTS3 (52) | `france/insee_rp2023` |
@@ -326,7 +327,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Ethnicity, Language, Religion |
 | ES | Ethnicity, Language, Religion |
 | FI | Ethnicity |
-| FO | Ethnicity, Religion |
+| FO | Ethnicity |
 | FR | Ethnicity, Language, Religion |
 | GG | Ethnicity, Nationality, Language, Religion |
 | GI | Ethnicity |

@@ -42,6 +42,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "andorra/estadistica_poblacio", note: "note.estadistica_poblacio" },
   { source: "san_marino/statistica_cittadinanza", note: "note.statistica_sanmarino" },
   { source: "faroe/hagstova_census2011", note: "note.hagstova2011" },
+  { source: "faroe/hagstova_census2011", variable: "religion", note: "note.hagstova2011_religion" },
   { source: "faroe/hagstova_register", note: "note.hagstova_register" },
   { source: "monaco/imsee_census2025", note: "note.imsee2025" },
   { source: "gibraltar/census2022", note: "note.gibraltar2022" },

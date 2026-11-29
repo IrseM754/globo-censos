@@ -15524,6 +15524,25 @@ faroe/hagstova_census2011:
   - en: Sign language
     original: Sign language
     status: ok
+  religion:
+  - en: Christianity
+    original: Christianity
+    status: ok
+  - en: Did not state religion
+    original: Did not state relgion
+    status: ok
+  - en: More than one religious belief
+    original: More than one religous belief
+    status: ok
+  - en: No religious belief
+    original: No religous belief
+    status: ok
+  - en: Not queried
+    original: Not queried
+    status: ok
+  - en: Other belief
+    original: Other belief
+    status: ok
 faroe/hagstova_register:
   citizenship_country:
   - en: Albania

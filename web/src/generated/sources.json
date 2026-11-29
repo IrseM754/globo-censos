@@ -796,7 +796,8 @@
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth",
-    "language/first_language"
+    "language/first_language",
+    "religion/religion"
    ],
    "levels": [
     "region"

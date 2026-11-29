@@ -691,6 +691,15 @@
      "source_id": "faroe/hagstova_census2011",
      "levels": "region (6)"
     }
+   ],
+   "religion": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "faroe/hagstova_census2011",
+     "levels": "region (6)"
+    }
    ]
   },
   "FR": {

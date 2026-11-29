@@ -1693,6 +1693,13 @@
    "valgevenelased": "Belorussians"
   }
  },
+ "faroe/hagstova_census2011": {
+  "religion": {
+   "Did not state relgion": "Did not state religion",
+   "More than one religous belief": "More than one religious belief",
+   "No religous belief": "No religious belief"
+  }
+ },
  "france/insee_rp2023": {
   "citizenship": {
    "Etranger": "Foreigner",

@@ -7,8 +7,14 @@ Modes (rule 3: categories as published, gaps never estimated):
   - culture/citizenship_country   MT35 country of citizenship (17: Faroese/Danish, ..., Dual Faroese/Danish and
                                   other, Dual Other than Faroese/Danish)
   - language/first_language       MT16 first language (10: Faroese, Danish, ..., Sign language, No language)
-Religion (MT321) is not used yet: its categories add up to more than its "Responses" row, so it is not a partition
-of the population (QUESTIONS.md).
+  - religion/religion             MT321 religious belief, population aged 15 and over (QUESTIONS.md Q51 = A, below)
+
+MT321 is not a partition: its religion categories add up to more than its "Responses" row (34 773 vs 34 595 in the
+whole country, and in every unit), with no explanation in the metadata. Q51 = A: the published categories
+(Christianity ... No religous belief, Did not state relgion, Not queried; the rows "Total number of persons" and
+"Responses" are subtotals and are left out) are used with share = value / their own sum, as for multiple answers
+(Hungary, Q24), without a residual for suppressed cells; the panel note says it is the population aged 15+ and that
+the figures do not add up exactly to the published total.
 
 Each table is a complete partition of the population of the unit with a published total ("SUM (...)"). Cells
 suppressed by Hagstova (status "...", small counts) are missing; their sum, total - published categories, becomes
@@ -77,8 +83,45 @@ def cells(ds: dict) -> tuple[str, dict[str, dict[str, float | None]]]:
     return cats[0], out
 
 
-def transform() -> pd.DataFrame:
+RELIGION_TABLE = "MT321"
+RELIGION_SUBTOTALS = {"Total number of persons", "Responses"}
+
+
+def religion_rows() -> list[dict]:
+    """MT321 by unit, share over the sum of the published categories (Q51 = A)."""
+    ds = load(RELIGION_TABLE)
+    cdim, rdim = ds["id"]
+    nc, nr = ds["size"]
+
+    def labels(dim: str) -> list[str]:
+        cat = ds["dimension"][dim]["category"]
+        idx = cat["index"]
+        order = list(idx) if isinstance(idx, list) else sorted(idx, key=idx.get)
+        return [cat["label"][k] for k in order]
+
+    cats, places = labels(cdim), labels(rdim)
+    if set(places) - {"Total"} != set(UNITS) or not RELIGION_SUBTOTALS <= set(cats):
+        raise ValueError(f"{RELIGION_TABLE}: unexpected labels {cats} / {places}")
+    regions: dict[str, dict[str, float]] = {}
+    for r, place in enumerate(places):
+        if place == "Total":
+            continue
+        reg = regions.setdefault(UNITS[place], {})
+        for c, cat in enumerate(cats):
+            v = ds["value"][c * nr + r]
+            if cat not in RELIGION_SUBTOTALS and v is not None:
+                reg[cat] = reg.get(cat, 0.0) + float(v)
     rows = []
+    for rid, items in regions.items():
+        base = sum(items.values())
+        rows += [dict(region_id=rid, level=LEVEL, boundary_version=BOUNDARY_VERSION, year=YEAR, layer="religion",
+                      variable="religion", category=cat, value=v, share=v / base, source_id=SOURCE_ID)
+                 for cat, v in items.items() if v > 0]
+    return rows
+
+
+def transform() -> pd.DataFrame:
+    rows = religion_rows()
     for table, (layer, variable) in TABLES.items():
         total_label, data = cells(load(table))
         if set(data) - {"SUM (place of usual residence)"} != set(UNITS):

@@ -46,9 +46,14 @@ def test_processed():
     assert set(df["region_id"]) == set(cat["region_id"])
     assert set(zip(df["layer"], df["variable"])) == {("culture", "country_of_birth"),
                                                      ("culture", "citizenship_country"),
-                                                     ("language", "first_language")}
+                                                     ("language", "first_language"),
+                                                     ("religion", "religion")}
     shares = df.groupby(["region_id", "variable"])["share"].sum()
     assert ((shares - 1).abs() < 1e-9).all()
-    pops = df.groupby(["region_id", "variable"])["value"].sum().unstack()
+    rel = df[df["variable"] == "religion"]
+    # Q51 = A: MT321 (aged 15+) over the sum of its published categories; national sum of the regional cells
+    assert rel["value"].sum() < 37965 + 200 and set(rel["category"]) >= {"Christianity", "No religous belief"}
+    assert not ({"Total number of persons", "Responses"} & set(rel["category"]))
+    pops = df[df["variable"] != "religion"].groupby(["region_id", "variable"])["value"].sum().unstack()
     assert (pops.nunique(axis=1) == 1).all()          # the three tables describe the same populations
     assert pops["country_of_birth"].sum() == 48346    # census 2011 population of the Faroe Islands
