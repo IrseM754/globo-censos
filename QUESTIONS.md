@@ -474,13 +474,13 @@ Respuesta: el turno nocturno reintenta la copia del Internet Archive (verificada
 Respuesta: ignorarlo; queda cubierto por el modo único de país de nacimiento (Q47). (2026-11-24)
 
 
-## Q51 — Islas Feroe: la tabla de religión del censo 2011 no es una partición (no bloquea) · ABIERTA · 2026-11-24
+## Q51 — Islas Feroe: la tabla de religión del censo 2011 no es una partición (no bloquea) · RESPONDIDA · 2026-11-24
 Contexto: las Feroe ya están en el mapa (6 sýslur de OSM, Streymoy = N + S, Q41 = A) con país de nacimiento, ciudadanía y primera lengua del censo 2011. Falta la religión (tabla MT321 de Hagstova, población de **15 años o más**, 37 965 personas). Sus filas son: «Total number of persons», Christianity, Islam, Hindu, Buddism, Judaism, Bahá'i, Sikh, Other belief, «More than one religous belief», «No religous belief», **«Responses»**, «Did not state relgion», «Not queried». El total cuadra exactamente con Responses + Did not state + Not queried (34 595 + 2 210 + 1 160 = 37 965), pero **las categorías de religión suman más que «Responses»** (34 773 frente a 34 595 en todo el país, y también en cada región, aunque allí Islam, Hindu, Buddism, Judaism, Bahá'i y Sikh están suprimidos «...»). No he encontrado en los metadatos la explicación (¿respuestas múltiples contadas en cada religión además de en «More than one»?).
 Opciones:
 A) Usar la religión con **share sobre la suma de las categorías publicadas** (Christianity … No religous belief + Did not state + Not queried), como la respuesta múltiple de Hungría (Q24), sin residual para las celdas suprimidas, y avisar en la nota de que es población de 15+ y de que las cifras no cuadran exactamente con el total.
 B) Dejar la religión de las Feroe fuera (gris «no data» en el modo religión) hasta aclararlo con Hagstova.
 Recomendación: B por ahora (no se publica nada que no cuadre); A si prefieres verlo con el aviso.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — usar la religión con share sobre la suma de las categorías publicadas, con aviso (15+ y cifras que no cuadran exactamente).
 
 ## Q52 — Mónaco: base de las proporciones de la nacionalidad (no bloquea) · ABIERTA · 2026-11-25
 Contexto: en Q42 elegiste B con «share sobre la población residente y aviso de que no suma 100 %». Al implementarlo hay dos problemas: (1) el **validador obligatorio** (CLAUDE.md) exige que las proporciones de cada región sumen 1, y con el doble recuento de IMSEE (los plurinacionales cuentan en cada nacionalidad) sumarían más; (2) el Excel **no trae la población residente total** (habría que sacarla del informe PDF del censo 2025). Mientras tanto lo he dejado como las demás variables de respuesta múltiple (Hungría, Q24): **share sobre la suma de nacionalidades declaradas** (41 564), con una nota en el panel que explica el doble recuento, las nacionalidades «<10» omitidas y las cifras estimadas.
@@ -498,13 +498,13 @@ B) Añadir una variante por región (variable `citizenship`, grupos amplios, com
 Recomendación: B como **variante** (el modo principal de las regiones seguiría siendo Eurostat 2021 por país, que tiene más detalle), si te parece aceptable la categoría derivada; si no, A.
 Respuesta:
 
-## Q54 — Moldavia 2024: etiquetas inglesas de las categorías nuevas del censo RPL 2024 (no bloquea) · ABIERTA · 2026-11-25
+## Q54 — Moldavia 2024: etiquetas inglesas de las categorías nuevas del censo RPL 2024 (no bloquea) · RESPONDIDA · 2026-11-25
 Contexto: el censo 2024 de la BNS sustituye al de 2014 en Moldavia (Q48). El anexo solo está en rumano. Para los nombres que ya estaban en 2014 reutilizo el inglés de las tablas trilingües de la BNS (Q33). Los nuevos los he traducido literalmente y ya se muestran así: «Romi/Țigani» → **Roma** (la BNS publicaba «Roma» en 2014; en 2024 añade «Țigani», que en inglés sería «Gypsies», término que muchos consideran peyorativo); «Romani (Țigănească)» → **Romani**; «Altă limbă» → Other language; religiones: «Baptistă» → Baptist, «Penticostală» → Pentecostal, «Adventistă» → Adventist, «Staroveri (Ortodoxă Rusă de rit vechi)» → Old Believers (Russian Old-Rite Orthodox), «Alte religii» → Other religions, «Liber cugetător» → Freethinker, «Fără religie» → No religion. El panel muestra además el nombre original rumano.
 Opciones:
 A) Dejarlo así («Roma» / «Romani», sin «Gypsies»).
 B) Traducción literal completa: «Roma/Gypsies» y «Romani (Gypsy)».
 Recomendación: A (es el uso de la propia BNS en inglés en 2014 y el habitual en estadística europea; el original rumano sigue visible).
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — «Roma» / «Romani» (se deja como está).
 
 ## Q55 — Chequia: extranjeros por ciudadanía y okres a 31-12-2024 (ČSÚ), sin cifra de ciudadanos checos (BLOQUEA solo la variante checa del registro) · RESPONDIDA por Q58 (2026-11-26): usar los extranjeros tal como se publican, etiqueta «foreign residents only», más la población total del okres/kraj de otra estadística oficial; nunca restar
 Contexto: para U2 (Q48) he buscado datos de ciudadanía más nuevos que el censo 2021 en Chequia (hoy las regiones muestran Eurostat 2021 y el censo checo 2021). El catálogo de datos abiertos del ČSÚ publica cada año el conjunto **290038 «Cizinci podle státního občanství, věku a pohlaví»** (último: **2024, stav k 31. 12. 2024**; fichero `https://csu.gov.cz/docs/107508/5af1c8d3-dd12-132f-e37c-22664e865ef1/290038-25data2024.zip`, CSV de 20 MB; condiciones: sin derechos de autor ni de base de datos → versionable). Trae los **extranjeros** (registro del Ministerio del Interior: residencia temporal, de larga duración, permanente y visado de larga duración; **sin** asilados) por **país de ciudadanía** (código ČSÚ 3228), sexo y edad, para los **77 okresy** (con su kraj) y el total del país. **No incluye a los ciudadanos checos**: es un desglose solo de los extranjeros (≈ 1 de cada 10 habitantes; Ucrania es la primera en casi todas partes).
@@ -516,13 +516,13 @@ C) Como B, pero por okres (habría que añadir la geometría de los 77 okresy = 
 Recomendación: B (dato oficial y reciente, sin estimar nada; la base distinta queda explícita). Si prefieres no mezclar bases distintas en el mismo modo, A. La respuesta valdría también para Eslovenia (Q53, que es parecida).
 Respuesta:
 
-## Q56 — Eslovaquia (registro 2025): nombres ingleses oficiales largos de los países (no bloquea) · ABIERTA · 2026-11-25
+## Q56 — Eslovaquia (registro 2025): nombres ingleses oficiales largos de los países (no bloquea) · RESPONDIDA · 2026-11-25
 Contexto: la ciudadanía y el país de nacimiento del registro eslovaco (31-12-2025, por kraj) ya están en el mapa. Como en Lituania y Eslovenia, el nombre inglés es el que publica la propia oficina (edición inglesa de STATdata), y aquí son los **nombres oficiales largos**: «Federal Republic of Germany», «Republic of Italy», «United Kingdom of Great Britain and Northern Ireland», «Socialist Republic of Viet Nam», «Hellenic Republic (NUTS 2006)»…, y para Palestina **«Occupied Palestinian Territory»** (original eslovaco «Palestínska národná samospráva», literalmente «Autoridad Nacional Palestina»). El panel muestra también el original eslovaco.
 Opciones:
 A) Dejarlos tal como los publica la oficina (coherente con la regla de usar el inglés publicado por la fuente).
 B) Mostrar nombres cortos habituales (Germany, Italy, United Kingdom, Viet Nam, Greece…) tomados de una fuente citada (p. ej. las etiquetas de Eurostat/ISO 3166 por el código de país que trae el propio cubo), y para Palestina el nombre que prefieras.
 Recomendación: B con los nombres cortos de Eurostat por código ISO (más legibles y coherentes con el resto de Europa), manteniendo el original eslovaco en el panel; A si prefieres no tocar lo publicado.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): B — nombres cortos de Eurostat por código ISO; original eslovaco en el panel.
 
 ## Q57 — Polonia en «Regions»: sumar gminas en NUTS 3 — RESPONDIDA
 Contexto: GUS publica el censo 2021 por país, voivodato (NUTS 2) y gmina, no por subregión NUTS 3, así que Polonia salía vacía en «Regions». Las gminas solo listan respuestas de ≥ 10 personas: al sumar, totales y grupos grandes cuadran, pero las minorías pequeñas y dispersas quedan por debajo (en religión acaban en «Not published (below threshold)»).
@@ -540,21 +540,23 @@ Decisión del usuario:
 4. **Niveles con años distintos**: cada nivel muestra su dato más reciente (p. ej. provincia 2026 del registro, municipio 2021 del censo, año siempre visible) y **el nivel por defecto de ese país pasa a ser el que tenga el dato más reciente**. Nunca se reparte una cifra de un nivel grueso entre unidades finas.
 Respuesta: aplicada en CLAUDE.md, PROGRESS.md (Fase 0c, prioridad máxima) y el turno nocturno.
 
-## Q59 — Población total en las regiones NUTS 2021 (no bloquea) · ABIERTA · 2026-11-26
+## Q59 — Población total en las regiones NUTS 2021 (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: F2 muestra en tooltip y panel la población a 1 ene 2025 de Eurostat (`demo_r_pjanaggr3`), publicada solo en **NUTS 2024**. Los modos que dibujan datos de Eurostat 2021 (país de nacimiento y nacionalidad de Alemania, Francia, Italia, España… mientras no tengan dato nacional más nuevo) usan la geometría **NUTS 2021**, y ahí hoy **no sale la población**: solo la pongo cuando coinciden versión y código, para no atribuir a una región la cifra de otra.
 Opciones:
 - A) Mismo código y misma frontera: copiar la cifra NUTS 2024 a la región NUTS 2021 con el mismo código **solo si sus polígonos GISCO coinciden** (comprobación automática de área/solape, p. ej. ≥ 99,9 %), con la nota «population: NUTS 2024 region with the same boundary». Las recodificadas en 2024 (Portugal centro, Turingia, Holanda Meridional…) quedan sin población.
 - B) Mismo código basta (sin comparar fronteras).
 - C) Nada: la población solo en la geometría NUTS 2024 (como ahora).
 Recomendación: A — no reparte ni estima nada (es la misma región y la misma cifra) y cubre casi todas las regiones; las demás quedan sin población a la vista.
+Respuesta (usuario, 2026-11-29, en la sesión): A — copiar la población NUTS 2024 a la región NUTS 2021 del mismo código solo si los polígonos coinciden.
 
-## Q60 — Canadá: la población por división censal (StatCan) necesita descarga a mano (BLOQUEA solo la población de Canadá en F2) · ABIERTA · 2026-11-26
+## Q60 — Canadá: la población por división censal (StatCan) necesita descarga a mano (BLOQUEA solo la población de Canadá en F2) · RESPONDIDA · 2026-11-26
 Contexto: F2 (población total en tooltip y panel). Para Canadá, la estadística oficial más reciente es **StatCan, tabla 17-10-0152-01** «Population estimates, July 1, by census division, 2021 boundaries» (incluye provincias y Canadá; último año publicado esperado: 1 jul 2025). Desde el script, `www150.statcan.gc.ca` (tanto `n1/tbl/csv/17100152-eng.zip` como la API WDS) devuelve una página de **«Vérification de sécurité / Security Check»** con un reto antibot, igual que pasó con el Census Profile (Q6). No intento saltarme el reto.
 Opciones:
 - A) Bajas tú a mano `https://www150.statcan.gc.ca/n1/tbl/csv/17100152-eng.zip` (botón «Download options → CSV, entire table» en la página de la tabla) y lo dejas en `data/raw/canada/statcan_17100152/`; yo escribo el script que lo lee (con `--offline`) y su SOURCE.md.
 - B) Lo mismo con un navegador controlado por mí en una sesión interactiva contigo delante (tú resuelves el reto).
 - C) Canadá sin población por ahora.
 Recomendación: A — es un solo zip (unos MB), licencia Open Government Licence – Canada, y la sonda de actualización avisará cuando salga el año siguiente.
+Respuesta (usuario, 2026-11-29, en la sesión): A — el usuario baja a mano el zip 17100152-eng.zip a data/raw/canada/statcan_17100152/.
 
 ## Q61 — Francia: censo RP 2023 de INSEE (1 ene 2023) para nacionalidad y país de nacimiento (BLOQUEA solo el transform de Francia) · RESPONDIDA · 2026-11-26
 Contexto: Francia se dibuja hoy con Eurostat 2021. INSEE publicó el **RP 2023** el 20 oct 2026 (referencia 1 ene 2023; encuestas anuales 2021–2025; cifras ponderadas, no enteras). Descargado con `pipeline/download_insee_rp2023.py` → `data/raw/france/insee_rp2023/` (SOURCE.md, Licence Ouverte 2.0). Lo que publica por geografía:
@@ -567,40 +569,41 @@ Preguntas y opciones:
 Recomendación: 1 = A sin fusionar (las dos categorías francesas tal cual, con el mismo color de familia); 2 = C; 3 = sí, como variante, sin hacerla nivel por defecto.
 Respuesta (usuario, 2026-11-26, en la sesión): la recomendación — nacionalidad 13 grupos en los 100 departamentos sin fusionar las dos categorías francesas, 48 grupos como variante; país de nacimiento = no inmigrantes + inmigrantes por país (RP 2023) como principal y Eurostat 2021 como variante; comunas francés/extranjero como variante.
 
-## Q62 — Reino Unido: lo único más nuevo que el censo por autoridad local es la APS con 4 categorías (no bloquea nada más) · ABIERTA · 2026-11-26
+## Q62 — Reino Unido: lo único más nuevo que el censo por autoridad local es la APS con 4 categorías (no bloquea nada más) · RESPONDIDA · 2026-11-26
 Contexto (Fase 0c, Q58): busqué series oficiales más nuevas que los censos 2021 (Inglaterra, Gales, Irlanda del Norte) y 2022 (Escocia) para país de nacimiento y nacionalidad por región. La ONS **dejó de publicar** sus estimaciones APS por país individual tras el año a junio de 2021 (FOI-2025-2614); la tabla *ad hoc* 3063 (2024) es solo para todo el Reino Unido y por grupos; la investigación administrativa de país de nacimiento (10 nov 2026) es de 2021 y «not official statistics». Lo único oficial y más nuevo por **autoridad local** (350 de Inglaterra, Escocia y Gales; Irlanda del Norte no viene) es la **APS de Nomis (NM_17_5), periodo jul 2025–jun 2026**, con **4 categorías publicadas** por variable (suman 100 %): país de nacimiento = *white UK born / white not UK born / ethnic minority UK born / ethnic minority not UK born*; nacionalidad = lo mismo con *UK national / not UK national*. Es encuesta: intervalos de confianza de ±2–4 puntos y celdas suprimidas en autoridades pequeñas (en 119 de 700 combinaciones autoridad × variable falta alguna categoría). Descargado con `pipeline/download_nomis_aps_birth_nationality.py` → `data/raw/uk/nomis_aps_nm17/` (SOURCE.md, OGL v3).
 Opciones:
 - A) Variante «APS 2025–26 (broad groups)» en los modos de país de nacimiento y nacionalidad, con las 4 categorías tal como se publican y el intervalo de confianza en el panel; el censo 2021/2022 detallado sigue como variable principal (y en Irlanda del Norte, único dato).
 - B) Lo mismo pero como variable **principal** (es lo más nuevo, Q58), con el censo como variante; las autoridades con celdas suprimidas → `no data` en esa variable.
 - C) No usarla: el censo sigue siendo lo último con desglose por país; anotarlo en la matriz como `none-newer` con lo buscado.
 Recomendación: A — mezcla etnia y nacimiento en 4 casillas gruesas con error muestral; como principal taparía el detalle del censo (decenas de países) con algo mucho menos informativo, pero como variante deja ver el cambio reciente. Si prefieres B, es fácil de cambiar en la config.
+Respuesta (usuario, 2026-11-29, en la sesión): A — APS 2025–26 (4 grupos) como variante; el censo sigue de principal.
 
-## Q63 — Bélgica: Statbel no deja descargar por script y su dato abierto solo distingue belga / extranjero (BLOQUEA solo Bélgica) · ABIERTA · 2026-11-26
+## Q63 — Bélgica: Statbel no deja descargar por script y su dato abierto solo distingue belga / extranjero (BLOQUEA solo Bélgica) · RESPONDIDA · 2026-11-26
 Contexto: Fase 0c, Bélgica. El catálogo DCAT de Statbel (descargado) solo tiene por municipio «Population by place of residence, nationality, marital status, age and sex» (TF_SOC_POP_STRUCT_2026), cuya nacionalidad es, hasta donde documenta Statbel, belga / no belga; la nacionalidad por país y el país de nacimiento detallados están en be.STAT (consulta interactiva). Además, al bajar el ZIP desde el script, statbel.fgov.be devuelve una página de verificación antibot en vez del fichero. No intento saltarla.
 Opciones:
 - A) Bajas tú a mano desde be.STAT la tabla de población por nacionalidad (país) y municipio a 1 ene 2026 (y, si existe, la de país de nacimiento) en CSV y la dejas en `data/raw/belgique/statbel_bestat/`; yo escribo el script que la lee y su SOURCE.md.
 - B) Bajas solo el ZIP TF_SOC_POP_STRUCT_2026 (belga / extranjero por municipio) y lo publico como variante «Belgian / non-Belgian» a 1 ene 2026.
 - C) Bélgica se queda con Eurostat 2021 por ahora.
 Recomendación: A (es lo único que da 2026 con países); B como mínimo.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — el usuario baja de be.STAT la nacionalidad por país (y el país de nacimiento si existe) por municipio a 1 ene 2026, a data/raw/belgique/statbel_bestat/.
 
-## Q64 — Países Bajos: ¿añadir el «herkomstland» de CBS (origen propio o de los padres) como variante del modo etnicidad? (no bloquea) · ABIERTA · 2026-11-26
+## Q64 — Países Bajos: ¿añadir el «herkomstland» de CBS (origen propio o de los padres) como variante del modo etnicidad? (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: ya están en el mapa la nacionalidad y el país de nacimiento de CBS a 1 ene 2026 (municipios). La misma tabla 85458NED publica el **herkomstland** de toda la población: el país de nacimiento propio si se nació fuera; si no, el de la madre, o el del padre. Es el concepto oficial neerlandés de origen migratorio (segunda generación incluida), lo más parecido a «etnicidad» que publica Países Bajos, que hoy no tiene modo de etnicidad.
 Opciones:
 - A) Añadirlo como variable propia `country_of_origin` («Country of origin (own or parents' country of birth, CBS)») dentro del modo **Ethnicity** solo para Países Bajos, con su nota.
 - B) Añadirlo como variante del modo país de nacimiento (no como etnicidad).
 - C) No añadirlo.
 Recomendación: A (es dato oficial reciente y responde a la pregunta «de dónde viene la población», pero no se mezcla con el país de nacimiento).
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — herkomstland de CBS como variable propia en el modo Etnicidad (solo Países Bajos).
 
-## Q65 — Alemania (registro de extranjeros 2025): Kreise publicados juntos (no bloquea) · ABIERTA · 2026-11-26
+## Q65 — Alemania (registro de extranjeros 2025): Kreise publicados juntos (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: la nacionalidad de Alemania ya sale del registro central de extranjeros a 31 dic 2025 (Destatis, «foreign residents only»): país, 38 NUTS 2 y 390 de los 400 Kreise (NUTS 3), con las 5 ciudadanías más frecuentes de cada uno. Destatis publica **juntos** Kassel ciudad + Landkreis Kassel (una sola oficina de extranjería) y Cottbus + Spree-Neiße, y el **Sarre solo entero** (sin datos por Kreis). Hoy esos 10 Kreise salen `no data` en el nivel NUTS 3 (el Sarre sí tiene dato en NUTS 2 = DEC0, y Kassel/Cottbus están dentro de sus NUTS 2 DE73 y DE40).
 Opciones:
 - A) Dejarlo así (`no data` en esos Kreise del nivel NUTS 3).
 - B) Geometría derivada uniendo las fronteras oficiales de cada pareja (como Mäntyharju + Pertunmaa en Finlandia, Q27) y, para el Sarre, sus 6 Kreise unidos = la NUTS 2 DEC0, con el dato publicado tal cual y la nota «derived boundary».
 Recomendación: B (no se reparte nada: es la cifra publicada sobre la unión exacta de las unidades que cubre).
 Nota: el nombre inglés de «Palästinensische Gebiete» sale de la lista CITIZEN de Eurostat («Palestine*», como en el resto del mapa); el original alemán se ve en el panel.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): B — geometría derivada (Kassel ciudad + distrito, Cottbus + Spree-Neiße, Sarre entero) con la cifra publicada y nota «derived boundary».
 
 ## Q66 — Portugal: ¿país de nacimiento 2025 con solo «Portugal / extranjero / desconocido»? (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: la nacionalidad de Portugal ya sale de las **estimaciones anuales de población del INE a 31 dic 2025** (indicador 0006029, toda la población, todas las nacionalidades, solo nivel país). Para el lugar de nacimiento, las mismas estimaciones 2025 (indicador 0006031) solo publican **tres categorías** a nivel país: nacidos en Portugal, nacidos en el extranjero, desconocido. Lo más nuevo con desglose por país de nacimiento sigue siendo el censo 2021 (Eurostat, por NUTS 3). Con la opción «Newest data» (F3), si se añade la de 2025, Portugal se vería en el modo país de nacimiento como un solo polígono con 3 categorías (casi todo «Portugal»), en vez del desglose 2021 por región.
@@ -640,7 +643,7 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en 
 **Recomendación**: 1 — es el dato oficial más nuevo (Q58) y no se reparte nada: cada nivel muestra lo suyo.
 Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe con el registro 2026. **Aplicada** (2026-11-26 noche): polígono FOADM2026 (unión de las sýslur) en el nivel país con nacimiento y ciudadanía de octubre de 2026; las sýslur conservan el censo 2011.
 
-## Q70 — Armenia: ¿país de nacimiento 2024 de la encuesta ILCS (solo nacional, grupos amplios) como variante? (no bloquea) · ABIERTA · 2026-11-27
+## Q70 — Armenia: ¿país de nacimiento 2024 de la encuesta ILCS (solo nacional, grupos amplios) como variante? (no bloquea) · RESPONDIDA · 2026-11-27
 **Contexto** (Fase 0c, Q58): para etnia, ciudadanía, lengua y religión no hay nada oficial más nuevo que el censo 2022 de Armstat (las estimaciones trimestrales de 2026 son solo totales, edad y sexo; el Servicio de Migración solo publica permisos concedidos, flujos, no un stock). Lo único más nuevo es el **«Migration Snapshot of the Republic of Armenia, 2024»** de Armstat (https://armstat.am/file/article/migration_profile__2024_en.pdf), Tabla 5: población residente permanente por **país de nacimiento**, de la **Encuesta Integrada de Condiciones de Vida (ILCS) 2024** (5184 hogares, cifras ponderadas): **solo nivel país** y **10 grupos** (Armenia —con subfilas Ereván / marzes—, «Karabakh», Rusia, Ucrania, otros CEI, Georgia, otros europeos, Siria, otros países). Hoy Armenia **no tiene modo de país de nacimiento** en el mapa (el del censo 2022 es la tarea U3 · Armenia, pendiente).
 **Ojo**: «Karabakh» es una categoría territorial sensible (regla 3 / traducciones sensibles): se mostraría tal como la publica Armstat.
 **Opciones**:
@@ -648,36 +651,36 @@ Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe
 2. Lo mismo pero como variable principal nacional (más nuevo), con el censo 2022 por marz en el nivel marz.
 3. No usarla (es encuesta y por grupos): anotar `none-newer` y esperar al censo 2022 por marz.
 **Recomendación**: 1 — mismo criterio que Croacia/Grecia (Q68): visible con su año, sin tapar el detalle por país del censo.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): 1 — variante nacional ILCS 2024 (encuesta, grupos amplios).
 
-## Q71 — Noruega: país de nacimiento a 1 ene 2026 solo existe para los nacidos fuera (SSB 05185) (no bloquea) · ABIERTA · 2026-11-27
+## Q71 — Noruega: país de nacimiento a 1 ene 2026 solo existe para los nacidos fuera (SSB 05185) (no bloquea) · RESPONDIDA · 2026-11-27
 **Contexto** (Fase 0c, Q58): la nacionalidad de Noruega ya es del registro a 1 ene 2026 (país, condados, municipios). Para **país de nacimiento** el mapa sigue con el censo 2021. Lo más nuevo de SSB (comprobado en la API, 2026-11-27): **05185** «Foreign-born, by sex, country background» — los **nacidos fuera** por país de nacimiento (~275 países), **solo Noruega entera**, último año **2026** (1 ene); **07109** — nacidos fuera por municipio, pero solo en 8 **regiones del mundo**; los **nacidos en Noruega** no están en esas tablas. La tabla 12548 da la población por «categoría de inmigración en tres generaciones» (31 categorías y porcentajes), no un «nacidos en Noruega» directo: sacarlo exigiría sumar categorías (agregación, regla 3).
 **Opciones**:
 1. Variante nacional **«foreign-born only»** con 05185 tal cual (base = nacidos fuera; % sobre la población total de Noruega aparte, como los registros de solo extranjeros de Q58.3); el censo 2021 sigue de principal. Opcional: 07109 por municipio (8 regiones del mundo, también «foreign-born only») como otra variante.
 2. Variable principal nacional = 05185 + los nacidos en Noruega sumando las categorías de 12548 de SSB (dos tablas del mismo registro y fecha; supone agregar categorías).
 3. Nada: esperar a que SSB publique el desglose completo; anotar `none-newer` salvo los nacidos fuera.
 **Recomendación**: 1 (solo 05185 al principio) — misma regla que los registros de solo extranjeros (Q58.3): se publica tal cual, nunca se resta ni se suma de otra tabla.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): 1 — variante nacional «foreign-born only» con SSB 05185.
 
-## Q72 — Ucrania: la ciudadanía 2001 (tabla 5.3W) no cierra como partición en 10 de los 27 territorios (BLOQUEA solo la ciudadanía de Ucrania) · ABIERTA · 2026-11-27
+## Q72 — Ucrania: la ciudadanía 2001 (tabla 5.3W) no cierra como partición en 10 de los 27 territorios (BLOQUEA solo la ciudadanía de Ucrania) · RESPONDIDA · 2026-11-27
 **Contexto** (Fase 5d, tarea «Ucrania: ciudadanía 2001»): la tabla 5.3W del censo 2001 (edición inglesa, columna «Total», 28 páginas descargadas con `download_ukrstat_ukraine.py`, SOURCE.md actualizado) publica por territorio: población total, ciudadanos de Ucrania, ciudadanos de otros países (de ellos, de la CEI con 11 países desglosados; la suma de los países sí cuadra con el subtotal CEI en todos) y apátridas. No hay fila de «no indicado». La idea de la tarea era el criterio Q16 = B: «no indicado = total − filas publicadas». Pero esa diferencia es **positiva en 17 territorios** (p. ej. Kiev 365, Sumy 7 791, Crimea 5 234; Ucrania entera 39 226) y **negativa en 10**: las filas publicadas **superan** el total en Vinnytsia (12), Volyn (10), Dnipropetrovsk (4), Zhytomyr (48), Zakarpattia (36), Kirovohrad (12), Odesa (47), Poltava (31), Rivne (16), Chernivtsi (21). Máximo ≈ 0,004 % de la población. La suma de las 27 unidades sí da exactamente la tabla de Ucrania. Ukrstat no explica la diferencia (quizá personas contadas en dos filas, p. ej. doble ciudadanía, pero no está documentado).
 **Opciones**:
 - **A)** Usarla con las cifras tal como se publican, porcentajes sobre la población total; «citizenship not stated (total minus the published rows)» solo donde la diferencia es positiva; donde es negativa, las proporciones suman hasta 1,00004 (dentro de la tolerancia 0,005 del validador) y una nota de fuente explica que en esos 10 territorios las filas superan el total en 4–48 personas.
 - **B)** Igual que A pero con los porcentajes sobre la suma de las filas publicadas (sin «not stated»), de modo que siempre sumen 1.
 - **C)** No usarla: Ucrania sigue sin modo de nacionalidad (solo etnicidad, lengua y lugar de nacimiento).
 **Recomendación**: A — todas las cifras mostradas son oficiales, nada se reparte ni se inventa, y la anomalía queda a la vista en la nota.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — cifras tal cual, «not stated» solo donde la diferencia es positiva, nota en los 10 territorios.
 
-## Q73 — Rumanía: población por municipio (LAU) — ¿por domicilio a 1 ene 2026 o residente del censo 2021? (no bloquea) · ABIERTA · 2026-11-27
+## Q73 — Rumanía: población por municipio (LAU) — ¿por domicilio a 1 ene 2026 o residente del censo 2021? (no bloquea) · RESPONDIDA (pendiente de confirmar) · 2026-11-27
 **Contexto** (Fase 0c F2, población total por región): el INS publica la población **residente** (residencia habitual, el concepto de Eurostat y del resto de países) a 1 ene 2026 solo por país, región y județ (TEMPO POP105A, ya usada: Rumanía 19 041 322). Por municipio (3 181 UAT de LAU 2024) solo publica la población **por domicilio** a 1 ene 2026 (TEMPO POP107D), un concepto distinto: cuenta a quien tiene el domicilio legal aunque viva en el extranjero, por lo que suma bastante más que la residente. La única cifra residente por municipio es la del **censo 2021** (RPL 2021, definitivos).
 **Opciones**:
 - **A)** Municipios con la población residente del censo 2021 (año 2021 visible, como los LEA de Irlanda con el censo 2022); județ y superiores con 1 ene 2026.
 - **B)** Municipios con la población por domicilio a 1 ene 2026 (POP107D), marcada «by domicile» en el tooltip; no es comparable con el nivel de județ.
 - **C)** Municipios sin población propia por ahora.
 **Recomendación**: A — mismo concepto en todos los niveles; la diferencia de año queda a la vista, y la cifra por domicilio sobrestimaría mucho los municipios con emigración.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): B, pidiendo que se le explique por qué se recomendaba A (explicado en la sesión el 2026-11-29); queda pendiente de su confirmación antes de aplicarlo.
 
-## Q74 — Malta: las condiciones de uso de NSO prohíben la descarga automatizada; el comunicado 2025 trae población y «maltés / extranjero» por localidad (BLOQUEA solo Malta) · ABIERTA · 2026-11-28
+## Q74 — Malta: las condiciones de uso de NSO prohíben la descarga automatizada; el comunicado 2025 trae población y «maltés / extranjero» por localidad (BLOQUEA solo Malta) · RESPONDIDA · 2026-11-28
 **Contexto** (Fase 0c, F2 y nacionalidad): nso.gov.mt ya no responde 403. El comunicado *World Population Day: 11 July 2026* (NR 120/2026, https://nso.gov.mt/world-population-day-11-july-2026/) publica en xlsx, a **31 dic 2025**: tabla 10 = población por **distrito** (6) y ciudadanía amplia (**Maltese / Foreign**); tabla 11 = lo mismo por **localidad** (las 68 localidades, que coinciden una a una y en el mismo orden con las LAU 2024 de GISCO; Malta 588 254 = Eurostat 1 ene 2026). No hay desglose por país de ciudadanía ni de nacimiento (el texto lo confirma: 68,9 % malteses, 31,1 % extranjeros). Daría: (1) **población total** por localidad y NUTS 3 a 31 dic 2025 (hoy Eurostat 1 ene 2025 en NUTS 3 y nada en LAU); (2) una **variante** «Maltese / Foreign» 2025 del modo nacionalidad, como Portugal (Q66 = C) y Croacia/Grecia (Q68 = 1), con el censo 2021 por país como principal.
 **El problema**: los *Terms of use* de nso.gov.mt dicen que NSO se reserva todos los derechos y que **la extracción automatizada de contenido («web scraping») sin consentimiento previo por escrito está prohibida** (piden solicitarlo por correo). Un script de descarga como los demás iría contra eso. Lo descubrí al investigar (bajé una vez la página y las tablas para verlas y no guardé nada en el proyecto); no he escrito descargador ni datos.
 **Opciones**:
@@ -686,22 +689,22 @@ Respuesta:
 - **C)** A y B a la vez (A ahora; B para poder automatizar en la Fase 6).
 - **D)** Nada: Malta sigue con el censo 2021 (Eurostat) y la población de Eurostat.
 **Recomendación**: C — descargar a mano un xlsx publicado no es scraping, y la petición deja resuelta la automatización.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): A — el usuario baja a mano las tablas 10 y 11 del comunicado a data/raw/malta/nso_wpd/ (sin versionar); sonda manual.
 
-## Q75 — Alemania: país de nacimiento por Kreis/municipio del Zensus 2022 solo está en la Zensusdatenbank (BLOQUEA solo esa parte de Alemania) · ABIERTA · 2026-11-28
+## Q75 — Alemania: país de nacimiento por Kreis/municipio del Zensus 2022 solo está en la Zensusdatenbank (BLOQUEA solo esa parte de Alemania) · RESPONDIDA · 2026-11-28
 **Contexto** (Fase 0c, Alemania): en Kreise y Regiones el modo país de nacimiento sigue con el hub censal de Eurostat (referencia 31 dic 2021, grupos amplios de `cens_21cob_r3`); a nivel país ya está el Mikrozensus 2025. Lo único más nuevo por Kreis/municipio es el **Zensus 2022** (15 may 2022). Comprobado el 2026-11-28: en destatis.de/zensus2022 los ficheros de descarga libre con país de nacimiento o ciudadanía son **solo por celdas de cuadrícula** (`Zensus2022_Geburtsland_Gruppen_in_Gitterzellen.zip`, etc.; agregarlas a Kreise sería repartir geometría → no se hace) y la `Regionaltabelle_Bevoelkerung.xlsx` (Bund → Gemeinde) solo trae la población total. Las tablas por Kreis/Gemeinde están en la **Zensusdatenbank** (ergebnisse.zensus2022.de): consulta sin registro en la web, pero las tablas de más de 20 000 valores y el acceso por API **exigen cuenta registrada** (una sesión anterior probó el acceso invitado GAST de la API: «no autorizado»). El agente no crea cuentas ni introduce credenciales.
 **Opciones**:
 - **A)** Tú te registras (gratis) en la Zensusdatenbank y descargas a mano la tabla de país de nacimiento (la más detallada disponible) por Kreis y por Gemeinde a `data/raw/deutschland/destatis_zensus2022_cob/`; el pipeline solo lee el fichero local (sin versionar si las condiciones no lo permiten) y Kreise/municipios pasan a 2022.
 - **B)** Igual que A, pero guardas tú un token de API en una variable de entorno (`ZENSUS_TOKEN`, nunca en el repositorio) y escribo un descargador reproducible que lo use.
 - **C)** Nada: Kreise y Regiones se quedan con el hub de Eurostat (2021); la ganancia es de solo unos 5 meses.
 **Recomendación**: C por ahora (ganancia mínima frente al coste), salvo que quieras también el detalle municipal del Zensus 2022, que hoy no hay: entonces B.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): B — el usuario guarda un token de la API de la Zensusdatenbank en la variable de entorno ZENSUS_TOKEN y se escribe un descargador reproducible.
 
-## Q76 — Armenia: lugar de nacimiento 2022 por marz con la fila «Nagorno Karabakh» (no bloquea) · ABIERTA · 2026-11-28
+## Q76 — Armenia: lugar de nacimiento 2022 por marz con la fila «Nagorno Karabakh» (no bloquea) · RESPONDIDA · 2026-11-28
 **Contexto** (Fase 5d, U3 Armenia, ya en el mapa): la sección 6 de cada publicación por marz del censo 2022 de Armstat trae el **lugar de nacimiento** (marz de Armenia donde se nació, una fila «Ծննդավայրը` Լեռնային Ղարաբաղի հանրապետություն» —literalmente «lugar de nacimiento: República de Nagorno Karabaj»—, y los países listados + «Otro») y la **ciudadanía**. En la edición inglesa nacional Armstat la llama «Birthplace- Nagorno Karabakh» (en la armenia nacional, la abreviatura «ԼՂՀ»). Hice: categoría = etiqueta armenia tal como se publica en cada marz (regla 3); inglés mostrado = **«Nagorno Karabakh»** (la etiqueta inglesa de Armstat sin el prefijo «Birthplace-»); en la vista de no nativos cuenta como **nacido fuera de Armenia** (Armstat la separa del subtotal «Birthplace RA»); color propio neutro (`#a8946a`), ni «home» ni «Asia». Son 22 309 personas en todo el país (0,8 %).
 **Opciones**:
 1. Dejarlo así (etiqueta inglesa de Armstat, no nativo, color neutro propio).
 2. Mostrarla como «Nagorno-Karabakh» (con guion, forma inglesa habitual) — mismo tratamiento.
 3. Contarla como nativa en la vista de no nativos (como si fuera Armenia).
 **Recomendación**: 1 (o 2 si prefieres la grafía con guion): es la etiqueta oficial de la fuente y el tratamiento sigue la estructura de su tabla.
-Respuesta:
+Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con guion, mismo tratamiento.
