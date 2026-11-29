@@ -32500,6 +32500,39 @@ uk/nisra_census2021:
   - en: Religion not stated
     original: Religion not stated
     status: ok
+uk/nomis_aps_nm17:
+  citizenship_aps:
+  - en: Not published (suppressed survey estimate)
+    original: Not published (suppressed survey estimate)
+    status: ok
+  - en: Ethnic minority, UK national
+    original: Percentage of population who are ethnic minority UK national
+    status: ok
+  - en: Ethnic minority, not UK national
+    original: Percentage of population who are ethnic minority not UK national
+    status: ok
+  - en: White, UK national
+    original: Percentage of population who are white UK national
+    status: ok
+  - en: White, not UK national
+    original: Percentage of population who are white not UK national
+    status: ok
+  country_of_birth_aps:
+  - en: Not published (suppressed survey estimate)
+    original: Not published (suppressed survey estimate)
+    status: ok
+  - en: Ethnic minority, UK born
+    original: Percentage of population who are ethnic minority UK born
+    status: ok
+  - en: Ethnic minority, not UK born
+    original: Percentage of population who are ethnic minority not UK born
+    status: ok
+  - en: White, UK born
+    original: Percentage of population who are white UK born
+    status: ok
+  - en: White, not UK born
+    original: Percentage of population who are white not UK born
+    status: ok
 uk/nrs_census2022:
   country_of_birth:
   - en: 'Africa: Central and Western Africa'

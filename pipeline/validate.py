@@ -20,6 +20,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 
+SHARE_ONLY_SOURCES = {"uk/nomis_aps_nm17"}
+
+
 def load_region_catalog(boundaries_dir: Path = schema.BOUNDARIES_DIR) -> dict:
     """{(boundary_version, level): set(region_id)} from *.regions.csv."""
     catalog: dict = {}
@@ -55,7 +58,10 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
     nodata = df["category"] == schema.NO_DATA_CATEGORY
     data = df[~nodata]
 
-    if data["value"].isna().any() or data["share"].isna().any():
+    # A share is always needed; a count may be missing only where the source publishes the share without one
+    # (survey estimates: ONS APS percentages whose numerator is suppressed, SHARE_ONLY_SOURCES).
+    no_value = data["value"].isna() & ~data["source_id"].isin(SHARE_ONLY_SOURCES)
+    if no_value.any() or data["share"].isna().any():
         errors.append("data rows without 'value' or 'share'")
     if ((data["share"] < 0) | (data["share"] > 1)).any():
         errors.append("share outside [0, 1]")

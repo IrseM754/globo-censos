@@ -1798,6 +1798,27 @@
    ]
   },
   {
+   "source_id": "uk/nomis_aps_nm17",
+   "title": "ONS Annual Population Survey via Nomis (NM_17_5): UK-born / UK-national shares by local authority",
+   "downloaded": "2026-11-26",
+   "licence": "Open Government Licence v3.0; source: Office for National Statistics, Annual Population Survey, via Nomis.",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.csv?geography=TYPE424&date=latest&variable=861%2C862%2C863%2C864%2C881%2C882%2C883%2C884&measures=20599%2C21001%2C21002%2C21003&select=date_name%2Cgeography_code%2Cgeography_name%2Cvariable%2Cvariable_name%2Cmeasures%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name",
+   "raw_versioned": true,
+   "variables": [
+    "culture/citizenship_aps",
+    "culture/country_of_birth_aps"
+   ],
+   "levels": [
+    "local_authority"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "UKLAD2023"
+   ]
+  },
+  {
    "source_id": "uk/nrs_census2022",
    "title": "National Records of Scotland — Scotland's Census 2022, Flexible Table Builder (council areas)",
    "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: National Records of Scotland, Scotland's Census 2022\". Crown copyright.",
@@ -2065,6 +2086,15 @@
    "reference": "LAU 2024 lists matched to NUTS 2024.",
    "url": "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2024-NUTS-2024.xlsx",
    "raw_versioned": false
+  },
+  {
+   "source_id": "europa/eurostat_nuts_changes",
+   "title": "Eurostat — NUTS history: list of changes NUTS 2021 - NUTS 2024",
+   "downloaded": "2026-11-29",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
+   "reference": "NUTS 2024 classification (Commission Delegated Regulation (EU) 2023/674), in force from 1 January 2024, compared with NUTS 2021.",
+   "url": "https://ec.europa.eu/eurostat/documents/345175/629341/NUTS2021-NUTS2024.xlsx/2b35915f-9c14-6841-8197-353408c4522d?t=1717505289640",
+   "raw_versioned": true
   },
   {
    "source_id": "europa/gisco",
@@ -2381,14 +2411,6 @@
    "downloaded": "2026-11-25",
    "licence": "Open Government Licence v3.0 (https://www.nisra.gov.uk/crown-copyright). Attribution: \"Source: NISRA, Census 2021\".",
    "url": "https://build.nisra.gov.uk/en/standard/DT-0021",
-   "raw_versioned": true
-  },
-  {
-   "source_id": "uk/nomis_aps_nm17",
-   "title": "ONS Annual Population Survey via Nomis (NM_17_5): UK-born / UK-national shares by local authority",
-   "downloaded": "2026-11-26",
-   "licence": "Open Government Licence v3.0; source: Office for National Statistics, Annual Population Survey, via Nomis.",
-   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.csv?geography=TYPE424&date=latest&variable=861%2C862%2C863%2C864%2C881%2C882%2C883%2C884&measures=20599%2C21001%2C21002%2C21003&select=date_name%2Cgeography_code%2Cgeography_name%2Cvariable%2Cvariable_name%2Cmeasures%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name",
    "raw_versioned": true
   },
   {

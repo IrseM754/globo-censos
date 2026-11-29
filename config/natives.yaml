@@ -65,6 +65,13 @@ sources:
     immigrant_status_place_of_birth: {native: ["Non-immigrants"], unranked: ["Non-permanent residents"]}
     citizenship: {native: ["Canadian citizens"]}
 
+  uk/nomis_aps_nm17:   # APS 2025-26: both ethnic groups born in / nationals of the UK
+    country_of_birth_aps:
+      native: ["Percentage of population who are white UK born", "Percentage of population who are ethnic minority UK born"]
+      neutral: ["Not published (suppressed survey estimate)"]
+    citizenship_aps:
+      native: ["Percentage of population who are white UK national", "Percentage of population who are ethnic minority UK national"]
+      neutral: ["Not published (suppressed survey estimate)"]
   uk/ons_census2021_ew:
     country_of_birth: {native: ["Europe: United Kingdom"]}
     passports_held:

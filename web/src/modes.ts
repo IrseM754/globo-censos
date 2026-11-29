@@ -82,7 +82,9 @@ export const CANADA_MODES: MapMode[] = [
 export const UK_MODES: MapMode[] = [
   { key: "culture__country_of_birth", kind: "birthplace", label: "mode.uk.country_of_birth", variableLabel: "variable.uk.country_of_birth" },
   { key: "culture__ethnicity", kind: "ethnicity", label: "mode.uk.ethnicity", variableLabel: "variable.uk.ethnicity" },
+  { key: "culture__country_of_birth_aps", kind: "birthplace", label: "mode.uk.country_of_birth_aps", variableLabel: "variable.uk.country_of_birth_aps", note: "note.nomis_aps" },
   { key: "culture__passports_held", kind: "nationality", label: "mode.uk.passports_held", variableLabel: "variable.uk.passports_held" },
+  { key: "culture__citizenship_aps", kind: "nationality", label: "mode.uk.citizenship_aps", variableLabel: "variable.uk.citizenship_aps", note: "note.nomis_aps" },
   { key: "language__main_language", kind: "language", label: "mode.uk.main_language", variableLabel: "variable.uk.main_language" },
   { key: "religion__religion", kind: "religion", label: "mode.uk.religion", variableLabel: "variable.uk.religion" },
 ];

@@ -610,6 +610,21 @@
     "Të panjohura"
    ]
   },
+  "culture__citizenship_aps": {
+   "colors": {
+    "Percentage of population who are ethnic minority UK national": "#c9b27e",
+    "Percentage of population who are ethnic minority not UK national": "#8f2a24",
+    "Percentage of population who are white UK national": "#d9c9a3",
+    "Percentage of population who are white not UK national": "#c23a32"
+   },
+   "family": {
+    "Percentage of population who are white UK national": "home",
+    "Percentage of population who are white not UK national": "status_foreign"
+   },
+   "residual": [
+    "Not published (suppressed survey estimate)"
+   ]
+  },
   "culture__citizenship_country": {
    "colors": {
     "Afghanistan": "#9f7a4a",
@@ -6347,6 +6362,21 @@
     "unbekannt",
     "unknown country of birth",
     "არ არის მითითებული"
+   ]
+  },
+  "culture__country_of_birth_aps": {
+   "colors": {
+    "Percentage of population who are ethnic minority UK born": "#c9b27e",
+    "Percentage of population who are ethnic minority not UK born": "#8f2a24",
+    "Percentage of population who are white UK born": "#d9c9a3",
+    "Percentage of population who are white not UK born": "#c23a32"
+   },
+   "family": {
+    "Percentage of population who are white UK born": "home",
+    "Percentage of population who are white not UK born": "status_foreign"
+   },
+   "residual": [
+    "Not published (suppressed survey estimate)"
    ]
   },
   "culture__country_of_birth_detailed": {

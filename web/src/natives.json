@@ -1105,6 +1105,32 @@
    "unranked": []
   }
  },
+ "uk/nomis_aps_nm17": {
+  "citizenship_aps": {
+   "foreign_only": false,
+   "native": [
+    "Percentage of population who are white UK national",
+    "Percentage of population who are ethnic minority UK national"
+   ],
+   "neutral": [
+    "Not published (suppressed survey estimate)"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_aps": {
+   "foreign_only": false,
+   "native": [
+    "Percentage of population who are white UK born",
+    "Percentage of population who are ethnic minority UK born"
+   ],
+   "neutral": [
+    "Not published (suppressed survey estimate)"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "uk/nrs_census2022": {
   "country_of_birth": {
    "foreign_only": false,

@@ -37,7 +37,8 @@ def mode_properties(df: pd.DataFrame) -> dict[str, dict[str, dict]]:
             payload = {"year": year, "source_id": sid, "nodata": True}
         else:
             g = g.sort_values("share", ascending=False)
-            cats = [[c, float(s), float(v)] for c, s, v in
+            # A share published without a count (survey estimates, APS) keeps value None.
+            cats = [[c, float(s), None if pd.isna(v) else float(v)] for c, s, v in
                     zip(g["category"], g["share"], g["value"])]
             payload = {"year": year, "source_id": sid, "cats": cats}
         out.setdefault(str(rid), {})[mode_key(layer, var)] = payload

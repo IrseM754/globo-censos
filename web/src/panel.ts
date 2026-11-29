@@ -63,7 +63,8 @@ export function panelModel(
         raw: category,
         share: formatShare(of),
         fraction: of,
-        value: formatCount(Math.round(value)),
+        // Survey sources (APS) publish some shares without a count: null travels as is.
+        value: Number.isFinite(value) ? formatCount(Math.round(value)) : "—",
         ...(population !== null ? { groupShare: formatShare(share) } : {}),
       };
     }),
