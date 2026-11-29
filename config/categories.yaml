@@ -33206,6 +33206,52 @@ uk/ons_census2021_ew:
     original: Sikh
     status: ok
 ukraine/ukrstat_census2001:
+  citizenship_country:
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaijan
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Kazakhstan
+    original: Kazakhstan
+    status: ok
+  - en: Kyrgyzstan
+    original: Kyrgyzstan
+    status: ok
+  - en: Moldova
+    original: Moldova
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Tajikistan
+    original: Tajikistan
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistan
+    status: ok
+  - en: citizens of Ukraine
+    original: citizens of Ukraine
+    status: ok
+  - en: citizens of other countries (total minus the CIS states)
+    original: citizens of other countries (total minus the CIS states)
+    status: ok
+  - en: citizenship not stated (total minus the published rows)
+    original: citizenship not stated (total minus the published rows)
+    status: ok
+  - en: persons without citizenship
+    original: persons without citizenship
+    status: ok
   ethnicity:
   - en: Abazins
     original: Abazins

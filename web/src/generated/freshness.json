@@ -1782,6 +1782,15 @@
      "levels": "oblast (27)"
     }
    ],
+   "nationality": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ],
    "language": [
     {
      "years": "2001",

@@ -240,6 +240,7 @@ sources:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
     citizenship_country: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
   ukraine/ukrstat_census2001:
+    citizenship_country: {native: ["citizens of Ukraine"]}
     place_of_birth:   # born anywhere in Ukraine (Crimea, oblasts, Kyiv, Sevastopol)
       native:
         - "Autonomous Republic of Crimea"

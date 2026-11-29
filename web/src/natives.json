@@ -1155,6 +1155,15 @@
   }
  },
  "ukraine/ukrstat_census2001": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "citizens of Ukraine"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
   "place_of_birth": {
    "foreign_only": false,
    "native": [

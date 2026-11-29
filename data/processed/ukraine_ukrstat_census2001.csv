@@ -39,6 +39,21 @@ UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1982.0,0.0009792
 UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,164707.0,0.08137472480998549,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),9941.0,0.004911425375582494,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,56741.0,0.028033315283766853,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1992022.0,0.9841733627923338,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,566.0,0.000279636531795563,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,294.0,0.00014525289814115814,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,831.0,0.00041056176311327357,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,336.0,0.0001660033121613236,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,498.0,0.00024604062338196177,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,83.0,4.10067705636603e-05,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,292.0,0.00014426478318781694,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,11887.0,0.0058728612251834926,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,136.0,6.719181682720241e-05,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,54.0,2.6679103740212723e-05,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,1530.0,0.0007559079393060271,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),622.0,0.0003073037504891169,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,9671.0,0.00477802985688143,ukraine/ukrstat_census2001
+UA-43,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),5234.0,0.0025858968328939516,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,492227.0,0.24318842956914236,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,27.0,1.3339551870106361e-05,ukraine/ukrstat_census2001
 UA-43,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,80.0,3.9524598133648476e-05,ukraine/ukrstat_census2001
@@ -304,6 +319,20 @@ UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,521.0,0.00029536
 UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1310.0,0.0007426539618037761,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4669.0,0.0026469094256960537,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,29.0,1.644043121550344e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1757067.0,0.9961013501562408,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,85.0,4.8187470804061804e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,101.0,5.7258053543649914e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,115.0,6.51948134407895e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,145.0,8.22021560775172e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,209.0,0.00011848448703586961,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,3.0,1.7007342636727696e-06,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,985.0,0.0005584077499058927,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2154.0,0.0012211272013170486,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,12.0,6.802937054691079e-06,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,7.0,3.968379948569796e-06,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,70.0,3.968379948569796e-05,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),331.0,0.00018764768042522892,ukraine/ukrstat_census2001
+UA-05,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2672.0,0.0015147873175112136,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1674135.0,0.9490862521712707,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,9.0,5.102202791018309e-06,ukraine/ukrstat_census2001
 UA-05,oblast,UAOBL2017,2001,culture,ethnicity,Avars,11.0,6.236025633466822e-06,ukraine/ukrstat_census2001
@@ -531,6 +560,19 @@ UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,137.0,0.0001295858
 UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,160.0,0.0001513411664998761,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,488.0,0.00046159055782462206,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),18097.0,0.01711763181342661,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1055488.0,0.9983674071663826,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,24.0,2.2701174974981412e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,338.0,0.00031970821423098824,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,67.0,6.337411347182312e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,46.0,4.351058536871437e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,73.0,6.904940721556847e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,40.0,3.7835291624969025e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,999.0,0.0009449364083336014,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,10.0,9.458822906242256e-06,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,16.0,1.5134116649987608e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,22.0,2.0809410393732964e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),61.0,5.769881972807776e-05,ukraine/ukrstat_census2001
+UA-07,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,40.0,3.7835291624969025e-05,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1024955.0,0.9694867831867531,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,5.0,4.729411453121128e-06,ukraine/ukrstat_census2001
 UA-07,oblast,UAOBL2017,2001,culture,ethnicity,Avars,5.0,4.729411453121128e-06,ukraine/ukrstat_census2001
@@ -702,6 +744,20 @@ UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2364.0,0.0006638
 UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,7377.0,0.002071478794931181,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),15753.0,0.004423479118415466,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,514.0,0.00014433239807436994,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,3543471.0,0.9950149162198165,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,701.0,0.00019684243394967572,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,222.0,6.233811745624538e-05,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,982.0,0.0002757478889280764,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,474.0,0.0001331003048390104,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,370.0,0.00010389686242707563,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,27.0,7.581662933867682e-06,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,371.0,0.00010417766475795962,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,5837.0,0.0016390432053698392,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,57.0,1.600573286038733e-05,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,44.0,1.235530255889548e-05,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,303.0,8.508310625784843e-05,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),782.0,0.00021958742275127876,ukraine/ukrstat_census2001
+UA-12,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,7587.0,0.0021304472844168184,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2825781.0,0.7934858913676871,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,12.0,3.3696279706078583e-06,ukraine/ukrstat_census2001
 UA-12,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,75.0,2.1060174816299117e-05,ukraine/ukrstat_census2001
@@ -966,6 +1022,21 @@ UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2725.0,0.0005647
 UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,8770.0,0.0018174045183950557,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),15808.0,0.0032758871866350103,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,7384.0,0.0015301841463887219,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,4800765.0,0.9948611177597309,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,1060.0,0.00021966348797021197,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,208.0,4.310377877151329e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,1024.0,0.00021220321856745006,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,697.0,0.00014443910482569598,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,361.0,7.480992373325144e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,28.0,5.802431757703713e-06,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,206.0,4.268931936024874e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,8222.0,0.0017038426397085688,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,84.0,1.740729527311114e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,86.0,1.782175468437569e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,278.0,5.760985816577257e-05,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),1065.0,0.00022069963649837336,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,8917.0,0.001847867285123,ukraine/ukrstat_census2001
+UA-14,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),2562.0,0.0005309225058298897,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2744149.0,0.568669189481103,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,37.0,7.667499108394191e-06,ukraine/ukrstat_census2001
 UA-14,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,272.0,5.636647993197892e-05,ukraine/ukrstat_census2001
@@ -1234,6 +1305,20 @@ UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,478.0,0.00034405
 UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1304.0,0.0009386069029355218,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5695.0,0.00409920729464555,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,11.0,7.917696267094126e-06,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1383996.0,0.9961872693521093,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,102.0,7.341863811305463e-05,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,176.0,0.00012668314027350602,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,131.0,9.429256463539368e-05,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,99.0,7.125926640384713e-05,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,176.0,0.00012668314027350602,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,7.0,5.038533988150808e-06,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,286.0,0.00020586010294444728,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2584.0,0.001859938832197384,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,12.0,8.637486836829956e-06,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,9.0,6.478115127622467e-06,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,77.0,5.542387386965889e-05,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),314.0,0.00022601423889705052,ukraine/ukrstat_census2001
+UA-18,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,1372.0,0.0009875526616775583,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1254855.0,0.9032327953858545,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,9.0,6.478115127622467e-06,ukraine/ukrstat_census2001
 UA-18,oblast,UAOBL2017,2001,culture,ethnicity,Avars,12.0,8.637486836829956e-06,ukraine/ukrstat_census2001
@@ -1450,6 +1535,20 @@ UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,234.0,0.00018651
 UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,439.0,0.0003499084180473038,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5243.0,0.004178974569070647,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,28.0,2.2317621196638965e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1252785.0,0.9985421811011196,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,35.0,2.7897026495798706e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,57.0,4.5432300293157895e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,23.0,1.833233169723915e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,55.0,4.383818449339797e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,50.0,3.9852894993998154e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,2.0,1.5941157997599261e-06,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,46.0,3.66646633944783e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,867.0,0.000691049199195928,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,2.0,1.5941157997599261e-06,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,3.0,2.3911736996398894e-06,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,13.0,1.036175269843952e-05,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),408.0,0.00032519962315102495,ukraine/ukrstat_census2001
+UA-21,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,304.0,0.00024230560156350878,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1010127.0,0.8051297052320475,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.5941157997599261e-06,ukraine/ukrstat_census2001
 UA-21,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,6.0,4.782347399279779e-06,ukraine/ukrstat_census2001
@@ -1643,6 +1742,21 @@ UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1210.0,0.0006279
 UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5848.0,0.003035068325366798,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),9356.0,0.004855694126561519,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,518.0,0.0002688381314192889,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1914462.0,0.9935914802185997,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,386.0,0.00020033111723522298,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,168.0,8.719074532517477e-05,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,681.0,0.0003534339140859763,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,379.0,0.0001966981695133407,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,276.0,0.0001432419387485014,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,28.0,1.4531790887529128e-05,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,197.0,0.00010224152874440137,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,3789.0,0.0019664627026017094,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,37.0,1.920272367280635e-05,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,15.0,7.784887975462033e-06,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,281.0,0.00014583690140698876,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),599.0,0.0003108765264867839,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,4942.0,0.002564861091648891,ukraine/ukrstat_census2001
+UA-23,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),570.0,0.00029582574306755724,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1364095.0,0.7079551175258588,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,5.0,2.5949626584873442e-06,ukraine/ukrstat_census2001
 UA-23,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,35.0,1.816473860941141e-05,ukraine/ukrstat_census2001
@@ -1910,6 +2024,21 @@ UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,132.0,9.3874744066
 UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,221.0,0.00015716907908164897,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,480.0,0.0003413627056976991,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),11108.0,0.007899701947687588,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1402342.0,0.9973067904865058,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,38.0,2.702454753440118e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,48.0,3.413627056976992e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,34.0,2.4179858320253688e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,32.0,2.275751371317994e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,55.0,3.911447669452803e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,8.0,5.689378428294985e-06,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,132.0,9.387474406686726e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,958.0,0.0006813030667883245,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,2.0,1.4223446070737463e-06,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,12.0,8.53406764244248e-06,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,23.0,1.6356962981348085e-05,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),201.0,0.00014294563301091152,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,387.0,0.00027522368146876993,ukraine/ukrstat_census2001
+UA-26,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),1857.0,0.0013206469676679735,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1371242.0,0.9751893318465091,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,7.111723035368732e-07,ukraine/ukrstat_census2001
 UA-26,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,8.0,5.689378428294985e-06,ukraine/ukrstat_census2001
@@ -2110,6 +2239,21 @@ UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1150.0,0.0006314
 UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,2756.0,0.001513403449966805,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),6716.0,0.003687959931051184,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1546.0,0.0008489556363021338,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1813525.0,0.9958617531208455,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,124.0,6.80921726400159e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,174.0,9.554869386582877e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,301.0,0.00016528825777939343,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,104.0,5.710956414969076e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,192.0,0.0001054330415071214,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,39.0,2.1416086556134035e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,220.0,0.0001208086933935766,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2003.0,0.0010999082403060634,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,22.0,1.208086933935766e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,33.0,1.812130400903649e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,100.0,5.4913042451625725e-05,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),302.0,0.0001658373882039097,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2456.0,0.001348664322611928,ukraine/ukrstat_census2001
+UA-32,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),1466.0,0.0008050252023408332,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1684803.0,0.9251765866162638,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.0982608490325145e-06,ukraine/ukrstat_census2001
 UA-32,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,15.0,8.236956367743859e-06,ukraine/ukrstat_census2001
@@ -2366,6 +2510,20 @@ UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,563.0,0.0005001314
 UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,622.0,0.000552543119683327,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1804.0,0.0016025527136796173,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4208.0,0.003738105221265981,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1120164.0,0.995078635236261,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,164.0,0.00014568661033451067,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,92.0,8.172663506570111e-05,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,396.0,0.0003517798639784526,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,144.0,0.00012791995053761912,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,106.0,9.41632969235252e-05,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,13.0,1.1548328867979504e-05,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,575.0,0.0005107914691606319,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,1742.0,0.0015474760683092535,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,20.0,1.7766659796891546e-05,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,16.0,1.4213327837513236e-05,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,119.0,0.0001057116257915047,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),116.0,0.00010304662682197096,ukraine/ukrstat_census2001
+UA-35,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2049.0,0.0018201942961915388,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1014616.0,0.9013168648241456,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,8.883329898445772e-07,ukraine/ukrstat_census2001
 UA-35,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,26.0,2.3096657735959007e-05,ukraine/ukrstat_census2001
@@ -2558,6 +2716,21 @@ UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1304.0,0.0005133
 UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,3569.0,0.0014050124577246357,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),7903.0,0.003111183371644101,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,9480.0,0.0037320028297084746,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,2525468.0,0.9942039791495993,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,302.0,0.00011888869773965816,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,77.0,3.0312681211767148e-05,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,486.0,0.0001913241957002446,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,355.0,0.0001397532705217836,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,146.0,5.747599294698706e-05,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,9.0,3.5430406611156405e-06,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,87.0,3.4249393057451194e-05,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,5096.0,0.0020061483565605893,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,20.0,7.87342369136809e-06,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,25.0,9.841779614210113e-06,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,88.0,3.4643064242019595e-05,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),345.0,0.00013581655867609955,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,3644.0,0.001434537796567266,ukraine/ukrstat_census2001
+UA-09,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),4043.0,0.0015916125992100595,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1472376.0,0.5796320040500892,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,4.0,1.574684738273618e-06,ukraine/ukrstat_census2001
 UA-09,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,93.0,3.661142016486162e-05,ukraine/ukrstat_census2001
@@ -2810,6 +2983,21 @@ UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,569.0,0.00021834
 UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1328.0,0.0005096018505300933,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),58358.0,0.022394084934665052,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1836.0,0.0007045399078111833,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,2603110.0,0.998907886395626,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,75.0,2.87802249922869e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,94.0,3.6071215323666247e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,84.0,3.2233851991361326e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,71.0,2.724527965936493e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,43.0,1.6500662328911156e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,2.0,7.67472666460984e-07,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,105.0,4.029231498920166e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,1062.0,0.0004075279858907825,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,3.0,1.151208999691476e-06,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,5.0,1.91868166615246e-06,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,33.0,1.2663298996606236e-05,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),465.0,0.00017843739495217878,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,604.0,0.00023177674527121716,ukraine/ukrstat_census2001
+UA-46,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),200.0,7.67472666460984e-05,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2471033.0,0.9482251427115423,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,3.83736333230492e-07,ukraine/ukrstat_census2001
 UA-46,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,12.0,4.604835998765904e-06,ukraine/ukrstat_census2001
@@ -3044,6 +3232,21 @@ UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,671.0,0.00053131
 UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,4145.0,0.0032821310334397286,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),7996.0,0.006331464353048027,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1118.0,0.0008852647757263249,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1251129.0,0.9906801731571566,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,343.0,0.00027159733280333583,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,115.0,9.106033024018548e-05,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,461.0,0.00036503314991935223,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,278.0,0.00022012845049366577,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,235.0,0.0001860798052734225,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,40.0,3.167315834441234e-05,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,1087.0,0.0008607180780094054,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,3164.0,0.002505346825043016,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,85.0,6.730546148187623e-05,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,15.0,1.1877434379154628e-05,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,585.0,0.0004632199407870305,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),252.0,0.00019954089756979773,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,4190.0,0.003317763336577193,ukraine/ukrstat_census2001
+UA-48,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),920.0,0.0007284826419214839,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1034446.0,0.8191042989185991,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,32.0,2.5338526675529873e-05,ukraine/ukrstat_census2001
 UA-48,oblast,UAOBL2017,2001,culture,ethnicity,Avars,43.0,3.4048645220243265e-05,ukraine/ukrstat_census2001
@@ -3259,6 +3462,20 @@ UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1647.0,0.0006706
 UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,4866.0,0.0019815398348146693,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),17466.0,0.007112530775765108,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1.0,4.072215032500348e-07,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,2427342.0,0.988465858141946,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,677.0,0.0002756889577002736,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,299.0,0.00012175922947176041,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,861.0,0.00035061771429828,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,510.0,0.00020768296665751775,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,363.0,0.00014782140567976264,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,38.0,1.5474417123501322e-05,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,5963.0,0.0024282618238799574,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,5320.0,0.0021664183972901854,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,95.0,3.868604280875331e-05,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,84.0,3.420660627300292e-05,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,267.0,0.0001087281413677593,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),2403.0,0.0009785532723098336,ukraine/ukrstat_census2001
+UA-51,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,11491.0,0.00467938229384615,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1542341.0,0.628074420544162,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,12.0,4.886658039000418e-06,ukraine/ukrstat_census2001
 UA-51,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,410.0,0.00016696081633251427,ukraine/ukrstat_census2001
@@ -3532,6 +3749,20 @@ UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Tajikistan,984.0,0.0006069551
 UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,1019.0,0.0006285440415690285,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,2601.0,0.0016043602081658912,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),6632.0,0.004090779277414914,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1613127.0,0.9950160590226911,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,170.0,0.00010486014432456805,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,149.0,9.1906832378592e-05,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,313.0,0.0001930660304328812,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,265.0,0.0001634584602706502,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,251.0,0.00015482291897333283,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,26.0,1.6037433837875115e-05,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,257.0,0.00015852386524361172,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2931.0,0.0018079122530312293,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,36.0,2.2205677621673235e-05,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,15.0,9.252365675697182e-06,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,110.0,6.785068162177933e-05,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),268.0,0.00016530893340578964,ukraine/ukrstat_census2001
+UA-53,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,3320.0,0.002047856936220976,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1481167.0,0.9136199140516911,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,6.168243783798121e-07,ukraine/ukrstat_census2001
 UA-53,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,23.0,1.4186960702735678e-05,ukraine/ukrstat_census2001
@@ -3742,6 +3973,20 @@ UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,230.0,0.00019633
 UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,526.0,0.0004490180930389391,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),13286.0,0.01134154825877442,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,196.0,0.00016731472668371115,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1169634.0,0.9984540460713051,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,69.0,5.8901612965184026e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,178.0,0.00015194908851888053,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,66.0,5.634067327104559e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,58.0,4.9511500753343096e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,65.0,5.5487026706332776e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,3.0,2.560939694138436e-06,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,66.0,5.634067327104559e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,1105.0,0.0009432794540076572,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,3.0,2.560939694138436e-06,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,14.0,1.1951051905979367e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,33.0,2.8170336635522795e-05,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),155.0,0.00013231521753048585,ukraine/ukrstat_census2001
+UA-56,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,12.0,1.0243758776553743e-05,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1123401.0,0.9589874044449377,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,5.0,4.26823282356406e-06,ukraine/ukrstat_census2001
 UA-56,oblast,UAOBL2017,2001,culture,ethnicity,Avars,19.0,1.6219284729543428e-05,ukraine/ukrstat_census2001
@@ -3923,6 +4168,21 @@ UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,524.0,0.00040408
 UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1497.0,0.0011544129497834223,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4153.0,0.0032025898333003025,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,8132.0,0.0062709994039003274,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1282127.0,0.9887134349144755,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,93.0,7.171703696049317e-05,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,129.0,9.947847062261955e-05,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,153.0,0.00011798609306403714,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,183.0,0.00014112062111580913,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,167.0,0.00012878220615486407,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,3.0,2.313452805177199e-06,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,148.0,0.00011413033838874181,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,3170.0,0.0024445484641372403,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,31.0,2.3905678986831057e-05,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,20.0,1.5423018701181325e-05,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,87.0,6.709013135013877e-05,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),164.0,0.00012646875334968688,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2497.0,0.0019255638848424885,ukraine/ukrstat_census2001
+UA-59,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),7791.0,0.006008036935045186,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1152034.0,0.8883920963198364,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,2.0,1.5423018701181326e-06,ukraine/ukrstat_census2001
 UA-59,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,24.0,1.8507622441417592e-05,ukraine/ukrstat_census2001
@@ -4143,6 +4403,21 @@ UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,103.0,9.04699165
 UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,306.0,0.00026877470355731223,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),30764.0,0.027021519543258675,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3945.0,0.0034650856389986827,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1136355.0,0.9981159420289855,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,21.0,1.844532279314888e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,36.0,3.162055335968379e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,40.0,3.513394817742644e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,26.0,2.2837066315327184e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,45.0,3.9525691699604744e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,1.0,8.78348704435661e-07,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,91.0,7.992973210364515e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,778.0,0.0006833552920509443,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,3.0,2.635046113306983e-06,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,3.0,2.635046113306983e-06,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,12.0,1.0540184453227932e-05,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),188.0,0.00016512955643390427,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,520.0,0.00045674132630654367,ukraine/ukrstat_census2001
+UA-61,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),381.0,0.00033465085638998684,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1113516.0,0.9780553359683795,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,7.0,6.148440931049627e-06,ukraine/ukrstat_census2001
 UA-61,oblast,UAOBL2017,2001,culture,ethnicity,Avars,4.0,3.513394817742644e-06,ukraine/ukrstat_census2001
@@ -4329,6 +4604,21 @@ UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2121.0,0.0007324
 UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5476.0,0.0018910060836110618,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),16515.0,0.005703061627252865,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,25037.0,0.008645931211718437,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,2877587.0,0.9937060853031601,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,831.0,0.0002869660437327963,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,211.0,7.286382097186525e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,690.0,0.00023827505436297165,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,694.0,0.00023965635902594538,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,219.0,7.562643029781273e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,71.0,2.4518157767784037e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,189.0,6.526664532550962e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,5305.0,0.0018319553092689342,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,145.0,5.007229403279839e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,71.0,2.4518157767784037e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,173.0,5.974142667361463e-05,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),5087.0,0.001756674205136865,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2860.0,0.0009876328340262302,ukraine/ukrstat_census2001
+UA-63,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),1680.0,0.0005801479584489744,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2048699.0,0.707469370432414,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,6.0,2.071956994460623e-06,ukraine/ukrstat_census2001
 UA-63,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,167.0,5.766946967915401e-05,ukraine/ukrstat_census2001
@@ -4579,6 +4869,21 @@ UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,591.0,0.00050396
 UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,9055.0,0.007721569827976556,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5282.0,0.004504178004568986,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1754.0,0.0014957077281359337,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1161587.0,0.9905328693285261,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,271.0,0.00023109281318405817,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,91.0,7.759943173339223e-05,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,679.0,0.0005790111444722343,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,178.0,0.00015178789943454745,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,200.0,0.00017054820161185104,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,29.0,2.4729489233718404e-05,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,275.0,0.0002345037772162952,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,3216.0,0.002742415081918565,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,60.0,5.116446048355532e-05,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,7.0,5.969187056414787e-06,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,396.0,0.0003376854391914651,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),273.0,0.00023279829520017668,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,3968.0,0.0033836763199791248,ukraine/ukrstat_census2001
+UA-65,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),1459.0,0.0012441491307584535,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,961584.0,0.8199821094936509,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,17.0,1.449659713700734e-05,ukraine/ukrstat_census2001
 UA-65,oblast,UAOBL2017,2001,culture,ethnicity,Avars,34.0,2.899319427401468e-05,ukraine/ukrstat_census2001
@@ -4814,6 +5119,21 @@ UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,425.0,0.00029790
 UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1181.0,0.0008278139892853813,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5708.0,0.0040009841243361195,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,2758.0,0.001933201509271026,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1420240.0,0.9955076546508637,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,93.0,6.518772311900124e-05,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,100.0,7.009432593440994e-05,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,253.0,0.00017733864461405715,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,65.0,4.5561311857366455e-05,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,151.0,0.000105842432160959,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,3.0,2.102829778032298e-06,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,243.0,0.00017032921202061614,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,1957.0,0.0013717459585364023,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,8.0,5.607546074752795e-06,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,10.0,7.0094325934409934e-06,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,56.0,3.925282252326956e-05,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),246.0,0.00017243204179864845,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,1688.0,0.0011831922217728397,ukraine/ukrstat_census2001
+UA-68,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),1536.0,0.0010766488463525366,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1339331.0,0.9387950364805919,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,15.0,1.0514148890161491e-05,ukraine/ukrstat_census2001
 UA-68,oblast,UAOBL2017,2001,culture,ethnicity,Avars,11.0,7.710375852785094e-06,ukraine/ukrstat_census2001
@@ -5008,6 +5328,21 @@ UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,740.0,0.00052920
 UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1955.0,0.0013981132979526043,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),5016.0,0.0035871796943888813,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,4887.0,0.003494925671148019,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1387554.0,0.9923057284027252,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,105.0,7.509048403326008e-05,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,90.0,6.436327202850864e-05,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,285.0,0.00020381702809027735,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,129.0,9.225402324086239e-05,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,157.0,0.0001122781523163984,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,12.0,8.581769603801151e-06,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,219.0,0.00015661729526937103,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2532.0,0.001810753386402043,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,12.0,8.581769603801151e-06,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,18.0,1.2872654405701728e-05,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,91.0,6.507841949549207e-05,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),232.0,0.0001659142123401556,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2415.0,0.0017270811327649818,ukraine/ukrstat_census2001
+UA-71,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),4462.0,0.0031909879976800616,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1301183.0,0.9305377265318995,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,1.0,7.151474669834294e-07,ukraine/ukrstat_census2001
 UA-71,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,17.0,1.2157506938718299e-05,ukraine/ukrstat_census2001
@@ -5229,6 +5564,20 @@ UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,234.0,0.00025461
 UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,465.0,0.0005059693502265437,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),2933.0,0.003191415277880543,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,1072.0,0.001166449770844849,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,916208.0,0.9969315407147552,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,332.0,0.000361251235000457,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,54.0,5.875773099405024e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,77.0,8.378417197299755e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,18.0,1.958591033135008e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,81.0,8.813659649107535e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,4.0,4.352424518077795e-06,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,808.0,0.0008791897526517147,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,906.0,0.0009858241533446206,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,7.0,7.616742906636142e-06,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,9.0,9.79295516567504e-06,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,11.0,1.1969167424713936e-05,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),264.0,0.0002872600181931345,ukraine/ukrstat_census2001
+UA-77,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,270.0,0.00029378865497025117,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,689056.0,0.7497660571821533,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,3.0,3.2643183885583464e-06,ukraine/ukrstat_census2001
 UA-77,oblast,UAOBL2017,2001,culture,ethnicity,Avars,4.0,4.352424518077795e-06,ukraine/ukrstat_census2001
@@ -5408,6 +5757,21 @@ UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,478.0,0.00038671
 UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,1223.0,0.0009894301675073722,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),4091.0,0.0033096964965434665,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3233.0,0.002615558243296267,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,1230597.0,0.9955762844186996,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,92.0,7.442974277242702e-05,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,433.0,0.0003503052023963141,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,156.0,0.0001262069551358545,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,70.0,5.663132602249882e-05,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,109.0,8.818306480646245e-05,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,11.0,8.8992083749641e-06,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,120.0,9.708227318142654e-05,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,2428.0,0.0019642979940375305,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,11.0,8.8992083749641e-06,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,8.0,6.472151545428436e-06,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,55.0,4.44960418748205e-05,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),189.0,0.0001529045802607468,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,989.0,0.0008001197348035904,ukraine/ukrstat_census2001
+UA-74,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),797.0,0.0006447880977133079,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,1155354.0,0.9347032720771157,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,7.0,5.663132602249882e-06,ukraine/ukrstat_census2001
 UA-74,oblast,UAOBL2017,2001,culture,ethnicity,Avars,13.0,1.0517246261321208e-05,ukraine/ukrstat_census2001
@@ -5612,6 +5976,21 @@ UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,2204.0,0.0008586
 UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,5413.0,0.0021087257927979203,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),23471.0,0.009143525417099573,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,41372.0,0.016117163033370692,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,2552722.0,0.9944560730173089,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,653.0,0.00025438720537540035,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,406.0,0.0001581641736330973,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,625.0,0.00024347933133173844,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,551.0,0.00021465137850206061,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,150.0,5.8435039519617226e-05,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,49.0,1.9088779576408294e-05,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,435.0,0.00016946161460688997,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,3972.0,0.001547359846479464,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,48.0,1.8699212646277514e-05,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,79.0,3.077578748033174e-05,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,192.0,7.479685058511006e-05,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),4162.0,0.0016213775632043126,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,2544.0,0.0009910582702527082,ukraine/ukrstat_census2001
+UA-30,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),365.0,0.00014219192949773524,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,2110767.0,0.8222850204113593,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,11.0,4.285236231438597e-06,ukraine/ukrstat_census2001
 UA-30,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,67.0,2.610098431876236e-05,ukraine/ukrstat_census2001
@@ -5897,6 +6276,21 @@ UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Turkmenistan,399.0,0.00105792
 UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,Uzbekistan,3501.0,0.009282704896951635,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,other countries (total minus the listed countries),2769.0,0.0073418480033302135,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,place_of_birth,place of birth not stated,3596.0,0.009534592062107421,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of Ukraine,359130.0,0.9522130276041818,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Azerbaijan,143.0,0.00037915646965555095,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Belarus,105.0,0.0002784016035932367,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Armenia,89.0,0.00023597850209331492,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Georgia,44.0,0.0001166635291247849,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Kazakhstan,145.0,0.00038445935734304114,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Kyrgyzstan,22.0,5.833176456239245e-05,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Moldova,79.0,0.0002094640636558638,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Russian Federation,11889.0,0.03152301585828563,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Tajikistan,30.0,7.954331531235334e-05,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Turkmenistan,19.0,5.037743303115712e-05,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,Uzbekistan,61.0,0.0001617380744684518,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,citizens of other countries (total minus the CIS states),116.0,0.00030756748587443294,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,persons without citizenship,1141.0,0.0030252974257131723,ukraine/ukrstat_census2001
+UA-40,oblast,UAOBL2017,2001,culture,citizenship_country,citizenship not stated (total minus the published rows),4140.0,0.01097697751310476,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Ukrainian,84420.0,0.2238348892889623,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Abazins,3.0,7.954331531235335e-06,ukraine/ukrstat_census2001
 UA-40,oblast,UAOBL2017,2001,culture,ethnicity,Abkhazians,19.0,5.037743303115712e-05,ukraine/ukrstat_census2001

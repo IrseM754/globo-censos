@@ -1857,6 +1857,7 @@
    "licence": "no reuse licence is stated on the census website (footer \"© 2003-2004, State Statistics Committee of Ukraine\"). Shown citing \"State Statistics Committee of Ukraine, All-Ukrainian Population Census 2001\"; the raw pages are not versioned (CLAUDE.md: sources without a clear licence); regenerate them with pipeline/download_ukrstat_ukraine.py.",
    "raw_versioned": false,
    "variables": [
+    "culture/citizenship_country",
     "culture/ethnicity",
     "culture/place_of_birth",
     "language/mother_tongue"

@@ -49,10 +49,17 @@ def test_catalog_has_the_27_first_level_units():
 def test_processed_file_partitions_each_total():
     df = schema.coerce(schema.read_table(PROCESSED))
     assert set(df["region_id"]) == set(tu.TERRITORY_ISO.values())
-    assert set(df["variable"]) == {"ethnicity", "mother_tongue", "place_of_birth"}
+    assert set(df["variable"]) == {"ethnicity", "mother_tongue", "place_of_birth", "citizenship_country"}
     assert set(df["year"]) == {2001}
+    cz = df[df["variable"] == "citizenship_country"]
+    df = df[df["variable"] != "citizenship_country"]
     sums = df.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
+    # Citizenship (Q72 = A): rows as published; in 10 territories they exceed the total by 4-48 persons
+    cz_sums = cz.groupby("region_id")["share"].sum()
+    assert (cz_sums >= 1 - 1e-9).all() and (cz_sums < 1.0001).all()
+    assert (cz_sums > 1 + 1e-9).sum() == 10
+    assert cz[cz["category"] == tu.CZ_NOT_STATED]["region_id"].nunique() == 17
     # Same total population in both variables of a region (the same census table).
     totals = df.groupby(["region_id", "variable"])["value"].sum().unstack()
     assert (totals.nunique(axis=1) == 1).all()

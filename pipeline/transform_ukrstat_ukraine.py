@@ -32,6 +32,15 @@ Modes (rule 3: categories as published, gaps never estimated):
     birth not stated": the last row, whose label the English edition leaves blank and the Ukrainian edition
     publishes as «не вказали місце народження» (checked on the Ukrainian pages for Ukraine, same figure).
     Checked: the rows add up to "Total population" and the 27 territories add up to Ukraine.
+  - culture/citizenship_country (table 5.3W, "distribution of the population by citizenship and age", column
+    "Total"): "citizens of Ukraine", each CIS country listed under "citizens CIS states", "citizens of other
+    countries (total minus the CIS states)" = "citizens of other countries" minus "citizens CIS states", "persons
+    without citizenship", and "citizenship not stated (total minus the published rows)" = the total minus the
+    published rows, only where that difference is positive (17 of the 27 territories). In the other 10 territories
+    the published rows exceed the total by 4 to 48 persons (at most about 0.004 % of the population; Ukrstat does
+    not explain it): the figures are kept as published, shares over the total population, so their shares add up
+    to slightly more than 1 (within the validator's tolerance), and the source note says so (QUESTIONS.md Q72 = A).
+    Checked: the CIS countries add up to "citizens CIS states" and the 27 territories add up to Ukraine.
 `category` = the English label as published by Ukrstat on its English census site (the table heading
 "Rusianian" is written "Russian").
 
@@ -133,6 +142,57 @@ def birthplace(code: str, uk00: list[tuple[str, int]] | None = None) -> tuple[in
     return total, items
 
 
+CZ_TOTAL_ROW = "Total population"
+CZ_UKRAINE_ROW = "citizens of Ukraine"
+CZ_OTHER_ROW = "citizens of other countries"
+CZ_CIS_ROW = "citizens CIS states"
+CZ_STATELESS_ROW = "persons without citizenship"
+CZ_OTHER_REST = "citizens of other countries (total minus the CIS states)"
+CZ_NOT_STATED = "citizenship not stated (total minus the published rows)"
+
+
+def parse_citizenship(code: str) -> list[tuple[str, int]]:
+    """[(row label, total)] of table 5.3W for one territory, in published order ("including:"/"of which:" dropped)."""
+    pages = sorted(RAW.glob(f"citizenship_{code}_p*.html"))
+    if not pages:
+        raise FileNotFoundError(f"no citizenship pages for territory {code}; run pipeline/download_ukrstat_ukraine.py")
+    rows, expected = [], None
+    for page in pages:
+        text = page.read_bytes().decode("cp1251")
+        m = re.search(r"<b>\d*</b>(?:&nbsp;|\s)*(?:of|із|из)(?:&nbsp;|\s)*<b>(\d+)</b>", text)
+        if not m:
+            raise ValueError(f"{page.name}: not a table page")
+        expected = int(m.group(1))
+        rows += [(re.sub(r"^(including|of which):\s*", "", c[0]).replace("T otal", "Total"), cell(c[1]))
+                 for c in table_rows(text, 11)]
+    if len(pages) != expected:
+        raise ValueError(f"territory {code}: {len(pages)} citizenship pages saved, {expected} published")
+    return rows
+
+
+def citizenship(code: str) -> tuple[int, list[tuple[str, int]]]:
+    """(total, rows) of table 5.3W for one territory (Q72 = A: as published; "not stated" only if positive)."""
+    rows = parse_citizenship(code)
+    labels = [r[0] for r in rows]
+    if labels[:4] != [CZ_TOTAL_ROW, CZ_UKRAINE_ROW, CZ_OTHER_ROW, CZ_CIS_ROW] or labels[-1] != CZ_STATELESS_ROW:
+        raise ValueError(f"territory {code}: unexpected citizenship rows {labels}")
+    d = dict(rows)
+    total, countries = d[CZ_TOTAL_ROW], rows[4:-1]
+    if sum(v for _, v in countries) != d[CZ_CIS_ROW]:
+        raise ValueError(f"territory {code}: the CIS countries do not add up to 'citizens CIS states'")
+    rest = d[CZ_OTHER_ROW] - d[CZ_CIS_ROW]
+    if rest < 0:
+        raise ValueError(f"territory {code}: 'citizens CIS states' exceed 'citizens of other countries'")
+    items = [(CZ_UKRAINE_ROW, d[CZ_UKRAINE_ROW]), *countries, (CZ_OTHER_REST, rest),
+             (CZ_STATELESS_ROW, d[CZ_STATELESS_ROW])]
+    gap = total - sum(v for _, v in items)
+    if gap > 0:
+        items.append((CZ_NOT_STATED, gap))
+    if gap < -100:
+        raise ValueError(f"territory {code}: the citizenship rows exceed the total by {-gap}")
+    return total, items
+
+
 def cell(text: str) -> int | None:
     """Published figure: '-' = 0, 'x' = not applicable (None)."""
     if text == "x":
@@ -198,8 +258,9 @@ def mother_tongue(rows: dict[str, list[int | None]]) -> list[tuple[str, int]]:
     return items
 
 
-def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int) -> list[dict]:
-    if sum(v for _, v in items) != total:
+def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int,
+          exact: bool = True) -> list[dict]:
+    if exact and sum(v for _, v in items) != total:
         raise ValueError(f"{rid} {variable}: items do not add up to the total")
     return [{"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
@@ -214,6 +275,9 @@ def main() -> int:
     check("00", ukraine)
     bp_total, bp_ukraine = birthplace("00", parse_birthplace("00", "birthplace_uk"))
     bp_sums: dict[str, int] = {}
+    cz_total_ua, cz_ukraine = citizenship("00")
+    cz_sums: dict[str, int] = {}
+    cz_over = []
     out, sums = [], None
     for code, rid in TERRITORY_ISO.items():
         bp_tot, bp = birthplace(code)
@@ -222,6 +286,13 @@ def main() -> int:
         for c, v in bp:
             bp_sums[c] = bp_sums.get(c, 0) + v
         out += frame(rid, "culture", "place_of_birth", bp, bp_tot)
+        cz_tot, cz = citizenship(code)
+        for c, v in cz:
+            cz_sums[c] = cz_sums.get(c, 0) + v
+        cz_sums["@total"] = cz_sums.get("@total", 0) + cz_tot
+        if sum(v for _, v in cz) > cz_tot:
+            cz_over.append((rid, sum(v for _, v in cz) - cz_tot))
+        out += frame(rid, "culture", "citizenship_country", cz, cz_tot, exact=False)
         rows = parse_territory(code)
         check(code, rows)
         if list(rows) != list(ukraine):
@@ -236,6 +307,10 @@ def main() -> int:
         raise ValueError("the 27 territories do not add up to the Ukraine table")
     if bp_sums != dict(bp_ukraine) or sum(bp_sums.values()) != bp_total:
         raise ValueError("place of birth: the 27 territories do not add up to the Ukraine table")
+    published = [c for c in dict(cz_ukraine) if c != CZ_NOT_STATED]
+    if cz_sums["@total"] != cz_total_ua or any(cz_sums.get(c, 0) != dict(cz_ukraine)[c] for c in published):
+        raise ValueError("citizenship: the 27 territories do not add up to the Ukraine table")
+    print("citizenship: published rows exceed the total in", cz_over)
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
