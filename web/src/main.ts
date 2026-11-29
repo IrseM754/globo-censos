@@ -39,6 +39,7 @@ import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePa
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
+import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
 import { LEGEND_SAMPLE } from "./palette";
 import {
   NODATA_BASE_COLOR,
@@ -183,12 +184,16 @@ const DATA = dataConfig(import.meta.env);
 const style: StyleSpecification = {
   version: 8,
   projection: { type: "mercator" },
+  glyphs: BASEMAP.glyphs,
   sources: {},
   layers: [{ id: "background", type: "background", paint: { "background-color": WATER_COLOR } }],
 };
 
 const startView = SMALL_SCREEN.matches ? SMALL_SCREEN_VIEW : INITIAL_VIEW;
-const map = new MapLibreMap({ container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0 });
+const map = new MapLibreMap({
+  container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0,
+  attributionControl: { compact: true }, // the basemap credits (basemap.ts) stay one click away
+});
 
 const MODES: WorldMode[] = worldModes();
 let currentLevel: WorldLevel = defaultWorldLevel();
@@ -472,7 +477,10 @@ function addRegionLayers(d: DrawnLayer): void {
   // Every level's fills and hatches go below every level's outlines, so a region's outline (the selected one in
   // white, outline.ts) is never covered by the fill of a finer level drawn above it in "Newest data".
   const lakes = map.getLayer(LAKES_LAYER) ? LAKES_LAYER : undefined;
-  const below = drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l)) ?? lakes;
+  // Fills and hatches go under the basemap's relief shading (basemap.ts), the outlines above it.
+  const below = map.getLayer(RELIEF_LAYER)
+    ? RELIEF_LAYER
+    : drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l)) ?? lakes;
   map.addLayer({
     id: `${id}-fill`,
     type: "fill",
@@ -821,6 +829,7 @@ function buildLegendCard(): void {
   const settings = el("div", undefined, "settings");
   settings.append(el("h2", t("settings.heading")));
   buildThresholdControl(settings);
+  buildBasemapControl(settings);
   body.append(legendBox, settings);
   legendCard.append(toggle, body);
   renderLegend(legendBox);
@@ -856,6 +865,37 @@ function swatch(image: ImageData, base: string): HTMLCanvasElement {
 /** Whether the current mode draws a foreign-only table somewhere (legend note on the whole-population ranking). */
 function kindHasForeignOnly(): boolean {
   return currentKind === "birthplace" || currentKind === "nationality";
+}
+
+// Reference basemap on/off (basemap.ts), remembered per viewer when the browser allows it.
+const BASEMAP_KEY = "orbis.basemap";
+let basemapOn = ((): boolean => {
+  try {
+    return localStorage.getItem(BASEMAP_KEY) !== "off";
+  } catch {
+    return true;
+  }
+})();
+
+function buildBasemapControl(parent: HTMLElement): void {
+  const label = el("label", undefined, "check");
+  const box = el("input");
+  box.type = "checkbox";
+  box.checked = basemapOn;
+  box.setAttribute("aria-describedby", "basemap-help");
+  box.addEventListener("change", () => {
+    basemapOn = box.checked;
+    try {
+      localStorage.setItem(BASEMAP_KEY, basemapOn ? "on" : "off");
+    } catch {
+      /* private window: the choice lasts for this visit */
+    }
+    setBasemapVisible(map, basemapOn);
+  });
+  label.append(box, el("span", t("basemap.toggle")));
+  const help = el("p", t("basemap.help"), "help");
+  help.id = "basemap-help";
+  parent.append(label, help);
 }
 
 function buildThresholdControl(parent: HTMLElement): void {
@@ -1173,15 +1213,20 @@ map.on("load", async () => {
     paint: { "fill-pattern": ["case", covered, NODATA_PATTERN_ID, NOT_COVERED_PATTERN_ID] },
   });
   map.addLayer({ id: "world-outline", type: "line", source: WORLD_SOURCE, paint: worldOutlinePaint() });
+  // Reference basemap (Zoom Earth style, basemap.ts): relief and built-up areas over every region fill.
+  addBasemapUnder(map);
   // Region layers are inserted below this one (addRegionLayers), so lakes stay on top of every level.
   map.addSource(LAKES_SOURCE, { type: "geojson", data: devGeojsonUrl(LAKES_FILE, DATA) });
   map.addLayer({ id: LAKES_LAYER, type: "fill", source: LAKES_SOURCE, paint: { "fill-color": LAKE_COLOR } });
+  addBasemapOver(map);
   // Country borders above the lakes and every region level (those are inserted below the lakes).
   map.addSource(BORDERS_SOURCE, { type: "geojson", data: devGeojsonUrl(BORDERS_FILE, DATA) });
   map.addLayer({ id: "borders-casing", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
     paint: countryBorderPaint("casing") as never });
   map.addLayer({ id: "borders-core", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
     paint: countryBorderPaint("core") as never });
+  addBasemapLabels(map);
+  setBasemapVisible(map, basemapOn);
   map.on("click", (e) => {
     const hit = regionAt(e.point);
     if (hit) showDetail(hit.props, hit.layer, hit.id);
