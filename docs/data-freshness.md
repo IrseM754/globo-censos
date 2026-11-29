@@ -169,9 +169,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IS | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21cob_r3` |
 | IS | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `island/hagstofa` |
 | IS | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
-| IT | Country of birth | **main** | `country_of_birth` | 2025 | ? | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
+| IT | Country of birth | **main** | `country_of_birth` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
 | IT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21cob_r3` |
-| IT | Nationality | **main** | `citizenship_country` | 2025 | ? | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
+| IT | Nationality | **main** | `citizenship_country` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
 | IT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21ctz_r3` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
 | JE | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
@@ -294,10 +294,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2024 | ACS 5-year estimates | county (3126), state (24) | `eeuu/acs5_2024` |
 | US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2025 | ACS 1-year estimates | county (18), state (27) | `eeuu/acs1_2025` |
 | US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2024 | ACS 5-year estimates | county (3111), state (24) | `eeuu/acs5_2024` |
-| US | Ethnicity | **main** | `race_hispanic_origin` | 2025 | ACS 1-year estimates | county (689), state (52) | `eeuu/acs1_2025` |
-| US | Ethnicity | **main** | `race_hispanic_origin` | 2024 | ACS 5-year estimates | county (2533) | `eeuu/acs5_2024` |
-| US | Ethnicity | *variant* | `ancestry` | 2025 | ACS 1-year estimates | county (73), state (42) | `eeuu/acs1_2025` |
-| US | Ethnicity | *variant* | `ancestry` | 2024 | ACS 5-year estimates | county (3149), state (10) | `eeuu/acs5_2024` |
+| US | Ethnicity | **main** | `ancestry` | 2025 | ACS 1-year estimates | county (73), state (42) | `eeuu/acs1_2025` |
+| US | Ethnicity | **main** | `ancestry` | 2024 | ACS 5-year estimates | county (3149), state (10) | `eeuu/acs5_2024` |
+| US | Ethnicity | *variant* | `race_hispanic_origin` | 2025 | ACS 1-year estimates | county (689), state (52) | `eeuu/acs1_2025` |
+| US | Ethnicity | *variant* | `race_hispanic_origin` | 2024 | ACS 5-year estimates | county (2533) | `eeuu/acs5_2024` |
 | US | Nationality | **main** | `citizenship` | 2025 | ACS 1-year estimates | county (846), state (51) | `eeuu/acs1_2025` |
 | US | Nationality | **main** | `citizenship` | 2024 | ACS 5-year estimates | county (2298) | `eeuu/acs5_2024` |
 | US | Language | **main** | `language_at_home` | 2025 | ACS 1-year estimates | county (258), state (50) | `eeuu/acs1_2025` |

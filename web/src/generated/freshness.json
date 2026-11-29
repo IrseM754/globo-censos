@@ -1044,7 +1044,7 @@
    "birthplace": [
     {
      "years": "2025",
-     "kind": "?",
+     "kind": "population register (ISTAT), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "italia/istat_rcs",
      "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
@@ -1053,7 +1053,7 @@
    "nationality": [
     {
      "years": "2025",
-     "kind": "?",
+     "kind": "population register (ISTAT), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "italia/istat_rcs",
      "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
@@ -1921,16 +1921,16 @@
     {
      "years": "2025",
      "kind": "ACS 1-year estimates",
-     "variable": "race_hispanic_origin",
+     "variable": "ancestry",
      "source_id": "eeuu/acs1_2025",
-     "levels": "county (689), state (52)"
+     "levels": "county (73), state (42)"
     },
     {
      "years": "2024",
      "kind": "ACS 5-year estimates",
-     "variable": "race_hispanic_origin",
+     "variable": "ancestry",
      "source_id": "eeuu/acs5_2024",
-     "levels": "county (2533)"
+     "levels": "county (3149), state (10)"
     }
    ],
    "nationality": [
