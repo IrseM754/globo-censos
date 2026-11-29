@@ -75,6 +75,10 @@ sources:
     - kind: hash   # table 11366 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/11366
       note: new SSB population-by-citizenship year (each spring)
+  norge/ssb_05185:   # foreign-born by country of birth, whole of Norway (Q71)
+    - kind: hash   # table 05185 metadata: its year list grows with each 1 January release
+      url: https://data.ssb.no/api/v0/en/table/05185
+      note: new SSB foreign-born-by-country-of-birth year (re-run download_ssb_norway_foreign_born.py)
   norge/ssb_population:   # total population by municipality, 1 January (F2 total population)
     - kind: hash   # table 07459 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/07459
@@ -152,6 +156,9 @@ sources:
       fields: [updated]
   europa/eurostat_migr_pop1ctz:   # Eurostat annual population by citizenship: "updated" changes with each data release (new year about spring)
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HU, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship}
+  europa/eurostat_nuts_changes:   # NUTS 2021 -> 2024 list of changes (Q59): fixed once published
+    - kind: manual
+      reason: The NUTS 2021-2024 list of changes is final. When Eurostat publishes NUTS 2027, check the NUTS history page (https://ec.europa.eu/eurostat/web/nuts/history) for a new list of changes.
   europa/eurostat_migr_pop_groups:   # Eurostat broad groups for Croatia, Greece and Cyprus (Q68): "updated" of both datasets
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by citizenship (Croatia / Greece groups)}
     - {kind: json, url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb", params: {geo: HR, sex: T, age: TOTAL, unit: NR, lang: en, lastTimePeriod: 1}, fields: [updated], note: new Eurostat population by country of birth (Croatia / Greece groups)}
