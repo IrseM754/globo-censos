@@ -67,6 +67,23 @@ function countryGroups(props: Record<string, unknown>[]): number[][] {
   return out;
 }
 
+// Index of every feature by region_id, per properties array (for derived units listing their `components`).
+const BY_ID = new WeakMap<Record<string, unknown>[], Map<string, number[]>>();
+function indexById(props: Record<string, unknown>[]): Map<string, number[]> {
+  let out = BY_ID.get(props);
+  if (!out) {
+    out = new Map();
+    props.forEach((p, i) => {
+      if (typeof p.region_id !== "string") return;
+      const list = out!.get(p.region_id);
+      if (list) list.push(i);
+      else out!.set(p.region_id, [i]);
+    });
+    BY_ID.set(props, out);
+  }
+  return out;
+}
+
 export function resolveKeys(input: ResolveInput): (string | null)[] {
   const { props, keys, hasData, hasPayload } = input;
   const out: (string | null)[] = new Array(props.length).fill(null);
@@ -87,5 +104,13 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
       keys[0];
     for (const i of members) if (inVersion(chosen, i) && (!unversioned(chosen, i) || hasPayload(chosen, i))) out[i] = chosen;
   }
+  // A derived unit (the union of regions published only together, e.g. German Kreise in the foreigners' register)
+  // drawn with figures hides the regions it is made of, which have only "no data" for that key.
+  props.forEach((p, i) => {
+    const key = out[i];
+    if (key === null || !Array.isArray(p.components) || !hasData(key, i)) return;
+    const byId = indexById(props);
+    for (const c of p.components) for (const j of byId.get(String(c)) ?? []) if (out[j] === key && !hasData(key, j)) out[j] = null;
+  });
   return out;
 }

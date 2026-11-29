@@ -15,7 +15,7 @@ def test_levels_and_categories():
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(d["variable"]) == {"foreign_citizenship_country"}
     per = d.drop_duplicates(["level", "region_id"]).groupby("level").size().to_dict()
-    assert per == {"NUTS0": 1, "NUTS2": 38, "NUTS3": 390}
+    assert per == {"NUTS0": 1, "NUTS2": 38, "NUTS3": 393}   # 390 Kreise + 3 derived groups (Q65 = B)
     de = d[d["region_id"] == "DE"]
     assert len(de) > 180 and "Türkei" in set(de["category"])
     assert t.OTHER not in set(de["category"])
@@ -27,5 +27,11 @@ def test_levels_and_categories():
                     & df["region_id"].str.startswith("DE"), "region_id"])
     assert nd == {"DE731", "DE734", "DE402", "DE40G"} | {f"DEC0{i}" for i in range(1, 7)}
     assert "DEC0" in set(d["region_id"])
+    # Q65 = B: each group's published row on the derived union of its Kreise (DEAZR2025)
+    derived = d[d["boundary_version"] == t.DERIVED_VERSION]
+    assert set(derived["region_id"]) == {"DEAZR-DE731-DE734", "DEAZR-DE402-DE40G",
+                                         "DEAZR-" + "-".join(f"DEC0{i}" for i in range(1, 7))}
+    saar = d[d["region_id"].str.startswith("DEAZR-DEC0")].set_index("category")["value"]
+    assert saar.equals(d[d["region_id"] == "DEC0"].set_index("category")["value"])
     en = labels["foreign_citizenship_country"]
     assert en["Türkei"] == "Türkiye" and en["Syrien"] == "Syria" and en[t.OTHER] == t.OTHER_EN

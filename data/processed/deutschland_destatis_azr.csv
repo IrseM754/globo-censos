@@ -1,4 +1,22 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Ukraine,10890.0,0.14276350288411116,deutschland/destatis_azr2025
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Türkei,9025.0,0.1183141059255375,deutschland/destatis_azr2025
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Syrien,6860.0,0.08993183009963293,deutschland/destatis_azr2025
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Bulgarien,4725.0,0.061942842160461455,deutschland/destatis_azr2025
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Rumänien,4085.0,0.05355270057682223,deutschland/destatis_azr2025
+DEAZR-DE731-DE734,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten),40695.0,0.5334950183534347,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Syrien,34640.0,0.21071200462301165,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Ukraine,19370.0,0.11782596794306396,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Italien,17210.0,0.10468688220444661,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Rumänien,10600.0,0.06447884668025183,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Türkei,10440.0,0.06350558106998389,deutschland/destatis_azr2025
+DEAZR-DEC01-DEC02-DEC03-DEC04-DEC05-DEC06,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten),72135.0,0.4387907174792421,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Syrien,3250.0,0.15513126491646778,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Ukraine,3175.0,0.1515513126491647,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Polen,2915.0,0.13914081145584725,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Afghanistan,1510.0,0.0720763723150358,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Indien,1430.0,0.06825775656324583,deutschland/destatis_azr2025
+DEAZR-DE402-DE40G,NUTS3,DEAZR2025,2025,culture,foreign_citizenship_country,Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten),8670.0,0.41384248210023866,deutschland/destatis_azr2025
 DE,NUTS0,NUTS2024,2025,culture,foreign_citizenship_country,Belgien,30360.0,0.0021677391715680585,deutschland/destatis_azr2025
 DE,NUTS0,NUTS2024,2025,culture,foreign_citizenship_country,Bulgarien,421895.0,0.03012379175852128,deutschland/destatis_azr2025
 DE,NUTS0,NUTS2024,2025,culture,foreign_citizenship_country,Dänemark,18720.0,0.0013366296868166686,deutschland/destatis_azr2025

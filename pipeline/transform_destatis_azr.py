@@ -18,9 +18,11 @@ Levels:
   Table 12521-13 only publishes the 5 most frequent citizenships of each region and its total: the rest is shown as
   "Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten)" = total minus the five (two published figures of the
   same table). Shares are of the published total.
-Kreise published only together (Kassel city + district; Cottbus + Spree-Neiße) get 'no data' (a figure is never split
-between units; the merged geometry is QUESTIONS.md Q63). The whole Saarland is published as one row = NUTS 2 DEC0, so
-its six Kreise get 'no data' at NUTS 3. The Länder that consist of several NUTS 2 units (NUTS 1) are not drawn.
+Kreise published only together (Kassel city + district; Cottbus + Spree-Neiße; the whole Saarland, also = NUTS 2
+DEC0) keep 'no data' as single Kreise (a figure is never split between units); QUESTIONS.md Q65 = B: each group's
+published row is a NUTS3-level unit of the derived boundary version DEAZR2025 (the union of its Kreise,
+transform_boundaries_germany_azr.py), region_id DEAZR-<NUTS 3 codes>. The Länder that consist of several NUTS 2
+units (NUTS 1) are not drawn.
 
 Names: German as published in the layout sheet 12521-10 (with umlauts); the Kreis table's ISO alpha-2 codes are
 joined to the Destatis country keys of 12521-10 through the Destatis "Codeliste Staat". English names: the Eurostat
@@ -58,6 +60,11 @@ EN_EXTRA = {
     "Sudan (mit und ohne Südsudan)": "Sudan (with and without South Sudan)",
 }
 EUROSTAT_CODE = {"GR": "EL", "GB": "UK"}
+DERIVED_VERSION = "DEAZR2025"   # unions of the Kreise published together (Q65 = B)
+
+
+def derived_id(members) -> str:
+    return "DEAZR-" + "-".join(sorted(members))
 # Territories that are not in the Destatis list of states (Codeliste Staat): their ISO alpha-2 code, used only to
 # take the English label from the Eurostat CITIZEN list
 ISO_EXTRA = {"Hong Kong": "HK", "Macau": "MO", "Taiwan": "TW", "Palästinensische Gebiete": "PS"}
@@ -111,8 +118,8 @@ def germany() -> tuple[dict[str, float], dict[str, str], dict[str, str]]:
     return values, iso_name, en
 
 
-def regions(iso_name: dict[str, str]) -> tuple[dict[str, dict], dict[str, dict], set[str]]:
-    """Top-5 rows of table 12521-13 -> ({NUTS 2: counts}, {NUTS 3: counts}, {NUTS 3 without own figures})."""
+def regions(iso_name: dict[str, str]) -> tuple[dict[str, dict], dict[str, dict], dict[tuple, dict]]:
+    """Top-5 rows of table 12521-13 -> ({NUTS 2: counts}, {NUTS 3: counts}, {NUTS 3 group published together: counts})."""
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
     lau = lau[lau["lau_id"].str.startswith("DE_")]
     kreis_nuts3 = dict(zip(lau["lau_id"].str[3:8], lau["nuts3"]))
@@ -139,7 +146,7 @@ def regions(iso_name: dict[str, str]) -> tuple[dict[str, dict], dict[str, dict],
         parts = [p for p in re.split(r"[,\s]+", r[4]) if p]
         return parts if all(p.isdigit() and len(p) == 5 for p in parts) else []
 
-    n2, n3, merged = {}, {}, set()
+    n2, n3, merged = {}, {}, {}
     for i, r in enumerate(rows):
         members = ags(r)
         if len(members) == 1:
@@ -147,7 +154,7 @@ def regions(iso_name: dict[str, str]) -> tuple[dict[str, dict], dict[str, dict],
                 raise ValueError(f"unknown Kreis {members[0]}")
             n3[kreis_nuts3[members[0]]] = counts(r)
         elif len(members) > 1:    # Kreise published together
-            merged.update(kreis_nuts3[m] for m in members)
+            merged[tuple(sorted(kreis_nuts3[m] for m in members))] = counts(r)
         else:                     # aggregate row: its Kreise are the Kreis rows until the next aggregate row or Land
             for nxt in rows[i + 1:]:
                 if not ags(nxt) or (members and ags(nxt)[0][:2] != members[0][:2]):
@@ -157,7 +164,15 @@ def regions(iso_name: dict[str, str]) -> tuple[dict[str, dict], dict[str, dict],
         units = [u for u, ks in nuts2_kreise.items() if ks == set(members)]
         if units:
             n2[units[0]] = counts(r)
-    return n2, n3, merged - set(n3)
+    if any(set(g) & set(n3) for g in merged):
+        raise ValueError("a Kreis is published both alone and in a group")
+    return n2, n3, merged
+
+
+def merged_groups() -> list[list[str]]:
+    """NUTS 3 codes of each group of Kreise published together (for transform_boundaries_germany_azr.py)."""
+    _, iso_name, _ = germany()
+    return [list(g) for g in regions(iso_name)[2]]
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
@@ -165,6 +180,14 @@ def transform() -> tuple[pd.DataFrame, dict]:
     n2, n3, merged = regions(iso_name)
     cat = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     rows = []
+    derived = pd.read_csv(schema.BOUNDARIES_DIR / f"{DERIVED_VERSION}.regions.csv", dtype=str)
+    if sorted(derived["region_id"]) != sorted(derived_id(g) for g in merged):
+        raise ValueError(f"{DERIVED_VERSION} is out of date: run transform_boundaries_germany_azr.py")
+    for g, s in merged.items():
+        tot = sum(s.values())
+        rows += [dict(region_id=derived_id(g), level="NUTS3", boundary_version=DERIVED_VERSION, year=YEAR,
+                      layer=LAYER, variable=VARIABLE, category=c, value=v, share=v / tot, source_id=SOURCE_ID)
+                 for c, v in s.items()]
     for level, series in (("NUTS0", {"DE": de}), ("NUTS2", n2), ("NUTS3", n3)):
         for rid, s in series.items():
             tot = sum(s.values())

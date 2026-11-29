@@ -56,3 +56,22 @@ test("a feature without boundary version (whole Faroe Islands) is drawn in eithe
   assert.deepEqual(resolveKeys({ ...fo, keys: ["national", "eurostat"] }), ["national"]);
   assert.deepEqual(resolveKeys({ ...fo, keys: ["eurostat"] }), [null]);
 });
+
+test("a derived unit with figures hides the regions it is made of where they have no data", () => {
+  const de = [
+    { country: "DE", boundary_version: "NUTS2024", region_id: "DE731" }, // 0: no data in "azr", data in "zensus"
+    { country: "DE", boundary_version: "NUTS2024", region_id: "DE734" }, // 1: same
+    { country: "DE", boundary_version: "NUTS2024", region_id: "DE711" }, // 2: data in both
+    { country: "DE", region_id: "DEAZR-DE731-DE734", components: ["DE731", "DE734"] }, // 3: derived, only "azr"
+  ];
+  const data: Record<string, number[]> = { azr: [2, 3], zensus: [0, 1, 2] };
+  const payload: Record<string, number[]> = { azr: [0, 1, 2, 3], zensus: [0, 1, 2] };
+  const base = {
+    props: de,
+    hasData: (k: string, i: number) => data[k].includes(i),
+    hasPayload: (k: string, i: number) => payload[k].includes(i),
+    versionOf: () => "NUTS2024",
+  };
+  assert.deepEqual(resolveKeys({ ...base, keys: ["azr"] }), [null, null, "azr", "azr"]);
+  assert.deepEqual(resolveKeys({ ...base, keys: ["zensus"] }), ["zensus", "zensus", "zensus", null]);
+});

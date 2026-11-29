@@ -103,7 +103,10 @@ AREAS: dict[str, dict] = {
                       ("FOADM2026.geojson", "FOADM2026"), ("MDADM2024.geojson", "MDADM2024"),
                       ("GEADM2024.geojson", "GEADM2024")],
             "NUTS2": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
-            "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
+            # Germany: the Kreise the foreigners' register publishes only together (Q65 = B), derived unions drawn over
+            # the Kreise only in the modes they have figures for (COMPLEMENTARY_VERSIONS).
+            "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021"),
+                      ("DEAZR2025.geojson", "DEAZR2025")],
             "LAU": [
                 ("LAU2024.geojson", "LAU2024"),
                 ("LVMERGE2025.geojson", "LVMERGE2025"),
@@ -143,7 +146,7 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # Files of an overlapping level that complete every version instead of being one (regions outside NUTS): their
 # features carry no `boundary_version` property, so the web draws them in every mode, and their rows do not count
 # for `mode_versions`.
-COMPLEMENTARY_VERSIONS = {"FOADM2026", "MDADM2024", "GEADM2024"}
+COMPLEMENTARY_VERSIONS = {"FOADM2026", "MDADM2024", "GEADM2024", "DEAZR2025"}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}

@@ -99,6 +99,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "danmark/dst_folk1b", note: "note.dst" },
   { source: "danmark/dst_bef5", note: "note.dst" },
   { source: "deutschland/destatis_azr2025", note: "note.destatis_azr" },
+  { source: "deutschland/destatis_azr2025", regionPrefix: "DEAZR-", note: "note.destatis_azr_derived" },
   { source: "deutschland/destatis_mz2025", note: "note.destatis_mz" },
   { source: "deutschland/destatis_zensus2022_religion", note: "note.destatis_zensus_religion" },
   { source: "osterreich/statistik_austria_bevstand", note: "note.statistik_austria" },
