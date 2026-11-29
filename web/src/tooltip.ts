@@ -7,7 +7,7 @@
 import { t, tMaybe } from "./i18n.ts";
 import { classifyRegion } from "./styling.ts";
 import { parsePayload, type MapMode } from "./modes.ts";
-import { residualFor, REST_CATEGORY } from "./palette.ts";
+import { colorFor, homeNationColor, residualFor, REST_CATEGORY } from "./palette.ts";
 import { formatShare } from "./panel.ts";
 import { populationOf } from "./population.ts";
 import { rankedOverPopulation, restLabel, wholePopulationPayload } from "./nonnative.ts";
@@ -26,6 +26,8 @@ export interface TooltipModel {
   mode: string;
   /** "Largest group: <category> <share>" or the no-data message. */
   detail: string;
+  /** Map colour of the largest group (chip next to `detail`), absent for "no data". */
+  color?: string;
 }
 
 export function tooltipModel(props: Record<string, unknown>, mode: MapMode): TooltipModel {
@@ -41,12 +43,17 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const ranked = parsePayload(wholePopulationPayload(payload, mode.key, population));
   const style = classifyRegion(ranked, 0.1, residualFor(mode.key));
   let detail = t("legend.nodata");
+  let color: string | undefined;
   if (style.kind !== "nodata") {
+    const regionId = typeof props.region_id === "string" ? props.region_id : undefined;
+    color = style.primary === REST_CATEGORY
+      ? homeNationColor(payload?.source_id, regionId) ?? undefined
+      : colorFor(mode.key, style.primary, payload?.source_id, regionId);
     if (style.primary === REST_CATEGORY) detail = `${t("tooltip.largest")}: ${restLabel(payload?.source_id)}`;
     else {
       const share = overPopulation ? `${formatShare(style.primaryShare)} ${t("tooltip.ofpopulation")}` : formatShare(style.primaryShare);
       detail = `${t("tooltip.largest")}: ${categoryLabel(payload?.source_id, modeVariable(mode.key), style.primary)} ${share}`;
     }
   }
-  return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail };
+  return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail, ...(color ? { color } : {}) };
 }

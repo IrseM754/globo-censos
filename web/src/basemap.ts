@@ -38,7 +38,7 @@ export const BASEMAP = {
   water: "#28537c",
   river: "#2f5f8d",
   road: "rgba(12, 17, 24, 0.27)",
-  label: { color: "#ffffff", halo: "rgba(8, 12, 18, 0.8)", countryColor: "rgba(255, 255, 255, 0.8)" },
+  label: { color: "#f7f9fb", halo: "rgba(8, 12, 18, 0.62)", countryColor: "rgba(255, 255, 255, 0.72)", waterColor: "#9cc3e6" },
 };
 
 const VECTOR = "basemap";
@@ -47,7 +47,7 @@ const DEM = "basemap-dem";
 export const RELIEF_LAYER = "basemap-relief";
 const UNDER = [RELIEF_LAYER, "basemap-sea", "basemap-urban"];
 const OVER = ["basemap-water", "basemap-rivers", "basemap-roads"];
-const LABELS = ["basemap-countries", "basemap-places"];
+const LABELS = ["basemap-seas", "basemap-countries", "basemap-city-dots", "basemap-places"];
 export const BASEMAP_LAYERS = [...UNDER, ...OVER, ...LABELS];
 
 const zoomRamp = (stops: [number, number][]): ExpressionSpecification =>
@@ -55,8 +55,20 @@ const zoomRamp = (stops: [number, number][]): ExpressionSpecification =>
 const name: ExpressionSpecification = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name"]];
 const classIn = (...classes: string[]): ExpressionSpecification => ["in", ["get", "class"], ["literal", classes]];
 
+/** Retries of the vector TileJSON when the tile host does not answer the first time (seen once in a few loads). */
+const TILEJSON_RETRIES = [2000, 6000, 15000];
+
 function addSources(map: MapLibreMap): void {
   if (map.getSource(VECTOR)) return;
+  let attempt = 0;
+  map.on("error", (e: { sourceId?: string; error?: { message?: string } }) => {
+    if (e.sourceId !== VECTOR || attempt >= TILEJSON_RETRIES.length) return;
+    if (!String(e.error?.message ?? "").includes(BASEMAP.vectorTileJson)) return; // tile errors retry by themselves
+    setTimeout(() => {
+      const src = map.getSource(VECTOR) as { setUrl?: (url: string) => void } | undefined;
+      src?.setUrl?.(BASEMAP.vectorTileJson);
+    }, TILEJSON_RETRIES[attempt++]);
+  });
   map.addSource(VECTOR, { type: "vector", url: BASEMAP.vectorTileJson, attribution: t("attribution.basemap") });
   map.addSource(DEM, {
     type: "raster-dem",
@@ -160,10 +172,27 @@ export function addBasemapOver(map: MapLibreMap, before?: string): void {
   }, before);
 }
 
-/** Country and place names, on top of every layer. */
+/** Country, sea and place names, on top of every layer. */
 export function addBasemapLabels(map: MapLibreMap): void {
   addSources(map);
   const l = BASEMAP.label;
+  const halo = { "text-halo-color": l.halo, "text-halo-width": 1.1, "text-halo-blur": 0.4 };
+  map.addLayer({
+    id: "basemap-seas",
+    type: "symbol",
+    source: VECTOR,
+    "source-layer": "water_name",
+    minzoom: 3,
+    filter: ["any", classIn("ocean", "sea", "bay", "strait"), ["all", ["==", ["get", "class"], "lake"], [">=", ["zoom"], 8]]],
+    layout: {
+      "text-field": name,
+      "text-font": BASEMAP.fontItalic,
+      "text-size": zoomRamp([[3, 10], [8, 12.5]]),
+      "text-letter-spacing": 0.08,
+      "text-max-width": 6,
+    },
+    paint: { "text-color": l.waterColor, "text-halo-color": "rgba(8, 20, 34, 0.6)", "text-halo-width": 1 },
+  });
   map.addLayer({
     id: "basemap-countries",
     type: "symbol",
@@ -176,11 +205,29 @@ export function addBasemapLabels(map: MapLibreMap): void {
       "text-field": name,
       "text-font": BASEMAP.fontBold,
       "text-transform": "uppercase",
-      "text-letter-spacing": 0.14,
-      "text-size": zoomRamp([[3, 10], [6, 13]]),
-      "text-max-width": 7,
+      "text-letter-spacing": 0.24,
+      "text-size": zoomRamp([[3, 9.5], [6, 12]]),
+      "text-max-width": 8,
+      "text-padding": 6,
     },
-    paint: { "text-color": l.countryColor, "text-halo-color": l.halo, "text-halo-width": 1.2 },
+    paint: { "text-color": l.countryColor, ...halo },
+  });
+  // Small dots mark the cities while their names sit beside them (overview zooms), as on modern web maps.
+  const dots = ["all", ["==", ["get", "class"], "city"], ["<=", ["coalesce", ["get", "rank"], 99], 10]] as unknown as ExpressionSpecification;
+  map.addLayer({
+    id: "basemap-city-dots",
+    type: "circle",
+    source: VECTOR,
+    "source-layer": "place",
+    minzoom: 4,
+    maxzoom: 9,
+    filter: dots,
+    paint: {
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 4, ["case", ["==", ["get", "capital"], 2], 2.8, 2], 8, ["case", ["==", ["get", "capital"], 2], 3.6, 2.8]],
+      "circle-color": l.color,
+      "circle-stroke-color": l.halo,
+      "circle-stroke-width": 1,
+    },
   });
   map.addLayer({
     id: "basemap-places",
@@ -189,21 +236,29 @@ export function addBasemapLabels(map: MapLibreMap): void {
     "source-layer": "place",
     minzoom: 4,
     filter: ["any",
-      ["==", ["get", "class"], "city"],
-      ["all", ["==", ["get", "class"], "town"], [">=", ["zoom"], 7]],
-      ["all", ["==", ["get", "class"], "village"], [">=", ["zoom"], 10]]],
+      ["all", ["==", ["get", "class"], "city"], ["any", [">=", ["zoom"], 6], ["<=", ["coalesce", ["get", "rank"], 99], 4]]],
+      ["all", ["==", ["get", "class"], "town"], [">=", ["zoom"], 8]],
+      ["all", ["==", ["get", "class"], "village"], [">=", ["zoom"], 11]]],
     layout: {
       "text-field": name,
-      "text-font": ["case", ["==", ["get", "capital"], 2], ["literal", BASEMAP.fontBold], ["literal", BASEMAP.fontRegular]],
+      "text-font": ["case",
+        ["==", ["get", "capital"], 2], ["literal", BASEMAP.fontBold],
+        ["all", ["==", ["get", "class"], "city"], ["<=", ["coalesce", ["get", "rank"], 99], 3]], ["literal", BASEMAP.fontBold],
+        ["literal", BASEMAP.fontRegular]],
       "text-size": ["interpolate", ["linear"], ["zoom"],
-        4, ["match", ["get", "class"], "city", 10, 9],
-        8, ["match", ["get", "class"], "city", 13, "town", 11, 10],
-        12, ["match", ["get", "class"], "city", 16, "town", 13, 11]],
-      "symbol-sort-key": ["coalesce", ["get", "rank"], 99],
+        4, ["match", ["get", "class"], "city", ["case", ["<=", ["coalesce", ["get", "rank"], 99], 2], 12, 10.5], 9],
+        8, ["match", ["get", "class"], "city", ["case", ["<=", ["coalesce", ["get", "rank"], 99], 3], 15, 13], "town", 11.5, 10.5],
+        12, ["match", ["get", "class"], "city", 18, "town", 14, 12]],
+      "symbol-sort-key": ["+", ["match", ["get", "class"], "city", 0, "town", 100, 200], ["coalesce", ["get", "rank"], 99]],
+      // Beside the dot while the dots are drawn, centred on the place afterwards.
+      "text-variable-anchor": ["left", "right", "top", "bottom"],
+      "text-radial-offset": ["step", ["zoom"], ["case", dots, 0.55, 0], 9, 0] as unknown as ExpressionSpecification,
+      "text-justify": "auto",
       "text-max-width": 8,
-      "text-padding": 3,
+      "text-padding": 4,
     },
-    paint: { "text-color": l.color, "text-halo-color": l.halo, "text-halo-width": 1.3 },
+    paint: { "text-color": l.color, ...halo,
+      "text-opacity": ["match", ["get", "class"], "village", 0.85, 1] },
   });
 }
 

@@ -40,7 +40,7 @@ import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
 import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
-import { LEGEND_SAMPLE } from "./palette";
+import { LEGEND_SAMPLE, colorFor, homeNationColor } from "./palette";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -786,7 +786,7 @@ function buildModeRail(): void {
   }
   modesBox.append(rail, flyout);
   // Desktop: the flyout of the current mode starts open; small screens start with the map clear.
-  setFlyout(SMALL_SCREEN.matches ? null : currentKind);
+  setFlyout(null); // the map comes first; the variants open from the mode buttons
 }
 
 /** Bottom-left card: legend plus the setting that changes it (hatch threshold). */
@@ -1083,12 +1083,18 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
       head.append(th);
     }
     table.append(head);
+    const regionId = typeof props.region_id === "string" ? props.region_id : undefined;
     for (const r of model.rows) {
       const tr = el("tr", undefined, r.rest ? "rest-row" : undefined);
-      const share = el("td", r.share, "share");
-      // Bar behind the percentage (complete breakdown, order as published).
-      share.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
-      tr.append(el("td", r.category), share);
+      // Category with its map colour and a bar of its share underneath (complete breakdown, order as published).
+      const color = r.rest
+        ? homeNationColor(model.sourceId ?? undefined, regionId) ?? "transparent"
+        : colorFor(key, r.raw ?? "", model.sourceId ?? undefined, regionId);
+      const cat = el("td", undefined, "cat");
+      cat.style.setProperty("--c", color);
+      cat.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
+      cat.append(el("span", undefined, "sw"), el("span", r.category, "name"), el("span", undefined, "bar"));
+      tr.append(cat, el("td", r.share, "share"));
       if (r.groupShare !== undefined) tr.append(el("td", r.groupShare));
       tr.append(el("td", r.value));
       table.append(tr);
@@ -1227,6 +1233,10 @@ map.on("load", async () => {
     paint: countryBorderPaint("core") as never });
   addBasemapLabels(map);
   setBasemapVisible(map, basemapOn);
+  // Credits stay folded into the (i) button until the viewer opens them: MapLibre unfolds them on every new
+  // source credit (the basemap's arrive while it loads), so the open state is ours (`attrib-open`, style.css).
+  const attrib = document.querySelector(".maplibregl-ctrl-attrib");
+  attrib?.querySelector(".maplibregl-ctrl-attrib-button")?.addEventListener("click", () => attrib.classList.toggle("attrib-open"));
   map.on("click", (e) => {
     const hit = regionAt(e.point);
     if (hit) showDetail(hit.props, hit.layer, hit.id);
@@ -1243,12 +1253,16 @@ map.on("load", async () => {
     return line;
   });
   hover.setDOMContent(tipBox);
-  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0]): void => {
+  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0], chip?: string): void => {
     for (const line of tipLines) {
       const text = lines.find(([cls]) => cls === line.className)?.[1];
       line.textContent = text ?? "";
       line.hidden = text === undefined;
     }
+    // Colour of the largest group next to its name (same colour as on the map).
+    const detailLine = tipLines[2];
+    detailLine.classList.toggle("chip", !!chip);
+    if (chip) detailLine.style.setProperty("--chip", chip);
     hover.setLngLat(at);
     if (!hover.isOpen()) hover.addTo(map);
   };
@@ -1300,7 +1314,7 @@ map.on("load", async () => {
       const m = tooltipModel(props, areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode());
       const pop = populationOf(props);
       showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail],
-        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat);
+        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, m.color);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
       showTooltip([["tt-region", String(props.name ?? "")], ["tt-detail", status]], e.lngLat);

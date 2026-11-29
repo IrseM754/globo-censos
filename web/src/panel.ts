@@ -16,6 +16,8 @@ export interface PanelRow {
   groupShare?: string;
   /** The people a foreign-only table does not cover: named first, never given a figure (see nonnative.ts). */
   rest?: boolean;
+  /** The category as published (for its map colour); absent on the `rest` row. */
+  raw?: string;
 }
 
 export interface PanelModel {
@@ -58,6 +60,7 @@ export function panelModel(
       const of = population !== null ? value / population : share;
       return {
         category: label(p.source_id, category),
+        raw: category,
         share: formatShare(of),
         fraction: of,
         value: formatCount(Math.round(value)),

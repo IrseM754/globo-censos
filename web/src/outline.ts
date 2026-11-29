@@ -33,7 +33,7 @@ export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 6 };
  * from Austria's white to Germany's grey. [zoom, width px] stops.
  */
 export const COUNTRY_BORDER = {
-  casing: { color: "#101820", opacity: 0.9, stops: [[2, 1.8], [5, 2.8], [8, 4]] as [number, number][] },
+  casing: { color: "#0b1118", opacity: 0.6, stops: [[2, 1.6], [5, 2.6], [8, 3.6]] as [number, number][] },
   core: { color: "#f6f0e1", opacity: 0.9, stops: [[2, 0.6], [5, 1.1], [8, 1.7]] as [number, number][] },
 };
 
