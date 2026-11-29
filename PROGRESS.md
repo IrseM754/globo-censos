@@ -1275,3 +1275,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Fase 0c sin tareas libres: Bélgica (Q63 = A) y Malta (Q74 = A) esperan las descargas a mano del usuario (`data/raw/belgique/statbel_bestat/` y `data/raw/malta/nso_wpd/` siguen sin existir); Alemania espera `ZENSUS_TOKEN` (no definido); Q73 espera confirmación; F2 sin subtareas libres.
 - Rusia, reintento del Archive (único intento del 30, a las 00:00): **429** de nuevo → ATASCADA hasta el 2026-12-01.
 - Resto de `[ ]`: Rusia censo y Andorra geometría ATASCADAS; despliegue lo publica el usuario.
+
+### 2026-11-30 00:06 → 00:09 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (último cambio 2026-11-29 18:08). Sin tareas «EN CURSO (sesión interactiva)»; solo `.claude/launch.json` sin commit (no se toca).
+- Nada cambió desde la sesión de las 23:58: siguen sin existir `data/raw/belgique/statbel_bestat/` (Q63) ni `data/raw/malta/nso_wpd/` (Q74), `ZENSUS_TOKEN` sin definir (Q75), Q73 espera confirmación; Rusia (reintento del Archive) ATASCADA hasta el 2026-12-01 (no se reintentó); Rusia censo y Andorra geometría ATASCADAS; despliegue lo publica el usuario.
