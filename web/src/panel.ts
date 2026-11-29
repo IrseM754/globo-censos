@@ -14,6 +14,8 @@ export interface PanelRow {
   value: string;
   /** Share among the people the source counts, as published, when `share` is of the total population. */
   groupShare?: string;
+  /** The people a foreign-only table does not cover: named first, never given a figure (see nonnative.ts). */
+  rest?: boolean;
 }
 
 export interface PanelModel {
@@ -37,6 +39,7 @@ export function panelModel(
   raw: unknown,
   label: (sourceId: string, category: string) => string = (_s, c) => c,
   population: number | null = null,
+  restName: string | null = null,
 ): PanelModel {
   const p = parsePayload(raw);
   if (!p || p.nodata || !p.cats) {
@@ -49,7 +52,9 @@ export function panelModel(
     sourceId: p.source_id,
     noData: false,
     ofPopulation: population !== null,
-    rows: p.cats.map(([category, share, value]) => {
+    rows: [
+      ...(population !== null && restName ? [{ category: restName, share: "—", fraction: 0, value: "—", groupShare: "—", rest: true }] : []),
+      ...p.cats.map(([category, share, value]) => {
       const of = population !== null ? value / population : share;
       return {
         category: label(p.source_id, category),
@@ -59,6 +64,7 @@ export function panelModel(
         ...(population !== null ? { groupShare: formatShare(share) } : {}),
       };
     }),
+    ],
   };
 }
 

@@ -880,9 +880,10 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  culture__immigrant_country_of_birth:   # immigrants only (Q58.3): Germany, Microcensus 2025 (born abroad, with a migration background)
+  culture__country_of_birth_migration_status:   # Germany, Microcensus 2025: whole population (migration status groups + immigrants' country of birth)
     sources: [deutschland/destatis_mz2025]
     rules:
+      - ["No migration background.*|Born in Germany with a migration background.*", home]
       - ["Other EU-27 countries.*|Other European countries.*", europe]
       - ["Egypt, Algeria, Libya|Other African countries.*", africa]
       - ["Other North American countries.*|Other Central and South American countries.*", americas]

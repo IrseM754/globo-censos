@@ -197,6 +197,7 @@ button { font: inherit; color: inherit; }
 /* Long numeric headers ("% of those counted") may wrap so that four columns fit the panel. */
 #detail th:nth-child(n+2) { white-space: normal; vertical-align: bottom; }
 #detail td.share { background: linear-gradient(to left, var(--bar) var(--w, 0%), transparent var(--w, 0%)); }
+#detail tr.rest-row td { font-style: italic; color: var(--muted, #b8c2cc); }
 
 /* Hover tooltip (MapLibre popup) */
 .region-tooltip { pointer-events: none; }

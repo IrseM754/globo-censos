@@ -6801,7 +6801,7 @@ deutschland/destatis_azr2025:
     original: Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten)
     status: ok
 deutschland/destatis_mz2025:
-  immigrant_country_of_birth:
+  country_of_birth_migration_status:
   - en: Afghanistan
     original: Afghanistan
     status: ok
@@ -6951,6 +6951,15 @@ deutschland/destatis_mz2025:
     status: ok
   - en: Other European countries outside the EU (not listed separately)
     original: Übriges sonstiges Europa
+    status: ok
+  - en: 'Born in Germany with a migration background: foreign citizens'
+    original: Ausländer ohne eigene Migrationserfahrung
+    status: ok
+  - en: 'Born in Germany with a migration background: German citizens'
+    original: Deutsche ohne eigene Migrationserfahrung
+    status: ok
+  - en: No migration background (German citizens by birth whose parents both are too)
+    original: ohne Migrationshintergrund
     status: ok
   language_at_home:
   - en: Albanian

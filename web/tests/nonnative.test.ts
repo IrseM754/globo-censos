@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { rankedOverPopulation, wholePopulationPayload } from "../src/nonnative.ts";
+import { rankedOverPopulation, restLabel, wholePopulationPayload } from "../src/nonnative.ts";
+import { panelModel } from "../src/panel.ts";
 import { paintFor, parsePayload } from "../src/modes.ts";
 import { colorFor, homeNationColor, REST_CATEGORY } from "../src/palette.ts";
 import { tooltipModel } from "../src/tooltip.ts";
@@ -18,8 +19,8 @@ test("tables with natives: the largest group of the whole population, natives in
 });
 
 test("foreign-only tables (Germany): the people the table does not cover rank first, in the country's colour", () => {
-  const key = "culture__immigrant_country_of_birth";
-  const sid = "deutschland/destatis_mz2025";
+  const key = "culture__foreign_citizenship_country";
+  const sid = "deutschland/destatis_azr2025";
   // Poland 1.8 % and Turkey 1.5 % of a region of 1 000 000 people
   const raw = JSON.stringify({ year: 2025, source_id: sid, cats: [["Polen", 0.55, 18000], ["Türkei", 0.45, 15000]] });
   const payload = parsePayload(raw)!;
@@ -35,10 +36,10 @@ test("foreign-only tables (Germany): the people the table does not cover rank fi
 });
 
 test("foreign-only tables: a foreign group of the whole population above the threshold hatches", () => {
-  const key = "culture__immigrant_country_of_birth";
-  const raw = JSON.stringify({ year: 2025, source_id: "deutschland/destatis_mz2025", cats: [["Polen", 0.8, 120], ["Türkei", 0.2, 30]] });
+  const key = "culture__foreign_citizenship_country";
+  const raw = JSON.stringify({ year: 2025, source_id: "deutschland/destatis_azr2025", cats: [["Polen", 0.8, 120], ["Türkei", 0.2, 30]] });
   const p = paintFor(wholePopulationPayload(raw, key, 1000), 0.1, key);
-  assert.equal(p.fill, homeNationColor("deutschland/destatis_mz2025"));
+  assert.equal(p.fill, homeNationColor("deutschland/destatis_azr2025"));
   assert.ok(p.pattern.startsWith("hatch:")); // Poland = 12 % of the population
 });
 
@@ -49,6 +50,18 @@ test("tooltip: the rest of the population is named, without a computed figure", 
     [mode.key]: JSON.stringify({ year: 2024, source_id: "eeuu/acs5_2024", cats: [["Asia: Eastern Asia: Korea", 0.6, 60], ["Europe: Northern Europe: Ireland", 0.4, 40]] }),
   };
   const m = tooltipModel(props, mode);
-  assert.match(m.detail, /rest of the population/);
+  assert.match(m.detail, /People born in the United States/);
   assert.doesNotMatch(m.detail, /\d/);
+});
+
+test("panel: foreign-only tables list the nationals first, named and without a figure (Germans in Germany)", () => {
+  const raw = JSON.stringify({ year: 2025, source_id: "deutschland/destatis_azr2025", cats: [["Polen", 0.55, 18000], ["Türkei", 0.45, 15000]] });
+  const m = panelModel(raw, (_s, c) => c, 1_000_000, restLabel("deutschland/destatis_azr2025"));
+  assert.equal(m.rows[0].rest, true);
+  assert.match(m.rows[0].category, /German citizens/);
+  assert.doesNotMatch(`${m.rows[0].share}${m.rows[0].value}`, /\d/);
+  assert.equal(m.rows[1].category, "Polen");
+  assert.equal(m.rows[1].share, "1.8 %");
+  // tables that include the nationals get no extra row
+  assert.equal(panelModel(raw, (_s, c) => c, null, restLabel("x")).rows.length, 2);
 });

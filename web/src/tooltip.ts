@@ -10,7 +10,7 @@ import { parsePayload, type MapMode } from "./modes.ts";
 import { residualFor, REST_CATEGORY } from "./palette.ts";
 import { formatShare } from "./panel.ts";
 import { populationOf } from "./population.ts";
-import { rankedOverPopulation, wholePopulationPayload } from "./nonnative.ts";
+import { rankedOverPopulation, restLabel, wholePopulationPayload } from "./nonnative.ts";
 import { categoryLabel, modeVariable } from "./categories.ts";
 
 /** "census 2021", "population register, 1 Jan 2026"... for a source and year. */
@@ -42,7 +42,7 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const style = classifyRegion(ranked, 0.1, residualFor(mode.key));
   let detail = t("legend.nodata");
   if (style.kind !== "nodata") {
-    if (style.primary === REST_CATEGORY) detail = `${t("tooltip.largest")}: ${t("tooltip.rest")}`;
+    if (style.primary === REST_CATEGORY) detail = `${t("tooltip.largest")}: ${restLabel(payload?.source_id)}`;
     else {
       const share = overPopulation ? `${formatShare(style.primaryShare)} ${t("tooltip.ofpopulation")}` : formatShare(style.primaryShare);
       detail = `${t("tooltip.largest")}: ${categoryLabel(payload?.source_id, modeVariable(mode.key), style.primary)} ${share}`;

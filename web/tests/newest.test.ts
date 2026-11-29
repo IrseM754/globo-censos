@@ -43,3 +43,17 @@ test("features not drawn (other boundary version) never count, and areas without
   const tie = pickNewestLevels([state, layer("us", "county", [[null, "k", 2025]])], TIE);
   assert.equal(tie.chosen.get("us:"), "county");
 });
+
+test("gaps of the chosen level show their parent region (Saarland districts published only for the whole Land)", () => {
+  const k = "culture__foreign_citizenship_country";
+  const nuts2: NewestLayerInput = {
+    area: "europe", levelId: "NUTS2", countries: ["DE", "DE"], keys: [k, k], years: [2025, 2025], regionIds: ["DEC0", "DE73"],
+  };
+  const nuts3: NewestLayerInput = {
+    area: "europe", levelId: "NUTS3", countries: ["DE", "DE", "DE"], keys: [k, k, k], years: [null, null, 2025],
+    regionIds: ["DEC01", "DEC02", "DE732"],
+  };
+  const { keep } = pickNewestLevels([nuts2, nuts3], { europe: ["NUTS3", "NUTS2"] });
+  assert.deepEqual(keep[1], [false, false, true]); // the districts without figures are not drawn...
+  assert.deepEqual(keep[0], [true, false]); // ...and Saarland shows through; Kassel (fully covered) is not drawn
+});

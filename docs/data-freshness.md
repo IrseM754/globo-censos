@@ -79,7 +79,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CZ | Nationality | *variant* | `citizenship_country` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz` |
 | CZ | Language | **main** | `mother_tongue` | 2021 | census | LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14) | `cesko/czso_census2021` |
 | CZ | Religion | **main** | `religion` | 2021 | census | LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14) | `cesko/czso_census2021` |
-| DE | Country of birth | **main** | `immigrant_country_of_birth` | 2025 | Microcensus sample survey (Destatis),  average, first results | NUTS0 (1) | `deutschland/destatis_mz2025` |
+| DE | Country of birth | **main** | `country_of_birth_migration_status` | 2025 | Microcensus sample survey (Destatis),  average, first results | NUTS0 (1) | `deutschland/destatis_mz2025` |
 | DE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21cob_r3` |
 | DE | Nationality | **main** | `foreign_citizenship_country` | 2025 | Central Register of Foreigners (Destatis), 31 Dec , foreign residents only | NUTS0 (1), NUTS2 (38), NUTS3 (390) | `deutschland/destatis_azr2025` |
 | DE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21ctz_r3` |

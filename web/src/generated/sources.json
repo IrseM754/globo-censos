@@ -346,7 +346,7 @@
    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/Publikationen/Downloads-Migration/statistischer-bericht-migrationshintergrund-erst-2010220257005.xlsx?__blob=publicationFile",
    "raw_versioned": false,
    "variables": [
-    "culture/immigrant_country_of_birth",
+    "culture/country_of_birth_migration_status",
     "language/language_at_home"
    ],
    "levels": [
@@ -2427,6 +2427,14 @@
    "downloaded": "2026-11-22",
    "licence": "public domain (https://www.naturalearthdata.com/about/terms-of-use/): \"No permission is needed to use Natural Earth. Crediting the authors is unnecessary\" — credited anyway as \"Made with Natural Earth\".",
    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "world/natural_earth_lakes",
+   "title": "Natural Earth — Lakes (1:10m) with the Europe and North America supplements",
+   "downloaded": "2026-11-28",
+   "licence": "public domain (https://www.naturalearthdata.com/about/terms-of-use/): \"No permission is needed to use Natural Earth. Crediting the authors is unnecessary\" — credited anyway as \"Made with Natural Earth\".",
+   "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip",
    "raw_versioned": false
   }
  ]

@@ -38,7 +38,7 @@ import { detectSoftwareRendering } from "./gpu";
 import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
-import { nativeSpec, wholePopulationPayload } from "./nonnative";
+import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
 import { LEGEND_SAMPLE } from "./palette";
 import {
   NODATA_BASE_COLOR,
@@ -332,6 +332,14 @@ function countriesOf(data: LoadedCollection): (string | null)[] {
   return c;
 }
 
+/** Official code of every feature of a collection, built once. */
+const REGION_IDS = new WeakMap<LoadedCollection, (string | undefined)[]>();
+function regionIdsOf(data: LoadedCollection): (string | undefined)[] {
+  let r = REGION_IDS.get(data);
+  if (!r) REGION_IDS.set(data, (r = data.split.payloads.map((p) => regionIdOf(p))));
+  return r;
+}
+
 /**
  * Resolve every drawn layer; in the "Newest data" level (F3) keep each country only at the level with
  * its newest figures in the current mode (newest.ts), the other levels of that country are not drawn.
@@ -346,6 +354,7 @@ function resolveAll(): void {
       countries: countriesOf(d.data),
       keys: d.keys,
       years: d.years ?? [],
+      regionIds: regionIdsOf(d.data),
     })),
     NEWEST_TIE_ORDER,
   );
@@ -980,7 +989,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   // Foreign-only sources: shares of the region's total population when it is known (user request 2026-11-26).
   const parsed = parsePayload(props[key]);
   const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, populationOf(props)?.value);
-  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c), denominator);
+  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -1035,7 +1044,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     }
     table.append(head);
     for (const r of model.rows) {
-      const tr = el("tr");
+      const tr = el("tr", undefined, r.rest ? "rest-row" : undefined);
       const share = el("td", r.share, "share");
       // Bar behind the percentage (complete breakdown, order as published).
       share.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);

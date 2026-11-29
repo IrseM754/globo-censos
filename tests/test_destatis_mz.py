@@ -22,7 +22,7 @@ def test_whole_country_and_partitions(result):
     df, labels = result
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(d["region_id"]) == {"DE"} and set(d["year"]) == {2025}
-    assert set(d["variable"]) == {"language_at_home", "immigrant_country_of_birth"}
+    assert set(d["variable"]) == {"language_at_home", "country_of_birth_migration_status"}
     sums = d.groupby("variable")["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     for v in labels:
@@ -34,7 +34,7 @@ def test_published_totals(result):
     d = df[df["category"] != schema.NO_DATA_CATEGORY].groupby("variable")["value"].sum()
     # whole population in main-residence households and immigrants with a migration background (thousands x 1000)
     assert abs(d["language_at_home"] - 82_739_000) < 50_000
-    assert abs(d["immigrant_country_of_birth"] - 16_254_000) < 5_000
+    assert abs(d["country_of_birth_migration_status"] - 82_739_000) < 50_000   # whole population
 
 
 def test_group_rests_are_not_negative_and_german_leads(result):
@@ -42,4 +42,6 @@ def test_group_rests_are_not_negative_and_german_leads(result):
     d = df[(df["region_id"] == "DE")].set_index(["variable", "category"])["share"]
     assert (d.dropna() > 0).all()
     assert d["language_at_home"].idxmax() == "nur Deutsch"
-    assert "Übriges Afrika" in d["immigrant_country_of_birth"].index
+    assert "Übriges Afrika" in d["country_of_birth_migration_status"].index
+    assert d["country_of_birth_migration_status"].idxmax() == "ohne Migrationshintergrund"   # Germans first
+    assert d["country_of_birth_migration_status"]["Polen"] < 0.05

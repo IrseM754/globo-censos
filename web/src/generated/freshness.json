@@ -451,7 +451,7 @@
     {
      "years": "2025",
      "kind": "Microcensus sample survey (Destatis),  average, first results",
-     "variable": "immigrant_country_of_birth",
+     "variable": "country_of_birth_migration_status",
      "source_id": "deutschland/destatis_mz2025",
      "levels": "NUTS0 (1)"
     }

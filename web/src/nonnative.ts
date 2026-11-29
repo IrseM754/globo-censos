@@ -16,6 +16,7 @@
 import natives from "./natives.json" with { type: "json" };
 import { modeVariable } from "./categories.ts";
 import { REST_CATEGORY } from "./palette.ts";
+import { t, tMaybe } from "./i18n.ts";
 import type { CategoryRow, ModePayload } from "./styling.ts";
 import { parsePayload } from "./modes.ts";
 
@@ -34,6 +35,15 @@ export function nativeSpec(sourceId: string | undefined, modeKey: string): Nativ
 }
 
 /** Whether a payload is a foreign-only table that can be ranked over a known total population. */
+/**
+ * Name of the people a foreign-only table does not cover (e.g. "German citizens" for Germany's register of
+ * foreigners), shown first in the panel and tooltip without a figure: it would be the region's population minus the
+ * table, two different sources (CLAUDE.md). Per source in en.json `rest.<source_id>`, else a generic name.
+ */
+export function restLabel(sourceId: string | null | undefined): string {
+  return (sourceId && tMaybe(`rest.${sourceId}`)) || t("tooltip.rest");
+}
+
 export function rankedOverPopulation(payload: ModePayload | null, modeKey: string, population?: number | null): boolean {
   return !!payload && !payload.nodata && !!payload.cats?.length && !!nativeSpec(payload.source_id, modeKey)?.foreign_only
     && typeof population === "number" && population > 0;

@@ -971,11 +971,13 @@
   }
  },
  "deutschland/destatis_mz2025": {
-  "immigrant_country_of_birth": {
+  "country_of_birth_migration_status": {
+   "Ausländer ohne eigene Migrationserfahrung": "Born in Germany with a migration background: foreign citizens",
    "Australien und Ozeanien": "Australia and Oceania",
    "Bosnien und Herzegowina": "Bosnia and Herzegovina",
    "Brasilien": "Brazil",
    "Bulgarien": "Bulgaria",
+   "Deutsche ohne eigene Migrationserfahrung": "Born in Germany with a migration background: German citizens",
    "Frankreich": "France",
    "Griechenland": "Greece",
    "Indien": "India",
@@ -1004,6 +1006,7 @@
    "Vereinigte Staaten": "United States",
    "Vereinigtes Königreich": "United Kingdom",
    "Vietnam": "Viet Nam",
+   "ohne Migrationshintergrund": "No migration background (German citizens by birth whose parents both are too)",
    "Ägypten, Algerien, Libyen": "Egypt, Algeria, Libya",
    "Österreich": "Austria",
    "Übrige EU-27-Staaten": "Other EU-27 countries (not listed separately)",

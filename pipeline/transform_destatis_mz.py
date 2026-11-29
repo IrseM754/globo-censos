@@ -12,10 +12,18 @@ the published total up to rounding).
                                 deutsch" (mainly German) and the languages of the persons who mainly speak another
                                 language at home, as published ("vorwiegend nicht-deutsch" is their sum, not a
                                 category). The layout's "vorwiegend " before the first language is dropped.
-  immigrant_country_of_birth    table csv-12211-50, immigrants only: persons with a migration background born abroad
-                                (all immigration motives), by country of birth. Shares are of the immigrants, not of
-                                the whole population; persons born in Germany are never derived (Q58).
-                                The table lists selected countries under continent groups; each group's countries
+  country_of_birth_migration_status
+                                whole population (user request 2026-11-29: "put Germans in the first place... the
+                                entirety of the population"), from two tables of the same report:
+                                - csv-12211-01 (population by migration status, Germany, all persons): the three
+                                  published groups of people who did not immigrate themselves, as published:
+                                  "ohne Migrationshintergrund", "Deutsche ohne eigene Migrationserfahrung" and
+                                  "Ausländer ohne eigene Migrationserfahrung" (the last two: born in Germany);
+                                - csv-12211-50: persons with their own migration experience (born abroad, all
+                                  immigration motives) by country of birth. Their total equals the table-01 groups
+                                  "Deutsche/Ausländer mit eigener Migrationserfahrung" (checked, up to rounding), so
+                                  both tables partition the same population and nothing is subtracted.
+                                Table 50 lists selected countries under continent groups; each group's countries
                                 not listed separately are its published total minus its listed members (the same
                                 table), e.g. "Übriges Afrika" = "Afrika" minus the listed African countries.
 
@@ -46,6 +54,11 @@ LANG_NOT_GERMAN = "vorwiegend nicht-deutsch"
 LANG_MEMO = ("Nachrichtlich Deutsch und mindestens eine andere Sprache", "kein Deutsch, nur andere Sprache(n)")
 
 BIRTH_TOTAL = "Nach Geburtsland zusammen"
+# csv-12211-01: migration status groups without own migration experience (categories), and with it (= table 50 total)
+STATUS_NOT_IMMIGRATED = ["ohne Migrationshintergrund", "Deutsche ohne eigene Migrationserfahrung",
+                         "Ausländer ohne eigene Migrationserfahrung"]
+STATUS_IMMIGRATED = ["Deutsche mit eigener Migrationserfahrung", "Ausländer mit eigener Migrationserfahrung"]
+STATUS_TOTAL = "Bevölkerung Insgesamt"
 # group -> (members listed in the table, name of the rest). Members may be groups themselves.
 BIRTH_GROUPS = {
     "Europa": (["EU-27", "Sonstiges Europa"], None),
@@ -80,7 +93,10 @@ EN = {
     "Eine andere in Afrika gesprochene Sprache": "Another language spoken in Africa",
     "Eine andere in Asien gesprochene Sprache": "Another language spoken in Asia",
     "Eine sonstige Sprache": "Another language",
-    # immigrant_country_of_birth
+    # country_of_birth_migration_status
+    "ohne Migrationshintergrund": "No migration background (German citizens by birth whose parents both are too)",
+    "Deutsche ohne eigene Migrationserfahrung": "Born in Germany with a migration background: German citizens",
+    "Ausländer ohne eigene Migrationserfahrung": "Born in Germany with a migration background: foreign citizens",
     "Bulgarien": "Bulgaria", "Frankreich": "France", "Griechenland": "Greece", "Italien": "Italy",
     "Kroatien": "Croatia", "Niederlande, Königreich der": "Netherlands", "Österreich": "Austria",
     "Polen": "Poland", "Portugal": "Portugal", "Rumänien": "Romania", "Spanien": "Spain", "Tschechien": "Czechia",
@@ -157,7 +173,21 @@ def birth() -> dict[str, float]:
     top = sum(expand(g) if g in BIRTH_GROUPS else leaves.setdefault(g, _number(vals[g])) for g in BIRTH_TOP)
     if abs(top - _number(vals[BIRTH_TOTAL])) > 2:
         raise ValueError("continents do not add up to the total")
-    return leaves
+    status = migration_status()
+    if abs(sum(status[k] for k in STATUS_IMMIGRATED) - _number(vals[BIRTH_TOTAL])) > 3:
+        raise ValueError("table 50 does not cover the persons with own migration experience of table 01")
+    not_immigrated = {k: status[k] for k in STATUS_NOT_IMMIGRATED}
+    if abs(sum(not_immigrated.values()) + top - status[STATUS_TOTAL]) > 5:
+        raise ValueError("migration status groups and immigrants do not add up to the population")
+    return {**not_immigrated, **leaves}
+
+
+def migration_status() -> dict[str, float]:
+    """Germany, all persons in main-residence households, by migration status (csv-12211-01)."""
+    rows = [r for r in _sheet("csv-12211-01")
+            if r[3] == YEAR and r[6] == "Geschlecht" and r[7] == "Nach Privathaushalten insgesamt"]
+    vals = {" ".join(str(r[5]).split()): r[8] for r in rows}
+    return {k: _number(vals[k]) for k in [STATUS_TOTAL, *STATUS_NOT_IMMIGRATED, *STATUS_IMMIGRATED]}
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
@@ -165,7 +195,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     nuts = nuts[nuts["boundary_version"] == "NUTS2024"]
     rows, labels = [], {}
     for layer, variable, leaves in (("language", "language_at_home", language()),
-                                    ("culture", "immigrant_country_of_birth", birth())):
+                                    ("culture", "country_of_birth_migration_status", birth())):
         missing = sorted(set(leaves) - set(EN))
         if missing:
             raise ValueError(f"no English name for {missing}")

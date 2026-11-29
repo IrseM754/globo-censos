@@ -21,7 +21,20 @@ export interface NewestLayerInput {
   keys: (string | null)[];
   /** Reference year drawn by each feature (null = not drawn or "no data"). */
   years: (number | null)[];
+  /** Official code of each feature (hierarchical codes such as NUTS: a parent's code is a prefix of its units'). */
+  regionIds?: (string | null | undefined)[];
 }
+
+/**
+ * Gaps of the chosen level filled by the parent region (user request 2026-11-29, "there is no data in certain parts
+ * of Germany"): a unit without figures in the mode (e.g. the Saarland districts, published by Germany's register of
+ * foreigners only for the whole Land) is not drawn and its parent of the listed level shows through, with the
+ * parent's own name and figures (never split). Area -> child level -> parent levels, nearest first. The parent
+ * layers are drawn below the finer ones (world.ts), so the parent is visible only where its units have no data.
+ */
+export const GAP_PARENTS: Record<string, Record<string, string[]>> = {
+  europe: { NUTS3: ["NUTS2"] },
+};
 
 /** Level chosen for each group, and the per-feature mask (true = keep drawing it). */
 export interface NewestResult {
@@ -42,7 +55,11 @@ function groupKeys(area: string, countries: (string | null | undefined)[]): stri
   return keys;
 }
 
-export function pickNewestLevels(layers: NewestLayerInput[], tieOrder: Record<string, string[]>): NewestResult {
+export function pickNewestLevels(
+  layers: NewestLayerInput[],
+  tieOrder: Record<string, string[]>,
+  gapParents: Record<string, Record<string, string[]>> = GAP_PARENTS,
+): NewestResult {
   // group -> level -> {drawn, year}
   const stats = new Map<string, Map<string, { drawn: boolean; year: number | null }>>();
   for (const l of layers) {
@@ -84,5 +101,36 @@ export function pickNewestLevels(layers: NewestLayerInput[], tieOrder: Record<st
     const groups = groupKeys(l.area, l.countries);
     return l.keys.map((key, i) => key !== null && chosen.get(groups[i]) === l.levelId);
   });
+  fillGaps(layers, keep, gapParents);
   return { chosen, keep };
+}
+
+function fillGaps(layers: NewestLayerInput[], keep: boolean[][], gapParents: Record<string, Record<string, string[]>>): void {
+  layers.forEach((child, c) => {
+    const parentLevels = gapParents[child.area]?.[child.levelId];
+    if (!parentLevels || !child.regionIds) return;
+    // Parent features with figures in the mode, by code, nearest level first.
+    const parents = parentLevels.flatMap((levelId) => {
+      const j = layers.findIndex((l) => l.area === child.area && l.levelId === levelId);
+      if (j === -1 || !layers[j].regionIds) return [];
+      const byId = new Map<string, number>();
+      layers[j].regionIds!.forEach((id, i) => {
+        if (id && layers[j].keys[i] !== null && layers[j].years[i] !== null) byId.set(id, i);
+      });
+      return [{ j, byId }];
+    });
+    child.keys.forEach((key, i) => {
+      const id = child.regionIds![i];
+      if (!keep[c][i] || key === null || child.years[i] !== null || !id) return;
+      for (const { j, byId } of parents) {
+        for (let n = id.length - 1; n >= 2; n--) {
+          const p = byId.get(id.slice(0, n));
+          if (p === undefined) continue;
+          keep[c][i] = false;
+          keep[j][p] = true;
+          return;
+        }
+      }
+    });
+  });
 }
