@@ -11,6 +11,8 @@ export const OUTLINE_COLOR = "#0a1a2a";
 /** Outline of the region whose panel is open (feature-state `sel`) and of the region under the pointer (`hover`). */
 export const SELECTED_OUTLINE = { color: "#ffffff", width: 2.2, opacity: 1 };
 export const HOVER_OUTLINE = { color: "#dfe9f7", width: 1.3, opacity: 0.85 };
+/** Outline of the regions that share the hovered region's majority group (feature-state `same`, same-majority.ts). */
+export const SAME_MAJORITY_OUTLINE = { color: "#ffe08a", width: 1.4, opacity: 1 };
 
 /** [zoom, width px, opacity] stops for region outlines. */
 export const REGION_OUTLINE_STOPS: [number, number, number][] = [
@@ -59,7 +61,8 @@ function interpolate(stops: [number, number][]): ExpressionSpecification {
 /**
  * Region outline paint. `stateGated` (tiled levels, R6): the opacity is multiplied by the feature-state `v` (1 = drawn
  * in the current mode; undrawn features stay in the tiles), and the feature-states `sel` / `hover` draw the selected
- * and hovered region with a light outline (feature-state: no re-tiling when they change).
+ * and hovered region with a light outline, and `same` the regions sharing the hovered one's majority group (feature-state:
+ * no re-tiling when they change).
  */
 export function regionOutlinePaint(stateGated = false): {
   "line-color": string | ExpressionSpecification;
@@ -76,16 +79,19 @@ export function regionOutlinePaint(stateGated = false): {
   const sel = ["boolean", ["feature-state", "sel"], false];
   const hover = ["boolean", ["feature-state", "hover"], false];
   const drawnFlag = ["number", ["coalesce", ["feature-state", "v"], 0]];
-  const pick = (s: unknown, h: unknown, base: unknown): unknown => ["case", sel, s, hover, h, base];
+  const same = ["boolean", ["feature-state", "same"], false];
+  const pick = (s: unknown, h: unknown, base: unknown, m: unknown = base): unknown =>
+    ["case", sel, s, hover, h, same, m, base];
+  const M = SAME_MAJORITY_OUTLINE;
   return {
-    "line-color": pick(SELECTED_OUTLINE.color, HOVER_OUTLINE.color, OUTLINE_COLOR) as ExpressionSpecification,
+    "line-color": pick(SELECTED_OUTLINE.color, HOVER_OUTLINE.color, OUTLINE_COLOR, M.color) as ExpressionSpecification,
     // Undrawn features get width 0, not only opacity 0: a zero-width line has no area, so the GPU rasterizes nothing
     // for it. In "Newest data" up to four of five overlapping levels are undrawn at any place, and their invisible
     // outlines were half of the GPU time per frame on an integrated GPU (2026-11-28).
     "line-width": ["interpolate", ["linear"], ["zoom"],
-      ...REGION_OUTLINE_STOPS.flatMap(([z, w]) => [z, pick(SELECTED_OUTLINE.width, HOVER_OUTLINE.width, ["*", drawnFlag, w])])] as ExpressionSpecification,
+      ...REGION_OUTLINE_STOPS.flatMap(([z, w]) => [z, pick(SELECTED_OUTLINE.width, HOVER_OUTLINE.width, ["*", drawnFlag, w], M.width)])] as ExpressionSpecification,
     "line-opacity": ["interpolate", ["linear"], ["zoom"],
-      ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, ["*", drawnFlag, pick(SELECTED_OUTLINE.opacity, HOVER_OUTLINE.opacity, o)]])] as ExpressionSpecification,
+      ...REGION_OUTLINE_STOPS.flatMap(([z, , o]) => [z, ["*", drawnFlag, pick(SELECTED_OUTLINE.opacity, HOVER_OUTLINE.opacity, o, M.opacity)]])] as ExpressionSpecification,
   };
 }
 

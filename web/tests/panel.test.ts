@@ -40,3 +40,11 @@ test("foreign-only breakdowns show shares of the total population next to the pu
   assert.equal(sharesOfPopulation(true, undefined), null);
   assert.equal(panelModel(raw).rows[0].share, "75.0 %");
 });
+
+test("categories with nobody in the region are left out of the breakdown", () => {
+  const m = panelModel({ year: 2024, source_id: "s", cats: [["Italian", 0.6, 600], ["German", 0.4, 400], ["Estonian", 0, 0]] });
+  assert.deepEqual(m.rows.map((r) => r.raw), ["Italian", "German"]);
+  // A survey share without a count stays unless the share is 0 too.
+  const s = panelModel({ year: 2024, source_id: "s", cats: [["A", 0.9, null], ["B", 0.1, null], ["C", 0, null]] });
+  assert.deepEqual(s.rows.map((r) => r.raw), ["A", "B"]);
+});

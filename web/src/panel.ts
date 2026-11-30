@@ -56,7 +56,9 @@ export function panelModel(
     ofPopulation: population !== null,
     rows: [
       ...(population !== null && restName ? [{ category: restName, share: "—", fraction: 0, value: "—", groupShare: "—", rest: true }] : []),
-      ...p.cats.map(([category, share, value]) => {
+      // Categories with nobody in this region (e.g. a U.S. county with 0 Estonians) are left out (user request
+      // 2026-11-30); a survey share without a count is left out only when the share itself is 0.
+      ...p.cats.filter(([, share, value]) => (Number.isFinite(value) ? value !== 0 : share !== 0)).map(([category, share, value]) => {
       const of = population !== null ? value / population : share;
       return {
         category: label(p.source_id, category),

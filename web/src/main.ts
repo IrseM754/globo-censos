@@ -42,6 +42,7 @@ import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePa
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
+import { majorityId, sameMajorityFeatures } from "./same-majority";
 import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
 import { LEGEND_SAMPLE, NATION_FAMILY_LABEL, colorFor, homeNationColor, nationName, nationsWithColors } from "./palette";
 import {
@@ -297,6 +298,8 @@ interface DrawnLayer {
   keys: (string | null)[];
   /** Reference year drawn by each feature in the current mode (null = not drawn or no data), F1. */
   years?: (number | null)[];
+  /** Majority identity of each feature in the current mode (same-majority.ts), set by paintLayer. */
+  majority?: (string | null)[];
   /** Signature of the hatch layer's filter and pattern expressions. */
   hatchSig?: string;
   /** Features that have a feature-state entry in the fill / hatch source (see applyPaint). */
@@ -334,6 +337,26 @@ function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
     if (key === "sel" && map.getLayersOrder().at(-1) !== `${next.source}-outline`) map.moveLayer(`${next.source}-outline`);
   }
   return next;
+}
+
+/** Features outlined because they share the hovered region's majority group (same-majority.ts). */
+let sameMarked: { source: string; ids: number[] }[] = [];
+function markSameMajority(hit: Marked): void {
+  for (const { source, ids } of sameMarked) {
+    if (!map.getSource(source)) continue;
+    for (const id of ids) map.setFeatureState({ source, sourceLayer: TILE_LAYER, id }, { same: false });
+  }
+  sameMarked = [];
+  const layer = hit ? drawn.find((d) => d.id === hit.source) : undefined;
+  if (!hit || !layer?.majority) return;
+  const onMap = drawn.filter((d) => d.onMap && d.majority);
+  const found = sameMajorityFeatures(
+    onMap.map((d) => ({ area: d.spec.area, majority: d.majority! })), layer.spec.area, layer.majority[hit.id]);
+  for (const [j, ids] of found) {
+    const source = onMap[j].id;
+    for (const id of ids) map.setFeatureState({ source, sourceLayer: TILE_LAYER, id }, { same: true });
+    sameMarked.push({ source, ids });
+  }
 }
 
 /** Official region code of a feature (partly-native categories are looked up by it in the non-native view). */
@@ -407,11 +430,13 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   const { payloads } = d.data.split;
   const cache = d.data.cache;
   const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
+  const majority: (string | null)[] = (d.majority = new Array(d.keys.length).fill(null));
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
     const payload = wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value);
     const p = paintFor(payload, threshold, key, regionIdOf(payloads[i]));
+    majority[i] = majorityId(key, p.primary);
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
   });
@@ -425,6 +450,7 @@ function ensureKind(layers: { data: LoadedCollection; area: LayerSpec["area"] }[
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
   nationLegendDirty = true;
+  markSameMajority(null); // the groups change with the mode or threshold; the next hover recomputes them
   const t0 = performance.now();
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
@@ -1565,6 +1591,7 @@ map.on("load", async () => {
   };
   const clearHover = (): void => {
     hovered = markFeature(hovered, null, "hover");
+    markSameMajority(null);
     hoverKey = "";
     hover.remove();
   };
@@ -1590,7 +1617,9 @@ map.on("load", async () => {
   });
   const onHover = (e: MapMouseEvent): void => {
     const hit = regionAt(e.point);
+    const before = hovered;
     hovered = markFeature(hovered, hit ? { source: hit.layer.id, id: hit.id } : null, "hover");
+    if (hovered !== before) markSameMajority(hovered);
     const world = hit ? undefined : worldAt(e.point);
     const props = hit?.props ?? world?.properties;
     map.getCanvas().style.cursor = hit ? "pointer" : "";
