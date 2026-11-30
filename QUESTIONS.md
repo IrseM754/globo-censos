@@ -785,3 +785,11 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 - **B)** Igual que A pero construyendo el polígono de cada condado como unión exacta de sus distritos LAD 2023 (sin bajar geometría nueva; la tabla LAD→condado de la ONS dice qué distritos forman cada condado).
 - **C)** Dejarlo así: los condados en gris en el nivel de autoridad local; quien quiera verlos usa el nivel ITL1.
 **Recomendación**: A (geometría oficial, mismo criterio que el resto del proyecto); B si prefieres no añadir otra fuente de fronteras.
+
+## Q86 — Gales, censo escolar (PLASC 2026): recuentos redondeados a 5 y celdas confidenciales, sin total publicado (BLOQUEA solo Gales en la variante «pupils only») · ABIERTA · 2026-11-30
+**Contexto** (Q83, turno nocturno): el nuevo StatsWales (API pública sin clave, `https://api.stats.gov.wales/v1/<id>/download/csv`, Welsh Government, estadística oficial) publica del PLASC de enero 2026, por las 22 autoridades locales (= áreas de `UKLAD2023`) y Gales: **etnia** de los alumnos de 5+ años en escuelas públicas (tabla `fa791fd7…`, 18 grupos + «Information refused» + «Information not obtained»), **primera lengua distinta del inglés y del galés** (`81fd2658…`) y **habla galés en casa** según los padres (`5f03275f…`). Problema: los recuentos están **redondeados a 5** (el total de Gales difiere de la suma de autoridades en hasta 30 por grupo) y **42 celdas son «Confidential»** (grupos pequeños: Traveller, Roma, Caribbean… en 17 autoridades), y la tabla **no trae fila de total** por autoridad, así que la parte suprimida no se puede calcular.
+**Opciones**:
+- **A)** Proporción = recuento publicado / suma de los recuentos publicados de la autoridad (incluidos «refused» y «not obtained»); las celdas confidenciales salen en el panel como «Not published (confidential)» sin cifra, y una nota dice que la base excluye esos grupos pequeños (error de pocas décimas).
+- **B)** Igual, pero con la base del total de alumnos de 5+ de otra tabla del PLASC (si se encuentra una con ese universo exacto), y la diferencia como «Not published (confidential)» (puede salir negativa por el redondeo; entonces se pondría 0).
+- **C)** No mostrar Gales en la variante escolar.
+**Recomendación**: A (los grupos suprimidos son de menos de 5 alumnos cada uno en autoridades de miles; se dice en la nota).
