@@ -12,7 +12,7 @@ import { DEFAULT_THRESHOLD } from "./styling";
 import { formatShare, panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
-import { parseIndex, search, type IndexedRow } from "./search";
+import { fold, parseIndex, search, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
 import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
@@ -1480,6 +1480,9 @@ function clampLong(dd: HTMLElement): void {
   });
 }
 
+/** Breakdowns longer than this get a filter box in the region panel. */
+const FILTER_MIN_ROWS = 15;
+
 /** Region panel; `foundPlace` = the searched place this region contains (search for a place drawn inside it). */
 function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number, foundPlace?: string): void {
   const box = detailBox;
@@ -1504,40 +1507,52 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   head.append(titles, close);
   box.append(buildDetailHandle(), head);
   const scroll = el("div", undefined, "detail-body");
-  const dl = el("dl");
-  const add = (k: string, v: string): void => void dl.append(el("dt", k), el("dd", v));
-  add(t("panel.variable"), t(mode.variableLabel));
-  clampLong(dl.lastElementChild as HTMLElement);
+  // Compact layout (user request 2026-11-30): the two key facts as cards, then variable and source in small
+  // print (always visible), then the breakdown as one-line rows with the share bar behind each row.
+  const facts = el("div", undefined, "detail-facts");
+  const fact = (label: string, value: string | Node, sub?: string | Node): void => {
+    const card = el("div", undefined, "fact");
+    card.append(el("span", label, "fact-label"), el("span", undefined, "fact-value"));
+    (card.lastElementChild as HTMLElement).append(value);
+    if (sub !== undefined) {
+      card.append(el("span", undefined, "fact-sub"));
+      (card.lastElementChild as HTMLElement).append(sub);
+    }
+    facts.append(card);
+  };
+  const sourceLink = (sourceId: string, text: string): HTMLAnchorElement => {
+    const link = el("a", text) as HTMLAnchorElement;
+    link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(sourceId)}`);
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "noopener");
+    return link;
+  };
   // F2 (Q58.3): total population from the official population statistic, its own year and source.
   const pop = populationOf(props);
-  if (pop) {
-    dl.append(el("dt", t("population.label")), el("dd"));
-    const dd = dl.lastElementChild as HTMLElement;
-    const link = el("a", populationWhen(pop));
-    link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(pop.sourceId)}`);
-    link.setAttribute("target", "_blank");
-    link.setAttribute("rel", "noopener");
-    dd.append(`${formatCount(pop.value)} (`, link, ")");
-  }
-  if (model.year !== null) add(t("panel.year"), sourceKind(model.sourceId, model.year));
+  if (pop) fact(t("population.label"), formatCount(pop.value), sourceLink(pop.sourceId, populationWhen(pop)));
+  if (model.year !== null) fact(t("panel.year"), String(model.year), sourceKind(model.sourceId, model.year));
+  if (facts.childElementCount) scroll.append(facts);
+  const dl = el("dl", undefined, "detail-meta");
+  dl.append(el("dt", t("panel.variable")), el("dd", t(mode.variableLabel)));
+  clampLong(dl.lastElementChild as HTMLElement);
   if (model.sourceId) {
     // Readable title linked to the source's card on the sources page (the id stays in the link).
-    const link = el("a", SOURCE_TITLES.get(model.sourceId) ?? model.sourceId);
-    link.setAttribute("href", `${import.meta.env.BASE_URL}sources.html#${sourceAnchor(model.sourceId)}`);
-    link.setAttribute("target", "_blank");
-    link.setAttribute("rel", "noopener");
-    dl.append(el("dt", t("panel.source")), el("dd"));
-    (dl.lastElementChild as HTMLElement).append(link);
+    const title = SOURCE_TITLES.get(model.sourceId) ?? model.sourceId;
+    dl.append(el("dt", t("panel.source")), el("dd", undefined, "one-line"));
+    (dl.lastElementChild as HTMLElement).title = title;
+    (dl.lastElementChild as HTMLElement).append(sourceLink(model.sourceId, title));
   }
   scroll.append(dl);
   const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
   if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
+  if (model.ofPopulation && !model.noData) notes.unshift("panel.ofpopulation");
   if (model.noData) {
     scroll.append(el("p", t("panel.nodata"), "note"));
   } else {
-    const table = el("table");
+    // One line here; the full explanation goes first in "About this data".
+    if (model.ofPopulation) scroll.append(el("p", t("panel.ofpopulation_short"), "note"));
+    const table = el("table", undefined, "breakdown");
     const head = el("tr");
-    if (model.ofPopulation) scroll.append(el("p", t("panel.ofpopulation"), "note"));
     const cols = model.ofPopulation
       ? (["panel.category", "panel.share_population", "panel.share_counted", "panel.count"] as const)
       : (["panel.category", "panel.share", "panel.count"] as const);
@@ -1548,20 +1563,43 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     }
     table.append(head);
     const regionId = typeof props.region_id === "string" ? props.region_id : undefined;
+    const rows: [HTMLElement, string][] = [];
     for (const r of model.rows) {
       const tr = el("tr", undefined, r.rest ? "rest-row" : undefined);
-      // Category with its map colour and a bar of its share underneath (complete breakdown, order as published).
+      // Category with its map colour; a bar of its share behind the row (complete breakdown, order as published).
       const color = r.rest
         ? homeNationColor(model.sourceId ?? undefined, regionId) ?? "transparent"
         : colorFor(key, r.raw ?? "", model.sourceId ?? undefined, regionId);
+      tr.style.setProperty("--c", color);
+      tr.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
       const cat = el("td", undefined, "cat");
-      cat.style.setProperty("--c", color);
-      cat.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
-      cat.append(el("span", undefined, "sw"), el("span", r.category, "name"), el("span", undefined, "bar"));
+      cat.title = r.category;
+      cat.append(el("span", undefined, "sw"), el("span", r.category, "name"));
       tr.append(cat, el("td", r.share, "share"));
-      if (r.groupShare !== undefined) tr.append(el("td", r.groupShare));
-      tr.append(el("td", r.value));
+      if (r.groupShare !== undefined) tr.append(el("td", r.groupShare, "count"));
+      tr.append(el("td", r.value, "count"));
       table.append(tr);
+      rows.push([tr, fold(r.category)]);
+    }
+    // Long breakdowns (U.S. ancestry lists over a hundred groups): a filter box, nothing hidden by default.
+    if (rows.length > FILTER_MIN_ROWS) {
+      const filter = el("input", undefined, "breakdown-filter") as HTMLInputElement;
+      filter.type = "search";
+      filter.placeholder = t("panel.filter").replace("{n}", String(rows.length));
+      filter.setAttribute("aria-label", filter.placeholder);
+      const none = el("p", t("panel.filter_none"), "note");
+      none.hidden = true;
+      filter.addEventListener("input", () => {
+        const q = fold(filter.value.trim());
+        let shown = 0;
+        for (const [tr, name] of rows) {
+          const hit = !q || name.includes(q);
+          tr.hidden = !hit;
+          if (hit) shown++;
+        }
+        none.hidden = shown > 0;
+      });
+      scroll.append(filter, none);
     }
     scroll.append(table);
   }
