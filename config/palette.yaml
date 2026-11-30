@@ -861,6 +861,32 @@ modes:
       - ["Black or Black British", eth_african]
       - ["Mixed ethnic group", eth_neutral]
       - ["Other ethnic group", eth_other]
+  # DfE school census, January 2026, pupils only (Q83). DESIGN DECISION: White British in the same UK red as the APS
+  # "White" and the census "White: English, Welsh, Scottish, Northern Irish or British"; the other groups by the
+  # shared ethnic families (Indian, Pakistani, Bangladeshi, Chinese in their nation colours), "Unclassified" residual.
+  culture__ethnicity_pupils:
+    sources: [uk/dfe_spc]
+    match: search
+    residual: ["Unclassified"]
+    rules:
+      - ["^White - White British$", "#c8292c"]
+      - ["^White - Gypsy/Roma$", eth_roma]
+      - ["^White - Any other White background$", europe]
+      - ["^Black - Black Caribbean$", eth_americas]
+      - ["^Black - ", eth_african]
+      - ["^Mixed - ", eth_neutral]
+      - ["^Asian - Any other Asian background$", asia]
+      - ["^Any other ethnic group$", eth_other]
+      - *ethno_rules
+    default: eth_other
+  # DfE school census first language (pupils only): English in the UK red, other than English in a strong contrast
+  # (DESIGN DECISION); "Language unclassified" residual.
+  language__first_language_pupils:
+    sources: [uk/dfe_spc]
+    residual: ["Language unclassified"]
+    rules:
+      - ["Known or believed to be English", "#c8292c"]
+      - ["Known or believed to be other than English", "#e0a526"]
   culture__citizenship_aps:
     sources: [uk/nomis_aps_nm17]
     residual: ["Not published .*"]

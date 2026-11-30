@@ -777,3 +777,11 @@ Lo que necesita decisión:
 2. Antes de 2001 muchas fuentes solo existen en PDF escaneado o a nivel de país; EE. UU. 1980–2000 por condado está en NHGIS (Universidad de Minnesota, tabulaciones oficiales del Census Bureau) y exige una cuenta gratuita que tendrías que crear tú. ¿Se acepta NHGIS (y, si hace falta, IPUMS International) como fuente de las tablas oficiales antiguas?
 Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaciones 2011 → 2021 → último dato en casi todo el mapa.
 **Respuesta del usuario (2026-11-30): «Yes, start» → fases 1 y 2 en marcha.** Los puntos 1 y 2 (antes de 2001, NHGIS) siguen abiertos: solo afectan a la fase 3.
+
+## Q85 — Inglaterra, censo escolar: los 21 condados de dos niveles no existen en la geometría de autoridades locales (no bloquea) · ABIERTA · 2026-11-30
+**Contexto** (Q83, variante «pupils only» ya en el mapa, turno nocturno): el DfE publica el censo escolar de enero 2026 (etnia de los alumnos en 19 grupos y primera lengua) por **autoridad local de nivel superior**: 132 unitarias / metropolitanas / distritos de Londres (= áreas de `UKLAD2023`, ya pintadas) y **21 condados de dos niveles** (Kent, Essex, Hampshire, Lancashire, Surrey…; códigos E10). La geometría del Reino Unido del proyecto es LAD 2023 (nivel inferior): los condados no existen como polígono, solo sus distritos (unos 160). Ahora esos distritos salen «no data» en las dos variantes (nunca se reparte la cifra del condado). Las 9 regiones (ITL1) sí están completas.
+**Opciones**:
+- **A)** Añadir un nivel nuevo «upper-tier local authority» con la geometría oficial de la ONS (*Counties and Unitary Authorities, December 2023*, Open Geography Portal, OGL) y dibujar ahí el censo escolar (los demás modos seguirían en LAD; el selector Detail lo ofrecería como nivel aparte).
+- **B)** Igual que A pero construyendo el polígono de cada condado como unión exacta de sus distritos LAD 2023 (sin bajar geometría nueva; la tabla LAD→condado de la ONS dice qué distritos forman cada condado).
+- **C)** Dejarlo así: los condados en gris en el nivel de autoridad local; quien quiera verlos usa el nivel ITL1.
+**Recomendación**: A (geometría oficial, mismo criterio que el resto del proyecto); B si prefieres no añadir otra fuente de fronteras.

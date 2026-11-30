@@ -36556,6 +36556,75 @@ turkey/tuik_adnks_t4:
   - en: Born in the province of residence
     original: Born in the province of residence
     status: ok
+uk/dfe_spc:
+  ethnicity_pupils:
+  - en: Any other ethnic group
+    original: Any other ethnic group
+    status: ok
+  - en: Asian - Any other Asian background
+    original: Asian - Any other Asian background
+    status: ok
+  - en: Asian - Bangladeshi
+    original: Asian - Bangladeshi
+    status: ok
+  - en: Asian - Chinese
+    original: Asian - Chinese
+    status: ok
+  - en: Asian - Indian
+    original: Asian - Indian
+    status: ok
+  - en: Asian - Pakistani
+    original: Asian - Pakistani
+    status: ok
+  - en: Black - Any other Black background
+    original: Black - Any other Black background
+    status: ok
+  - en: Black - Black African
+    original: Black - Black African
+    status: ok
+  - en: Black - Black Caribbean
+    original: Black - Black Caribbean
+    status: ok
+  - en: Mixed - Any other Mixed background
+    original: Mixed - Any other Mixed background
+    status: ok
+  - en: Mixed - White and Asian
+    original: Mixed - White and Asian
+    status: ok
+  - en: Mixed - White and Black African
+    original: Mixed - White and Black African
+    status: ok
+  - en: Mixed - White and Black Caribbean
+    original: Mixed - White and Black Caribbean
+    status: ok
+  - en: Unclassified
+    original: Unclassified
+    status: ok
+  - en: White - Any other White background
+    original: White - Any other White background
+    status: ok
+  - en: White - Gypsy/Roma
+    original: White - Gypsy/Roma
+    status: ok
+  - en: White - Irish
+    original: White - Irish
+    status: ok
+  - en: White - Traveller of Irish heritage
+    original: White - Traveller of Irish heritage
+    status: ok
+  - en: White - White British
+    original: White - White British
+    status: ok
+  first_language_pupils:
+  - en: Known or believed to be English
+    original: Known or believed to be English
+    status: ok
+  - en: Known or believed to be other than English
+    original: Known or believed to be other than English
+    status: ok
+  - en: Language unclassified
+    original: Language unclassified
+    status: ok
 uk/nisra_census2021:
   country_of_birth:
   - en: Africa

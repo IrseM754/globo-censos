@@ -501,6 +501,13 @@
      "variable": "country_of_origin",
      "source_id": "danmark/dst_folk1c",
      "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "population register (Statistics Denmark), 1 Jan",
+     "variable": "country_of_origin",
+     "source_id": "danmark/dst_folk1c_timeline",
+     "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     }
    ],
    "nationality": [
@@ -509,6 +516,13 @@
      "kind": "population register (Statistics Denmark), 1 Oct",
      "variable": "citizenship_country",
      "source_id": "danmark/dst_folk1b",
+     "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "population register (Statistics Denmark), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "danmark/dst_folk1b_timeline",
      "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     }
    ]
@@ -1691,6 +1705,13 @@
      "variable": "country_of_birth",
      "source_id": "sverige/scb",
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "?",
+     "variable": "country_of_birth",
+     "source_id": "sverige/scb_timeline",
+     "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     }
    ],
    "ethnicity": [
@@ -1699,6 +1720,13 @@
      "kind": "population register (SCB), 31 Dec",
      "variable": "foreign_swedish_background",
      "source_id": "sverige/scb",
+     "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "?",
+     "variable": "foreign_swedish_background",
+     "source_id": "sverige/scb_timeline",
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     }
    ],

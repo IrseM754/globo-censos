@@ -8,7 +8,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 50 | 2011 | 2026 |
+| Country of birth | 50 | 2006 | 2026 |
 | Ethnicity | 31 | 2002 | 2026 |
 | Nationality | 48 | 2011 | 2026 |
 | Language | 31 | 2002 | 2025 |
@@ -89,7 +89,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DK | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5` |
 | DK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | DK | Ethnicity | **main** | `country_of_origin` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1c` |
+| DK | Ethnicity | **main** | `country_of_origin` | 2011–2021 | population register (Statistics Denmark), 1 Jan | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1c_timeline` |
 | DK | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b` |
+| DK | Nationality | **main** | `citizenship_country` | 2011–2021 | population register (Statistics Denmark), 1 Jan | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b_timeline` |
 | DK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | EE | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
 | EE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (5) | `europa/eurostat_cens_21cob_r3` |
@@ -261,8 +263,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Language | **main** | `mother_tongue` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
+| SE | Country of birth | **main** | `country_of_birth` | 2006–2021 | ? | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
 | SE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
 | SE | Ethnicity | **main** | `foreign_swedish_background` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
+| SE | Ethnicity | **main** | `foreign_swedish_background` | 2006–2021 | ? | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
 | SE | Nationality | **main** | `citizenship_country` | 2025 | population register (SCB), 31 Dec | NUTS0 (1) | `sverige/scb` |
 | SE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
 | SI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |
@@ -292,6 +296,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Ethnicity | *variant* | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Ethnicity | *variant* | `ethnicity_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
 | UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Nationality | **main** | `passports_held` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
@@ -299,6 +304,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Language | **main** | `main_language` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Language | **main** | `main_language` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Language | **main** | `main_language` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Language | *variant* | `first_language_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
 | UK | Religion | **main** | `religion` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Religion | **main** | `religion` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Religion | **main** | `religion` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
@@ -420,6 +426,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SI | Nationality | [SURS SiStat 05E1018S / 05E1014S, foreigners by groups of citizenship, statistical and cohesion regions (Central Population Register)](https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E1018S.px) | 2026-01-01 |  | country, NUTS 2 (cohesion regions) and NUTS 3 (statistical regions); 3 groups only (Former Yugoslavia, European Union, Other countries) | done | SURS SiStat table list (2026-11-26): citizenship by country only for Slovenia as a whole (05E1008S, latest 1 Jan 2025, already used as the whole-population variant); by region only foreigners by 3 groups (05E1018S statistical regions, 05E1014S cohesion regions, latest 1 Jan 2026). Slovenian citizens per region: nothing newer than the 2021 census, which stays as the whole-population variant |
 | SI | Country of birth | [Eurostat migr_pop3ctb (population on 1 January by country of birth, from SURS)](https://ec.europa.eu/eurostat/databrowser/view/migr_pop3ctb/default/table) | 2025-01-01 | 2026-11-19 | country only (whole population, born in Slovenia included); NUTS 2/3 keep the 2021 census | done | SURS SiStat (2026-11-26): population by country of birth only up to 2021 (05E4003S national, 05E4021S statistical regions, 05E4030S municipalities: 2011, 2015, 2018, 2021, groups by region). Eurostat migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown |
 | UA | Country of birth, Ethnicity, Nationality, Language, Religion | State Statistics Service of Ukraine, All-Ukrainian Population Census 2001 stays the newest breakdown (no census since; religion was never asked) |  |  |  | none-newer | 2026-11-26: stat.gov.ua publications and news: since 2022 the population is only estimated as a total for government-controlled territory (with the Institute of Demography, from mobile-operator and register data; latest mid-2026), with no nationality, ethnicity, language or country-of-birth breakdown and no regional tables. State Migration Service (dmsu.gov.ua, 'Statistical data', newest quarterly report 2026_6.pdf, downloaded and read): about 37 numbered activity indicators (applications, permits and documents issued) for the whole country, no stock of foreign residents by citizenship or by oblast. No official source of religious affiliation of the population |
+| UK | Ethnicity | [ONS Annual Population Survey via Nomis NM_17_5, ethnic group aged 16+ (6 groups), Jul 2025-Jun 2026](https://www.nomisweb.co.uk/datasets/apsnew) | 2026-06-30 |  | local authorities of England, Wales and Scotland (Northern Ireland not covered) | done | Nomis NM_17_5 variable list (557, 794-798), ONS "Developing population estimates by ethnicity" (6 Nov 2026, research, 2021 only), 2026-11-30 (Q83 = A) |
+| UK | Ethnicity, Language | [DfE spring school census, January 2026 (Schools, pupils and their characteristics 2025/26): pupils by ethnicity (19 groups) and first language (English / other), pupils only](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) | 2026-01-15 |  | England, 132 unitary / metropolitan / London local authorities and 9 regions (the 21 two-tier counties are not UKLAD2023 areas, Q85) | done | EES content API data-set-files of the latest release, 2026-11-30 (Q83 = yes, variant "pupils only"); Wales (PLASC) and Scotland (pupil census) not yet looked at |
 | UK | Country of birth, Nationality | ONS / NRS / NISRA annual estimates by country of birth and nationality |  |  |  | unknown |  |
 | US | Country of birth, Ethnicity, Nationality, Language | [U.S. Census Bureau, American Community Survey 1-year estimates 2025 (table-based summary file)](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/) | 2025 | 2026-09 | states, counties of 65 000+ (smaller counties keep the ACS 5-year 2020-2024) | done | Added 2026-11-26 by the interactive session (data/raw/eeuu/acs1_2025/SOURCE.md); ACS 5-year 2021-2025 due in December 2026. |
 | XK | Country of birth, Ethnicity, Nationality, Language, Religion | Kosovo Agency of Statistics (KAS), 2024 Census of Population stays the newest breakdown |  |  |  | none-newer | 2026-11-26: KAS ASKdata PxWeb API (Population folder): the newest estimates (tab001/tab03, population on 31 Dec 2025 by municipality, updated 31 Aug 2026) give only totals, natural change and migration balance, with no ethnicity, citizenship, language, religion or country of birth; the migration tables are from 2011-2014. Eurostat migr_pop1ctz/migr_pop3ctb have no data for XK. The 2024 census (already on the map) is the newest breakdown |

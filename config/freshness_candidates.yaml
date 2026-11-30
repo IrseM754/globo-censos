@@ -109,6 +109,14 @@ candidates:
     level: local authorities of England, Wales and Scotland (Northern Ireland not covered)
     status: done
     searched: Nomis NM_17_5 variable list (557, 794-798), ONS "Developing population estimates by ethnicity" (6 Nov 2026, research, 2021 only), 2026-11-30 (Q83 = A)
+  - country: UK
+    modes: [ethnicity, language]
+    source: "DfE spring school census, January 2026 (Schools, pupils and their characteristics 2025/26): pupils by ethnicity (19 groups) and first language (English / other), pupils only"
+    url: https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics
+    reference: 2026-01-15
+    level: England, 132 unitary / metropolitan / London local authorities and 9 regions (the 21 two-tier counties are not UKLAD2023 areas, Q85)
+    status: done
+    searched: EES content API data-set-files of the latest release, 2026-11-30 (Q83 = yes, variant "pupils only"); Wales (PLASC) and Scotland (pupil census) not yet looked at
   - country: NL
     modes: [birthplace, nationality]
     source: CBS StatLine 85644NED (nationality) and 85458NED (country of origin x born in / outside the Netherlands), municipal registers

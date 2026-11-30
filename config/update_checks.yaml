@@ -122,6 +122,8 @@ sources:
     - {kind: http, url: "https://demo.istat.it/data/rcs/Dati_RCS_nascita_2025.zip"}
   uk/nomis_aps_nm17:   # Nomis APS dataset NM_17_5: LastUpdated changes with each quarterly release
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
+  uk/dfe_spc:   # DfE "Schools, pupils and their characteristics": the latest release slug changes with each academic year (June)
+    - {kind: text, url: "https://content.explore-education-statistics.service.gov.uk/api/data-set-files?publicationId=a91d9e05-be82-474c-85ae-4913158406d0&latestOnly=true&pageSize=1", pattern: '"release":\{"slug":"[0-9-]+"', note: new academic year of the school census (pupils by ethnicity and first language)}
   cesko/czso_cizinci:   # ČSÚ local open data catalogue: a new yearly edition of dataset 290038 (290038r<NN>) appears about July
     - {kind: http, url: "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2025", note: "new ČSÚ edition of foreigners by citizenship (2025); empty answer = not yet published"}
   cesko/czso_population:   # DataStat catalogue record of OBY02A: the end of its temporal coverage moves with each yearly release (F2 total population)

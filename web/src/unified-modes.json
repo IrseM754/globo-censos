@@ -8,7 +8,7 @@
   },
   "ethnicity": {
     "europe": ["culture__ethnicity", "culture__second_ethnicity", "culture__country_of_origin", "culture__foreign_swedish_background"],
-    "uk": ["culture__ethnicity_aps", "culture__ethnicity"],
+    "uk": ["culture__ethnicity_aps", "culture__ethnicity", "culture__ethnicity_pupils"],
     "canada": ["culture__ethnic_origin", "culture__visible_minority"],
     "us": ["culture__ancestry", "culture__race_hispanic_origin"]
   },
@@ -20,7 +20,7 @@
   },
   "language": {
     "europe": ["language__mother_tongue", "language__first_language", "language__language_at_home", "language__language_usually_spoken", "language__main_language", "language__registered_language"],
-    "uk": ["language__main_language"],
+    "uk": ["language__main_language", "language__first_language_pupils"],
     "canada": ["language__mother_tongue"],
     "us": ["language__language_at_home"]
   },

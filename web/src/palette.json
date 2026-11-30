@@ -9471,6 +9471,51 @@
     "Not published (suppressed survey estimate)"
    ]
   },
+  "culture__ethnicity_pupils": {
+   "colors": {
+    "Any other ethnic group": "#a89f96",
+    "Asian - Any other Asian background": "#e0a526",
+    "Asian - Bangladeshi": "#2f8f6f",
+    "Asian - Chinese": "#e3b24a",
+    "Asian - Indian": "#e08a30",
+    "Asian - Pakistani": "#2f7f3a",
+    "Black - Any other Black background": "#742525",
+    "Black - Black African": "#744625",
+    "Black - Black Caribbean": "#9a4fb8",
+    "Mixed - Any other Mixed background": "#8f8f8f",
+    "Mixed - White and Asian": "#6e6e6e",
+    "Mixed - White and Black African": "#6e6e6e",
+    "Mixed - White and Black Caribbean": "#b0b0b0",
+    "White - Any other White background": "#3566c8",
+    "White - Gypsy/Roma": "#7a35a8",
+    "White - Irish": "#3e9f4b",
+    "White - Traveller of Irish heritage": "#3e9f4b",
+    "White - White British": "#c8292c"
+   },
+   "family": {
+    "Any other ethnic group": "eth_other",
+    "Asian - Any other Asian background": "asia",
+    "Asian - Bangladeshi": "nation",
+    "Asian - Chinese": "nation",
+    "Asian - Indian": "nation",
+    "Asian - Pakistani": "nation",
+    "Black - Any other Black background": "eth_african",
+    "Black - Black African": "eth_african",
+    "Black - Black Caribbean": "eth_americas",
+    "Mixed - Any other Mixed background": "eth_neutral",
+    "Mixed - White and Asian": "eth_neutral",
+    "Mixed - White and Black African": "eth_neutral",
+    "Mixed - White and Black Caribbean": "eth_neutral",
+    "White - Any other White background": "europe",
+    "White - Gypsy/Roma": "eth_roma",
+    "White - Irish": "nation",
+    "White - Traveller of Irish heritage": "nation",
+    "White - White British": "nation"
+   },
+   "residual": [
+    "Unclassified"
+   ]
+  },
   "culture__foreign_born_country_of_birth": {
    "colors": {
     "Afghanistan": "#9f7a4a",
@@ -12297,6 +12342,18 @@
    },
    "residual": [
     "Not published (confidential)"
+   ]
+  },
+  "language__first_language_pupils": {
+   "colors": {
+    "Known or believed to be English": "#c8292c",
+    "Known or believed to be other than English": "#e0a526"
+   },
+   "family": {
+    "Known or believed to be English": "nation"
+   },
+   "residual": [
+    "Language unclassified"
    ]
   },
   "language__language_at_home": {
