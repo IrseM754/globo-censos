@@ -338,6 +338,8 @@ def build_level(area: str, level: str) -> Path:
             if overlapping:
                 for f in feats:
                     if version in COMPLEMENTARY_VERSIONS:
+                        # The population lookup needs the version, which the overlapping level drops here.
+                        attach_population([f], cached_population())
                         f["properties"].pop("boundary_version", None)
                     else:
                         f["properties"]["boundary_version"] = version
@@ -393,7 +395,44 @@ def load_population(folder: Path = POPULATION_DIR) -> dict[tuple[str, str], list
             if not fallback:
                 national.add(key)
             out[key] = [int(r.population), int(r.year), r.source_id]
-    return add_same_boundary(out)
+    return add_derived_sums(add_same_boundary(out))
+
+
+# Derived units drawn because a source publishes several official regions only together (DEAZR2025: German Kreise
+# the register of foreigners groups, Q65 = B): boundary version -> (geometry file, version of its `components`).
+# Their population is the sum of the official populations of exactly those components (user correction
+# 2026-11-30: Kassel and the Saarland showed shares among foreigners because they had no population).
+DERIVED_POPULATION = {"DEAZR2025": ("DEAZR2025.geojson", "NUTS2024")}
+SUMMED = "sum"  # 4th element: the web says the total is the sum of the component regions
+
+
+def add_derived_sums(population: dict[tuple[str, str], list], folder: Path = BOUNDARIES) -> dict:
+    """Population of each derived unit = sum of its components' populations, only when every component has one from
+    the same source and year (never mixed, never estimated); a population given for the unit itself wins."""
+    for version, (file, comp_version) in DERIVED_POPULATION.items():
+        path = folder / file
+        if not path.is_file():
+            continue
+        for f in json.loads(path.read_text(encoding="utf-8"))["features"]:
+            p = f["properties"]
+            key, comps = (version, str(p["region_id"])), p.get("components")
+            if key in population or not isinstance(comps, list) or not comps:
+                continue
+            parts = [population.get((comp_version, str(c))) for c in comps]
+            if any(x is None for x in parts) or len({(x[1], x[2]) for x in parts}) != 1:
+                continue
+            population[key] = [sum(x[0] for x in parts), parts[0][1], parts[0][2], SUMMED]
+    return population
+
+
+_POPULATION: dict | None = None
+
+
+def cached_population() -> dict[tuple[str, str], list]:
+    global _POPULATION
+    if _POPULATION is None:
+        _POPULATION = load_population()
+    return _POPULATION
 
 
 SAME_BOUNDARY = BOUNDARIES / "NUTS2021_same_as_NUTS2024.csv"
@@ -418,7 +457,7 @@ def attach_population(features: list[dict], population: dict[tuple[str, str], li
 
     Only an exact (boundary_version, region_id) match: a total published for another classification is never
     carried over, even under the same code. Returns the number of features that got a population."""
-    population = load_population() if population is None else population
+    population = cached_population() if population is None else population
     n = 0
     for f in features:
         p = f["properties"]

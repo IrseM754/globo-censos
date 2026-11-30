@@ -1,6 +1,7 @@
 """Total population of the regions (Phase 0c F2): Eurostat download parsing and the dev GeoJSON join."""
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -47,6 +48,28 @@ def test_attach_population_needs_the_same_boundary_version():
     assert feats[0]["properties"]["population"] == [7113886, 2025, "europa/eurostat_demo_r_pjanaggr3"]
     # A total of another classification is never carried over, even under the same code.
     assert "population" not in feats[1]["properties"] and "population" not in feats[2]["properties"]
+
+
+def test_derived_units_get_the_sum_of_their_components(tmp_path):
+    feats = [{"type": "Feature", "geometry": None, "properties": {"region_id": "DEAZR-DE731-DE734", "components": ["DE731", "DE734"]}},
+             {"type": "Feature", "geometry": None, "properties": {"region_id": "DEAZR-DE402-DE40G", "components": ["DE402", "DE40G"]}},
+             {"type": "Feature", "geometry": None, "properties": {"region_id": "DEAZR-DEC01-DEC02", "components": ["DEC01", "DEC02"]}}]
+    (tmp_path / "DEAZR2025.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}))
+    src = "deutschland/destatis_gv_population"
+    pop = {("NUTS2024", "DE731"): [196799, 2025, src], ("NUTS2024", "DE734"): [230063, 2025, src],
+           ("NUTS2024", "DE402"): [95140, 2025, src], ("NUTS2024", "DE40G"): [1, 2024, src],  # mixed years: none
+           ("NUTS2024", "DEC01"): [331994, 2025, src]}  # a component without population: none
+    out = bdg.add_derived_sums(pop, tmp_path)
+    assert out[("DEAZR2025", "DEAZR-DE731-DE734")] == [426862, 2025, src, "sum"]
+    assert ("DEAZR2025", "DEAZR-DE402-DE40G") not in out and ("DEAZR2025", "DEAZR-DEC01-DEC02") not in out
+
+
+def test_every_german_azr_unit_has_a_population():
+    """Regression (user correction 2026-11-30): a foreign-only source needs the total population of every region."""
+    pop = bdg.load_population()
+    derived = pd.read_csv(schema.BOUNDARIES_DIR / "DEAZR2025.regions.csv", dtype=str)
+    missing = [r for r in derived["region_id"] if ("DEAZR2025", r) not in pop]
+    assert not missing, missing
 
 
 def test_processed_population_tables():

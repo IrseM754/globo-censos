@@ -1370,3 +1370,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Desglose en filas de una sola línea con la barra de cuota detrás de la fila (color de la categoría al 30 %); cabeceras sin mayúsculas; nombres largos se parten, nunca se cortan.
 - Desgloses de más de 15 categorías: caja de filtro ("Filter N categories"); no se oculta nada por defecto (desglose completo, regla 3).
 - Fuentes de solo extranjeros: aviso de una línea; la explicación larga pasa a "About this data". Diseño reversible en `web/src/style.css`.
+
+### 2026-11-30 — Corrección: porcentajes sobre la población total en Kassel, Sarre, Cottbus y Canadá (queja del usuario)
+- Causa: las unidades fusionadas del registro de extranjeros alemán (DEAZR2025: Kassel ciudad + distrito, Cottbus + Spree-Neiße, Sarre entero) no tenían población, así que el panel caía a la cuota entre extranjeros. Lo mismo en las 293 divisiones censales de Canadá en el modo de lugar de nacimiento de inmigrantes (la población de StatCan de Q60 sigue sin bajar).
+- Arreglo: `build_dev_geojson.add_derived_sums` = suma de la población oficial de exactamente sus distritos (misma fuente y año; nada se reparte), marcada «sum» en la web. Canadá: `pipeline/population_statcan_census2021.py` toma «Population, 2021» del Census Profile ya descargado (11 may 2021) hasta que llegue la tabla 17-10-0152-01.
+- Prevención: `tests/test_foreign_only_population.py` falla si cualquier región dibujada con una fuente `foreign_only` no lleva población.
