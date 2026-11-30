@@ -92,7 +92,7 @@ def birth(lau: pd.DataFrame) -> tuple[list[dict], dict, int]:
 def background(lau: pd.DataFrame) -> tuple[list[dict], dict, int]:
     """Foreign/Swedish background (detailed division) of the whole population, same regions as country of birth."""
     df, labels, year = cube("UtlSvBakgFinCKM")
-    lab = {k: v.strip().capitalize() for k, v in labels["UtlBakgrund"].items()}
+    lab = {k: v.strip()[:1].upper() + v.strip()[1:] for k, v in labels["UtlBakgrund"].items()}
     wide = df.pivot(index="Region", columns="UtlBakgrund", values="value")
     counties = [r for r in wide.index if len(r) == 2 and r != "00"]
     municipalities = [r for r in wide.index if len(r) == 4]
