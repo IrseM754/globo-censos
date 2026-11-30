@@ -1,5 +1,5 @@
 /** Legend model and threshold bounds (pure, no DOM). */
-import { FULL_INTENSITY_SHARE, HATCH_LEVELS, hatchIntensity } from "./styling.ts";
+import { FULL_INTENSITY_SHARE, HATCH_LEVELS, hatchIntensity, hatchOpacity } from "./styling.ts";
 
 export const THRESHOLD_MIN = 0.05;
 export const THRESHOLD_MAX = 0.3;
@@ -17,7 +17,7 @@ export function formatPercent(share: number): string {
 export interface HatchStep {
   /** Hatch density level 1..HATCH_LEVELS (matches styling.ts). */
   level: number;
-  /** Runner-up share at which this level starts. */
+  /** Share outside the majority category at which this level starts. */
   fromShare: number;
   /** Line opacity at the start of the level. */
   opacity: number;
@@ -29,7 +29,7 @@ export function hatchSteps(threshold: number): HatchStep[] {
   const steps: HatchStep[] = [];
   for (let level = 1; level <= HATCH_LEVELS; level++) {
     const fromShare = threshold + (span * (level - 1)) / HATCH_LEVELS;
-    steps.push({ level, fromShare, opacity: 0.3 + 0.7 * hatchIntensity(fromShare, threshold) });
+    steps.push({ level, fromShare, opacity: hatchOpacity(hatchIntensity(fromShare, threshold)) });
   }
   return steps;
 }

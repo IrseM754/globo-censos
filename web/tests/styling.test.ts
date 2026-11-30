@@ -22,8 +22,27 @@ test("hatch starts at the threshold with minimum intensity", () => {
     assert.equal(r.hatch.category, "B");
     assert.equal(r.hatch.intensity, 0);
     assert.equal(r.hatch.level, 1);
-    assert.equal(r.hatch.opacity, 0.3);
+    assert.equal(r.hatch.opacity, 0.65);
   }
+});
+
+test("the hatch counts everyone outside the majority, in the runner-up's colour", () => {
+  // Amsterdam-like: 67 % native, the rest spread over origins that are each under 10 %.
+  const r = classifyRegion(p([["NL", 0.67, 67], ["Suriname", 0.08, 8], ["Morocco", 0.07, 7], ["Turkey", 0.05, 5], ["Other", 0.13, 13]]));
+  assert.ok(r.kind === "fill" && r.hatch);
+  if (r.kind === "fill" && r.hatch) {
+    assert.equal(r.hatch.category, "Suriname");
+    assert.ok(Math.abs(r.hatch.minority - 0.33) < 1e-9);
+    assert.ok(r.hatch.intensity > 0.5);
+  }
+  // 92 % in the majority: the other 8 % stay unhatched.
+  const q = classifyRegion(p([["A", 0.92, 92], ["B", 0.05, 5], ["C", 0.03, 3]]));
+  assert.ok(q.kind === "fill" && q.hatch === null);
+});
+
+test("residual categories do not count toward the hatch", () => {
+  const r = classifyRegion(p([["A", 0.85, 85], ["Not published (confidential)", 0.1, 10], ["B", 0.05, 5]]));
+  assert.ok(r.kind === "fill" && r.hatch === null);
 });
 
 test("intensity is progressive and monotonic", () => {

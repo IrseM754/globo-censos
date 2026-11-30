@@ -99,5 +99,28 @@ export function familyColorFor(modeKey: string | undefined, category: string, so
   return fam && fam !== "nation" && fam !== "home" ? PALETTE.families[fam].color : colorFor(modeKey, category, sourceId);
 }
 
+/** Label of the "nation" family (countries in their own colour), shown in the legend by nationsWithColors instead. */
+export const NATION_FAMILY_LABEL = PALETTE.families.nation?.label;
+/** Preferred nation when several share one colour (England, Northern Ireland and the UK). */
+const NATION_PREFERRED = new Set(["uk"]);
+
+/** Nations whose own colour is among `colors` (lower-case hex): [nation id, colour], one per colour, by id. */
+export function nationsWithColors(colors: Set<string>): [string, string][] {
+  const byColor = new Map<string, string>();
+  for (const [id, color] of Object.entries(PALETTE.nations ?? {})) {
+    const c = color.toLowerCase();
+    if (!colors.has(c)) continue;
+    const had = byColor.get(c);
+    if (!had || (NATION_PREFERRED.has(id) && !NATION_PREFERRED.has(had))) byColor.set(c, id);
+  }
+  return [...byColor.entries()].map(([c, id]) => [id, c] as [string, string]).sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+/** English name of a nation id: an explicit name when given, else the id in title case ("el_salvador" -> "El Salvador"). */
+export function nationName(id: string, explicit?: string): string {
+  if (explicit) return explicit;
+  return id.split("_").map((w, i) => (i > 0 && ["and", "of", "the"].includes(w) ? w : w[0].toUpperCase() + w.slice(1))).join(" ");
+}
+
 /** Sample colours for the legend's ramp and hatching swatches (families "europe" and "home" of config/palette.yaml). */
 export const LEGEND_SAMPLE = { fill: PALETTE.families.europe.color, hatch: PALETTE.families.home.color };

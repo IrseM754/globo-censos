@@ -15,7 +15,8 @@ test("tables with natives: the largest group of the whole population, natives in
   assert.equal(wholePopulationPayload(raw, COB, 1000), raw); // nothing to rank: natives are in the table
   const p = paintFor(raw, 0.1, COB, "ES300");
   assert.equal(p.fill, colorFor(COB, "Spain")); // Spain's colour, not Romania's
-  assert.equal(p.pattern, ""); // Romania is 6 % of the population: below the 10 % threshold
+  // 12 % outside the majority (Romania 6 %, Morocco 4 %, Unknown 2 %): hatched in Romania's colour (rule of 2026-11-30)
+  assert.ok(p.pattern.startsWith(`hatch:${colorFor(COB, "Romania")}:`));
 });
 
 test("foreign-only tables (Germany): the people the table does not cover rank first, in the country's colour", () => {

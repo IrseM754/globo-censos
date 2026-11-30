@@ -90,7 +90,8 @@ families:
   rel_other: {color: "#9a7fa8", label: "Other religions"}
   # Places of birth / citizenship status (Phase 5 national modes)
   home_elsewhere: {color: "#a8b87a", label: "Born elsewhere in the reporting country"}
-  status_foreign: {color: "#c23a32", label: "Foreign / born abroad (country not specified)"}
+  # Teal, not red (review 2026-11-30): red clashed with nation colours such as Switzerland's in "In Switzerland / Abroad".
+  status_foreign: {color: "#00a0a0", label: "Foreign / born abroad (country not specified)"}
   status_dual: {color: "#c8a05a", label: "Dual citizenship or passports (own + foreign)"}
   world_other: {color: "#a89f96", label: "Other or unclassified places"}
   # Ethnicity and language, national censuses (Phase 5; EU4-like culture groups)

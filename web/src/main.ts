@@ -7,7 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { Protocol } from "pmtiles";
 import "./style.css";
-import { t } from "./i18n";
+import { t, tMaybe } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
@@ -19,6 +19,7 @@ import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
 import {
+  COVERED_BOUNDS,
   INITIAL_VIEW,
   SMALL_SCREEN_VIEW,
   WORLD_LEVELS,
@@ -42,7 +43,7 @@ import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
 import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
-import { LEGEND_SAMPLE, colorFor, homeNationColor } from "./palette";
+import { LEGEND_SAMPLE, NATION_FAMILY_LABEL, colorFor, homeNationColor, nationName, nationsWithColors } from "./palette";
 import {
   NODATA_BASE_COLOR,
   NODATA_HATCH_COLOR,
@@ -196,11 +197,18 @@ const style: StyleSpecification = {
 };
 
 const startView = SMALL_SCREEN.matches ? SMALL_SCREEN_VIEW : INITIAL_VIEW;
+// A link with its own position (MapLibre hash "map") keeps it; otherwise wider screens fit the covered area.
+const LINKED_POSITION = /(?:^#|&)map=/.test(location.hash);
 const map = new MapLibreMap({
   container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0,
   attributionControl: { compact: true }, // the basemap credits (basemap.ts) stay one click away
   hash: "map", // position in the address bar (urlstate.ts keeps the other view parameters beside it)
 });
+
+if (!LINKED_POSITION && !SMALL_SCREEN.matches) {
+  // Clear of the top bar and the mode rail (their sizes before they are built: style.css).
+  map.fitBounds(COVERED_BOUNDS, { padding: { top: 84, bottom: 16, left: 112, right: 16 }, animate: false });
+}
 
 const MODES: WorldMode[] = worldModes();
 let currentLevel: WorldLevel = defaultWorldLevel();
@@ -502,10 +510,10 @@ function addRegionLayers(d: DrawnLayer): void {
   // Every level's fills and hatches go below every level's outlines, so a region's outline (the selected one in
   // white, outline.ts) is never covered by the fill of a finer level drawn above it in "Newest data".
   const lakes = map.getLayer(LAKES_LAYER) ? LAKES_LAYER : undefined;
-  // Fills and hatches go under the basemap's relief shading (basemap.ts), the outlines above it.
-  const below = map.getLayer(RELIEF_LAYER)
-    ? RELIEF_LAYER
-    : drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l)) ?? lakes;
+  // Fills go under the basemap's relief shading (basemap.ts); hatches and outlines above it, so the stripes of the
+  // second group stay crisp over mountains (Switzerland, review 2026-11-30: the shading drowned them).
+  const outlines = drawn.map((x) => `${x.id}-outline`).find((l) => map.getLayer(l)) ?? lakes;
+  const below = map.getLayer(RELIEF_LAYER) ? RELIEF_LAYER : outlines;
   map.addLayer({
     id: `${id}-fill`,
     type: "fill",
@@ -533,7 +541,7 @@ function addRegionLayers(d: DrawnLayer): void {
       "fill-opacity": ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]],
       "fill-antialias": false,
     },
-  }, below);
+  }, outlines);
   map.addLayer({
     id: `${id}-outline`,
     type: "line",
@@ -1023,6 +1031,7 @@ const legendBox = el("div");
 legendBox.id = "legend";
 function setLegendOpen(open: boolean): void {
   legendCard.classList.toggle("collapsed", !open);
+  if (open) updateNationLegend();
   legendCard.querySelector(".card-toggle")?.setAttribute("aria-expanded", String(open));
   fitLegend();
 }
@@ -1164,6 +1173,54 @@ function legendFamilies(): [string, string][] {
   return [...seen.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 }
 
+/**
+ * Legend section naming the countries whose own colour is on screen now (people born there or holding its
+ * citizenship, or the country itself in a country-of-birth list), e.g. Canada's pink: the largest areas of the map
+ * use these colours, which the family list alone cannot name. Rebuilt when the map settles, while the legend is open.
+ */
+const nationLegend = el("div", undefined, "legend-nations");
+const NATION_LEGEND_MAX = 12;
+let nationLegendKey = "";
+function updateNationLegend(): void {
+  if (legendCard.classList.contains("collapsed")) return;
+  const layers = drawn.filter((d) => d.onMap && map.getLayer(`${d.id}-fill`));
+  // How much each colour is on screen: regions filled with it count 1, regions hatched with it 0.5.
+  const weight = new Map<string, number>();
+  const add = (c: string, w: number): void => void weight.set(c, (weight.get(c) ?? 0) + w);
+  if (layers.length) {
+    const byLayer = new Map(layers.map((d) => [`${d.id}-fill`, d]));
+    for (const f of map.queryRenderedFeatures({ layers: [...byLayer.keys()] })) {
+      const st = typeof f.id === "number" ? byLayer.get(f.layer.id)?.state[f.id] : undefined;
+      if (!st || !st.v) continue;
+      add(st.fill.toLowerCase(), 1);
+      const hatch = st.pattern.match(/^hatch:(#[0-9a-f]{6}):/i);
+      if (hatch) add(hatch[1].toLowerCase(), 0.5);
+    }
+  }
+  // Most present first; the long tail of a world view is folded ("zoom in to see them").
+  const all = nationsWithColors(new Set(weight.keys())).sort((a, b) => (weight.get(b[1]) ?? 0) - (weight.get(a[1]) ?? 0));
+  const nations = all.slice(0, NATION_LEGEND_MAX);
+  const more = all.length - nations.length;
+  const key = nations.map(([id]) => id).join(",") + `+${more}`;
+  if (key === nationLegendKey) return;
+  nationLegendKey = key;
+  nationLegend.replaceChildren();
+  nationLegend.hidden = nations.length === 0;
+  if (!nations.length) return;
+  nationLegend.append(el("p", t("legend.nations"), "legend-text"));
+  const grid = el("div", undefined, "legend-families");
+  for (const [id, color] of nations) {
+    const d = el("div", undefined, "legend-row");
+    const sw = el("span", undefined, "swatch");
+    sw.style.background = color;
+    d.append(sw, el("span", nationName(id, tMaybe(`nation.${id}`))));
+    grid.append(d);
+  }
+  nationLegend.append(grid);
+  if (more > 0) nationLegend.append(el("p", t("legend.nations_more").replace("{n}", String(more)), "legend-text"));
+  fitLegend();
+}
+
 function renderLegend(legend: HTMLElement): void {
   legend.replaceChildren();
   legend.append(el("h2", t("legend.heading")), yearsLegendRow);
@@ -1174,14 +1231,17 @@ function renderLegend(legend: HTMLElement): void {
   };
   row(t("legend.majority"));
   const families = el("div", undefined, "legend-families");
-  for (const [label, color] of legendFamilies()) {
+  // The generic "own colour" swatch is replaced by the actual countries in view (nationLegend below).
+  for (const [label, color] of legendFamilies().filter(([label]) => label !== NATION_FAMILY_LABEL)) {
     const d = el("div", undefined, "legend-row");
     const sw = el("span", undefined, "swatch");
     sw.style.background = color;
     d.append(sw, el("span", label));
     families.append(d);
   }
-  legend.append(families);
+  legend.append(families, nationLegend);
+  nationLegendKey = "";
+  updateNationLegend();
   if (kindHasForeignOnly()) row(t("legend.foreignonly"));
   row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
   const ramp = el("div", undefined, "legend-ramp");
@@ -1563,6 +1623,7 @@ map.on("load", async () => {
   showSoftwareNotice();
   await loadLevel(currentLevel);
   reopenLinkedRegion();
+  map.on("idle", updateNationLegend); // after every pan, zoom, mode or level change, once the tiles are drawn
   map.once("idle", () => void prefetchOtherKinds());
   if (PERF) {
     // Frames per second while panning 60 degrees east for 3 s (R6 measurement).

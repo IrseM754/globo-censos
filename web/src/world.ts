@@ -85,7 +85,14 @@ export const WORLD_LEVELS: WorldLevel[] = [
   },
 ];
 
-/** Initial view: the North Atlantic, with the United States, Canada and Europe at once. */
+/**
+ * Initial view on wider screens: everything covered at once, fitted to the window (review with the user 2026-11-30:
+ * the fixed North Atlantic view left most of the United States off a narrower window). West = mainland Alaska,
+ * east = the Urals, south = Puerto Rico and Hawaii, north = the populated Arctic (the far Arctic islands of Canada
+ * and Greenland would make everything else small in Mercator). Design decision, revisable.
+ */
+export const COVERED_BOUNDS: [[number, number], [number, number]] = [[-168, 17], [62, 72]];
+/** Fallback centre and zoom before the window is measured (also the constructor's view). */
 export const INITIAL_VIEW = { center: [-40, 50] as [number, number], zoom: 1.8 };
 /** Initial view on phone-sized screens (<= 640 px wide): the North Atlantic view leaves mostly ocean in the middle
  * of a portrait screen, so it opens on Europe; North America is a pan away. Design decision, revisable. */

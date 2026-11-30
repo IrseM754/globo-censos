@@ -1,10 +1,12 @@
 /**
  * Strategy-map styling rules (pure functions, no MapLibre / DOM dependency).
  *
- * Each region is painted with the colour of its majority category; if the runner-up
- * category reaches the activation threshold (10 % by default, same for all layers,
- * decision Q4) the region is also hatched with the runner-up colour, and the hatch
- * intensity grows progressively with the runner-up share (not a binary hatch).
+ * Each region is painted with the colour of its majority category. When everyone outside that category
+ * (all other published, non-residual categories together) reaches the activation threshold (10 % by default,
+ * same for all layers, decision Q4), the region is also hatched in the colour of the runner-up category, and the
+ * hatch intensity grows progressively with that combined share (not a binary hatch). User decision 2026-11-30:
+ * a region where 67 % are native and the rest spread over many origins (Amsterdam) must be hatched, in the colour
+ * of its largest other group (Suriname), even when that group alone is under 10 %.
  *
  * The data comes from build_tiles.py: the mode property is JSON
  * {"year","source_id","cats":[[category, share, value],...]} sorted by descending
@@ -12,7 +14,7 @@
  */
 
 export const DEFAULT_THRESHOLD = 0.1;
-/** Runner-up share at which the hatch reaches maximum intensity. */
+/** Share outside the majority category at which the hatch reaches maximum intensity. */
 export const FULL_INTENSITY_SHARE = 0.5;
 /** Number of discrete hatch densities (one pattern image per level). */
 export const HATCH_LEVELS = 4;
@@ -27,15 +29,24 @@ export interface ModePayload {
 }
 
 export interface Hatch {
-  /** Runner-up category (original census name). */
+  /** Runner-up category (original census name): the colour of the hatch. */
   category: string;
+  /** Share of the runner-up category. */
   share: number;
+  /** Share of everyone outside the majority category (non-residual categories), which triggers and scales the hatch. */
+  minority: number;
   /** 0..1, grows linearly from 0 at the threshold to 1 at FULL_INTENSITY_SHARE. */
   intensity: number;
   /** Discrete density 1..HATCH_LEVELS, derived from intensity. */
   level: number;
-  /** Hatch line opacity, 0.3..1. */
+  /** Hatch line opacity, HATCH_MIN_OPACITY..1. */
   opacity: number;
+}
+
+/** Opacity of the faintest hatch (raised from 0.3 on 2026-11-30: stripes were lost over mountain relief). */
+export const HATCH_MIN_OPACITY = 0.65;
+export function hatchOpacity(intensity: number): number {
+  return HATCH_MIN_OPACITY + (1 - HATCH_MIN_OPACITY) * intensity;
 }
 
 export type RegionStyle =
@@ -70,14 +81,18 @@ export function classifyRegion(
   let hatch: Hatch | null = null;
   if (cats.length > 1) {
     const [category, share] = cats[1];
-    if (share >= threshold) {
-      const intensity = hatchIntensity(share, threshold);
+    let minority = 0;
+    for (let i = 1; i < cats.length; i++) minority += cats[i][1];
+    // Shares are rounded in the data: a hair under the threshold still counts (0.0999999 for 10 %).
+    if (minority >= threshold - 1e-9) {
+      const intensity = hatchIntensity(minority, threshold);
       hatch = {
         category,
         share,
+        minority,
         intensity,
         level: Math.min(HATCH_LEVELS, 1 + Math.floor(intensity * HATCH_LEVELS)),
-        opacity: 0.3 + 0.7 * intensity,
+        opacity: hatchOpacity(intensity),
       };
     }
   }
