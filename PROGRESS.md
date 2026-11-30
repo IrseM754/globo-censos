@@ -1375,3 +1375,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Causa: las unidades fusionadas del registro de extranjeros alemán (DEAZR2025: Kassel ciudad + distrito, Cottbus + Spree-Neiße, Sarre entero) no tenían población, así que el panel caía a la cuota entre extranjeros. Lo mismo en las 293 divisiones censales de Canadá en el modo de lugar de nacimiento de inmigrantes (la población de StatCan de Q60 sigue sin bajar).
 - Arreglo: `build_dev_geojson.add_derived_sums` = suma de la población oficial de exactamente sus distritos (misma fuente y año; nada se reparte), marcada «sum» en la web. Canadá: `pipeline/population_statcan_census2021.py` toma «Population, 2021» del Census Profile ya descargado (11 may 2021) hasta que llegue la tabla 17-10-0152-01.
 - Prevención: `tests/test_foreign_only_population.py` falla si cualquier región dibujada con una fuente `foreign_only` no lleva población.
+
+### 2026-11-30 — Rayado nítido y contundente; enlaces en la misma pestaña; etiquetas ACS
+- Rayado (queja del usuario: «borrosas y feas»): medido en el lienzo, MapLibre estira las imágenes de `fill-pattern` de 1× a casi 2× entre niveles de zoom enteros (periodo 20 px en z7, 29 en z7,5, 39 en z7,95) con filtrado lineal, y en pantallas al 125 % el patrón a 1× se estiraba además ×1,25. Ahora el patrón se dibuja al doble de la resolución exacta de la pantalla (solo se reduce, nunca se estira): bordes de un píxel en todos los zooms. Rayas más gruesas (2,4–6,3 px) y opacas al 100 %; la intensidad progresiva se ve en el grosor (`web/src/hatch.ts`, `styling.ts`).
+- Comprobado en el panel: Kassel 9,5 % de la población (53,3 % entre extranjeros), Sarre (Siria 3,4 %).
+- Un enlace pegado en una pestaña con el mapa ya abierto aplica también modo, variante, nivel y panel (antes solo la posición).
+- Las variables ACS ya no dicen «5-year» fijo: los condados grandes usan ACS 1 año 2025 (la línea de año ya lo indica).
+- Comprobado el tooltip de la vista de grupo («Italian: 15.6 %» en Suffolk).
