@@ -709,3 +709,48 @@ Respuesta (usuario, 2026-11-29, en la sesión): B — el usuario guarda un token
 3. Contarla como nativa en la vista de no nativos (como si fuera Armenia).
 **Recomendación**: 1 (o 2 si prefieres la grafía con guion): es la etiqueta oficial de la fuente y el tratamiento sigue la estructura de su tabla.
 Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con guion, mismo tratamiento.
+
+## Q77 — Ucrania: ¿retirar del mapa los datos del censo 2001? (no bloquea nada más) · ABIERTA · 2026-11-30
+**Contexto** (revisión del usuario, 2026-11-30): «el censo de 2001 es demasiado viejo, no debería compartir el mapa con países de 2024-2026». Buscado otra vez: Ukrstat no publica nada oficial más nuevo que 2001 sobre etnia, lengua, ciudadanía ni lugar de nacimiento (solo totales de población; no hubo censo en 2011 ni en 2020). Lo mismo, en menor grado, en Eslovenia (etnia, lengua y religión del censo 2002; su país de nacimiento y ciudadanía son del registro 2025-2026) y, más recientes, BiH 2013, la lengua de Letonia 2011 y Feroe 2011.
+**Opciones**:
+- **A)** Retirar Ucrania 2001 (Ucrania en gris «no data» en todos los modos), con una lista de fuentes ocultas en configuración (fácil de revertir); Eslovenia 2002 se queda, marcada.
+- **B)** Regla general de antigüedad: ocultar todo dato anterior a 2011 (Ucrania 2001 y Eslovenia 2002); BiH 2013, Letonia 2011 y Feroe 2011 se quedan con su año visible.
+- **C)** Dejarlo todo como está, con el año visible (regla actual: censos desde 2001).
+**Recomendación**: B — es lo que pediste para Ucrania y trata igual a Eslovenia 2002 (su modo de país de nacimiento 2026 no se ve afectado). La regla «censos desde 2001» de CLAUDE.md pasaría a «desde 2011».
+
+## Q78 — Religión por registros de pertenencia a iglesias en Dinamarca y Noruega (no bloquea) · ABIERTA · 2026-11-30
+**Contexto**: ya hay precedentes de religión por registro de pertenencia (Finlandia, nacional; Islandia, añadido hoy, nacional). Encontrado:
+- **Dinamarca**: DST, tabla **KM6** — población a 1 ene 2026 por municipio y pertenencia a la Iglesia nacional (Folkekirken): solo «miembro / no miembro». «No miembro» mezcla católicos, musulmanes, ateos…
+- **Noruega**: SSB **12026** — miembros de la Iglesia de Noruega por municipio (2025); los demás credos (tabla **06326**, 1 ene 2026) solo para todo el país. Por municipio no hay partición sin restar de la población total (prohibido).
+- **Suecia**: solo las estadísticas propias de la Iglesia de Suecia (no son estadística oficial de SCB).
+**Opciones**: **A)** Dinamarca KM6 como variante «Church membership» del modo religión (las dos categorías tal cual, «no miembro» en un gris neutro propio, nunca como «sin religión»); Noruega solo a nivel país si 06326 + miembros de la Iglesia de Noruega forman una partición publicada. **B)** Nada de registros de pertenencia binarios: Dinamarca y Noruega siguen sin modo religión.
+**Recomendación**: A para Dinamarca (dato oficial, municipal, 2026, con nota clara); Noruega solo si sale una partición nacional publicada.
+
+## Q79 — Países Bajos: religión por provincia y COROP de la encuesta CBS «Sociale samenhang en welzijn», 2021/2025 (no bloquea) · ABIERTA · 2026-11-30
+**Contexto**: CBS publicó (marzo 2026) la tabla a medida «Religie naar regio, 2021/2025» (https://www.cbs.nl/nl-nl/maatwerk/2026/11/religie-naar-regio-2021-2025, xlsx `religie_2025_tabellen.xlsx`, abierto en prueba): % de la población de 15+ que se considera **Rooms-katholiek, Protestants, Islam, Ander geloof** y **Totaal gelovig**, para las 12 provincias (NUTS 2) y la mayoría de COROP (NUTS 3), media de 5 años, **solo porcentajes** (estimaciones de encuesta, sin recuentos). «Niet gelovig» no viene en la tabla regional: sería 100 − «Totaal gelovig» (complemento dentro de la misma tabla, como la residual de Q16).
+**Opciones**: **A)** Implementarla (año mostrado «survey 2021–2025», recuento vacío, «Not religious (100 − believers)» como categoría con nota). **B)** Sin la categoría derivada (las proporciones no sumarían 1: habría que tratarla como residual «not stated»). **C)** No usarla.
+**Recomendación**: A — es la única religión regional oficial de Países Bajos y la más reciente posible.
+
+## Q80 — Huecos de etnia/origen en Europa occidental: qué hay y qué no (no bloquea) · ABIERTA · 2026-11-30
+**Hecho hoy** (mismo criterio que el «herkomstland» de Q64): **Dinamarca** (DST FOLK1C, país de origen de toda la población, por municipio, 1 oct 2026), **Finlandia** (Statistics Finland 11rv, origen y país de procedencia, por municipio, 2025) y **Suecia** (SCB, fondo extranjero/sueco en 4 grupos, por municipio, 2025; SCB no publica los países de origen por región).
+**Pendiente / propuestas por país**:
+- **Noruega**: SSB 09817 — inmigrantes y nacidos en Noruega de padres inmigrantes por país de origen y municipio, 1 ene 2026, **solo esa población** (sin «resto»). Propuesta: variante «immigrant background only», como Q71 (porcentajes sobre la población total al lado).
+- **Islandia**: origen (sin fondo extranjero / inmigrantes / 2.ª generación…) solo nacional (MAN43000). Propuesta: añadirlo a nivel país.
+- **Alemania**: «Einwanderungsgeschichte» del Zensus 2022 por Kreis/Gemeinde (Zensusdatenbank, espera el `ZENSUS_TOKEN` de Q75) o del Mikrozensus 2025 por Land. Propuesta: Mikrozensus por Land ahora, Zensus cuando haya token.
+- **Suiza**: BFS «población por estatus migratorio» (encuesta estructural, cantones). Propuesta: implementarlo igual que Suecia.
+- **Austria**: «Migrationshintergrund» del Mikrozensus (Statistik Austria, Bundesland). Igual.
+- **Bélgica**: el origen («herkomst») de Statbel no es descargable por script (Q63); sigue pendiente de descarga a mano.
+- **Francia, España, Italia, Portugal, Grecia, Luxemburgo, Malta, Chipre, Andorra, Mónaco, San Marino, Liechtenstein**: su estadística oficial **no recoge etnia** (en Francia está prohibido); sus registros solo dan nacimiento y nacionalidad, que ya tienen modo. Se quedan en gris rayado en el modo etnicidad (correcto: no hay dato).
+
+## Q81 — Lengua en Europa occidental y del norte (no bloquea) · ABIERTA · 2026-11-30
+**Contexto**: la mayoría de países de la zona **no pregunta la lengua** en censo ni registro (Noruega, Suecia, Dinamarca, Islandia, Países Bajos, Bélgica —sin censo lingüístico desde 1947—, Francia, Portugal, Grecia, Austria desde 2001). Lo que existe:
+- **Luxemburgo**: censo 2021, lengua principal (STATEC); por comuna solo encontré la capa «% luxemburgués» y la de alófonos; la tabla completa por cantón está en los informes por cantón (PDF). Propuesta: buscar la tabla completa e implementarla si es partición.
+- **Liechtenstein**: censo 2020, lengua principal y religión por municipio (Amt für Statistik, xlsx). Propuesta: implementar ambas.
+- **Irlanda**: censo 2022 — capacidad de hablar irlandés y «otras lenguas habladas en casa» (F7117); no son una partición de la población (no hay «lengua principal»). Propuesta: no usarla.
+- **España**: no hay dato nacional; solo encuestas sociolingüísticas autonómicas (Idescat EULP 2023, Eustat, IGE…), cada una con su variable. Propuesta: España sin modo lengua por ahora (sería un mosaico de variables distintas).
+- **Italia**: ISTAT «Uso della lingua italiana, dei dialetti…» 2015, por región (encuesta). Propuesta: no (2015, categorías mixtas).
+- **Malta**: censo 2021 — pendiente de la descarga a mano de Q74.
+
+## Q82 — Nacionalidad en Bosnia y Herzegovina y Bielorrusia (no bloquea) · ABIERTA · 2026-11-30
+- **BiH**: el censo 2013 no publica la ciudadanía de toda la población; solo **extranjeros por ciudadanía** (Libro 8, tablas 10 y 10.1, por municipio). Propuesta: variante «foreign residents only» (como Chequia/Eslovenia, Q53/Q55) a nivel país y por entidad (suma exacta de sus municipios), con la población total aparte.
+- **Bielorrusia**: el censo 2019 publicó la ciudadanía en otro boletín de Belstat (servidor inaccesible desde aquí; los otros boletines se bajaron por la copia del Internet Archive con verificación de huella). Propuesta: buscar ese boletín por la misma vía e implementarlo por óblast.
