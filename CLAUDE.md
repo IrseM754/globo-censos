@@ -32,7 +32,7 @@ El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las n
 
 ## Año y procedencia siempre visibles (Q11, Q12)
 - El año (y si es censo o registro) de cada dato se muestra siempre: en el panel y **también en el tooltip al pasar el ratón** por una región, entre paréntesis junto al resto de detalles, p. ej. "Ethnicity (population register, 1 Jan 2026)" o "Religion (census 2002)".
-- Antigüedad máxima aceptada: censos desde 2001, siempre con su año visible.
+- Antigüedad máxima aceptada: censos desde 2001, siempre con su año visible, **salvo Ucrania 2001, que no se muestra (Q77)**: las fuentes ocultas se listan en `config/hidden_sources.yaml`.
 - Fuentes con licencia restrictiva o sin licencia clara (ASARB, MONSTAT, SSO…): se muestran citando la fuente, pero **los ficheros crudos no se versionan** (se regeneran con su script de descarga). Pedir permiso a esas fuentes queda para la Fase 7.
 
 ## Cobertura geográfica y tipo de mapa (decisión del usuario, 2026-11-21) — obligatorio

@@ -55,3 +55,14 @@ def coerce(df: pd.DataFrame) -> pd.DataFrame:
         else:
             out[col] = out[col].astype(dt)
     return out
+
+
+HIDDEN_SOURCES_FILE = Path(__file__).resolve().parents[1] / "config" / "hidden_sources.yaml"
+
+
+def hidden_sources(path: Path = HIDDEN_SOURCES_FILE) -> set[str]:
+    """Source ids kept in data/processed but not drawn on the map (config/hidden_sources.yaml, QUESTIONS.md Q77)."""
+    if not path.is_file():
+        return set()
+    import yaml
+    return set((yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("hidden_sources") or [])

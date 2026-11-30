@@ -8,10 +8,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 51 | 2001 | 2026 |
-| Ethnicity | 32 | 2001 | 2026 |
-| Nationality | 49 | 2001 | 2026 |
-| Language | 32 | 2001 | 2025 |
+| Country of birth | 50 | 2011 | 2026 |
+| Ethnicity | 31 | 2002 | 2026 |
+| Nationality | 48 | 2011 | 2026 |
+| Language | 31 | 2002 | 2025 |
 | Religion | 32 | 2002 | 2026 |
 
 ## What the map shows today
@@ -284,10 +284,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SK | Religion | **main** | `religion` | 2021 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census2021` |
 | SM | Nationality | **main** | `citizenship_country` | 2026 | population register, Sep | country (1) | `san_marino/statistica_cittadinanza` |
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
-| UA | Country of birth | **main** | `place_of_birth` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
-| UA | Ethnicity | **main** | `ethnicity` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
-| UA | Nationality | **main** | `citizenship_country` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
-| UA | Language | **main** | `mother_tongue` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
 | UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Country of birth | **main** | `country_of_birth` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
@@ -361,7 +357,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SE | Language, Religion |
 | SM | Country of birth, Ethnicity, Language, Religion |
 | TR | Ethnicity, Nationality, Language, Religion |
-| UA | Religion |
 
 ## Newer official sources (candidates)
 

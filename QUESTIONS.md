@@ -710,13 +710,14 @@ Respuesta (usuario, 2026-11-29, en la sesión): B — el usuario guarda un token
 **Recomendación**: 1 (o 2 si prefieres la grafía con guion): es la etiqueta oficial de la fuente y el tratamiento sigue la estructura de su tabla.
 Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con guion, mismo tratamiento.
 
-## Q77 — Ucrania: ¿retirar del mapa los datos del censo 2001? (no bloquea nada más) · ABIERTA · 2026-11-30
+## Q77 — Ucrania: ¿retirar del mapa los datos del censo 2001? (no bloquea nada más) · RESPONDIDA · 2026-11-30
 **Contexto** (revisión del usuario, 2026-11-30): «el censo de 2001 es demasiado viejo, no debería compartir el mapa con países de 2024-2026». Buscado otra vez: Ukrstat no publica nada oficial más nuevo que 2001 sobre etnia, lengua, ciudadanía ni lugar de nacimiento (solo totales de población; no hubo censo en 2011 ni en 2020). Lo mismo, en menor grado, en Eslovenia (etnia, lengua y religión del censo 2002; su país de nacimiento y ciudadanía son del registro 2025-2026) y, más recientes, BiH 2013, la lengua de Letonia 2011 y Feroe 2011.
 **Opciones**:
 - **A)** Retirar Ucrania 2001 (Ucrania en gris «no data» en todos los modos), con una lista de fuentes ocultas en configuración (fácil de revertir); Eslovenia 2002 se queda, marcada.
 - **B)** Regla general de antigüedad: ocultar todo dato anterior a 2011 (Ucrania 2001 y Eslovenia 2002); BiH 2013, Letonia 2011 y Feroe 2011 se quedan con su año visible.
 - **C)** Dejarlo todo como está, con el año visible (regla actual: censos desde 2001).
 **Recomendación**: B — es lo que pediste para Ucrania y trata igual a Eslovenia 2002 (su modo de país de nacimiento 2026 no se ve afectado). La regla «censos desde 2001» de CLAUDE.md pasaría a «desde 2011».
+**Respuesta del usuario (2026-11-30)**: **A** — solo Ucrania. Aplicado: `config/hidden_sources.yaml` oculta `ukraine/ukrstat_census2001` al generar el mapa (los 27 óblasts quedan en gris «no data» en todos los modos; los datos procesados se conservan). Eslovenia 2002, BiH 2013, Letonia 2011 y Feroe 2011 se quedan con su año visible.
 
 ## Q78 — Religión por registros de pertenencia a iglesias en Dinamarca y Noruega (no bloquea) · ABIERTA · 2026-11-30
 **Contexto**: ya hay precedentes de religión por registro de pertenencia (Finlandia, nacional; Islandia, añadido hoy, nacional). Encontrado:

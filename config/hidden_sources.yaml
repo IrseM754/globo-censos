@@ -1,0 +1,6 @@
+# Sources kept in data/processed but not drawn on the map: their regions show "no data" in every mode
+# (QUESTIONS.md Q77, user decision 2026-11-30). Delete a line to show that source again.
+# To show a source again, also restore its panel notes in web/src/source-notes.ts and en.json (git history).
+hidden_sources:
+  # Ukraine, All-Ukrainian Population Census 2001: too old next to 2021-2026 figures; no newer official data exists.
+  - ukraine/ukrstat_census2001

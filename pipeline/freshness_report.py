@@ -59,7 +59,7 @@ COLS = ["region_id", "level", "year", "layer", "variable", "category", "source_i
 
 def read_processed(folder: Path = schema.PROCESSED_DIR) -> pd.DataFrame:
     """Rows with data (no `no data` padding) of every processed table, only the columns the report needs."""
-    frames = []
+    frames, hidden = [], schema.hidden_sources()   # sources not drawn on the map are not reported either
     for f in sorted(folder.iterdir()):
         if f.suffix == ".parquet":
             df = pd.read_parquet(f, columns=COLS)
@@ -67,7 +67,8 @@ def read_processed(folder: Path = schema.PROCESSED_DIR) -> pd.DataFrame:
             df = pd.read_csv(f, usecols=COLS, dtype=str, keep_default_na=False, na_values=[""])
         else:
             continue
-        frames.append(df[df["category"] != schema.NO_DATA_CATEGORY].drop(columns="category"))
+        frames.append(df[(df["category"] != schema.NO_DATA_CATEGORY) & ~df["source_id"].astype(str).isin(hidden)]
+                      .drop(columns="category"))
     if not frames:
         return pd.DataFrame(columns=[c for c in COLS if c != "category"])
     df = pd.concat(frames, ignore_index=True)

@@ -1835,44 +1835,6 @@
     }
    ]
   },
-  "UA": {
-   "birthplace": [
-    {
-     "years": "2001",
-     "kind": "census",
-     "variable": "place_of_birth",
-     "source_id": "ukraine/ukrstat_census2001",
-     "levels": "oblast (27)"
-    }
-   ],
-   "ethnicity": [
-    {
-     "years": "2001",
-     "kind": "census",
-     "variable": "ethnicity",
-     "source_id": "ukraine/ukrstat_census2001",
-     "levels": "oblast (27)"
-    }
-   ],
-   "nationality": [
-    {
-     "years": "2001",
-     "kind": "census",
-     "variable": "citizenship_country",
-     "source_id": "ukraine/ukrstat_census2001",
-     "levels": "oblast (27)"
-    }
-   ],
-   "language": [
-    {
-     "years": "2001",
-     "kind": "census",
-     "variable": "mother_tongue",
-     "source_id": "ukraine/ukrstat_census2001",
-     "levels": "oblast (27)"
-    }
-   ]
-  },
   "UK": {
    "birthplace": [
     {
