@@ -424,6 +424,7 @@ function ensureKind(layers: { data: LoadedCollection; area: LayerSpec["area"] }[
 
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
+  nationLegendDirty = true;
   const t0 = performance.now();
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
@@ -1181,6 +1182,9 @@ function legendFamilies(): [string, string][] {
 const nationLegend = el("div", undefined, "legend-nations");
 const NATION_LEGEND_MAX = 12;
 let nationLegendKey = "";
+// Set by a pan, zoom, mode or level change: the next "idle" recounts the colours on screen. Hover highlights also
+// end in "idle", and recounting every rendered feature there made the map lag under the mouse.
+let nationLegendDirty = true;
 function updateNationLegend(): void {
   if (legendCard.classList.contains("collapsed")) return;
   const layers = drawn.filter((d) => d.onMap && map.getLayer(`${d.id}-fill`));
@@ -1623,7 +1627,13 @@ map.on("load", async () => {
   showSoftwareNotice();
   await loadLevel(currentLevel);
   reopenLinkedRegion();
-  map.on("idle", updateNationLegend); // after every pan, zoom, mode or level change, once the tiles are drawn
+  // After every pan, zoom, mode or level change, once the tiles are drawn (not after hover repaints).
+  map.on("moveend", () => void (nationLegendDirty = true));
+  map.on("idle", () => {
+    if (!nationLegendDirty) return;
+    nationLegendDirty = false;
+    updateNationLegend();
+  });
   map.once("idle", () => void prefetchOtherKinds());
   if (PERF) {
     // Frames per second while panning 60 degrees east for 3 s (R6 measurement).
