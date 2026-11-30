@@ -101,7 +101,9 @@ def test_load_config_rejects_incomplete_probes(tmp_path):
 
 def test_real_config_covers_every_source():
     sources = cu.load_config()
-    on_disk = {f"{p.parent.parent.name}/{p.parent.name}" for p in schema.RAW_DIR.glob("*/*/SOURCE.md")}
+    # Older years for the timeline (Q84, "<source>_timeline") are fixed past figures: nothing to watch.
+    on_disk = {f"{p.parent.parent.name}/{p.parent.name}" for p in schema.RAW_DIR.glob("*/*/SOURCE.md")
+               if not p.parent.name.endswith("_timeline")}
     assert set(sources) == on_disk
 
 

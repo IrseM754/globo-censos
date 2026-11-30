@@ -142,6 +142,8 @@ sources:
   sverige/scb:
     country_of_birth: {native: ["Sweden"]}
     citizenship_country: {native: ["Swedish citizenship"]}
+  sverige/scb_timeline:   # older years for the timeline (Q84), same names
+    country_of_birth: {native: ["Sweden"]}
   norge/ssb:
     citizenship_country: {native: ["Norway"]}
   liechtenstein/statistik_bevoelkerungsstand:   # Amt für Statistik, permanent population 31 Dec 2025 (Q58)
@@ -179,6 +181,10 @@ sources:
     country_of_birth: {native: ["Denmark"]}
   danmark/dst_folk1c:
     country_of_origin: {native: ["Denmark"]}   # FOLK1C: persons of Danish origin
+  danmark/dst_folk1b_timeline:   # older years for the timeline (Q84)
+    citizenship_country: {native: ["Denmark"]}
+  danmark/dst_folk1c_timeline:
+    country_of_origin: {native: ["Denmark"]}
   luxembourg/statec_lustat:   # STATEC LUSTAT DF_B1113, population by nationality on 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Luxembourg"], neutral: ["APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE"]}
   island/hagstofa:

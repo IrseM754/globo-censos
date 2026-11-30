@@ -1,0 +1,5 @@
+# Timeline (QUESTIONS.md Q84): reference years fetched for the older figures of each source, besides its newest
+# figures. One every five years, on the census rounds, so countries line up; a source keeps only the years it
+# publishes (and the scripts document any year left out, e.g. a boundary change). Easy to change: rerun the
+# *_timeline download and transform scripts.
+years: [2001, 2006, 2011, 2016, 2021]

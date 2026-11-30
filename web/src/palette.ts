@@ -6,6 +6,7 @@ import palette from "./palette.json" with { type: "json" };
 import natives from "./natives.json" with { type: "json" };
 import { modeVariable } from "./categories.ts";
 import { isResidualDefault, provisionalColor } from "./styling.ts";
+import { baseSource } from "./source-alias.ts";
 
 interface ModePalette {
   colors: Record<string, string>;
@@ -36,7 +37,7 @@ const NATIVES = natives as Record<string, Record<string, { native: string[]; par
  */
 function isAbroad(modeKey: string, category: string, sourceId: string | undefined): boolean {
   if (!sourceId || !PALETTE.modes[modeKey]?.abroad_colors?.[category]) return false;
-  const spec = NATIVES[sourceId]?.[modeVariable(modeKey)];
+  const spec = NATIVES[baseSource(sourceId)]?.[modeVariable(modeKey)];
   if (!spec) return false;
   return !spec.native.includes(category) && !(spec.partly_native ?? []).includes(category);
 }

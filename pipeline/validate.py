@@ -23,6 +23,11 @@ import schema  # noqa: E402
 SHARE_ONLY_SOURCES = {"uk/nomis_aps_nm17"}
 
 
+# Sources of older years for the timeline (QUESTIONS.md Q84): source_id "<country>/<source>_timeline", one file with
+# several years per region (each year checked on its own); the newest figures stay in the source's own file.
+TIMELINE_SUFFIX = "_timeline"
+
+
 def load_region_catalog(boundaries_dir: Path = schema.BOUNDARIES_DIR) -> dict:
     """{(boundary_version, level): set(region_id)} from *.regions.csv."""
     catalog: dict = {}
@@ -100,6 +105,14 @@ def validate(df: pd.DataFrame, catalog: dict | None = None,
             # variable may differ between regions (e.g. ACS 1-year 2025 for large counties, 5-year 2020-2024 for
             # the rest): coverage is checked over all years, and each region must have exactly one year.
             for (layer, var), gg in g.groupby(["layer", "variable"]):
+                if gg["source_id"].astype(str).str.endswith(TIMELINE_SUFFIX).all():
+                    # Older years for the timeline (QUESTIONS.md Q84): every year covers the whole geometry.
+                    for year, gy in gg.groupby("year"):
+                        missing = valid - set(gy["region_id"])
+                        if missing:
+                            errors.append(f"{len(missing)} regions with neither data nor a 'no data' mark in "
+                                          f"({bv}, {lv}, {layer}, {var}, {year}): {sorted(missing)[:5]}")
+                    continue
                 missing = valid - set(gg["region_id"])
                 if missing:
                     errors.append(f"{len(missing)} regions with neither data nor a 'no data' mark in "

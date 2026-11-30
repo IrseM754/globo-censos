@@ -1398,3 +1398,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Con la cerrada, nada cambia. Probado en el navegador: Madrid 2026 (INE) ↔ 2021 (censo de Eurostat); Alemania en 2022 → censo 2021; Bosnia (2013) apagada con «13 years older than 2026».
 - Pendiente (fase 2): años anteriores (ronda censal 2011, ACS antiguos, Canadá 2016/2011). Ojo: la población adjunta es la más reciente; para fuentes de solo extranjeros de años antiguos hará falta la población de ese año.
 
+### 2026-11-30 — Línea temporal, fase 2: años antiguos (Q84)
+- Sistema: cada (región, modo) guarda su año más nuevo con datos y, aparte, los anteriores (`build_tiles.mode_properties` → `history`; `write_mode_files` → `<modo>.history.json`, que la web solo descarga con la línea temporal abierta). `merge_sources` separa por año. Validador: las fuentes `<fuente>_timeline` pueden tener varios años por región y cada año debe cubrir toda la geometría. En la web, `<fuente>_timeline` usa los ajustes de su fuente base (nativos, notas, tipo de fuente: `source-alias.ts`).
+- Años: `config/timeline.yaml` (2001, 2006, 2011, 2016, 2021: rondas censales cada 5 años; diseño).
+- Suecia (SCB, CC0): país de nacimiento y origen extranjero/sueco por municipio, condado, NUTS 2 y país, 2006/2011/2016/2021 (tablas FolkmRegFlandK y UtlSvBakgFin, anteriores a las CKM de 2025). 2001 fuera: Knivsta se separó de Uppsala en 2003.
+- Dinamarca (DST, CC BY 4.0): nacionalidad (FOLK1B) y país de origen (FOLK1C) por municipio, NUTS y país, 1 de enero de 2011/2016/2021 (las tablas empiezan en 2008, tras la reforma municipal de 2007).
+- Probado en el navegador: Gotemburgo en 2011 → registro SCB del 31 dic 2011. Corregido: un enlace con `year=` se aplicaba después del nivel y el modo y la barra de direcciones volvía a «latest».
+- Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
+

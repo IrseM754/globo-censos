@@ -98,3 +98,15 @@ def test_regions_may_have_different_years_but_one_each(raw):
     assert v.validate(pd.concat([good(), newer]), cat, raw) == []
     both = pd.concat([good(), good().assign(year=2025)])
     assert any("more than one year" in e for e in v.validate(both, cat, raw))
+
+
+def test_timeline_sources_check_every_year(raw):
+    (raw / "us" / "acs_timeline").mkdir()
+    (raw / "us" / "acs_timeline" / "SOURCE.md").write_text("x")
+    cat = {("TIGER2020", "county"): {"01001"}}
+    rows = [row(cat="A", value=1, share=1.0, sid="us/acs_timeline", year=y) for y in (2011, 2016)]
+    assert v.validate(pd.DataFrame(rows), cat, raw) == []          # several years per region are allowed
+    cat = {("TIGER2020", "county"): {"01001", "01003"}}
+    rows.append(row(region="01003", cat="A", value=1, share=1.0, sid="us/acs_timeline", year=2016))
+    errs = v.validate(pd.DataFrame(rows), cat, raw)
+    assert len(errs) == 1 and "2011" in errs[0]                   # 01003 missing in 2011 only

@@ -19,6 +19,7 @@ import { REST_CATEGORY } from "./palette.ts";
 import { t, tMaybe } from "./i18n.ts";
 import type { CategoryRow, ModePayload } from "./styling.ts";
 import { parsePayload } from "./modes.ts";
+import { baseSource } from "./source-alias.ts";
 
 interface NativeSpec {
   native: string[];
@@ -31,7 +32,7 @@ interface NativeSpec {
 const NATIVES = natives as Record<string, Record<string, NativeSpec>>;
 
 export function nativeSpec(sourceId: string | undefined, modeKey: string): NativeSpec | undefined {
-  return sourceId ? NATIVES[sourceId]?.[modeVariable(modeKey)] : undefined;
+  return sourceId ? NATIVES[baseSource(sourceId)]?.[modeVariable(modeKey)] : undefined;
 }
 
 /** Whether a payload is a foreign-only table that can be ranked over a known total population. */
@@ -41,7 +42,7 @@ export function nativeSpec(sourceId: string | undefined, modeKey: string): Nativ
  * table, two different sources (CLAUDE.md). Per source in en.json `rest.<source_id>`, else a generic name.
  */
 export function restLabel(sourceId: string | null | undefined): string {
-  return (sourceId && tMaybe(`rest.${sourceId}`)) || t("tooltip.rest");
+  return (sourceId && tMaybe(`rest.${baseSource(sourceId)}`)) || t("tooltip.rest");
 }
 
 export function rankedOverPopulation(payload: ModePayload | null, modeKey: string, population?: number | null): boolean {

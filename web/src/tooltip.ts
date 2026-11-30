@@ -12,11 +12,14 @@ import { formatShare } from "./panel.ts";
 import { populationOf } from "./population.ts";
 import { rankedOverPopulation, restLabel, wholePopulationPayload } from "./nonnative.ts";
 import { categoryLabel, modeVariable } from "./categories.ts";
+import { baseSource } from "./source-alias.ts";
 
 /** "census 2021", "population register, 1 Jan 2026"... for a source and year. */
 export function sourceKind(sourceId: string | null | undefined, year: number | null | undefined): string {
   const y = year == null ? "" : String(year);
-  const template = (sourceId && tMaybe(`sourcekind.${sourceId}`)) || t("sourcekind.default");
+  // An older-years source (timeline) may have its own reference date, else the one of its base source.
+  const template = (sourceId && (tMaybe(`sourcekind.${sourceId}`) || tMaybe(`sourcekind.${baseSource(sourceId)}`)))
+    || t("sourcekind.default");
   return template.replace("{year}", y);
 }
 

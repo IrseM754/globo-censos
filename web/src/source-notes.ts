@@ -5,6 +5,7 @@
  * Design table, easy to edit: texts live in i18n/en.json.
  */
 import type { MessageKey } from "./i18n";
+import { baseSource } from "./source-alias.ts";
 
 export interface SourceNote {
   source: string;
@@ -135,7 +136,7 @@ export function notesFor(
   if (!sourceId) return [];
   const out: MessageKey[] = [];
   for (const n of SOURCE_NOTES) {
-    if (n.source !== sourceId) continue;
+    if (n.source !== baseSource(sourceId)) continue;
     if (n.variable && n.variable !== variable) continue;
     if (n.level && n.level !== level) continue;
     if (n.regionPrefix && !regionId.startsWith(n.regionPrefix)) continue;

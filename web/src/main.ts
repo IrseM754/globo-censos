@@ -1172,6 +1172,14 @@ async function applyHash(): Promise<void> {
   const variant = v.mode ? v.variant ?? null : null;
   const regionKey = (r: ViewState["region"]): string => (r ? `${r.file}:${r.id}` : "");
   const sameRegion = regionKey(v.region) === regionKey(openRegion);
+  // Timeline year first: the level and mode changes below repaint and write the address bar with it.
+  const year = v.year === undefined ? undefined : v.year === "latest" ? null : v.year;
+  if ((year !== undefined) !== timelineOpen || (year ?? null) !== asOf) {
+    timelineOpen = year !== undefined;
+    asOf = year ?? null;
+    syncTimelineBox();
+    scheduleRepaint();
+  }
   if (level.id !== currentLevel.id) {
     document.querySelectorAll<HTMLButtonElement>("#levels button[data-level]").forEach((x) =>
       x.setAttribute("aria-pressed", String(x.dataset.level === level.id)),
@@ -1183,13 +1191,6 @@ async function applyHash(): Promise<void> {
     focus = null;
     variants[kind] = variant;
     await selectKind(kind);
-  }
-  const year = v.year === undefined ? undefined : v.year === "latest" ? null : v.year;
-  if ((year !== undefined) !== timelineOpen || (year ?? null) !== asOf) {
-    timelineOpen = year !== undefined;
-    asOf = year ?? null;
-    syncTimelineBox();
-    scheduleRepaint();
   }
   if (seq !== hashSeq || (sameRegion && regionKey(v.region) === regionKey(openRegion))) return;
   if (!v.region) return closeDetail();

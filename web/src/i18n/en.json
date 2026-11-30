@@ -512,5 +512,7 @@
   "timeline.notyet": "No figures yet by {year}",
   "timeline.notyet_panel": "No figures in this mode published for {year} or before. The newest ones are shown when the timeline is at a later year.",
   "timeline.region_years": "Years with figures",
-  "timeline.goto": "Show the figures of {year}"
+  "timeline.goto": "Show the figures of {year}",
+  "sourcekind.danmark/dst_folk1b_timeline": "population register (Statistics Denmark), 1 Jan {year}",
+  "sourcekind.danmark/dst_folk1c_timeline": "population register (Statistics Denmark), 1 Jan {year}"
 }
