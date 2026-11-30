@@ -12,8 +12,9 @@ Territories matched by name with the NUTS 2024 catalogue (diacritics, case, "Reg
 around "-" ignored): the 8 development regions are NUTS 2, the 41 counties and Bucharest are NUTS 3; macroregions
 (NUTS 1) are not written. Each region must equal the sum of its counties and the country the sum of all (exact).
 
-Municipalities (LAU) are not written: TEMPO publishes them only by domicile (POP107D), a different concept from the
-usual residence used here (QUESTIONS.md Q73).
+Municipalities (LAU) are not written here: TEMPO publishes them only by domicile (POP107D), a different concept from
+the usual residence used here; they get the usually resident population of the 2021 census instead
+(population_ins_romania_census.py, QUESTIONS.md Q73 = A).
 
 Licence: no reuse licence found for INS data (as for download_ins_romania.py): raw files **not versioned**,
 regenerate with this script; shown citing the source (Institutul National de Statistica, TEMPO-Online).

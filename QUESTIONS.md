@@ -671,7 +671,7 @@ Respuesta (usuario, 2026-11-29, en la sesión): 1 — variante nacional «foreig
 **Recomendación**: A — todas las cifras mostradas son oficiales, nada se reparte ni se inventa, y la anomalía queda a la vista en la nota.
 Respuesta (usuario, 2026-11-29, en la sesión): A — cifras tal cual, «not stated» solo donde la diferencia es positiva, nota en los 10 territorios.
 
-## Q73 — Rumanía: población por municipio (LAU) — ¿por domicilio a 1 ene 2026 o residente del censo 2021? (no bloquea) · RESPONDIDA (pendiente de confirmar) · 2026-11-27
+## Q73 — Rumanía: población por municipio (LAU) — ¿por domicilio a 1 ene 2026 o residente del censo 2021? (no bloquea) · RESPONDIDA · 2026-11-27
 **Contexto** (Fase 0c F2, población total por región): el INS publica la población **residente** (residencia habitual, el concepto de Eurostat y del resto de países) a 1 ene 2026 solo por país, región y județ (TEMPO POP105A, ya usada: Rumanía 19 041 322). Por municipio (3 181 UAT de LAU 2024) solo publica la población **por domicilio** a 1 ene 2026 (TEMPO POP107D), un concepto distinto: cuenta a quien tiene el domicilio legal aunque viva en el extranjero, por lo que suma bastante más que la residente. La única cifra residente por municipio es la del **censo 2021** (RPL 2021, definitivos).
 **Opciones**:
 - **A)** Municipios con la población residente del censo 2021 (año 2021 visible, como los LEA de Irlanda con el censo 2022); județ y superiores con 1 ene 2026.
@@ -679,6 +679,7 @@ Respuesta (usuario, 2026-11-29, en la sesión): A — cifras tal cual, «not sta
 - **C)** Municipios sin población propia por ahora.
 **Recomendación**: A — mismo concepto en todos los niveles; la diferencia de año queda a la vista, y la cifra por domicilio sobrestimaría mucho los municipios con emigración.
 Respuesta (usuario, 2026-11-29, en la sesión): B, pidiendo que se le explique por qué se recomendaba A (explicado en la sesión el 2026-11-29); queda pendiente de su confirmación antes de aplicarlo.
+Respuesta confirmada (usuario, 2026-11-30): **A**. Aplicado: `pipeline/population_ins_romania_census.py` → `data/processed/population/romania_ins_census2021.csv` (3 181 UAT, residentes del censo 2021, año 2021 visible); județ y superiores siguen con POP105A a 1 ene 2026.
 
 ## Q74 — Malta: las condiciones de uso de NSO prohíben la descarga automatizada; el comunicado 2025 trae población y «maltés / extranjero» por localidad (BLOQUEA solo Malta) · RESPONDIDA · 2026-11-28
 **Contexto** (Fase 0c, F2 y nacionalidad): nso.gov.mt ya no responde 403. El comunicado *World Population Day: 11 July 2026* (NR 120/2026, https://nso.gov.mt/world-population-day-11-july-2026/) publica en xlsx, a **31 dic 2025**: tabla 10 = población por **distrito** (6) y ciudadanía amplia (**Maltese / Foreign**); tabla 11 = lo mismo por **localidad** (las 68 localidades, que coinciden una a una y en el mismo orden con las LAU 2024 de GISCO; Malta 588 254 = Eurostat 1 ene 2026). No hay desglose por país de ciudadanía ni de nacimiento (el texto lo confirma: 68,9 % malteses, 31,1 % extranjeros). Daría: (1) **población total** por localidad y NUTS 3 a 31 dic 2025 (hoy Eurostat 1 ene 2025 en NUTS 3 y nada en LAU); (2) una **variante** «Maltese / Foreign» 2025 del modo nacionalidad, como Portugal (Q66 = C) y Croacia/Grecia (Q68 = 1), con el censo 2021 por país como principal.
