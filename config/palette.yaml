@@ -849,6 +849,18 @@ modes:
       - ["Ethnic minority, UK born", "#c9b27e"]
       - ["White, not UK born", status_foreign]
       - ["Ethnic minority, not UK born", "#8f2a24"]
+  # APS 2025-26 ethnic group, aged 16+ (Q83 = A). DESIGN DECISION: the same colours as the census groups they
+  # summarise, so switching between the APS and the census variant keeps the map readable: White in the UK red of
+  # "White: English, Welsh, Scottish, Northern Irish or British" (most of Britain's white population), Indian and
+  # Pakistani or Bangladeshi in their nation colours (nations table), Black in the African family, Mixed neutral.
+  culture__ethnicity_aps:
+    sources: [uk/nomis_aps_nm17]
+    residual: ["Not published .*"]
+    rules:
+      - ["White", "#c8292c"]
+      - ["Black or Black British", eth_african]
+      - ["Mixed ethnic group", eth_neutral]
+      - ["Other ethnic group", eth_other]
   culture__citizenship_aps:
     sources: [uk/nomis_aps_nm17]
     residual: ["Not published .*"]

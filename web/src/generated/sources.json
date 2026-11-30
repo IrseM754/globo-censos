@@ -1943,13 +1943,14 @@
   {
    "source_id": "uk/nomis_aps_nm17",
    "title": "ONS Annual Population Survey via Nomis (NM_17_5): UK-born / UK-national shares by local authority",
-   "downloaded": "2026-11-26",
+   "downloaded": "2026-11-30",
    "licence": "Open Government Licence v3.0; source: Office for National Statistics, Annual Population Survey, via Nomis.",
-   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.csv?geography=TYPE424&date=latest&variable=861%2C862%2C863%2C864%2C881%2C882%2C883%2C884&measures=20599%2C21001%2C21002%2C21003&select=date_name%2Cgeography_code%2Cgeography_name%2Cvariable%2Cvariable_name%2Cmeasures%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name",
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.csv?geography=TYPE424&date=latest&measures=20599%2C21001%2C21002%2C21003&select=date_name%2Cgeography_code%2Cgeography_name%2Cvariable%2Cvariable_name%2Cmeasures%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name&variable=861%2C862%2C863%2C864%2C881%2C882%2C883%2C884",
    "raw_versioned": true,
    "variables": [
     "culture/citizenship_aps",
-    "culture/country_of_birth_aps"
+    "culture/country_of_birth_aps",
+    "culture/ethnicity_aps"
    ],
    "levels": [
     "local_authority"

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { allKindKeys, candidateKeys, kindKeys, resolveKeys } from "../src/unified.ts";
+import { allKindKeys, candidateKeys, kindKeys, resolveKeys, dataGroup } from "../src/unified.ts";
 import { AREAS } from "../src/areas.ts";
 
 const props = [
@@ -74,4 +74,19 @@ test("a derived unit with figures hides the regions it is made of where they hav
   };
   assert.deepEqual(resolveKeys({ ...base, keys: ["azr"] }), [null, null, "azr", "azr"]);
   assert.deepEqual(resolveKeys({ ...base, keys: ["zensus"] }), ["zensus", "zensus", "zensus", null]);
+});
+
+test("UK nations choose their main variable apart: Northern Ireland keeps its census where the survey covers GB only", () => {
+  const props = [
+    { country: "UK", region_id: "E06000001" },
+    { country: "UK", region_id: "N09000003" },
+  ];
+  const data: Record<string, Set<number>> = { aps: new Set([0]), census: new Set([0, 1]) };
+  const out = resolveKeys({
+    props, keys: ["aps", "census"], versionOf: () => null,
+    hasData: (k, i) => data[k].has(i), hasPayload: () => true,
+  });
+  assert.deepEqual(out, ["aps", "census"]);
+  assert.equal(dataGroup({ country: "UK", region_id: "TLC" }), "UK");
+  assert.equal(dataGroup({ country: "DE", region_id: "DE111" }), "DE");
 });

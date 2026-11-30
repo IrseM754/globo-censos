@@ -8,7 +8,7 @@
   },
   "ethnicity": {
     "europe": ["culture__ethnicity", "culture__second_ethnicity", "culture__country_of_origin", "culture__foreign_swedish_background"],
-    "uk": ["culture__ethnicity"],
+    "uk": ["culture__ethnicity_aps", "culture__ethnicity"],
     "canada": ["culture__ethnic_origin", "culture__visible_minority"],
     "us": ["culture__ancestry", "culture__race_hispanic_origin"]
   },

@@ -2326,6 +2326,70 @@
    "Österreich": "Austria"
   }
  },
+ "liechtenstein/statistik_census2020": {
+  "language_at_home": {
+   "Albanisch": "Albanian",
+   "Anderer deutschsprachiger Dialekt": "Other German dialect",
+   "Englisch": "English",
+   "Französisch": "French",
+   "Hochdeutsch": "Standard German",
+   "Italienisch": "Italian",
+   "Liechtensteiner Dialekt": "Liechtenstein dialect",
+   "Ohne Angabe": "Not stated",
+   "Portugiesisch": "Portuguese",
+   "Serbisch/ Kroatisch": "Serbian/Croatian",
+   "Spanisch": "Spanish",
+   "Türkisch": "Turkish",
+   "Übrige Sprachen": "Other languages"
+  },
+  "main_language": {
+   "Afrikanische Sprachen": "African languages",
+   "Albanisch": "Albanian",
+   "Arabisch": "Arabic",
+   "Bulgarisch": "Bulgarian",
+   "Deutsch": "German",
+   "Dänisch": "Danish",
+   "Englisch": "English",
+   "Finnisch": "Finnish",
+   "Französisch": "French",
+   "Griechisch": "Greek",
+   "Indoarische und drawidische Sprachen": "Indo-Aryan and Dravidian languages",
+   "Italienisch": "Italian",
+   "Mazedonisch": "Macedonian",
+   "Niederländisch": "Dutch",
+   "Norwegisch": "Norwegian",
+   "Ostasiatische Sprachen": "East Asian languages",
+   "Polnisch": "Polish",
+   "Portugiesisch": "Portuguese",
+   "Rumänisch": "Romanian",
+   "Russisch": "Russian",
+   "Rätoromanisch": "Romansh",
+   "Schwedisch": "Swedish",
+   "Serbisch und Kroatisch": "Serbian and Croatian",
+   "Slowakisch": "Slovak",
+   "Slowenisch": "Slovenian",
+   "Spanisch": "Spanish",
+   "Tschechisch": "Czech",
+   "Türkisch": "Turkish",
+   "Ungarisch": "Hungarian",
+   "Westasiatische Sprachen": "West Asian languages",
+   "Übrige Sprachen": "Other languages",
+   "Übrige nordeuropäische Sprachen": "Other Northern European languages"
+  },
+  "religion": {
+   "Andere Religionen": "Other religions",
+   "Andere christliche Kirchen": "Other Christian churches",
+   "Andere protestantische Kirchen": "Other Protestant churches",
+   "Buddhistisch": "Buddhist",
+   "Christlich-orthodox": "Christian Orthodox",
+   "Evangelisch (reformiert, protestantisch)": "Protestant (Reformed, Protestant)",
+   "Evangelisch-lutherisch": "Evangelical Lutheran",
+   "Islamisch": "Islamic",
+   "Keine Zugehörigkeit": "No religious affiliation",
+   "Ohne Angabe": "Not stated",
+   "Römisch-katholisch": "Roman Catholic"
+  }
+ },
  "lietuva/lsd_census2021": {
   "ethnicity": {
    "Afganai": "Afghans",
@@ -4011,6 +4075,20 @@
    "Łotwa": "Latvia"
   }
  },
+ "portugal/ine_census2021_religion": {
+  "religion": {
+   "Budista": "Buddhist",
+   "Católica": "Catholic",
+   "Judaica": "Jewish",
+   "Muçulmana": "Muslim",
+   "Ortodoxa": "Orthodox",
+   "Outra cristã": "Other christian",
+   "Outra não cristã": "Other non christian",
+   "Protestante/Evangélica": "Protestant",
+   "Sem religião": "Without religion",
+   "Testemunhas do Jeová": "Jehovah's Witnesses"
+  }
+ },
  "portugal/ine_estimativas": {
   "citizenship_country": {
    "Afeganistão": "Afghanistan",
@@ -4956,6 +5034,14 @@
    "Percentage of population who are ethnic minority not UK born": "Ethnic minority, not UK born",
    "Percentage of population who are white UK born": "White, UK born",
    "Percentage of population who are white not UK born": "White, not UK born"
+  },
+  "ethnicity_aps": {
+   "% of white - aged 16+": "White",
+   "Percentage of population aged 16+ who are Black or Black British": "Black or Black British",
+   "Percentage of population aged 16+ who are Indian": "Indian",
+   "Percentage of population aged 16+ who are Pakistani/Bangladeshi": "Pakistani or Bangladeshi",
+   "Percentage of population aged 16+ who are mixed ethnic group": "Mixed ethnic group",
+   "Percentage of population aged 16+ who are of other ethnic group": "Other ethnic group"
   }
  },
  "ukraine/ukrstat_census2001": {

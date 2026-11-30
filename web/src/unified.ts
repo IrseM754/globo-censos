@@ -49,6 +49,18 @@ export interface ResolveInput {
  * Key drawn by each feature, or null when the feature is not drawn (another boundary version of its
  * country, or no candidate key at all).
  */
+/**
+ * Group whose features share one main variable: the country, except in the United Kingdom, whose four nations
+ * publish their own censuses and surveys (local authority codes start with E, W, S or N). The Annual Population
+ * Survey covers Great Britain only, so Northern Ireland keeps its census while the rest draws the survey (Q83).
+ */
+export function dataGroup(p: Record<string, unknown>): string {
+  const country = String(p.country ?? "");
+  return country === "UK" && typeof p.region_id === "string" && /^[EWSN]\d{8}$/.test(p.region_id)
+    ? `UK-${p.region_id[0]}`
+    : country;
+}
+
 // Features of each country, per properties array (they never change once loaded; resolveKeys runs on every repaint).
 const GROUPS = new WeakMap<Record<string, unknown>[], number[][]>();
 function countryGroups(props: Record<string, unknown>[]): number[][] {
@@ -56,7 +68,7 @@ function countryGroups(props: Record<string, unknown>[]): number[][] {
   if (!out) {
     const groups = new Map<string, number[]>();
     props.forEach((p, i) => {
-      const g = String(p.country ?? "");
+      const g = dataGroup(p);
       const list = groups.get(g);
       if (list) list.push(i);
       else groups.set(g, [i]);

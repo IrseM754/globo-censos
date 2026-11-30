@@ -288,9 +288,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Country of birth | **main** | `country_of_birth` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
 | UK | Country of birth | *variant* | `country_of_birth_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
-| UK | Ethnicity | **main** | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Ethnicity | **main** | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Ethnicity | **main** | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Ethnicity | **main** | `ethnicity_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
 | UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Nationality | **main** | `passports_held` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |

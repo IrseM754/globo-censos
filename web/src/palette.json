@@ -9450,6 +9450,27 @@
     "უარი პასუხზე"
    ]
   },
+  "culture__ethnicity_aps": {
+   "colors": {
+    "% of white - aged 16+": "#c8292c",
+    "Percentage of population aged 16+ who are Black or Black British": "#6a4022",
+    "Percentage of population aged 16+ who are Indian": "#e08a30",
+    "Percentage of population aged 16+ who are Pakistani/Bangladeshi": "#2f7f3a",
+    "Percentage of population aged 16+ who are mixed ethnic group": "#8f8f8f",
+    "Percentage of population aged 16+ who are of other ethnic group": "#a89f96"
+   },
+   "family": {
+    "Percentage of population aged 16+ who are Black or Black British": "eth_african",
+    "Percentage of population aged 16+ who are Indian": "nation",
+    "Percentage of population aged 16+ who are Pakistani/Bangladeshi": "nation",
+    "Percentage of population aged 16+ who are mixed ethnic group": "eth_neutral",
+    "Percentage of population aged 16+ who are of other ethnic group": "eth_other"
+   },
+   "residual": [
+    "Not published (rest of the population counted)",
+    "Not published (suppressed survey estimate)"
+   ]
+  },
   "culture__foreign_born_country_of_birth": {
    "colors": {
     "Afghanistan": "#9f7a4a",

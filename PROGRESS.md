@@ -1383,3 +1383,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Las variables ACS ya no dicen «5-year» fijo: los condados grandes usan ACS 1 año 2025 (la línea de año ya lo indica).
 - Comprobado el tooltip de la vista de grupo («Italian: 15.6 %» en Suffolk).
 - Quitado, a petición del usuario («no funciona como pensaba»), el resaltado de condados de EE. UU. con la misma mayoría al pasar el ratón (`same-majority.ts`, atenuado y contorno). La búsqueda de grupos (mapa de cuota) se mantiene.
+
+### 2026-11-30 — Reino Unido: etnia de la APS 2025–26 como variable principal (Q83 = A)
+- Búsqueda de datos más nuevos que el censo: la APS de Nomis publica la etnia de los mayores de 16 años en 6 grupos por autoridad local (Inglaterra, Gales, Escocia), jul 2025–jun 2026. La investigación de la ONS sobre etnia (6 nov 2026) es solo de 2021 y no oficial. País de nacimiento, nacionalidad, religión e idioma: nada más nuevo por autoridad local salvo la APS de 4 grupos (Q62).
+- `download_nomis_aps_birth_nationality.py` baja también la etnia; `transform_nomis_aps.py` → variable `ethnicity_aps`. Los huecos se muestran: celdas suprimidas = «Not published (suppressed survey estimate)»; si los 6 grupos no llegan al total publicado de 16+ (Camden 238.100 de 243.000), el resto = «Not published (rest of the population counted)».
+- Web: modo «Ethnic group, adults (APS 2025-26)» primero en la etnia del Reino Unido; el censo detallado queda como variante. Las cuatro naciones del Reino Unido eligen su variable principal por separado (`unified.ts` `dataGroup`): Irlanda del Norte, sin APS, sigue con su censo 2021. Colores iguales a los grupos del censo (diseño).
+- Pendiente (Q83): censo escolar (etnia y primera lengua de los alumnos) como variante «pupils only».

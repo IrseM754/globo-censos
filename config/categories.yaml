@@ -34983,6 +34983,31 @@ uk/nomis_aps_nm17:
   - en: White, not UK born
     original: Percentage of population who are white not UK born
     status: ok
+  ethnicity_aps:
+  - en: White
+    original: '% of white - aged 16+'
+    status: ok
+  - en: Not published (suppressed survey estimate)
+    original: Not published (suppressed survey estimate)
+    status: ok
+  - en: Black or Black British
+    original: Percentage of population aged 16+ who are Black or Black British
+    status: ok
+  - en: Indian
+    original: Percentage of population aged 16+ who are Indian
+    status: ok
+  - en: Pakistani or Bangladeshi
+    original: Percentage of population aged 16+ who are Pakistani/Bangladeshi
+    status: ok
+  - en: Mixed ethnic group
+    original: Percentage of population aged 16+ who are mixed ethnic group
+    status: ok
+  - en: Other ethnic group
+    original: Percentage of population aged 16+ who are of other ethnic group
+    status: ok
+  - en: Not published (rest of the population counted)
+    original: Not published (rest of the population counted)
+    status: ok
 uk/nrs_census2022:
   country_of_birth:
   - en: 'Africa: Central and Western Africa'
