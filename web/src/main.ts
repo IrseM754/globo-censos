@@ -13,6 +13,7 @@ import { panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { parseIndex, search, type IndexedRow } from "./search";
+import { readState, writeState, type ViewState } from "./urlstate";
 import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
@@ -145,6 +146,8 @@ function closeDetail(): void {
   selected = markFeature(selected, null, "sel");
   placePin?.remove();
   placePin = null;
+  openRegion = undefined;
+  syncUrl();
   setSheet("closed");
   focusBeforeDetail?.focus();
   focusBeforeDetail = null;
@@ -196,6 +199,7 @@ const startView = SMALL_SCREEN.matches ? SMALL_SCREEN_VIEW : INITIAL_VIEW;
 const map = new MapLibreMap({
   container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0,
   attributionControl: { compact: true }, // the basemap credits (basemap.ts) stay one click away
+  hash: "map", // position in the address bar (urlstate.ts keeps the other view parameters beside it)
 });
 
 const MODES: WorldMode[] = worldModes();
@@ -206,6 +210,24 @@ let currentLevel: WorldLevel = defaultWorldLevel();
 let currentKind: ModeKind = MODE_KINDS[0];
 const variants: Partial<Record<ModeKind, string | null>> = {};
 const currentVariant = (): string | null => variants[currentKind] ?? null;
+// A shared or bookmarked link reopens its view: mode, variant, level and open region (urlstate.ts).
+const DEFAULT_VIEW = { mode: MODE_KINDS[0], level: currentLevel.id };
+const linkedView: ViewState = readState(location.hash, {
+  modes: MODE_KINDS,
+  variants: (kind) => MODES.filter((m) => m.kind === kind).map((m) => m.key),
+  levels: WORLD_LEVELS.map((l) => l.id),
+});
+if (linkedView.mode) {
+  currentKind = linkedView.mode as ModeKind;
+  if (linkedView.variant) variants[currentKind] = linkedView.variant;
+}
+if (linkedView.level) currentLevel = WORLD_LEVELS.find((l) => l.id === linkedView.level) ?? currentLevel;
+/** Region whose panel is open, for the address bar. */
+let openRegion: ViewState["region"];
+function syncUrl(): void {
+  const hash = writeState(location.hash, { mode: currentKind, variant: currentVariant() ?? undefined, level: currentLevel.id, region: openRegion }, DEFAULT_VIEW);
+  if (hash !== location.hash) history.replaceState(history.state, "", `${location.pathname}${location.search}${hash}`);
+}
 let threshold = DEFAULT_THRESHOLD;
 /**
  * A loaded level (R6): version info and the properties of every feature (`<file>.props.json`, feature i = tile
@@ -561,6 +583,8 @@ function removeRegionLayers(d: DrawnLayer): void {
 let levelSeq = 0;
 async function loadLevel(level: WorldLevel): Promise<void> {
   currentLevel = level;
+  openRegion = undefined; // the panel's region belongs to the previous level
+  syncUrl();
   const seq = ++levelSeq;
   const t0 = performance.now();
   const specs = layersFor(level);
@@ -784,6 +808,17 @@ function buildSearch(): HTMLElement {
   return wrap;
 }
 
+/** The region panel a shared link had open, if that region is drawn in the link's mode and level. */
+function reopenLinkedRegion(): void {
+  const want = linkedView.region;
+  if (!want) return;
+  for (const d of drawn) {
+    if (d.data.file !== want.file) continue;
+    const i = d.data.split.payloads.findIndex((p, k) => String(p.region_id) === want.id && d.keys[k] != null);
+    if (i >= 0) return showDetail(d.data.split.payloads[i], d, i);
+  }
+}
+
 /** Top bar: title, current mode, detail level (segmented control) and the sources link. */
 let currentModeLabel: HTMLElement | null = null;
 function buildTopBar(): void {
@@ -932,6 +967,7 @@ function selectVariant(kind: ModeKind, variant: string | null): void {
 let selectSeq = 0;
 function selectKind(kind: ModeKind): void {
   currentKind = kind;
+  syncUrl();
   const variant = currentVariant();
   const seq = ++selectSeq;
   modesBox.querySelectorAll<HTMLButtonElement>("button[data-kind]").forEach((x) =>
@@ -1217,6 +1253,8 @@ function clampLong(dd: HTMLElement): void {
 function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number, foundPlace?: string): void {
   const box = detailBox;
   selected = markFeature(selected, { source: layer.id, id }, "sel");
+  openRegion = props.region_id != null ? { file: layer.data.file, id: String(props.region_id) } : undefined;
+  syncUrl();
   const key = layer.keys[id] ?? kindKeys(currentKind, layer.spec.area)[0] ?? "";
   const mode = areaMode(layer.spec.area, key) ?? fallbackMode();
   const variable = modeVariable(key);
@@ -1524,6 +1562,7 @@ map.on("load", async () => {
   buildLegendCard();
   showSoftwareNotice();
   await loadLevel(currentLevel);
+  reopenLinkedRegion();
   map.once("idle", () => void prefetchOtherKinds());
   if (PERF) {
     // Frames per second while panning 60 degrees east for 3 s (R6 measurement).
