@@ -60,7 +60,7 @@ export function parseIndex(file: string, json: IndexFile): IndexedRow[] {
 }
 
 /** Lower is better: whole name, whole leading word(s), start, whole later word(s), start of a later word, inside. */
-function score(name: string, q: string): number {
+export function score(name: string, q: string): number {
   if (!name) return -1;
   if (name === q) return 0;
   if (name.startsWith(`${q} `)) return 1;

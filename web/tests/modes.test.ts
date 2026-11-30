@@ -30,3 +30,11 @@ test("hatch opacity grows with the runner-up share", () => {
   const high = paintFor(json([["A", 0.6, 1], ["B", 0.4, 1]]), 0.1);
   assert.ok(low.pattern !== "" && high.hatchOpacity > low.hatchOpacity);
 });
+
+test("hierarchical census labels show only their last part, unless it is ambiguous", async () => {
+  const { shortLabel } = await import("../src/categories.ts");
+  const sibs = ["Americas: Latin America: Central America: El Salvador", "Asian: Other", "White: Other"];
+  assert.equal(shortLabel(sibs[0], sibs), "El Salvador");
+  assert.equal(shortLabel("Asian: Other", sibs), "Asian: Other");
+  assert.equal(shortLabel("Italian", sibs), "Italian");
+});

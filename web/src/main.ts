@@ -9,7 +9,7 @@ import { Protocol } from "pmtiles";
 import "./style.css";
 import { t, tMaybe } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
-import { panelModel, sharesOfPopulation } from "./panel";
+import { formatShare, panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { parseIndex, search, type IndexedRow } from "./search";
@@ -31,7 +31,8 @@ import {
   type WorldLevel,
   type WorldMode,
 } from "./world";
-import { categoryLabel, modeVariable } from "./categories";
+import { allShortLabels, categoryLabel, modeVariable, sourceHasLabel } from "./categories";
+import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type GroupEntry } from "./groups";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { resolveKeys } from "./unified";
@@ -449,7 +450,52 @@ function resolveAll(): void {
 }
 
 /** Paint of every feature of one resolved layer for the current mode and threshold. */
+/**
+ * Group view (groups.ts): after a group is picked in the search box, each region is painted by that group's share in
+ * the current mode instead of by its majority. Cleared by picking a mode or variant, or the legend's button.
+ */
+let focus: { kind: ModeKind; label: string; color: string; max: number } | null = null;
+/** Per layer and feature: the group's share and colour (undefined = not drawn or no data; null = not published). */
+let focusShares: ({ share: number; color: string } | null | undefined)[][] = [];
+
+function computeFocus(): void {
+  focusShares = [];
+  if (!focus || focus.kind !== currentKind) return;
+  const f = focus;
+  let max = 0;
+  let color = "";
+  focusShares = drawn.map((d) => {
+    const { payloads } = d.data.split;
+    return d.keys.map((key, i) => {
+      if (key === null) return undefined;
+      const raw = d.data.cache.get(i, key, payloads[i][key]);
+      const p = parsePayload(wholePopulationPayload(raw, key, populationOf(payloads[i])?.value));
+      if (!p || p.nodata || !p.cats) return undefined;
+      const variable = modeVariable(key);
+      const g = groupShare(p.cats as [string, number, number | null][], (c) => categoryLabel(p.source_id, variable, c), f.label,
+        sourceHasLabel(p.source_id, variable, f.label));
+      if (!g) return null;
+      const c = g.category ? colorFor(key, g.category, p.source_id, regionIdOf(payloads[i])) : "";
+      if (g.share > max) max = g.share;
+      if (c && !color) color = c;
+      return { share: g.share, color: c };
+    });
+  });
+  f.max = max;
+  f.color = color || f.color;
+}
+
 function paintLayer(d: DrawnLayer): FeaturePaint[] {
+  const shares = focus && focus.kind === currentKind ? focusShares[drawn.indexOf(d)] : undefined;
+  if (shares) {
+    d.majority = new Array(d.keys.length).fill(null); // no same-majority highlight in a group view
+    return d.keys.map((key, i) => {
+      if (key === null) return { ...EMPTY_PAINT };
+      const s = shares[i];
+      if (!s) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
+      return { fill: focusColor(focus!.color, s.share, focus!.max), pattern: "", hatchOpacity: 0, v: 1 };
+    });
+  }
   const { payloads } = d.data.split;
   const cache = d.data.cache;
   const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
@@ -478,6 +524,7 @@ function repaint(): void {
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
   resolveAll();
+  computeFocus();
   const t1 = performance.now();
   let tPaint = 0;
   for (const d of drawn) {
@@ -740,6 +787,44 @@ function goToRegion(r: IndexedRow): void {
   map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: layer ? 10 : 8, duration: REDUCED_MOTION.matches ? 0 : 1200 });
 }
 
+/** Groups to look up (groups.ts), built on first use from the category names of every source. */
+let GROUPS: GroupEntry[] | null = null;
+function groupIndex(): GroupEntry[] {
+  if (!GROUPS) {
+    const kinds = new Map<string, Set<string>>();
+    for (const m of MODES) {
+      const v = modeVariable(m.key);
+      if (!kinds.has(v)) kinds.set(v, new Set());
+      kinds.get(v)!.add(m.kind);
+    }
+    GROUPS = buildGroups(allShortLabels(), (v) => [...(kinds.get(v) ?? [])]);
+  }
+  return GROUPS;
+}
+
+/**
+ * Show a group's share in its mode. The main variable of each area is kept when it publishes the group; otherwise the
+ * variant that does is picked (Italian: the U.S. ancestry table, not its race table), other areas keep their main one.
+ */
+function pickGroup(g: GroupEntry): void {
+  const kind = g.kind as ModeKind;
+  let variant: string | null = null;
+  for (const a of AREAS) {
+    const keys = kindKeys(kind, a.id);
+    if (!keys.length || g.variables.has(modeVariable(keys[0]))) continue;
+    const k = keys.find((x) => g.variables.has(modeVariable(x)));
+    if (k) {
+      variant = k;
+      break;
+    }
+  }
+  variants[kind] = variant;
+  focus = { kind, label: g.label, color: "", max: 0 };
+  selectKind(kind);
+}
+
+type SearchOption = { group: GroupEntry } | { place: IndexedRow };
+
 function buildSearch(): HTMLElement {
   const wrap = el("div", undefined, "search");
   wrap.setAttribute("role", "search");
@@ -769,7 +854,7 @@ function buildSearch(): HTMLElement {
   help.id = "search-help";
   wrap.append(field, list, status, help);
 
-  let results: IndexedRow[] = [];
+  let results: SearchOption[] = [];
   let active = -1;
   let seq = 0;
   const setActive = (i: number): void => {
@@ -786,27 +871,38 @@ function buildSearch(): HTMLElement {
     input.setAttribute("aria-expanded", "false");
     setActive(-1);
   };
-  const pick = (r: IndexedRow): void => {
+  const pick = (o: SearchOption): void => {
     close();
-    input.value = r.name;
-    goToRegion(r);
+    if ("group" in o) {
+      input.value = o.group.label;
+      pickGroup(o.group);
+      return;
+    }
+    input.value = o.place.name;
+    goToRegion(o.place);
   };
   const render = (q: string): void => {
     list.replaceChildren();
-    results.forEach((r, k) => {
-      const li = el("li", undefined, "search-option");
+    results.forEach((o, k) => {
+      const li = el("li", undefined, "group" in o ? "search-option search-group" : "search-option");
       li.id = `search-opt-${k}`;
       li.setAttribute("role", "option");
       li.setAttribute("aria-selected", "false");
-      const title = el("span", r.name, "search-name");
-      if (r.other) title.append(el("span", ` ${r.other}`, "search-other"));
-      li.append(title);
-      const where = layerOfRow(r) ? r.context : [r.context, t("search.within")].filter(Boolean).join(" · ");
-      if (where) li.append(el("span", where, "search-context"));
+      if ("group" in o) {
+        li.append(el("span", o.group.label, "search-name"),
+          el("span", t("search.group").replace("{kind}", t(`kind.${o.group.kind as ModeKind}`)), "search-context"));
+      } else {
+        const r = o.place;
+        const title = el("span", r.name, "search-name");
+        if (r.other) title.append(el("span", ` ${r.other}`, "search-other"));
+        li.append(title);
+        const where = layerOfRow(r) ? r.context : [r.context, t("search.within")].filter(Boolean).join(" · ");
+        if (where) li.append(el("span", where, "search-context"));
+      }
       // mousedown, not click: the input keeps the focus (no blur closing the list before the pick).
       li.addEventListener("mousedown", (e) => {
         e.preventDefault();
-        pick(r);
+        pick(o);
       });
       list.append(li);
     });
@@ -826,7 +922,8 @@ function buildSearch(): HTMLElement {
     }
     const rows = (await Promise.all(SEARCH_FILES.map(loadSearchIndex))).flat();
     if (mySeq !== seq) return;
-    results = search(rows, q, 8, (r) => layerOfRow(r) !== null);
+    const groups = searchGroups(groupIndex(), q, 4, [currentKind, ...MODE_KINDS]).map((group) => ({ group }));
+    results = [...groups, ...search(rows, q, 8 - Math.min(groups.length, 3), (r) => layerOfRow(r) !== null).map((place) => ({ place }))];
     render(q);
   };
   input.addEventListener("input", () => void run());
@@ -1017,6 +1114,7 @@ function areaMode(area: LayerSpec["area"], key: string | null): MapMode | undefi
 }
 
 function selectVariant(kind: ModeKind, variant: string | null): void {
+  focus = null;
   variants[kind] = variant;
   selectKind(kind);
   if (SMALL_SCREEN.matches) setFlyout(null);
@@ -1064,7 +1162,8 @@ function buildModeRail(): void {
     b.append(icon(kind as IconName, 22), el("span", t(`kind.${kind}`), "rail-label"));
     b.addEventListener("click", () => {
       // Paradox style: the icon switches the map mode at once; its panel lists the variants.
-      if (kind !== currentKind) {
+      if (kind !== currentKind || focus) {
+        focus = null;
         selectKind(kind);
         setFlyout(SMALL_SCREEN.matches ? null : kind);
       } else setFlyout(openKind === kind ? null : kind);
@@ -1282,6 +1381,25 @@ function renderLegend(legend: HTMLElement): void {
     d.append(...swatches, el("span", text));
     legend.append(d);
   };
+  if (focus && focus.kind === currentKind) {
+    // Group view: a ramp from 0 % to the largest share drawn, and the way back to the majority view.
+    const f = focus;
+    legend.append(el("p", t("focus.title").replace("{group}", f.label), "legend-focus-title"));
+    const ramp = el("div", undefined, "legend-focus-ramp");
+    ramp.style.background = `linear-gradient(90deg, ${FOCUS_ZERO}, ${[0.05, 0.25, 0.5, 1].map((x) => focusColor(f.color, x * f.max, f.max)).join(", ")})`;
+    const scale = el("div", undefined, "legend-focus-scale");
+    scale.append(el("span", "0 %"), el("span", formatShare(f.max)));
+    legend.append(ramp, scale);
+    row(t("focus.notlisted_legend"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
+    const back = el("button", t("focus.clear"), "legend-focus-clear");
+    back.type = "button";
+    back.addEventListener("click", () => {
+      focus = null;
+      selectKind(currentKind);
+    });
+    legend.append(back);
+    return;
+  }
   row(t("legend.majority"));
   const families = el("div", undefined, "legend-families");
   // The generic "own colour" swatch is replaced by the actual countries in view (nationLegend below).
@@ -1540,6 +1658,12 @@ async function prefetchOtherKinds(): Promise<void> {
   }
 }
 
+// The page itself never scrolls (overflow: hidden), but focusing a control that sticks out of a narrow window (the
+// search box in the top bar) still scrolled it sideways, shifting the whole map: put it back at once.
+window.addEventListener("scroll", () => {
+  if (window.scrollX || window.scrollY) window.scrollTo(0, 0);
+});
+
 // R6: the default level's data is fetched while the map style and world background load.
 void prefetch(currentLevel, currentKind);
 
@@ -1661,6 +1785,12 @@ map.on("load", async () => {
     hoverKey = key;
     if (hit) {
       const m = tooltipModel(props, areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode());
+      const fs = focus ? focusShares[drawn.indexOf(hit.layer)]?.[hit.id] : undefined;
+      if (focus && fs !== undefined) {
+        m.detail = fs ? t("focus.tooltip").replace("{group}", focus.label).replace("{share}", formatShare(fs.share))
+          : t("focus.notlisted").replace("{group}", focus.label);
+        m.color = fs ? focusColor(focus.color, fs.share, focus.max) : NODATA_BASE_COLOR;
+      }
       const pop = populationOf(props);
       showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail],
         ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, m.color);
