@@ -1295,3 +1295,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 ### 2026-11-30 02:05 → 02:08 — turno nocturno (tarea programada) · 0 tareas
 - Sin respuestas nuevas en QUESTIONS.md (último cambio 2026-11-29 18:08). Sin tareas «EN CURSO (sesión interactiva)»; solo `.claude/launch.json` sin commit (no se toca).
 - Nada cambió desde la sesión de las 01:35: siguen sin existir `data/raw/belgique/statbel_bestat/` (Q63) ni `data/raw/malta/nso_wpd/` (Q74), `ZENSUS_TOKEN` sin definir (Q75), Q73 espera confirmación; Rusia (reintento del Archive) ATASCADA hasta el 2026-12-01 (no se reintentó); Rusia censo y Andorra geometría ATASCADAS; despliegue lo publica el usuario.
+
+### 2026-11-30 02:35 → 02:40 — turno nocturno (tarea programada) · 0 tareas
+- Sesión interactiva trabajando a la vez: cambios sin commit (Q73 Rumanía población por municipio, buscador `web/src/search.ts` + `pipeline/build_search_index.py`, `PROGRESS.md`/`QUESTIONS.md`); no se tocan ni se incluyen en este commit (registro añadido sobre la versión de HEAD).
+- Sin tareas libres: Bélgica (Q63) y Malta (Q74) siguen esperando las descargas a mano (`data/raw/belgique/statbel_bestat/`, `data/raw/malta/nso_wpd/` no existen); Alemania espera `ZENSUS_TOKEN` (sin definir, Q75); Q73 la está aplicando la sesión interactiva; Rusia (reintento del Archive) ATASCADA hasta el 2026-12-01; Rusia censo y Andorra geometría ATASCADAS; despliegue lo publica el usuario.
