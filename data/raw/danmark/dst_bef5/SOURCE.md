@@ -4,7 +4,7 @@
 - **Table**: BEF5 — Population 1 January by sex, age and country of birth (https://www.statbank.dk/BEF5)
 - **API**: https://api.statbank.dk/v1/data (POST, CSV with codes and labels, lang=en); table metadata from https://api.statbank.dk/v1/tableinfo/BEF5.
 - **Selection**: period 2026 (newest on the download date), whole country, sex and age eliminated (totals), every country of birth.
-- **Download date**: 2026-11-26
+- **Download date**: 2026-11-30
 - **Reference date**: 1 January 2026 (persons in the Central Person Register).
 - **Licence**: DST open data, free reuse with source attribution
   (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).

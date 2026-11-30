@@ -1,4 +1,5 @@
-"""Download Denmark's population by citizenship (regions, newest quarter) and country of birth (country) from DST.
+"""Download Denmark's population by citizenship and country of origin (regions, newest quarter) and country of birth
+(country) from DST.
 
 Newest official figures for Denmark (QUESTIONS.md Q58), from the Central Person Register as published by
 Statistics Denmark (DST) in StatBank, API https://api.statbank.dk/v1 (no key), English edition. Two sources, each
@@ -6,6 +7,9 @@ with its own reference date and SOURCE.md:
   danmark/dst_folk1b  FOLK1B  Population at the first day of the quarter by region, sex, age and citizenship -
                               newest quarter, both sexes, all ages, every region (Denmark, the 5 regions, the
                               municipalities) and every citizenship
+  danmark/dst_folk1c  FOLK1C  Population at the first day of the quarter by region, sex, age, ancestry and country
+                              of origin - newest quarter, both sexes, all ages, all ancestries, every region and
+                              every country of origin (persons of Danish origin = "Denmark")
   danmark/dst_bef5    BEF5    Population 1 January by sex, age and country of birth - newest year, whole country
                               (sex and age eliminated = totals)
 
@@ -34,6 +38,12 @@ TABLES = {
     "FOLK1B": ({"OMRÅDE": ["*"], "KØN": ["TOT"], "ALDER": ["IALT"], "STATSB": ["*"]},
                "Population at the first day of the quarter by region, sex, age and citizenship",
                "both sexes, all ages, every region (Denmark, regions, municipalities) and every citizenship",
+               "first day of quarter {period}"),
+    "FOLK1C": ({"OMRÅDE": ["*"], "KØN": ["TOT"], "ALDER": ["IALT"], "HERKOMST": ["TOT"], "IELAND": ["*"]},
+               "Population at the first day of the quarter by region, sex, age (5 years age groups), ancestry and "
+               "country of origin",
+               "both sexes, all ages, all ancestries, every region (Denmark, regions, municipalities) and every "
+               "country of origin",
                "first day of quarter {period}"),
     "BEF5": ({"FODLAND": ["*"]},
              "Population 1 January by sex, age and country of birth",

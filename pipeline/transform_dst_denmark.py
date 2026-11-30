@@ -9,6 +9,11 @@ them the "__national" keys):
   citizenship_country  FOLK1B, first day of the newest quarter (source danmark/dst_folk1b): Denmark (NUTS 0), the
                        99 municipalities (LAU 2024 codes DK_xxx, checked one to one), and NUTS 2 / NUTS 3 as exact
                        sums of their municipalities (Eurostat LAU 2024 - NUTS 2024 correspondence)
+  country_of_origin    FOLK1C, same quarter and regions as FOLK1B (source danmark/dst_folk1c): Statistics Denmark's
+                       country of origin of the whole population - "Denmark" for persons of Danish origin (at least
+                       one parent a Danish citizen born in Denmark); for immigrants and descendants, the country of
+                       birth of the immigrant or of the parents (DST definition). Shown in the Ethnicity mode, as
+                       the Netherlands' herkomstland (Q64), never merged with country of birth
   country_of_birth     BEF5, 1 January of the newest year (source danmark/dst_bef5), whole country only (DST does
                        not publish country of birth by region)
 Every published category except "Total" is a leaf (checked: they add up exactly to the published total).
@@ -97,13 +102,31 @@ def transform() -> tuple[pd.DataFrame, dict]:
               ("LAU", "LAU2024", {lau.at[g, "lau_id"]: s for g, s in m.iterrows()})]
     rows, lab_c = rows_for("citizenship_country", "danmark/dst_folk1b", year, levels, cat)
 
+    folk_c = read("FOLK1C")
+    (quarter_c,) = folk_c["TID_code"].unique()
+    if quarter_c != quarter:
+        raise ValueError(f"FOLK1C quarter {quarter_c} != FOLK1B {quarter}")
+    wide_c = leaves_of(folk_c, "OMRÅDE", "IELAND")
+    if set(wide_c.index) != set(wide.index):
+        raise ValueError("FOLK1C regions differ from FOLK1B")
+    m_c = wide_c.loc[munis]
+    if (m_c.sum() - wide_c.loc["000"]).abs().max() > 0.5:
+        raise ValueError("FOLK1C municipalities do not add up to Denmark")
+    n3_c = m_c.groupby(lau.loc[munis, "nuts3"].values).sum()
+    n2_c = n3_c.groupby(n3_c.index.str[:4]).sum()
+    levels_c = [("NUTS0", "NUTS2024", {"DK": wide_c.loc["000"]}), ("NUTS2", "NUTS2024", dict(n2_c.iterrows())),
+                ("NUTS3", "NUTS2024", dict(n3_c.iterrows())),
+                ("LAU", "LAU2024", {lau.at[g, "lau_id"]: s for g, s in m_c.iterrows()})]
+    origin, lab_o = rows_for("country_of_origin", "danmark/dst_folk1c", year, levels_c, cat)
+    rows += origin
+
     bef = read("BEF5")
     birth = leaves_of(bef, None, "FODLAND")
     (byear,) = bef["TID_code"].unique()
     more, lab_b = rows_for("country_of_birth", "danmark/dst_bef5", int(byear),
                            [("NUTS0", "NUTS2024", {"DK": birth.loc["DK"]})], cat)
     df = schema.coerce(pd.DataFrame(rows + more, columns=schema.COLUMNS))
-    return df, {"citizenship_country": lab_c, "country_of_birth": lab_b}
+    return df, {"citizenship_country": lab_c, "country_of_birth": lab_b, "country_of_origin": lab_o}
 
 
 def main() -> int:

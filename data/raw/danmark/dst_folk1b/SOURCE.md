@@ -4,7 +4,7 @@
 - **Table**: FOLK1B — Population at the first day of the quarter by region, sex, age and citizenship (https://www.statbank.dk/FOLK1B)
 - **API**: https://api.statbank.dk/v1/data (POST, CSV with codes and labels, lang=en); table metadata from https://api.statbank.dk/v1/tableinfo/FOLK1B.
 - **Selection**: period 2026K4 (newest on the download date), both sexes, all ages, every region (Denmark, regions, municipalities) and every citizenship.
-- **Download date**: 2026-11-26
+- **Download date**: 2026-11-30
 - **Reference date**: first day of quarter 2026K4 (persons in the Central Person Register).
 - **Licence**: DST open data, free reuse with source attribution
   (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).
