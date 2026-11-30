@@ -9,10 +9,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
 | Country of birth | 51 | 2001 | 2026 |
-| Ethnicity | 29 | 2001 | 2026 |
+| Ethnicity | 32 | 2001 | 2026 |
 | Nationality | 49 | 2001 | 2026 |
-| Language | 31 | 2001 | 2025 |
-| Religion | 29 | 2002 | 2025 |
+| Language | 32 | 2001 | 2025 |
+| Religion | 32 | 2002 | 2026 |
 
 ## What the map shows today
 
@@ -88,6 +88,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DE | Religion | **main** | `religion` | 2022 | census (Zensus), 15 May | LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400) | `deutschland/destatis_zensus2022_religion` |
 | DK | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5` |
 | DK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
+| DK | Ethnicity | **main** | `country_of_origin` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1c` |
 | DK | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b` |
 | DK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | EE | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
@@ -111,6 +112,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |
 | FI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21cob_r3` |
+| FI | Ethnicity | **main** | `country_of_origin` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak` |
 | FI | Nationality | **main** | `citizenship_country` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |
 | FI | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Language | **main** | `registered_language` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1), NUTS3 (19) | `suomi/statfi_vaerak` |
@@ -171,6 +173,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IS | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21cob_r3` |
 | IS | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `island/hagstofa` |
 | IS | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
+| IS | Religion | **main** | `religion` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1) | `island/hagstofa_religion` |
 | IT | Country of birth | **main** | `country_of_birth` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
 | IT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21cob_r3` |
 | IT | Nationality | **main** | `citizenship_country` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
@@ -180,6 +183,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21cob_r3` |
 | LI | Nationality | **main** | `citizenship_country` | 2025 | population register (Office of Statistics), 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_bevoelkerungsstand` |
 | LI | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21ctz_r3` |
+| LI | Language | **main** | `language_at_home` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
+| LI | Language | *variant* | `main_language` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
+| LI | Religion | **main** | `religion` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
 | LT | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register` |
 | LT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (10) | `europa/eurostat_cens_21cob_r3` |
 | LT | Ethnicity | **main** | `ethnicity` | 2021 | census | LAU (60), NUTS2 (2), NUTS3 (10) | `lietuva/lsd_census2021` |
@@ -240,6 +246,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PT | Country of birth | *variant* | `country_of_birth_group` | 2025 | official population estimate (INE), 31 Dec | NUTS0 (1) | `portugal/ine_estimativas` |
 | PT | Nationality | **main** | `citizenship_country` | 2025 | official population estimate (INE), 31 Dec | NUTS0 (1) | `portugal/ine_estimativas` |
 | PT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (25) | `europa/eurostat_cens_21ctz_r3` |
+| PT | Religion | **main** | `religion` | 2021 | census | LAU (3092), NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2021_religion` |
 | RO | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (42) | `europa/eurostat_cens_21cob_r3` |
 | RO | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
 | RO | Country of birth | *variant* | `place_of_birth` | 2021 | census | LAU (3181), NUTS0 (1), NUTS3 (42) | `romania/ins_census2021` |
@@ -255,6 +262,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
 | SE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
+| SE | Ethnicity | **main** | `foreign_swedish_background` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
 | SE | Nationality | **main** | `citizenship_country` | 2025 | population register (SCB), 31 Dec | NUTS0 (1) | `sverige/scb` |
 | SE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
 | SI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |
@@ -329,20 +337,19 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CH | Ethnicity |
 | CY | Ethnicity, Religion |
 | DE | Ethnicity |
-| DK | Ethnicity, Language, Religion |
+| DK | Language, Religion |
 | EL | Ethnicity, Language, Religion |
 | ES | Ethnicity, Language, Religion |
-| FI | Ethnicity |
 | FO | Ethnicity |
 | FR | Ethnicity, Language, Religion |
 | GG | Ethnicity, Nationality, Language, Religion |
 | GI | Ethnicity |
 | GL | Ethnicity, Nationality, Language, Religion |
 | IE | Language |
-| IS | Ethnicity, Language, Religion |
+| IS | Ethnicity, Language |
 | IT | Ethnicity, Language, Religion |
 | JE | Nationality, Language, Religion |
-| LI | Ethnicity, Language, Religion |
+| LI | Ethnicity |
 | LU | Ethnicity, Language, Religion |
 | LV | Religion |
 | MC | Country of birth, Ethnicity, Language, Religion |
@@ -350,8 +357,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MT | Ethnicity, Language, Religion |
 | NL | Language, Religion |
 | NO | Ethnicity, Language, Religion |
-| PT | Ethnicity, Language, Religion |
-| SE | Ethnicity, Language, Religion |
+| PT | Ethnicity, Language |
+| SE | Language, Religion |
 | SM | Country of birth, Ethnicity, Language, Religion |
 | TR | Ethnicity, Nationality, Language, Religion |
 | UA | Religion |

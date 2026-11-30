@@ -177,6 +177,8 @@ sources:
     citizenship_country: {native: ["Denmark"]}
   danmark/dst_bef5:
     country_of_birth: {native: ["Denmark"]}
+  danmark/dst_folk1c:
+    country_of_origin: {native: ["Denmark"]}   # FOLK1C: persons of Danish origin
   luxembourg/statec_lustat:   # STATEC LUSTAT DF_B1113, population by nationality on 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Luxembourg"], neutral: ["APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE"]}
   island/hagstofa:
@@ -187,6 +189,7 @@ sources:
     citizenship_country: {native: ["Slovenská republika"]}
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
+    country_of_origin: {native: ["Finland"]}   # 11rv: persons of Finnish background
     citizenship_country: {native: ["Finland"]}
   albania/instat_census2023:
     country_of_birth: {native: ["Shqipëri"]}

@@ -7,7 +7,7 @@
     "us": ["culture__nativity_place_of_birth", "culture__foreign_born_place_of_birth"]
   },
   "ethnicity": {
-    "europe": ["culture__ethnicity", "culture__second_ethnicity", "culture__country_of_origin"],
+    "europe": ["culture__ethnicity", "culture__second_ethnicity", "culture__country_of_origin", "culture__foreign_swedish_background"],
     "uk": ["culture__ethnicity"],
     "canada": ["culture__ethnic_origin", "culture__visible_minority"],
     "us": ["culture__ancestry", "culture__race_hispanic_origin"]

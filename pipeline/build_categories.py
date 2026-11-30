@@ -42,6 +42,8 @@ ENGLISH_SOURCES = {
     "norge/ssb",                            # Statistics Norway StatBank: English edition
     "island/hagstofa",                      # Statistics Iceland PxWeb: English edition
     "danmark/dst_folk1b",                   # Statistics Denmark StatBank: English edition
+    "danmark/dst_folk1c",
+    "island/hagstofa_religion",             # Statistics Iceland PxWeb: English edition                   # Statistics Denmark StatBank: English edition
     "danmark/dst_bef5",                     # Statistics Denmark StatBank: English edition
     "uk/ons_census2021_ew",                 # ONS Census 2021 (Nomis): English labels
     "uk/nisra_census2021",                  # NISRA Census 2021 main statistics: English labels

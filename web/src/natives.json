@@ -206,6 +206,17 @@
    "unranked": []
   }
  },
+ "danmark/dst_folk1c": {
+  "country_of_origin": {
+   "foreign_only": false,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "deutschland/destatis_azr2025": {
   "foreign_citizenship_country": {
    "foreign_only": true,
@@ -1043,6 +1054,15 @@
    "unranked": []
   },
   "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Finland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_origin": {
    "foreign_only": false,
    "native": [
     "Finland"

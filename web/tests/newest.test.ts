@@ -57,3 +57,14 @@ test("gaps of the chosen level show their parent region (Saarland districts publ
   assert.deepEqual(keep[1], [false, false, true]); // the districts without figures are not drawn...
   assert.deepEqual(keep[0], [true, false]); // ...and Saarland shows through; Kassel (fully covered) is not drawn
 });
+
+test("a tied level that draws the country as a single region loses to one that subdivides it", () => {
+  const nuts3 = layer("europe", "NUTS3", [["LI", "k", 2020]]);
+  const lau = layer("europe", "LAU", [["LI", "k", 2020], ["LI", "k", 2020], ["LI", "k", 2020]]);
+  const nuts0 = layer("europe", "NUTS0", [["LI", "k", 2020]]);
+  const r = pickNewestLevels([nuts0, nuts3, lau], TIE);
+  assert.equal(r.chosen.get("europe:LI"), "LAU");
+  // A newer single region still wins.
+  const r2 = pickNewestLevels([layer("europe", "NUTS0", [["LI", "k", 2025]]), lau], TIE);
+  assert.equal(r2.chosen.get("europe:LI"), "NUTS0");
+});

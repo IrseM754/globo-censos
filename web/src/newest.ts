@@ -8,7 +8,8 @@
  * with the geometry and data of one of its levels.
  *
  * For each (area, country) the level with the latest reference year among its drawn features wins;
- * ties (and countries without data in the mode) go to the first level of the area's tie order
+ * ties go to a level that subdivides the country over one that draws it as a single region, then (and countries
+ * without data in the mode) to the first level of the area's tie order
  * (world.ts NEWEST_TIE_ORDER: the area's priority level first).
  */
 
@@ -61,7 +62,7 @@ export function pickNewestLevels(
   gapParents: Record<string, Record<string, string[]>> = GAP_PARENTS,
 ): NewestResult {
   // group -> level -> {drawn, year}
-  const stats = new Map<string, Map<string, { drawn: boolean; year: number | null }>>();
+  const stats = new Map<string, Map<string, { drawn: boolean; year: number | null; features: number }>>();
   for (const l of layers) {
     const groups = groupKeys(l.area, l.countries);
     l.keys.forEach((key, i) => {
@@ -69,7 +70,8 @@ export function pickNewestLevels(
       const g = groups[i];
       let byLevel = stats.get(g);
       if (!byLevel) stats.set(g, (byLevel = new Map()));
-      const s = byLevel.get(l.levelId) ?? { drawn: true, year: null };
+      const s = byLevel.get(l.levelId) ?? { drawn: true, year: null, features: 0 };
+      s.features++;
       const y = l.years[i];
       if (typeof y === "number" && (s.year === null || y > s.year)) s.year = y;
       byLevel.set(l.levelId, s);
@@ -83,16 +85,22 @@ export function pickNewestLevels(
       const r = order.indexOf(id);
       return r === -1 ? order.length : r;
     };
+    // A tied level that draws the country as one single region (e.g. Liechtenstein's only NUTS 3 region) loses to a
+    // tied level that subdivides it (its 11 municipalities): same year, more detail.
+    const single = (n: number): number => (n === 1 ? 1 : 0);
     let best: string | null = null;
     let bestYear: number | null = null;
+    let bestData = 0;
     for (const [levelId, s] of byLevel) {
-      const better =
-        best === null ||
-        (s.year !== null && (bestYear === null || s.year > bestYear)) ||
-        (s.year === bestYear && rank(levelId) < rank(best));
+      const tieBetter =
+        s.year === bestYear &&
+        (single(s.features) < single(bestData) ||
+          (single(s.features) === single(bestData) && best !== null && rank(levelId) < rank(best)));
+      const better = best === null || (s.year !== null && (bestYear === null || s.year > bestYear)) || tieBetter;
       if (better) {
         best = levelId;
         bestYear = s.year;
+        bestData = s.features;
       }
     }
     if (best !== null) chosen.set(g, best);

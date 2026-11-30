@@ -89,10 +89,18 @@ sources:
     - kind: hash   # table MAN04203 metadata: its year list grows with each 1 January release
       url: https://px.hagstofa.is/pxen/api/v1/en/Ibuar/mannfjoldi/3_bakgrunnur/Rikisfang/MAN04203.px
       note: new Statistics Iceland population-by-citizenship year (MAN12104, country of birth, same release)
+  island/hagstofa_religion:
+    - kind: hash   # table MAN10001 metadata: its year list grows with each 1 January release
+      url: https://px.hagstofa.is/pxen/api/v1/en/Samfelag/menning/5_trufelog/trufelog/MAN10001.px
+      note: new Statistics Iceland year of population by religious and life stance organisation (MAN10001)
   danmark/dst_folk1b:
     - kind: hash   # StatBank table info: its period list grows with each quarterly release
       url: https://api.statbank.dk/v1/tableinfo/FOLK1B?lang=en&format=JSON
       note: new Statistics Denmark quarter of population by citizenship (FOLK1B)
+  danmark/dst_folk1c:
+    - kind: hash   # StatBank table info: its period list grows with each quarterly release
+      url: https://api.statbank.dk/v1/tableinfo/FOLK1C?lang=en&format=JSON
+      note: new Statistics Denmark quarter of population by country of origin (FOLK1C)
   danmark/dst_bef5:
     - kind: hash   # StatBank table info: its year list grows with each 1 January release
       url: https://api.statbank.dk/v1/tableinfo/BEF5?lang=en&format=JSON
@@ -615,3 +623,10 @@ sources:
     - {kind: http, url: "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"}
   srbija/rzs_population:   # the database page shows the table's last update and its newest period
     - {kind: text, url: "https://data.stat.gov.rs/Home/Result/18010403?languageCode=en-US", pattern: 'Last updated on:\s*[0-9/]+', note: new SORS population estimates (table 18010403)}
+  portugal/ine_census2021_religion:
+    - kind: hash   # indicator metadata: its last-update date changes if INE revises the 2021 census religion table
+      url: https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0012311&lang=EN
+      note: Statistics Portugal revised the Census 2021 religion indicator (0012311), or a newer census is out
+  liechtenstein/statistik_census2020:
+    - kind: http   # the 2020 census workbook; the 2025 census results will be a new publication
+      url: https://www.statistikportal.li/statistikportal/publications/213-bevoelkerungsstruktur/2020/01/1/213.2020.01.1_02_bevoelkerungsstruktur-2020-tabellen.xlsx

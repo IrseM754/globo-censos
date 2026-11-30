@@ -494,6 +494,15 @@
      "levels": "NUTS0 (1)"
     }
    ],
+   "ethnicity": [
+    {
+     "years": "2026",
+     "kind": "population register (Statistics Denmark), 1 Oct",
+     "variable": "country_of_origin",
+     "source_id": "danmark/dst_folk1c",
+     "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
+    }
+   ],
    "nationality": [
     {
      "years": "2026",
@@ -620,6 +629,15 @@
      "variable": "country_of_birth",
      "source_id": "suomi/statfi_vaerak",
      "levels": "LAU (308)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2025",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_origin",
+     "source_id": "suomi/statfi_vaerak",
+     "levels": "LAU (308), NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -1047,6 +1065,15 @@
      "source_id": "island/hagstofa",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     }
+   ],
+   "religion": [
+    {
+     "years": "2026",
+     "kind": "population register (Statistics Iceland), 1 Jan",
+     "variable": "religion",
+     "source_id": "island/hagstofa_religion",
+     "levels": "NUTS0 (1), NUTS2 (1)"
+    }
    ]
   },
   "IT": {
@@ -1105,6 +1132,24 @@
      "kind": "population register (Office of Statistics), 31 Dec",
      "variable": "citizenship_country",
      "source_id": "liechtenstein/statistik_bevoelkerungsstand",
+     "levels": "LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2020",
+     "kind": "census, 31 Dec",
+     "variable": "language_at_home",
+     "source_id": "liechtenstein/statistik_census2020",
+     "levels": "LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2020",
+     "kind": "census, 31 Dec",
+     "variable": "religion",
+     "source_id": "liechtenstein/statistik_census2020",
      "levels": "LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1)"
     }
    ]
@@ -1519,6 +1564,15 @@
      "source_id": "portugal/ine_estimativas",
      "levels": "NUTS0 (1)"
     }
+   ],
+   "religion": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "portugal/ine_census2021_religion",
+     "levels": "LAU (3092), NUTS0 (1), NUTS2 (9), NUTS3 (26)"
+    }
    ]
   },
   "RO": {
@@ -1635,6 +1689,15 @@
      "years": "2025",
      "kind": "population register (SCB), 31 Dec",
      "variable": "country_of_birth",
+     "source_id": "sverige/scb",
+     "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2025",
+     "kind": "population register (SCB), 31 Dec",
+     "variable": "foreign_swedish_background",
      "source_id": "sverige/scb",
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     }
