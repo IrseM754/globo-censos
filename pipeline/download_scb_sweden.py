@@ -6,6 +6,8 @@ Newest official figures for Sweden (QUESTIONS.md Q58): the population register a
   BE0101F/UtlmedbRCKM        Foreign citizens by country of citizenship, age and sex (Sweden)
   BE0101F/FolkmMedblandHVD   Population by group of citizenship (Swedish citizens / other EU / non-EU / stateless /
                              unknown) and Human Development Index (Sweden)
+  BE0101Q/UtlSvBakgFinCKM    Number of persons by region, foreign/Swedish background (detailed division), age and
+                             sex (country, counties, municipalities)
 Both sexes, all ages, newest year of each table (they must agree).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/download_scb_sweden.py
@@ -31,6 +33,7 @@ TABLES = {
     "BE0101E/FolkmRegFlandKCKM": {"Region": None, "Fodelseregion": None, "Kon": ["TotSa"]},
     "BE0101F/UtlmedbRCKM": {"Medbland": None, "Alder": ["TotSA"], "Kon": ["TotSa"]},
     "BE0101F/FolkmMedblandHVD": {"Medborgarskap": None, "HDI": ["TOT"], "Kon": ["1+2"], "Alder": ["TOT1"]},
+    "BE0101Q/UtlSvBakgFinCKM": {"Region": None, "UtlBakgrund": None, "Alder": ["TOT1"], "Kon": ["TotSa"]},
 }
 
 SOURCE_MD = """# SCB (Statistics Sweden) — population by country of birth and by citizenship, 31 December {year}

@@ -4,7 +4,7 @@ Reads   data/raw/sverige/scb/*.json   (download_scb_sweden.py)
 Writes  data/processed/sverige_scb.parquet and the .labels_en.json sidecar
 
 Newest official figures (QUESTIONS.md Q58), from the population register. Names as published in SCB's English
-edition of the Statistical Database (the English source is official; rule 3). Two variables, never merged with the
+edition of the Statistical Database (the English source is official; rule 3). Three variables, never merged with the
 Eurostat 2021 census hub (build_dev_geojson.py gives them the "__national" keys):
   country_of_birth     BE0101E/FolkmRegFlandKCKM: Sweden (NUTS 0), the 21 counties (= NUTS 3), the 290 municipalities
                        (LAU), and the NUTS 2 regions as sums of their counties. SCB groups countries of birth with fewer
@@ -13,6 +13,10 @@ Eurostat 2021 census hub (build_dev_geojson.py gives them the "__national" keys)
   citizenship_country  Sweden only: "Swedish citizenship" (BE0101F/FolkmMedblandHVD) and the foreign citizens by
                        country of citizenship (BE0101F/UtlmedbRCKM), both from the same register at the same date
                        (checked: Swedish + all foreign citizens = the population total). No subtraction.
+  foreign_swedish_background  BE0101Q/UtlSvBakgFinCKM: foreign/Swedish background, detailed division (foreign born;
+                       born in Sweden with two foreign-born parents; with one; with two parents born in Sweden), same
+                       regions as country of birth. Shown in the Ethnicity mode (Sweden publishes no ethnicity),
+                       labels as published by SCB with the first letter capitalised.
 
 From 2025 SCB adds a small controlled random noise to every cell (Cell Key Method), so published totals are not
 always the sum of their components: shares are computed over the sum of the published categories, and the
@@ -85,6 +89,28 @@ def birth(lau: pd.DataFrame) -> tuple[list[dict], dict, int]:
     return [("country_of_birth", series, lab)], lab, year
 
 
+def background(lau: pd.DataFrame) -> tuple[list[dict], dict, int]:
+    """Foreign/Swedish background (detailed division) of the whole population, same regions as country of birth."""
+    df, labels, year = cube("UtlSvBakgFinCKM")
+    lab = {k: v.strip().capitalize() for k, v in labels["UtlBakgrund"].items()}
+    wide = df.pivot(index="Region", columns="UtlBakgrund", values="value")
+    counties = [r for r in wide.index if len(r) == 2 and r != "00"]
+    municipalities = [r for r in wide.index if len(r) == 4]
+    county_nuts3 = lau.drop_duplicates("county").set_index("county")["nuts3"]
+    if set(municipalities) != set(lau.index) or set(counties) != set(county_nuts3.index):
+        raise ValueError("background: regions differ from LAU 2024 / counties")
+    cols = [c for c in wide.columns if c != "TotUI"]
+    for reg in wide.index:
+        check_total(f"background {reg}", wide.at[reg, "TotUI"], wide.loc[reg, cols].fillna(0).sum())
+    leaves = wide[cols].fillna(0.0)
+    n3 = leaves.loc[counties].set_axis([county_nuts3[c] for c in counties])
+    n2 = n3.groupby(n3.index.str[:4]).sum()
+    series = [("NUTS0", "NUTS2024", {"SE": leaves.loc["00"]}), ("NUTS2", "NUTS2024", dict(n2.iterrows())),
+              ("NUTS3", "NUTS2024", dict(n3.iterrows())),
+              ("LAU", "LAU2024", {lau.at[m, "lau_id"]: leaves.loc[m] for m in municipalities})]
+    return [("foreign_swedish_background", series, lab)], lab, year
+
+
 def citizenship() -> tuple[list, dict, int]:
     foreign, flab, y1 = cube("UtlmedbRCKM")
     groups, glab, y2 = cube("FolkmMedblandHVD")
@@ -112,10 +138,11 @@ def transform() -> tuple[pd.DataFrame, dict]:
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
     b, _, yb = birth(lau)
     c, _, yc = citizenship()
-    if yb != yc:
-        raise ValueError(f"country of birth {yb} and citizenship {yc} of different years")
+    g, _, yg = background(lau)
+    if not yb == yc == yg:
+        raise ValueError(f"country of birth {yb}, citizenship {yc} and background {yg} of different years")
     rows, labels = [], {}
-    for variable, levels, lab in b + c:
+    for variable, levels, lab in b + c + g:
         labels[variable] = {}
         for level, bv, series in levels:
             for rid, s in series.items():

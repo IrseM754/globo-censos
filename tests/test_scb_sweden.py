@@ -27,7 +27,9 @@ def test_levels_and_partitions(result):
     per = d.drop_duplicates(["variable", "level", "region_id"]).groupby(["variable", "level"]).size().to_dict()
     assert per == {("citizenship_country", "NUTS0"): 1, ("country_of_birth", "NUTS0"): 1,
                    ("country_of_birth", "NUTS2"): 8, ("country_of_birth", "NUTS3"): 21,
-                   ("country_of_birth", "LAU"): 290}
+                   ("country_of_birth", "LAU"): 290, ("foreign_swedish_background", "NUTS0"): 1,
+                   ("foreign_swedish_background", "NUTS2"): 8, ("foreign_swedish_background", "NUTS3"): 21,
+                   ("foreign_swedish_background", "LAU"): 290}
     sums = d.groupby(["level", "region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     assert set(labels["country_of_birth"]) == set(d.loc[d["variable"] == "country_of_birth", "category"])
