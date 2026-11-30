@@ -1,0 +1,65 @@
+# INE (Spain) — Estadística Continua de Población (ECP), population at 1 January, older years
+
+- **Publisher**: Instituto Nacional de Estadística (INE), Spain.
+- **API**: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/<id>?date=<YYYY>0101&tip=AM&tv=356:15668&tv=18:451 (all ages, both sexes, series with
+  metadata; Spanish and English editions). Table pages: https://www.ine.es/jaxiT3/Tabla.htm?t=<id>
+- **Tables**: the same as `../ine_ecp/`:
+  - 56936: nationality, detailed, Spain
+  - 56937: country of birth, detailed, Spain
+  - 77019: nationality, groups of countries, autonomous communities and cities
+  - 77023: nationality, groups of countries, provinces
+  - 56943: place of birth, groups of countries, autonomous communities and cities
+  - 56948: place of birth, groups of countries, provinces
+- **Reference dates**: 1 January of 2006, 2011, 2016, 2021.
+- **Download date**: 2026-11-30
+- **Licence / reuse**: INE open data, free reuse citing INE as the source (https://www.ine.es/dyngs/AYU/index.htm?cid=1304).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest date comes from `../ine_ecp/`.
+- **Files** (SHA-256):
+  - `2006/56936.json` — 89793068d309fe259776493d00632c8875c032a6595fdeee483ca129487d1f22
+  - `2006/56936_en.json` — a79b7eebd8cb705ab31c8009c749aef530fd1a4d82e3a09d0638703cdf1e293e
+  - `2006/56937.json` — 928d48791de104d37844651c7e03d3785461766c623a4c166f45bae9ca348045
+  - `2006/56937_en.json` — 58164931fbe948e4ec6c4312b5cb9d5d51e0660fa3845d7ab9f5221040822318
+  - `2006/77019.json` — 0af1ba734257a51c0cb7f3a2f195439e2f8915c435512c8106f3fb22cf5d650b
+  - `2006/77019_en.json` — 1b99012d1fc5213e88df4f7644cfefea1b348ccefbb95ef9dad5be11c2d48fb7
+  - `2006/77023.json` — 53cd44505be62e30fc1ea600aee7f1bff220145c3e33700eefc258baacad9a21
+  - `2006/77023_en.json` — 80b7a4425fe35bf317bfc83703975e34e1c7e0f959d364817df39545b302f736
+  - `2006/56943.json` — 8700b305f7ac223e6a7a49640359792e997c72fb8598e561fea7a3d375759229
+  - `2006/56943_en.json` — af8762bed4f4839f9b43ea179fc683420ea042c36e088d9fcf8c24945cfe8329
+  - `2006/56948.json` — ae9a528d106f262c8e36b3b7b25509ef5fef58232f82ac4654a0f08773233503
+  - `2006/56948_en.json` — efd3d27983c5abdea6ea4760d7f0078f412e9fdfae53217c3f756d5f970fd90a
+  - `2011/56936.json` — 0b44355e21086626ba077ccea1d35e61c45a8fc0259919ff8ea967e3201b335f
+  - `2011/56936_en.json` — 7942786129ef2f9f934ebbc39caa6463d3a4698f8d00c965624cffd5757b75a7
+  - `2011/56937.json` — 4fb63a225fe5e7dbae8f715bfbfdde6fdedafef600e97ec6eaf06a7dd19f7d3a
+  - `2011/56937_en.json` — 4356683d6838bc89bd93a2b01ef21e4c05e974fef1715f31c8353518d1c66b5b
+  - `2011/77019.json` — 3ca3b0d7bd14a04005449940a993a1356953071630c727b746b0626817c3e88d
+  - `2011/77019_en.json` — 5df6cb7e86f3bef3ac09456a193224f08dd057aee3a606c6ec19c90ad19dd228
+  - `2011/77023.json` — 8bcecf72a18c0f9399cd77faa571478de1d42f6a98fb282cc60d16fb4a185bf9
+  - `2011/77023_en.json` — 006a7cf8e83f57307cba81c9d1dfc3988629c0fe182a69281ed09a1dbbd221ac
+  - `2011/56943.json` — 28335ba4c6d421f79d08064e51be65400a41f901c6a7bd9a0ebf1ae0a6b5409f
+  - `2011/56943_en.json` — 8c2afaab9ad68885b594dadf771e0bbbc3b782656c074a95c90ee83b41d4753f
+  - `2011/56948.json` — 9a813efd6fe7ba3f864e6a95968fbe72034a3b67e7fd795b1a9a0ca591bc02fc
+  - `2011/56948_en.json` — 5f299b20c6e6d4ebeca976f2a77cd4f4572248d4ce27497138c681e5495e53d0
+  - `2016/56936.json` — d391196d40019bd0ae5c2624208dd829b901f26e01a24825e57b9b42e78c26cb
+  - `2016/56936_en.json` — 48a4850943c961966f17200466817d5104c367f4a85381cd0b24594b974d5355
+  - `2016/56937.json` — 74fb593f678d5325b323667291a27a30f974cbbb2d2b2c6b8fb6006e066edcf5
+  - `2016/56937_en.json` — e44abd2df55fec8f87d913a05708795122a570c0788d2a56a6f7846ac16c7397
+  - `2016/77019.json` — a9bc1d3a78f01cbd024ad4a4601b75c74f203681763f72f5ea146e8545a9e7df
+  - `2016/77019_en.json` — f9c9c318841d52f0b22721ba0c688a6ee71cd28965b8bd9a36011fb340bd7612
+  - `2016/77023.json` — 6bdb496632e034b09bebdb16e287e6eb75e3db8ab34b71e4345742349095ff26
+  - `2016/77023_en.json` — 34b3ef71dda4b933b32b681c86b58b77dce523453ad6cbb2e3d3fa303ffe81d6
+  - `2016/56943.json` — d4f209f0e3c8deff57f3d7d75d70fc4b1ea66ccc65596702c8c8cf09538eb240
+  - `2016/56943_en.json` — 38ba9ba07e1c82bf22cd77f39bde45c3b04c13f0d4bf0dbef4e7b451054daad0
+  - `2016/56948.json` — a36a2acf9b3a11026e879408644aa3eab774ea6dfe47931fd4215cfeabb6f9ba
+  - `2016/56948_en.json` — 6746bea1fc65c2a8107d7b6277e3dfb211500195bb236512874684e199d8b2b9
+  - `2021/56936.json` — 327a0e959d570456d66a2647347518fe4bdb759e6fe053d7325ea2dc7064179c
+  - `2021/56936_en.json` — b9e17ca247bc2dfa36109e3fd0ef91714dd8b1bdc85d66b2956b35d0407c97ea
+  - `2021/56937.json` — ac6766357d97cd254216db630806373ecb42271bcecb2ba665807a06acd7b940
+  - `2021/56937_en.json` — 7c1d5259af08852b03d3591eda36c1cc94fb40d83357730d20edd9cdc76ab683
+  - `2021/77019.json` — 9462466b932c23a974a498a23bcbbb7651f81528bc20e6666ab7e9cd473e3be6
+  - `2021/77019_en.json` — eccd5daec9e6bcc5d260161740f845f7a62b7752e1797d4b601900a9596a7473
+  - `2021/77023.json` — 481b8dcb712f4949d168bb1aaca6492220e6059185d23646da82f9f961d7a46a
+  - `2021/77023_en.json` — cb11376beb235f33cec9c4777370ab1e6e4da0d8862a0f178abc436a3649c0cb
+  - `2021/56943.json` — c677d9fc300d000971eb598581e78b4c6a1d8796049f2bf62f70f1335de66f58
+  - `2021/56943_en.json` — abd9b00cb9c025758a2429e6829cf8abfa3c34d49ad4ade414acb7523c3bd070
+  - `2021/56948.json` — c15f3c6bfb601d7ef0d8f8b285b2bb44ae2d261a1df21fe2de4a2b5eb7a20fbc
+  - `2021/56948_en.json` — 9749eae885f6f67bb4fda0f90c996b024c70749b4b1367110c1b7b17eec78425

@@ -483,7 +483,7 @@ _birthplace_national_rules: &birthplace_national_rules
   - ["Africa", africa]
   - ["Oceania", oceania]
   # INE ECP 2026 (Spain): groups of countries published by province and community, and its "other ..." rows
-  - ["Country of the EU-27 .2020. other than Spain|EU-27 .2020. other than Spain|European country outside the EU-27 .2020.|Europe outside the EU-27 .2020.|Other countries of the European Union|Other countries of the rest of Europe", europe]
+  - ["Country of the EU-27 .2020. other than Spain|EU-27 .2020. other than Spain|European country outside the EU-27 .2020.|Europe outside the EU-27 .2020.|Country of the EU-28 other than Spain|EU-28 other than Spain|European country outside the EU-28|Europe outside the EU-28|Other countries of the European Union|Other countries of the rest of Europe", europe]
   - ["Central America and the Caribbean|Other countries of Central America and the Caribbean|Other South American countries", americas]
   - ["Other African countries", africa]
   - ["Other Asian countries", asia]

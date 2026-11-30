@@ -333,6 +333,13 @@
      "variable": "country_of_birth",
      "source_id": "switzerland/bfs_statpop",
      "levels": "LAU (2113)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_birth",
+     "source_id": "switzerland/bfs_statpop_timeline",
+     "levels": "LAU (2113)"
     }
    ],
    "nationality": [
@@ -341,6 +348,13 @@
      "kind": "population register, 31 Dec",
      "variable": "citizenship_country",
      "source_id": "switzerland/bfs_statpop",
+     "levels": "LAU (2113)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "citizenship_country",
+     "source_id": "switzerland/bfs_statpop_timeline",
      "levels": "LAU (2113)"
     }
    ],
@@ -616,6 +630,13 @@
      "variable": "country_of_birth",
      "source_id": "espana/ine_ecp",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "population register (INE ECP), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "espana/ine_ecp_timeline",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
    ],
    "nationality": [
@@ -631,6 +652,13 @@
      "kind": "population register (INE ECP), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "espana/ine_ecp",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "population register (INE ECP), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "espana/ine_ecp_timeline",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
    ]
@@ -1708,7 +1736,7 @@
     },
     {
      "years": "2006–2021",
-     "kind": "?",
+     "kind": "population register (SCB), 31 Dec",
      "variable": "country_of_birth",
      "source_id": "sverige/scb_timeline",
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
@@ -1724,7 +1752,7 @@
     },
     {
      "years": "2006–2021",
-     "kind": "?",
+     "kind": "population register (SCB), 31 Dec",
      "variable": "foreign_swedish_background",
      "source_id": "sverige/scb_timeline",
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"

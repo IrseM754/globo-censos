@@ -412,6 +412,26 @@
    "unranked": []
   }
  },
+ "espana/ine_ecp_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Española"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "España"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "estonia/stat_register": {
   "citizenship": {
    "foreign_only": false,
@@ -1126,6 +1146,26 @@
   }
  },
  "switzerland/bfs_statpop": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Switzerland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "In Switzerland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "switzerland/bfs_statpop_timeline": {
   "citizenship_country": {
    "foreign_only": false,
    "native": [

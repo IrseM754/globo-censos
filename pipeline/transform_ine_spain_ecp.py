@@ -41,6 +41,9 @@ RAW = schema.RAW_DIR / "espana" / "ine_ecp"
 OUT = schema.PROCESSED_DIR / "espana_ine_ecp.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "espana_ine_ecp.labels_en.json"
 BOUNDARY = "NUTS2024"
+# Largest accepted gap (people) between a published total and the sum of its parts: none in the newest figures; the
+# older years recalculated by INE (transform_ine_spain_ecp_timeline.py) differ by a few people from rounding.
+TOLERANCE = 0.5
 LAYER = "culture"
 # variable -> (national detailed table, community table, province table)
 TABLES = {
@@ -67,11 +70,24 @@ GROUP_LEAVES = {
     "country_of_birth": ["España", "UE27_2020 sin España", "Europa menos UE27_2020", "África", "América del Norte",
                          "Centro América y Caribe", "Sudamérica", "Asia", "Oceanía"],
 }
+# Older years (timeline, QUESTIONS.md Q84): INE's recalculated series group Europe by the EU of 28 (with the United
+# Kingdom) instead; published as such, never regrouped.
+GROUP_LEAVES_EU28 = {
+    "citizenship_country": ["Española", "País de la UE28 sin España", "País de Europa menos UE28", "De Africa",
+                            "De América del Norte", "De Centro América y Caribe", "De Sudamérica", "De Asia",
+                            "De Oceanía", "Apátridas"],
+    "country_of_birth": ["España", "UE28 sin España", "Europa menos UE28", "África", "América del Norte",
+                         "Centro América y Caribe", "Sudamérica", "Asia", "Oceanía"],
+}
 EN_FIXES = {
     "País de la UE27_2020 sin España": "Country of the EU-27 (2020) other than Spain",
     "UE27_2020 sin España": "EU-27 (2020) other than Spain",
     "País de Europa menos UE27_2020": "European country outside the EU-27 (2020)",
     "Europa menos UE27_2020": "Europe outside the EU-27 (2020)",
+    "País de la UE28 sin España": "Country of the EU-28 other than Spain",
+    "UE28 sin España": "EU-28 other than Spain",
+    "País de Europa menos UE28": "European country outside the EU-28",
+    "Europa menos UE28": "Europe outside the EU-28",
     "De Africa": "Africa", "África": "Africa",
     "De América del Norte": "North America", "América del Norte": "North America",
     "De Centro América y Caribe": "Central America and the Caribbean",
@@ -95,8 +111,8 @@ def cells(table: int) -> tuple[pd.DataFrame, dict[str, str]]:
     es, en = series(table), {s["COD"]: s for s in series(table, True)}
     rows, labels = [], {}
     for s in es:
-        if not s["Data"]:
-            continue  # groups INE no longer fills (e.g. UE28 at some levels)
+        if not s["Data"] or s["Data"][0]["Valor"] is None:
+            continue  # groups INE does not fill (UE28 at some levels; UE27_2020 in the years before 2020)
         geo = s["MetaData"][0]  # territory first in every table (Total Nacional / community / province)
         (cat,) = [m for m in s["MetaData"] if m["T3_Variable"] not in NON_CATEGORY_VARIABLES]
         (d,) = s["Data"]
@@ -113,12 +129,14 @@ def cells(table: int) -> tuple[pd.DataFrame, dict[str, str]]:
 def leaves(df: pd.DataFrame, variable: str, detailed: bool) -> pd.DataFrame:
     cats = set(df["category"])
     keep = (cats - PARENTS) if detailed else set(GROUP_LEAVES[variable])
+    if not detailed and not keep <= cats and set(GROUP_LEAVES_EU28[variable]) <= cats:
+        keep = set(GROUP_LEAVES_EU28[variable])
     if not detailed and not keep <= cats:
         raise ValueError(f"{variable}: published groups changed, missing {keep - cats}")
     out = df[df["category"].isin(keep)]
     totals = df[df["category"] == "Total"].set_index("geo")["value"]
     sums = out.groupby("geo")["value"].sum()
-    bad = (sums - totals.reindex(sums.index)).abs() > 0.5
+    bad = (sums - totals.reindex(sums.index)).abs() > TOLERANCE
     if bad.any():
         raise ValueError(f"{variable}: leaves differ from the total in {list(bad[bad].index)[:5]}")
     return out
@@ -152,14 +170,14 @@ def transform() -> tuple[pd.DataFrame, dict]:
         years |= set(nat["year"]) | set(ccaa["year"]) | set(prov["year"])
         prov_tot = prov[(prov["category"] == "Total") & (prov["geo"] != "00")].set_index("geo")["value"]
         nat_tot = nat.loc[nat["category"] == "Total", "value"].iloc[0]
-        if abs(prov_tot.sum() - nat_tot) > 0.5:
+        if abs(prov_tot.sum() - nat_tot) > TOLERANCE:
             raise ValueError(f"{variable}: provinces {prov_tot.sum()} != Spain {nat_tot}")
         # communities -> NUTS 2 by equal population (sum of their provinces)
         nuts2_pop = prov_tot.groupby(prov_tot.index.map(prov_nuts2)).sum()
         ccaa_tot = ccaa[(ccaa["category"] == "Total") & (ccaa["geo"] != "00")].set_index("geo")["value"]
         ccaa_nuts2 = {}
         for code, pop in ccaa_tot.items():
-            hit = [n for n, p in nuts2_pop.items() if abs(p - pop) < 0.5]
+            hit = [n for n, p in nuts2_pop.items() if abs(p - pop) <= TOLERANCE]
             if len(hit) != 1:
                 raise ValueError(f"{variable}: community {code} ({pop}) matches NUTS 2 {hit}")
             ccaa_nuts2[code] = hit[0]

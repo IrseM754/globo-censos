@@ -13808,6 +13808,426 @@ espana/ine_ecp:
   - en: Africa
     original: África
     status: ok
+espana/ine_ecp_timeline:
+  citizenship_country:
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: Stateless
+    original: Apátridas
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Africa
+    original: De Africa
+    status: ok
+  - en: North America
+    original: De América del Norte
+    status: ok
+  - en: Asia
+    original: De Asia
+    status: ok
+  - en: Central America and the Caribbean
+    original: De Centro América y Caribe
+    status: ok
+  - en: Oceania
+    original: De Oceanía
+    status: ok
+  - en: South America
+    original: De Sudamérica
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Spanish
+    original: Española
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: Other Asian countries
+    original: Otro país de Asia
+    status: ok
+  - en: Other South American countries
+    original: Otro país de Sudamérica
+    status: ok
+  - en: Other countries of the European Union
+    original: Otro país de la Unión Europea sin España
+    status: ok
+  - en: Other African countries
+    original: Otro país de África
+    status: ok
+  - en: Other countries of the rest of Europe
+    original: Otro país del resto de Europa
+    status: ok
+  - en: Other countries of Central America and the Caribbean
+    original: Otros países de Centro América y Caribe
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: European country outside the EU-27 (2020)
+    original: País de Europa menos UE27_2020
+    status: ok
+  - en: European country outside the EU-28
+    original: País de Europa menos UE28
+    status: ok
+  - en: Country of the EU-27 (2020) other than Spain
+    original: País de la UE27_2020 sin España
+    status: ok
+  - en: Country of the EU-28 other than Spain
+    original: País de la UE28 sin España
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  country_of_birth:
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: North America
+    original: América del Norte
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Asia
+    original: Asia
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Central America and the Caribbean
+    original: Centro América y Caribe
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Spain
+    original: España
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Europe outside the EU-27 (2020)
+    original: Europa menos UE27_2020
+    status: ok
+  - en: Europe outside the EU-28
+    original: Europa menos UE28
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: Oceania
+    original: Oceanía
+    status: ok
+  - en: Other Asian countries
+    original: Otro país de Asia
+    status: ok
+  - en: Other South American countries
+    original: Otro país de Sudamérica
+    status: ok
+  - en: Other countries of the European Union
+    original: Otro país de la Unión Europea sin España
+    status: ok
+  - en: Other African countries
+    original: Otro país de África
+    status: ok
+  - en: Other countries of the rest of Europe
+    original: Otro país del resto de Europa
+    status: ok
+  - en: Other countries of Central America and the Caribbean
+    original: Otros países de Centro América y Caribe
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: South America
+    original: Sudamérica
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: EU-27 (2020) other than Spain
+    original: UE27_2020 sin España
+    status: ok
+  - en: EU-28 other than Spain
+    original: UE28 sin España
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Africa
+    original: África
+    status: ok
 estonia/stat_census2021:
   citizenship:
   - en: Estonian citizenship
@@ -36479,6 +36899,612 @@ switzerland/bfs_statpop:
   - en: In Switzerland
     original: In Switzerland
     status: ok
+switzerland/bfs_statpop_timeline:
+  citizenship_country:
+  - en: ''
+    original: Afghanistan
+    status: needs_review
+  - en: ''
+    original: Albania
+    status: needs_review
+  - en: ''
+    original: Algeria
+    status: needs_review
+  - en: ''
+    original: Andorra
+    status: needs_review
+  - en: ''
+    original: Angola
+    status: needs_review
+  - en: ''
+    original: Antigua and Barbuda
+    status: needs_review
+  - en: ''
+    original: Argentina
+    status: needs_review
+  - en: ''
+    original: Armenia
+    status: needs_review
+  - en: ''
+    original: Australia
+    status: needs_review
+  - en: ''
+    original: Austria
+    status: needs_review
+  - en: ''
+    original: Azerbaijan
+    status: needs_review
+  - en: ''
+    original: Bahamas
+    status: needs_review
+  - en: ''
+    original: Bahrain
+    status: needs_review
+  - en: ''
+    original: Bangladesh
+    status: needs_review
+  - en: ''
+    original: Barbados
+    status: needs_review
+  - en: ''
+    original: Belarus
+    status: needs_review
+  - en: ''
+    original: Belgium
+    status: needs_review
+  - en: ''
+    original: Belize
+    status: needs_review
+  - en: ''
+    original: Benin
+    status: needs_review
+  - en: ''
+    original: Bhutan
+    status: needs_review
+  - en: ''
+    original: Bolivia
+    status: needs_review
+  - en: ''
+    original: Bosnia and Herzegovina
+    status: needs_review
+  - en: ''
+    original: Botswana
+    status: needs_review
+  - en: ''
+    original: Brazil
+    status: needs_review
+  - en: ''
+    original: Brunei
+    status: needs_review
+  - en: ''
+    original: Bulgaria
+    status: needs_review
+  - en: ''
+    original: Burkina Faso
+    status: needs_review
+  - en: ''
+    original: Burundi
+    status: needs_review
+  - en: ''
+    original: Cabo Verde
+    status: needs_review
+  - en: ''
+    original: Cambodia
+    status: needs_review
+  - en: ''
+    original: Cameroon
+    status: needs_review
+  - en: ''
+    original: Canada
+    status: needs_review
+  - en: ''
+    original: Central African Republic
+    status: needs_review
+  - en: ''
+    original: Chad
+    status: needs_review
+  - en: ''
+    original: Chile
+    status: needs_review
+  - en: ''
+    original: China
+    status: needs_review
+  - en: ''
+    original: Colombia
+    status: needs_review
+  - en: ''
+    original: Comoros
+    status: needs_review
+  - en: ''
+    original: Congo (Brazzaville)
+    status: needs_review
+  - en: ''
+    original: Congo (Kinshasa)
+    status: needs_review
+  - en: ''
+    original: Costa Rica
+    status: needs_review
+  - en: ''
+    original: Croatia
+    status: needs_review
+  - en: ''
+    original: Cuba
+    status: needs_review
+  - en: ''
+    original: Cyprus
+    status: needs_review
+  - en: ''
+    original: Czechia
+    status: needs_review
+  - en: ''
+    original: Côte d'Ivoire
+    status: needs_review
+  - en: ''
+    original: Denmark
+    status: needs_review
+  - en: ''
+    original: Djibouti
+    status: needs_review
+  - en: ''
+    original: Dominica
+    status: needs_review
+  - en: ''
+    original: Dominican Republic
+    status: needs_review
+  - en: ''
+    original: Ecuador
+    status: needs_review
+  - en: ''
+    original: Egypt
+    status: needs_review
+  - en: ''
+    original: El Salvador
+    status: needs_review
+  - en: ''
+    original: Equatorial Guinea
+    status: needs_review
+  - en: ''
+    original: Eritrea
+    status: needs_review
+  - en: ''
+    original: Estonia
+    status: needs_review
+  - en: ''
+    original: Eswatini
+    status: needs_review
+  - en: ''
+    original: Ethiopia
+    status: needs_review
+  - en: ''
+    original: Fiji
+    status: needs_review
+  - en: ''
+    original: Finland
+    status: needs_review
+  - en: ''
+    original: France
+    status: needs_review
+  - en: ''
+    original: Gabon
+    status: needs_review
+  - en: ''
+    original: Gambia
+    status: needs_review
+  - en: ''
+    original: Georgia
+    status: needs_review
+  - en: ''
+    original: Germany
+    status: needs_review
+  - en: ''
+    original: Ghana
+    status: needs_review
+  - en: ''
+    original: Greece
+    status: needs_review
+  - en: ''
+    original: Grenada
+    status: needs_review
+  - en: ''
+    original: Guatemala
+    status: needs_review
+  - en: ''
+    original: Guinea
+    status: needs_review
+  - en: ''
+    original: Guinea-Bissau
+    status: needs_review
+  - en: ''
+    original: Guyana
+    status: needs_review
+  - en: ''
+    original: Haiti
+    status: needs_review
+  - en: ''
+    original: Honduras
+    status: needs_review
+  - en: ''
+    original: Hungary
+    status: needs_review
+  - en: ''
+    original: Iceland
+    status: needs_review
+  - en: ''
+    original: India
+    status: needs_review
+  - en: ''
+    original: Indonesia
+    status: needs_review
+  - en: ''
+    original: Iran
+    status: needs_review
+  - en: ''
+    original: Iraq
+    status: needs_review
+  - en: ''
+    original: Ireland
+    status: needs_review
+  - en: ''
+    original: Israel
+    status: needs_review
+  - en: ''
+    original: Italy
+    status: needs_review
+  - en: ''
+    original: Jamaica
+    status: needs_review
+  - en: ''
+    original: Japan
+    status: needs_review
+  - en: ''
+    original: Jordan
+    status: needs_review
+  - en: ''
+    original: Kazakhstan
+    status: needs_review
+  - en: ''
+    original: Kenya
+    status: needs_review
+  - en: ''
+    original: Kiribati
+    status: needs_review
+  - en: ''
+    original: Kosovo
+    status: needs_review
+  - en: ''
+    original: Kuwait
+    status: needs_review
+  - en: ''
+    original: Kyrgyzstan
+    status: needs_review
+  - en: ''
+    original: Laos
+    status: needs_review
+  - en: ''
+    original: Latvia
+    status: needs_review
+  - en: ''
+    original: Lebanon
+    status: needs_review
+  - en: ''
+    original: Lesotho
+    status: needs_review
+  - en: ''
+    original: Liberia
+    status: needs_review
+  - en: ''
+    original: Libya
+    status: needs_review
+  - en: ''
+    original: Liechtenstein
+    status: needs_review
+  - en: ''
+    original: Lithuania
+    status: needs_review
+  - en: ''
+    original: Luxembourg
+    status: needs_review
+  - en: ''
+    original: Madagascar
+    status: needs_review
+  - en: ''
+    original: Malawi
+    status: needs_review
+  - en: ''
+    original: Malaysia
+    status: needs_review
+  - en: ''
+    original: Maldives
+    status: needs_review
+  - en: ''
+    original: Mali
+    status: needs_review
+  - en: ''
+    original: Malta
+    status: needs_review
+  - en: ''
+    original: Marshall Islands
+    status: needs_review
+  - en: ''
+    original: Mauritania
+    status: needs_review
+  - en: ''
+    original: Mauritius
+    status: needs_review
+  - en: ''
+    original: Mexico
+    status: needs_review
+  - en: ''
+    original: Micronesia
+    status: needs_review
+  - en: ''
+    original: Moldova
+    status: needs_review
+  - en: ''
+    original: Monaco
+    status: needs_review
+  - en: ''
+    original: Mongolia
+    status: needs_review
+  - en: ''
+    original: Montenegro
+    status: needs_review
+  - en: ''
+    original: Morocco
+    status: needs_review
+  - en: ''
+    original: Mozambique
+    status: needs_review
+  - en: ''
+    original: Myanmar
+    status: needs_review
+  - en: ''
+    original: Namibia
+    status: needs_review
+  - en: ''
+    original: Nauru
+    status: needs_review
+  - en: ''
+    original: Nepal
+    status: needs_review
+  - en: ''
+    original: Netherlands
+    status: needs_review
+  - en: ''
+    original: New Zealand
+    status: needs_review
+  - en: ''
+    original: Nicaragua
+    status: needs_review
+  - en: ''
+    original: Niger
+    status: needs_review
+  - en: ''
+    original: Nigeria
+    status: needs_review
+  - en: ''
+    original: No indication
+    status: needs_review
+  - en: ''
+    original: North Korea
+    status: needs_review
+  - en: ''
+    original: North Macedonia
+    status: needs_review
+  - en: ''
+    original: Norway
+    status: needs_review
+  - en: ''
+    original: Not attributable according to current borders
+    status: needs_review
+  - en: ''
+    original: Oman
+    status: needs_review
+  - en: ''
+    original: Pakistan
+    status: needs_review
+  - en: ''
+    original: Palestine
+    status: needs_review
+  - en: ''
+    original: Panama
+    status: needs_review
+  - en: ''
+    original: Papua New Guinea
+    status: needs_review
+  - en: ''
+    original: Paraguay
+    status: needs_review
+  - en: ''
+    original: Peru
+    status: needs_review
+  - en: ''
+    original: Philippines
+    status: needs_review
+  - en: ''
+    original: Poland
+    status: needs_review
+  - en: ''
+    original: Portugal
+    status: needs_review
+  - en: ''
+    original: Qatar
+    status: needs_review
+  - en: ''
+    original: Romania
+    status: needs_review
+  - en: ''
+    original: Russia
+    status: needs_review
+  - en: ''
+    original: Rwanda
+    status: needs_review
+  - en: ''
+    original: Saint Kitts and Nevis
+    status: needs_review
+  - en: ''
+    original: Saint Lucia
+    status: needs_review
+  - en: ''
+    original: Saint Vincent and the Grenadines
+    status: needs_review
+  - en: ''
+    original: Samoa
+    status: needs_review
+  - en: ''
+    original: San Marino
+    status: needs_review
+  - en: ''
+    original: Saudi Arabia
+    status: needs_review
+  - en: ''
+    original: Senegal
+    status: needs_review
+  - en: ''
+    original: Serbia
+    status: needs_review
+  - en: ''
+    original: Seychelles
+    status: needs_review
+  - en: ''
+    original: Sierra Leone
+    status: needs_review
+  - en: ''
+    original: Singapore
+    status: needs_review
+  - en: ''
+    original: Slovakia
+    status: needs_review
+  - en: ''
+    original: Slovenia
+    status: needs_review
+  - en: ''
+    original: Solomon Islands
+    status: needs_review
+  - en: ''
+    original: Somalia
+    status: needs_review
+  - en: ''
+    original: South Africa
+    status: needs_review
+  - en: ''
+    original: South Korea
+    status: needs_review
+  - en: ''
+    original: South Sudan
+    status: needs_review
+  - en: ''
+    original: Spain
+    status: needs_review
+  - en: ''
+    original: Sri Lanka
+    status: needs_review
+  - en: ''
+    original: Stateless
+    status: needs_review
+  - en: ''
+    original: Sudan
+    status: needs_review
+  - en: ''
+    original: Suriname
+    status: needs_review
+  - en: ''
+    original: Sweden
+    status: needs_review
+  - en: ''
+    original: Switzerland
+    status: needs_review
+  - en: ''
+    original: Syria
+    status: needs_review
+  - en: ''
+    original: São Tomé and Príncipe
+    status: needs_review
+  - en: ''
+    original: Taiwan (Chinese Taipei)
+    status: needs_review
+  - en: ''
+    original: Tajikistan
+    status: needs_review
+  - en: ''
+    original: Tanzania
+    status: needs_review
+  - en: ''
+    original: Thailand
+    status: needs_review
+  - en: ''
+    original: Timor-Leste
+    status: needs_review
+  - en: ''
+    original: Togo
+    status: needs_review
+  - en: ''
+    original: Tonga
+    status: needs_review
+  - en: ''
+    original: Trinidad and Tobago
+    status: needs_review
+  - en: ''
+    original: Tunisia
+    status: needs_review
+  - en: ''
+    original: Turkmenistan
+    status: needs_review
+  - en: ''
+    original: Türkiye
+    status: needs_review
+  - en: ''
+    original: Uganda
+    status: needs_review
+  - en: ''
+    original: Ukraine
+    status: needs_review
+  - en: ''
+    original: United Arab Emirates
+    status: needs_review
+  - en: ''
+    original: United Kingdom
+    status: needs_review
+  - en: ''
+    original: United States
+    status: needs_review
+  - en: ''
+    original: Uruguay
+    status: needs_review
+  - en: ''
+    original: Uzbekistan
+    status: needs_review
+  - en: ''
+    original: Vanuatu
+    status: needs_review
+  - en: ''
+    original: Vatican City
+    status: needs_review
+  - en: ''
+    original: Venezuela
+    status: needs_review
+  - en: ''
+    original: Vietnam
+    status: needs_review
+  - en: ''
+    original: Western Sahara
+    status: needs_review
+  - en: ''
+    original: Yemen
+    status: needs_review
+  - en: ''
+    original: Zambia
+    status: needs_review
+  - en: ''
+    original: Zimbabwe
+    status: needs_review
+  country_of_birth:
+  - en: ''
+    original: Abroad
+    status: needs_review
+  - en: ''
+    original: In Switzerland
+    status: needs_review
 switzerland/bfs_structural_survey:
   main_language:
   - en: Albanian

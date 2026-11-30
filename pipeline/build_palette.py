@@ -91,7 +91,8 @@ NATIONAL_SUFFIX = "__national"   # Eurostat-clashing national modes (build_dev_g
 def categories_of(cats_cfg: dict, sources: list[str], variable: str) -> dict[str, str]:
     """{original category: English name ("" if none)} of a variable over several sources."""
     out: dict[str, str] = {}
-    for sid in sources:
+    # A source's older years for the timeline ("<source>_timeline", QUESTIONS.md Q84) are coloured with the source.
+    for sid in [s for src in sources for s in (src, f"{src}_timeline")]:
         for e in cats_cfg.get(sid, {}).get(variable, []):
             out.setdefault(e["original"], e.get("en") or "")
     return dict(sorted(out.items()))

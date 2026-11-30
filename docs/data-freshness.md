@@ -10,7 +10,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 |---|---|---|---|
 | Country of birth | 50 | 2006 | 2026 |
 | Ethnicity | 31 | 2002 | 2026 |
-| Nationality | 48 | 2011 | 2026 |
+| Nationality | 48 | 2006 | 2026 |
 | Language | 31 | 2002 | 2025 |
 | Religion | 32 | 2002 | 2026 |
 
@@ -60,8 +60,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CA | Language | **main** | `mother_tongue` | 2021 | census | census_division (293) | `canada/census2021_profile` |
 | CA | Religion | **main** | `religion` | 2021 | census | census_division (293) | `canada/census2021_profile` |
 | CH | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop` |
+| CH | Country of birth | **main** | `country_of_birth` | 2011–2021 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop_timeline` |
 | CH | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `europa/eurostat_cens_21cob_r3` |
 | CH | Nationality | **main** | `citizenship_country` | 2025 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop` |
+| CH | Nationality | **main** | `citizenship_country` | 2011–2021 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop_timeline` |
 | CH | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `europa/eurostat_cens_21ctz_r3` |
 | CH | Language | **main** | `main_language` | 2024 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey` |
 | CH | Religion | **main** | `religion` | 2024 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey` |
@@ -108,9 +110,11 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
 | ES | Country of birth | **main** | `country_of_birth` | 2026 | annual census (INE, register-based), 1 Jan | LAU (8132) | `espana/ine_censo_anual` |
 | ES | Country of birth | **main** | `country_of_birth` | 2026 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp` |
+| ES | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp_timeline` |
 | ES | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21cob_r3` |
 | ES | Nationality | **main** | `citizenship_country` | 2026 | annual census (INE, register-based), 1 Jan | LAU (8132) | `espana/ine_censo_anual` |
 | ES | Nationality | **main** | `citizenship_country` | 2026 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp` |
+| ES | Nationality | **main** | `citizenship_country` | 2006–2021 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp_timeline` |
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |
 | FI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21cob_r3` |
@@ -263,10 +267,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Language | **main** | `mother_tongue` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
-| SE | Country of birth | **main** | `country_of_birth` | 2006–2021 | ? | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
+| SE | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
 | SE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
 | SE | Ethnicity | **main** | `foreign_swedish_background` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
-| SE | Ethnicity | **main** | `foreign_swedish_background` | 2006–2021 | ? | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
+| SE | Ethnicity | **main** | `foreign_swedish_background` | 2006–2021 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
 | SE | Nationality | **main** | `citizenship_country` | 2025 | population register (SCB), 31 Dec | NUTS0 (1) | `sverige/scb` |
 | SE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
 | SI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |

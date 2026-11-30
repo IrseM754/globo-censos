@@ -55,6 +55,9 @@ sources:
   espana/ine_ecp:   # INE Continuous Population Statistics, 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Española"], neutral: [], unranked: []}
     country_of_birth: {native: ["España"]}
+  espana/ine_ecp_timeline:   # older years for the timeline (Q84), same names
+    citizenship_country: {native: ["Española"]}
+    country_of_birth: {native: ["España"]}
   espana/ine_censo_anual:   # INE annual Population Census, municipalities, 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Española"], neutral: [], unranked: []}
     country_of_birth: {native: ["España"]}
@@ -246,6 +249,9 @@ sources:
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
   switzerland/bfs_statpop:
+    country_of_birth: {native: ["In Switzerland"]}
+    citizenship_country: {native: ["Switzerland"]}
+  switzerland/bfs_statpop_timeline:   # older years for the timeline (Q84), same names
     country_of_birth: {native: ["In Switzerland"]}
     citizenship_country: {native: ["Switzerland"]}
   romania/ins_census2021:

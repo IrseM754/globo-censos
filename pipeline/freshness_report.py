@@ -129,7 +129,7 @@ def matrix(df: pd.DataFrame, unified: dict, kinds_by_source: dict[str, str]) -> 
         rows.append({
             "country": country, "area": area, "mode": kind, "rank": rank, "variable": variable,
             "mode_key": key, "year_min": int(g["year"].min()), "year_max": int(g["year"].max()),
-            "kind": kinds_by_source.get(source_id, "?"),
+            "kind": kinds_by_source.get(source_id) or kinds_by_source.get(source_id.removesuffix("_timeline"), "?"),
             "levels": ", ".join(f"{lvl} ({n})" for lvl, n in levels.items()),
             "source_id": source_id,
         })

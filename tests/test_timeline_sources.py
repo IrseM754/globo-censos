@@ -37,3 +37,24 @@ def test_denmark():
     df, _ = dk.transform()
     d = _check(df, [2011, 2016, 2021], "danmark/")
     assert d[d["level"] == "LAU"].groupby(["variable", "year"])["region_id"].nunique().eq(99).all()   # the 98 municipalities and Christiansø (LAU 2024)
+
+
+import transform_bfs_switzerland_timeline as ch  # noqa: E402
+import transform_ine_spain_ecp_timeline as es  # noqa: E402
+
+
+@pytest.mark.skipif(not (ch.RAW / "2011").is_dir(), reason="run download_bfs_switzerland_timeline.py")
+def test_switzerland():
+    d = _check(ch.transform(), [2011, 2016, 2021], "switzerland/")
+    lau = d[d["level"] == "LAU"]
+    counts = lau.groupby(["variable", "year"])["region_id"].nunique()
+    assert counts.nunique() == 1 and counts.iloc[0] > 2000            # FSO recalculates every year on today's communes
+
+
+@pytest.mark.skipif(not (es.RAW / "2011").is_dir(), reason="run download_ine_spain_ecp_timeline.py")
+def test_spain():
+    df, labels = es.transform()
+    d = _check(df, [2006, 2011, 2016, 2021], "espana/")
+    es3 = d[(d["level"] == "NUTS3") & d["region_id"].str.startswith("ES")]
+    assert es3.groupby(["variable", "year"])["region_id"].nunique().eq(49).all()   # as the base source: island provinces split in NUTS3 stay "no data"
+    assert "UE28 sin España" in labels["country_of_birth"]           # older years publish EU-28 groups
