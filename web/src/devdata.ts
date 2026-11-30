@@ -95,6 +95,22 @@ export interface EncodedMode {
   rows: (unknown[] | null)[];
 }
 
+/** Older years of a mode (pipeline write_mode_files): the encoded payloads with the feature index of each. */
+export interface EncodedHistory extends EncodedMode {
+  features: number[];
+}
+
+/** Per feature id, its older payloads in file order (newest first), from a `.history.json` file. */
+export function decodeHistory(enc: EncodedHistory): (ModePayload[] | undefined)[] {
+  const out: (ModePayload[] | undefined)[] = [];
+  decodeMode(enc).forEach((p, k) => {
+    if (!p) return;
+    const i = enc.features[k];
+    (out[i] ??= []).push(p);
+  });
+  return out;
+}
+
 /** Shares travel as integer millionths (pipeline SHARE_SCALE). */
 const SHARE_SCALE = 1_000_000;
 
@@ -219,6 +235,8 @@ export interface PropsFile {
   default_version?: string;
   mode_versions?: Record<string, string>;
   modes?: string[];
+  /** Modes with older years in `<file>/<mode>.history.json` (timeline, Q84). */
+  history?: string[];
   count: number;
   /** v1: rows of cells; v2 (pipeline/build_dev_tiles.py encode_props): one encoded column per property. */
   properties: { columns: string[]; rows: unknown[][] } | { v: 2; columns: Record<string, EncodedColumn> };

@@ -21,6 +21,14 @@ def test_full_breakdown_sorted_and_latest_year():
     p = bt.mode_properties(df)["1"]["culture__ethnic_origin"]
     assert p["year"] == 2022
     assert [c[0] for c in p["cats"]] == ["B", "A"]
+    assert [h["year"] for h in p["history"]] == [2010]            # older years kept for the timeline (Q84)
+    assert p["history"][0]["cats"][0][0] == "OLD"
+
+
+def test_latest_year_with_data_wins_over_newer_no_data():
+    df = pd.DataFrame([row("1", "A", 1, 1.0, year=2021), row("1", schema.NO_DATA_CATEGORY, None, None, year=2026)])
+    p = bt.mode_properties(df)["1"]["culture__ethnic_origin"]
+    assert p["year"] == 2021 and "history" not in p
 
 
 def test_nodata_and_geojson_join():

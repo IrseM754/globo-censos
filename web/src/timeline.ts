@@ -85,3 +85,24 @@ export function regionYears(payloads: ({ year?: unknown; nodata?: unknown } | nu
   for (const p of payloads) if (p && !p.nodata && typeof p.year === "number") set.add(p.year);
   return [...set].sort((a, b) => b - a);
 }
+
+/**
+ * Figures of one region and variable drawn at the timeline year: the newest of the current payload and its older
+ * years (`history`) with a reference year up to `asOf`; the current payload when none is (drawn as "no data yet"
+ * by the caller) or when the timeline is at today (null).
+ */
+export function payloadAsOf<P extends { year?: unknown; nodata?: unknown }>(current: P | null, history: P[] | undefined,
+  asOf: number | null): P | null {
+  if (asOf === null || !history?.length) return current;
+  let best: P | null = null;
+  let bestYear = -Infinity;
+  for (const p of [current, ...history]) {
+    if (!p || p.nodata || typeof p.year !== "number" || p.year > asOf) continue;
+    if (p.year > bestYear) {
+      best = p;
+      bestYear = p.year;
+    }
+  }
+  return best ?? current;
+}
+

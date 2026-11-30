@@ -41,6 +41,13 @@ def test_two_sources_with_data_is_an_error():
         bd.merge_sources(df)
 
 
+def test_two_years_of_a_mode_stay_apart():
+    old = pd.DataFrame(_rows("a/x", "HR031", [("A", 1, 1.0)])).assign(year=2011)
+    new = pd.DataFrame(_rows("b/y", "HR031", [("B", 1, 1.0)]))
+    out = bd.merge_sources(pd.concat([old, new]))
+    assert sorted(out["year"]) == [2011, 2021]
+
+
 def test_every_area_level_has_geometry_files():
     for area, cfg in bd.AREAS.items():
         for level, geoms in cfg["levels"].items():
@@ -119,6 +126,18 @@ def test_write_mode_files_moves_breakdowns_out_of_features(tmp_path):
     assert sorted(p.name for p in tmp_path.iterdir()) == ["culture__x.json"]
     rows = json.loads((tmp_path / "culture__x.json").read_text(encoding="utf-8"))["rows"]
     assert rows == [[1, 0, [], 1], None]
+
+
+def test_older_years_go_to_a_history_file(tmp_path):
+    payload = {"year": 2021, "source_id": "s", "cats": [["A", 1.0, 5.0]],
+               "history": [{"year": 2011, "source_id": "t", "cats": [["B", 1.0, 3.0]]}]}
+    feats = [{"properties": {"region_id": "A"}}, {"properties": {"region_id": "B", "culture__x": json.dumps(payload)}}]
+    bd.write_mode_files(feats, tmp_path)
+    assert bd.history_keys(tmp_path) == ["culture__x"]
+    main = json.loads((tmp_path / "culture__x.json").read_text(encoding="utf-8"))
+    hist = json.loads((tmp_path / "culture__x.history.json").read_text(encoding="utf-8"))
+    assert main["rows"][1][0] == 2021 and "history" not in json.dumps(main)
+    assert hist["features"] == [1] and hist["rows"][0][0] == 2011 and hist["sources"] == ["t"]
 
 
 def test_bosnia_entities_fill_the_nuts3_level():

@@ -26,21 +26,32 @@ def mode_key(layer: str, variable: str) -> str:
     return f"{layer}__{variable}"
 
 
+def _payload(g: pd.DataFrame) -> dict:
+    """Payload of one (region, mode, year): the complete breakdown sorted by share, or "no data"."""
+    sid, year = str(g["source_id"].iloc[0]), int(g["year"].iloc[0])
+    if (g["category"] == schema.NO_DATA_CATEGORY).any():
+        return {"year": year, "source_id": sid, "nodata": True}
+    g = g.sort_values("share", ascending=False)
+    # A share published without a count (survey estimates, APS) keeps value None.
+    cats = [[c, float(s), None if pd.isna(v) else float(v)] for c, s, v in
+            zip(g["category"], g["share"], g["value"])]
+    return {"year": year, "source_id": sid, "cats": cats}
+
+
 def mode_properties(df: pd.DataFrame) -> dict[str, dict[str, dict]]:
-    """{region_id: {mode_key: payload}}. Uses the latest year per (region, mode)."""
+    """{region_id: {mode_key: payload}}: the latest year with data per (region, mode), else the latest "no data".
+
+    Older years with data go, newest first, to the payload's "history" list (the web timeline, QUESTIONS.md Q84);
+    each keeps its own year and source, nothing is carried over from one year to another.
+    """
     out: dict[str, dict[str, dict]] = {}
     df = schema.coerce(df)
     for (rid, layer, var), g in df.groupby(["region_id", "layer", "variable"]):
-        g = g[g["year"] == g["year"].max()]
-        sid, year = str(g["source_id"].iloc[0]), int(g["year"].iloc[0])
-        if (g["category"] == schema.NO_DATA_CATEGORY).any():
-            payload = {"year": year, "source_id": sid, "nodata": True}
-        else:
-            g = g.sort_values("share", ascending=False)
-            # A share published without a count (survey estimates, APS) keeps value None.
-            cats = [[c, float(s), None if pd.isna(v) else float(v)] for c, s, v in
-                    zip(g["category"], g["share"], g["value"])]
-            payload = {"year": year, "source_id": sid, "cats": cats}
+        years = [_payload(y) for _, y in sorted(g.groupby("year"), key=lambda kv: -int(kv[0]))]
+        with_data = [p for p in years if not p.get("nodata")]
+        payload = dict(with_data[0]) if with_data else years[0]
+        if len(with_data) > 1:
+            payload["history"] = with_data[1:]
         out.setdefault(str(rid), {})[mode_key(layer, var)] = payload
     return out
 

@@ -8,7 +8,7 @@ import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { Protocol } from "pmtiles";
 import "./style.css";
 import { t, tMaybe } from "./i18n";
-import { DEFAULT_THRESHOLD } from "./styling";
+import { DEFAULT_THRESHOLD, type ModePayload } from "./styling";
 import { formatShare, panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
@@ -36,9 +36,9 @@ import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type Gro
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
-import { STALE_YEARS, coverageByYear, fadeColor, regionYears, sliderRange, staleBy, validAt, type CoverageYear } from "./timeline";
+import { STALE_YEARS, coverageByYear, fadeColor, payloadAsOf, regionYears, sliderRange, staleBy, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
-import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
+import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
 import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
@@ -261,6 +261,10 @@ interface LoadedCollection {
   /** Modes with a breakdown file, and the ones already fetched into `split.payloads`. */
   modes: Set<string>;
   loadedModes: Map<string, Promise<void>>;
+  /** Timeline (Q84): modes with older years, the ones fetched, and per mode the older payloads of each feature. */
+  historyModes: Set<string>;
+  loadedHistory: Map<string, Promise<void>>;
+  history: Map<string, (ModePayload[] | undefined)[]>;
 }
 /** Level properties per file stem, loaded once and kept (switching back is instant). */
 const collections = new Map<string, Promise<LoadedCollection>>();
@@ -276,6 +280,9 @@ function loadCollection(file: string): Promise<LoadedCollection> {
         cache: new PayloadCache(),
         modes: new Set(col.modes ?? []),
         loadedModes: new Map(),
+        historyModes: new Set(col.history ?? []),
+        loadedHistory: new Map(),
+        history: new Map(),
       }));
     collections.set(file, p);
   }
@@ -298,6 +305,32 @@ function ensureMode(col: LoadedCollection, key: string): Promise<void> {
   }
   return p;
 }
+/** Fetch one mode's older years of a collection (once), for the timeline. */
+function ensureHistory(col: LoadedCollection, key: string): Promise<void> {
+  if (!col.historyModes.has(key)) return Promise.resolve();
+  let p = col.loadedHistory.get(key);
+  if (!p) {
+    p = fetch(devModeUrl(col.file, `${key}.history`, DATA))
+      .then((r) => r.json() as Promise<EncodedHistory>)
+      .then((enc) => void col.history.set(key, decodeHistory(enc)));
+    col.loadedHistory.set(key, p);
+  }
+  return p;
+}
+
+/** Breakdown of feature i for a mode at the timeline year (its newest figures up to that year, else today's). */
+function payloadAt(col: LoadedCollection, i: number, key: string): ModePayload | null {
+  const current = col.cache.get(i, key, col.split.payloads[i][key]);
+  return asOf === null ? current : payloadAsOf(current, col.history.get(key)?.[i], asOf);
+}
+
+/** Feature properties with a mode's breakdown at the timeline year (tooltip and panel read them). */
+function propsAt(col: LoadedCollection, i: number, key: string | null): Record<string, unknown> {
+  const props = col.split.payloads[i];
+  if (key === null || asOf === null || !col.history.has(key)) return props;
+  return { ...props, [key]: payloadAt(col, i, key) };
+}
+
 /** A layer on the map: MapLibre source id (also the prefix of its layer ids), spec, data and the paint the worker holds. */
 interface DrawnLayer {
   id: string;
@@ -359,8 +392,7 @@ function regionIdOf(props: Record<string, unknown>): string | undefined {
 /** Mode key and reference year drawn by every feature of one layer in the current mode (d.keys, d.years). */
 function resolveLayer(d: DrawnLayer): void {
   const { payloads } = d.data.split;
-  const cache = d.data.cache;
-  const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
+  const payloadOf = (key: string, i: number) => payloadAt(d.data, i, key);
   d.keys = resolveKeys({
     props: payloads,
     keys: candidateKeys(currentKind, d.spec.area, currentVariant()),
@@ -454,7 +486,7 @@ function computeFocus(): void {
     const { payloads } = d.data.split;
     return d.keys.map((key, i) => {
       if (key === null) return undefined;
-      const raw = d.data.cache.get(i, key, payloads[i][key]);
+      const raw = payloadAt(d.data, i, key);
       const p = parsePayload(wholePopulationPayload(raw, key, populationOf(payloads[i])?.value));
       if (!p || p.nodata || !p.cats) return undefined;
       const variable = modeVariable(key);
@@ -482,8 +514,7 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
     });
   }
   const { payloads } = d.data.split;
-  const cache = d.data.cache;
-  const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
+  const payloadOf = (key: string, i: number) => payloadAt(d.data, i, key);
   const ref = staleRef();
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
@@ -631,12 +662,14 @@ function countryYears(): Map<string, Set<number>> {
     const keys = kindKeys(currentKind, d.spec.area).filter((k) => d.data.modes.has(k));
     payloads.forEach((props, i) => {
       for (const key of keys) {
-        const p = d.data.cache.get(i, key, props[key]);
-        if (!p || p.nodata || typeof p.year !== "number") continue;
-        const g = `${d.spec.area}|${dataGroup(props)}`;
-        let set = out.get(g);
-        if (!set) out.set(g, (set = new Set()));
-        set.add(p.year);
+        const current = d.data.cache.get(i, key, props[key]);
+        for (const p of [current, ...(d.data.history.get(key)?.[i] ?? [])]) {
+          if (!p || p.nodata || typeof p.year !== "number") continue;
+          const g = `${d.spec.area}|${dataGroup(props)}`;
+          let set = out.get(g);
+          if (!set) out.set(g, (set = new Set()));
+          set.add(p.year);
+        }
       }
     });
   }
@@ -645,7 +678,8 @@ function countryYears(): Map<string, Set<number>> {
 
 function updateTimeline(): void {
   if (!timelineOpen) return;
-  const sig = `${currentKind}|${currentLevel.id}|${drawn.map((d) => `${d.data.file}:${d.data.loadedModes.size}`).join(",")}`;
+  ensureTimelineData();
+  const sig = `${currentKind}|${currentLevel.id}|${drawn.map((d) => `${d.data.file}:${d.data.loadedModes.size}:${d.data.history.size}`).join(",")}`;
   if (sig !== coverageSig) {
     coverageSig = sig;
     const groups = [...countryYears().values()];
@@ -672,6 +706,17 @@ function updateTimeline(): void {
     tlSlider.disabled = !timelineRange || timelineRange.min === timelineRange.max;
   }
   renderTimelineHead();
+}
+
+/** Older years of the current mode in the drawn levels, fetched once the timeline is open; repaint when they arrive. */
+function ensureTimelineData(): void {
+  const missing = drawn.flatMap((d) => kindKeys(currentKind, d.spec.area)
+    .filter((k) => d.data.historyModes.has(k) && !d.data.loadedHistory.has(k))
+    .map((k) => ensureHistory(d.data, k)));
+  if (missing.length) void Promise.all(missing).then(() => {
+    scheduleRepaint();
+    refreshDetail();
+  });
 }
 
 function renderTimelineHead(): void {
@@ -1683,11 +1728,12 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const mode = areaMode(layer.spec.area, key) ?? fallbackMode();
   const variable = modeVariable(key);
   // Foreign-only sources: shares of the region's total population when it is known (user request 2026-11-26).
-  const parsed = parsePayload(props[key]);
-  // Timeline (Q84): figures published after the year picked are not shown (the region reads "no data yet").
+  // Timeline (Q84): the figures valid at the year picked; those published after it are not shown ("no data yet").
+  const at = propsAt(layer.data, id, key);
+  const parsed = parsePayload(at[key]);
   const future = !!layer.future?.[id];
   const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, populationOf(props)?.value);
-  const model = panelModel(future ? null : props[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
+  const model = panelModel(future ? null : at[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -1832,7 +1878,8 @@ function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown
   const same = props.region_id == null ? [payloads.indexOf(props)]
     : payloads.flatMap((p, k) => (p.region_id === props.region_id ? [k] : []));
   const keys = kindKeys(currentKind, layer.spec.area);
-  const years = regionYears(same.flatMap((i) => keys.map((k) => (i >= 0 ? layer.data.cache.get(i, k, payloads[i][k]) : null))));
+  const years = regionYears(same.flatMap((i) => keys.flatMap((k) => (i >= 0
+    ? [layer.data.cache.get(i, k, payloads[i][k]), ...(layer.data.history.get(k)?.[i] ?? [])] : []))));
   if (years.length < 2) return null;
   const row = el("div", undefined, "detail-years");
   row.append(el("span", t("timeline.region_years"), "fact-label"));
@@ -2055,7 +2102,8 @@ map.on("load", async () => {
     if (hit) {
       const tipMode = areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode();
       const future = !!hit.layer.future?.[hit.id];
-      const m = tooltipModel(future ? { ...props, [tipMode.key]: null } : props, tipMode);
+      const at = propsAt(hit.layer.data, hit.id, hit.layer.keys[hit.id]);
+      const m = tooltipModel(future ? { ...at, [tipMode.key]: null } : at, tipMode);
       if (future) m.detail = t("timeline.notyet").replace("{year}", String(asOf));
       const late = staleBy(hit.layer.years?.[hit.id], staleRef());
       const staleLine: [string, string][] = late

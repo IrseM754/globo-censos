@@ -244,11 +244,12 @@ def load_level_data(area: str, level: str) -> pd.DataFrame:
 
 
 def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
-    """One source per (boundary, region, layer, variable): drop `no data` rows when another
-    source has data for that region and mode; fail if two sources have data."""
+    """One source per (boundary, region, layer, variable, year): drop `no data` rows when another
+    source has data for that region, mode and year; fail if two sources have data. Different years of a
+    mode stay apart (the newest is drawn, the older ones feed the timeline: build_tiles.mode_properties)."""
     if df.empty:
         return df
-    keys = ["boundary_version", "region_id", "layer", "variable"]
+    keys = ["boundary_version", "region_id", "layer", "variable", "year"]
     df = df.copy()
     df["_nodata"] = df["category"] == schema.NO_DATA_CATEGORY
     per_source = df.groupby(keys + ["source_id"], observed=True)["_nodata"].all().reset_index()
@@ -364,6 +365,7 @@ def build_level(area: str, level: str) -> Path:
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     gj["modes"] = write_mode_files(features, OUT_DIR / f"{area}_{level}")
+    gj["history"] = history_keys(OUT_DIR / f"{area}_{level}")
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB + {len(gj['modes'])} mode files)")
     return out
@@ -527,17 +529,48 @@ def encode_mode(payloads: list[str | None]) -> dict:
     return {"v": 2, "names": list(names), "sources": list(sources), "rows": rows}
 
 
+HISTORY_SUFFIX = ".history"
+
+
 def write_mode_files(features: list[dict], folder: Path) -> list[str]:
-    """Move every mode breakdown out of the features into `<folder>/<mode>.json` (loaded on demand)."""
+    """Move every mode breakdown out of the features into `<folder>/<mode>.json` (loaded on demand).
+
+    Older years (the payloads' "history", timeline Q84) go to `<folder>/<mode>.history.json`, fetched only when
+    the timeline is opened: the same encoding over the flat list of older payloads, with `features` = the feature
+    index of each row. Returns the mode keys; `history_keys(folder)` lists the ones with older years.
+    """
     keys = sorted({k for f in features for k in f["properties"] if is_mode_key(k)})
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("*.json"):
         old.unlink()
     for key in keys:
         payloads = [f["properties"].pop(key, None) for f in features]
+        older: list[str] = []
+        index: list[int] = []
+        for i, raw in enumerate(payloads):
+            if raw is None:
+                continue
+            p = json.loads(raw)
+            history = p.pop("history", None)
+            if not history:
+                continue
+            payloads[i] = json.dumps(p, ensure_ascii=False, separators=(",", ":"))
+            for h in history:
+                older.append(json.dumps(h, ensure_ascii=False, separators=(",", ":")))
+                index.append(i)
         (folder / f"{key}.json").write_text(
             json.dumps(encode_mode(payloads), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        if older:
+            enc = encode_mode(older)
+            enc["features"] = index
+            (folder / f"{key}{HISTORY_SUFFIX}.json").write_text(
+                json.dumps(enc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return keys
+
+
+def history_keys(folder: Path) -> list[str]:
+    """Mode keys with an older-years file in `folder` (written by write_mode_files)."""
+    return sorted(p.name[: -len(HISTORY_SUFFIX + ".json")] for p in folder.glob(f"*{HISTORY_SUFFIX}.json"))
 
 
 NATURAL_EARTH_ZIP = ROOT / "data" / "raw" / "world" / "natural_earth_admin0" / "ne_10m_admin_0_countries.zip"

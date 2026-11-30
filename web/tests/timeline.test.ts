@@ -61,3 +61,24 @@ test("timeline: each country draws its newest figures valid at the year picked",
   // Before any figures: the first key, drawn as "no data yet" by the caller.
   assert.deepEqual(resolveKeys(input(2010)), ["register", "register", "register"]);
 });
+
+test("payload at the timeline year: newest figures up to it, today's otherwise", async () => {
+  const { payloadAsOf } = await import("../src/timeline.ts");
+  const now = { year: 2024 };
+  const old = [{ year: 2015 }, { year: 2010 }];
+  assert.equal(payloadAsOf(now, old, null), now);
+  assert.equal(payloadAsOf(now, old, 2024), now);
+  assert.equal(payloadAsOf(now, old, 2019), old[0]);
+  assert.equal(payloadAsOf(now, old, 2012), old[1]);
+  assert.equal(payloadAsOf(now, old, 2005), now);             // nothing valid: today's, drawn as "no data yet"
+  assert.equal(payloadAsOf(now, undefined, 2019), now);
+});
+
+test("history files decode to the older payloads of each feature", async () => {
+  const { decodeHistory } = await import("../src/devdata.ts");
+  const enc = { v: 2, names: ["A"], sources: ["s"], rows: [[2015, 0, [0, 5]], [2010, 0, [0, 4]]], features: [3, 3] };
+  const h = decodeHistory(enc);
+  assert.equal(h[3]?.length, 2);
+  assert.deepEqual(h[3]!.map((p) => p.year), [2015, 2010]);
+  assert.equal(h[0], undefined);
+});
