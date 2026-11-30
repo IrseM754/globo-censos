@@ -1430,3 +1430,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Rusia · Internet Archive del Tomo 5** (intento único del 1 dic, `5076789`): `wayback/available` confirma la captura 20261029021647, pero web.archive.org responde **429**. ATASCADA hasta el 2 dic (un único intento en la primera sesión de ese día).
 - **Andorra · geoportal oficial** (`76d40b8`): `www.ideandorra.ad` sigue en 503 (portada, geoportal y WFS); sin www falla TLS; `cartografia.ad` 403. Sigue ATASCADA.
 - Estado: **no queda ninguna `[ ]` libre**: Gales escolar (Q86), Bélgica (Q63), Despliegue (lo publica el usuario) BLOQUEADAS; Rusia Archive y Rusia censo 2021 ATASCADAS (próximo intento el 2 dic); Andorra geometría ATASCADA (geoportal caído).
+
+### 2026-12-01 00:34 → 00:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md; siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- No se repiten los reintentos de Rusia (Internet Archive: próximo intento el 2 dic) ni de Andorra (geoportal en 503 hace 25 minutos).
+- Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
