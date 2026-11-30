@@ -223,11 +223,12 @@ const variants: Partial<Record<ModeKind, string | null>> = {};
 const currentVariant = (): string | null => variants[currentKind] ?? null;
 // A shared or bookmarked link reopens its view: mode, variant, level and open region (urlstate.ts).
 const DEFAULT_VIEW = { mode: MODE_KINDS[0], level: currentLevel.id };
-const linkedView: ViewState = readState(location.hash, {
+const VALID_VIEW = {
   modes: MODE_KINDS,
-  variants: (kind) => MODES.filter((m) => m.kind === kind).map((m) => m.key),
+  variants: (kind: string) => MODES.filter((m) => m.kind === kind).map((m) => m.key),
   levels: WORLD_LEVELS.map((l) => l.id),
-});
+};
+const linkedView: ViewState = readState(location.hash, VALID_VIEW);
 if (linkedView.mode) {
   currentKind = linkedView.mode as ModeKind;
   if (linkedView.variant) variants[currentKind] = linkedView.variant;
@@ -963,6 +964,34 @@ function buildSearch(): HTMLElement {
   return wrap;
 }
 
+/** Follow a hash changed from outside (pasted link, edited address): mode, variant, level, open region. */
+let hashSeq = 0;
+async function applyHash(): Promise<void> {
+  const seq = ++hashSeq;
+  const v = readState(location.hash, VALID_VIEW);
+  const level = WORLD_LEVELS.find((l) => l.id === (v.level ?? DEFAULT_VIEW.level)) ?? currentLevel;
+  const kind = (v.mode ?? DEFAULT_VIEW.mode) as ModeKind;
+  const variant = v.mode ? v.variant ?? null : null;
+  const regionKey = (r: ViewState["region"]): string => (r ? `${r.file}:${r.id}` : "");
+  const sameRegion = regionKey(v.region) === regionKey(openRegion);
+  if (level.id !== currentLevel.id) {
+    document.querySelectorAll<HTMLButtonElement>("#levels button[data-level]").forEach((x) =>
+      x.setAttribute("aria-pressed", String(x.dataset.level === level.id)),
+    );
+    await loadLevel(level);
+  }
+  if (seq !== hashSeq) return;
+  if (kind !== currentKind || variant !== currentVariant()) {
+    focus = null;
+    variants[kind] = variant;
+    await selectKind(kind);
+  }
+  if (seq !== hashSeq || (sameRegion && regionKey(v.region) === regionKey(openRegion))) return;
+  if (!v.region) return closeDetail();
+  linkedView.region = v.region;
+  reopenLinkedRegion();
+}
+
 /** The region panel a shared link had open, if that region is drawn in the link's mode and level. */
 function reopenLinkedRegion(): void {
   const want = linkedView.region;
@@ -1121,7 +1150,8 @@ function selectVariant(kind: ModeKind, variant: string | null): void {
 }
 
 let selectSeq = 0;
-function selectKind(kind: ModeKind): void {
+/** Resolves once the mode is painted (or a later selection took over). */
+function selectKind(kind: ModeKind): Promise<void> {
   currentKind = kind;
   syncUrl();
   const variant = currentVariant();
@@ -1133,7 +1163,7 @@ function selectKind(kind: ModeKind): void {
   if (currentModeLabel) currentModeLabel.textContent = modeLabel();
   // The mode's breakdowns are fetched on first use; repaint once they are in (a later click wins).
   const layers = drawn;
-  void ensureKind(layers.map((d) => ({ data: d.data, area: d.spec.area })), kind).then(() => {
+  return ensureKind(layers.map((d) => ({ data: d.data, area: d.spec.area })), kind).then(() => {
     if (seq !== selectSeq || drawn !== layers || currentVariant() !== variant) return;
     repaint();
     renderLegend(legendBox);
@@ -1847,6 +1877,9 @@ map.on("load", async () => {
   showSoftwareNotice();
   await loadLevel(currentLevel);
   reopenLinkedRegion();
+  // A link opened in a tab already showing the map only changes the hash (no reload): apply its mode, level and
+  // region too, not just the position MapLibre reads (our own updates use replaceState, which fires no event).
+  window.addEventListener("hashchange", () => void applyHash());
   // After every pan, zoom, mode or level change, once the tiles are drawn (not after hover repaints).
   map.on("moveend", () => void (nationLegendDirty = true));
   map.on("idle", () => {
