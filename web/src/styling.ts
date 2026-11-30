@@ -47,7 +47,7 @@ export interface Hatch {
  * Opacity of the faintest hatch (0.3 -> 0.65 -> 0.85 on 2026-11-30: semi-transparent stripes looked washed out and
  * blurred; the intensity now shows mostly as stripe width, HATCH_LEVELS).
  */
-export const HATCH_MIN_OPACITY = 0.85;
+export const HATCH_MIN_OPACITY = 1; // 0.85 -> 1 (2026-11-30, "más contundentes"): intensity shows in stripe width
 export function hatchOpacity(intensity: number): number {
   return HATCH_MIN_OPACITY + (1 - HATCH_MIN_OPACITY) * intensity;
 }

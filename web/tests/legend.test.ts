@@ -14,10 +14,10 @@ test("hatch steps start at the threshold and grow", () => {
   const steps = hatchSteps(0.1);
   assert.equal(steps.length, HATCH_LEVELS);
   assert.equal(steps[0].fromShare, 0.1);
-  assert.ok(Math.abs(steps[0].opacity - 0.85) < 1e-9);
+  assert.ok(Math.abs(steps[0].opacity - 1) < 1e-9);
   for (let i = 1; i < steps.length; i++) {
     assert.ok(steps[i].fromShare > steps[i - 1].fromShare);
-    assert.ok(steps[i].opacity > steps[i - 1].opacity);
+    assert.ok(steps[i].level > steps[i - 1].level && steps[i].opacity >= steps[i - 1].opacity);
   }
 });
 

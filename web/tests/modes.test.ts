@@ -25,10 +25,11 @@ test("region without a runner-up above the threshold is not hatched", () => {
   assert.equal(p.pattern, "");
 });
 
-test("hatch opacity grows with the runner-up share", () => {
+test("hatch density grows with the runner-up share", () => {
   const low = paintFor(json([["A", 0.85, 1], ["B", 0.15, 1]]), 0.1);
   const high = paintFor(json([["A", 0.6, 1], ["B", 0.4, 1]]), 0.1);
-  assert.ok(low.pattern !== "" && high.hatchOpacity > low.hatchOpacity);
+  const level = (p: string): number => Number(p.split(":").pop());
+  assert.ok(low.pattern !== "" && level(high.pattern) > level(low.pattern) && high.hatchOpacity >= low.hatchOpacity);
 });
 
 test("hierarchical census labels show only their last part, unless it is ambiguous", async () => {

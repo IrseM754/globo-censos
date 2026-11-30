@@ -15,14 +15,24 @@ export interface PatternSpec {
 
 export function lineWidthForLevel(level: number): number {
   const l = Math.min(HATCH_LEVELS, Math.max(1, level));
-  return 1.6 + (l - 1) * 1.3;
+  // Bolder stripes (user request 2026-11-30, "más contundentes"): 2.4 / 3.7 / 5.0 / 6.3 CSS px.
+  return 2.4 + (l - 1) * 1.3;
 }
 
 /**
- * Pixel ratio of the pattern images: drawn at the screen's resolution and registered with it (addImage
- * `pixelRatio`), so the stripes stay sharp on high-density screens instead of being scaled up (review 2026-11-30).
+ * Pixel ratio of the pattern images: TWICE the screen's device pixels per CSS pixel, rounded so that one tile is a
+ * whole number of pixels (16 CSS px at 125 % = 20 device px -> 40 image px).
+ *
+ * Why twice (user report 2026-11-30, "borrosas", measured on the canvas): MapLibre draws `fill-pattern` in tile space,
+ * so between two whole zoom levels the pattern is stretched from 1x up to almost 2x (stripe period 20 px at z7,
+ * 29 px at z7.5, 39 px at z7.95) with linear filtering, which smears every edge. An image at double resolution is
+ * only ever shrunk (0.5x at a whole zoom, where the sampling averages each 2x2 block, up to 1x just below the next
+ * zoom), never stretched, so the edges stay sharp at every zoom. The earlier integer ratio (1 at 125 %) also
+ * stretched every tile by 1.25.
  */
-export const PATTERN_RATIO = Math.min(3, Math.max(1, Math.round(globalThis.devicePixelRatio ?? 1)));
+export const PATTERN_RATIO =
+  (2 * Math.max(PATTERN_SIZE, Math.round(PATTERN_SIZE * Math.min(4, Math.max(1, globalThis.devicePixelRatio ?? 1))))) /
+  PATTERN_SIZE;
 
 function rgb(color: string): [number, number, number] {
   const h = color.replace("#", "");
@@ -35,7 +45,7 @@ function rgb(color: string): [number, number, number] {
 /**
  * A transparent tile with one diagonal stripe of `color`, `size` CSS px wide, at `ratio` image pixels per CSS px.
  * Drawn pixel by pixel from the distance to the stripe's centre line, measured modulo the tile: the stripe continues
- * exactly across every tile edge (no broken dashes at the seams) and its edges get one pixel of anti-aliasing, so
+ * exactly across every tile edge (no broken dashes at the seams) and its edges get half a pixel of anti-aliasing, so
  * they are crisp without looking blurred (review 2026-11-30, replacing canvas strokes with a dark edge underneath).
  */
 export function drawHatch(color: string, level: number, size = PATTERN_SIZE, ratio = PATTERN_RATIO): ImageData {
@@ -48,7 +58,8 @@ export function drawHatch(color: string, level: number, size = PATTERN_SIZE, rat
       // Stripe centre lines: x + y = 0 (mod n), through the pixel centres (x + 0.5, y + 0.5).
       let d = (x + y + 1) % n;
       if (d > n / 2) d = n - d;
-      const alpha = Math.min(1, Math.max(0, half + 0.5 - d / Math.SQRT2));
+      // Hard edge: a half-pixel transition only, so the stripe reads as a solid band, not a soft line.
+      const alpha = Math.min(1, Math.max(0, (half - d / Math.SQRT2) * 2 + 0.5));
       if (alpha <= 0) continue;
       const k = (y * n + x) * 4;
       data[k] = r;
