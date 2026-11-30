@@ -1,7 +1,8 @@
 r"""Development GeoJSON -> vector tiles (PMTiles) + region properties, for a fast map (R6 performance).
 
 Reads   web/public/dev/<file>.geojson   (pipeline/build_dev_geojson.py)
-Writes  web/public/dev/<file>.pmtiles     geometry only; feature id = index of the feature in the GeoJSON
+Writes  web/public/dev/<file>.search.json  place-search index (build_search_index.py)
+        web/public/dev/<file>.pmtiles     geometry only; feature id = index of the feature in the GeoJSON
         web/public/dev/<file>.props.json  everything else, without geometry: version info, mode list and the
                                           properties of every feature (columnar), same index as the tile ids
 
@@ -22,6 +23,9 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_search_index  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DEV = ROOT / "web" / "public" / "dev"
@@ -114,6 +118,7 @@ def run_tippecanoe(gj: dict, out: Path) -> None:
 def build(stem: str) -> None:
     gj = json.loads((DEV / f"{stem}.geojson").read_text(encoding="utf-8"))
     write_props(gj, DEV / f"{stem}.props.json")
+    build_search_index.write(stem, gj)   # place-search index, same feature indices
     run_tippecanoe(gj, DEV / f"{stem}.pmtiles")
     print(f"{stem}: {len(gj['features'])} features, tiles {(DEV / f'{stem}.pmtiles').stat().st_size / 1e6:.1f} MB, "
           f"props {(DEV / f'{stem}.props.json').stat().st_size / 1e6:.1f} MB")

@@ -70,6 +70,11 @@ export function devPropsUrl(file: string, cfg: DataConfig): string {
   return `${cfg.appBase}dev/${file}.props.json`;
 }
 
+/** Place-search index of a level (pipeline/build_search_index.py), fetched on first use of the search box. */
+export function devSearchUrl(file: string, cfg: DataConfig): string {
+  return `${cfg.appBase}dev/${file}.search.json`;
+}
+
 /** `pmtiles://` URL of a level's development tiles; `origin` = page origin (the protocol needs an absolute URL). */
 export function devTilesUrl(file: string, cfg: DataConfig, origin: string): string {
   return `pmtiles://${origin}${cfg.appBase}dev/${file}.pmtiles`;

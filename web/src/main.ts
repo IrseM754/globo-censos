@@ -1,4 +1,4 @@
-import { Map as MapLibreMap, Popup, addProtocol, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type MapGeoJSONFeature, type MapMouseEvent, type StyleSpecification } from "maplibre-gl";
+import { Map as MapLibreMap, Marker, Popup, addProtocol, setWorkerUrl, type ExpressionSpecification, type FilterSpecification, type MapGeoJSONFeature, type MapMouseEvent, type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // Vite does not know on its own where the MapLibre worker ends up after the build (the
 // URL MapLibre computes at runtime points to the wrong chunk and the browser receives
@@ -11,7 +11,8 @@ import { t } from "./i18n";
 import { DEFAULT_THRESHOLD } from "./styling";
 import { panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel } from "./tooltip";
-import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devTilesUrl } from "./data-urls";
+import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
+import { parseIndex, search, type IndexedRow } from "./search";
 import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
@@ -142,6 +143,8 @@ let focusBeforeDetail: HTMLElement | null = null;
 function closeDetail(): void {
   if (sheetState === "closed") return;
   selected = markFeature(selected, null, "sel");
+  placePin?.remove();
+  placePin = null;
   setSheet("closed");
   focusBeforeDetail?.focus();
   focusBeforeDetail = null;
@@ -593,6 +596,194 @@ async function loadLevel(level: WorldLevel): Promise<void> {
 // R7 controls
 // ---------------------------------------------------------------------------------------------
 
+// ---------------------------------------------------------------------------------------------
+// Place search: find a region of the current level by name, fly to it and open its panel (search.ts).
+// ---------------------------------------------------------------------------------------------
+
+const REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)");
+const searchIndexes = new Map<string, Promise<IndexedRow[]>>();
+function loadSearchIndex(file: string): Promise<IndexedRow[]> {
+  let p = searchIndexes.get(file);
+  if (!p) {
+    p = fetch(devSearchUrl(file, DATA))
+      .then((r) => (r.ok ? r.json() : { v: 2, contexts: [], rows: [] }))
+      .then((j) => parseIndex(file, j))
+      .catch(() => [] as IndexedRow[]);
+    searchIndexes.set(file, p);
+  }
+  return p;
+}
+
+/** Every level file of every area: a place is found whatever level is shown (the drawn region holding it opens). */
+const SEARCH_FILES = [...new Set(WORLD_LEVELS.flatMap((l) => layersFor(l).map((s) => s.level.file)))];
+
+/** The drawn layer that shows a search row in the current mode (null = not drawn now). */
+function layerOfRow(r: IndexedRow): DrawnLayer | null {
+  return drawn.find((d) => d.data.file === r.file && d.keys[r.i] != null) ?? null;
+}
+
+/**
+ * Fly to a place found by the search and open a panel; the panel's side of the screen is kept clear. A place not
+ * drawn at the current level in this mode (its country's newest figures are at another level) opens the panel of
+ * the drawn region under its centre once the map has arrived, if there is one.
+ */
+let placePin: Marker | null = null;
+function goToRegion(r: IndexedRow): void {
+  placePin?.remove();
+  placePin = null;
+  const layer = layerOfRow(r);
+  if (layer) showDetail(layer.data.split.payloads[r.i], layer, r.i);
+  else {
+    // A pin marks the place itself, since its own boundary is not drawn in this mode.
+    const centre: [number, number] = [(r.bbox[0] + r.bbox[2]) / 2, (r.bbox[1] + r.bbox[3]) / 2];
+    placePin = new Marker({ color: "#ffd479" }).setLngLat(centre).addTo(map);
+    placePin.getElement().setAttribute("aria-label", r.name);
+    placePin.getElement().setAttribute("role", "img");
+    map.once("moveend", () => {
+      map.once("idle", () => {
+        const hit = regionAt(map.project(centre));
+        if (hit) showDetail(hit.props, hit.layer, hit.id, r.name);
+      });
+    });
+  }
+  const [w, s, e, n] = r.bbox;
+  const box = mapBox.getBoundingClientRect();
+  const pad = { top: topBar.getBoundingClientRect().bottom + 24, bottom: 32, left: 32, right: 32 };
+  if (!SMALL_SCREEN.matches) pad.left = modesBox.getBoundingClientRect().right + 24; // clear of the mode rail
+  if (SMALL_SCREEN.matches) pad.bottom = Math.round(box.height * 0.46) + 16;
+  else pad.right = (detailBox.getBoundingClientRect().width || 360) + 32;
+  if (pad.left + pad.right > box.width - 80 || pad.top + pad.bottom > box.height - 80) {
+    pad.top = pad.bottom = pad.left = pad.right = 16;
+  }
+  map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: layer ? 10 : 8, duration: REDUCED_MOTION.matches ? 0 : 1200 });
+}
+
+function buildSearch(): HTMLElement {
+  const wrap = el("div", undefined, "search");
+  wrap.setAttribute("role", "search");
+  const field = el("label", undefined, "search-field");
+  field.append(icon("search", 16));
+  const input = el("input");
+  input.type = "search";
+  input.id = "place-search";
+  input.placeholder = t("search.placeholder");
+  input.autocomplete = "off";
+  input.spellcheck = false;
+  input.setAttribute("aria-label", t("search.label"));
+  input.setAttribute("role", "combobox");
+  input.setAttribute("aria-autocomplete", "list");
+  input.setAttribute("aria-expanded", "false");
+  input.setAttribute("aria-controls", "search-results");
+  input.setAttribute("aria-describedby", "search-help");
+  field.append(input);
+  const list = el("ul", undefined, "search-results glass");
+  list.id = "search-results";
+  list.setAttribute("role", "listbox");
+  list.setAttribute("aria-label", t("search.results"));
+  list.hidden = true;
+  const status = el("p", "", "sr-only");
+  status.setAttribute("aria-live", "polite");
+  const help = el("p", t("search.help"), "sr-only");
+  help.id = "search-help";
+  wrap.append(field, list, status, help);
+
+  let results: IndexedRow[] = [];
+  let active = -1;
+  let seq = 0;
+  const setActive = (i: number): void => {
+    active = i;
+    list.querySelectorAll<HTMLElement>("[role=option]").forEach((o, k) => o.setAttribute("aria-selected", String(k === i)));
+    const opt = i >= 0 ? (list.children[i] as HTMLElement | undefined) : undefined;
+    if (opt) {
+      input.setAttribute("aria-activedescendant", opt.id);
+      opt.scrollIntoView({ block: "nearest" });
+    } else input.removeAttribute("aria-activedescendant");
+  };
+  const close = (): void => {
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    setActive(-1);
+  };
+  const pick = (r: IndexedRow): void => {
+    close();
+    input.value = r.name;
+    goToRegion(r);
+  };
+  const render = (q: string): void => {
+    list.replaceChildren();
+    results.forEach((r, k) => {
+      const li = el("li", undefined, "search-option");
+      li.id = `search-opt-${k}`;
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", "false");
+      const title = el("span", r.name, "search-name");
+      if (r.other) title.append(el("span", ` ${r.other}`, "search-other"));
+      li.append(title);
+      const where = layerOfRow(r) ? r.context : [r.context, t("search.within")].filter(Boolean).join(" · ");
+      if (where) li.append(el("span", where, "search-context"));
+      // mousedown, not click: the input keeps the focus (no blur closing the list before the pick).
+      li.addEventListener("mousedown", (e) => {
+        e.preventDefault();
+        pick(r);
+      });
+      list.append(li);
+    });
+    if (!results.length && q) list.append(el("li", t("search.none"), "search-empty"));
+    list.hidden = !q;
+    input.setAttribute("aria-expanded", String(!list.hidden && results.length > 0));
+    status.textContent = q ? (results.length ? t("search.count").replace("{n}", String(results.length)) : t("search.none")) : "";
+    setActive(results.length ? 0 : -1);
+  };
+  const run = async (): Promise<void> => {
+    const q = input.value.trim();
+    const mySeq = ++seq;
+    if (!q) {
+      results = [];
+      render("");
+      return;
+    }
+    const rows = (await Promise.all(SEARCH_FILES.map(loadSearchIndex))).flat();
+    if (mySeq !== seq) return;
+    results = search(rows, q, 8, (r) => layerOfRow(r) !== null);
+    render(q);
+  };
+  input.addEventListener("input", () => void run());
+  input.addEventListener("focus", () => {
+    for (const f of SEARCH_FILES) void loadSearchIndex(f); // ready by the first letter
+    if (input.value.trim()) void run();
+  });
+  input.addEventListener("blur", close);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (list.hidden) return void run();
+      if (!results.length) return;
+      const step = e.key === "ArrowDown" ? 1 : -1;
+      setActive((active + step + results.length) % results.length);
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      const r = results[active] ?? results[0];
+      if (r && !list.hidden) pick(r);
+    } else if (e.key === "Escape") {
+      // First Escape closes the list, the second clears the box; the panel's own Escape stays for the map.
+      e.stopPropagation();
+      if (!list.hidden) close();
+      else if (input.value) input.value = "";
+      else input.blur();
+    }
+  });
+  // "/" anywhere (outside a text field) jumps to the search box, as on many map and search sites.
+  document.addEventListener("keydown", (e) => {
+    const target = e.target as HTMLElement | null;
+    if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (target && (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName))) return;
+    e.preventDefault();
+    input.focus();
+    input.select();
+  });
+  return wrap;
+}
+
 /** Top bar: title, current mode, detail level (segmented control) and the sources link. */
 let currentModeLabel: HTMLElement | null = null;
 function buildTopBar(): void {
@@ -641,9 +832,11 @@ function buildTopBar(): void {
   help.id = "levels-help";
 
   const about = el("a", undefined, "about-link");
+  about.setAttribute("aria-label", t("nav.sources")); // its text is hidden on narrower screens
+  about.title = t("nav.sources");
   about.href = "./sources.html";
   about.append(icon("info", 18), el("span", t("nav.sources")));
-  topBar.append(brand, current, levels, help, about);
+  topBar.append(brand, current, levels, help, buildSearch(), about);
 }
 
 /** Left rail: one icon button per variable type; the flyout lists that type's modes. */
@@ -1020,7 +1213,8 @@ function clampLong(dd: HTMLElement): void {
   });
 }
 
-function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number): void {
+/** Region panel; `foundPlace` = the searched place this region contains (search for a place drawn inside it). */
+function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number, foundPlace?: string): void {
   const box = detailBox;
   selected = markFeature(selected, { source: layer.id, id }, "sel");
   const key = layer.keys[id] ?? kindKeys(currentKind, layer.spec.area)[0] ?? "";
@@ -1035,6 +1229,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const titles = el("div");
   const name = String(props.name_en || props.name || props.region_id);
   titles.append(el("h2", name), el("p", t(mode.label), "detail-mode"));
+  if (foundPlace && foundPlace !== name) titles.append(el("p", t("search.found_in").replace("{place}", foundPlace), "detail-found"));
   const close = iconButton("close", t("panel.close"), "icon-btn");
   close.addEventListener("click", closeDetail);
   head.append(titles, close);

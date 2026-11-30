@@ -94,6 +94,30 @@ button { font: inherit; color: inherit; }
 }
 .about-link:hover { color: var(--text); background: var(--hover); }
 
+/* Place search (top bar): field and its list of matches; the panel line naming the place searched for. */
+.detail-found { margin: 4px 0 0; font-size: 12px; color: var(--focus); }
+.search { position: relative; flex: 0 1 230px; min-width: 120px; }
+.search-field {
+  display: flex; align-items: center; gap: 6px; padding: 0 10px; height: 34px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); color: var(--text-faint); cursor: text;
+}
+.search-field:focus-within { background: rgba(255, 255, 255, 0.1); color: var(--text-dim); outline: 2px solid var(--focus); outline-offset: 1px; }
+.search-field input {
+  flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; color: var(--text); font: inherit; outline: none;
+}
+.search-field input::placeholder { color: var(--text-faint); }
+.search-results {
+  position: absolute; top: calc(100% + 8px); left: 0; width: max(100%, 320px); max-height: min(60vh, 420px); overflow-y: auto;
+  margin: 0; padding: 6px; list-style: none; border-radius: 14px; background: var(--glass-strong); z-index: 5;
+}
+.search-option { display: flex; flex-direction: column; gap: 1px; padding: 7px 10px; border-radius: 9px; cursor: pointer; }
+.search-option:hover, .search-option[aria-selected="true"] { background: var(--hover); }
+.search-option[aria-selected="true"] { box-shadow: inset 3px 0 0 var(--accent); }
+.search-name { color: var(--text); font-weight: 500; }
+.search-other { color: var(--text-faint); font-weight: 400; font-size: 12px; }
+.search-context { color: var(--text-dim); font-size: 12px; }
+.search-empty { padding: 8px 10px; color: var(--text-dim); }
+
 /* Left rail and flyout */
 #modes { position: absolute; top: calc(52px + 2 * var(--gap)); left: var(--gap); z-index: 2; display: flex; gap: 8px; align-items: flex-start; max-height: calc(100% - 52px - 3 * var(--gap)); }
 .rail { display: flex; flex-direction: column; gap: 2px; width: var(--rail-w); padding: 6px; }
@@ -252,8 +276,19 @@ button { font: inherit; color: inherit; }
 @media (max-width: 1080px) {
   .current-mode { display: none; }
 }
+@media (max-width: 1280px) {
+  .about-link span { display: none; } /* room for the place search; the icon keeps its accessible name */
+}
 @media (max-width: 860px) {
-  .about-link span, .segmented-label { display: none; }
+  .segmented-label { display: none; }
+}
+/* Medium screens: the search is an icon that opens over the whole top bar while it has the focus. */
+@media (min-width: 641px) and (max-width: 960px) {
+  .search { position: static; flex: 0 0 34px; min-width: 0; }
+  .search-field { width: 34px; padding: 0 9px; }
+  .search-field input { width: 0; }
+  .search:focus-within .search-field { position: absolute; left: 12px; right: 12px; top: 9px; width: auto; z-index: 6; background: var(--glass-strong); }
+  .search-results { top: calc(100% + 6px); left: 12px; right: 12px; width: auto; }
 }
 
 /* Small screens: rail along the bottom, flyout above it, region panel as a bottom sheet. */
@@ -261,7 +296,10 @@ button { font: inherit; color: inherit; }
   :root { --gap: 8px; --legend-w: calc(100vw - 2 * var(--gap)); }
   .sw-notice { top: auto; bottom: calc(84px + 2 * var(--gap) + env(safe-area-inset-bottom)); } /* above the bottom rail */
   #topbar { flex-wrap: wrap; gap: 8px; border-radius: var(--radius); padding: 8px 8px 8px 12px; width: auto; right: var(--gap); }
-  .brand { flex: 1; }
+  .brand { flex: none; }
+  .brand h1 { font-size: 14px; }
+  .search { position: static; flex: 1 1 0; min-width: 0; } /* list spans the whole top bar */
+  .search-results { left: 0; right: 0; width: auto; top: calc(100% + 6px); max-height: 50vh; }
   .segmented { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; }
   .segmented::-webkit-scrollbar { display: none; }
   .segmented.more-right { mask-image: linear-gradient(to right, #000 82%, transparent); }
@@ -275,7 +313,7 @@ button { font: inherit; color: inherit; }
   .rail { flex-direction: row; width: auto; justify-content: space-between; }
   .rail-btn { flex: 1; padding: 7px 0 6px; }
   .flyout { width: auto; }
-  #legend-card { bottom: auto; top: calc(var(--gap) + 104px); max-height: calc(100% - 104px - 96px - 3 * var(--gap)); }
+  #legend-card { bottom: auto; top: calc(var(--gap) + 112px); max-height: calc(100% - 112px - 96px - 3 * var(--gap)); }
   #legend-card.collapsed { width: auto; right: auto; }
   #detail {
     top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 85vh;
