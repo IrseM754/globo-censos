@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { HOVER_OUTLINE, SAME_MAJORITY_OUTLINE, OUTLINE_COLOR, REGION_OUTLINE_STOPS, SELECTED_OUTLINE, regionOutlinePaint } from "../src/outline.ts";
+import { HOVER_OUTLINE, OUTLINE_COLOR, REGION_OUTLINE_STOPS, SELECTED_OUTLINE, regionOutlinePaint } from "../src/outline.ts";
 
 test("plain region outlines are constant colour with zoom-interpolated width and opacity", () => {
   const p = regionOutlinePaint();
@@ -15,7 +15,7 @@ test("tiled outlines: selected and hovered regions from feature-state, gated by 
   const color = p["line-color"] as unknown[];
   assert.equal(color[0], "case");
   assert.deepEqual(color.slice(2), [SELECTED_OUTLINE.color, ["boolean", ["feature-state", "hover"], false], HOVER_OUTLINE.color,
-    ["boolean", ["feature-state", "same"], false], SAME_MAJORITY_OUTLINE.color, OUTLINE_COLOR]);
+    OUTLINE_COLOR]);
   // Every opacity stop is multiplied by the feature-state `v` (undrawn features stay in the tiles, R6).
   const opacity = p["line-opacity"] as unknown[];
   for (let i = 3; i < opacity.length; i += 2) {
@@ -29,7 +29,6 @@ test("tiled outlines: selected and hovered regions from feature-state, gated by 
     const stop = width[i + 1] as unknown[];
     assert.deepEqual(stop.slice(0, 5), ["case", ["boolean", ["feature-state", "sel"], false], SELECTED_OUTLINE.width,
       ["boolean", ["feature-state", "hover"], false], HOVER_OUTLINE.width]);
-    assert.deepEqual(stop.slice(5, 7), [["boolean", ["feature-state", "same"], false], SAME_MAJORITY_OUTLINE.width]);
-    assert.deepEqual((stop[7] as unknown[]).slice(0, 2), ["*", ["number", ["coalesce", ["feature-state", "v"], 0]]]);
+    assert.deepEqual((stop[5] as unknown[]).slice(0, 2), ["*", ["number", ["coalesce", ["feature-state", "v"], 0]]]);
   }
 });

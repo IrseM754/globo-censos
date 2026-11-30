@@ -100,8 +100,6 @@ export interface PaintProps {
   /** Colour/level needed to create the pattern image (empty when no hatch). */
   hatchColor: string;
   hatchLevel: number;
-  /** Majority category as published (the one that colours the region); absent for "no data". */
-  primary?: string;
 }
 
 export function parsePayload(raw: unknown): ModePayload | null {
@@ -124,7 +122,7 @@ export function paintFor(raw: unknown, threshold: number, modeKey?: string, regi
     return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, hatchColor: "", hatchLevel: 0 };
   }
   if (!style.hatch) {
-    return { fill: color(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0, primary: style.primary };
+    return { fill: color(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
   }
   const hatchColor = color(style.hatch.category);
   return {
@@ -133,6 +131,5 @@ export function paintFor(raw: unknown, threshold: number, modeKey?: string, regi
     hatchOpacity: style.hatch.opacity,
     hatchColor,
     hatchLevel: style.hatch.level,
-    primary: style.primary,
   };
 }

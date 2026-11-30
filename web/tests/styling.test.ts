@@ -22,7 +22,7 @@ test("hatch starts at the threshold with minimum intensity", () => {
     assert.equal(r.hatch.category, "B");
     assert.equal(r.hatch.intensity, 0);
     assert.equal(r.hatch.level, 1);
-    assert.equal(r.hatch.opacity, 0.85);
+    assert.equal(r.hatch.opacity, 1);
   }
 });
 

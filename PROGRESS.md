@@ -1382,3 +1382,4 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Un enlace pegado en una pestaña con el mapa ya abierto aplica también modo, variante, nivel y panel (antes solo la posición).
 - Las variables ACS ya no dicen «5-year» fijo: los condados grandes usan ACS 1 año 2025 (la línea de año ya lo indica).
 - Comprobado el tooltip de la vista de grupo («Italian: 15.6 %» en Suffolk).
+- Quitado, a petición del usuario («no funciona como pensaba»), el resaltado de condados de EE. UU. con la misma mayoría al pasar el ratón (`same-majority.ts`, atenuado y contorno). La búsqueda de grupos (mapa de cuota) se mantiene.
