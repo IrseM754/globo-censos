@@ -116,7 +116,15 @@ candidates:
     reference: 2026-01-15
     level: England, 132 unitary / metropolitan / London local authorities and 9 regions (the 21 two-tier counties are not UKLAD2023 areas, Q85)
     status: done
-    searched: EES content API data-set-files of the latest release, 2026-11-30 (Q83 = yes, variant "pupils only"); Wales (PLASC) and Scotland (pupil census) not yet looked at
+    searched: EES content API data-set-files of the latest release, 2026-11-30 (Q83 = yes, variant "pupils only"); Wales (PLASC, Q86) and Scotland (separate entry)
+  - country: UK
+    modes: [ethnicity]
+    source: "Scottish Government pupil census, September 2025 (Pupil census supplementary statistics 2025, Table 5.7): pupils by ethnicity (4 published groups), pupils only"
+    url: https://www.gov.scot/publications/pupil-census-supplementary-statistics/
+    reference: 2025-09-10
+    level: Scotland, 32 council areas and Scotland
+    status: done
+    searched: gov.scot publication page and the 2025 xlsx (Tables 5.7, 5.8, 1.14), data.gov.scot (no pupil tables), 2026-11-30; main home language by council area is only one count (not English/Gaelic/Scots/Doric/Sign), Q87
   - country: NL
     modes: [birthplace, nationality]
     source: CBS StatLine 85644NED (nationality) and 85458NED (country of origin x born in / outside the Netherlands), municipal registers

@@ -720,7 +720,7 @@
    "source_id": "espana/ine_ecp_timeline",
    "title": "INE (Spain) — Estadística Continua de Población (ECP), population at 1 January, older years",
    "downloaded": "2026-11-30",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -2045,7 +2045,7 @@
    "downloaded": "2026-11-30",
    "licence": "Open Government Licence v3.0 (stated in the data guidance); source: Department for Education.",
    "reference": "spring school census day, January 2026 (academic year 2025/26).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity_pupils",
     "language/first_language_pupils"
@@ -2158,6 +2158,28 @@
    ],
    "years": [
     "2021"
+   ],
+   "boundary_versions": [
+    "UKITL2021",
+    "UKLAD2023"
+   ]
+  },
+  {
+   "source_id": "uk/sg_pupil_census",
+   "title": "Scottish Government, pupil census: supplementary statistics 2025",
+   "downloaded": "2026-11-30",
+   "licence": "Open Government Licence v3.0 (gov.scot content, unless otherwise stated); source: Scottish Government.",
+   "reference": "pupil census day in September 2025 (the 2025 census took place on 10 September 2025).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity_pupils"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority"
+   ],
+   "years": [
+    "2025"
    ],
    "boundary_versions": [
     "UKITL2021",

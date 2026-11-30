@@ -793,3 +793,11 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 - **B)** Igual, pero con la base del total de alumnos de 5+ de otra tabla del PLASC (si se encuentra una con ese universo exacto), y la diferencia como «Not published (confidential)» (puede salir negativa por el redondeo; entonces se pondría 0).
 - **C)** No mostrar Gales en la variante escolar.
 **Recomendación**: A (los grupos suprimidos son de menos de 5 alumnos cada uno en autoridades de miles; se dice en la nota).
+
+## Q87 — Escocia, censo escolar: la lengua por council area es un solo recuento (no bloquea nada más) · ABIERTA · 2026-12-01
+**Contexto** (Q83, turno nocturno; la etnia escocesa ya está en la variante «pupils only»): el «Pupil census supplementary statistics 2025» (censo del 10 sep 2025, OGL) trae por council area (tabla 5.8) **solo** el número de alumnos cuya lengua principal en casa **no es inglés, gaélico, scots, doric ni lengua de signos** (Glasgow 22 333 de 71 581; Escocia 77 460 de 695 923), el número de lenguas distintas y los nombres de las 5 más habladas **sin cifras**. La lista completa de lenguas (tabla 1.14: inglés 612 155, polaco 16 540, urdu 8197, árabe 7968, scots 4565…) es **solo nacional**. Inglaterra, en la misma variante, tiene 3 categorías publicadas (inglés / otra que el inglés / sin clasificar).
+**Opciones**:
+- **A)** Variante «First language, pupils only» también para Escocia con 2 categorías: la publicada («Main home language other than English, Gaelic, Scots, Doric or Sign Language») y su complemento sobre el total de alumnos de la tabla 5.2 de la misma publicación («English, Gaelic, Scots, Doric, Sign Language or not recorded»), con nota. Las 5 lenguas principales, como texto en el panel.
+- **B)** Solo a nivel de Escocia entera (ITL1), con la lista completa de la tabla 1.14 tal cual; los council areas en gris.
+- **C)** No mostrar la lengua escolar de Escocia.
+**Recomendación**: A (el complemento sale de la misma publicación y el mismo universo; es el único dato por council area más nuevo que el censo 2022) — o B si prefieres no derivar ninguna categoría.

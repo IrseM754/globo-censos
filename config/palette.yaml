@@ -864,12 +864,18 @@ modes:
   # DfE school census, January 2026, pupils only (Q83). DESIGN DECISION: White British in the same UK red as the APS
   # "White" and the census "White: English, Welsh, Scottish, Northern Irish or British"; the other groups by the
   # shared ethnic families (Indian, Pakistani, Bangladeshi, Chinese in their nation colours), "Unclassified" residual.
+  # Scottish Government pupil census, September 2025 (four published groups): White - British in the same UK red,
+  # White - Other in the European blue, Minority ethnic in the shared "other" colour (DESIGN DECISION); not known and
+  # suppressed cells are residual.
   culture__ethnicity_pupils:
-    sources: [uk/dfe_spc]
+    sources: [uk/dfe_spc, uk/sg_pupil_census]
     match: search
-    residual: ["Unclassified"]
+    residual: ["Unclassified", "Not known/not disclosed", "Not published .*"]
     rules:
       - ["^White - White British$", "#c8292c"]
+      - ["^White - British$", "#c8292c"]
+      - ["^White - Other$", europe]
+      - ["^Minority ethnic$", eth_other]
       - ["^White - Gypsy/Roma$", eth_roma]
       - ["^White - Any other White background$", europe]
       - ["^Black - Black Caribbean$", eth_americas]

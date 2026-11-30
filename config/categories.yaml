@@ -38600,6 +38600,23 @@ uk/ons_census2021_ew:
   - en: Sikh
     original: Sikh
     status: ok
+uk/sg_pupil_census:
+  ethnicity_pupils:
+  - en: Minority ethnic
+    original: Minority ethnic
+    status: ok
+  - en: Not known/not disclosed
+    original: Not known/not disclosed
+    status: ok
+  - en: Not published (suppressed)
+    original: Not published (suppressed)
+    status: ok
+  - en: White - British
+    original: White - British
+    status: ok
+  - en: White - Other
+    original: White - Other
+    status: ok
 ukraine/ukrstat_census2001:
   citizenship_country:
   - en: Armenia
