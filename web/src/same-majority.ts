@@ -7,6 +7,8 @@
  * published (the category that colours the region, residual categories excluded: styling.ts classifyRegion).
  */
 export const SAME_MAJORITY_AREAS: ReadonlySet<string> = new Set(["us"]);
+/** Opacity of the other regions of the area while a group is highlighted (design decision, easy to change). */
+export const SAME_MAJORITY_FADE = 0.2;
 
 /** Majority identity of a drawn feature: "<mode key>|<category>" (null = not drawn or no data). */
 export function majorityId(modeKey: string | null, category: string | null | undefined): string | null {

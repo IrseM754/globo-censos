@@ -12,7 +12,7 @@ export const OUTLINE_COLOR = "#0a1a2a";
 export const SELECTED_OUTLINE = { color: "#ffffff", width: 2.2, opacity: 1 };
 export const HOVER_OUTLINE = { color: "#dfe9f7", width: 1.3, opacity: 0.85 };
 /** Outline of the regions that share the hovered region's majority group (feature-state `same`, same-majority.ts). */
-export const SAME_MAJORITY_OUTLINE = { color: "#ffe08a", width: 1.4, opacity: 1 };
+export const SAME_MAJORITY_OUTLINE = { color: "#ffffff", width: 0.9, opacity: 0.6 };
 
 /** [zoom, width px, opacity] stops for region outlines. */
 export const REGION_OUTLINE_STOPS: [number, number, number][] = [

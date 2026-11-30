@@ -42,7 +42,7 @@ import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePa
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
-import { majorityId, sameMajorityFeatures } from "./same-majority";
+import { SAME_MAJORITY_FADE, majorityId, sameMajorityFeatures } from "./same-majority";
 import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
 import { LEGEND_SAMPLE, NATION_FAMILY_LABEL, colorFor, homeNationColor, nationName, nationsWithColors } from "./palette";
 import {
@@ -53,6 +53,7 @@ import {
   NOT_COVERED_BASE_COLOR,
   NOT_COVERED_PATTERN_ID,
   drawHatch,
+  PATTERN_RATIO,
   drawNoDataHatch,
   drawNotCoveredHatch,
 } from "./hatch";
@@ -317,7 +318,7 @@ const registered = new Set<string>();
 
 function ensurePattern(id: string, color: string, level: number): void {
   if (registered.has(id) || map.hasImage(id)) return;
-  map.addImage(id, drawHatch(color, level));
+  map.addImage(id, drawHatch(color, level), { pixelRatio: PATTERN_RATIO });
   registered.add(id);
 }
 
@@ -339,23 +340,45 @@ function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
   return next;
 }
 
-/** Features outlined because they share the hovered region's majority group (same-majority.ts). */
-let sameMarked: { source: string; ids: number[] }[] = [];
+/**
+ * Regions sharing the hovered region's majority group (same-majority.ts): they keep their colours while every other
+ * region of their layers fades (SAME_MAJORITY_FADE), and get a soft light outline (review 2026-11-30: the first
+ * version, yellow outlines only, looked dated). Paint properties and feature-state only: no tile is parsed again.
+ */
+const HATCH_OPACITY: ExpressionSpecification = ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]];
+const SAME: ExpressionSpecification = ["boolean", ["feature-state", "same"], false];
+let sameMarked: { layer: DrawnLayer; ids: number[] }[] = [];
 function markSameMajority(hit: Marked): void {
-  for (const { source, ids } of sameMarked) {
-    if (!map.getSource(source)) continue;
-    for (const id of ids) map.setFeatureState({ source, sourceLayer: TILE_LAYER, id }, { same: false });
+  for (const { layer, ids } of sameMarked) {
+    if (!map.getSource(layer.id)) continue;
+    for (const id of ids) {
+      map.setFeatureState({ source: layer.id, sourceLayer: TILE_LAYER, id }, { same: false });
+      map.setFeatureState({ source: `${layer.id}-h`, sourceLayer: TILE_LAYER, id }, { same: false });
+    }
   }
+  const faded = new Set(sameMarked.map((m) => m.layer));
   sameMarked = [];
   const layer = hit ? drawn.find((d) => d.id === hit.source) : undefined;
-  if (!hit || !layer?.majority) return;
   const onMap = drawn.filter((d) => d.onMap && d.majority);
-  const found = sameMajorityFeatures(
-    onMap.map((d) => ({ area: d.spec.area, majority: d.majority! })), layer.spec.area, layer.majority[hit.id]);
+  const found = layer?.majority
+    ? sameMajorityFeatures(onMap.map((d) => ({ area: d.spec.area, majority: d.majority! })), layer.spec.area, layer.majority[hit!.id])
+    : new Map<number, number[]>();
+  const fade = new Set<DrawnLayer>();
   for (const [j, ids] of found) {
-    const source = onMap[j].id;
-    for (const id of ids) map.setFeatureState({ source, sourceLayer: TILE_LAYER, id }, { same: true });
-    sameMarked.push({ source, ids });
+    const d = onMap[j];
+    for (const id of ids) {
+      map.setFeatureState({ source: d.id, sourceLayer: TILE_LAYER, id }, { same: true });
+      map.setFeatureState({ source: `${d.id}-h`, sourceLayer: TILE_LAYER, id }, { same: true });
+    }
+    sameMarked.push({ layer: d, ids });
+  }
+  // Every drawn layer of the hovered area fades, also one without a match (counties vs states in "Newest data").
+  if (found.size && layer) for (const d of onMap) if (d.spec.area === layer.spec.area) fade.add(d);
+  for (const d of new Set([...faded, ...fade])) {
+    if (!map.getLayer(`${d.id}-fill`)) continue;
+    const on = fade.has(d);
+    map.setPaintProperty(`${d.id}-fill`, "fill-opacity", on ? ["case", SAME, 1, SAME_MAJORITY_FADE] : 1);
+    map.setPaintProperty(`${d.id}-hatch`, "fill-opacity", on ? ["*", HATCH_OPACITY, ["case", SAME, 1, SAME_MAJORITY_FADE]] : HATCH_OPACITY);
   }
 }
 
@@ -565,7 +588,7 @@ function addRegionLayers(d: DrawnLayer): void {
     filter: ex.hatched as FilterSpecification,
     paint: {
       "fill-pattern": (ex.pattern || NODATA_PATTERN_ID) as ExpressionSpecification,
-      "fill-opacity": ["number", ["coalesce", ["feature-state", "hatchOpacity"], 0]],
+      "fill-opacity": HATCH_OPACITY,
       "fill-antialias": false,
     },
   }, outlines);
@@ -1521,9 +1544,9 @@ async function prefetchOtherKinds(): Promise<void> {
 void prefetch(currentLevel, currentKind);
 
 map.on("load", async () => {
-  map.addImage(NODATA_PATTERN_ID, drawNoDataHatch());
+  map.addImage(NODATA_PATTERN_ID, drawNoDataHatch(), { pixelRatio: PATTERN_RATIO });
   registered.add(NODATA_PATTERN_ID);
-  map.addImage(NOT_COVERED_PATTERN_ID, drawNotCoveredHatch());
+  map.addImage(NOT_COVERED_PATTERN_ID, drawNotCoveredHatch(), { pixelRatio: PATTERN_RATIO });
   registered.add(NOT_COVERED_PATTERN_ID);
   ensurePattern(`hatch:${NODATA_HATCH_COLOR}:${NODATA_HATCH_LEVEL}`, NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
   // World background: "no data" for covered countries without a data layer, "not covered" elsewhere.

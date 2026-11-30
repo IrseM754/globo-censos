@@ -22,7 +22,7 @@ test("hatch starts at the threshold with minimum intensity", () => {
     assert.equal(r.hatch.category, "B");
     assert.equal(r.hatch.intensity, 0);
     assert.equal(r.hatch.level, 1);
-    assert.equal(r.hatch.opacity, 0.65);
+    assert.equal(r.hatch.opacity, 0.85);
   }
 });
 
@@ -68,4 +68,14 @@ test("residual categories never paint or hatch", () => {
     assert.equal(r.primary, "A");
     assert.equal(r.hatch?.category, "B");
   }
+});
+
+test("hatch tiles continue seamlessly across their edges", async () => {
+  const { drawHatch } = await import("../src/hatch.ts");
+  const img = drawHatch("#ff0000", 3, 16, 2);
+  const n = img.width;
+  const a = (x: number, y: number): number => img.data[(y * n + x) * 4 + 3];
+  // The pixel after the right edge is the first column of the next tile: alpha must continue the diagonal.
+  for (let y = 1; y < n; y++) assert.equal(a(n - 1, y), a(0, y - 1));
+  assert.ok(img.data.some((v, i) => i % 4 === 3 && v === 255));
 });

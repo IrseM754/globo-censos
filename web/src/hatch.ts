@@ -18,41 +18,48 @@ export function lineWidthForLevel(level: number): number {
   return 1.6 + (l - 1) * 1.3;
 }
 
-/** Thin dark edge under each data stripe, so the stripes stand out over relief and light fills (2026-11-30). */
-export const STRIPE_EDGE = "rgba(8, 12, 18, 0.55)";
-export const STRIPE_EDGE_WIDTH = 1.4;
+/**
+ * Pixel ratio of the pattern images: drawn at the screen's resolution and registered with it (addImage
+ * `pixelRatio`), so the stripes stay sharp on high-density screens instead of being scaled up (review 2026-11-30).
+ */
+export const PATTERN_RATIO = Math.min(3, Math.max(1, Math.round(globalThis.devicePixelRatio ?? 1)));
 
-// One reusable CPU-backed canvas (R6): a new GPU canvas per pattern made every getImageData a GPU read-back,
-// about 10 ms each, so the first visit to a mode with many hatch colours froze the page for a second.
-let shared: CanvasRenderingContext2D | null = null;
+function rgb(color: string): [number, number, number] {
+  const h = color.replace("#", "");
+  const full = h.length === 3 ? [...h].map((c) => c + c).join("") : h.slice(0, 6);
+  const n = parseInt(full, 16);
+  if (!/^[0-9a-f]{6}$/i.test(full) || Number.isNaN(n)) throw new Error(`hatch colour must be #rgb or #rrggbb: ${color}`);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
 
-/** Draw a transparent tile with diagonal stripes of `color`. */
-export function drawHatch(color: string, level: number, size = PATTERN_SIZE, edge = true): ImageData {
-  if (!shared) {
-    shared = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
-    if (!shared) throw new Error("2D canvas not available");
-  }
-  const ctx = shared;
-  if (ctx.canvas.width !== size) ctx.canvas.width = ctx.canvas.height = size;
-  ctx.clearRect(0, 0, size, size);
-  const stripes = (): void => {
-    ctx.beginPath();
-    // Three segments so the diagonal tiles seamlessly.
-    for (const o of [-size, 0, size]) {
-      ctx.moveTo(o, size);
-      ctx.lineTo(o + size, 0);
+/**
+ * A transparent tile with one diagonal stripe of `color`, `size` CSS px wide, at `ratio` image pixels per CSS px.
+ * Drawn pixel by pixel from the distance to the stripe's centre line, measured modulo the tile: the stripe continues
+ * exactly across every tile edge (no broken dashes at the seams) and its edges get one pixel of anti-aliasing, so
+ * they are crisp without looking blurred (review 2026-11-30, replacing canvas strokes with a dark edge underneath).
+ */
+export function drawHatch(color: string, level: number, size = PATTERN_SIZE, ratio = PATTERN_RATIO): ImageData {
+  const n = Math.round(size * ratio);
+  const [r, g, b] = rgb(color);
+  const half = (lineWidthForLevel(level) * ratio) / 2;
+  const data = new Uint8ClampedArray(n * n * 4);
+  for (let y = 0; y < n; y++) {
+    for (let x = 0; x < n; x++) {
+      // Stripe centre lines: x + y = 0 (mod n), through the pixel centres (x + 0.5, y + 0.5).
+      let d = (x + y + 1) % n;
+      if (d > n / 2) d = n - d;
+      const alpha = Math.min(1, Math.max(0, half + 0.5 - d / Math.SQRT2));
+      if (alpha <= 0) continue;
+      const k = (y * n + x) * 4;
+      data[k] = r;
+      data[k + 1] = g;
+      data[k + 2] = b;
+      data[k + 3] = Math.round(alpha * 255);
     }
-    ctx.stroke();
-  };
-  if (edge) {
-    ctx.strokeStyle = STRIPE_EDGE;
-    ctx.lineWidth = lineWidthForLevel(level) + STRIPE_EDGE_WIDTH;
-    stripes();
   }
-  ctx.strokeStyle = color;
-  ctx.lineWidth = lineWidthForLevel(level);
-  stripes();
-  return ctx.getImageData(0, 0, size, size);
+  return typeof ImageData === "function"
+    ? new ImageData(data, n, n)
+    : ({ width: n, height: n, data, colorSpace: "srgb" } as unknown as ImageData);
 }
 
 /** "No data" regions: grey base with grey diagonal hatching (never estimated). */
@@ -62,7 +69,7 @@ export const NODATA_HATCH_COLOR = "#7c8288";
 export const NODATA_HATCH_LEVEL = 2;
 
 export function drawNoDataHatch(size = PATTERN_SIZE): ImageData {
-  return drawHatch(NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, size, false);
+  return drawHatch(NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL, size);
 }
 
 export const NODATA_PATTERN_ID = patternId(NODATA_HATCH_COLOR, NODATA_HATCH_LEVEL);
@@ -82,5 +89,5 @@ export const NOT_COVERED_HATCH_LEVEL = 1;
 export const NOT_COVERED_PATTERN_ID = patternId(NOT_COVERED_HATCH_COLOR, NOT_COVERED_HATCH_LEVEL);
 
 export function drawNotCoveredHatch(size = PATTERN_SIZE): ImageData {
-  return drawHatch(NOT_COVERED_HATCH_COLOR, NOT_COVERED_HATCH_LEVEL, size, false);
+  return drawHatch(NOT_COVERED_HATCH_COLOR, NOT_COVERED_HATCH_LEVEL, size);
 }
