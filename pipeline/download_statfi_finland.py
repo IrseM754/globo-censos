@@ -32,6 +32,7 @@ TABLES = {
     "11rl": ("alue_23_20260101", "kieli_15_20180102"),      # language by region
     "11rh": ("alue_23_20260101", "valtio_19_20190101"),     # citizenship by municipality
     "11rq": ("alue_23_20260101", "valtio_19_20190101"),     # country of birth by municipality
+    "11rv": ("alue_23_20260101", "valtio_19_20190101"),     # origin and background country by municipality
     "11rx": ("uskontokunta_10_20190101",),                  # religious community, whole country
 }
 TOTAL = "SSS"

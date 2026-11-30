@@ -5,6 +5,10 @@ Files: see data/raw/suomi/statfi_vaerak/SOURCE.md (year = latest in the extracts
   11rl  language by region                   -> language/registered_language (NUTS3)
   11rh  citizenship by municipality          -> culture/citizenship_country  (LAU)
   11rq  country of birth by municipality     -> culture/country_of_birth     (LAU)
+  11rv  origin and background country        -> culture/country_of_origin    (LAU, NUTS0): "Finland" = persons with
+        by municipality                         Finnish background (at least one parent born in Finland); for persons
+                                                with foreign background, the parents' country of birth (or their own
+                                                when the parents' is unknown), as defined by Statistics Finland
   11rx  religious community, whole country   -> religion/religion            (NUTS0)
 Population on 31 December (Population Information System, full count, not a sample). One answer per person:
 leaves are every item except the totals and subtotals (language: "SSS", "01" national languages, "02" foreign
@@ -60,6 +64,7 @@ TABLES = {
     "registered_language": ("language", "11rm", LANG, ("LAU", "NUTS0")),
     "citizenship_country": ("culture", "11rh", COUNTRY, ("LAU",)),
     "country_of_birth": ("culture", "11rq", COUNTRY, ("LAU",)),
+    "country_of_origin": ("culture", "11rv", COUNTRY, ("LAU", "NUTS0")),
 }
 MUNI_RE = re.compile(r"^KU(\d{3})$")
 DERIVED_VERSION = "FIMERGE2026"

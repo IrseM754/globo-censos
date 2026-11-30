@@ -53,5 +53,5 @@ def test_derived_merged_municipality():
     df = fi.transform()
     d = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["region_id"] == "FI_507M")]
     assert set(d["boundary_version"]) == {"FIMERGE2026"}
-    assert set(d["variable"]) == {"registered_language", "citizenship_country", "country_of_birth"}
+    assert set(d["variable"]) == {"registered_language", "citizenship_country", "country_of_birth", "country_of_origin"}
     assert ((d.groupby("variable")["share"].sum() - 1).abs() < 1e-9).all()
