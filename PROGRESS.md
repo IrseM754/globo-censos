@@ -1389,3 +1389,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - `download_nomis_aps_birth_nationality.py` baja también la etnia; `transform_nomis_aps.py` → variable `ethnicity_aps`. Los huecos se muestran: celdas suprimidas = «Not published (suppressed survey estimate)»; si los 6 grupos no llegan al total publicado de 16+ (Camden 238.100 de 243.000), el resto = «Not published (rest of the population counted)».
 - Web: modo «Ethnic group, adults (APS 2025-26)» primero en la etnia del Reino Unido; el censo detallado queda como variante. Las cuatro naciones del Reino Unido eligen su variable principal por separado (`unified.ts` `dataGroup`): Irlanda del Norte, sin APS, sigue con su censo 2021. Colores iguales a los grupos del censo (diseño).
 - Pendiente (Q83): censo escolar (etnia y primera lengua de los alumnos) como variante «pupils only».
+
+### 2026-11-30 — Línea temporal, fase 1: el motor con los años que ya hay (Q84)
+- Botón «Timeline» abajo en el centro (en el móvil, encima de la barra de modos). Al abrirlo: año elegido, deslizador del año más antiguo al más nuevo del modo y, encima, una franja con cuántos países tienen dato vigente cada año (la parte azul: datos de 10 años o menos).
+- Semántica «vigente en el año Y»: cada país dibuja, entre las variables del modo, la de dato más nuevo con año ≤ Y (`unified.ts`, opción `asOf`); con una variante elegida por el usuario se respeta su orden. Las regiones sin dato hasta Y se pintan como «no data» con el aviso «No figures yet by Y». El extremo derecho («Newest») es la vista actual.
+- Datos con más de 10 años respecto al año elegido (o al más nuevo del modo, en «Newest»): color apagado hacia gris en el mapa y aviso en rojo en el recuadro y en el año del panel. Valores en `web/src/timeline.json` (diseño).
+- Panel: fila «Years with figures» con los años que tiene la región en el modo (todas las versiones de frontera); al pulsar uno, la línea temporal salta a ese año. Enlace compartible: `#year=2021` o `#year=latest`.
+- Con la cerrada, nada cambia. Probado en el navegador: Madrid 2026 (INE) ↔ 2021 (censo de Eurostat); Alemania en 2022 → censo 2021; Bosnia (2013) apagada con «13 years older than 2026».
+- Pendiente (fase 2): años anteriores (ronda censal 2011, ACS antiguos, Canadá 2016/2011). Ojo: la población adjunta es la más reciente; para fuentes de solo extranjeros de años antiguos hará falta la población de ese año.
+

@@ -1,0 +1,63 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { coverageByYear, fadeColor, regionYears, sliderRange, staleBy, validAt } from "../src/timeline.ts";
+import { resolveKeys } from "../src/unified.ts";
+
+test("figures count from their reference year on; today's view counts everything", () => {
+  assert.equal(validAt(2021, 2020), false);
+  assert.equal(validAt(2021, 2021), true);
+  assert.equal(validAt(2021, null), true);
+  assert.equal(validAt(null, 2021), false);
+});
+
+test("figures more than ten years older than the reference year are stale", () => {
+  assert.equal(staleBy(2011, 2021), 0);
+  assert.equal(staleBy(2011, 2026), 15);
+  assert.equal(staleBy(2011, null), 0);
+});
+
+test("fading moves a colour towards grey and leaves other formats alone", () => {
+  assert.equal(fadeColor("#ff0000", 1, "#808080"), "#808080");
+  assert.equal(fadeColor("#ff0000", 0, "#808080"), "#ff0000");
+  assert.equal(fadeColor("rgba(1,2,3,0.5)"), "rgba(1,2,3,0.5)");
+});
+
+test("coverage counts countries with valid figures and the recent ones among them", () => {
+  const c = coverageByYear([[2011, 2021], [2001], [2025]], 2001, 2025);
+  const at = (y: number) => c.find((x) => x.year === y)!;
+  assert.deepEqual(at(2001), { year: 2001, covered: 1, recent: 1 });
+  assert.deepEqual(at(2012), { year: 2012, covered: 2, recent: 1 });   // 2001 is 11 years old
+  assert.deepEqual(at(2025), { year: 2025, covered: 3, recent: 2 });
+  assert.deepEqual(sliderRange([2021, 2001, 2025]), { min: 2001, max: 2025 });
+  assert.equal(sliderRange([]), null);
+});
+
+test("region years: distinct years with data, newest first", () => {
+  assert.deepEqual(regionYears([{ year: 2021 }, { year: 2026 }, { year: 2021 }, { year: 2011, nodata: true }, null]), [2026, 2021]);
+});
+
+// Two variables for one country: a 2026 register (priority) and the 2021 census.
+const props = [{ country: "ES" }, { country: "ES" }, { country: "FR" }];
+const years: Record<string, (number | null)[]> = { register: [2026, 2026, null], census: [2021, 2021, 2021] };
+const input = (asOf: number | null, keys = ["register", "census"], priorityFirst = false) => ({
+  props,
+  keys,
+  hasData: (k: string, i: number) => years[k][i] !== null,
+  hasPayload: () => true,
+  versionOf: () => null,
+  asOf,
+  yearOf: (k: string, i: number) => years[k][i],
+  priorityFirst,
+});
+
+test("timeline: each country draws its newest figures valid at the year picked", () => {
+  assert.deepEqual(resolveKeys(input(null)), ["register", "register", "census"]);
+  assert.deepEqual(resolveKeys(input(2024)), ["census", "census", "census"]);
+  assert.deepEqual(resolveKeys(input(2026)), ["register", "register", "census"]);
+  // Newest wins over the priority order when the timeline is on (2026 register listed second).
+  assert.deepEqual(resolveKeys(input(2026, ["census", "register"])), ["register", "register", "census"]);
+  // A variant picked by the user keeps the priority order (valid figures only).
+  assert.deepEqual(resolveKeys(input(2026, ["census", "register"], true)), ["census", "census", "census"]);
+  // Before any figures: the first key, drawn as "no data yet" by the caller.
+  assert.deepEqual(resolveKeys(input(2010)), ["register", "register", "register"]);
+});

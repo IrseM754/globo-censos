@@ -776,3 +776,4 @@ Lo que necesita decisión:
 1. La regla de antigüedad (censos desde 2001) se mantiene para la vista actual; ¿se acepta ir hasta ~1980 **solo dentro de la línea temporal**?
 2. Antes de 2001 muchas fuentes solo existen en PDF escaneado o a nivel de país; EE. UU. 1980–2000 por condado está en NHGIS (Universidad de Minnesota, tabulaciones oficiales del Census Bureau) y exige una cuenta gratuita que tendrías que crear tú. ¿Se acepta NHGIS (y, si hace falta, IPUMS International) como fuente de las tablas oficiales antiguas?
 Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaciones 2011 → 2021 → último dato en casi todo el mapa.
+**Respuesta del usuario (2026-11-30): «Yes, start» → fases 1 y 2 en marcha.** Los puntos 1 y 2 (antes de 2001, NHGIS) siguen abiertos: solo afectan a la fase 3.

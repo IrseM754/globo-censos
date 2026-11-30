@@ -35,7 +35,8 @@ import { allShortLabels, categoryLabel, modeVariable, sourceHasLabel } from "./c
 import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type GroupEntry } from "./groups";
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
-import { resolveKeys } from "./unified";
+import { dataGroup, resolveKeys } from "./unified";
+import { STALE_YEARS, coverageByYear, fadeColor, regionYears, sliderRange, staleBy, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeMode, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
@@ -56,6 +57,7 @@ import {
   PATTERN_RATIO,
   drawNoDataHatch,
   drawNotCoveredHatch,
+  patternId,
 } from "./hatch";
 import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 import { icon, type IconName } from "./icons";
@@ -76,6 +78,8 @@ const topBar = document.getElementById("topbar")!;
 const modesBox = document.getElementById("modes")!;
 const legendCard = document.getElementById("legend-card")!;
 const detailBox = document.getElementById("detail")!;
+const timelineBox = document.createElement("section");
+timelineBox.id = "timeline";
 mapBox.setAttribute("aria-label", t("a11y.map"));
 modesBox.setAttribute("aria-label", t("a11y.controls"));
 legendCard.setAttribute("aria-label", t("legend.heading"));
@@ -235,8 +239,12 @@ if (linkedView.mode) {
 if (linkedView.level) currentLevel = WORLD_LEVELS.find((l) => l.id === linkedView.level) ?? currentLevel;
 /** Region whose panel is open, for the address bar. */
 let openRegion: ViewState["region"];
+/** Timeline (Q84): whether its bar is open, and the year picked (null = newest figures, the right end). */
+let timelineOpen = linkedView.year !== undefined;
+let asOf: number | null = typeof linkedView.year === "number" ? linkedView.year : null;
 function syncUrl(): void {
-  const hash = writeState(location.hash, { mode: currentKind, variant: currentVariant() ?? undefined, level: currentLevel.id, region: openRegion }, DEFAULT_VIEW);
+  const year = timelineOpen ? asOf ?? "latest" : undefined;
+  const hash = writeState(location.hash, { mode: currentKind, variant: currentVariant() ?? undefined, level: currentLevel.id, region: openRegion, year }, DEFAULT_VIEW);
   if (hash !== location.hash) history.replaceState(history.state, "", `${location.pathname}${location.search}${hash}`);
 }
 let threshold = DEFAULT_THRESHOLD;
@@ -300,6 +308,8 @@ interface DrawnLayer {
   keys: (string | null)[];
   /** Reference year drawn by each feature in the current mode (null = not drawn or no data), F1. */
   years?: (number | null)[];
+  /** Timeline: features whose drawn key has figures only after the timeline year (drawn as "no data yet"). */
+  future?: boolean[];
   /** Signature of the hatch layer's filter and pattern expressions. */
   hatchSig?: string;
   /** Features that have a feature-state entry in the fill / hatch source (see applyPaint). */
@@ -360,11 +370,28 @@ function resolveLayer(d: DrawnLayer): void {
     },
     hasPayload: (key, i) => payloadOf(key, i) !== null,
     versionOf: (key) => versionFor(d.data.meta, key),
+    asOf,
+    yearOf: (key, i) => {
+      const p = payloadOf(key, i);
+      return p && typeof p.year === "number" ? p.year : null;
+    },
+    priorityFirst: currentVariant() !== null,
   });
+  d.future = d.keys.map(() => false);
   d.years = d.keys.map((key, i) => {
     const payload = key === null ? null : payloadOf(key, i);
-    return payload && !payload.nodata && typeof payload.year === "number" ? payload.year : null;
+    const year = payload && !payload.nodata && typeof payload.year === "number" ? payload.year : null;
+    if (year !== null && !validAt(year, asOf)) {
+      d.future![i] = true;
+      return null;
+    }
+    return year;
   });
+}
+
+/** Reference year for fading old figures: the timeline year, or its right end (newest figures); null when closed. */
+function staleRef(): number | null {
+  return timelineOpen ? asOf ?? timelineRange?.max ?? null : null;
 }
 
 /** Country code of every feature of a collection, built once (newest.ts caches its group keys by this array). */
@@ -404,6 +431,7 @@ function resolveAll(): void {
   drawn.forEach((d, j) => {
     d.keys = d.keys.map((k, i) => (keep[j][i] ? k : null));
     d.years = (d.years ?? []).map((y, i) => (keep[j][i] ? y : null));
+    d.future = (d.future ?? []).map((f, i) => keep[j][i] && f);
   });
 }
 
@@ -456,8 +484,19 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   const { payloads } = d.data.split;
   const cache = d.data.cache;
   const payloadOf = (key: string, i: number) => cache.get(i, key, payloads[i][key]);
+  const ref = staleRef();
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
+    if (d.future?.[i]) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
+    // Timeline (Q84): figures far older than the year picked are faded (their year is red in tooltip and panel).
+    if (ref !== null && staleBy(d.years?.[i], ref) > 0) {
+      const p = paintFor(wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value), threshold, key, regionIdOf(payloads[i]));
+      if (!p.pattern || !p.hatchColor) return { fill: fadeColor(p.fill), pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
+      const hatch = fadeColor(p.hatchColor);
+      const pattern = patternId(hatch, p.hatchLevel);
+      ensurePattern(pattern, hatch, p.hatchLevel);
+      return { fill: fadeColor(p.fill), pattern, hatchOpacity: p.hatchOpacity, v: 1 };
+    }
     // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
     const payload = wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value);
     const p = paintFor(payload, threshold, key, regionIdOf(payloads[i]));
@@ -487,6 +526,7 @@ function repaint(): void {
     tPaint += performance.now() - tp;
     changed += syncLayer(d, next);
   }
+  updateTimeline();
   if (PERF) {
     const total = performance.now() - t0;
     console.info(`[perf] repaint ${key}: ${changed} features changed, ${total.toFixed(1)} ms ` +
@@ -506,6 +546,165 @@ function updateYears(): void {
   yearsLabel.title = differ ? t("years.differ") : "";
   yearsLegendRow.hidden = !span;
   yearsLegendRow.replaceChildren(el("strong", text), ...(differ ? [el("span", ` · ${t("years.differ")}`)] : []));
+}
+
+/**
+ * Timeline bar (Q84) at the bottom of the map. Closed: one button. Open: the year picked, a slider from the oldest to
+ * the newest reference year of the current mode, and above it a strip with, for each year, how many countries have
+ * figures valid then (the darker part: at most STALE_YEARS old). The right end is today's view (newest figures).
+ */
+let timelineRange: { min: number; max: number } | null = null;
+let coverage: CoverageYear[] = [];
+let coverageSig = "";
+/** Countries with figures in the current mode at some year. */
+let coverageTotal = 0;
+const tlToggle = el("button", undefined, "tl-toggle glass");
+const tlPanel = el("div", undefined, "tl-panel glass");
+const tlYear = el("output", undefined, "tl-year");
+const tlInfo = el("span", undefined, "tl-info");
+const tlSlider = el("input", undefined, "tl-slider") as HTMLInputElement;
+const tlStrip = el("div", undefined, "tl-strip");
+const tlMin = el("span", undefined, "tl-end");
+const tlMax = el("span", undefined, "tl-end");
+const tlLatest = el("button", t("timeline.latest"), "tl-latest");
+
+function buildTimeline(): void {
+  tlToggle.type = "button";
+  tlToggle.append(icon("clock", 18), el("span", t("timeline.open")));
+  tlToggle.title = t("timeline.open_hint");
+  tlToggle.addEventListener("click", () => setTimelineOpen(true));
+  tlSlider.type = "range";
+  tlSlider.step = "1";
+  tlSlider.setAttribute("aria-label", t("timeline.slider"));
+  tlSlider.addEventListener("input", () => setAsOf(Number(tlSlider.value)));
+  tlLatest.type = "button";
+  tlLatest.addEventListener("click", () => setAsOf(null));
+  const close = iconButton("close", t("timeline.close"), "icon-btn");
+  close.addEventListener("click", () => setTimelineOpen(false));
+  const head = el("div", undefined, "tl-head");
+  head.append(tlYear, tlInfo, tlLatest, close);
+  const track = el("div", undefined, "tl-track");
+  track.append(tlStrip, tlSlider);
+  const ends = el("div", undefined, "tl-ends");
+  ends.append(tlMin, tlMax);
+  tlPanel.append(head, track, ends);
+  tlPanel.setAttribute("role", "group");
+  tlPanel.setAttribute("aria-label", t("timeline.heading"));
+  timelineBox.append(tlToggle, tlPanel);
+  document.body.append(timelineBox);
+  syncTimelineBox();
+}
+
+function syncTimelineBox(): void {
+  tlToggle.hidden = timelineOpen;
+  tlPanel.hidden = !timelineOpen;
+  timelineBox.classList.toggle("open", timelineOpen);
+}
+
+function setTimelineOpen(open: boolean): void {
+  if (open === timelineOpen) return;
+  timelineOpen = open;
+  if (!open) asOf = null;
+  syncTimelineBox();
+  syncUrl();
+  scheduleRepaint();
+  refreshDetail();
+  if (open) tlSlider.focus({ preventScroll: true });
+}
+
+/** Timeline year picked (null = newest figures). */
+function setAsOf(year: number | null): void {
+  const next = year !== null && timelineRange && year >= timelineRange.max ? null : year;
+  if (next === asOf) return;
+  asOf = next;
+  syncUrl();
+  renderTimelineHead();
+  scheduleRepaint();
+  refreshDetailSoon();
+}
+
+/** Reference years each country has in the current mode (every variable it may draw), keyed by area and country. */
+function countryYears(): Map<string, Set<number>> {
+  const out = new Map<string, Set<number>>();
+  for (const d of drawn) {
+    const { payloads } = d.data.split;
+    const keys = kindKeys(currentKind, d.spec.area).filter((k) => d.data.modes.has(k));
+    payloads.forEach((props, i) => {
+      for (const key of keys) {
+        const p = d.data.cache.get(i, key, props[key]);
+        if (!p || p.nodata || typeof p.year !== "number") continue;
+        const g = `${d.spec.area}|${dataGroup(props)}`;
+        let set = out.get(g);
+        if (!set) out.set(g, (set = new Set()));
+        set.add(p.year);
+      }
+    });
+  }
+  return out;
+}
+
+function updateTimeline(): void {
+  if (!timelineOpen) return;
+  const sig = `${currentKind}|${currentLevel.id}|${drawn.map((d) => `${d.data.file}:${d.data.loadedModes.size}`).join(",")}`;
+  if (sig !== coverageSig) {
+    coverageSig = sig;
+    const groups = [...countryYears().values()];
+    const before = timelineRange?.max;
+    timelineRange = sliderRange(groups.flatMap((g) => [...g]));
+    // At "newest" old figures fade relative to the newest year in the mode, known only now.
+    if (asOf === null && timelineRange?.max !== before) scheduleRepaint();
+    coverage = timelineRange ? coverageByYear(groups, timelineRange.min, timelineRange.max) : [];
+    coverageTotal = groups.length;
+    const total = groups.length || 1;
+    tlStrip.replaceChildren(...coverage.map((c) => {
+      const bar = el("span", undefined, "tl-bar");
+      bar.style.setProperty("--h", `${(c.covered / total) * 100}%`);
+      bar.style.setProperty("--r", `${c.covered ? (c.recent / c.covered) * 100 : 0}%`);
+      bar.dataset.year = String(c.year);
+      return bar;
+    }));
+    if (timelineRange) {
+      tlSlider.min = String(timelineRange.min);
+      tlSlider.max = String(timelineRange.max);
+      tlMin.textContent = String(timelineRange.min);
+      tlMax.textContent = String(timelineRange.max);
+    }
+    tlSlider.disabled = !timelineRange || timelineRange.min === timelineRange.max;
+  }
+  renderTimelineHead();
+}
+
+function renderTimelineHead(): void {
+  const range = timelineRange;
+  const year = asOf ?? range?.max ?? null;
+  if (range && year !== null) tlSlider.value = String(Math.max(range.min, Math.min(range.max, year)));
+  tlYear.textContent = asOf === null ? t("timeline.latest_label") : String(asOf);
+  tlLatest.hidden = asOf === null;
+  const c = year === null ? undefined : coverage.find((x) => x.year === year) ?? (year < (range?.min ?? 0) ? undefined : coverage.at(-1));
+  const total = coverageTotal;
+  tlInfo.textContent = !range
+    ? t("timeline.none")
+    : t("timeline.coverage").replace("{n}", String(c?.covered ?? 0)).replace("{total}", String(total))
+        .replace("{old}", String(c ? c.covered - c.recent : 0)).replace("{stale}", String(STALE_YEARS));
+  for (const bar of tlStrip.children) (bar as HTMLElement).classList.toggle("now", Number((bar as HTMLElement).dataset.year) === year);
+}
+
+/** The open region panel, rebuilt for the new timeline year (without moving the keyboard focus). */
+function refreshDetail(): void {
+  if (!openRegion || sheetState === "closed") return;
+  const want = openRegion;
+  requestAnimationFrame(() => {
+    for (const d of drawn) {
+      if (d.data.file !== want.file) continue;
+      const i = d.data.split.payloads.findIndex((p, k) => String(p.region_id) === want.id && d.keys[k] != null);
+      if (i >= 0) return showDetail(d.data.split.payloads[i], d, i, undefined, true);
+    }
+  });
+}
+let detailTimer = 0;
+function refreshDetailSoon(): void {
+  clearTimeout(detailTimer);
+  detailTimer = window.setTimeout(refreshDetail, 120);
 }
 
 // Performance: dragging the threshold slider fires many input events; repaint at most once per animation frame.
@@ -668,6 +867,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   }));
   resolveAll();
   for (const d of drawn) syncLayer(d, paintLayer(d));
+  updateTimeline();
   if (PERF) {
     map.once("idle", () =>
       console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
@@ -938,6 +1138,13 @@ async function applyHash(): Promise<void> {
     focus = null;
     variants[kind] = variant;
     await selectKind(kind);
+  }
+  const year = v.year === undefined ? undefined : v.year === "latest" ? null : v.year;
+  if ((year !== undefined) !== timelineOpen || (year ?? null) !== asOf) {
+    timelineOpen = year !== undefined;
+    asOf = year ?? null;
+    syncTimelineBox();
+    scheduleRepaint();
   }
   if (seq !== hashSeq || (sameRegion && regionKey(v.region) === regionKey(openRegion))) return;
   if (!v.region) return closeDetail();
@@ -1467,7 +1674,7 @@ function clampLong(dd: HTMLElement): void {
 const FILTER_MIN_ROWS = 15;
 
 /** Region panel; `foundPlace` = the searched place this region contains (search for a place drawn inside it). */
-function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number, foundPlace?: string): void {
+function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: number, foundPlace?: string, quiet = false): void {
   const box = detailBox;
   selected = markFeature(selected, { source: layer.id, id }, "sel");
   openRegion = props.region_id != null ? { file: layer.data.file, id: String(props.region_id) } : undefined;
@@ -1477,8 +1684,10 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const variable = modeVariable(key);
   // Foreign-only sources: shares of the region's total population when it is known (user request 2026-11-26).
   const parsed = parsePayload(props[key]);
+  // Timeline (Q84): figures published after the year picked are not shown (the region reads "no data yet").
+  const future = !!layer.future?.[id];
   const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, populationOf(props)?.value);
-  const model = panelModel(props[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
+  const model = panelModel(future ? null : props[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -1513,8 +1722,16 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   // F2 (Q58.3): total population from the official population statistic, its own year and source.
   const pop = populationOf(props);
   if (pop) fact(t("population.label"), formatCount(pop.value), sourceLink(pop.sourceId, populationWhen(pop)));
-  if (model.year !== null) fact(t("panel.year"), String(model.year), sourceKind(model.sourceId, model.year));
+  if (model.year !== null) {
+    const late = staleBy(model.year, staleRef());
+    fact(t("panel.year"), String(model.year), late
+      ? t("timeline.stale").replace("{n}", String(late)).replace("{year}", String(staleRef()))
+      : sourceKind(model.sourceId, model.year));
+    if (late) facts.lastElementChild!.classList.add("stale");
+  }
   if (facts.childElementCount) scroll.append(facts);
+  const yearsRow = regionYearsRow(props, layer, model.year);
+  if (yearsRow) scroll.append(yearsRow);
   const dl = el("dl", undefined, "detail-meta");
   dl.append(el("dt", t("panel.variable")), el("dd", t(mode.variableLabel)));
   clampLong(dl.lastElementChild as HTMLElement);
@@ -1529,7 +1746,9 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
   if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
   if (model.ofPopulation && !model.noData) notes.unshift("panel.ofpopulation");
-  if (model.noData) {
+  if (future) {
+    scroll.append(el("p", t("timeline.notyet_panel").replace("{year}", String(asOf)), "note"));
+  } else if (model.noData) {
     scroll.append(el("p", t("panel.nodata"), "note"));
   } else {
     // One line here; the full explanation goes first in "About this data".
@@ -1600,7 +1819,39 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     setSheet("peek");
   }
   scroll.scrollTop = 0;
-  box.focus({ preventScroll: true });
+  if (!quiet) box.focus({ preventScroll: true });
+}
+
+/**
+ * Timeline (Q84): the years with figures for this region in the current mode (every variable it may draw), as
+ * buttons that move the timeline there; the year drawn now is marked. Absent when the region has a single year.
+ */
+function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown: number | null): HTMLElement | null {
+  // The same region in every boundary version of the level (NUTS 2021 for the Eurostat census, NUTS 2024 national).
+  const { payloads } = layer.data.split;
+  const same = props.region_id == null ? [payloads.indexOf(props)]
+    : payloads.flatMap((p, k) => (p.region_id === props.region_id ? [k] : []));
+  const keys = kindKeys(currentKind, layer.spec.area);
+  const years = regionYears(same.flatMap((i) => keys.map((k) => (i >= 0 ? layer.data.cache.get(i, k, payloads[i][k]) : null))));
+  if (years.length < 2) return null;
+  const row = el("div", undefined, "detail-years");
+  row.append(el("span", t("timeline.region_years"), "fact-label"));
+  for (const y of [...years].reverse()) {
+    const b = el("button", String(y), "year-chip");
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(y === shown));
+    b.title = t("timeline.goto").replace("{year}", String(y));
+    b.addEventListener("click", () => {
+      if (!timelineOpen) {
+        timelineOpen = true;
+        syncTimelineBox();
+      }
+      setAsOf(y);
+      if (asOf === null) refreshDetailSoon();
+    });
+    row.append(b);
+  }
+  return row;
 }
 
 // Layer of the last region found: the next lookup (the pointer has usually moved a few pixels) tries it alone first.
@@ -1737,7 +1988,7 @@ map.on("load", async () => {
   // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";
   const tipBox = document.createElement("div");
-  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-pop"].map((cls) => {
+  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-stale", "tt-pop"].map((cls) => {
     const line = document.createElement("div");
     line.className = cls;
     tipBox.append(line);
@@ -1794,7 +2045,7 @@ map.on("load", async () => {
       return;
     }
     const key = hit
-      ? `${hit.layer.id}|${hit.id}|${hit.layer.keys[hit.id]}|${threshold}`
+      ? `${hit.layer.id}|${hit.id}|${hit.layer.keys[hit.id]}|${threshold}|${timelineOpen}|${asOf}`
       : `world|${String(props.adm0)}`;
     if (key === hoverKey && hover.isOpen()) {
       hover.setLngLat(e.lngLat);
@@ -1802,7 +2053,13 @@ map.on("load", async () => {
     }
     hoverKey = key;
     if (hit) {
-      const m = tooltipModel(props, areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode());
+      const tipMode = areaMode(hit.layer.spec.area, hit.layer.keys[hit.id]) ?? fallbackMode();
+      const future = !!hit.layer.future?.[hit.id];
+      const m = tooltipModel(future ? { ...props, [tipMode.key]: null } : props, tipMode);
+      if (future) m.detail = t("timeline.notyet").replace("{year}", String(asOf));
+      const late = staleBy(hit.layer.years?.[hit.id], staleRef());
+      const staleLine: [string, string][] = late
+        ? [["tt-stale", t("timeline.stale").replace("{n}", String(late)).replace("{year}", String(staleRef()))]] : [];
       const fs = focus ? focusShares[drawn.indexOf(hit.layer)]?.[hit.id] : undefined;
       if (focus && fs !== undefined) {
         m.detail = fs ? t("focus.tooltip").replace("{group}", focus.label).replace("{share}", formatShare(fs.share))
@@ -1810,7 +2067,7 @@ map.on("load", async () => {
         m.color = fs ? focusColor(focus.color, fs.share, focus.max) : NODATA_BASE_COLOR;
       }
       const pop = populationOf(props);
-      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail],
+      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail], ...staleLine,
         ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, m.color);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
@@ -1824,6 +2081,7 @@ map.on("load", async () => {
   buildTopBar();
   buildModeRail();
   buildLegendCard();
+  buildTimeline();
   showSoftwareNotice();
   await loadLevel(currentLevel);
   reopenLinkedRegion();

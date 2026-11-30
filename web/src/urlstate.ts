@@ -6,6 +6,7 @@
  *   var    variant picked inside the mode (a mode key); absent = each country's main variable
  *   level  detail level (WORLD_LEVELS id); absent = the default level
  *   region region whose panel is open, as `<file>:<region_id>` (file = level file stem of that region)
+ *   year   timeline year (Q84): figures valid as of that year; absent = today's view; "latest" = timeline open at today
  *   map    zoom/lat/lng, written and read by MapLibre itself (`hash: "map"`); kept untouched here
  * Unknown or invalid values are ignored, so an old or edited link still opens the map.
  */
@@ -15,6 +16,8 @@ export interface ViewState {
   variant?: string;
   level?: string;
   region?: { file: string; id: string };
+  /** Timeline year, or "latest" (timeline open, newest figures). */
+  year?: number | "latest";
 }
 
 export interface Valid {
@@ -42,6 +45,9 @@ export function readState(hash: string, valid: Valid): ViewState {
   const region = p.get("region");
   const m = region?.match(/^([a-z0-9_]+):(.+)$/i);
   if (m) out.region = { file: m[1], id: m[2] };
+  const year = p.get("year");
+  if (year === "latest") out.year = "latest";
+  else if (year && /^(19|20)\d\d$/.test(year)) out.year = Number(year);
   return out;
 }
 
@@ -53,6 +59,7 @@ export function writeState(hash: string, state: ViewState, defaults: { mode: str
   set("var", state.variant);
   set("level", state.level && state.level !== defaults.level ? state.level : undefined);
   set("region", state.region ? `${state.region.file}:${state.region.id}` : undefined);
+  set("year", state.year === undefined ? undefined : String(state.year));
   // MapLibre writes "map=2/40/-30" with literal slashes; URLSearchParams would escape them.
   const s = p.toString().replace(/%2F/gi, "/").replace(/%3A/gi, ":");
   return s ? `#${s}` : "";

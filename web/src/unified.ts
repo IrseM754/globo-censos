@@ -43,6 +43,14 @@ export interface ResolveInput {
   hasPayload: (key: string, i: number) => boolean;
   /** Boundary version drawn for a key, or null when the collection has a single geometry. */
   versionOf: (key: string) => string | null;
+  /**
+   * Timeline (Q84): only figures with a reference year up to `asOf` count as data, and each country draws the key
+   * with its newest such figures (ties in priority order) unless `priorityFirst` (a variant picked by the user).
+   * Absent or null: today's view, the first key with data in priority order.
+   */
+  asOf?: number | null;
+  yearOf?: (key: string, i: number) => number | null;
+  priorityFirst?: boolean;
 }
 
 /**
@@ -97,7 +105,12 @@ function indexById(props: Record<string, unknown>[]): Map<string, number[]> {
 }
 
 export function resolveKeys(input: ResolveInput): (string | null)[] {
-  const { props, keys, hasData, hasPayload } = input;
+  const { props, keys, hasPayload } = input;
+  const asOf = input.asOf ?? null;
+  const yearOf = input.yearOf;
+  const hasData = asOf === null || !yearOf
+    ? input.hasData
+    : (key: string, i: number) => input.hasData(key, i) && (yearOf(key, i) ?? Infinity) <= asOf;
   const out: (string | null)[] = new Array(props.length).fill(null);
   if (keys.length === 0) return out;
   const versions = new Map(keys.map((k) => [k, input.versionOf(k)]));
@@ -111,6 +124,7 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   const unversioned = (key: string, i: number): boolean => versionOf(key) !== null && props[i].boundary_version == null;
   for (const members of countryGroups(props)) {
     const chosen =
+      (asOf !== null && yearOf && !input.priorityFirst ? newestKey(keys, members, inVersion, hasData, yearOf) : undefined) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??
       keys[0];
@@ -125,4 +139,20 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
     for (const c of p.components) for (const j of byId.get(String(c)) ?? []) if (out[j] === key && !hasData(key, j)) out[j] = null;
   });
   return out;
+}
+
+/** Key whose figures in a country are the newest (first in priority order on a tie), undefined when none has data. */
+function newestKey(keys: string[], members: number[], inVersion: (k: string, i: number) => boolean,
+  hasData: (k: string, i: number) => boolean, yearOf: (k: string, i: number) => number | null): string | undefined {
+  let best: string | undefined;
+  let bestYear = -Infinity;
+  for (const k of keys) {
+    let year = -Infinity;
+    for (const i of members) if (inVersion(k, i) && hasData(k, i)) year = Math.max(year, yearOf(k, i) ?? -Infinity);
+    if (year > bestYear) {
+      best = k;
+      bestYear = year;
+    }
+  }
+  return best;
 }

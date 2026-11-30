@@ -1,0 +1,6 @@
+{
+  "_comment": "Timeline (QUESTIONS.md Q84). Design values, easy to change: figures more than stale_years older than the chosen year are faded on the map (fade_amount of the way towards fade_to) and their year shown in red in the tooltip and panel.",
+  "stale_years": 10,
+  "fade_to": "#b4b4b4",
+  "fade_amount": 0.6
+}

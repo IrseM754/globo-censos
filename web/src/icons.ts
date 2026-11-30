@@ -40,6 +40,10 @@ export const ICONS = {
     ["path", "M15.5 15.5 21 21"],
   ],
   chevron: [["path", "M9 6l6 6-6 6"]],
+  clock: [
+    ["circle", 12, 12, 8.5],
+    ["path", "M12 7.5V12l3 2"],
+  ],
   info: [
     ["circle", 12, 12, 9],
     ["path", "M12 11v5.5M12 7.6v.1"],
