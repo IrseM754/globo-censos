@@ -58,3 +58,36 @@ def test_spain():
     es3 = d[(d["level"] == "NUTS3") & d["region_id"].str.startswith("ES")]
     assert es3.groupby(["variable", "year"])["region_id"].nunique().eq(49).all()   # as the base source: island provinces split in NUTS3 stay "no data"
     assert "UE28 sin España" in labels["country_of_birth"]           # older years publish EU-28 groups
+
+
+import transform_istat_rcs_timeline as it  # noqa: E402
+import transform_stat_estonia_register_timeline as ee  # noqa: E402
+import transform_statfi_finland_timeline as fi  # noqa: E402
+
+
+@pytest.mark.skipif(not (fi.RAW / "2001").is_dir(), reason="run download_statfi_finland_timeline.py")
+def test_finland():
+    d = _check(fi.transform(), [2001, 2006, 2011, 2016, 2021], "suomi/")
+    lau = d[(d["level"] == "LAU") & (d["variable"] == "country_of_birth")]
+    assert lau.groupby("year")["region_id"].nunique().nunique() == 1          # 2026 division in every year
+
+
+@pytest.mark.skipif(not (ee.RAW / "2021").is_dir(), reason="run download_stat_estonia_register_timeline.py")
+def test_estonia():
+    df, _ = ee.transform()
+    d = _check(df, [2021], "estonia/")
+    assert "citizenship_country" not in set(d["variable"])                 # RV066 starts in 2022
+    assert d[(d["level"] == "county") & (d["variable"] == "ethnicity")]["region_id"].nunique() == 15
+
+
+@pytest.mark.skipif(not (it.RAW / "2021").is_dir(), reason="run download_istat_rcs_timeline.py")
+def test_italy():
+    df, labels = it.transform()
+    d = _check(df, [2006, 2011, 2016, 2021], "italia/")
+    n3 = d[(d["level"] == "NUTS3") & (d["variable"] == "citizenship_country")]
+    y2021 = set(n3[n3["year"] == 2021]["region_id"])
+    # Montecopiolo and Sassofeltrio moved from Pesaro e Urbino to Rimini in June 2021: both provinces are left out.
+    assert len(y2021) == 105 and not {"ITI31", "ITH59"} & y2021
+    old = set(n3[n3["year"] == 2011]["region_id"])
+    assert not any(r.startswith("ITG2") for r in old)                       # Sardinia before the 2016 reform
+    assert "Serbia" in labels["citizenship_country"].values()

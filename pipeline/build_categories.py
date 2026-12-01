@@ -81,7 +81,7 @@ def update(cfg: dict, df, published_en: dict | None = None) -> int:
         known = {e["original"] for e in entries}
         for cat in sorted(set(g["category"].astype(str)) - known):
             en_pub = published_en.get(str(var), {}).get(cat)
-            if sid in ENGLISH_SOURCES:
+            if str(sid).removesuffix("_timeline") in ENGLISH_SOURCES:   # older years: same edition
                 entries.append({"original": cat, "en": cat, "status": "ok"})
             elif en_pub:
                 entries.append({"original": cat, "en": en_pub, "status": "ok"})

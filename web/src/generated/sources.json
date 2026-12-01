@@ -799,6 +799,33 @@
    ]
   },
   {
+   "source_id": "estonia/stat_register_timeline",
+   "title": "Statistics Estonia — population register statistics, older years (RV0222U, RV068, RV069U)",
+   "downloaded": "2026-12-01",
+   "licence": "Creative Commons BY-SA 4.0 (statement on https://andmed.stat.ee/en/stat). Source cited as: Statistics Estonia, population statistics. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3",
+    "county"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "EHAK2017",
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "europa/eurostat_cens_21cob_r3",
    "title": "Eurostat — cens_21cob_r3: Population by country of birth, age groups and NUTS 3 region (Census 2021)",
    "downloaded": "2026-11-17 (dataset updated by Eurostat on 2025-05-21)",
@@ -1204,6 +1231,33 @@
    ],
    "years": [
     "2025"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "italia/istat_rcs_timeline",
+   "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS), older years",
+   "downloaded": "2026-12-01",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it and SITUAS. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2006",
+    "2011",
+    "2016",
+    "2021"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -1898,6 +1952,37 @@
    ]
   },
   {
+   "source_id": "suomi/statfi_vaerak_timeline",
+   "title": "Statistics Finland — Population structure (vaerak), older years",
+   "downloaded": "2026-12-01",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use (https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use). Source to cite: Statistics Finland, Population structure. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "culture/country_of_origin",
+    "language/registered_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "2001",
+    "2006",
+    "2011",
+    "2016",
+    "2021"
+   ],
+   "boundary_versions": [
+    "FIMERGE2026",
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "sverige/scb",
    "title": "SCB (Statistics Sweden) — population by country of birth and by citizenship, 31 December 2025",
    "downloaded": "2026-11-30",
@@ -2170,7 +2255,7 @@
    "downloaded": "2026-11-30",
    "licence": "Open Government Licence v3.0 (gov.scot content, unless otherwise stated); source: Scottish Government.",
    "reference": "pupil census day in September 2025 (the 2025 census took place on 10 September 2025).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity_pupils"
    ],

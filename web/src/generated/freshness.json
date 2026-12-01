@@ -549,6 +549,13 @@
      "variable": "country_of_birth",
      "source_id": "estonia/stat_register",
      "levels": "NUTS0 (1), NUTS2 (1), county (15)"
+    },
+    {
+     "years": "2021",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "estonia/stat_register_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), county (15)"
     }
    ],
    "ethnicity": [
@@ -564,6 +571,13 @@
      "kind": "population register, 1 Jan",
      "variable": "ethnicity",
      "source_id": "estonia/stat_register",
+     "levels": "NUTS0 (1), NUTS2 (1), county (15)"
+    },
+    {
+     "years": "2021",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "estonia/stat_register_timeline",
      "levels": "NUTS0 (1), NUTS2 (1), county (15)"
     }
    ],
@@ -671,6 +685,13 @@
      "variable": "country_of_birth",
      "source_id": "suomi/statfi_vaerak",
      "levels": "LAU (308)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_birth",
+     "source_id": "suomi/statfi_vaerak_timeline",
+     "levels": "LAU (308)"
     }
    ],
    "ethnicity": [
@@ -679,6 +700,13 @@
      "kind": "population register, 31 Dec",
      "variable": "country_of_origin",
      "source_id": "suomi/statfi_vaerak",
+     "levels": "LAU (308), NUTS0 (1)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "country_of_origin",
+     "source_id": "suomi/statfi_vaerak_timeline",
      "levels": "LAU (308), NUTS0 (1)"
     }
    ],
@@ -689,6 +717,13 @@
      "variable": "citizenship_country",
      "source_id": "suomi/statfi_vaerak",
      "levels": "LAU (308)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "citizenship_country",
+     "source_id": "suomi/statfi_vaerak_timeline",
+     "levels": "LAU (308)"
     }
    ],
    "language": [
@@ -698,6 +733,13 @@
      "variable": "registered_language",
      "source_id": "suomi/statfi_vaerak",
      "levels": "LAU (308), NUTS0 (1), NUTS3 (19)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "registered_language",
+     "source_id": "suomi/statfi_vaerak_timeline",
+     "levels": "LAU (308), NUTS0 (1), NUTS3 (19)"
     }
    ],
    "religion": [
@@ -706,6 +748,13 @@
      "kind": "population register, 31 Dec",
      "variable": "religion",
      "source_id": "suomi/statfi_vaerak",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 31 Dec",
+     "variable": "religion",
+     "source_id": "suomi/statfi_vaerak_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -1126,6 +1175,13 @@
      "variable": "country_of_birth",
      "source_id": "italia/istat_rcs",
      "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "population register (ISTAT), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "italia/istat_rcs_timeline",
+     "levels": "LAU (7887), NUTS0 (1), NUTS2 (19), NUTS3 (105)"
     }
    ],
    "nationality": [
@@ -1135,6 +1191,13 @@
      "variable": "citizenship_country",
      "source_id": "italia/istat_rcs",
      "levels": "LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "population register (ISTAT), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "italia/istat_rcs_timeline",
+     "levels": "LAU (7887), NUTS0 (1), NUTS2 (19), NUTS3 (105)"
     }
    ]
   },

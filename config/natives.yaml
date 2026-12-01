@@ -122,6 +122,9 @@ sources:
     citizenship_country: {native: ["Eesti kodakondsus"]}
     citizenship: {native: ["Eesti"]}
     country_of_birth: {native: ["Eesti"]}
+  estonia/stat_register_timeline:   # older years for the timeline (Q84), same names
+    citizenship: {native: ["Eesti"]}
+    country_of_birth: {native: ["Eesti"]}
   latvija/csp_register:
     country_of_birth: {native: ["Latvija"]}
     citizenship: {native: ["Latvijas pilsoņi"]}
@@ -140,6 +143,9 @@ sources:
     citizenship_country: {native: ["Nederlands"]}
     country_of_origin: {native: ["Nederland"]}   # herkomstland: own, mother's or father's country of birth
   italia/istat_rcs:
+    country_of_birth: {native: ["Italia"]}
+    citizenship_country: {native: ["Italia"]}
+  italia/istat_rcs_timeline:   # older years for the timeline (Q84), same names
     country_of_birth: {native: ["Italia"]}
     citizenship_country: {native: ["Italia"]}
   sverige/scb:
@@ -199,6 +205,10 @@ sources:
   suomi/statfi_vaerak:
     country_of_birth: {native: ["Finland"]}
     country_of_origin: {native: ["Finland"]}   # 11rv: persons of Finnish background
+    citizenship_country: {native: ["Finland"]}
+  suomi/statfi_vaerak_timeline:   # older years for the timeline (Q84), same names
+    country_of_birth: {native: ["Finland"]}
+    country_of_origin: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}
   albania/instat_census2023:
     country_of_birth: {native: ["Shqipëri"]}

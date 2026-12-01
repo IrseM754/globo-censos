@@ -8,11 +8,11 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 50 | 2006 | 2026 |
-| Ethnicity | 31 | 2002 | 2026 |
-| Nationality | 48 | 2006 | 2026 |
-| Language | 31 | 2002 | 2025 |
-| Religion | 32 | 2002 | 2026 |
+| Country of birth | 50 | 2001 | 2026 |
+| Ethnicity | 31 | 2001 | 2026 |
+| Nationality | 48 | 2001 | 2026 |
+| Language | 31 | 2001 | 2025 |
+| Religion | 32 | 2001 | 2026 |
 
 ## What the map shows today
 
@@ -96,12 +96,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DK | Nationality | **main** | `citizenship_country` | 2011–2021 | population register (Statistics Denmark), 1 Jan | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b_timeline` |
 | DK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | EE | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
+| EE | Country of birth | **main** | `country_of_birth` | 2021 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register_timeline` |
 | EE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (5) | `europa/eurostat_cens_21cob_r3` |
 | EE | Ethnicity | **main** | `ethnicity` | 2021 | census | LAU (79), NUTS3 (5) | `estonia/stat_census2021` |
 | EE | Ethnicity | **main** | `ethnicity` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
+| EE | Ethnicity | **main** | `ethnicity` | 2021 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register_timeline` |
 | EE | Nationality | **main** | `citizenship_country` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1) | `estonia/stat_register` |
 | EE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (5) | `europa/eurostat_cens_21ctz_r3` |
 | EE | Nationality | *variant* | `citizenship` | 2026 | population register, 1 Jan | LAU (78), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_register` |
+| EE | Nationality | *variant* | `citizenship` | 2021 | population register, 1 Jan | LAU (78), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_register_timeline` |
 | EE | Language | **main** | `mother_tongue` | 2021 | census | LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_census2021` |
 | EE | Religion | **main** | `religion` | 2021 | census | LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_census2021` |
 | EL | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (13), NUTS3 (52) | `europa/eurostat_cens_21cob_r3` |
@@ -117,12 +120,17 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ES | Nationality | **main** | `citizenship_country` | 2006–2021 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp_timeline` |
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |
+| FI | Country of birth | **main** | `country_of_birth` | 2001–2021 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak_timeline` |
 | FI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21cob_r3` |
 | FI | Ethnicity | **main** | `country_of_origin` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak` |
+| FI | Ethnicity | **main** | `country_of_origin` | 2001–2021 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak_timeline` |
 | FI | Nationality | **main** | `citizenship_country` | 2025 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak` |
+| FI | Nationality | **main** | `citizenship_country` | 2001–2021 | population register, 31 Dec | LAU (308) | `suomi/statfi_vaerak_timeline` |
 | FI | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21ctz_r3` |
 | FI | Language | **main** | `registered_language` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1), NUTS3 (19) | `suomi/statfi_vaerak` |
+| FI | Language | **main** | `registered_language` | 2001–2021 | population register, 31 Dec | LAU (308), NUTS0 (1), NUTS3 (19) | `suomi/statfi_vaerak_timeline` |
 | FI | Religion | **main** | `religion` | 2025 | population register, 31 Dec | NUTS0 (1) | `suomi/statfi_vaerak` |
+| FI | Religion | **main** | `religion` | 2001–2021 | population register, 31 Dec | NUTS0 (1) | `suomi/statfi_vaerak_timeline` |
 | FO | Country of birth | **main** | `country_of_birth` | 2011 | census | region (6) | `faroe/hagstova_census2011` |
 | FO | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Faroe Islands), Oct | NUTS0 (1) | `faroe/hagstova_register` |
 | FO | Nationality | **main** | `citizenship_country` | 2011 | census | region (6) | `faroe/hagstova_census2011` |
@@ -181,8 +189,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IS | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | IS | Religion | **main** | `religion` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1) | `island/hagstofa_religion` |
 | IT | Country of birth | **main** | `country_of_birth` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
+| IT | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register (ISTAT), 1 Jan | LAU (7887), NUTS0 (1), NUTS2 (19), NUTS3 (105) | `italia/istat_rcs_timeline` |
 | IT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21cob_r3` |
 | IT | Nationality | **main** | `citizenship_country` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
+| IT | Nationality | **main** | `citizenship_country` | 2006–2021 | population register (ISTAT), 1 Jan | LAU (7887), NUTS0 (1), NUTS2 (19), NUTS3 (105) | `italia/istat_rcs_timeline` |
 | IT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21ctz_r3` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
 | JE | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
