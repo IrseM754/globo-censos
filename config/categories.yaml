@@ -44536,6 +44536,69 @@ switzerland/bfs_structural_survey:
   - en: Roman Catholic
     original: Römisch-katholisch
     status: ok
+switzerland/bfs_structural_survey_timeline:
+  main_language:
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Other languages
+    original: Andere Sprachen
+    status: ok
+  - en: Bosnian, Montenegrin, Croatian, Serbian
+    original: Bosnisch, Montenegrinisch, Kroatisch, Serbisch
+    status: ok
+  - en: German (or Swiss German)
+    original: Deutsch (oder Schweizerdeutsch)
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: French (or Franco-Provençal patois)
+    original: Französisch (oder Patois Romand)
+    status: ok
+  - en: Italian (or Ticino/Grisons Italian dialect)
+    original: Italienisch (oder Tessiner/Bündner-italienischer Dialekt)
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romansh
+    original: Rätoromanisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  religion:
+  - en: Other religious communities
+    original: Andere Religionsgemeinschaften
+    status: ok
+  - en: Other Christian communities
+    original: Andere christliche Glaubensgemeinschaften
+    status: ok
+  - en: Swiss Reformed (Protestant)
+    original: Evangelisch-reformiert
+    status: ok
+  - en: Islamic communities
+    original: Islamische Glaubensgemeinschaften
+    status: ok
+  - en: Jewish communities
+    original: Jüdische Glaubensgemeinschaften
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: No religious affiliation
+    original: Ohne Religionszugehörigkeit
+    status: ok
+  - en: Religious affiliation unknown
+    original: Religionszugehörigkeit unbekannt
+    status: ok
+  - en: Roman Catholic
+    original: Römisch-katholisch
+    status: ok
 turkey/tuik_adnks_t4:
   place_of_birth:
   - en: Birthplace unknown

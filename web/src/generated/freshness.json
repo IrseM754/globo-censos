@@ -407,6 +407,13 @@
      "variable": "main_language",
      "source_id": "switzerland/bfs_structural_survey",
      "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "sample survey",
+     "variable": "main_language",
+     "source_id": "switzerland/bfs_structural_survey_timeline",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
     }
    ],
    "religion": [
@@ -415,6 +422,13 @@
      "kind": "sample survey",
      "variable": "religion",
      "source_id": "switzerland/bfs_structural_survey",
+     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "sample survey",
+     "variable": "religion",
+     "source_id": "switzerland/bfs_structural_survey_timeline",
      "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (26)"
     }
    ]

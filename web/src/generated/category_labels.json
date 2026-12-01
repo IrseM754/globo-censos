@@ -5717,6 +5717,31 @@
    "Römisch-katholisch": "Roman Catholic"
   }
  },
+ "switzerland/bfs_structural_survey_timeline": {
+  "main_language": {
+   "Albanisch": "Albanian",
+   "Andere Sprachen": "Other languages",
+   "Bosnisch, Montenegrinisch, Kroatisch, Serbisch": "Bosnian, Montenegrin, Croatian, Serbian",
+   "Deutsch (oder Schweizerdeutsch)": "German (or Swiss German)",
+   "Englisch": "English",
+   "Französisch (oder Patois Romand)": "French (or Franco-Provençal patois)",
+   "Italienisch (oder Tessiner/Bündner-italienischer Dialekt)": "Italian (or Ticino/Grisons Italian dialect)",
+   "Portugiesisch": "Portuguese",
+   "Rätoromanisch": "Romansh",
+   "Spanisch": "Spanish",
+   "Türkisch": "Turkish"
+  },
+  "religion": {
+   "Andere Religionsgemeinschaften": "Other religious communities",
+   "Andere christliche Glaubensgemeinschaften": "Other Christian communities",
+   "Evangelisch-reformiert": "Swiss Reformed (Protestant)",
+   "Islamische Glaubensgemeinschaften": "Islamic communities",
+   "Jüdische Glaubensgemeinschaften": "Jewish communities",
+   "Ohne Religionszugehörigkeit": "No religious affiliation",
+   "Religionszugehörigkeit unbekannt": "Religious affiliation unknown",
+   "Römisch-katholisch": "Roman Catholic"
+  }
+ },
  "uk/nomis_aps_nm17": {
   "citizenship_aps": {
    "Percentage of population who are ethnic minority UK national": "Ethnic minority, UK national",

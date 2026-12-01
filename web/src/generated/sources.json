@@ -2299,6 +2299,28 @@
    ]
   },
   {
+   "source_id": "switzerland/bfs_structural_survey_timeline",
+   "title": "FSO — Structural Survey: main languages and religious affiliation by major region and canton, older years",
+   "licence": "FSO terms of use, code OPEN-BY (\"Open use. Must provide the source\").",
+   "raw_versioned": false,
+   "variables": [
+    "language/main_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2016",
+    "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "turkey/tuik_adnks_t4",
    "title": "TurkStat — Population by province of residence and place of birth status (ADNKS, DF_ADNKS_T4)",
    "downloaded": "2026-11-24",
@@ -2450,7 +2472,7 @@
    "licence": "Open Government Licence v3.0; Nomis marks every value \"F — Free (free for publication)\". Source to cite: Office for National Statistics, 2011 Census, via Nomis. Raw files versioned.",
    "reference": "census day 27 March 2011 (usual residents; main language: usual residents aged 3 and over).",
    "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_608_1.data.csv?date=latest&geography=2092957703TYPE464&rural_urban=0&measures=20100&select=date,geography_code,geography_name,cell_name,measures,obs_value,record_offset,record_count",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth",
     "culture/ethnicity",

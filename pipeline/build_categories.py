@@ -5,9 +5,11 @@ by the census (`original`) and its English display name (`en`).
 Sources that already publish in English (checked against their raw files)
 get en = original; bilingual sources whose transform writes a sidecar
 data/processed/<name>.labels_en.json ({variable: {original: English label as
-published by the census}}) get that label; anything else gets en empty + status needs_review
+published by the census}}) get that label; a timeline source (`<source>_timeline`, older years of a source) takes
+the reviewed translation of the same category of its base source; anything else gets en empty + status needs_review
 (translations of ethnonyms/religions are never invented, see QUESTIONS.md).
-Existing entries are never overwritten.
+Existing entries are never overwritten, except an untranslated entry (needs_review, empty en) of a timeline source
+whose base source has since got a reviewed translation for it.
 
 Usage:  .venv\\Scripts\\python.exe pipeline/build_categories.py
 """
@@ -78,11 +80,20 @@ def update(cfg: dict, df, published_en: dict | None = None) -> int:
     df = df[df["category"] != schema.NO_DATA_CATEGORY]
     for (sid, var), g in df.groupby(["source_id", "variable"]):
         entries = cfg.setdefault(str(sid), {}).setdefault(str(var), [])
+        base_sid = str(sid).removesuffix("_timeline")
+        base_en = {} if base_sid == str(sid) else {
+            e["original"]: e["en"] for e in cfg.get(base_sid, {}).get(str(var), [])
+            if e.get("status") == "ok" and e.get("en")}
+        for e in entries:
+            if e.get("status") == "needs_review" and not e.get("en") and e["original"] in base_en:
+                e["en"], e["status"] = base_en[e["original"]], "ok"
         known = {e["original"] for e in entries}
         for cat in sorted(set(g["category"].astype(str)) - known):
             en_pub = published_en.get(str(var), {}).get(cat)
-            if str(sid).removesuffix("_timeline") in ENGLISH_SOURCES:   # older years: same edition
+            if base_sid in ENGLISH_SOURCES:   # older years: same edition
                 entries.append({"original": cat, "en": cat, "status": "ok"})
+            elif cat in base_en:
+                entries.append({"original": cat, "en": base_en[cat], "status": "ok"})
             elif en_pub:
                 entries.append({"original": cat, "en": en_pub, "status": "ok"})
             else:

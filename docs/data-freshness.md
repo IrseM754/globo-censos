@@ -75,7 +75,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CH | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `europa/eurostat_cens_21ctz_r3` |
 | CH | Nationality | *variant* | `citizenship_country` | 2006–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | CH | Language | **main** | `main_language` | 2024 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey` |
+| CH | Language | **main** | `main_language` | 2016–2021 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey_timeline` |
 | CH | Religion | **main** | `religion` | 2024 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey` |
+| CH | Religion | **main** | `religion` | 2016–2021 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey_timeline` |
 | CY | Country of birth | **main** | `country_of_birth` | 2021 | census | district (5) | `cyprus/cystat_census2021` |
 | CY | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21cob_r3` |
 | CY | Country of birth | *variant* | `country_of_birth_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |

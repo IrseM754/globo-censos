@@ -186,3 +186,12 @@ def test_england_wales_2011():
     assert lad.groupby("variable")["region_id"].nunique().eq(307).all()
     assert "E06000059" not in set(lad["region_id"])   # Dorset (2019 merger): no data
     assert d.loc[d["level"] == "ITL1", "region_id"].nunique() == 10
+
+
+import transform_bfs_switzerland_se_timeline as chse  # noqa: E402
+
+
+def test_switzerland_structural_survey():
+    df = chse.transform()
+    d = _check(df, [2016, 2021], "switzerland/")   # 2011: cantons do not add up to their major region
+    assert d.loc[d["level"] == "NUTS3", "region_id"].nunique() == 26
