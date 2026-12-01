@@ -355,11 +355,13 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Country of birth | **main** | `country_of_birth` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
 | UK | Country of birth | *variant* | `country_of_birth_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
 | UK | Ethnicity | **main** | `ethnicity_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
 | UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Ethnicity | *variant* | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
 | UK | Ethnicity | *variant* | `ethnicity_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
 | UK | Ethnicity | *variant* | `ethnicity_pupils` | 2025 | pupil census, Sep , pupils only | ITL1 (1), local_authority (32) | `uk/sg_pupil_census` |
 | UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
@@ -369,10 +371,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Language | **main** | `main_language` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Language | **main** | `main_language` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Language | **main** | `main_language` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Language | **main** | `main_language` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
 | UK | Language | *variant* | `first_language_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
 | UK | Religion | **main** | `religion` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
 | UK | Religion | **main** | `religion` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
 | UK | Religion | **main** | `religion` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2025 | ACS 1-year estimates | county (18), state (27) | `eeuu/acs1_2025` |
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2024 | ACS 5-year estimates | county (3126), state (24) | `eeuu/acs5_2024` |
 | US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2025 | ACS 1-year estimates | county (18), state (27) | `eeuu/acs1_2025` |

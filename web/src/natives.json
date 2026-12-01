@@ -1510,6 +1510,21 @@
    "unranked": []
   }
  },
+ "uk/ons_census2021_ew_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "England",
+    "Northern Ireland",
+    "Scotland",
+    "Wales",
+    "United Kingdom not otherwise specified"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "ukraine/ukrstat_census2001": {
   "citizenship_country": {
    "foreign_only": false,

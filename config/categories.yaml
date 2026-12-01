@@ -45568,6 +45568,395 @@ uk/ons_census2021_ew:
   - en: Sikh
     original: Sikh
     status: ok
+uk/ons_census2021_ew_timeline:
+  country_of_birth:
+  - en: England
+    original: England
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: 'Other EU: Accession countries April 2001 to March 2011'
+    original: 'Other EU: Accession countries April 2001 to March 2011'
+    status: ok
+  - en: 'Other EU: Member countries in March 2001'
+    original: 'Other EU: Member countries in March 2001'
+    status: ok
+  - en: Other countries
+    original: Other countries
+    status: ok
+  - en: Scotland
+    original: Scotland
+    status: ok
+  - en: United Kingdom not otherwise specified
+    original: United Kingdom not otherwise specified
+    status: ok
+  - en: Wales
+    original: Wales
+    status: ok
+  ethnicity:
+  - en: 'Asian/Asian British: Bangladeshi'
+    original: 'Asian/Asian British: Bangladeshi'
+    status: ok
+  - en: 'Asian/Asian British: Chinese'
+    original: 'Asian/Asian British: Chinese'
+    status: ok
+  - en: 'Asian/Asian British: Indian'
+    original: 'Asian/Asian British: Indian'
+    status: ok
+  - en: 'Asian/Asian British: Other Asian'
+    original: 'Asian/Asian British: Other Asian'
+    status: ok
+  - en: 'Asian/Asian British: Pakistani'
+    original: 'Asian/Asian British: Pakistani'
+    status: ok
+  - en: 'Black/African/Caribbean/Black British: African'
+    original: 'Black/African/Caribbean/Black British: African'
+    status: ok
+  - en: 'Black/African/Caribbean/Black British: Caribbean'
+    original: 'Black/African/Caribbean/Black British: Caribbean'
+    status: ok
+  - en: 'Black/African/Caribbean/Black British: Other Black'
+    original: 'Black/African/Caribbean/Black British: Other Black'
+    status: ok
+  - en: 'Mixed/multiple ethnic groups: Other Mixed'
+    original: 'Mixed/multiple ethnic groups: Other Mixed'
+    status: ok
+  - en: 'Mixed/multiple ethnic groups: White and Asian'
+    original: 'Mixed/multiple ethnic groups: White and Asian'
+    status: ok
+  - en: 'Mixed/multiple ethnic groups: White and Black African'
+    original: 'Mixed/multiple ethnic groups: White and Black African'
+    status: ok
+  - en: 'Mixed/multiple ethnic groups: White and Black Caribbean'
+    original: 'Mixed/multiple ethnic groups: White and Black Caribbean'
+    status: ok
+  - en: 'Other ethnic group: Any other ethnic group'
+    original: 'Other ethnic group: Any other ethnic group'
+    status: ok
+  - en: 'Other ethnic group: Arab'
+    original: 'Other ethnic group: Arab'
+    status: ok
+  - en: 'White: English/Welsh/Scottish/Northern Irish/British'
+    original: 'White: English/Welsh/Scottish/Northern Irish/British'
+    status: ok
+  - en: 'White: Gypsy or Irish Traveller'
+    original: 'White: Gypsy or Irish Traveller'
+    status: ok
+  - en: 'White: Irish'
+    original: 'White: Irish'
+    status: ok
+  - en: 'White: Other White'
+    original: 'White: Other White'
+    status: ok
+  main_language:
+  - en: 'African Language: African language (all other)'
+    original: 'African Language: African language (all other)'
+    status: ok
+  - en: 'African Language: Afrikaans'
+    original: 'African Language: Afrikaans'
+    status: ok
+  - en: 'African Language: Akan'
+    original: 'African Language: Akan'
+    status: ok
+  - en: 'African Language: Amharic'
+    original: 'African Language: Amharic'
+    status: ok
+  - en: 'African Language: Any other Nigerian language'
+    original: 'African Language: Any other Nigerian language'
+    status: ok
+  - en: 'African Language: Igbo'
+    original: 'African Language: Igbo'
+    status: ok
+  - en: 'African Language: Krio'
+    original: 'African Language: Krio'
+    status: ok
+  - en: 'African Language: Lingala'
+    original: 'African Language: Lingala'
+    status: ok
+  - en: 'African Language: Luganda'
+    original: 'African Language: Luganda'
+    status: ok
+  - en: 'African Language: Shona'
+    original: 'African Language: Shona'
+    status: ok
+  - en: 'African Language: Somali'
+    original: 'African Language: Somali'
+    status: ok
+  - en: 'African Language: Swahili/Kiswahili'
+    original: 'African Language: Swahili/Kiswahili'
+    status: ok
+  - en: 'African Language: Tigrinya'
+    original: 'African Language: Tigrinya'
+    status: ok
+  - en: 'African Language: West African language (all other)'
+    original: 'African Language: West African language (all other)'
+    status: ok
+  - en: 'African Language: Yoruba'
+    original: 'African Language: Yoruba'
+    status: ok
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: 'Caribbean Creole: Caribbean Creole (English-based)'
+    original: 'Caribbean Creole: Caribbean Creole (English-based)'
+    status: ok
+  - en: 'Caribbean Creole: Caribbean Creole (all other)'
+    original: 'Caribbean Creole: Caribbean Creole (all other)'
+    status: ok
+  - en: 'East Asian Language: All other Chinese'
+    original: 'East Asian Language: All other Chinese'
+    status: ok
+  - en: 'East Asian Language: Cantonese Chinese'
+    original: 'East Asian Language: Cantonese Chinese'
+    status: ok
+  - en: 'East Asian Language: East Asian Language (all other)'
+    original: 'East Asian Language: East Asian Language (all other)'
+    status: ok
+  - en: 'East Asian Language: Japanese'
+    original: 'East Asian Language: Japanese'
+    status: ok
+  - en: 'East Asian Language: Korean'
+    original: 'East Asian Language: Korean'
+    status: ok
+  - en: 'East Asian Language: Malay'
+    original: 'East Asian Language: Malay'
+    status: ok
+  - en: 'East Asian Language: Mandarin Chinese'
+    original: 'East Asian Language: Mandarin Chinese'
+    status: ok
+  - en: 'East Asian Language: Tagalog/Filipino'
+    original: 'East Asian Language: Tagalog/Filipino'
+    status: ok
+  - en: 'East Asian Language: Thai'
+    original: 'East Asian Language: Thai'
+    status: ok
+  - en: 'East Asian Language: Vietnamese'
+    original: 'East Asian Language: Vietnamese'
+    status: ok
+  - en: English (English or Welsh if in Wales)
+    original: English (English or Welsh if in Wales)
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: North/South American language (any)
+    original: North/South American language (any)
+    status: ok
+  - en: Oceanic/Australian language (any)
+    original: Oceanic/Australian language (any)
+    status: ok
+  - en: 'Other European Language (EU): Any other European Language (EU)'
+    original: 'Other European Language (EU): Any other European Language (EU)'
+    status: ok
+  - en: 'Other European Language (EU): Bulgarian'
+    original: 'Other European Language (EU): Bulgarian'
+    status: ok
+  - en: 'Other European Language (EU): Czech'
+    original: 'Other European Language (EU): Czech'
+    status: ok
+  - en: 'Other European Language (EU): Danish'
+    original: 'Other European Language (EU): Danish'
+    status: ok
+  - en: 'Other European Language (EU): Dutch'
+    original: 'Other European Language (EU): Dutch'
+    status: ok
+  - en: 'Other European Language (EU): Estonian'
+    original: 'Other European Language (EU): Estonian'
+    status: ok
+  - en: 'Other European Language (EU): Finnish'
+    original: 'Other European Language (EU): Finnish'
+    status: ok
+  - en: 'Other European Language (EU): German'
+    original: 'Other European Language (EU): German'
+    status: ok
+  - en: 'Other European Language (EU): Greek'
+    original: 'Other European Language (EU): Greek'
+    status: ok
+  - en: 'Other European Language (EU): Hungarian'
+    original: 'Other European Language (EU): Hungarian'
+    status: ok
+  - en: 'Other European Language (EU): Italian'
+    original: 'Other European Language (EU): Italian'
+    status: ok
+  - en: 'Other European Language (EU): Latvian'
+    original: 'Other European Language (EU): Latvian'
+    status: ok
+  - en: 'Other European Language (EU): Lithuanian'
+    original: 'Other European Language (EU): Lithuanian'
+    status: ok
+  - en: 'Other European Language (EU): Maltese'
+    original: 'Other European Language (EU): Maltese'
+    status: ok
+  - en: 'Other European Language (EU): Polish'
+    original: 'Other European Language (EU): Polish'
+    status: ok
+  - en: 'Other European Language (EU): Romanian'
+    original: 'Other European Language (EU): Romanian'
+    status: ok
+  - en: 'Other European Language (EU): Slovak'
+    original: 'Other European Language (EU): Slovak'
+    status: ok
+  - en: 'Other European Language (EU): Slovenian'
+    original: 'Other European Language (EU): Slovenian'
+    status: ok
+  - en: 'Other European Language (EU): Swedish'
+    original: 'Other European Language (EU): Swedish'
+    status: ok
+  - en: 'Other European Language (non EU): Albanian'
+    original: 'Other European Language (non EU): Albanian'
+    status: ok
+  - en: 'Other European Language (non EU): Any other Eastern European Language (non EU)'
+    original: 'Other European Language (non EU): Any other Eastern European Language (non EU)'
+    status: ok
+  - en: 'Other European Language (non EU): Northern European Language (non EU)'
+    original: 'Other European Language (non EU): Northern European Language (non EU)'
+    status: ok
+  - en: 'Other European Language (non EU): Serbian/Croatian/Bosnian'
+    original: 'Other European Language (non EU): Serbian/Croatian/Bosnian'
+    status: ok
+  - en: 'Other European Language (non EU): Ukrainian'
+    original: 'Other European Language (non EU): Ukrainian'
+    status: ok
+  - en: 'Other European Language (non-national): Romani language (any)'
+    original: 'Other European Language (non-national): Romani language (any)'
+    status: ok
+  - en: 'Other European Language (non-national): Yiddish'
+    original: 'Other European Language (non-national): Yiddish'
+    status: ok
+  - en: 'Other Languages: All other languages'
+    original: 'Other Languages: All other languages'
+    status: ok
+  - en: 'Other UK language: Cornish'
+    original: 'Other UK language: Cornish'
+    status: ok
+  - en: 'Other UK language: Gaelic (Irish)'
+    original: 'Other UK language: Gaelic (Irish)'
+    status: ok
+  - en: 'Other UK language: Gaelic (Not otherwise specified)'
+    original: 'Other UK language: Gaelic (Not otherwise specified)'
+    status: ok
+  - en: 'Other UK language: Gaelic (Scottish)'
+    original: 'Other UK language: Gaelic (Scottish)'
+    status: ok
+  - en: 'Other UK language: Gypsy/Traveller languages'
+    original: 'Other UK language: Gypsy/Traveller languages'
+    status: ok
+  - en: 'Other UK language: Manx Gaelic'
+    original: 'Other UK language: Manx Gaelic'
+    status: ok
+  - en: 'Other UK language: Scots'
+    original: 'Other UK language: Scots'
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: 'Sign Language: Any Sign Communication System'
+    original: 'Sign Language: Any Sign Communication System'
+    status: ok
+  - en: 'Sign Language: British sign language'
+    original: 'Sign Language: British sign language'
+    status: ok
+  - en: 'Sign Language: Sign Language (all other)'
+    original: 'Sign Language: Sign Language (all other)'
+    status: ok
+  - en: 'South Asian Language: Bengali (with Sylheti and Chatgaya)'
+    original: 'South Asian Language: Bengali (with Sylheti and Chatgaya)'
+    status: ok
+  - en: 'South Asian Language: Gujarati'
+    original: 'South Asian Language: Gujarati'
+    status: ok
+  - en: 'South Asian Language: Hindi'
+    original: 'South Asian Language: Hindi'
+    status: ok
+  - en: 'South Asian Language: Malayalam'
+    original: 'South Asian Language: Malayalam'
+    status: ok
+  - en: 'South Asian Language: Marathi'
+    original: 'South Asian Language: Marathi'
+    status: ok
+  - en: 'South Asian Language: Nepalese'
+    original: 'South Asian Language: Nepalese'
+    status: ok
+  - en: 'South Asian Language: Pakistani Pahari (with Mirpuri and Potwari)'
+    original: 'South Asian Language: Pakistani Pahari (with Mirpuri and Potwari)'
+    status: ok
+  - en: 'South Asian Language: Panjabi'
+    original: 'South Asian Language: Panjabi'
+    status: ok
+  - en: 'South Asian Language: Sinhala'
+    original: 'South Asian Language: Sinhala'
+    status: ok
+  - en: 'South Asian Language: South Asian Language (all other)'
+    original: 'South Asian Language: South Asian Language (all other)'
+    status: ok
+  - en: 'South Asian Language: Tamil'
+    original: 'South Asian Language: Tamil'
+    status: ok
+  - en: 'South Asian Language: Telugu'
+    original: 'South Asian Language: Telugu'
+    status: ok
+  - en: 'South Asian Language: Urdu'
+    original: 'South Asian Language: Urdu'
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Welsh/Cymraeg (in England only)
+    original: Welsh/Cymraeg (in England only)
+    status: ok
+  - en: 'West/Central Asian Language: Hebrew'
+    original: 'West/Central Asian Language: Hebrew'
+    status: ok
+  - en: 'West/Central Asian Language: Kurdish'
+    original: 'West/Central Asian Language: Kurdish'
+    status: ok
+  - en: 'West/Central Asian Language: Pashto'
+    original: 'West/Central Asian Language: Pashto'
+    status: ok
+  - en: 'West/Central Asian Language: Persian/Farsi'
+    original: 'West/Central Asian Language: Persian/Farsi'
+    status: ok
+  - en: 'West/Central Asian Language: West/Central Asian Language (all other)'
+    original: 'West/Central Asian Language: West/Central Asian Language (all other)'
+    status: ok
+  religion:
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Christian
+    original: Christian
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Other religion
+    original: Other religion
+    status: ok
+  - en: Religion not stated
+    original: Religion not stated
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
 uk/sg_pupil_census:
   ethnicity_pupils:
   - en: Minority ethnic

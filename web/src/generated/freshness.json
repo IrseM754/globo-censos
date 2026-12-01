@@ -2158,6 +2158,13 @@
      "variable": "country_of_birth",
      "source_id": "uk/ons_census2021_ew",
      "levels": "ITL1 (10), local_authority (318)"
+    },
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/ons_census2021_ew_timeline",
+     "levels": "ITL1 (10), local_authority (307)"
     }
    ],
    "ethnicity": [
@@ -2213,6 +2220,13 @@
      "variable": "main_language",
      "source_id": "uk/ons_census2021_ew",
      "levels": "ITL1 (10), local_authority (318)"
+    },
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "uk/ons_census2021_ew_timeline",
+     "levels": "ITL1 (10), local_authority (307)"
     }
    ],
    "religion": [
@@ -2236,6 +2250,13 @@
      "variable": "religion",
      "source_id": "uk/ons_census2021_ew",
      "levels": "ITL1 (10), local_authority (318)"
+    },
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/ons_census2021_ew_timeline",
+     "levels": "ITL1 (10), local_authority (307)"
     }
    ]
   },

@@ -173,3 +173,16 @@ def test_lithuania():
     assert set(d["region_id"]) == {"LT"}
     # ethnicity of 2001/2011 is the census count, not the register of 1 January: left out
     assert sorted(d.loc[d["variable"] == "ethnicity", "year"].unique()) == [2021]
+
+
+import transform_nomis_ew_timeline as ew  # noqa: E402
+
+
+@pytest.mark.skipif(not (ew.RAW / "2011" / "KS201EW_TYPE464.csv").is_file(), reason="run download_nomis_ew_timeline.py")
+def test_england_wales_2011():
+    df = ew.transform()
+    d = _check(df, [2011], "uk/")
+    lad = d[d["level"] == "local_authority"]
+    assert lad.groupby("variable")["region_id"].nunique().eq(307).all()
+    assert "E06000059" not in set(lad["region_id"])   # Dorset (2019 merger): no data
+    assert d.loc[d["level"] == "ITL1", "region_id"].nunique() == 10

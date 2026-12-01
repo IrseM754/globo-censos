@@ -681,8 +681,11 @@ modes:
     sources: [europa/eurostat_cens_21cob_r3, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022]
     rules:
       - - ["Europe: United Kingdom.*", home]
+        - ["England|Northern Ireland|Scotland|Wales|United Kingdom not otherwise specified", home]   # ONS 2011 (timeline)
         - ["British Overseas", "#c8a86a"]
         - ["Europe: .*", europe]
+        - ["Other EU: .*", europe]   # ONS 2011 census (timeline): EU members of 2001 / accession countries 2001-2011
+        - ["Other countries", status_foreign]   # ONS 2011 census (timeline): rest of the world
         - ["Africa(: .*)?", africa]
         - ["Middle East and Asia(: .*)?", asia]
         - ["The Americas and the Caribbean(: .*)?|North America, Central America and Caribbean|South America", americas]
