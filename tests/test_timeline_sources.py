@@ -91,3 +91,34 @@ def test_italy():
     old = set(n3[n3["year"] == 2011]["region_id"])
     assert not any(r.startswith("ITG2") for r in old)                       # Sardinia before the 2016 reform
     assert "Serbia" in labels["citizenship_country"].values()
+
+
+import transform_eurostat_migr_pop_timeline as eu  # noqa: E402
+import transform_hagstofa_iceland_timeline as isl  # noqa: E402
+import transform_statgl_greenland_timeline as gl  # noqa: E402
+
+
+@pytest.mark.skipif(not (schema.RAW_DIR / "europa" / "eurostat_migr_pop1ctz_timeline").is_dir(),
+                    reason="run download_eurostat_migr_pop_timeline.py")
+def test_eurostat_national_series():
+    df, _ = eu.transform()
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    sums = d.groupby(["region_id", "variable", "year"])["share"].sum()
+    assert ((sums - 1).abs() < 0.005).all()
+    assert "TR" not in set(d["region_id"])                                 # only Eastern Thrace is on the map
+    # Never two sources for one country, variable and year: national timelines win.
+    assert not set(zip(d["region_id"], d["variable"], d["year"])) & eu.taken()
+    assert d[d["year"] == 2016]["region_id"].nunique() >= 15
+
+
+@pytest.mark.skipif(not (gl.RAW / "BEXST8G_2011.json").is_file(), reason="run download_statgl_greenland_timeline.py")
+def test_greenland():
+    d = _check(gl.transform(), [2006, 2011, 2016, 2021], "greenland/")     # 2001 does not add up: left out
+    assert d.groupby("year")["region_id"].nunique().eq(6).all()
+
+
+@pytest.mark.skipif(not (isl.RAW / "2001").is_dir(), reason="run download_hagstofa_iceland_timeline.py")
+def test_iceland():
+    df, _ = isl.transform()
+    d = _check(df, [2001, 2006, 2011, 2016, 2021], "island/")
+    assert set(d["region_id"]) == {"IS", "IS00", "IS001", "IS002"}

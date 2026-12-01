@@ -516,7 +516,33 @@
    "unranked": []
   }
  },
+ "europa/eurostat_migr_pop1ctz_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "europa/eurostat_migr_pop3ctb": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "europa/eurostat_migr_pop3ctb_timeline": {
   "country_of_birth": {
    "foreign_only": false,
    "native": [
@@ -695,6 +721,17 @@
    "unranked": []
   }
  },
+ "greenland/statgl_bexst8g_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Greenland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "guernsey/ecensus": {
   "country_of_birth": {
    "foreign_only": false,
@@ -718,6 +755,26 @@
   }
  },
  "island/hagstofa": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Iceland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Iceland"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "island/hagstofa_timeline": {
   "citizenship_country": {
    "foreign_only": false,
    "native": [

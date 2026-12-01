@@ -178,6 +178,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -193,6 +200,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -211,6 +225,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -236,6 +257,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -420,6 +448,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -626,6 +661,13 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (13), NUTS3 (52)"
+    },
+    {
+     "years": "2001",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -935,6 +977,13 @@
      "variable": "country_of_birth",
      "source_id": "greenland/statgl_bexst8g",
      "levels": "kommune (6)"
+    },
+    {
+     "years": "2006–2021",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "greenland/statgl_bexst8g_timeline",
+     "levels": "kommune (6)"
     }
    ]
   },
@@ -1000,6 +1049,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "ethnicity": [
@@ -1024,6 +1080,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -1146,6 +1209,13 @@
      "variable": "country_of_birth",
      "source_id": "island/hagstofa",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register (Statistics Iceland), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "island/hagstofa_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     }
    ],
    "nationality": [
@@ -1154,6 +1224,13 @@
      "kind": "population register (Statistics Iceland), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "island/hagstofa",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register (Statistics Iceland), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "island/hagstofa_timeline",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     }
    ],
@@ -1229,6 +1306,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_cens_21cob_r3",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -1328,6 +1412,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -1372,6 +1463,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -1592,6 +1690,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -1695,6 +1800,13 @@
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2016",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "ethnicity": [
@@ -1719,6 +1831,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_migr_pop1ctz",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -1845,6 +1964,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
      "levels": "NUTS0 (1)"
     }
    ],

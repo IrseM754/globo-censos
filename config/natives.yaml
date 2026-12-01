@@ -33,6 +33,10 @@ sources:
     citizenship_country: {native: ["Reporting country"], neutral: ["Unknown"]}
   europa/eurostat_migr_pop3ctb:   # Eurostat annual population by country of birth, 1 Jan (Q58), national level
     country_of_birth: {native: ["Reporting country"], neutral: ["Unknown"]}
+  europa/eurostat_migr_pop1ctz_timeline:   # older years for the timeline (Q84), same names
+    citizenship_country: {native: ["Reporting country"], neutral: ["Unknown"]}
+  europa/eurostat_migr_pop3ctb_timeline:
+    country_of_birth: {native: ["Reporting country"], neutral: ["Unknown"]}
 
   eeuu/acs5_2024:
     foreign_born_place_of_birth: {foreign_only: true}
@@ -199,6 +203,9 @@ sources:
   island/hagstofa:
     country_of_birth: {native: ["Iceland"]}
     citizenship_country: {native: ["Iceland"]}
+  island/hagstofa_timeline:   # older years for the timeline (Q84), same names
+    country_of_birth: {native: ["Iceland"]}
+    citizenship_country: {native: ["Iceland"]}
   slovensko/susr_register:
     country_of_birth: {native: ["Slovenská republika"]}
     citizenship_country: {native: ["Slovenská republika"]}
@@ -254,6 +261,8 @@ sources:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Denmark"]}
   greenland/statgl_bexst8g:
+    country_of_birth: {native: ["Greenland"]}
+  greenland/statgl_bexst8g_timeline:   # older years for the timeline (Q84), same names
     country_of_birth: {native: ["Greenland"]}
   cyprus/cystat_census2021:
     country_of_birth: {native: ["CYPRUS"]}
