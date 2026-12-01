@@ -1478,3 +1478,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 30 nov 23:57); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Ficheros sin commit de la sesión interactiva (`pipeline/download_hagstova_register_timeline.py`, `.claude/launch.json`): no tocados. Quitada una línea «Estado» duplicada que el turno de las 23:05 dejó sin commit en la entrada de las 01:34.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503. Rusia (Internet Archive) se reintenta a partir del 2 dic (próxima sesión).
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Rusia Archive, Rusia censo 2021 y Andorra geometría ATASCADAS).
+
+### 2026-12-02 00:05 → 01:05 — turno nocturno (tarea programada) · 2 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 30 nov 23:57). Ficheros sin commit de la sesión interactiva (`pipeline/download_hagstova_register_timeline.py`, `.claude/launch.json`): no tocados.
+- **Rusia, intento único del día en el Internet Archive: 200** → tarea del reintento (Q49) cerrada y censo de Rusia hecho:
+  - `3197921` Phase 5: censo ruso 2020 (Rosstat, ref. 1 oct 2021), **etnia y lengua materna** de los 60 sujetos de la Rusia europea hasta los Urales (`RUSUBJ2017`, criterio comprobado con el polígono de Natural Earth); descarga verificada por SHA-1 del CDX; Ingushetia con parser propio (export OLAP).
+  - `fb55dcb` Phase 5: **ciudadanía** del mismo censo (Tomo 4, tabla 2), lista de países completa.
+- Pregunta nueva **Q88** (no bloquea): 15 traducciones dudosas o sensibles (Roma, Yupik, territorios disputados…) se muestran en ruso hasta la respuesta; aviso enviado.
+- Problemas: no se pudo arrancar el servidor de desarrollo para verlo en el navegador (permiso denegado en el turno automático): comprobado solo con los ficheros generados (`web/public/dev/europe_ADM1*`: 60 sujetos con los tres modos). Rosstat sigue inalcanzable por TLS (no se ha buscado nada más nuevo que el censo: estado `unknown` en freshness_candidates). Andorra: `www.ideandorra.ad` sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
