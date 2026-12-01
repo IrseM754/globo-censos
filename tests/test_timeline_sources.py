@@ -195,3 +195,16 @@ def test_switzerland_structural_survey():
     df = chse.transform()
     d = _check(df, [2016, 2021], "switzerland/")   # 2011: cantons do not add up to their major region
     assert d.loc[d["level"] == "NUTS3", "region_id"].nunique() == 26
+
+
+import transform_cso_ireland_timeline as ie  # noqa: E402
+
+
+@pytest.mark.skipif(not (ie.RAW / "SAP2011T2T4CTY.json").is_file(), reason="run download_cso_ireland_timeline.py")
+def test_ireland():
+    df = ie.transform()
+    d = _check(df, [2011, 2016], "eire/")
+    lau16 = d[(d["year"] == 2016) & (d["level"] == "LAU")]
+    assert lau16.groupby("variable")["region_id"].nunique().eq(136).all()   # 30 LEAs not published
+    assert set(d.loc[d["year"] == 2011, "level"]) == {"NUTS3", "NUTS0"}
+    assert d.loc[(d["level"] == "NUTS3"), "region_id"].nunique() == 8

@@ -195,14 +195,18 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | HU | Language | *variant* | `language_at_home` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Religion | **main** | `religion` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | IE | Country of birth | **main** | `country_of_birth` | 2022 | census | LAU (166) | `eire/cso_saps2022` |
+| IE | Country of birth | **main** | `country_of_birth` | 2016 | census | LAU (136) | `eire/cso_saps2022_timeline` |
 | IE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (3), NUTS3 (8) | `europa/eurostat_cens_21cob_r3` |
 | IE | Country of birth | *variant* | `country_of_birth` | 2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | IE | Ethnicity | **main** | `ethnicity` | 2022 | census | LAU (166), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022` |
+| IE | Ethnicity | **main** | `ethnicity` | 2011–2016 | census | LAU (136), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022_timeline` |
 | IE | Nationality | **main** | `citizenship_country` | 2026 | official population estimate (CSO), April | NUTS0 (1) | `eire/cso_pea25` |
 | IE | Nationality | **main** | `citizenship_country` | 2022 | census | LAU (166) | `eire/cso_saps2022` |
+| IE | Nationality | **main** | `citizenship_country` | 2016 | census | LAU (136) | `eire/cso_saps2022_timeline` |
 | IE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (3), NUTS3 (8) | `europa/eurostat_cens_21ctz_r3` |
 | IE | Nationality | *variant* | `citizenship_country` | 2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | IE | Religion | **main** | `religion` | 2022 | census | LAU (166), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022` |
+| IE | Religion | **main** | `religion` | 2011–2016 | census | LAU (136), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022_timeline` |
 | IM | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Nationality | **main** | `citizenship_country` | 2021 | census | country (1) | `isle_of_man/census2021` |

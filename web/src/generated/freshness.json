@@ -1145,6 +1145,13 @@
      "variable": "country_of_birth",
      "source_id": "eire/cso_saps2022",
      "levels": "LAU (166)"
+    },
+    {
+     "years": "2016",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "eire/cso_saps2022_timeline",
+     "levels": "LAU (136)"
     }
    ],
    "ethnicity": [
@@ -1154,6 +1161,13 @@
      "variable": "ethnicity",
      "source_id": "eire/cso_saps2022",
      "levels": "LAU (166), NUTS0 (1), NUTS3 (8)"
+    },
+    {
+     "years": "2011–2016",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "eire/cso_saps2022_timeline",
+     "levels": "LAU (136), NUTS0 (1), NUTS3 (8)"
     }
    ],
    "nationality": [
@@ -1170,6 +1184,13 @@
      "variable": "citizenship_country",
      "source_id": "eire/cso_saps2022",
      "levels": "LAU (166)"
+    },
+    {
+     "years": "2016",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "eire/cso_saps2022_timeline",
+     "levels": "LAU (136)"
     }
    ],
    "religion": [
@@ -1179,6 +1200,13 @@
      "variable": "religion",
      "source_id": "eire/cso_saps2022",
      "levels": "LAU (166), NUTS0 (1), NUTS3 (8)"
+    },
+    {
+     "years": "2011–2016",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "eire/cso_saps2022_timeline",
+     "levels": "LAU (136), NUTS0 (1), NUTS3 (8)"
     }
    ]
   },

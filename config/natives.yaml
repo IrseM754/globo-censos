@@ -122,6 +122,9 @@ sources:
   eire/cso_saps2022:
     country_of_birth: {native: ["Ireland"]}
     citizenship_country: {native: ["Ireland"]}
+  eire/cso_saps2022_timeline:   # 2011 and 2016 censuses for the timeline (Q84)
+    country_of_birth: {native: ["Ireland"]}
+    citizenship_country: {native: ["Ireland"]}
   eire/cso_pea25:   # CSO Population and Migration Estimates, April 2026 (Q58)
     citizenship_country: {native: ["Ireland"]}
   estonia/stat_register:   # Statistics Estonia population register statistics, 1 Jan 2026 (Q58)

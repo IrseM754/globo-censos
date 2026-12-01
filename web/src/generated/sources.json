@@ -609,6 +609,33 @@
    ]
   },
   {
+   "source_id": "eire/cso_saps2022_timeline",
+   "title": "CSO — Census of Population 2016 and 2011, Small Area Population Statistics (PxStat), older years",
+   "downloaded": "2026-12-01",
+   "licence": "CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source to cite: Central Statistics Office, Census of Population 2016 / 2011, Small Area Population Statistics. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2011",
+    "2016"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eslovenia/surs_census2002",
    "title": "SURS — Census 2002 (Statistical Office of the Republic of Slovenia, SiStat)",
    "downloaded": "2026-11-19",
