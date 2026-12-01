@@ -908,6 +908,26 @@
    "unranked": []
   }
  },
+ "latvija/csp_register_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Latvijas pilsoņi"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Latvija"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "liechtenstein/statistik_bevoelkerungsstand": {
   "citizenship_country": {
    "foreign_only": false,

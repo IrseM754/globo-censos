@@ -246,13 +246,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LU | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21ctz_r3` |
 | LU | Nationality | *variant* | `citizenship_country` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | LV | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register` |
+| LV | Country of birth | **main** | `country_of_birth` | 2016–2021 | population register, 1 Jan | LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register_timeline` |
 | LV | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6) | `europa/eurostat_cens_21cob_r3` |
-| LV | Country of birth | *variant* | `country_of_birth` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | LV | Ethnicity | **main** | `ethnicity` | 2026 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register` |
+| LV | Ethnicity | **main** | `ethnicity` | 2016–2021 | population register, 1 Jan | LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register_timeline` |
 | LV | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6) | `europa/eurostat_cens_21ctz_r3` |
 | LV | Nationality | **main** | `citizenship_country` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz` |
 | LV | Nationality | **main** | `citizenship_country` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | LV | Nationality | *variant* | `citizenship` | 2026 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register` |
+| LV | Nationality | *variant* | `citizenship` | 2016–2021 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register_timeline` |
 | LV | Language | **main** | `language_at_home` | 2011 | census | NUTS0 (1), NUTS2 (1) | `latvija/csp_census2011` |
 | MC | Nationality | **main** | `citizenship_country` | 2025 | register-based census | country (1) | `monaco/imsee_census2025` |
 | MD | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |

@@ -252,3 +252,4 @@ data/raw/crna_gora/monstat_population/*.xlsx
 # by pipeline/download_armstat_ilcs2024.py
 data/raw/armenia/armstat_ilcs2024/*.pdf
 data/raw/armenia/armstat_ilcs2024/*.txt
+data/raw/latvija/csp_register_timeline/*/*.json

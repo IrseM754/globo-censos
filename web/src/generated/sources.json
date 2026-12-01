@@ -1462,6 +1462,32 @@
    ]
   },
   {
+   "source_id": "latvija/csp_register_timeline",
+   "title": "Official Statistics Portal of Latvia (CSP) — population register statistics, older years",
+   "licence": "no reuse licence found on the portal (QUESTIONS.md Q17): figures shown citing the source; raw files not versioned, regenerate with pipeline/download_csp_latvia_timeline.py.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2016",
+    "2021"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "LVMERGE2025",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "liechtenstein/statistik_bevoelkerungsstand",
    "title": "Amt für Statistik Liechtenstein — Bevölkerungsstand 31. Dezember 2025 (tables)",
    "downloaded": "2026-11-26",
@@ -1709,7 +1735,7 @@
    "downloaded": "2026-12-01",
    "licence": "CBS, CC BY 4.0 (as ../cbs_statline/SOURCE.md). Raw files versioned.",
    "url": "https://opendata.cbs.nl/ODataFeed/odata/85644NED/TypedDataSet",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],

@@ -149,3 +149,15 @@ def test_netherlands():
     assert set(d["level"]) == {"NUTS0", "NUTS2"}
     assert d.loc[d["level"] == "NUTS2", "region_id"].nunique() == 12
     assert "Nederlands" in labels["citizenship_country"]
+
+
+import transform_csp_latvia_timeline as lv  # noqa: E402
+
+
+@pytest.mark.skipif(not (lv.RAW / "2021" / "IRE031.lv.json").is_file(), reason="run download_csp_latvia_timeline.py")
+def test_latvia():
+    df, _ = lv.transform()
+    d = _check(df, [2016, 2021], "latvija/")
+    assert "LVMERGE2025" not in set(d["boundary_version"])   # Madona and Varakļāni drawn separately
+    eth = d[(d["variable"] == "ethnicity") & (d["level"] == "LAU")]
+    assert eth.groupby("year")["region_id"].nunique().to_dict() == {2016: 43, 2021: 43}

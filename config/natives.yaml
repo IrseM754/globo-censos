@@ -132,6 +132,9 @@ sources:
   latvija/csp_register:
     country_of_birth: {native: ["Latvija"]}
     citizenship: {native: ["Latvijas pilsoņi"]}
+  latvija/csp_register_timeline:   # older years for the timeline (Q84)
+    country_of_birth: {native: ["Latvija"]}
+    citizenship: {native: ["Latvijas pilsoņi"]}
   eslovenia/surs_register:
     citizenship_country: {native: ["Slovenija"]}
   lietuva/lsd_register:

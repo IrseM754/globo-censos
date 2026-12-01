@@ -1453,6 +1453,13 @@
      "variable": "country_of_birth",
      "source_id": "latvija/csp_register",
      "levels": "LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "latvija/csp_register_timeline",
+     "levels": "LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
     }
    ],
    "ethnicity": [
@@ -1462,6 +1469,13 @@
      "variable": "ethnicity",
      "source_id": "latvija/csp_register",
      "levels": "LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "latvija/csp_register_timeline",
+     "levels": "LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
     }
    ],
    "nationality": [
