@@ -10,7 +10,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 |---|---|---|---|
 | Country of birth | 50 | 2001 | 2026 |
 | Ethnicity | 32 | 2001 | 2026 |
-| Nationality | 48 | 2001 | 2026 |
+| Nationality | 49 | 2001 | 2026 |
 | Language | 32 | 2001 | 2025 |
 | Religion | 32 | 2001 | 2026 |
 
@@ -339,6 +339,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Language | **main** | `mother_tongue` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RU | Ethnicity | **main** | `ethnicity` | 2021 | census | subject (60) | `russia/rosstat_vpn2020` |
+| RU | Nationality | **main** | `citizenship_country` | 2021 | census | subject (60) | `russia/rosstat_vpn2020` |
 | RU | Language | **main** | `mother_tongue` | 2021 | census | subject (60) | `russia/rosstat_vpn2020` |
 | SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
 | SE | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
@@ -454,7 +455,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NL | Language, Religion |
 | NO | Ethnicity, Language, Religion |
 | PT | Ethnicity, Language |
-| RU | Country of birth, Nationality, Religion |
+| RU | Country of birth, Religion |
 | SE | Language, Religion |
 | SM | Country of birth, Ethnicity, Language, Religion |
 | TR | Ethnicity, Nationality, Language, Religion |
@@ -516,7 +517,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PT | Country of birth | [INE (Statistics Portugal), Annual estimates of resident population: indicator 0006031, resident population by birthplace (Portugal / foreign / unknown only)](https://www.ine.pt/xurl/indx/0006031) | 2025-12-31 |  | country only; shown as a variant, the 2021 census by country stays the main variable (QUESTIONS.md Q66) | done | INE JSON API catalogue (2026-11-26): 0006031 is the only birthplace breakdown of the 2025 estimates |
 | RO | Nationality, Country of birth | [Eurostat migr_pop1ctz / migr_pop3ctb (population on 1 January by citizenship / country of birth, from INS)](https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table) | 2025-01-01 | 2026-11-19 | country only (whole population, Romanians included); NUTS 2/3 and LAU keep the 2021 census | done | INS TEMPO full matrix list (2026-11-26): no resident population by citizenship or country of birth by country; POP105B (resident population on 1 January by human development index of the country of citizenship) gives HDI groups only; POP309C/POP310C/POP310D are migration flows, not stocks. Eurostat migr_pop1ctz/migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown (200 citizenships, 223 countries of birth) |
 | RS | Country of birth, Ethnicity, Nationality, Language, Religion | Statistical Office of the Republic of Serbia (RZS), 2022 Census of Population stays the newest breakdown |  |  |  | none-newer | 2026-11-26: stat.gov.rs 'Estimates of population' (newest release: estimated population 2025, based on the 2022 census plus vital and migration statistics) states that estimates are made by sex, age and type of settlement down to municipalities, with no ethnicity, citizenship, language, religion or country of birth; those breakdowns exist only in the 2022 census (popis2022.stat.gov.rs), which is on the map |
-| RU | Ethnicity, Language, Nationality, Country of birth, Religion | [Rosstat, All-Russian Population Census 2020 (reference date 1 October 2021): nationality and mother tongue by federal subject on the map (European Russia up to the Urals); citizenship (Volume 4) downloaded, not on the map yet](https://rosstat.gov.ru/vpn/2020/Tom5_Nacionalnyj_sostav_i_vladenie_yazykami) | 2021-10-01 |  | federal subject | unknown |  |
+| RU | Ethnicity, Language, Nationality, Country of birth, Religion | [Rosstat, All-Russian Population Census 2020 (reference date 1 October 2021): nationality, mother tongue and citizenship by federal subject on the map (European Russia up to the Urals)](https://rosstat.gov.ru/vpn/2020/Tom5_Nacionalnyj_sostav_i_vladenie_yazykami) | 2021-10-01 |  | federal subject | unknown |  |
 | SE | Country of birth, Nationality | [SCB Statistical Database BE0101E/FolkmRegFlandKCKM (country of birth by region), BE0101F/UtlmedbRCKM and FolkmMedblandHVD (citizenship, Sweden only)](https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__BE__BE0101__BE0101E/FolkmRegFlandKCKM/) | 2025-12-31 |  | country of birth - country, counties (NUTS 3), municipalities; citizenship by country - Sweden only (regions publish only the total of foreign citizens) | done | SCB PxWeb API folders BE0101E and BE0101F (2026-11-26); 2025 is the newest year (2026 figures due February 2027) |
 | SI | Nationality | [SURS SiStat 05E1018S / 05E1014S, foreigners by groups of citizenship, statistical and cohesion regions (Central Population Register)](https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E1018S.px) | 2026-01-01 |  | country, NUTS 2 (cohesion regions) and NUTS 3 (statistical regions); 3 groups only (Former Yugoslavia, European Union, Other countries) | done | SURS SiStat table list (2026-11-26): citizenship by country only for Slovenia as a whole (05E1008S, latest 1 Jan 2025, already used as the whole-population variant); by region only foreigners by 3 groups (05E1018S statistical regions, 05E1014S cohesion regions, latest 1 Jan 2026). Slovenian citizens per region: nothing newer than the 2021 census, which stays as the whole-population variant |
 | SI | Country of birth | [Eurostat migr_pop3ctb (population on 1 January by country of birth, from SURS)](https://ec.europa.eu/eurostat/databrowser/view/migr_pop3ctb/default/table) | 2025-01-01 | 2026-11-19 | country only (whole population, born in Slovenia included); NUTS 2/3 keep the 2021 census | done | SURS SiStat (2026-11-26): population by country of birth only up to 2021 (05E4003S national, 05E4021S statistical regions, 05E4030S municipalities: 2011, 2015, 2018, 2021, groups by region). Eurostat migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown |

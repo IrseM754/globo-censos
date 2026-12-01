@@ -3,6 +3,8 @@
 Files: see data/raw/russia/rosstat_vpn2020/SOURCE.md.
   Tom5_tab1_VPN-2020.xlsx  Table 1 «Национальный состав населения»  -> culture/ethnicity   (nationality)
   Tom5_tab6_VPN-2020.xlsx  Table 6 «Население по родному языку»    -> language/mother_tongue («родной язык»)
+  Tom4_tab2_VPN-2020.xlsx  Table 2 «Население по гражданству и возрастным группам по субъектам Российской
+                           Федерации»                               -> culture/citizenship_country («гражданство»)
 
 Each workbook has one sheet per federal subject; column B is the whole population (urban and rural; in Table 1
 both sexes). Only the subjects of European Russia drawn by the map are read (the list and its criterion are in
@@ -19,6 +21,13 @@ Partitions (rule 3: categories as published, nothing estimated or redistributed)
   - mother tongue: «Указавшие родной язык» = every language listed under «в том числе:» (including «Указавшие
     другие ответы»), plus «Не указавшие родной язык» as its own category; base = stated + not stated, which is
     checked against the total population of Table 1.
+  - citizenship (Volume 4 Table 2, one sheet with a block per subject; column B = all ages): total =
+    «Указавшие гражданство» + «Не указавшие гражданство»; stated = «граждане России» (dual citizens included;
+    the «из них имеющие два гражданства» row is a subset and is not read) + «иностранные граждане» + «Без
+    гражданства»; foreign citizens = every CIS country listed under «страны СНГ» + every country listed under
+    «другие страны мира» (its last item «прочие страны мира» holds the rest) + «страна не указана» (foreign
+    citizens whose country was not stated). Categories: граждане России, each country, прочие страны мира,
+    страна не указана, Без гражданства, Не указавшие гражданство; every sum is checked on every block.
 `category` = the label as printed by Rosstat, whitespace collapsed; for nationalities, the trailing parenthesised
 list of self-designations that Rosstat's classifier counts under the nationality (e.g. «Абазины (абаза)») is
 dropped from the label (it stays in the raw workbook; it is sometimes nested or left unclosed, so the name is the
@@ -46,6 +55,7 @@ SOURCE_ID = "russia/rosstat_vpn2020"
 RAW = schema.RAW_DIR / "russia" / "rosstat_vpn2020"
 NATIONALITY_XLSX = RAW / "Tom5_tab1_VPN-2020.xlsx"
 LANGUAGE_XLSX = RAW / "Tom5_tab6_VPN-2020.xlsx"
+CITIZENSHIP_XLSX = RAW / "Tom4_tab2_VPN-2020.xlsx"
 OUT = schema.PROCESSED_DIR / "russia_rosstat_vpn2020.csv"
 YEAR = 2021
 
@@ -57,6 +67,17 @@ LIST_START = "в том числе:"
 NOT_STATED_LANG = "Не указавшие родной язык"
 # Table 6 spells out two sheet names that Table 1 (and the boundary catalog) abbreviate.
 LANGUAGE_SHEET = {"ХМАО": "Ханты-Мансийский АО - Югра", "ЯНАО": "Ямало-Ненецкий АО"}
+# Volume 4 Table 2 prints four subject names in full that the Volume 5 sheets abbreviate.
+CITIZENSHIP_ROW = {"ЯНАО": "Ямало-Ненецкий автономный округ", "ХМАО": "Ханты-Мансийский автономный округ - Югра",
+                   "РСО-Алания": "Республика Северная Осетия - Алания",
+                   "Архангельская область без АО": "Архангельская область без автономного округа"}
+STATED_CIT = "Указавшие гражданство"
+NOT_STATED_CIT = "Не указавшие гражданство"
+RUSSIAN_CITIZENS = "граждане России"
+FOREIGN = "иностранные граждане"
+STATELESS = "Без гражданства"
+CIS, OTHER_COUNTRIES, COUNTRY_NOT_STATED = "страны СНГ", "другие страны мира", "страна не указана"
+SKIPPED_CIT = {"в том числе:", "из них имеющие два гражданства", "из них имеющие гражданство:"}
 # Names whose own parenthesis is part of the name (Rosstat prints the list of self-designations after it).
 KEEP_PARENTHESIS = {"Якуты (саха)"}
 
@@ -180,6 +201,63 @@ def parse_language(ws) -> tuple[int, list[tuple[str, int]]]:
     return stated + not_stated, items + [(NOT_STATED_LANG, not_stated)]
 
 
+def citizenship_blocks(path: Path) -> dict[str, list[tuple[str, int]]]:
+    """{row label of a subject: [(label, all ages), ...]} for every subject block of Volume 4 Table 2."""
+    ws = next(iter(sheets(path).values()))
+    rows = [(clean(a), b) for a, b in ws.iter_rows(min_col=1, max_col=2, values_only=True) if a is not None]
+    blocks: dict[str, list[tuple[str, int]]] = {}
+    for k, (label, val) in enumerate(rows[:-1]):
+        if rows[k + 1][0] == STATED_CIT:
+            body = [(label, val)]
+            for lab, v in rows[k + 1:]:
+                body.append((lab, v))
+                if lab == NOT_STATED_CIT:
+                    break
+            blocks[label] = body
+    return blocks
+
+
+def parse_citizenship(name: str, body: list[tuple[str, int]]) -> tuple[int, list[tuple[str, int]]]:
+    total = number(body[0][1])
+    values: dict[str, int] = {}
+    countries: dict[str, list[tuple[str, int]]] = {CIS: [], OTHER_COUNTRIES: []}
+    group = None
+    for label, val in body[1:]:
+        if label in SKIPPED_CIT:
+            continue
+        if label in (STATED_CIT, NOT_STATED_CIT, RUSSIAN_CITIZENS, FOREIGN, STATELESS, COUNTRY_NOT_STATED):
+            values[label] = number(val)
+            group = None
+        elif label in countries:
+            values[label] = number(val)
+            group = label
+        elif group is not None:
+            countries[group].append((label, number(val)))
+        else:
+            raise ValueError(f"{name}: unexpected row {label!r}")
+    missing = {STATED_CIT, NOT_STATED_CIT, RUSSIAN_CITIZENS, FOREIGN, STATELESS, CIS, OTHER_COUNTRIES,
+               COUNTRY_NOT_STATED} - set(values)
+    if missing:
+        raise ValueError(f"{name}: missing rows {sorted(missing)}")
+    checks = [
+        (total, values[STATED_CIT] + values[NOT_STATED_CIT], "total"),
+        (values[STATED_CIT], values[RUSSIAN_CITIZENS] + values[FOREIGN] + values[STATELESS], "stated"),
+        (values[FOREIGN], values[CIS] + values[OTHER_COUNTRIES] + values[COUNTRY_NOT_STATED], "foreign"),
+        (values[CIS], sum(v for _, v in countries[CIS]), "CIS"),
+        (values[OTHER_COUNTRIES], sum(v for _, v in countries[OTHER_COUNTRIES]), "other countries"),
+    ]
+    for want, got, what in checks:
+        if want != got:
+            raise ValueError(f"{name}: {what} {want} != sum {got}")
+    items = [(RUSSIAN_CITIZENS, values[RUSSIAN_CITIZENS])] + countries[CIS] + countries[OTHER_COUNTRIES]
+    items += [(COUNTRY_NOT_STATED, values[COUNTRY_NOT_STATED]), (STATELESS, values[STATELESS]),
+              (NOT_STATED_CIT, values[NOT_STATED_CIT])]
+    names = [n for n, _ in items]
+    if len(set(names)) != len(names):
+        raise ValueError(f"{name}: duplicate citizenship rows")
+    return total, items
+
+
 def rows_for(code: str, layer: str, variable: str, total: int, items: list[tuple[str, int]]) -> list[dict]:
     return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v), "share": v / total,
@@ -187,11 +265,12 @@ def rows_for(code: str, layer: str, variable: str, total: int, items: list[tuple
 
 
 def main() -> int:
-    for p in (NATIONALITY_XLSX, LANGUAGE_XLSX):
+    for p in (NATIONALITY_XLSX, LANGUAGE_XLSX, CITIZENSHIP_XLSX):
         if not p.is_file():
             print(f"Missing {p}; run pipeline/download_rosstat_vpn2020.py first")
             return 1
     nat_sheets, lang_sheets = sheets(NATIONALITY_XLSX), sheets(LANGUAGE_XLSX)
+    cit_blocks = citizenship_blocks(CITIZENSHIP_XLSX)
     rows = []
     for code, name in SUBJECTS.items():
         lang_name = LANGUAGE_SHEET.get(name, name)
@@ -203,6 +282,13 @@ def main() -> int:
             raise ValueError(f"{code}: mother-tongue base {lang_total} != total population {total}")
         rows += rows_for(code, "culture", "ethnicity", total, nat)
         rows += rows_for(code, "language", "mother_tongue", total, lang)
+        cit_name = CITIZENSHIP_ROW.get(name, name)
+        if cit_name not in cit_blocks:
+            raise ValueError(f"{code}: citizenship block {cit_name!r} not found")
+        cit_total, cit = parse_citizenship(cit_name, cit_blocks[cit_name])
+        if cit_total != total:
+            raise ValueError(f"{code}: citizenship total {cit_total} != total population {total}")
+        rows += rows_for(code, "culture", "citizenship_country", total, cit)
     df = pd.DataFrame(rows, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)

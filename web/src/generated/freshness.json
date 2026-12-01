@@ -2071,6 +2071,15 @@
      "levels": "subject (60)"
     }
    ],
+   "nationality": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "russia/rosstat_vpn2020",
+     "levels": "subject (60)"
+    }
+   ],
    "language": [
     {
      "years": "2021",

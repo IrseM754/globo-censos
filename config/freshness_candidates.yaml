@@ -449,7 +449,7 @@ candidates:
     searched: "2026-11-26: stat.gov.ua publications and news: since 2022 the population is only estimated as a total for government-controlled territory (with the Institute of Demography, from mobile-operator and register data; latest mid-2026), with no nationality, ethnicity, language or country-of-birth breakdown and no regional tables. State Migration Service (dmsu.gov.ua, 'Statistical data', newest quarterly report 2026_6.pdf, downloaded and read): about 37 numbered activity indicators (applications, permits and documents issued) for the whole country, no stock of foreign residents by citizenship or by oblast. No official source of religious affiliation of the population"
   - country: RU
     modes: [ethnicity, language, nationality, birthplace, religion]
-    source: "Rosstat, All-Russian Population Census 2020 (reference date 1 October 2021): nationality and mother tongue by federal subject on the map (European Russia up to the Urals); citizenship (Volume 4) downloaded, not on the map yet"
+    source: "Rosstat, All-Russian Population Census 2020 (reference date 1 October 2021): nationality, mother tongue and citizenship by federal subject on the map (European Russia up to the Urals)"
     url: https://rosstat.gov.ru/vpn/2020/Tom5_Nacionalnyj_sostav_i_vladenie_yazykami
     reference: 2021-10-01
     level: federal subject

@@ -37446,6 +37446,199 @@ romania/ins_census2021:
     original: Unitariana (Biserica Unitariana Maghiara)
     status: ok
 russia/rosstat_vpn2020:
+  citizenship_country:
+  - en: Abkhazia
+    original: Абхазия
+    status: needs_review
+  - en: Azerbaijan
+    original: Азербайджан
+    status: ok
+  - en: Algeria
+    original: Алжир
+    status: ok
+  - en: Angola
+    original: Ангола
+    status: ok
+  - en: Armenia
+    original: Армения
+    status: ok
+  - en: Afghanistan
+    original: Афганистан
+    status: ok
+  - en: Stateless
+    original: Без гражданства
+    status: ok
+  - en: Belarus
+    original: Беларусь
+    status: ok
+  - en: Bulgaria
+    original: Болгария
+    status: ok
+  - en: Viet Nam
+    original: Вьетнам
+    status: ok
+  - en: Guinea
+    original: Гвинея
+    status: ok
+  - en: Germany
+    original: Германия
+    status: ok
+  - en: Greece
+    original: Греция
+    status: ok
+  - en: Georgia
+    original: Грузия
+    status: ok
+  - en: Egypt
+    original: Египет
+    status: ok
+  - en: Israel
+    original: Израиль
+    status: ok
+  - en: India
+    original: Индия
+    status: ok
+  - en: Jordan
+    original: Иордания
+    status: ok
+  - en: Iraq
+    original: Ирак
+    status: ok
+  - en: Iran (Islamic Republic of)
+    original: Иран (Исламская Республика)
+    status: ok
+  - en: Spain
+    original: Испания
+    status: ok
+  - en: Italy
+    original: Италия
+    status: ok
+  - en: Yemen
+    original: Йемен
+    status: ok
+  - en: Kazakhstan
+    original: Казахстан
+    status: ok
+  - en: Cambodia
+    original: Камбоджа
+    status: ok
+  - en: Cameroon
+    original: Камерун
+    status: ok
+  - en: Kyrgyzstan
+    original: Киргизия
+    status: ok
+  - en: China
+    original: Китай
+    status: ok
+  - en: Congo
+    original: Конго
+    status: ok
+  - en: Congo (Democratic Republic of the)
+    original: Конго (Демократическая Республика)
+    status: ok
+  - en: "Korea (Democratic People's Republic of)"
+    original: Корея (Народно-Демократическая Республика)
+    status: ok
+  - en: Korea (Republic of)
+    original: Корея (Республика)
+    status: ok
+  - en: "Côte d'Ivoire"
+    original: Кот д’Ивуар
+    status: ok
+  - en: Cuba
+    original: Куба
+    status: ok
+  - en: "Lao People's Democratic Republic"
+    original: Лаосская Народно-Демократическая Республика
+    status: ok
+  - en: Latvia
+    original: Латвия
+    status: ok
+  - en: Lithuania
+    original: Литва
+    status: ok
+  - en: Mali
+    original: Мали
+    status: ok
+  - en: Morocco
+    original: Марокко
+    status: ok
+  - en: Moldova
+    original: Молдова
+    status: ok
+  - en: Mongolia
+    original: Монголия
+    status: ok
+  - en: Citizenship not stated
+    original: Не указавшие гражданство
+    status: ok
+  - en: Nigeria
+    original: Нигерия
+    status: ok
+  - en: Palestine (State of)
+    original: Палестина (Государство)
+    status: needs_review
+  - en: Poland
+    original: Польша
+    status: ok
+  - en: Saudi Arabia
+    original: Саудовская Аравия
+    status: ok
+  - en: Serbia
+    original: Сербия
+    status: ok
+  - en: Syrian Arab Republic
+    original: Сирийская Арабская Республика
+    status: ok
+  - en: United Kingdom
+    original: Соединенное Королевство
+    status: ok
+  - en: United States of America
+    original: Соединенные Штаты Америки
+    status: ok
+  - en: Tajikistan
+    original: Таджикистан
+    status: ok
+  - en: Tunisia
+    original: Тунис
+    status: ok
+  - en: Turkmenistan
+    original: Туркменистан
+    status: ok
+  - en: Türkiye
+    original: Турция
+    status: ok
+  - en: Uzbekistan
+    original: Узбекистан
+    status: ok
+  - en: Ukraine
+    original: Украина
+    status: ok
+  - en: France
+    original: Франция
+    status: ok
+  - en: Ecuador
+    original: Эквадор
+    status: ok
+  - en: Estonia
+    original: Эстония
+    status: ok
+  - en: South Africa
+    original: Южная Африка
+    status: ok
+  - en: South Ossetia
+    original: Южная Осетия
+    status: needs_review
+  - en: Citizens of Russia
+    original: граждане России
+    status: ok
+  - en: Other countries of the world
+    original: прочие страны мира
+    status: ok
+  - en: Foreign citizens, country not stated
+    original: страна не указана
+    status: ok
   ethnicity:
   - en: Abazins
     original: Абазины

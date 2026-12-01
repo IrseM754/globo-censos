@@ -17,7 +17,8 @@
   - `Tom5_tab6_VPN-2020.xlsx` — Table 6 «Население по родному языку»: one sheet per federal subject; column
     «Городское и сельское население». Rows: «Указавшие родной язык» (stated a mother tongue) and every language.
   - `Tom4_tab2_VPN-2020.xlsx` — Table 2 «Население по гражданству и возрастным группам по субъектам Российской
-    Федерации» (citizenship; downloaded, not transformed yet).
+    Федерации» (citizenship): one sheet with a block per subject; column «Всего» (all ages). Rows: «Указавшие
+    гражданство» (граждане России, иностранные граждане by country, Без гражданства) and «Не указавшие гражданство».
 - **Download date**: 2026-12-02
 - **How**: rosstat.gov.ru resets the connection or presents a certificate from a Russian CA that the machine
   running the pipeline does not trust (2026-11-23; TLS verification is never skipped), so the script falls back

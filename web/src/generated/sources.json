@@ -2130,6 +2130,7 @@
    "reference": "1 October 2021 (the census was held from 15 October to 14 November 2021, with reference to 00:00 on 1 October 2021; it is called \"2020\" after its original, postponed date); permanent population.",
    "raw_versioned": false,
    "variables": [
+    "culture/citizenship_country",
     "culture/ethnicity",
     "language/mother_tongue"
    ],

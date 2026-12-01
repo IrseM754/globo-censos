@@ -1263,6 +1263,17 @@
    "unranked": []
   }
  },
+ "russia/rosstat_vpn2020": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "граждане России"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "san_marino/statistica_cittadinanza": {
   "citizenship_country": {
    "foreign_only": false,

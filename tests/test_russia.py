@@ -48,15 +48,20 @@ def test_processed_file_partitions_each_total():
         pytest.skip("run pipeline/transform_rosstat_vpn2020.py")
     df = schema.coerce(schema.read_table(PROCESSED))
     assert set(df["region_id"]) == set(tbr.SUBJECTS)
-    assert set(df["variable"]) == {"ethnicity", "mother_tongue"}
+    assert set(df["variable"]) == {"ethnicity", "mother_tongue", "citizenship_country"}
     sums = df.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     # Same base in both variables of a subject: the whole population of Table 1.
     totals = df.groupby(["region_id", "variable"])["value"].sum().unstack()
     assert (totals["ethnicity"] == totals["mother_tongue"]).all()
+    assert (totals["ethnicity"] == totals["citizenship_country"]).all()
+    # Citizens of Russia are the majority in every subject.
+    cit = df[df["variable"] == "citizenship_country"]
+    top = cit.loc[cit.groupby("region_id")["share"].idxmax(), "category"]
+    assert set(top) == {tr.RUSSIAN_CITIZENS}
     # The not-stated rows are kept as categories (zero rows are not written: Chechnya publishes none).
     for var, cat in (("ethnicity", tr.NOT_STATED_NAT), ("mother_tongue", tr.NOT_STATED_LANG)):
         assert len(set(df[(df["variable"] == var) & (df["category"] == cat)]["region_id"])) >= 55
-    assert not df["category"].str.contains(r"\(", regex=True).any() or set(
-        df.loc[df["category"].str.contains(r"\(", regex=True), "category"]) <= {
+    eth = df[df["variable"] == "ethnicity"]
+    assert set(eth.loc[eth["category"].str.contains(r"\(", regex=True), "category"]) <= {
         "Якуты (саха)", "Указавшие другие ответы о национальной принадлежности (не перечисленные выше)"}
