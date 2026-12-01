@@ -1444,3 +1444,14 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md (sin cambios desde las 23:57); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
 - Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503 (sin commit propio). Rusia (Internet Archive) no se reintenta hasta el 2 dic.
 - Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
+
+### 2026-12-01 01:34 → 01:38 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md; siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). La sesión interactiva trabaja a la vez en la línea temporal (Q84: commits `16444ab`, `6b54dcb`, `dad25a8`; ficheros sin commit `*eurostat_migr_pop_timeline*` y `.claude/launch.json`): no tocados.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503 (sin commit propio). Rusia (Internet Archive) no se reintenta hasta el 2 dic.
+- Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
+
+### 2026-12-01 12:39 → 12:50 — turno nocturno (tarea programada, disparada fuera de la ventana nocturna) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 30 nov 23:57); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Siguen sin commit los ficheros de la línea temporal de la sesión interactiva (Eurostat `*_timeline`, Islandia, Groenlandia, `config/`, `web/src/`, sus líneas en PROGRESS.md y lo ya añadido al índice): no tocados.
+- El registro de la sesión de las 01:34 no llegó a hacer commit (quedó en la copia de trabajo `.night-wt`, mezclado en PROGRESS.md con las notas sin commit de la sesión interactiva): se hace commit aquí, junto con esta entrada, desde esa copia de trabajo para no arrastrar los cambios de la sesión interactiva.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503. Rusia (Internet Archive) no se reintenta hasta el 2 dic.
+- Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
