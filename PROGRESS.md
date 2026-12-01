@@ -1435,3 +1435,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md; siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
 - No se repiten los reintentos de Rusia (Internet Archive: próximo intento el 2 dic) ni de Andorra (geoportal en 503 hace 25 minutos).
 - Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
+
+### 2026-12-01 01:04 → 01:08 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde las 23:57); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Sin tareas «EN CURSO (sesión interactiva)»; único fichero sin commit ajeno: `.claude/launch.json` (no tocado).
+- Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503 (sin commit propio). Rusia (Internet Archive) no se reintenta hasta el 2 dic.
+- Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
