@@ -1,0 +1,45 @@
+{
+ "citizenship": {
+  "EL-i riik (v.a Eesti)": "EU country (excl. Estonia)",
+  "Eesti": "Estonia",
+  "Määramata": "Not specified",
+  "Non-EU country (not listed separately)": "Non-EU country (not listed separately)",
+  "Riik teadmata": "Country unknown",
+  "Ukraina": "Ukraine",
+  "Valgevene": "Belarus",
+  "Venemaa": "Russia"
+ },
+ "country_of_birth": {
+  "Aserbaidžaan": "Azerbaijan",
+  "EU country (excl. Estonia) (not listed separately)": "EU country (excl. Estonia) (not listed separately)",
+  "Eesti": "Estonia",
+  "Gruusia": "Georgia",
+  "Kasahstan": "Kazakhstan",
+  "Leedu": "Lithuania",
+  "Läti": "Latvia",
+  "Non-EU country (not listed separately)": "Non-EU country (not listed separately)",
+  "Riik teadmata": "Country unknown",
+  "Saksamaa": "Germany",
+  "Soome": "Finland",
+  "Ukraina": "Ukraine",
+  "Valgevene": "Belarus",
+  "Venemaa": "Russia"
+ },
+ "ethnicity": {
+  "Eestlased": "Estonians",
+  "Other ethnic nationalities (not listed separately)": "Other ethnic nationalities (not listed separately)",
+  "Rahvus teadmata": "Ethnic nationality unknown",
+  "Venelased": "Russians",
+  "armeenlased": "Armenians",
+  "aserbaidžaanid": "Azerbaijanis",
+  "juudid": "Jews",
+  "leedulased": "Lithuanians",
+  "lätlased": "Latvians",
+  "poolakad": "Poles",
+  "sakslased": "Germans",
+  "soomlased": "Finns",
+  "tatarlased": "Tatars",
+  "ukrainlased": "Ukrainians",
+  "valgevenelased": "Belorussians"
+ }
+}
