@@ -47,6 +47,14 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+  eeuu/acs5_2024_timeline:   # older 5-year releases (timeline, Q84); B05006 alone is not included
+    nativity_place_of_birth: {native: ["Native"]}
+    citizenship:
+      native:
+        - "U.S. citizen, born in the United States"
+        - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
+        - "U.S. citizen, born abroad of American parent(s)"
+        - "U.S. citizen by naturalization"
   eeuu/acs1_2025:   # same tables as the 5-year release (newest estimate where published, Q58)
     foreign_born_place_of_birth: {foreign_only: true}
     nativity_place_of_birth: {native: ["Native"]}

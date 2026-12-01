@@ -87,6 +87,7 @@
   "sourcekind.default": "{year}",
   "sourcekind.eeuu/acs5_2024": "ACS 5-year estimates, 2020–{year}",
   "sourcekind.eeuu/acs1_2025": "ACS 1-year estimates, {year}",
+  "sourcekind.eeuu/acs5_2024_timeline": "ACS 5-year estimates, the five years to {year}",
   "sourcekind.eeuu/asarb_usrc2020": "U.S. Religion Census {year}",
   "sourcekind.europa/eurostat_cens_21cob_r3": "census {year}",
   "sourcekind.europa/eurostat_cens_21ctz_r3": "census {year}",

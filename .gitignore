@@ -10,6 +10,7 @@ __pycache__/
 data/raw/eeuu/acs[15]_*/*.dat
 data/raw/eeuu/acs[15]_*/Geos*.txt
 data/raw/eeuu/acs[15]_*/*Table_Shells.txt
+data/raw/eeuu/acs5_2024_timeline/*/*
 
 # Development GeoJSON for the web UI (pipeline/build_dev_geojson.py)
 web/public/dev/

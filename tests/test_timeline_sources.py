@@ -8,6 +8,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
 import schema  # noqa: E402
+import transform_acs_timeline as us  # noqa: E402
 import transform_dst_denmark_timeline as dk  # noqa: E402
 import transform_scb_sweden_timeline as se  # noqa: E402
 
@@ -208,3 +209,16 @@ def test_ireland():
     assert lau16.groupby("variable")["region_id"].nunique().eq(136).all()   # 30 LEAs not published
     assert set(d.loc[d["year"] == 2011, "level"]) == {"NUTS3", "NUTS0"}
     assert d.loc[(d["level"] == "NUTS3"), "region_id"].nunique() == 8
+
+
+@pytest.mark.skipif(not (us.RAW / "2016" / "al" / "g20165al.csv").is_file(), reason="run download_acs_timeline.py")
+def test_usa_acs():
+    df = us.transform()
+    d = _check(df, [2011, 2016, 2021], "eeuu/")
+    race = d[(d["variable"] == "race_hispanic_origin") & (d["level"] == "county")]
+    have = race.groupby("year")["region_id"].apply(set)
+    assert {"51019", "02195", "02105", "02198"} & have[2011] == set()   # territory changed in 2013
+    assert {"02158", "46102"} <= have[2011]                              # renamed in 2015, same territory
+    assert not any(r.startswith("09") for y in have.index for r in have[y])   # Connecticut planning regions (2022)
+    assert d.loc[d["level"] == "state", "region_id"].nunique() == 52
+    assert "foreign_born_place_of_birth" not in set(d["variable"])
