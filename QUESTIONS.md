@@ -801,3 +801,11 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 - **B)** Solo a nivel de Escocia entera (ITL1), con la lista completa de la tabla 1.14 tal cual; los council areas en gris.
 - **C)** No mostrar la lengua escolar de Escocia.
 **Recomendación**: A (el complemento sale de la misma publicación y el mismo universo; es el único dato por council area más nuevo que el censo 2022) — o B si prefieres no derivar ninguna categoría.
+
+## Q88 — Rusia, censo 2020 (Rosstat): 12 traducciones dudosas y Crimea/Sebastopol (no bloquea) · ABIERTA · 2026-12-02
+**Contexto** (turno nocturno): por fin el Internet Archive respondió y la etnia (Tabla 1 del Tomo 5) y la lengua materna (Tabla 6) del censo ruso de 2021 están en el mapa para los 60 sujetos federales de la Rusia europea hasta los Urales (criterio de CLAUDE.md, comprobado con el polígono de Natural Earth). Rosstat no publica nombres en inglés: 308 de las 320 categorías tienen un exónimo inglés estándar (Russians, Tatars, Chechens, Avar…) y se muestran en inglés. Las **12 siguientes** quedan `needs_review` en `config/categories.yaml`: la web las muestra **en ruso** (la propuesta solo se usa para el color):
+- Etnia: Памирцы → *Pamiris*; Тазы → *Taz*; Хемшилы → *Hemshin*; Цыгане → *Roma* (literal: «Gypsies»); Цыгане среднеазиатские → *Central Asian Roma* (los «liuli»); Эскимосы → *Eskimos (Yupik)* (en Rusia son los yupik siberianos; «Eskimo» se considera peyorativo en Norteamérica).
+- Lengua materna: Адыгский → *Adyg* (Rosstat lo separa de Адыгейский = Adyghe); Булгарский → *Bulgar*; Дагестанский → *Dagestani*; Еврейский → *Jewish*; Тюркский → *Turkic*; Эскимосский → *Eskimo (Yupik)*.
+**Opciones**: A) aceptar las propuestas tal cual (pasan a `ok` y se ven en inglés); B) aceptar con cambios que indiques; C) dejarlas en ruso.
+**Recomendación**: A, con *Roma* y *Yupik* (sin «Eskimo») si prefieres los términos que usan hoy los propios grupos.
+**Punto 2 (informativo)**: Rosstat incluye la República de Crimea y Sebastopol; no se leen ni se dibujan (la geometría de geoBoundaries tampoco los trae, y el censo ucraniano de 2001 está oculto por Q77). Si algún día quieres mostrarlos, habría que decidir cómo (es territorio disputado).

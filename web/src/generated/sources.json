@@ -1248,7 +1248,7 @@
    "downloaded": "2026-12-01",
    "licence": "DZS asks users to state the source (as ../dzs_census2021/SOURCE.md). Source: Croatian Bureau of Statistics (DZS), Census 2011.",
    "reference": "31 March 2011.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship",
     "culture/ethnicity",
@@ -2029,7 +2029,7 @@
    "downloaded": "2026-12-01",
    "reference": "21 March 2011 (Censos 2011).",
    "licence": "INE's terms of use (cite \"Fonte: INE\"), as ../ine_census2021_religion/SOURCE.md.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth",
@@ -2120,6 +2120,27 @@
    "boundary_versions": [
     "LAU2024",
     "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "russia/rosstat_vpn2020",
+   "title": "Rosstat — All-Russian Population Census 2020 (VPN-2020, October 2021): nationality, mother tongue, citizenship",
+   "downloaded": "2026-12-02",
+   "licence": "not stated. The volume pages (archived copy of 29 Oct 2026) only carry «© 1999—2026 Copyright Федеральная служба государственной статистики»; no terms-of-use page could be reached. As for the other sources without a clear licence (CLAUDE.md), the figures are shown citing \"Rosstat, All-Russian Population Census 2020\" and the workbooks are not versioned (regenerate with pipeline/download_rosstat_vpn2020.py); asking Rosstat for permission is left for Phase 7.",
+   "reference": "1 October 2021 (the census was held from 15 October to 14 November 2021, with reference to 00:00 on 1 October 2021; it is called \"2020\" after its original, postponed date); permanent population.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "subject"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "RUSUBJ2017"
    ]
   },
   {

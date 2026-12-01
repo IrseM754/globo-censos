@@ -469,6 +469,9 @@ sources:
       url: https://www.geoboundaries.org/api/current/gbOpen/GRL/ADM1/
       fields: [buildDate, boundaryID]
       note: new geoBoundaries release of the Greenland municipalities
+  russia/rosstat_vpn2020:
+    - kind: manual
+      reason: rosstat.gov.ru resets the connection or presents a certificate of a Russian CA that this machine does not trust (2026-11-23); the final 2020 census workbooks (files dated 31 Dec 2022) are fetched from the Internet Archive copy of the official URL, verified by its SHA-1 digest (pipeline/download_rosstat_vpn2020.py). Check the Volume 4 and 5 pages for a new edition (a new digest in the Archive CDX index).
   russia/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/

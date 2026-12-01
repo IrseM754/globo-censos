@@ -1027,6 +1027,13 @@
    ],
    "ethnicity": [
     {
+     "years": "2011",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "hrvatska/dzs_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    },
+    {
      "years": "2021",
      "kind": "census",
      "variable": "ethnicity",
@@ -1045,6 +1052,13 @@
    ],
    "language": [
     {
+     "years": "2011",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "hrvatska/dzs_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    },
+    {
      "years": "2021",
      "kind": "census",
      "variable": "mother_tongue",
@@ -1053,6 +1067,13 @@
     }
    ],
    "religion": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "hrvatska/dzs_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS3 (21)"
+    },
     {
      "years": "2021",
      "kind": "census",
@@ -1093,6 +1114,13 @@
      "variable": "ethnicity",
      "source_id": "magyarorszag/ksh_census2022",
      "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "magyarorszag/ksh_census2022_timeline",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
     }
    ],
    "nationality": [
@@ -1125,6 +1153,13 @@
      "variable": "mother_tongue",
      "source_id": "magyarorszag/ksh_census2022",
      "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "magyarorszag/ksh_census2022_timeline",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
     }
    ],
    "religion": [
@@ -1133,6 +1168,13 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "magyarorszag/ksh_census2022",
+     "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "magyarorszag/ksh_census2022_timeline",
      "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
     }
    ]
@@ -1857,14 +1899,21 @@
   "PT": {
    "birthplace": [
     {
-     "years": "2021",
+     "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (7), NUTS3 (25)"
+     "source_id": "portugal/ine_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (26)"
     }
    ],
    "nationality": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "portugal/ine_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (26)"
+    },
     {
      "years": "2025",
      "kind": "official population estimate (INE), 31 Dec",
@@ -1874,6 +1923,13 @@
     }
    ],
    "religion": [
+    {
+     "years": "2011",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "portugal/ine_census2011_timeline",
+     "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (26)"
+    },
     {
      "years": "2021",
      "kind": "census",
@@ -2002,6 +2058,26 @@
      "variable": "religion",
      "source_id": "srbija/rzs_census2022",
      "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
+    }
+   ]
+  },
+  "RU": {
+   "ethnicity": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "russia/rosstat_vpn2020",
+     "levels": "subject (60)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "russia/rosstat_vpn2020",
+     "levels": "subject (60)"
     }
    ]
   },
@@ -2317,6 +2393,13 @@
      "variable": "nativity_place_of_birth",
      "source_id": "eeuu/acs5_2024",
      "levels": "county (3126), state (24)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "ACS 5-year estimates, the five years to",
+     "variable": "nativity_place_of_birth",
+     "source_id": "eeuu/acs5_2024_timeline",
+     "levels": "county (3135), state (51)"
     }
    ],
    "ethnicity": [
@@ -2333,6 +2416,13 @@
      "variable": "ancestry",
      "source_id": "eeuu/acs5_2024",
      "levels": "county (3149), state (10)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "ACS 5-year estimates, the five years to",
+     "variable": "ancestry",
+     "source_id": "eeuu/acs5_2024_timeline",
+     "levels": "county (3213), state (52)"
     }
    ],
    "nationality": [
@@ -2349,6 +2439,13 @@
      "variable": "citizenship",
      "source_id": "eeuu/acs5_2024",
      "levels": "county (2298)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "ACS 5-year estimates, the five years to",
+     "variable": "citizenship",
+     "source_id": "eeuu/acs5_2024_timeline",
+     "levels": "county (3135), state (51)"
     }
    ],
    "language": [
@@ -2365,6 +2462,13 @@
      "variable": "language_at_home",
      "source_id": "eeuu/acs5_2024",
      "levels": "county (2964), state (2)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "ACS 5-year estimates, the five years to",
+     "variable": "language_at_home",
+     "source_id": "eeuu/acs5_2024_timeline",
+     "levels": "county (3213), state (52)"
     }
    ],
    "religion": [

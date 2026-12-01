@@ -122,7 +122,8 @@ AREAS: dict[str, dict] = {
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
-            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth; Bailiwick of Guernsey split into Guernsey, Alderney and Sark: geoBoundaries ADM0).
+            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth; Bailiwick of Guernsey split into Guernsey, Alderney and Sark: geoBoundaries ADM0; federal subjects of European Russia up to
+            # the Urals: geoBoundaries ADM1, the rest of Russia stays "not covered" in the world background).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
                      ("AMADM2023.geojson", "AMADM2023"), ("GLMUN2018.geojson", "GLMUN2018"),
@@ -130,7 +131,8 @@ AREAS: dict[str, dict] = {
                      ("FOSYS2026.geojson", "FOSYS2026"), ("MCADM2017.geojson", "MCADM2017"),
                      ("GIADM2021.geojson", "GIADM2021"),
                      ("JENE511.geojson", "JENE511"),
-                     ("GGISL2021.geojson", "GGISL2021"), ("IMADM2021.geojson", "IMADM2021")],
+                     ("GGISL2021.geojson", "GGISL2021"), ("IMADM2021.geojson", "IMADM2021"),
+                     ("RUSUBJ2017.geojson", "RUSUBJ2017")],
         },
     },
 }
@@ -138,7 +140,8 @@ AREAS: dict[str, dict] = {
 # oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities, Andorra parishes and the Guernsey islands form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
-                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish", "country", "island"}}
+                 ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish", "country", "island",
+                                     "subject"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
 # every feature is kept and the web picks one version per mode. In the other multi-file
 # levels the files are complementary and regions without data are dropped.

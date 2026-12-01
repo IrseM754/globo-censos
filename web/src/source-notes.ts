@@ -31,6 +31,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "romania/ins_census2021", note: "note.ins2021" },
   { source: "kosovo/kas_census2024", note: "note.kas2024" },
   { source: "belarus/belstat_census2019", note: "note.belstat2019" },
+  { source: "russia/rosstat_vpn2020", note: "note.rosstat2020" },
   // Hidden from the map (config/hidden_sources.yaml, Q77): the regions show "no data" with this note.
   { source: "ukraine/ukrstat_census2001", note: "note.ukrstat2001_hidden" },
   { source: "moldova/bns_rpl2024", note: "note.bns2024" },

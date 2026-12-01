@@ -37445,6 +37445,969 @@ romania/ins_census2021:
   - en: Unitarian (Hungarian Unitarian Church)
     original: Unitariana (Biserica Unitariana Maghiara)
     status: ok
+russia/rosstat_vpn2020:
+  ethnicity:
+  - en: Abazins
+    original: Абазины
+    status: ok
+  - en: Abkhazians
+    original: Абхазы
+    status: ok
+  - en: Avars
+    original: Аварцы
+    status: ok
+  - en: Aghuls
+    original: Агулы
+    status: ok
+  - en: Adyghes
+    original: Адыгейцы
+    status: ok
+  - en: Azerbaijanis
+    original: Азербайджанцы
+    status: ok
+  - en: Aleuts
+    original: Алеуты
+    status: ok
+  - en: Altaians
+    original: Алтайцы
+    status: ok
+  - en: Americans
+    original: Американцы
+    status: ok
+  - en: Arabs
+    original: Арабы
+    status: ok
+  - en: Armenians
+    original: Армяне
+    status: ok
+  - en: Assyrians
+    original: Ассирийцы
+    status: ok
+  - en: Afghans
+    original: Афганцы
+    status: ok
+  - en: Balkars
+    original: Балкарцы
+    status: ok
+  - en: Bashkirs
+    original: Башкиры
+    status: ok
+  - en: Belarusians
+    original: Белорусы
+    status: ok
+  - en: Besermyans
+    original: Бесермяне
+    status: ok
+  - en: Bulgarians
+    original: Болгары
+    status: ok
+  - en: Bosnians
+    original: Боснийцы
+    status: ok
+  - en: British
+    original: Британцы
+    status: ok
+  - en: Buryats
+    original: Буряты
+    status: ok
+  - en: Hungarians
+    original: Венгры
+    status: ok
+  - en: Veps
+    original: Вепсы
+    status: ok
+  - en: Votes
+    original: Водь
+    status: ok
+  - en: Vietnamese
+    original: Вьетнамцы
+    status: ok
+  - en: Gagauz
+    original: Гагаузы
+    status: ok
+  - en: Mountain Jews
+    original: Горские евреи
+    status: ok
+  - en: Greeks
+    original: Греки
+    status: ok
+  - en: Georgian Jews
+    original: Грузинские евреи
+    status: ok
+  - en: Georgians
+    original: Грузины
+    status: ok
+  - en: Dargins
+    original: Даргинцы
+    status: ok
+  - en: Dolgans
+    original: Долганы
+    status: ok
+  - en: Dungans
+    original: Дунгане
+    status: ok
+  - en: Jews
+    original: Евреи
+    status: ok
+  - en: Yazidis
+    original: Езиды
+    status: ok
+  - en: Izhorians
+    original: Ижорцы
+    status: ok
+  - en: Ingush
+    original: Ингуши
+    status: ok
+  - en: Indians
+    original: Индийцы
+    status: ok
+  - en: Spaniards
+    original: Испанцы
+    status: ok
+  - en: Italians
+    original: Итальянцы
+    status: ok
+  - en: Itelmens
+    original: Ительмены
+    status: ok
+  - en: Kabardians
+    original: Кабардинцы
+    status: ok
+  - en: Kazakhs
+    original: Казахи
+    status: ok
+  - en: Kalmyks
+    original: Калмыки
+    status: ok
+  - en: Kamchadals
+    original: Камчадалы
+    status: ok
+  - en: Karaims
+    original: Караимы
+    status: ok
+  - en: Karakalpaks
+    original: Каракалпаки
+    status: ok
+  - en: Karachays
+    original: Карачаевцы
+    status: ok
+  - en: Karelians
+    original: Карелы
+    status: ok
+  - en: Kereks
+    original: Кереки
+    status: ok
+  - en: Kets
+    original: Кеты
+    status: ok
+  - en: Kyrgyz
+    original: Киргизы
+    status: ok
+  - en: Chinese
+    original: Китайцы
+    status: ok
+  - en: Komi
+    original: Коми
+    status: ok
+  - en: Komi-Permyaks
+    original: Коми-пермяки
+    status: ok
+  - en: Koreans
+    original: Корейцы
+    status: ok
+  - en: Koryaks
+    original: Коряки
+    status: ok
+  - en: Crimean Tatars
+    original: Крымские татары
+    status: ok
+  - en: Krymchaks
+    original: Крымчаки
+    status: ok
+  - en: Cubans
+    original: Кубинцы
+    status: ok
+  - en: Kumandins
+    original: Кумандинцы
+    status: ok
+  - en: Kumyks
+    original: Кумыки
+    status: ok
+  - en: Kurds
+    original: Курды
+    status: ok
+  - en: Laks
+    original: Лакцы
+    status: ok
+  - en: Latvians
+    original: Латыши
+    status: ok
+  - en: Lezgins
+    original: Лезгины
+    status: ok
+  - en: Lithuanians
+    original: Литовцы
+    status: ok
+  - en: Nationality not stated on the census form
+    original: Лица, в переписных листах которых национальная принадлежность не указана
+    status: ok
+  - en: Macedonians
+    original: Македонцы
+    status: ok
+  - en: Mansi
+    original: Манси
+    status: ok
+  - en: Mari
+    original: Марийцы
+    status: ok
+  - en: Moldovans
+    original: Молдаване
+    status: ok
+  - en: Mongols
+    original: Монголы
+    status: ok
+  - en: Mordvins
+    original: Мордва
+    status: ok
+  - en: Nagaibaks
+    original: Нагайбаки
+    status: ok
+  - en: Nanai
+    original: Нанайцы
+    status: ok
+  - en: Nganasans
+    original: Нганасаны
+    status: ok
+  - en: Negidals
+    original: Негидальцы
+    status: ok
+  - en: Germans
+    original: Немцы
+    status: ok
+  - en: Nenets
+    original: Ненцы
+    status: ok
+  - en: No nationality
+    original: Нет национальной принадлежности
+    status: ok
+  - en: Nivkhs
+    original: Нивхи
+    status: ok
+  - en: Nogais
+    original: Ногайцы
+    status: ok
+  - en: Orochs
+    original: Орочи
+    status: ok
+  - en: Ossetians
+    original: Осетины
+    status: ok
+  - en: Pakistanis
+    original: Пакистанцы
+    status: ok
+  - en: Pamiris
+    original: Памирцы
+    status: needs_review
+  - en: Persians
+    original: Персы
+    status: ok
+  - en: Poles
+    original: Поляки
+    status: ok
+  - en: Romanians
+    original: Румыны
+    status: ok
+  - en: Rusyns
+    original: Русины
+    status: ok
+  - en: Russians
+    original: Русские
+    status: ok
+  - en: Rutuls
+    original: Рутульцы
+    status: ok
+  - en: Sami
+    original: Саамы
+    status: ok
+  - en: Selkups
+    original: Селькупы
+    status: ok
+  - en: Serbs
+    original: Сербы
+    status: ok
+  - en: Slovaks
+    original: Словаки
+    status: ok
+  - en: Slovenes
+    original: Словенцы
+    status: ok
+  - en: Soyots
+    original: Сойоты
+    status: ok
+  - en: Central Asian Jews
+    original: Среднеазиатские евреи
+    status: ok
+  - en: Tabasarans
+    original: Табасараны
+    status: ok
+  - en: Tajiks
+    original: Таджики
+    status: ok
+  - en: Taz
+    original: Тазы
+    status: needs_review
+  - en: Talysh
+    original: Талыши
+    status: ok
+  - en: Tatars
+    original: Татары
+    status: ok
+  - en: Tats
+    original: Таты
+    status: ok
+  - en: Teleuts
+    original: Телеуты
+    status: ok
+  - en: Tofalars
+    original: Тофалары
+    status: ok
+  - en: Tuvans
+    original: Тувинцы
+    status: ok
+  - en: Turks
+    original: Турки
+    status: ok
+  - en: Meskhetian Turks
+    original: Турки-месхетинцы
+    status: ok
+  - en: Turkmens
+    original: Туркмены
+    status: ok
+  - en: Udis
+    original: Удины
+    status: ok
+  - en: Udmurts
+    original: Удмурты
+    status: ok
+  - en: Udege
+    original: Удэгейцы
+    status: ok
+  - en: Uzbeks
+    original: Узбеки
+    status: ok
+  - en: Uyghurs
+    original: Уйгуры
+    status: ok
+  - en: Uilta
+    original: Уйльта
+    status: ok
+  - en: Other answers about nationality (not listed above)
+    original: Указавшие другие ответы о национальной принадлежности (не перечисленные выше)
+    status: ok
+  - en: Ukrainians
+    original: Украинцы
+    status: ok
+  - en: Ulchs
+    original: Ульчи
+    status: ok
+  - en: Finns
+    original: Финны
+    status: ok
+  - en: French
+    original: Французы
+    status: ok
+  - en: Khakas
+    original: Хакасы
+    status: ok
+  - en: Khanty
+    original: Ханты
+    status: ok
+  - en: Hemshin
+    original: Хемшилы
+    status: needs_review
+  - en: Croats
+    original: Хорваты
+    status: ok
+  - en: Tsakhurs
+    original: Цахуры
+    status: ok
+  - en: Roma
+    original: Цыгане
+    status: needs_review
+  - en: Central Asian Roma
+    original: Цыгане среднеазиатские
+    status: needs_review
+  - en: Circassians
+    original: Черкесы
+    status: ok
+  - en: Montenegrins
+    original: Черногорцы
+    status: ok
+  - en: Czechs
+    original: Чехи
+    status: ok
+  - en: Chechens
+    original: Чеченцы
+    status: ok
+  - en: Chuvans
+    original: Чуванцы
+    status: ok
+  - en: Chuvash
+    original: Чуваши
+    status: ok
+  - en: Chukchi
+    original: Чукчи
+    status: ok
+  - en: Chulyms
+    original: Чулымцы
+    status: ok
+  - en: Shapsugs
+    original: Шапсуги
+    status: ok
+  - en: Shors
+    original: Шорцы
+    status: ok
+  - en: Evenks
+    original: Эвенки
+    status: ok
+  - en: Evens
+    original: Эвены
+    status: ok
+  - en: Enets
+    original: Энцы
+    status: ok
+  - en: Eskimos (Yupik)
+    original: Эскимосы
+    status: needs_review
+  - en: Estonians
+    original: Эстонцы
+    status: ok
+  - en: Yukaghirs
+    original: Юкагиры
+    status: ok
+  - en: Yakuts (Sakha)
+    original: Якуты (саха)
+    status: ok
+  - en: Japanese
+    original: Японцы
+    status: ok
+  mother_tongue:
+  - en: Abaza
+    original: Абазинский
+    status: ok
+  - en: Abkhaz
+    original: Абхазский
+    status: ok
+  - en: Avar
+    original: Аварский
+    status: ok
+  - en: Aghul
+    original: Агульский
+    status: ok
+  - en: Adyghe
+    original: Адыгейский
+    status: ok
+  - en: Adyg
+    original: Адыгский
+    status: needs_review
+  - en: Azerbaijani
+    original: Азербайджанский
+    status: ok
+  - en: Albanian
+    original: Албанский
+    status: ok
+  - en: Aleut
+    original: Алеутский
+    status: ok
+  - en: Altai
+    original: Алтайский
+    status: ok
+  - en: Alyutor
+    original: Алюторский
+    status: ok
+  - en: Amharic
+    original: Амхарский
+    status: ok
+  - en: English
+    original: Английский
+    status: ok
+  - en: Andi
+    original: Андийский
+    status: ok
+  - en: Arabic
+    original: Арабский
+    status: ok
+  - en: Armenian
+    original: Армянский
+    status: ok
+  - en: Archi
+    original: Арчинский
+    status: ok
+  - en: Assyrian
+    original: Ассирийский
+    status: ok
+  - en: Akhvakh
+    original: Ахвахский
+    status: ok
+  - en: Bagvalal
+    original: Багвалинский
+    status: ok
+  - en: Bashkir
+    original: Башкирский
+    status: ok
+  - en: Bezhta
+    original: Бежтинский
+    status: ok
+  - en: Belarusian
+    original: Белорусский
+    status: ok
+  - en: Bengali
+    original: Бенгали
+    status: ok
+  - en: Burmese
+    original: Бирманский
+    status: ok
+  - en: Bulgarian
+    original: Болгарский
+    status: ok
+  - en: Botlikh
+    original: Ботлихский
+    status: ok
+  - en: Bulgar
+    original: Булгарский
+    status: needs_review
+  - en: Buryat
+    original: Бурятский
+    status: ok
+  - en: Hungarian
+    original: Венгерский
+    status: ok
+  - en: Veps
+    original: Вепсский
+    status: ok
+  - en: Votic
+    original: Водский
+    status: ok
+  - en: Vietnamese
+    original: Вьетнамский
+    status: ok
+  - en: Gagauz
+    original: Гагаузский
+    status: ok
+  - en: Hinukh
+    original: Гинухский
+    status: ok
+  - en: Godoberi
+    original: Годоберинский
+    status: ok
+  - en: Hill Mari
+    original: Горномарийский
+    status: ok
+  - en: Greek
+    original: Греческий
+    status: ok
+  - en: Georgian
+    original: Грузинский
+    status: ok
+  - en: Hunzib
+    original: Гунзибский
+    status: ok
+  - en: Dagestani
+    original: Дагестанский
+    status: needs_review
+  - en: Dargwa
+    original: Даргинский
+    status: ok
+  - en: Dari
+    original: Дари
+    status: ok
+  - en: Danish
+    original: Датский
+    status: ok
+  - en: Dolgan
+    original: Долганский
+    status: ok
+  - en: Dungan
+    original: Дунганский
+    status: ok
+  - en: Jewish
+    original: Еврейский
+    status: needs_review
+  - en: Hebrew
+    original: Иврит
+    status: ok
+  - en: Yiddish
+    original: Идиш
+    status: ok
+  - en: Izhorian
+    original: Ижорский
+    status: ok
+  - en: Ingush
+    original: Ингушский
+    status: ok
+  - en: Indonesian
+    original: Индонезийский
+    status: ok
+  - en: Irish
+    original: Ирландский
+    status: ok
+  - en: Icelandic
+    original: Исландский
+    status: ok
+  - en: Spanish
+    original: Испанский
+    status: ok
+  - en: Italian
+    original: Итальянский
+    status: ok
+  - en: Itelmen
+    original: Ительменский
+    status: ok
+  - en: Kabardino-Circassian
+    original: Кабардино-черкесский
+    status: ok
+  - en: Kazakh
+    original: Казахский
+    status: ok
+  - en: Kalmyk
+    original: Калмыцкий
+    status: ok
+  - en: Karaim
+    original: Караимский
+    status: ok
+  - en: Karakalpak
+    original: Каракалпакский
+    status: ok
+  - en: Karata
+    original: Каратинский
+    status: ok
+  - en: Karachay-Balkar
+    original: Карачаево-балкарский
+    status: ok
+  - en: Karelian
+    original: Карельский
+    status: ok
+  - en: Ket
+    original: Кетский
+    status: ok
+  - en: Kyrgyz
+    original: Киргизский
+    status: ok
+  - en: Chinese
+    original: Китайский
+    status: ok
+  - en: Komi
+    original: Коми
+    status: ok
+  - en: Komi-Permyak
+    original: Коми-пермяцкий
+    status: ok
+  - en: Korean
+    original: Корейский
+    status: ok
+  - en: Koryak
+    original: Корякский
+    status: ok
+  - en: Crimean Tatar
+    original: Крымскотатарский
+    status: ok
+  - en: Kumandin
+    original: Кумандинский
+    status: ok
+  - en: Kumyk
+    original: Кумыкский
+    status: ok
+  - en: Kurdish
+    original: Курдский
+    status: ok
+  - en: Lak
+    original: Лакский
+    status: ok
+  - en: Latin
+    original: Латинский
+    status: ok
+  - en: Latvian
+    original: Латышский
+    status: ok
+  - en: Lezgian
+    original: Лезгинский
+    status: ok
+  - en: Lithuanian
+    original: Литовский
+    status: ok
+  - en: Meadow-Eastern Mari
+    original: Лугово-восточный марийский
+    status: ok
+  - en: Macedonian
+    original: Македонский
+    status: ok
+  - en: Malay
+    original: Малайский
+    status: ok
+  - en: Mansi
+    original: Мансийский
+    status: ok
+  - en: Mari
+    original: Марийский
+    status: ok
+  - en: Mingrelian
+    original: Мегрельский
+    status: ok
+  - en: Moksha
+    original: Мокша-мордовский
+    status: ok
+  - en: Moldovan
+    original: Молдавский
+    status: ok
+  - en: Mongolian
+    original: Монгольский
+    status: ok
+  - en: Mordvin
+    original: Мордовский
+    status: ok
+  - en: Nanai
+    original: Нанайский
+    status: ok
+  - en: Nganasan
+    original: Нганасанский
+    status: ok
+  - en: Mother tongue not stated
+    original: Не указавшие родной язык
+    status: ok
+  - en: German
+    original: Немецкий
+    status: ok
+  - en: Nenets
+    original: Ненецкий
+    status: ok
+  - en: Nivkh
+    original: Нивхский
+    status: ok
+  - en: Dutch
+    original: Нидерландский
+    status: ok
+  - en: Nogai
+    original: Ногайский
+    status: ok
+  - en: Nogai-Karagash
+    original: Ногайско-карагашский
+    status: ok
+  - en: Norwegian
+    original: Норвежский
+    status: ok
+  - en: Oroch
+    original: Орочский
+    status: ok
+  - en: Ossetian
+    original: Осетинский
+    status: ok
+  - en: Persian
+    original: Персидский
+    status: ok
+  - en: Polish
+    original: Польский
+    status: ok
+  - en: Portuguese
+    original: Португальский
+    status: ok
+  - en: Pashto
+    original: Пушту
+    status: ok
+  - en: Romanian
+    original: Румынский
+    status: ok
+  - en: Rusyn
+    original: Русинский
+    status: ok
+  - en: Russian
+    original: Русский
+    status: ok
+  - en: Russian Sign Language
+    original: Русский жестовый язык глухих
+    status: ok
+  - en: Rutul
+    original: Рутульский
+    status: ok
+  - en: Sami
+    original: Саамский
+    status: ok
+  - en: Selkup
+    original: Селькупский
+    status: ok
+  - en: Serbo-Croatian
+    original: Сербскохорватский
+    status: ok
+  - en: Slovak
+    original: Словацкий
+    status: ok
+  - en: Slovene
+    original: Словенский
+    status: ok
+  - en: Old Church Slavonic
+    original: Старославянский
+    status: ok
+  - en: Swahili
+    original: Суахили
+    status: ok
+  - en: Tabasaran
+    original: Табасаранский
+    status: ok
+  - en: Tajik
+    original: Таджикский
+    status: ok
+  - en: Thai
+    original: Тайский
+    status: ok
+  - en: Talysh
+    original: Талышский
+    status: ok
+  - en: Tamil
+    original: Тамильский
+    status: ok
+  - en: Tatar
+    original: Татарский
+    status: ok
+  - en: Tat
+    original: Татский
+    status: ok
+  - en: Teleut
+    original: Телеутский
+    status: ok
+  - en: Tibetan
+    original: Тибетский
+    status: ok
+  - en: Tindi
+    original: Тиндальский
+    status: ok
+  - en: Tofalar
+    original: Тофаларский
+    status: ok
+  - en: Tubalar
+    original: Тубаларский
+    status: ok
+  - en: Tuvan
+    original: Тувинский
+    status: ok
+  - en: Turkish
+    original: Турецкий
+    status: ok
+  - en: Turkmen
+    original: Туркменский
+    status: ok
+  - en: Turkic
+    original: Тюркский
+    status: needs_review
+  - en: Udi
+    original: Удинский
+    status: ok
+  - en: Udmurt
+    original: Удмуртский
+    status: ok
+  - en: Udege
+    original: Удэгейский
+    status: ok
+  - en: Uzbek
+    original: Узбекский
+    status: ok
+  - en: Uyghur
+    original: Уйгурский
+    status: ok
+  - en: Uilta
+    original: Уйльта
+    status: ok
+  - en: Other answers
+    original: Указавшие другие ответы
+    status: ok
+  - en: Ukrainian
+    original: Украинский
+    status: ok
+  - en: Ulch
+    original: Ульчский
+    status: ok
+  - en: Urdu
+    original: Урду
+    status: ok
+  - en: Finnish
+    original: Финский
+    status: ok
+  - en: French
+    original: Французский
+    status: ok
+  - en: Khakas
+    original: Хакасский
+    status: ok
+  - en: Khanty
+    original: Хантыйский
+    status: ok
+  - en: Khwarshi
+    original: Хваршинский
+    status: ok
+  - en: Hindi
+    original: Хинди
+    status: ok
+  - en: Tsakhur
+    original: Цахурский
+    status: ok
+  - en: Tsez
+    original: Цезский
+    status: ok
+  - en: Romani
+    original: Цыганский
+    status: ok
+  - en: Chamalal
+    original: Чамалинский
+    status: ok
+  - en: Chelkan
+    original: Челканский
+    status: ok
+  - en: Chechen
+    original: Чеченский
+    status: ok
+  - en: Czech
+    original: Чешский
+    status: ok
+  - en: Chuvash
+    original: Чувашский
+    status: ok
+  - en: Chukchi
+    original: Чукотский
+    status: ok
+  - en: Swedish
+    original: Шведский
+    status: ok
+  - en: Shor
+    original: Шорский
+    status: ok
+  - en: Evenki
+    original: Эвенкийский
+    status: ok
+  - en: Even
+    original: Эвенский
+    status: ok
+  - en: Enets
+    original: Энецкий
+    status: ok
+  - en: Erzya
+    original: Эрзя-мордовский
+    status: ok
+  - en: Eskimo (Yupik)
+    original: Эскимосский
+    status: needs_review
+  - en: Estonian
+    original: Эстонский
+    status: ok
+  - en: Yukaghir
+    original: Юкагирский
+    status: ok
+  - en: Yurt Tatar
+    original: Юртовско-татарский
+    status: ok
+  - en: Yakut (Sakha)
+    original: Якутский
+    status: ok
+  - en: Japanese
+    original: Японский
+    status: ok
 san_marino/statistica_cittadinanza:
   citizenship_country:
   - en: Other
