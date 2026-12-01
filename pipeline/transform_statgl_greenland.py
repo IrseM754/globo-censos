@@ -72,12 +72,8 @@ def cells(ds: dict) -> tuple[list, list, dict, int]:
     return places, units, out, year
 
 
-def main() -> int:
-    files = sorted(RAW.glob("BEXST8G_*.json"))
-    if not files:
-        print(f"Missing extract in {RAW}; run pipeline/download_statgl_greenland.py first")
-        return 1
-    ds = json.loads(files[-1].read_bytes().decode("utf-8-sig"))
+def transform(ds: dict, source_id: str = SOURCE_ID) -> tuple[pd.DataFrame, float, int, int]:
+    """One extract -> (common-format rows, Greenland's total, year, number of places of birth)."""
     places, units, val, year = cells(ds)
     if places[0][1] != "Total" or units[0][1] != "Total":
         raise ValueError("first place of birth / unit is not the total")
@@ -94,14 +90,23 @@ def main() -> int:
         sums += total
         rows += [{"region_id": rid[name], "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": year,
                   "layer": LAYER, "variable": VARIABLE, "category": pname, "value": v, "share": v / total,
-                  "source_id": SOURCE_ID} for pname, v in items]
+                  "source_id": source_id} for pname, v in items]
     country = val[units[0][0], places[0][0]]
     if sums != country:
         raise ValueError(f"units add up to {sums}, Greenland {country}")
-    df = pd.DataFrame(rows, columns=schema.COLUMNS)
+    return pd.DataFrame(rows, columns=schema.COLUMNS), country, year, len(places) - 1
+
+
+def main() -> int:
+    files = sorted(RAW.glob("BEXST8G_*.json"))
+    if not files:
+        print(f"Missing extract in {RAW}; run pipeline/download_statgl_greenland.py first")
+        return 1
+    ds = json.loads(files[-1].read_bytes().decode("utf-8-sig"))
+    df, country, year, n_places = transform(ds)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
-    print(f"Greenland {country:.0f} on 1 January {year}, {len(places) - 1} places of birth")
+    print(f"Greenland {country:.0f} on 1 January {year}, {n_places} places of birth")
     print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions)")
     return 0
 
