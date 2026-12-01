@@ -1061,6 +1061,34 @@
    "unranked": []
   }
  },
+ "osterreich/statistik_austria_bevstand_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Österreich"
+   ],
+   "neutral": [
+    "Staatenlos, ungeklärt, unbekannt",
+    "ungeklärt",
+    "unbekannt",
+    "Unbekannt"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Österreich"
+   ],
+   "neutral": [
+    "unbekannt",
+    "Unbekannt"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "polska/udsc_statuses": {
   "residence_permit_citizenship_country": {
    "foreign_only": true,

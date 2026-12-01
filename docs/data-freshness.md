@@ -31,11 +31,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AM | Nationality | **main** | `citizenship_country` | 2022 | census | marz (10) | `armenia/armstat_census2022` |
 | AM | Religion | **main** | `religion` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
 | AT | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
+| AT | Country of birth | **main** | `country_of_birth` | 2011–2021 | register-based census or annual register-based statistics (Statistik Austria), 31 Oct | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_bevstand_timeline` |
 | AT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
-| AT | Country of birth | *variant* | `country_of_birth` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | AT | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
+| AT | Nationality | **main** | `citizenship_country` | 2011–2021 | register-based census or annual register-based statistics (Statistik Austria), 31 Oct | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_bevstand_timeline` |
 | AT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21ctz_r3` |
-| AT | Nationality | *variant* | `citizenship_country` | 2006–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
+| AT | Nationality | *variant* | `citizenship_country` | 2006 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | BA | Country of birth | **main** | `place_of_birth` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Ethnicity | **main** | `ethnicity` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Language | **main** | `mother_tongue` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |

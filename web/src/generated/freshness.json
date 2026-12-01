@@ -113,6 +113,13 @@
      "variable": "country_of_birth",
      "source_id": "osterreich/statistik_austria_bevstand",
      "levels": "LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "register-based census or annual register-based statistics (Statistik Austria), 31 Oct",
+     "variable": "country_of_birth",
+     "source_id": "osterreich/statistik_austria_bevstand_timeline",
+     "levels": "NUTS0 (1), NUTS2 (9)"
     }
    ],
    "nationality": [
@@ -122,6 +129,13 @@
      "variable": "citizenship_country",
      "source_id": "osterreich/statistik_austria_bevstand",
      "levels": "LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35)"
+    },
+    {
+     "years": "2011–2021",
+     "kind": "register-based census or annual register-based statistics (Statistik Austria), 31 Oct",
+     "variable": "citizenship_country",
+     "source_id": "osterreich/statistik_austria_bevstand_timeline",
+     "levels": "NUTS0 (1), NUTS2 (9)"
     }
    ]
   },

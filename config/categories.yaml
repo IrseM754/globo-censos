@@ -30635,6 +30635,609 @@ osterreich/statistik_austria_bevstand:
   - en: Austria
     original: Österreich
     status: ok
+osterreich/statistik_austria_bevstand_timeline:
+  citizenship_country:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Africa (not listed separately)
+    original: Afrika (sonstige)
+    status: ok
+  - en: Albania
+    original: Albanien
+    status: ok
+  - en: Algeria
+    original: Algerien
+    status: ok
+  - en: America (not listed separately)
+    original: Amerika (sonstige)
+    status: ok
+  - en: Armenia
+    original: Armenien
+    status: ok
+  - en: Azerbaijan
+    original: Aserbaidschan
+    status: ok
+  - en: Asia (not listed separately)
+    original: Asien (sonstige)
+    status: ok
+  - en: Australia
+    original: Australien
+    status: ok
+  - en: Bangladesh
+    original: Bangladesch
+    status: ok
+  - en: Belgium
+    original: Belgien
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnien und Herzegowina
+    status: ok
+  - en: Brazil
+    original: Brasilien
+    status: ok
+  - en: Bulgaria
+    original: Bulgarien
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Germany
+    original: Deutschland
+    status: ok
+  - en: Dominican Republic
+    original: Dominikanische Republik
+    status: ok
+  - en: Denmark
+    original: Dänemark
+    status: ok
+  - en: EFTA states and United Kingdom (not listed separately)
+    original: EFTA-Staaten2 und Vereinigtes Königreich (sonstige)
+    status: ok
+  - en: Estonia
+    original: Estland
+    status: ok
+  - en: Finland
+    original: Finnland
+    status: ok
+  - en: France
+    original: Frankreich
+    status: ok
+  - en: Georgia
+    original: Georgien
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griechenland
+    status: ok
+  - en: India
+    original: Indien
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Ireland
+    original: Irland
+    status: ok
+  - en: Iceland
+    original: Island
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italien
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Kazakhstan
+    original: Kasachstan
+    status: ok
+  - en: Colombia
+    original: Kolumbien
+    status: ok
+  - en: Republic of Korea
+    original: Korea - Republik (Süd-)
+    status: ok
+  - en: Kosovo*
+    original: Kosovo
+    status: ok
+  - en: Croatia
+    original: Kroatien
+    status: ok
+  - en: Latin America (not listed separately)
+    original: Lateinamerika (sonstige)
+    status: ok
+  - en: Latvia
+    original: Lettland
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Litauen
+    status: ok
+  - en: Luxembourg
+    original: Luxemburg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: North Macedonia
+    original: Mazedonien
+    status: ok
+  - en: Mexico
+    original: Mexiko
+    status: ok
+  - en: Moldova
+    original: Moldau
+    status: ok
+  - en: Mongolia
+    original: Mongolei
+    status: ok
+  - en: Montenegro
+    original: Montenegro
+    status: ok
+  - en: Netherlands
+    original: Niederlande
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Macedonia
+    original: Nordmazedonien
+    status: ok
+  - en: Norway
+    original: Norwegen
+    status: ok
+  - en: Oceania (not listed separately)
+    original: Ozeanien (sonstige)
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Philippines
+    original: Philippinen
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Russia
+    original: Russische Föderation
+    status: ok
+  - en: Sweden
+    original: Schweden
+    status: ok
+  - en: Switzerland
+    original: Schweiz
+    status: ok
+  - en: Switzerland, EEA (incl. associated small states) (not listed separately)
+    original: Schweiz, EWR (inkl. assoziierte Kleinstaaten) (sonstige)
+    status: ok
+  - en: Serbia
+    original: Serbien
+    status: ok
+  - en: Slovakia
+    original: Slowakei
+    status: ok
+  - en: Slovenia
+    original: Slowenien
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: Spain
+    original: Spanien
+    status: ok
+  - en: Stateless, unclear, unknown
+    original: Staatenlos, ungeklärt, unbekannt
+    status: ok
+  - en: Syria
+    original: Syrien
+    status: ok
+  - en: Republic of Korea
+    original: Südkorea
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Czechia
+    original: Tschechien
+    status: ok
+  - en: Czechia
+    original: Tschechische Republik
+    status: ok
+  - en: Tunisia
+    original: Tunesien
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: United States
+    original: Vereinigte Staaten
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich3
+    status: ok
+  - en: Viet Nam
+    original: Vietnam
+    status: ok
+  - en: Belarus
+    original: Weissrussland
+    status: ok
+  - en: Belarus
+    original: Weißrussland
+    status: ok
+  - en: Cyprus
+    original: Zypern
+    status: ok
+  - en: Former Yugoslavia (excluding Slovenia), not clearly attributable
+    original: nicht eindeutig zuordenbar 2
+    status: ok
+  - en: Stateless
+    original: staatenlos
+    status: ok
+  - en: Unknown
+    original: unbekannt
+    status: ok
+  - en: Unclear
+    original: ungeklärt
+    status: ok
+  - en: Egypt
+    original: Ägypten
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
+  country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Africa (not listed separately)
+    original: Afrika (sonstige)
+    status: ok
+  - en: Albania
+    original: Albanien
+    status: ok
+  - en: Algeria
+    original: Algerien
+    status: ok
+  - en: America (not listed separately)
+    original: Amerika (sonstige)
+    status: ok
+  - en: Argentina
+    original: Argentinien
+    status: ok
+  - en: Armenia
+    original: Armenien
+    status: ok
+  - en: Azerbaijan
+    original: Aserbaidschan
+    status: ok
+  - en: Asia (not listed separately)
+    original: Asien (sonstige)
+    status: ok
+  - en: Australia
+    original: Australien
+    status: ok
+  - en: Bangladesh
+    original: Bangladesch
+    status: ok
+  - en: Belgium
+    original: Belgien
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnien und Herzegowina
+    status: ok
+  - en: Brazil
+    original: Brasilien
+    status: ok
+  - en: Bulgaria
+    original: Bulgarien
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Germany
+    original: Deutschland
+    status: ok
+  - en: Dominican Republic
+    original: Dominikanische Republik
+    status: ok
+  - en: Denmark
+    original: Dänemark
+    status: ok
+  - en: EFTA states and United Kingdom (not listed separately)
+    original: EFTA-Staaten2 und Vereinigtes Königreich (sonstige)
+    status: ok
+  - en: Estonia
+    original: Estland
+    status: ok
+  - en: Finland
+    original: Finnland
+    status: ok
+  - en: France
+    original: Frankreich
+    status: ok
+  - en: Georgia
+    original: Georgien
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griechenland
+    status: ok
+  - en: India
+    original: Indien
+    status: ok
+  - en: Indonesia
+    original: Indonesien
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Ireland
+    original: Irland
+    status: ok
+  - en: Iceland
+    original: Island
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italien
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Jordan
+    original: Jordanien
+    status: ok
+  - en: Canada
+    original: Kanada
+    status: ok
+  - en: Kazakhstan
+    original: Kasachstan
+    status: ok
+  - en: Kenya
+    original: Kenia
+    status: ok
+  - en: Kyrgyzstan
+    original: Kirgisistan
+    status: ok
+  - en: Colombia
+    original: Kolumbien
+    status: ok
+  - en: Republic of Korea
+    original: Korea, Republik (Süd-)
+    status: ok
+  - en: Kosovo*
+    original: Kosovo
+    status: ok
+  - en: Croatia
+    original: Kroatien
+    status: ok
+  - en: Cuba
+    original: Kuba
+    status: ok
+  - en: Latin America (not listed separately)
+    original: Lateinamerika (sonstige)
+    status: ok
+  - en: Latvia
+    original: Lettland
+    status: ok
+  - en: Lebanon
+    original: Libanon
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Litauen
+    status: ok
+  - en: Luxembourg
+    original: Luxemburg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: North Macedonia
+    original: Mazedonien
+    status: ok
+  - en: Mexico
+    original: Mexiko
+    status: ok
+  - en: Moldova
+    original: Moldau
+    status: ok
+  - en: Mongolia
+    original: Mongolei
+    status: ok
+  - en: Montenegro
+    original: Montenegro
+    status: ok
+  - en: Netherlands
+    original: Niederlande
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North America (not listed separately)
+    original: Nordamerika (sonstige)
+    status: ok
+  - en: North Macedonia
+    original: Nordmazedonien
+    status: ok
+  - en: Norway
+    original: Norwegen
+    status: ok
+  - en: Oceania (not listed separately)
+    original: Ozeanien (sonstige)
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Philippines
+    original: Philippinen
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Russia
+    original: Russische Föderation
+    status: ok
+  - en: Sweden
+    original: Schweden
+    status: ok
+  - en: Switzerland
+    original: Schweiz
+    status: ok
+  - en: Switzerland, EEA (not listed separately)
+    original: Schweiz, EWR 2 (sonstige)
+    status: ok
+  - en: Switzerland, EEA states (not listed separately)
+    original: Schweiz, EWR-Staaten2 (sonstige)
+    status: ok
+  - en: Serbia
+    original: Serbien
+    status: ok
+  - en: Slovakia
+    original: Slowakei
+    status: ok
+  - en: Slovenia
+    original: Slowenien
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: Spain
+    original: Spanien
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Syria
+    original: Syrien
+    status: ok
+  - en: South Africa
+    original: Südafrika
+    status: ok
+  - en: Republic of Korea
+    original: Südkorea
+    status: ok
+  - en: Taiwan
+    original: Taiwan
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Czechia
+    original: Tschechien
+    status: ok
+  - en: Czechia
+    original: Tschechische Republik
+    status: ok
+  - en: Tunisia
+    original: Tunesien
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Unknown
+    original: Unbekannt
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: Uzbekistan
+    original: Usbekistan
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: United States
+    original: Vereinigte Staaten
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich3
+    status: ok
+  - en: Viet Nam
+    original: Vietnam
+    status: ok
+  - en: Belarus
+    original: Weissrussland
+    status: ok
+  - en: Belarus
+    original: Weißrussland
+    status: ok
+  - en: Cyprus
+    original: Zypern
+    status: ok
+  - en: Former Yugoslavia (excluding Slovenia), not clearly attributable
+    original: nicht eindeutig zuordenbar 3
+    status: ok
+  - en: Egypt
+    original: Ägypten
+    status: ok
+  - en: Ethiopia
+    original: Äthiopien
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

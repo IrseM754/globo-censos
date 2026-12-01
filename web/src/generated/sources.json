@@ -898,7 +898,7 @@
    "downloaded": "2026-12-01",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -943,7 +943,7 @@
    "downloaded": "2026-12-01",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth"
    ],
@@ -1265,7 +1265,7 @@
    "title": "Hagstofa Íslands (Statistics Iceland) — population by citizenship and by country of birth, older years",
    "downloaded": "2026-12-01",
    "licence": "as ../hagstofa/SOURCE.md. Raw files versioned.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1772,6 +1772,29 @@
    "boundary_versions": [
     "ATMERGE2026",
     "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "osterreich/statistik_austria_bevstand_timeline",
+   "title": "Statistik Austria — population by detailed citizenship / country of birth, sex and Bundesland, since 2011",
+   "downloaded": "2026-12-01",
+   "licence": "Statistik Austria, CC BY 4.0 (as ../statistik_austria_bevstand/SOURCE.md); Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2011",
+    "2016",
+    "2021"
+   ],
+   "boundary_versions": [
     "NUTS2024"
    ]
   },

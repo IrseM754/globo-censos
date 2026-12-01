@@ -171,6 +171,7 @@
   "sourcekind.danmark/dst_folk1c": "population register (Statistics Denmark), 1 Oct {year}",
   "sourcekind.danmark/dst_bef5": "population register (Statistics Denmark), 1 Jan {year}",
   "sourcekind.osterreich/statistik_austria_bevstand": "population register (Statistik Austria), 1 Jan {year}",
+  "sourcekind.osterreich/statistik_austria_bevstand_timeline": "register-based census or annual register-based statistics (Statistik Austria), 31 Oct {year}",
   "sourcekind.portugal/ine_estimativas": "official population estimate (INE), 31 Dec {year}",
   "sourcekind.eslovenia/surs_foreigners": "population register, 1 Jan {year}, foreign residents only",
   "sourcekind.cesko/czso_cizinci": "register of foreigners (ČSÚ / Ministry of the Interior), 31 Dec {year}, foreign residents only",

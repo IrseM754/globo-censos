@@ -122,3 +122,18 @@ def test_iceland():
     df, _ = isl.transform()
     d = _check(df, [2001, 2006, 2011, 2016, 2021], "island/")
     assert set(d["region_id"]) == {"IS", "IS00", "IS001", "IS002"}
+
+
+import transform_statistik_austria_timeline as at  # noqa: E402
+
+
+@pytest.mark.skipif(not (at.RAW / "Bev_Gebland_Geschl_Bundesl_seit_2011.ods").is_file(),
+                    reason="run download_statistik_austria_timeline.py")
+def test_austria():
+    df, labels = at.transform()
+    d = _check(df, [2011, 2016, 2021], "osterreich/")
+    states = {f"AT{i}" for i in (11, 12, 13, 21, 22, 31, 32, 33, 34)}
+    assert set(d["region_id"]) == {"AT"} | states
+    birth21 = d[(d["variable"] == "country_of_birth") & (d["year"] == 2021)]
+    assert "AT32" not in set(birth21["region_id"])   # a "." cell in Salzburg's column
+    assert "Österreich" in labels["citizenship_country"]
