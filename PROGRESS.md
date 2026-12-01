@@ -1466,3 +1466,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - El registro de la sesión de las 01:34 no llegó a hacer commit (quedó en la copia de trabajo `.night-wt`, mezclado en PROGRESS.md con las notas sin commit de la sesión interactiva): se hace commit aquí, junto con esta entrada, desde esa copia de trabajo para no arrastrar los cambios de la sesión interactiva.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503. Rusia (Internet Archive) no se reintenta hasta el 2 dic.
 - Estado: **no queda ninguna `[ ]` libre** (mismas bloqueadas/atascadas que en la sesión de las 00:04).
+
+### 2026-12-01 23:05 → 23:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 30 nov 23:57); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). La sesión interactiva tiene en el índice, sin commit, la línea temporal de Portugal 2011, Croacia 2011 y Hungría 2011/2001 (Q84 fase 2) más `config/`, `web/src/` y Feroe sin seguimiento: no tocados; este registro se hace commit con un índice temporal y se añade también a la versión preparada de PROGRESS.md para no pisarla.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` sigue en 503. Rusia (Internet Archive) no se reintenta hasta el 2 dic.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Rusia Archive, Rusia censo 2021 y Andorra geometría ATASCADAS).
