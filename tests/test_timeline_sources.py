@@ -10,6 +10,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
 import schema  # noqa: E402
 import transform_acs_timeline as us  # noqa: E402
 import transform_dst_denmark_timeline as dk  # noqa: E402
+import transform_ksh_hungary_timeline as hu  # noqa: E402
+import transform_dzs_croatia_census2011_timeline as hr  # noqa: E402
+import transform_ine_portugal_census2011_timeline as pt  # noqa: E402
 import transform_scb_sweden_timeline as se  # noqa: E402
 
 
@@ -222,3 +225,35 @@ def test_usa_acs():
     assert not any(r.startswith("09") for y in have.index for r in have[y])   # Connecticut planning regions (2022)
     assert d.loc[d["level"] == "state", "region_id"].nunique() == 52
     assert "foreign_born_place_of_birth" not in set(d["variable"])
+
+
+@pytest.mark.skipif(not (pt.RAW / "0006351.PT.json").is_file(), reason="run download_ine_portugal_census2011_timeline.py")
+def test_portugal_census2011():
+    df, labels = pt.transform()
+    d = _check(df, [2011], "portugal/")
+    assert set(d["level"]) == {"NUTS3", "NUTS2", "NUTS0"}                 # parishes reorganised in 2013
+    assert d.loc[d["level"] == "NUTS3", "region_id"].nunique() == 26
+    nat = d[(d["region_id"] == "PT") & (d["variable"] == "citizenship_country")]
+    assert {"Portugal", "Dupla nacionalidade portuguesa e outra", "Outros países"} <= set(nat["category"])
+    assert "Estrangeira" not in set(nat["category"])                       # group of the foreign countries
+    assert set(labels) == {"religion", "citizenship_country", "country_of_birth"}
+
+
+@pytest.mark.skipif(not (hr.RAW / "h01_01_04_RH.html").is_file(), reason="run download_dzs_croatia_census2011_timeline.py")
+def test_croatia_census2011():
+    df, labels = hr.transform()
+    d = _check(df, [2011], "hrvatska/")
+    assert d.groupby("variable")["region_id"].nunique().eq(22).all()      # Croatia + 21 counties
+    cit = set(d.loc[d["variable"] == "citizenship", "category"])
+    assert "Hrvatsko, svega" in cit and not any(c.lower().startswith("od toga") for c in cit)
+    assert labels["ethnicity"]["Hrvati"] == "Croats"
+
+
+@pytest.mark.skipif(not (hu.RAW / "WBS003_EG_2001.json").is_file(), reason="run download_ksh_hungary_timeline.py")
+def test_hungary():
+    df, labels = hu.transform()
+    d = _check(df, [2001, 2011], "magyarorszag/")
+    counts = d.groupby(["year", "variable", "level"])["region_id"].nunique()
+    assert counts.xs("NUTS3", level="level").eq(20).all()
+    assert counts.xs("LAU", level="level").eq(3155).all()                 # today's settlements in both years
+    assert set(labels) == {"religion", "ethnicity", "mother_tongue", "language_at_home"}

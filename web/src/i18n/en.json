@@ -168,6 +168,8 @@
   "sourcekind.danmark/dst_folk1b": "population register (Statistics Denmark), 1 Oct {year}",
   "sourcekind.liechtenstein/statistik_census2020": "census, 31 Dec {year}",
   "sourcekind.portugal/ine_census2021_religion": "census {year}",
+  "sourcekind.portugal/ine_census2011_timeline": "census {year}",
+  "sourcekind.hrvatska/dzs_census2011_timeline": "census {year}",
   "sourcekind.island/hagstofa_religion": "population register (Statistics Iceland), 1 Jan {year}",
   "sourcekind.danmark/dst_folk1c": "population register (Statistics Denmark), 1 Oct {year}",
   "sourcekind.danmark/dst_bef5": "population register (Statistics Denmark), 1 Jan {year}",

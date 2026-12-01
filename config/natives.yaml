@@ -209,8 +209,11 @@ sources:
     citizenship_country: {native: ["Österreich"], neutral: ["unbekannt, ungeklärt, staatenlos"]}
     country_of_birth: {native: ["Österreich"], neutral: ["unbekannt"]}
   osterreich/statistik_austria_bevstand_timeline:   # older years for the timeline (Q84), Bundesländer, 31 Oct
-    citizenship_country: {native: ["Österreich"], neutral: ["Staatenlos, ungeklärt, unbekannt", "ungeklärt", "unbekannt", "Unbekannt"]}
-    country_of_birth: {native: ["Österreich"], neutral: ["unbekannt", "Unbekannt"]}
+    citizenship_country: {native: ["Österreich"], neutral: ["Staatenlos, ungeklärt, unbekannt", "ungeklärt", "unbekannt"]}
+    country_of_birth: {native: ["Österreich"], neutral: ["Unbekannt"]}
+  portugal/ine_census2011_timeline:   # INE census 2011 by municipality (timeline, Q84); no newest edition of its own
+    citizenship_country: {native: ["Portugal", "Dupla nacionalidade portuguesa e outra"]}
+    country_of_birth: {native: ["Portugal"]}
   portugal/ine_estimativas:   # INE annual estimates of resident population, 31 Dec 2025 (Q58)
     citizenship_country: {native: ["Portugal"], neutral: ["Desconhecido"]}
     country_of_birth_group: {native: ["Portugal"], neutral: ["Desconhecido"]}   # indicator 0006031 (Q66)
@@ -308,6 +311,8 @@ sources:
         - "Alt judet: Rural"
         - "Alt judet: Urban"
   hrvatska/dzs_census2021:
+    citizenship: {native: ["Hrvatsko, svega"]}
+  hrvatska/dzs_census2011_timeline:   # census 2011 by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
   crna_gora/monstat_census2023:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}

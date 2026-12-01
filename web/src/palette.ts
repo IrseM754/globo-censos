@@ -37,7 +37,8 @@ const NATIVES = natives as Record<string, Record<string, { native: string[]; par
  */
 function isAbroad(modeKey: string, category: string, sourceId: string | undefined): boolean {
   if (!sourceId || !PALETTE.modes[modeKey]?.abroad_colors?.[category]) return false;
-  const spec = NATIVES[baseSource(sourceId)]?.[modeVariable(modeKey)];
+  // older years whose source has no newest edition of its own keep their native list under their own id
+  const spec = (NATIVES[baseSource(sourceId)] ?? NATIVES[sourceId])?.[modeVariable(modeKey)];
   if (!spec) return false;
   return !spec.native.includes(category) && !(spec.partly_native ?? []).includes(category);
 }

@@ -32,7 +32,9 @@ interface NativeSpec {
 const NATIVES = natives as Record<string, Record<string, NativeSpec>>;
 
 export function nativeSpec(sourceId: string | undefined, modeKey: string): NativeSpec | undefined {
-  return sourceId ? NATIVES[baseSource(sourceId)]?.[modeVariable(modeKey)] : undefined;
+  // older years whose source has no newest edition of its own (e.g. Portugal's 2011 census) keep their native list
+  // under their own id
+  return sourceId ? (NATIVES[baseSource(sourceId)] ?? NATIVES[sourceId])?.[modeVariable(modeKey)] : undefined;
 }
 
 /** Whether a payload is a foreign-only table that can be ranked over a known total population. */

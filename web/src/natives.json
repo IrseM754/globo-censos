@@ -786,6 +786,17 @@
    "unranked": []
   }
  },
+ "hrvatska/dzs_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Hrvatsko, svega"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "hrvatska/dzs_census2021": {
   "citizenship": {
    "foreign_only": false,
@@ -1166,8 +1177,7 @@
    "neutral": [
     "Staatenlos, ungeklärt, unbekannt",
     "ungeklärt",
-    "unbekannt",
-    "Unbekannt"
+    "unbekannt"
    ],
    "partly_native": [],
    "unranked": []
@@ -1178,7 +1188,6 @@
     "Österreich"
    ],
    "neutral": [
-    "unbekannt",
     "Unbekannt"
    ],
    "partly_native": [],
@@ -1189,6 +1198,27 @@
   "residence_permit_citizenship_country": {
    "foreign_only": true,
    "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "portugal/ine_census2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Portugal",
+    "Dupla nacionalidade portuguesa e outra"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Portugal"
+   ],
    "neutral": [],
    "partly_native": [],
    "unranked": []
