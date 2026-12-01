@@ -1,0 +1,7607 @@
+[
+{
+"ID": 7,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17475415
+},
+{
+"ID": 72,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 586937
+},
+{
+"ID": 85,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 651435
+},
+{
+"ID": 98,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 494771
+},
+{
+"ID": 111,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1166533
+},
+{
+"ID": 124,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 428226
+},
+{
+"ID": 137,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2096603
+},
+{
+"ID": 150,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1361153
+},
+{
+"ID": 163,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2888486
+},
+{
+"ID": 176,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3726050
+},
+{
+"ID": 189,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 385400
+},
+{
+"ID": 202,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2573949
+},
+{
+"ID": 215,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "T001059",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1115872
+},
+{
+"ID": 6286,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16272450
+},
+{
+"ID": 6351,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 555162
+},
+{
+"ID": 6364,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 633725
+},
+{
+"ID": 6377,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 483015
+},
+{
+"ID": 6390,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1124272
+},
+{
+"ID": 6403,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 395996
+},
+{
+"ID": 6416,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2014464
+},
+{
+"ID": 6429,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1287066
+},
+{
+"ID": 6442,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2587099
+},
+{
+"ID": 6455,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3389113
+},
+{
+"ID": 6468,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 358543
+},
+{
+"ID": 6481,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2406370
+},
+{
+"ID": 6494,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9267",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1037625
+},
+{
+"ID": 12565,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1202965
+},
+{
+"ID": 12630,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 31775
+},
+{
+"ID": 12643,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17710
+},
+{
+"ID": 12656,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11756
+},
+{
+"ID": 12669,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 42261
+},
+{
+"ID": 12682,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 32230
+},
+{
+"ID": 12695,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 82139
+},
+{
+"ID": 12708,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 74087
+},
+{
+"ID": 12721,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 301387
+},
+{
+"ID": 12734,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 336937
+},
+{
+"ID": 12747,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 26857
+},
+{
+"ID": 12760,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 167579
+},
+{
+"ID": 12773,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9489",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 78247
+},
+{
+"ID": 18844,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 685575
+},
+{
+"ID": 18909,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17335
+},
+{
+"ID": 18922,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7737
+},
+{
+"ID": 18935,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4483
+},
+{
+"ID": 18948,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 19035
+},
+{
+"ID": 18961,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16573
+},
+{
+"ID": 18974,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 39967
+},
+{
+"ID": 18987,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 34907
+},
+{
+"ID": 19000,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 170274
+},
+{
+"ID": 19013,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 198048
+},
+{
+"ID": 19026,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 20627
+},
+{
+"ID": 19039,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 102159
+},
+{
+"ID": 19052,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9272",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 54430
+},
+{
+"ID": 25123,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 481123
+},
+{
+"ID": 25188,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 13119
+},
+{
+"ID": 25201,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8574
+},
+{
+"ID": 25214,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6134
+},
+{
+"ID": 25227,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 21048
+},
+{
+"ID": 25240,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14475
+},
+{
+"ID": 25253,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 38446
+},
+{
+"ID": 25266,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 36183
+},
+{
+"ID": 25279,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 125956
+},
+{
+"ID": 25292,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 129705
+},
+{
+"ID": 25305,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5540
+},
+{
+"ID": 25318,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 60470
+},
+{
+"ID": 25331,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9515",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 21473
+},
+{
+"ID": 31402,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 70751
+},
+{
+"ID": 31467,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2787
+},
+{
+"ID": 31480,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2597
+},
+{
+"ID": 31493,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1708
+},
+{
+"ID": 31506,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3386
+},
+{
+"ID": 31519,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2274
+},
+{
+"ID": 31532,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6593
+},
+{
+"ID": 31545,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4511
+},
+{
+"ID": 31558,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16913
+},
+{
+"ID": 31571,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16569
+},
+{
+"ID": 31584,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1335
+},
+{
+"ID": 31597,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8739
+},
+{
+"ID": 31610,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9517",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3339
+},
+{
+"ID": 37681,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 58092
+},
+{
+"ID": 37746,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1462
+},
+{
+"ID": 37759,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 581
+},
+{
+"ID": 37772,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 354
+},
+{
+"ID": 37785,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1423
+},
+{
+"ID": 37798,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1203
+},
+{
+"ID": 37811,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2893
+},
+{
+"ID": 37824,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4145
+},
+{
+"ID": 37837,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 23467
+},
+{
+"ID": 37850,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14095
+},
+{
+"ID": 37863,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 483
+},
+{
+"ID": 37876,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5383
+},
+{
+"ID": 37889,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9518",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2603
+},
+{
+"ID": 43960,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 221918
+},
+{
+"ID": 44025,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7370
+},
+{
+"ID": 44038,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4572
+},
+{
+"ID": 44051,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3533
+},
+{
+"ID": 44064,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11501
+},
+{
+"ID": 44077,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7683
+},
+{
+"ID": 44090,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 20201
+},
+{
+"ID": 44103,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16591
+},
+{
+"ID": 44116,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 51637
+},
+{
+"ID": 44129,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 54625
+},
+{
+"ID": 44142,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2804
+},
+{
+"ID": 44155,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 30020
+},
+{
+"ID": 44168,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9519",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11381
+},
+{
+"ID": 50239,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 104584
+},
+{
+"ID": 50304,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2926
+},
+{
+"ID": 50317,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2814
+},
+{
+"ID": 50330,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1864
+},
+{
+"ID": 50343,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3738
+},
+{
+"ID": 50356,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3173
+},
+{
+"ID": 50369,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8220
+},
+{
+"ID": 50382,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8935
+},
+{
+"ID": 50395,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 27396
+},
+{
+"ID": 50408,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 27270
+},
+{
+"ID": 50421,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1555
+},
+{
+"ID": 50434,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12102
+},
+{
+"ID": 50447,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9269",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4591
+},
+{
+"ID": 56518,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 59734
+},
+{
+"ID": 56583,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1466
+},
+{
+"ID": 56596,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 605
+},
+{
+"ID": 56609,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 361
+},
+{
+"ID": 56622,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1479
+},
+{
+"ID": 56635,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1823
+},
+{
+"ID": 56648,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2893
+},
+{
+"ID": 56661,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4062
+},
+{
+"ID": 56674,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 22863
+},
+{
+"ID": 56687,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 15800
+},
+{
+"ID": 56700,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 495
+},
+{
+"ID": 56713,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5374
+},
+{
+"ID": 56726,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9270",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2513
+},
+{
+"ID": 62797,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 311863
+},
+{
+"ID": 62862,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8638
+},
+{
+"ID": 62875,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5113
+},
+{
+"ID": 62888,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3882
+},
+{
+"ID": 62901,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 15757
+},
+{
+"ID": 62914,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9421
+},
+{
+"ID": 62927,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 27099
+},
+{
+"ID": 62940,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 22769
+},
+{
+"ID": 62953,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 73167
+},
+{
+"ID": 62966,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 85714
+},
+{
+"ID": 62979,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3459
+},
+{
+"ID": 62992,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 42660
+},
+{
+"ID": 63005,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9271",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14184
+},
+{
+"ID": 69076,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4942
+},
+{
+"ID": 69141,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 89
+},
+{
+"ID": 69154,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 42
+},
+{
+"ID": 69167,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 27
+},
+{
+"ID": 69180,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 74
+},
+{
+"ID": 69193,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 58
+},
+{
+"ID": 69206,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 234
+},
+{
+"ID": 69219,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 417
+},
+{
+"ID": 69232,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2530
+},
+{
+"ID": 69245,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 921
+},
+{
+"ID": 69258,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 31
+},
+{
+"ID": 69271,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 334
+},
+{
+"ID": 69284,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9274",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 185
+},
+{
+"ID": 75355,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 599632
+},
+{
+"ID": 75420,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14820
+},
+{
+"ID": 75433,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6837
+},
+{
+"ID": 75446,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3779
+},
+{
+"ID": 75459,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17008
+},
+{
+"ID": 75472,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14701
+},
+{
+"ID": 75485,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 35724
+},
+{
+"ID": 75498,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 29487
+},
+{
+"ID": 75511,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 137166
+},
+{
+"ID": 75524,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 175857
+},
+{
+"ID": 75537,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 19581
+},
+{
+"ID": 75550,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 94501
+},
+{
+"ID": 75563,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9275",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 50171
+},
+{
+"ID": 81634,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 294211
+},
+{
+"ID": 81699,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5075
+},
+{
+"ID": 81712,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3369
+},
+{
+"ID": 81725,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1850
+},
+{
+"ID": 81738,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8531
+},
+{
+"ID": 81751,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9556
+},
+{
+"ID": 81764,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 19147
+},
+{
+"ID": 81777,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11278
+},
+{
+"ID": 81790,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 52478
+},
+{
+"ID": 81803,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 96235
+},
+{
+"ID": 81816,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6212
+},
+{
+"ID": 81829,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 61079
+},
+{
+"ID": 81842,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9277",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 19401
+},
+{
+"ID": 87913,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 130573
+},
+{
+"ID": 87978,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3036
+},
+{
+"ID": 87991,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1124
+},
+{
+"ID": 88004,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 537
+},
+{
+"ID": 88017,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3058
+},
+{
+"ID": 88030,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2644
+},
+{
+"ID": 88043,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5637
+},
+{
+"ID": 88056,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8811
+},
+{
+"ID": 88069,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 41366
+},
+{
+"ID": 88082,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 41467
+},
+{
+"ID": 88095,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2065
+},
+{
+"ID": 88108,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 13705
+},
+{
+"ID": 88121,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9481",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7123
+},
+{
+"ID": 94192,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6448
+},
+{
+"ID": 94257,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 215
+},
+{
+"ID": 94270,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 179
+},
+{
+"ID": 94283,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 144
+},
+{
+"ID": 94296,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 270
+},
+{
+"ID": 94309,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 286
+},
+{
+"ID": 94322,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 666
+},
+{
+"ID": 94335,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 649
+},
+{
+"ID": 94348,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1210
+},
+{
+"ID": 94361,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1644
+},
+{
+"ID": 94374,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 61
+},
+{
+"ID": 94387,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 781
+},
+{
+"ID": 94400,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9278",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 343
+},
+{
+"ID": 100471,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 21377
+},
+{
+"ID": 100536,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 470
+},
+{
+"ID": 100549,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 176
+},
+{
+"ID": 100562,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 111
+},
+{
+"ID": 100575,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 362
+},
+{
+"ID": 100588,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 279
+},
+{
+"ID": 100601,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 833
+},
+{
+"ID": 100614,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1472
+},
+{
+"ID": 100627,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10020
+},
+{
+"ID": 100640,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4896
+},
+{
+"ID": 100653,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 147
+},
+{
+"ID": 100666,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1497
+},
+{
+"ID": 100679,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9281",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1114
+},
+{
+"ID": 106750,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 37034
+},
+{
+"ID": 106815,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 403
+},
+{
+"ID": 106828,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 242
+},
+{
+"ID": 106841,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 222
+},
+{
+"ID": 106854,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 523
+},
+{
+"ID": 106867,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 371
+},
+{
+"ID": 106880,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1497
+},
+{
+"ID": 106893,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1627
+},
+{
+"ID": 106906,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4811
+},
+{
+"ID": 106919,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6070
+},
+{
+"ID": 106932,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9429
+},
+{
+"ID": 106945,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7757
+},
+{
+"ID": 106958,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9292",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4082
+},
+{
+"ID": 113029,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11187
+},
+{
+"ID": 113094,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 190
+},
+{
+"ID": 113107,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 105
+},
+{
+"ID": 113120,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 83
+},
+{
+"ID": 113133,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 361
+},
+{
+"ID": 113146,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 387
+},
+{
+"ID": 113159,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 558
+},
+{
+"ID": 113172,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 746
+},
+{
+"ID": 113185,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4340
+},
+{
+"ID": 113198,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2532
+},
+{
+"ID": 113211,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 92
+},
+{
+"ID": 113224,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1484
+},
+{
+"ID": 113237,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9300",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 309
+},
+{
+"ID": 119308,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 48802
+},
+{
+"ID": 119373,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1392
+},
+{
+"ID": 119386,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 470
+},
+{
+"ID": 119399,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 325
+},
+{
+"ID": 119412,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 883
+},
+{
+"ID": 119425,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 831
+},
+{
+"ID": 119438,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2225
+},
+{
+"ID": 119451,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2895
+},
+{
+"ID": 119464,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 20405
+},
+{
+"ID": 119477,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12662
+},
+{
+"ID": 119490,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 594
+},
+{
+"ID": 119503,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3861
+},
+{
+"ID": 119516,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9301",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2259
+},
+{
+"ID": 125587,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 41793
+},
+{
+"ID": 125652,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 911
+},
+{
+"ID": 125665,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 457
+},
+{
+"ID": 125678,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 138
+},
+{
+"ID": 125691,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 671
+},
+{
+"ID": 125704,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 600
+},
+{
+"ID": 125717,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1612
+},
+{
+"ID": 125730,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1857
+},
+{
+"ID": 125743,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10020
+},
+{
+"ID": 125756,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 19517
+},
+{
+"ID": 125769,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 398
+},
+{
+"ID": 125782,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4255
+},
+{
+"ID": 125795,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9303",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1357
+},
+{
+"ID": 131866,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4604
+},
+{
+"ID": 131931,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 125
+},
+{
+"ID": 131944,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 56
+},
+{
+"ID": 131957,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 30
+},
+{
+"ID": 131970,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 87
+},
+{
+"ID": 131983,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 78
+},
+{
+"ID": 131996,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 238
+},
+{
+"ID": 132009,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 337
+},
+{
+"ID": 132022,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1753
+},
+{
+"ID": 132035,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1308
+},
+{
+"ID": 132048,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 30
+},
+{
+"ID": 132061,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 329
+},
+{
+"ID": 132074,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9307",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 233
+},
+{
+"ID": 138145,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 38851
+},
+{
+"ID": 138210,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1507
+},
+{
+"ID": 138223,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 618
+},
+{
+"ID": 138236,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 498
+},
+{
+"ID": 138249,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1672
+},
+{
+"ID": 138262,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1143
+},
+{
+"ID": 138275,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3432
+},
+{
+"ID": 138288,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2735
+},
+{
+"ID": 138301,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7490
+},
+{
+"ID": 138314,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12698
+},
+{
+"ID": 138327,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 378
+},
+{
+"ID": 138340,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4812
+},
+{
+"ID": 138353,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9310",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1868
+},
+{
+"ID": 144424,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3139
+},
+{
+"ID": 144489,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 124
+},
+{
+"ID": 144502,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 32
+},
+{
+"ID": 144515,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 20
+},
+{
+"ID": 144528,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 77
+},
+{
+"ID": 144541,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 99
+},
+{
+"ID": 144554,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 189
+},
+{
+"ID": 144567,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 220
+},
+{
+"ID": 144580,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 951
+},
+{
+"ID": 144593,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 939
+},
+{
+"ID": 144606,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 30
+},
+{
+"ID": 144619,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 346
+},
+{
+"ID": 144632,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9311",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 112
+},
+{
+"ID": 150703,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 80586
+},
+{
+"ID": 150768,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4442
+},
+{
+"ID": 150781,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1655
+},
+{
+"ID": 150794,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 863
+},
+{
+"ID": 150807,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3703
+},
+{
+"ID": 150820,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1241
+},
+{
+"ID": 150833,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6864
+},
+{
+"ID": 150846,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4221
+},
+{
+"ID": 150859,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16851
+},
+{
+"ID": 150872,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 15807
+},
+{
+"ID": 150885,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1307
+},
+{
+"ID": 150898,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6862
+},
+{
+"ID": 150911,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9322",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 16770
+},
+{
+"ID": 156982,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4701
+},
+{
+"ID": 157047,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 152
+},
+{
+"ID": 157060,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 57
+},
+{
+"ID": 157073,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 67
+},
+{
+"ID": 157086,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 191
+},
+{
+"ID": 157099,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 159
+},
+{
+"ID": 157112,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 148
+},
+{
+"ID": 157125,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 269
+},
+{
+"ID": 157138,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1769
+},
+{
+"ID": 157151,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1096
+},
+{
+"ID": 157164,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 50
+},
+{
+"ID": 157177,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 576
+},
+{
+"ID": 157190,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9324",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 167
+},
+{
+"ID": 163261,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 30005
+},
+{
+"ID": 163326,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1619
+},
+{
+"ID": 163339,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1726
+},
+{
+"ID": 163352,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1063
+},
+{
+"ID": 163365,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1800
+},
+{
+"ID": 163378,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 735
+},
+{
+"ID": 163391,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3721
+},
+{
+"ID": 163404,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1625
+},
+{
+"ID": 163417,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4976
+},
+{
+"ID": 163430,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6162
+},
+{
+"ID": 163443,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 688
+},
+{
+"ID": 163456,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4337
+},
+{
+"ID": 163469,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9326",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1553
+},
+{
+"ID": 169540,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5716
+},
+{
+"ID": 169605,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 89
+},
+{
+"ID": 169618,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 85
+},
+{
+"ID": 169631,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 60
+},
+{
+"ID": 169644,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 156
+},
+{
+"ID": 169657,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 181
+},
+{
+"ID": 169670,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 392
+},
+{
+"ID": 169683,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 366
+},
+{
+"ID": 169696,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1755
+},
+{
+"ID": 169709,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1764
+},
+{
+"ID": 169722,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 105
+},
+{
+"ID": 169735,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 509
+},
+{
+"ID": 169748,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9330",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 254
+},
+{
+"ID": 175819,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 29037
+},
+{
+"ID": 175884,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 505
+},
+{
+"ID": 175897,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 149
+},
+{
+"ID": 175910,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 111
+},
+{
+"ID": 175923,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 451
+},
+{
+"ID": 175936,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 435
+},
+{
+"ID": 175949,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1062
+},
+{
+"ID": 175962,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1676
+},
+{
+"ID": 175975,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11422
+},
+{
+"ID": 175988,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9242
+},
+{
+"ID": 176001,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 343
+},
+{
+"ID": 176014,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2493
+},
+{
+"ID": 176027,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9332",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1148
+},
+{
+"ID": 182098,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4250
+},
+{
+"ID": 182163,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 39
+},
+{
+"ID": 182176,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 22
+},
+{
+"ID": 182189,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12
+},
+{
+"ID": 182202,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 65
+},
+{
+"ID": 182215,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 204
+},
+{
+"ID": 182228,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 149
+},
+{
+"ID": 182241,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 84
+},
+{
+"ID": 182254,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2523
+},
+{
+"ID": 182267,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 849
+},
+{
+"ID": 182280,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10
+},
+{
+"ID": 182293,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 226
+},
+{
+"ID": 182306,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9336",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 67
+},
+{
+"ID": 188377,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 22603
+},
+{
+"ID": 188442,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 583
+},
+{
+"ID": 188455,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 281
+},
+{
+"ID": 188468,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 63
+},
+{
+"ID": 188481,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 465
+},
+{
+"ID": 188494,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 287
+},
+{
+"ID": 188507,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 923
+},
+{
+"ID": 188520,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2207
+},
+{
+"ID": 188533,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4653
+},
+{
+"ID": 188546,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9117
+},
+{
+"ID": 188559,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 230
+},
+{
+"ID": 188572,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2325
+},
+{
+"ID": 188585,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9338",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1469
+},
+{
+"ID": 194656,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17537
+},
+{
+"ID": 194721,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 376
+},
+{
+"ID": 194734,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 436
+},
+{
+"ID": 194747,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 158
+},
+{
+"ID": 194760,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 627
+},
+{
+"ID": 194773,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 595
+},
+{
+"ID": 194786,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1291
+},
+{
+"ID": 194799,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 802
+},
+{
+"ID": 194812,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3809
+},
+{
+"ID": 194825,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4911
+},
+{
+"ID": 194838,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 474
+},
+{
+"ID": 194851,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2814
+},
+{
+"ID": 194864,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9345",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1244
+},
+{
+"ID": 200935,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8250
+},
+{
+"ID": 201000,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 606
+},
+{
+"ID": 201013,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 54
+},
+{
+"ID": 201026,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 35
+},
+{
+"ID": 201039,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 152
+},
+{
+"ID": 201052,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 111
+},
+{
+"ID": 201065,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 410
+},
+{
+"ID": 201078,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 540
+},
+{
+"ID": 201091,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3157
+},
+{
+"ID": 201104,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1822
+},
+{
+"ID": 201117,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 54
+},
+{
+"ID": 201130,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 917
+},
+{
+"ID": 201143,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9346",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 392
+},
+{
+"ID": 207214,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 37099
+},
+{
+"ID": 207279,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 704
+},
+{
+"ID": 207292,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 193
+},
+{
+"ID": 207305,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 34
+},
+{
+"ID": 207318,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 777
+},
+{
+"ID": 207331,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2004
+},
+{
+"ID": 207344,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1276
+},
+{
+"ID": 207357,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3866
+},
+{
+"ID": 207370,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 13388
+},
+{
+"ID": 207383,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7993
+},
+{
+"ID": 207396,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 121
+},
+{
+"ID": 207409,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5904
+},
+{
+"ID": 207422,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9348",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 839
+},
+{
+"ID": 213493,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12681
+},
+{
+"ID": 213558,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 458
+},
+{
+"ID": 213571,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 166
+},
+{
+"ID": 213584,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 93
+},
+{
+"ID": 213597,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 555
+},
+{
+"ID": 213610,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 439
+},
+{
+"ID": 213623,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1178
+},
+{
+"ID": 213636,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 859
+},
+{
+"ID": 213649,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2998
+},
+{
+"ID": 213662,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3776
+},
+{
+"ID": 213675,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 129
+},
+{
+"ID": 213688,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1525
+},
+{
+"ID": 213701,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9349",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 505
+},
+{
+"ID": 219772,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7309
+},
+{
+"ID": 219837,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 303
+},
+{
+"ID": 219850,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 265
+},
+{
+"ID": 219863,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 217
+},
+{
+"ID": 219876,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 522
+},
+{
+"ID": 219889,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 294
+},
+{
+"ID": 219902,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 989
+},
+{
+"ID": 219915,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 550
+},
+{
+"ID": 219928,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 892
+},
+{
+"ID": 219941,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1646
+},
+{
+"ID": 219954,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 117
+},
+{
+"ID": 219967,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 852
+},
+{
+"ID": 219980,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9350",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 662
+},
+{
+"ID": 226051,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10701
+},
+{
+"ID": 226116,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 474
+},
+{
+"ID": 226129,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 215
+},
+{
+"ID": 226142,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 262
+},
+{
+"ID": 226155,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 636
+},
+{
+"ID": 226168,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 572
+},
+{
+"ID": 226181,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1086
+},
+{
+"ID": 226194,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 762
+},
+{
+"ID": 226207,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2075
+},
+{
+"ID": 226220,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2675
+},
+{
+"ID": 226233,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 53
+},
+{
+"ID": 226246,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1356
+},
+{
+"ID": 226259,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9351",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 535
+},
+{
+"ID": 232330,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 45136
+},
+{
+"ID": 232395,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1272
+},
+{
+"ID": 232408,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 381
+},
+{
+"ID": 232421,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 248
+},
+{
+"ID": 232434,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1267
+},
+{
+"ID": 232447,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 753
+},
+{
+"ID": 232460,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2093
+},
+{
+"ID": 232473,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2851
+},
+{
+"ID": 232486,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17509
+},
+{
+"ID": 232499,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11766
+},
+{
+"ID": 232512,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 338
+},
+{
+"ID": 232525,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3654
+},
+{
+"ID": 232538,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9353",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3004
+},
+{
+"ID": 238609,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6458
+},
+{
+"ID": 238674,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 68
+},
+{
+"ID": 238687,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 25
+},
+{
+"ID": 238700,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5
+},
+{
+"ID": 238713,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 78
+},
+{
+"ID": 238726,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 90
+},
+{
+"ID": 238739,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 165
+},
+{
+"ID": 238752,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 256
+},
+{
+"ID": 238765,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3669
+},
+{
+"ID": 238778,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1504
+},
+{
+"ID": 238791,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14
+},
+{
+"ID": 238804,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 370
+},
+{
+"ID": 238817,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9356",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 214
+},
+{
+"ID": 244888,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2509
+},
+{
+"ID": 244953,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 121
+},
+{
+"ID": 244966,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 41
+},
+{
+"ID": 244979,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 52
+},
+{
+"ID": 244992,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 137
+},
+{
+"ID": 245005,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 81
+},
+{
+"ID": 245018,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 235
+},
+{
+"ID": 245031,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 284
+},
+{
+"ID": 245044,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 477
+},
+{
+"ID": 245057,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 639
+},
+{
+"ID": 245070,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 17
+},
+{
+"ID": 245083,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 307
+},
+{
+"ID": 245096,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9357",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 118
+},
+{
+"ID": 251167,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4426
+},
+{
+"ID": 251232,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 137
+},
+{
+"ID": 251245,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 45
+},
+{
+"ID": 251258,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 29
+},
+{
+"ID": 251271,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 132
+},
+{
+"ID": 251284,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 82
+},
+{
+"ID": 251297,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 292
+},
+{
+"ID": 251310,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 199
+},
+{
+"ID": 251323,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1231
+},
+{
+"ID": 251336,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1415
+},
+{
+"ID": 251349,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 94
+},
+{
+"ID": 251362,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 491
+},
+{
+"ID": 251375,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9368",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 279
+},
+{
+"ID": 257446,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6687
+},
+{
+"ID": 257511,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 116
+},
+{
+"ID": 257524,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 58
+},
+{
+"ID": 257537,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 36
+},
+{
+"ID": 257550,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 213
+},
+{
+"ID": 257563,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 109
+},
+{
+"ID": 257576,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 389
+},
+{
+"ID": 257589,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 212
+},
+{
+"ID": 257602,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1128
+},
+{
+"ID": 257615,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2667
+},
+{
+"ID": 257628,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 112
+},
+{
+"ID": 257641,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1162
+},
+{
+"ID": 257654,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9372",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 485
+},
+{
+"ID": 263725,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9282
+},
+{
+"ID": 263790,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 237
+},
+{
+"ID": 263803,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 137
+},
+{
+"ID": 263816,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 29
+},
+{
+"ID": 263829,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 260
+},
+{
+"ID": 263842,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 360
+},
+{
+"ID": 263855,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 699
+},
+{
+"ID": 263868,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 373
+},
+{
+"ID": 263881,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1826
+},
+{
+"ID": 263894,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2762
+},
+{
+"ID": 263907,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 138
+},
+{
+"ID": 263920,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1994
+},
+{
+"ID": 263933,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9377",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 467
+},
+{
+"ID": 270004,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 33833
+},
+{
+"ID": 270069,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 139
+},
+{
+"ID": 270082,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 217
+},
+{
+"ID": 270095,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 156
+},
+{
+"ID": 270108,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 352
+},
+{
+"ID": 270121,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 899
+},
+{
+"ID": 270134,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1627
+},
+{
+"ID": 270147,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4424
+},
+{
+"ID": 270160,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10483
+},
+{
+"ID": 270173,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10701
+},
+{
+"ID": 270186,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 220
+},
+{
+"ID": 270199,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3363
+},
+{
+"ID": 270212,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9387",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1252
+},
+{
+"ID": 276283,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4266
+},
+{
+"ID": 276348,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 186
+},
+{
+"ID": 276361,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 145
+},
+{
+"ID": 276374,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 85
+},
+{
+"ID": 276387,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 167
+},
+{
+"ID": 276400,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 276
+},
+{
+"ID": 276413,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 353
+},
+{
+"ID": 276426,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 215
+},
+{
+"ID": 276439,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1169
+},
+{
+"ID": 276452,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1088
+},
+{
+"ID": 276465,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 55
+},
+{
+"ID": 276478,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 371
+},
+{
+"ID": 276491,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9403",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 156
+},
+{
+"ID": 282562,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7082
+},
+{
+"ID": 282627,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 243
+},
+{
+"ID": 282640,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 99
+},
+{
+"ID": 282653,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 60
+},
+{
+"ID": 282666,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 219
+},
+{
+"ID": 282679,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 251
+},
+{
+"ID": 282692,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 328
+},
+{
+"ID": 282705,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 476
+},
+{
+"ID": 282718,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2648
+},
+{
+"ID": 282731,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1783
+},
+{
+"ID": 282744,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 90
+},
+{
+"ID": 282757,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 647
+},
+{
+"ID": 282770,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9406",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 238
+},
+{
+"ID": 288841,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4917
+},
+{
+"ID": 288906,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 152
+},
+{
+"ID": 288919,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 84
+},
+{
+"ID": 288932,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 48
+},
+{
+"ID": 288945,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 147
+},
+{
+"ID": 288958,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 80
+},
+{
+"ID": 288971,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 340
+},
+{
+"ID": 288984,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 334
+},
+{
+"ID": 288997,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1565
+},
+{
+"ID": 289010,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1295
+},
+{
+"ID": 289023,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 53
+},
+{
+"ID": 289036,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 491
+},
+{
+"ID": 289049,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9409",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 328
+},
+{
+"ID": 295120,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4773
+},
+{
+"ID": 295185,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 119
+},
+{
+"ID": 295198,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 58
+},
+{
+"ID": 295211,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 60
+},
+{
+"ID": 295224,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 185
+},
+{
+"ID": 295237,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 221
+},
+{
+"ID": 295250,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 283
+},
+{
+"ID": 295263,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 194
+},
+{
+"ID": 295276,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1506
+},
+{
+"ID": 295289,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1564
+},
+{
+"ID": 295302,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 40
+},
+{
+"ID": 295315,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 376
+},
+{
+"ID": 295328,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9410",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 167
+},
+{
+"ID": 301399,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 164918
+},
+{
+"ID": 301464,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1414
+},
+{
+"ID": 301477,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1381
+},
+{
+"ID": 301490,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1162
+},
+{
+"ID": 301503,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4770
+},
+{
+"ID": 301516,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6677
+},
+{
+"ID": 301529,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11540
+},
+{
+"ID": 301542,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5720
+},
+{
+"ID": 301555,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 22853
+},
+{
+"ID": 301568,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 52605
+},
+{
+"ID": 301581,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3588
+},
+{
+"ID": 301594,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 40698
+},
+{
+"ID": 301607,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9415",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12510
+},
+{
+"ID": 307678,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 25401
+},
+{
+"ID": 307743,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 334
+},
+{
+"ID": 307756,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 165
+},
+{
+"ID": 307769,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 105
+},
+{
+"ID": 307782,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 331
+},
+{
+"ID": 307795,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 753
+},
+{
+"ID": 307808,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 860
+},
+{
+"ID": 307821,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 883
+},
+{
+"ID": 307834,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6858
+},
+{
+"ID": 307847,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9767
+},
+{
+"ID": 307860,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 928
+},
+{
+"ID": 307873,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3507
+},
+{
+"ID": 307886,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9416",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 910
+},
+{
+"ID": 313957,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 34600
+},
+{
+"ID": 314022,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1316
+},
+{
+"ID": 314035,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 563
+},
+{
+"ID": 314048,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 168
+},
+{
+"ID": 314061,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1257
+},
+{
+"ID": 314074,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 800
+},
+{
+"ID": 314087,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2389
+},
+{
+"ID": 314100,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1316
+},
+{
+"ID": 314113,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7956
+},
+{
+"ID": 314126,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 8051
+},
+{
+"ID": 314139,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1092
+},
+{
+"ID": 314152,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7688
+},
+{
+"ID": 314165,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9417",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2004
+},
+{
+"ID": 320236,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12513
+},
+{
+"ID": 320301,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 332
+},
+{
+"ID": 320314,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 118
+},
+{
+"ID": 320327,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 109
+},
+{
+"ID": 320340,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 322
+},
+{
+"ID": 320353,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 382
+},
+{
+"ID": 320366,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 559
+},
+{
+"ID": 320379,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 809
+},
+{
+"ID": 320392,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5164
+},
+{
+"ID": 320405,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2936
+},
+{
+"ID": 320418,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 108
+},
+{
+"ID": 320431,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1190
+},
+{
+"ID": 320444,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9418",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 484
+},
+{
+"ID": 326515,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7295
+},
+{
+"ID": 326580,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 245
+},
+{
+"ID": 326593,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 166
+},
+{
+"ID": 326606,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 42
+},
+{
+"ID": 326619,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 346
+},
+{
+"ID": 326632,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 174
+},
+{
+"ID": 326645,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 489
+},
+{
+"ID": 326658,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 374
+},
+{
+"ID": 326671,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1551
+},
+{
+"ID": 326684,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2187
+},
+{
+"ID": 326697,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 166
+},
+{
+"ID": 326710,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1013
+},
+{
+"ID": 326723,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9436",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 542
+},
+{
+"ID": 332794,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2406
+},
+{
+"ID": 332859,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 75
+},
+{
+"ID": 332872,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 82
+},
+{
+"ID": 332885,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 65
+},
+{
+"ID": 332898,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 96
+},
+{
+"ID": 332911,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 55
+},
+{
+"ID": 332924,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 201
+},
+{
+"ID": 332937,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 205
+},
+{
+"ID": 332950,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 412
+},
+{
+"ID": 332963,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 563
+},
+{
+"ID": 332976,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 64
+},
+{
+"ID": 332989,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 467
+},
+{
+"ID": 333002,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9438",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 121
+},
+{
+"ID": 339073,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 37433
+},
+{
+"ID": 339138,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 847
+},
+{
+"ID": 339151,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 297
+},
+{
+"ID": 339164,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 121
+},
+{
+"ID": 339177,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 995
+},
+{
+"ID": 339190,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 851
+},
+{
+"ID": 339203,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1761
+},
+{
+"ID": 339216,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2870
+},
+{
+"ID": 339229,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12346
+},
+{
+"ID": 339242,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10817
+},
+{
+"ID": 339255,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 569
+},
+{
+"ID": 339268,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4219
+},
+{
+"ID": 339281,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9440",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1740
+},
+{
+"ID": 345352,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6584
+},
+{
+"ID": 345417,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 93
+},
+{
+"ID": 345430,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 66
+},
+{
+"ID": 345443,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 34
+},
+{
+"ID": 345456,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 130
+},
+{
+"ID": 345469,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 678
+},
+{
+"ID": 345482,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 234
+},
+{
+"ID": 345495,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 334
+},
+{
+"ID": 345508,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1926
+},
+{
+"ID": 345521,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2626
+},
+{
+"ID": 345534,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 43
+},
+{
+"ID": 345547,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 325
+},
+{
+"ID": 345560,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9442",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 95
+},
+{
+"ID": 351631,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 71201
+},
+{
+"ID": 351696,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2574
+},
+{
+"ID": 351709,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2295
+},
+{
+"ID": 351722,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1906
+},
+{
+"ID": 351735,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5775
+},
+{
+"ID": 351748,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1862
+},
+{
+"ID": 351761,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9367
+},
+{
+"ID": 351774,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5139
+},
+{
+"ID": 351787,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10789
+},
+{
+"ID": 351800,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 14531
+},
+{
+"ID": 351813,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1562
+},
+{
+"ID": 351826,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 10660
+},
+{
+"ID": 351839,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9444",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4741
+},
+{
+"ID": 357910,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4805
+},
+{
+"ID": 357975,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 129
+},
+{
+"ID": 357988,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 109
+},
+{
+"ID": 358001,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 56
+},
+{
+"ID": 358014,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 173
+},
+{
+"ID": 358027,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 158
+},
+{
+"ID": 358040,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 399
+},
+{
+"ID": 358053,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 285
+},
+{
+"ID": 358066,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1053
+},
+{
+"ID": 358079,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1275
+},
+{
+"ID": 358092,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 108
+},
+{
+"ID": 358105,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 743
+},
+{
+"ID": 358118,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9448",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 317
+},
+{
+"ID": 364189,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4597
+},
+{
+"ID": 364254,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 156
+},
+{
+"ID": 364267,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 87
+},
+{
+"ID": 364280,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 76
+},
+{
+"ID": 364293,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 162
+},
+{
+"ID": 364306,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 98
+},
+{
+"ID": 364319,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 303
+},
+{
+"ID": 364332,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 271
+},
+{
+"ID": 364345,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1206
+},
+{
+"ID": 364358,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1138
+},
+{
+"ID": 364371,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 77
+},
+{
+"ID": 364384,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 678
+},
+{
+"ID": 364397,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9454",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 345
+},
+{
+"ID": 370468,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 77264
+},
+{
+"ID": 370533,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 810
+},
+{
+"ID": 370546,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 375
+},
+{
+"ID": 370559,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 256
+},
+{
+"ID": 370572,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3701
+},
+{
+"ID": 370585,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1299
+},
+{
+"ID": 370598,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5720
+},
+{
+"ID": 370611,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5319
+},
+{
+"ID": 370624,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 18532
+},
+{
+"ID": 370637,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 27313
+},
+{
+"ID": 370650,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 526
+},
+{
+"ID": 370663,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 11115
+},
+{
+"ID": 370676,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9458",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2298
+},
+{
+"ID": 376747,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3734
+},
+{
+"ID": 376812,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 106
+},
+{
+"ID": 376825,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 170
+},
+{
+"ID": 376838,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 52
+},
+{
+"ID": 376851,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 242
+},
+{
+"ID": 376864,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 219
+},
+{
+"ID": 376877,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 557
+},
+{
+"ID": 376890,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 198
+},
+{
+"ID": 376903,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 719
+},
+{
+"ID": 376916,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 760
+},
+{
+"ID": 376929,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 58
+},
+{
+"ID": 376942,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 486
+},
+{
+"ID": 376955,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9466",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 167
+},
+{
+"ID": 383026,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 7024
+},
+{
+"ID": 383091,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 82
+},
+{
+"ID": 383104,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 51
+},
+{
+"ID": 383117,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 55
+},
+{
+"ID": 383130,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 180
+},
+{
+"ID": 383143,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 203
+},
+{
+"ID": 383156,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 447
+},
+{
+"ID": 383169,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 998
+},
+{
+"ID": 383182,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2567
+},
+{
+"ID": 383195,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1492
+},
+{
+"ID": 383208,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 52
+},
+{
+"ID": 383221,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 698
+},
+{
+"ID": 383234,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9470",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 199
+},
+{
+"ID": 389305,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3881
+},
+{
+"ID": 389370,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 143
+},
+{
+"ID": 389383,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 13
+},
+{
+"ID": 389396,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 6
+},
+{
+"ID": 389409,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 168
+},
+{
+"ID": 389422,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 70
+},
+{
+"ID": 389435,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 140
+},
+{
+"ID": 389448,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 159
+},
+{
+"ID": 389461,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1354
+},
+{
+"ID": 389474,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1224
+},
+{
+"ID": 389487,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 12
+},
+{
+"ID": 389500,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 488
+},
+{
+"ID": 389513,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9471",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 104
+},
+{
+"ID": 395584,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5162
+},
+{
+"ID": 395649,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 139
+},
+{
+"ID": 395662,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 61
+},
+{
+"ID": 395675,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 34
+},
+{
+"ID": 395688,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 186
+},
+{
+"ID": 395701,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 100
+},
+{
+"ID": 395714,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 254
+},
+{
+"ID": 395727,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 326
+},
+{
+"ID": 395740,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2095
+},
+{
+"ID": 395753,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1349
+},
+{
+"ID": 395766,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 36
+},
+{
+"ID": 395779,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 380
+},
+{
+"ID": 395792,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9473",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 202
+},
+{
+"ID": 401863,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "NL01  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 36267
+},
+{
+"ID": 401928,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV20  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1321
+},
+{
+"ID": 401941,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV21  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1399
+},
+{
+"ID": 401954,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV22  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1139
+},
+{
+"ID": 401967,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV23  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2178
+},
+{
+"ID": 401980,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV24  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 1182
+},
+{
+"ID": 401993,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV25  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 3726
+},
+{
+"ID": 402006,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV26  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2997
+},
+{
+"ID": 402019,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV27  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 5157
+},
+{
+"ID": 402032,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV28  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 9184
+},
+{
+"ID": 402045,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV29  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 690
+},
+{
+"ID": 402058,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV30  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 4950
+},
+{
+"ID": 402071,
+"Geslacht": "T001038",
+"Leeftijd": "10000",
+"Nationaliteit": "NAT9480",
+"RegioS": "PV31  ",
+"Perioden": "2021JJ00",
+"Bevolking_1": 2344
+}
+]

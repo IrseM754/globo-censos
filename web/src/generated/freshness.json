@@ -1686,6 +1686,13 @@
      "variable": "citizenship_country",
      "source_id": "nederland/cbs_statline",
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    },
+    {
+     "years": "2016–2021",
+     "kind": "population register (CBS), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "nederland/cbs_statline_timeline",
+     "levels": "NUTS0 (1), NUTS2 (12)"
     }
    ]
   },

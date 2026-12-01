@@ -281,8 +281,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NL | Country of birth | *variant* | `country_of_birth` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | NL | Ethnicity | **main** | `country_of_origin` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Nationality | **main** | `citizenship_country` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
+| NL | Nationality | **main** | `citizenship_country` | 2016–2021 | population register (CBS), 1 Jan | NUTS0 (1), NUTS2 (12) | `nederland/cbs_statline_timeline` |
 | NL | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21ctz_r3` |
-| NL | Nationality | *variant* | `citizenship_country` | 2006–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
+| NL | Nationality | *variant* | `citizenship_country` | 2006–2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | NO | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
 | NO | Country of birth | **main** | `country_of_birth` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |

@@ -1,0 +1,110 @@
+"""Netherlands, CBS StatLine 85644NED older years (download_cbs_netherlands_timeline.py) -> common format, for the
+timeline (QUESTIONS.md Q84).
+
+Reads   data/raw/nederland/cbs_statline_timeline/85644NED.<year>.data.json, and ../cbs_statline/ (code lists, English
+        labels, newest year)
+Writes  data/processed/nederland_cbs_statline_timeline.parquet and the .labels_en.json sidecar
+
+Nationality (citizenship_country) on 1 January, same categories, residuals and checks as transform_cbs_netherlands.py,
+for the Netherlands (NUTS 0) and the 12 provinces (NUTS 2 regions of NUTS 2024, one each). Municipalities are left
+out of older years: CBS publishes each year in that year's municipalities, which are merged and have their borders
+corrected almost every year, with no machine-readable list of the changes. The provinces did not change.
+Each province code (PVxx) is matched to its NUTS 2 region with the newest year of the base source: the published
+province row must equal exactly, in every category, the sum of the province's municipalities by the Eurostat LAU 2024
+- NUTS 2024 correspondence (checked; a province with no exact match stops the transform). The provinces must also
+add up to the published national row in every older year.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+import transform_cbs_netherlands as base  # noqa: E402
+
+SOURCE_ID = "nederland/cbs_statline_timeline"
+RAW = schema.RAW_DIR / "nederland" / "cbs_statline_timeline"
+OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.parquet"
+LABELS_OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.labels_en.json"
+VARIABLE = "citizenship_country"
+
+
+def values(rows: list[dict]) -> dict[str, dict[str, float]]:
+    """{region code: {category code: value}} (None values left out)."""
+    out: dict[str, dict[str, float]] = {}
+    for r in rows:
+        if r[base.VALUE] is not None:
+            out.setdefault(r["RegioS"].strip(), {})[r["Nationaliteit"].strip()] = float(r[base.VALUE])
+    return out
+
+
+def province_nuts2() -> dict[str, str]:
+    """{PVxx: NUTS 2 code}, from the newest year: province row == sum of its municipalities, in every category."""
+    vals = values(base.load("85644NED.data"))
+    lau = base.municipalities()
+    gm = pd.DataFrame({k: v for k, v in vals.items() if k.startswith("GM")}).T.fillna(0.0)
+    n2 = gm.groupby(lau.loc[gm.index, "nuts3"].str[:4]).sum()
+    out = {}
+    for pv in (k for k in vals if k.startswith("PV")):
+        s = pd.Series(vals[pv]).reindex(n2.columns).fillna(0.0)
+        match = [code for code, row in n2.iterrows() if (row - s).abs().max() < 0.5]
+        if len(match) != 1:
+            raise ValueError(f"{pv}: no single exact NUTS 2 match ({match})")
+        out[pv] = match[0]
+    if sorted(out.values()) != sorted(n2.index):
+        raise ValueError("provinces do not cover the NUTS 2 regions one to one")
+    return out
+
+
+def transform() -> tuple[pd.DataFrame, dict]:
+    pv2 = province_nuts2()
+    nl, en = base.names(base.NAT)
+    cat = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    rows, labels = [], {}
+    for path in sorted(RAW.glob("85644NED.*.data.json")):
+        year = int(path.name.split(".")[1])
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        if {r["Perioden"][:4] for r in raw} != {str(year)}:
+            raise ValueError(f"{path.name}: periods")
+        vals = values(raw)
+        codes = {it["Key"] for it in base.load("85644NED.Nationaliteit")}
+        regs = {}
+        for reg, v in vals.items():
+            full = {k: v.get(k, 0.0) for k in codes}
+            regs[reg] = base.leaves(base.NAT, full)
+        frame = pd.DataFrame(regs).T.fillna(0.0)
+        provs = frame.loc[list(pv2)]
+        if (provs.sum() - frame.loc["NL01"]).abs().max() > 0.5:
+            raise ValueError(f"{year}: provinces do not add up to the Netherlands")
+        levels = [("NUTS0", {"NL": frame.loc["NL01"]}), ("NUTS2", {pv2[p]: provs.loc[p] for p in pv2})]
+        for level, series in levels:
+            for rid, s in series.items():
+                s = s[s > 0]
+                tot = s.sum()
+                for code, v in s.items():
+                    labels.setdefault(VARIABLE, {})[nl[code]] = en[code]
+                    rows.append(dict(region_id=rid, level=level, boundary_version="NUTS2024", year=year,
+                                     layer=base.LAYER, variable=VARIABLE, category=nl[code], value=v, share=v / tot,
+                                     source_id=SOURCE_ID))
+            rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=year, layer=base.LAYER,
+                          variable=VARIABLE, category=schema.NO_DATA_CATEGORY, value=None, share=None,
+                          source_id=SOURCE_ID)
+                     for rid in cat.loc[cat["level"] == level, "region_id"] if rid not in series]
+        print(year, len(frame.columns), "categories; Netherlands", int(frame.loc["NL01"].sum()))
+    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
+
+
+def main() -> int:
+    df, labels = transform()
+    df.to_parquet(OUT, index=False)
+    LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(OUT, len(df), "rows")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

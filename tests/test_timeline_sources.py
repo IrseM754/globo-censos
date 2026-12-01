@@ -137,3 +137,15 @@ def test_austria():
     birth21 = d[(d["variable"] == "country_of_birth") & (d["year"] == 2021)]
     assert "AT32" not in set(birth21["region_id"])   # a "." cell in Salzburg's column
     assert "Österreich" in labels["citizenship_country"]
+
+
+import transform_cbs_netherlands_timeline as nl  # noqa: E402
+
+
+@pytest.mark.skipif(not (nl.RAW / "85644NED.2021.data.json").is_file(), reason="run download_cbs_netherlands_timeline.py")
+def test_netherlands():
+    df, labels = nl.transform()
+    d = _check(df, [2016, 2021], "nederland/")
+    assert set(d["level"]) == {"NUTS0", "NUTS2"}
+    assert d.loc[d["level"] == "NUTS2", "region_id"].nunique() == 12
+    assert "Nederlands" in labels["citizenship_country"]
