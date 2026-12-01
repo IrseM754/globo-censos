@@ -1590,6 +1590,32 @@
    ]
   },
   {
+   "source_id": "lietuva/lsd_register_timeline",
+   "title": "Statistics Lithuania (State Data Agency) — resident population at the beginning of the year, older years",
+   "downloaded": "2026-12-01",
+   "licence": "not verified (as for the newest year): figures shown citing the source; raw files not versioned, regenerate with pipeline/download_lsd_lithuania_register_timeline.py.",
+   "url": "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2001",
+    "2006",
+    "2011",
+    "2016",
+    "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "luxembourg/statec_lustat",
    "title": "STATEC Luxembourg — population by nationalities in detail on 1 January 2026",
    "downloaded": "2026-11-26",

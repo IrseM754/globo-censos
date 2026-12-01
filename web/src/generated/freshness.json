@@ -1365,6 +1365,13 @@
      "variable": "country_of_birth",
      "source_id": "lietuva/lsd_register",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "lietuva/lsd_register_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "ethnicity": [
@@ -1381,6 +1388,13 @@
      "variable": "ethnicity",
      "source_id": "lietuva/lsd_register",
      "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2021",
+     "kind": "population register, 1 Jan",
+     "variable": "ethnicity",
+     "source_id": "lietuva/lsd_register_timeline",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [
@@ -1389,6 +1403,13 @@
      "kind": "population register, 1 Jan",
      "variable": "citizenship_country",
      "source_id": "lietuva/lsd_register",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2001–2021",
+     "kind": "population register, 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "lietuva/lsd_register_timeline",
      "levels": "NUTS0 (1)"
     }
    ],

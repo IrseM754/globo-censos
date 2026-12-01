@@ -161,3 +161,15 @@ def test_latvia():
     assert "LVMERGE2025" not in set(d["boundary_version"])   # Madona and Varakļāni drawn separately
     eth = d[(d["variable"] == "ethnicity") & (d["level"] == "LAU")]
     assert eth.groupby("year")["region_id"].nunique().to_dict() == {2016: 43, 2021: 43}
+
+
+import transform_lsd_lithuania_register_timeline as lt  # noqa: E402
+
+
+@pytest.mark.skipif(not (lt.RAW / "2021").is_dir(), reason="run download_lsd_lithuania_register_timeline.py")
+def test_lithuania():
+    df, _ = lt.transform()
+    d = _check(df, [2001, 2006, 2011, 2016, 2021], "lietuva/")
+    assert set(d["region_id"]) == {"LT"}
+    # ethnicity of 2001/2011 is the census count, not the register of 1 January: left out
+    assert sorted(d.loc[d["variable"] == "ethnicity", "year"].unique()) == [2021]

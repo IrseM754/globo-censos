@@ -230,13 +230,14 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LI | Language | *variant* | `main_language` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
 | LI | Religion | **main** | `religion` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
 | LT | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register` |
+| LT | Country of birth | **main** | `country_of_birth` | 2001–2021 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register_timeline` |
 | LT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (10) | `europa/eurostat_cens_21cob_r3` |
-| LT | Country of birth | *variant* | `country_of_birth` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | LT | Ethnicity | **main** | `ethnicity` | 2021 | census | LAU (60), NUTS2 (2), NUTS3 (10) | `lietuva/lsd_census2021` |
 | LT | Ethnicity | **main** | `ethnicity` | 2026 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register` |
+| LT | Ethnicity | **main** | `ethnicity` | 2021 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register_timeline` |
 | LT | Nationality | **main** | `citizenship_country` | 2026 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register` |
+| LT | Nationality | **main** | `citizenship_country` | 2001–2021 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register_timeline` |
 | LT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (10) | `europa/eurostat_cens_21ctz_r3` |
-| LT | Nationality | *variant* | `citizenship_country` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | LT | Language | **main** | `mother_tongue` | 2021 | census | LAU (60), NUTS0 (1), NUTS2 (2), NUTS3 (10) | `lietuva/lsd_census2021` |
 | LT | Religion | **main** | `religion` | 2021 | census | LAU (60), NUTS0 (1), NUTS2 (2), NUTS3 (10) | `lietuva/lsd_census2021` |
 | LU | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21cob_r3` |

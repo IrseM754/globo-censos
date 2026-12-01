@@ -143,6 +143,11 @@ sources:
       native: ["Lietuva"]
       # The register does not say which other citizenships these people hold (Lithuanian or not): neither.
       neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]
+  lietuva/lsd_register_timeline:   # older years for the timeline (Q84)
+    country_of_birth: {native: ["Lietuva"]}
+    citizenship_country:
+      native: ["Lietuva"]
+      neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]
   norge/ssb_05185:   # SSB 05185: foreign-born residents only (Q71 = 1)
     foreign_born_country_of_birth: {foreign_only: true}
   nederland/cbs_statline:

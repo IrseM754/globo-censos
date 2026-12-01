@@ -1,0 +1,864 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Prancūzija,57.0,1.634643897128705e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Kazachstanas,210.0,6.022372252579439e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Sirija,16.0,4.5884740972033825e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Kanada,32.0,9.176948194406765e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Indija,14.0,4.01491483505296e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Nežinoma,3351.0,0.0009609985437330334,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Jungtinės Valstijos,257.0,7.370236518632933e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Estija,58.0,1.663321860236226e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Be pilietybės,10541.0,0.0030229440911638036,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Armėnija,229.0,6.567253551622341e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Tadžikistanas,18.0,5.162033359353805e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Kinija,65.0,1.864067601988874e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Jungtinė Karalystė,50.0,1.433898155376057e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Lietuva,3451349.0,0.9897765929317998,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Uzbekistanas,83.0,2.3802709379242546e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Ispanija,13.0,3.728135203977748e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Japonija,5.0,1.433898155376057e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Rusija,13712.0,0.0039323223013032985,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Azerbaidžanas,88.0,2.5236607534618605e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Sakartvelas,95.0,2.7244064952145085e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Latvija,419.0,0.00012016066542051357,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Turkija,27.0,7.743050039030708e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Vokietija,396.0,0.00011356473390578372,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Kitos šalys,912.0,0.0002615430235405928,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Švedija,35.0,1.00372870876324e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Vietnamas,67.0,1.9214235282039165e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Baltarusija,2222.0,0.0006372243402491197,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Suomija,51.0,1.462576118483578e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Lenkija,737.0,0.0002113565881024308,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Ukraina,1567.0,0.00044938368189485626,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Danija,66.0,1.892745565096395e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Izraelis,103.0,2.9538302000746775e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Moldovos Respublika,80.0,2.294237048601691e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Kirgizijos Respublika,30.0,8.603388932256342e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Venesuela,3.0,8.603388932256342e-07,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Afganistanas,33.0,9.463727825481975e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Nigerija,4.0,1.1471185243008456e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,citizenship_country,Filipinai,3.0,8.603388932256342e-07,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Airija,299.0,8.574710969148821e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Norvegija,92.0,2.638372605891945e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Baltarusija,59836.0,0.01715974600501635,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Vokietija,1674.0,0.0004800691024199039,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,128.0,3.670779277762706e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Jungtinė Karalystė,1411.0,0.00040464605944712326,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazilija,113.0,3.240609831149889e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Danija,116.0,3.326643720472452e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Izraelis,147.0,4.215660576805608e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Austrija,55.0,1.5772879709136626e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ispanija,281.0,8.058507633213441e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Islandija,6.0,1.7206777864512684e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgija,43.0,1.233152413623409e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kanada,242.0,6.940067072020116e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Suomija,338.0,9.693151530342146e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Italija,96.0,2.7530844583220295e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaidžanas,1432.0,0.0004106684316997027,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Šveicarija,76.0,2.1795251961716066e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Prancūzija,334.0,9.57843967791206e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nyderlandai,96.0,2.7530844583220295e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgarija,29.0,8.31660930118113e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Čekija,72.0,2.064813343741522e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Armėnija,783.0,0.00022454845113189053,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sakartvelas,1239.0,0.0003553199629021869,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolija,76.0,2.1795251961716066e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sirija,40.0,1.1471185243008455e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmėnija,395.0,0.00011327795427470851,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Vengrija,117.0,3.355321683579973e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Libanas,298.0,8.5460330060413e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lenkija,4474.0,0.0012830520694304959,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tadžikistanas,595.0,0.00017063388048975078,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kitos šalys,1398.0,0.00040091792424314554,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Jungtinės Valstijos,2782.0,0.0007978209336512381,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Indija,76.0,2.1795251961716066e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Rumunija,50.0,1.433898155376057e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkija,664.0,0.00019042167503394036,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nežinoma,2436.0,0.000698595181299215,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lietuva,3260953.0,0.9351748982936038,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Estija,1112.0,0.00031889894975563505,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iranas,43.0,1.233152413623409e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Rusija,99665.0,0.028581891931110943,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvija,8764.0,0.0025133366867431525,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraina,23536.0,0.006749645396986175,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kirgizijos Respublika,608.0,0.00017436201569372852,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kinija,632.0,0.0001812447268395336,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldovos Respublika,850.0,0.0002437626864139297,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Švedija,297.0,8.517355042933779e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistanas,1633.0,0.00046831113754582023,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazachstanas,6566.0,0.0018829950576398382,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Azerbaidžanas,151.0,4.589895845840293e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Armėnija,278.0,8.450271822143056e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Vietnamas,81.0,2.4621295596891637e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Kinija,371.0,0.00011277161316600985,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Japonija,44.0,1.3374530941521383e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Ispanija,50.0,1.5198330615365208e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Latvija,557.0,0.00016930940305516843,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Švedija,62.0,1.8845929963052857e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Ukraina,3006.0,0.0009137236365957563,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Sakartvelas,170.0,5.1674324092241705e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Vokietija,544.0,0.00016535783709517346,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Kitos šalys,1476.0,0.00044865471976558095,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Lenkija,1173.0,0.00035655283623646776,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Sirija,20.0,6.079332246146083e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Suomija,109.0,3.313236074149615e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Moldovos Respublika,194.0,5.896952278761701e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Baltarusija,3886.0,0.001181214255426184,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Izraelis,429.0,0.0001304016766798335,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Jungtinės Valstijos,520.0,0.00015806263839979816,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Danija,186.0,5.6537789889158575e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Kazachstanas,228.0,6.930438760606535e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Nežinoma,1311.0,0.00039850022873487575,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Tadžikistanas,29.0,8.81503175691182e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Prancūzija,121.0,3.67799600891838e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Be pilietybės,5307.0,0.0016131508115148632,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Indija,111.0,3.3740293966110764e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Uzbekistanas,121.0,3.67799600891838e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Kanada,73.0,2.2189562698433205e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Estija,88.0,2.6749061883042765e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Lietuva,3255839.0,0.9896663510480009,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Rusija,12774.0,0.0038828695056135035,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Jungtinė Karalystė,131.0,3.9819626212256846e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Turkija,272.0,8.267891854758673e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Kirgizijos Respublika,43.0,1.307056432921408e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Afganistanas,46.0,1.3982464166135992e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Nigerija,19.0,5.775365633838779e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Filipinai,11.0,3.3436327353803456e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,citizenship_country,Venesuela,4.0,1.2158664492292167e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Armėnija,717.0,0.00021794406102433709,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Argentina,112.0,3.4044260578418064e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Brazilija,105.0,3.191649429226694e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Kanada,180.0,5.471399021531475e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Šveicarija,44.0,1.3374530941521383e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Čekija,82.0,2.4925262209198943e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Austrija,62.0,1.8845929963052857e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Belgija,88.0,2.6749061883042765e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Azerbaidžanas,1238.0,0.00037631066603644256,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Bulgarija,146.0,4.437912539686641e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Baltarusija,51628.0,0.0156931882602015,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Prancūzija,345.0,0.00010486848124601994,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Airija,621.0,0.00018876326624283588,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Izraelis,207.0,6.292108874761196e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Suomija,223.0,6.778455454452883e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Vokietija,1773.0,0.0005389328036208503,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Danija,227.0,6.900042099375804e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Ispanija,425.0,0.00012918581023060427,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Jungtinė Karalystė,1581.0,0.0004805712140578479,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Jungtinės Valstijos,1872.0,0.0005690254982392734,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Estija,999.0,0.0003036626456949969,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Kinija,547.0,0.00016626973693209537,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Islandija,34.0,1.0334864818448341e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Italija,177.0,5.380209037839284e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Nyderlandai,112.0,3.4044260578418064e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Norvegija,136.0,4.1339459273793365e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Kirgizijos Respublika,559.0,0.00016991733627978302,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Kazachstanas,6004.0,0.0018250155402930541,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Libanas,318.0,9.666138271372272e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Lietuva,3096662.0,0.9412818576007611,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Iranas,31.0,9.422964981526429e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Sakartvelas,1068.0,0.0003246363419442009,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Vengrija,115.0,3.4956160415339976e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Indija,134.0,4.073152604917876e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Rusija,83627.0,0.025419815887422925,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Švedija,156.0,4.741879151993945e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Sirija,32.0,9.726931593833733e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Rumunija,46.0,1.3982464166135992e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Latvija,7464.0,0.0022688067942617184,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Moldovos Respublika,939.0,0.0002854246489565586,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Mongolija,72.0,2.18855960861259e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Lenkija,3564.0,0.001083337006263232,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Turkmėnija,347.0,0.00010547641447063455,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Tadžikistanas,475.0,0.00014438414084596947,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Ukraina,20131.0,0.00611915187235834,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Turkija,643.0,0.00019545053171359658,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Uzbekistanas,1460.0,0.0004437912539686641,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Kitos šalys,1205.0,0.0003662797678303015,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,Nežinoma,1102.0,0.0003349712067626492,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2006,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Japonija,15.0,4.913863253082303e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Turkija,111.0,3.636258807280904e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Ispanija,59.0,1.9327862128790392e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Latvija,456.0,0.000149381442893702,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Vietnamas,62.0,2.031063477940685e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Sakartvelas,147.0,4.8155859880206564e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Švedija,36.0,1.1793271807397526e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Vokietija,374.0,0.00012251899044351874,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Kitos šalys,781.0,0.00025584848004381853,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Lenkija,1093.0,0.00035805683570793047,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Ukraina,2108.0,0.0006905615824998329,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Suomija,42.0,1.3758817108630447e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Moldovos Respublika,164.0,5.372490490036651e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Izraelis,210.0,6.879408554315224e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Sirija,12.0,3.931090602465842e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Danija,108.0,3.537981542219258e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Kazachstanas,199.0,6.519058582422522e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Nežinoma,108.0,3.537981542219258e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Jungtinės Valstijos,317.0,0.000103846310081806,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Prancūzija,73.0,2.3914134498333872e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Be pilietybės,2465.0,0.0008075115279231917,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Indija,57.0,1.867268036171275e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Tadžikistanas,13.0,4.2586814860046624e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Estija,86.0,2.8172815984338536e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Lietuva,3028449.0,0.9920922836622564,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Rusija,10773.0,0.0035291365883637097,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Uzbekistanas,82.0,2.6862452450183254e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Jungtinė Karalystė,100.0,3.275908835388202e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Kinija,183.0,5.994913168760409e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Azerbaidžanas,138.0,4.5207541928357186e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Baltarusija,3424.0,0.0011216711852369203,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Kanada,31.0,1.0155317389703426e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Armėnija,246.0,8.058735735054976e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Kirgizijos Respublika,32.0,1.0482908273242245e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Afganistanas,12.0,3.931090602465842e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Nigerija,13.0,4.2586814860046624e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Filipinai,7.0,2.293136184771741e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,citizenship_country,Venesuela,2.0,6.551817670776403e-07,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Armėnija,584.0,0.00019131307598667098,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Argentina,66.0,2.162099831356213e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Šveicarija,29.0,9.500135622625784e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Čekija,57.0,1.867268036171275e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Brazilija,68.0,2.2276180080639773e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Kanada,56.0,1.834508947817393e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Austrija,40.0,1.3103635341552807e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Azerbaidžanas,979.0,0.00032071147498450496,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Belgija,113.0,3.701776983988668e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Bulgarija,81.0,2.6534861566644434e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Baltarusija,40619.0,0.013306414098463337,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Prancūzija,221.0,7.239758526207926e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Airija,649.0,0.0002126064834166943,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Izraelis,62.0,2.031063477940685e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Vokietija,1452.0,0.0004756619628983669,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Danija,171.0,5.601804108513825e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Ispanija,393.0,0.00012874321723075632,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Suomija,72.0,2.3586543614795053e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Jungtinė Karalystė,1293.0,0.0004235750124156945,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Jungtinės Valstijos,838.0,0.0002745211604055313,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Estija,873.0,0.00028598684132939,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Kinija,223.0,7.30527670291569e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Islandija,31.0,1.0155317389703426e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Nyderlandai,63.0,2.063822566294567e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Italija,165.0,5.405249578390533e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Norvegija,195.0,6.388022229006993e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Kirgizijos Respublika,448.0,0.00014676071582539143,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Kazachstanas,5083.0,0.001665144461027823,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Libanas,70.0,2.2931361847717413e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Lietuva,2903012.0,0.9510002660037974,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Sakartvelas,714.0,0.0002338998908467176,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Vengrija,98.0,3.2103906586804374e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Indija,62.0,2.031063477940685e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Iranas,21.0,6.879408554315223e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Rumunija,41.0,1.3431226225091627e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Rusija,67194.0,0.022012141828507484,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Švedija,90.0,2.9483179518493816e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Sirija,18.0,5.896635903698763e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Lenkija,2536.0,0.000830770480654448,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Latvija,6093.0,0.0019960112534020314,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Moldovos Respublika,741.0,0.00024274484470226574,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Mongolija,68.0,2.2276180080639773e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Turkmėnija,277.0,9.074267474025319e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Tadžikistanas,376.0,0.00012317417221059638,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Ukraina,14341.0,0.0046979808608302205,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Turkija,119.0,3.89833151411196e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Uzbekistanas,1141.0,0.0003737811981177938,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Kitos šalys,620.0,0.00020310634779406852,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2011,culture,country_of_birth,Nežinoma,32.0,1.0482908273242245e-05,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2011,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Danija,72.0,2.486554474710187e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Kitos šalys,882.0,0.0003046029231519979,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Vietnamas,44.0,1.5195610678784475e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Nežinoma,1151.0,0.00039750336116547573,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Estija,103.0,3.557154317988184e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Kazachstanas,190.0,6.56174097492966e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Rusija,8238.0,0.002845032744814239,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Ispanija,113.0,3.902509106142377e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Lietuva,2875299.0,0.9929982770249619,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Suomija,51.0,1.7613094195863822e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Švedija,62.0,2.1411996865559943e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Latvija,368.0,0.0001270905620407429,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Sirija,79.0,2.7283028264181217e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Afganistanas,27.0,9.324579280163201e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Prancūzija,71.0,2.4520189958947676e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Moldovos Respublika,107.0,3.695296233249861e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Armėnija,213.0,7.356056987684303e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Jungtinė Karalystė,102.0,3.5226188391727644e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Tadžikistanas,57.0,1.968522292478898e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Nigerija,33.0,1.1396708009088356e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Turkija,112.0,3.867973627326957e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Azerbaidžanas,168.0,5.801960440990436e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Sakartvelas,126.0,4.351470330742827e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Be pilietybės,726.0,0.00025072757619994384,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Baltarusija,2978.0,0.0010284665591231857,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Izraelis,160.0,5.525676610467082e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Ukraina,2906.0,0.0010036010143760837,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Jungtinės Valstijos,212.0,7.321521508868884e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Kanada,21.0,7.252450551238045e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Indija,47.0,1.6231675043247053e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Filipinai,3.0,1.0360643644625779e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Kinija,82.0,2.8319092628643794e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Japonija,8.0,2.762838305233541e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Uzbekistanas,67.0,2.3138770806330907e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Lenkija,435.0,0.00015022933284707378,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Venesuela,4.0,1.3814191526167705e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Vokietija,212.0,7.321521508868884e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,citizenship_country,Kirgizijos Respublika,44.0,1.5195610678784475e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Turkija,163.0,5.62928304691334e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Belgija,190.0,6.56174097492966e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Ispanija,560.0,0.00019339868136634787,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Norvegija,1216.0,0.00041995142239549825,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Ukraina,13386.0,0.0046229191942320225,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Bulgarija,85.0,2.9355156993106374e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Suomija,107.0,3.695296233249861e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Italija,216.0,7.459663424130561e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Lenkija,1931.0,0.000666880095925746,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Kirgizijos Respublika,293.0,0.00010118895292917844,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Jungtinės Valstijos,360.0,0.00012432772373550935,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Brazilija,38.0,1.312348194985932e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Prancūzija,140.0,4.834967034158697e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Nežinoma,33.0,1.1396708009088356e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Uzbekistanas,613.0,0.00021170248513852007,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Baltarusija,33821.0,0.011680244290162949,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Jungtinė Karalystė,3435.0,0.0011862936973096516,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Kitos šalys,899.0,0.0003104739545506192,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Rumunija,165.0,5.698354004544178e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Kazachstanas,3363.0,0.0011614281525625498,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Kanada,38.0,1.312348194985932e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Sakartvelas,434.0,0.0001498839780589196,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Rusija,53374.0,0.018432966462941878,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Šveicarija,47.0,1.6231675043247053e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Vengrija,87.0,3.0045866569414758e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Libanas,25.0,8.633869703854815e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Švedija,255.0,8.806547097931912e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Lietuva,2769276.0,0.9563827263204899,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Kinija,61.0,2.106664207740575e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Airija,1087.0,0.0003754006547236074,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Sirija,33.0,1.1396708009088356e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Armėnija,472.0,0.00016300746000877893,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Čekija,83.0,2.866444741679799e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Izraelis,47.0,1.6231675043247053e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Latvija,5312.0,0.0018345246346750713,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Tadžikistanas,217.0,7.49419890294598e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Argentina,34.0,1.174206279724255e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Vokietija,976.0,0.000337066273238492,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Moldovos Respublika,352.0,0.0001215648854302758,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Indija,81.0,2.79737378404896e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Turkmėnija,174.0,6.0091733138829516e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Austrija,46.0,1.588632025509286e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Danija,261.0,9.013759970824428e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Iranas,65.0,2.244806123002252e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Mongolija,34.0,1.174206279724255e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Azerbaidžanas,732.0,0.000252799704928869,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Estija,758.0,0.000261778929420878,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Islandija,50.0,1.726773940770963e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2016,culture,country_of_birth,Nyderlandai,148.0,5.1112508646820506e-05,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2016,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2016,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Lietuviai,2378118.0,0.8460762049850556,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Rusai,141122.0,0.050207755123968204,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Lenkai,183421.0,0.06525670450102303,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Baltarusiai,28183.0,0.010026821917623021,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Ukrainiečiai,14168.0,0.005040627787278961,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Žydai,2256.0,0.0008026296081381519,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Latviai,1572.0,0.0005592791418409463,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Totoriai,2142.0,0.0007620711970886177,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Vokiečiai,1977.0,0.0007033682337274496,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Romai,2251.0,0.0008008507304605408,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Kitos tautybės,5918.0,0.0021054796192205598,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,ethnicity,Nenurodyta,49633.0,0.017658207154574865,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Lietuva,2782515.0,0.989950764223639,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Rusija,7771.0,0.0027647316865432527,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Uzbekistanas,84.0,2.988514498386736e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Japonija,15.0,5.336633032833457e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,"Gyventojai, turintys daugiau nei vieną pilietybę",8372.0,0.0029785527833921135,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Turkija,210.0,7.471286245966839e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Latvija,306.0,0.00010886731386980252,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Sakartvelas,117.0,4.1625737656100965e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Švedija,29.0,1.0317490530144683e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Vietnamas,78.0,2.7750491770733974e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Lenkija,186.0,6.617424960713487e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Ukraina,2710.0,0.0009641517012652446,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Kitos šalys,859.0,0.000305611185013596,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Moldovos Respublika,103.0,3.664488015878974e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Izraelis,181.0,6.439537192952371e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Sirija,207.0,7.364553585310171e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Kazachstanas,206.0,7.328976031757948e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Jungtinės Valstijos,187.0,6.65300251426571e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Be pilietybės,2207.0,0.0007851966068975626,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Indija,103.0,3.664488015878974e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Tadžikistanas,82.0,2.9173593912822896e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Estija,39.0,1.3875245885366987e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Armėnija,214.0,7.613596460175732e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Jungtinė Karalystė,92.0,3.27313492680452e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Kinija,120.0,4.2693064262667656e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Ispanija,45.0,1.6009899098500372e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Azerbaidžanas,184.0,6.54626985360904e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Vokietija,133.0,4.731814622445665e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Suomija,13.0,4.625081961788996e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Baltarusija,3071.0,0.0010925866695887698,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Danija,44.0,1.565412356297814e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Prancūzija,79.0,2.8106267306256206e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Kanada,18.0,6.403959639400148e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Kirgizijos Respublika,29.0,1.0317490530144683e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Filipinai,22.0,7.82706178148907e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Venesuela,5.0,1.7788776776111523e-06,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,citizenship_country,Not published (confidential),125.0,4.447194194027881e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Armėnija,611.0,0.0002173788522040828,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Argentina,55.0,1.9567654453722675e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Brazilija,75.0,2.6683165164167284e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Kanada,81.0,2.881781837730067e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Šveicarija,81.0,2.881781837730067e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Azerbaidžanas,995.0,0.0003539966578446193,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Bulgarija,46.0,1.63656746340226e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Baltarusija,36239.0,0.012892949631790109,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Austrija,67.0,2.383696087998944e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Belgija,212.0,7.542441353071286e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Suomija,70.0,2.490428748655613e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Prancūzija,295.0,0.00010495378297905798,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Airija,2620.0,0.0009321319030682438,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Izraelis,100.0,3.557755355222304e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Čekija,71.0,2.5260063022078362e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Vokietija,1670.0,0.0005941451443221249,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Danija,406.0,0.00014444486742202557,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Ispanija,878.0,0.00031237092018851834,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Jungtinė Karalystė,9684.0,0.0034453302859972796,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Jungtinės Valstijos,881.0,0.00031343824679508505,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Estija,924.0,0.00032873659482254093,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Kinija,159.0,5.656831014803464e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Italija,364.0,0.00012950229493009189,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Nyderlandai,242.0,8.609767959637977e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Norvegija,2287.0,0.0008136586497393411,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Islandija,103.0,3.664488015878974e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Lietuva,2655172.0,0.9446452402036317,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Kirgizijos Respublika,451.0,0.00016045476652052593,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Kazachstanas,5952.0,0.0021175759874283158,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Libanas,65.0,2.312540980894498e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Sakartvelas,714.0,0.0002540237323628725,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Indija,129.0,4.589504408236773e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Vengrija,102.0,3.6289104623267506e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Iranas,63.0,2.241385873790052e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Rumunija,49.0,1.7433001240589294e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Rusija,61642.0,0.02193071556066133,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Švedija,355.0,0.0001263003151103918,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Sirija,187.0,6.65300251426571e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Latvija,6913.0,0.0024594762770651793,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Moldovos Respublika,702.0,0.0002497544259366058,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Mongolija,50.0,1.778877677611152e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Lenkija,1519.0,0.0005404230384582681,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Turkmėnija,295.0,0.00010495378297905798,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Uzbekistanas,1171.0,0.00041661315209653185,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Tadžikistanas,424.0,0.00015084882706142572,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Ukraina,14037.0,0.0049940211921255485,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Turkija,258.0,9.179008816473545e-05,lietuva/lsd_register_timeline
+LT,NUTS0,NUTS2024,2021,culture,country_of_birth,Kitos šalys,1295.0,0.00046072931850128844,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2021,culture,ethnicity,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2021,culture,citizenship_country,no data,,,lietuva/lsd_register_timeline
+EL,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ES,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FI,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+FR,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HR,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+EE,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DE,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+DK,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BA,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AT,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BG,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CH,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CY,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+BE,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+CZ,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+AL,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LU,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LV,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+ME,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IE,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IS,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+IT,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MK,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+MT,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+LI,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NL,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+HU,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RS,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SE,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SI,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+TR,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+UA,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+SK,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+RO,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+NO,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PL,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+PT,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
+XK,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,lietuva/lsd_register_timeline
