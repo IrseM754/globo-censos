@@ -956,6 +956,55 @@
    "unranked": []
   }
  },
+ "france/insee_rp_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Français"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Français de naissance",
+    "Français par acquisition"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_country_detailed": {
+   "foreign_only": false,
+   "native": [
+    "Français de naissance",
+    "Français par acquisition"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Non immigrés"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_detailed": {
+   "foreign_only": false,
+   "native": [
+    "Non immigrés"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "georgia/geostat_census2024_migration": {
   "citizenship_country": {
    "foreign_only": false,

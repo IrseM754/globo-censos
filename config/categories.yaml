@@ -29144,6 +29144,381 @@ france/insee_rp2023:
   - en: Viet Nam
     original: Viet Nam
     status: ok
+france/insee_rp_timeline:
+  citizenship:
+  - en: French
+    original: Français
+    status: ok
+  - en: Foreigner
+    original: Étrangers
+    status: ok
+  citizenship_country:
+  - en: Algeria
+    original: Algériens
+    status: ok
+  - en: Rest of the world
+    original: Autres nationalités
+    status: ok
+  - en: Other countries in Africa
+    original: Autres nationalités d'Afrique
+    status: ok
+  - en: Other countries in Europe
+    original: Autres nationalités d'Europe
+    status: ok
+  - en: Other countries in European Union
+    original: Autres nationalités de l'UE (à 27)
+    status: ok
+  - en: Spain
+    original: Espagnols
+    status: ok
+  - en: French by birth
+    original: Français de naissance
+    status: ok
+  - en: French by acquisition
+    original: Français par acquisition
+    status: ok
+  - en: Italy
+    original: Italiens
+    status: ok
+  - en: Morocco
+    original: Marocains
+    status: ok
+  - en: Portugal
+    original: Portugais
+    status: ok
+  - en: Tunisia
+    original: Tunisiens
+    status: ok
+  - en: Türkiye
+    original: Turcs
+    status: ok
+  citizenship_country_detailed:
+  - en: Algeria
+    original: Algériens
+    status: ok
+  - en: Germany
+    original: Allemands
+    status: ok
+  - en: United States
+    original: Américains (U.S.)
+    status: ok
+  - en: Angola
+    original: Angolais
+    status: ok
+  - en: Other countries in Africa
+    original: Autres nationalités d'Afrique
+    status: ok
+  - en: Other countries in America
+    original: Autres nationalités d'Amérique
+    status: ok
+  - en: Other countries in Asia
+    original: Autres nationalités d'Asie
+    status: ok
+  - en: Australia-Oceania
+    original: Autres nationalités d'Australie, Océanie
+    status: ok
+  - en: Other countries in Europe
+    original: Autres nationalités d'Europe
+    status: ok
+  - en: Other countries in European Union
+    original: Autres nationalités de l'UE à 27
+    status: ok
+  - en: Belgium
+    original: Belges
+    status: ok
+  - en: United Kingdom
+    original: Britanniques
+    status: ok
+  - en: Brazil
+    original: Brésiliens
+    status: ok
+  - en: Cambodia
+    original: Cambodgiens
+    status: ok
+  - en: Cameroon
+    original: Camerounais
+    status: ok
+  - en: Canada
+    original: Canadiens
+    status: ok
+  - en: China
+    original: Chinois
+    status: ok
+  - en: Colombia
+    original: Colombiens
+    status: ok
+  - en: Comoros
+    original: Comoriens
+    status: ok
+  - en: Congo
+    original: Congolais
+    status: ok
+  - en: Spain
+    original: Espagnols
+    status: ok
+  - en: French by birth
+    original: Français de naissance
+    status: ok
+  - en: French by acquisition
+    original: Français par acquisition
+    status: ok
+  - en: Guinea
+    original: Guinéens
+    status: ok
+  - en: Haiti
+    original: Haïtiens
+    status: ok
+  - en: India
+    original: Indiens
+    status: ok
+  - en: Italy
+    original: Italiens
+    status: ok
+  - en: Côte d'Ivoire
+    original: Ivoiriens
+    status: ok
+  - en: Japan
+    original: Japonais
+    status: ok
+  - en: Lebanon
+    original: Libanais
+    status: ok
+  - en: Madagascar
+    original: Malgaches
+    status: ok
+  - en: Mali
+    original: Maliens
+    status: ok
+  - en: Morocco
+    original: Marocains
+    status: ok
+  - en: Mauritius
+    original: Mauriciens
+    status: ok
+  - en: Mauritania
+    original: Mauritaniens
+    status: ok
+  - en: Netherlands
+    original: Néerlandais
+    status: ok
+  - en: Pakistan
+    original: Pakistanais
+    status: ok
+  - en: Poland
+    original: Polonais
+    status: ok
+  - en: Portugal
+    original: Portugais
+    status: ok
+  - en: Romania
+    original: Roumains
+    status: ok
+  - en: Russia
+    original: Russes
+    status: ok
+  - en: Serbia
+    original: Serbes
+    status: ok
+  - en: Sri Lanka
+    original: Sri-Lankais
+    status: ok
+  - en: Switzerland
+    original: Suisses
+    status: ok
+  - en: Senegal
+    original: Sénégalais
+    status: ok
+  - en: Tunisia
+    original: Tunisiens
+    status: ok
+  - en: Türkiye
+    original: Turcs
+    status: ok
+  - en: Viet Nam
+    original: Vietnamiens
+    status: ok
+  country_of_birth:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Rest of the world
+    original: Autres pays
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d'Europe
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'Union Européenne à 27
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Non-immigrant
+    original: Non immigrés
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  country_of_birth_detailed:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Germany
+    original: Allemagne
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Australia-Oceania
+    original: Australie, Océanie
+    status: ok
+  - en: Other countries in Africa
+    original: Autres pays d'Afrique
+    status: ok
+  - en: Other countries in America
+    original: Autres pays d'Amérique
+    status: ok
+  - en: Other countries in Asia
+    original: Autres pays d'Asie
+    status: ok
+  - en: Other countries in Europe
+    original: Autres pays d'Europe
+    status: ok
+  - en: Other countries in European Union
+    original: Autres pays de l'UE( à 27)
+    status: ok
+  - en: Belgium
+    original: Belgique
+    status: ok
+  - en: Brazil
+    original: Brésil
+    status: ok
+  - en: Cambodia
+    original: Cambodge
+    status: ok
+  - en: Cameroon
+    original: Cameroun
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chine (Rép.  Pop)
+    status: ok
+  - en: Colombia
+    original: Colombie
+    status: ok
+  - en: Comoros
+    original: Comores
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Congo (Rép.  Dém., ex-Zaïre)
+    status: ok
+  - en: Côte d'Ivoire
+    original: Côte d'Ivoire
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: Guinea
+    original: Guinée (Rép. de)
+    status: ok
+  - en: Haiti
+    original: Haïti
+    status: ok
+  - en: India
+    original: Inde
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Japan
+    original: Japon
+    status: ok
+  - en: Lebanon
+    original: Liban
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Mauritius
+    original: Maurice (île)
+    status: ok
+  - en: Mauritania
+    original: Mauritanie
+    status: ok
+  - en: Non-immigrant
+    original: Non immigrés
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Netherlands
+    original: Pays-Bas
+    status: ok
+  - en: Poland
+    original: Pologne
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roumanie
+    status: ok
+  - en: United Kingdom
+    original: Royaume-Uni
+    status: ok
+  - en: Russia
+    original: Russie
+    status: ok
+  - en: Serbia
+    original: Serbie
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Switzerland
+    original: Suisse
+    status: ok
+  - en: Senegal
+    original: Sénégal
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  - en: Viet Nam
+    original: Viêt-Nam
+    status: ok
+  - en: United States
+    original: États-Unis d'Amérique
+    status: ok
 georgia/geostat_census2014_timeline:
   ethnicity:
   - en: Not published (10 or fewer persons)

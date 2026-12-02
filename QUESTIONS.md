@@ -885,3 +885,10 @@ Es una agregación de datos, así que la decides tú. **Recomendación**: A si c
 4. **2001**: religión con el residual «Other religions (total minus the selected religions published)»; origen étnico solo los 60 más declarados, etiqueta inglesa sin el sufijo « - Total responses».
 5. **Lengua hablada en casa**: existe en 2001–2021 pero la fuente de 2021 no tiene ese modo. ¿Añadir el modo para Canadá (implica cambiar también el transform de 2021)?
 6. **Tipo de fuente 2011**: mezcla censo y NHS; se muestra «census 2011» y la nota lo explica. ¿Cambiarlo?
+
+## Q100 — Línea temporal: Francia RP 2008, 2013 y 2018 (no bloquea) · ABIERTA · 2026-12-02
+1. **«UE à 27» en 2008 y 2013**: la reedición de 2026 usa la misma lista de códigos para todos los años; se deja tal cual, con la misma etiqueta inglesa.
+2. **Mismos nombres ingleses que 2023**: los grupos antiguos se publican como nacionalidades («Algériens») y los de 2023 como países («Algérie»); se les da el mismo nombre inglés (mismo código INSEE) para que leyenda y colores coincidan.
+3. **Departamentos de ultramar**: sin cifras antiguas por departamento en estas tablas → «no data» (están en el total de Francia). ¿Buscar los ficheros DOM o los ficheros de detalle?
+4. **Municipios**: 2008 y 2013 pierden unos 900 municipios fusionados en la ola de «communes nouvelles» de 2015–2019 → «no data» (nunca se reparten cifras).
+5. **Más años**: existen también 2006–2017, 2019 y 2021. ¿Añadir 2021 por departamento y municipio, o 2011 y 2016?

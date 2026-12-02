@@ -358,6 +358,12 @@ sources:
     immigrant_place_of_birth: {foreign_only: true}
     immigrant_status_place_of_birth: {native: ["Non-immigrants", "Non-immigrant population"], unranked: ["Non-permanent residents"]}
     citizenship: {native: ["Canadian citizens", "Canadian citizenship"]}
+  france/insee_rp_timeline:   # INSEE RP 2008/2013/2018 (timeline, Q84): "Non immigrés" includes the French born abroad
+    citizenship_country: {native: ["Français de naissance", "Français par acquisition"]}
+    citizenship_country_detailed: {native: ["Français de naissance", "Français par acquisition"]}
+    country_of_birth: {native: ["Non immigrés"]}
+    country_of_birth_detailed: {native: ["Non immigrés"]}
+    citizenship: {native: ["Français"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}
