@@ -346,6 +346,18 @@ sources:
   latvija/csp_census_timeline:   # 2000 and 2011 censuses (timeline, Q84)
     citizenship: {native: ["Latvijas pilsoņi"]}
     country_of_birth: {native: ["Latvija"]}
+  slovensko/susr_census_timeline:   # 2001 and 2011 censuses (timeline, Q84)
+    citizenship_country: {native: ["Slovenská republika"], neutral: ["Nezistené"]}
+  norge/ssb_timeline:   # older years for the timeline (Q84), same names
+    citizenship_country: {native: ["Norway"]}
+  norge/ssb_05185_timeline:   # foreign-born only (Q71 = 1), timeline
+    foreign_born_country_of_birth: {foreign_only: true}
+  eslovenia/surs_foreigners_timeline:   # foreign residents only, timeline
+    foreign_citizenship_country: {foreign_only: true}
+  canada/census_timeline:   # 2016, 2011 (census + NHS), 2006, 2001 censuses by census division (timeline, Q84)
+    immigrant_place_of_birth: {foreign_only: true}
+    immigrant_status_place_of_birth: {native: ["Non-immigrants", "Non-immigrant population"], unranked: ["Non-permanent residents"]}
+    citizenship: {native: ["Canadian citizens", "Canadian citizenship"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

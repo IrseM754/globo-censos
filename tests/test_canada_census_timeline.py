@@ -1,0 +1,62 @@
+"""Older Canadian censuses by census division for the timeline (QUESTIONS.md Q84): 2016, 2011 (Census + NHS), 2006,
+2001 (pipeline/transform_statcan_census_timeline.py). Check figures read from the downloaded StatCan files."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
+import schema  # noqa: E402
+import transform_statcan_census_timeline as ca  # noqa: E402
+import validate  # noqa: E402
+
+
+@pytest.fixture(scope="module")
+def result():
+    if not ca.have_raw():
+        pytest.skip("run download_statcan_census_timeline.py")
+    return ca.transform()
+
+
+def _get(df, rid, year, variable, category):
+    r = df[(df["region_id"] == rid) & (df["year"] == year) & (df["variable"] == variable) & (df["category"] == category)]
+    assert len(r) == 1
+    return float(r["value"].iloc[0]), float(r["share"].iloc[0])
+
+
+def test_valid(result):
+    df, _ = result
+    errs = validate.validate(df, validate.load_region_catalog())
+    assert errs == []
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    assert sorted(d["year"].unique()) == [2001, 2006, 2011, 2016]
+    assert (d["source_id"] == "canada/census_timeline").all()
+    sums = d.groupby(["region_id", "variable", "year"])["share"].sum()
+    assert ((sums - 1).abs() < 0.005).all()
+    # religion only in the 2011 NHS and the 2001 census
+    assert sorted(d.loc[d["variable"] == "religion", "year"].unique()) == [2001, 2011]
+
+
+def test_geography(result):
+    df, _ = result
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    n = d[d["variable"] == "mother_tongue"].groupby("year")["region_id"].nunique()
+    assert n.to_dict() == {2001: 212, 2006: 239, 2011: 254, 2016: 276}
+    changed = ca.transform.changed
+    assert "6101" in changed["2006"] and "5924" in changed["2001"]      # created after 2006 / 2001
+    assert "1102" in changed["2016"]                                    # Queens, PEI: 2016 population moved by 2021
+    assert "3520" not in changed["2001"]                                # Toronto unchanged since 2001
+
+
+def test_figures(result):
+    df, labels = result
+    assert _get(df, "3520", 2016, "visible_minority", "South Asian")[0] == 338965
+    assert _get(df, "3520", 2011, "religion", "Catholic")[0] == 725560
+    assert _get(df, "2466", 2006, "mother_tongue", "French")[0] == 889960
+    v, s = _get(df, "3520", 2001, "religion", ca.RELIGION_REST_2001)
+    assert v == 42200 and abs(s - 0.0172) < 0.0005
+    assert _get(df, "2466", 2001, "ethnic_origin", "Canadian - Total responses")[0] == 745565
+    assert labels["ethnic_origin"]["Canadian - Total responses"] == "Canadian"
+    assert _get(df, "1217", 2011, "immigrant_place_of_birth", ca.NHS_REST)[0] == 225

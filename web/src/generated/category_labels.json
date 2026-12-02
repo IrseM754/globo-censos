@@ -427,6 +427,38 @@
    "Юдейско": "Jewish"
   }
  },
+ "belarus/belstat_census2009_timeline": {
+  "ethnicity": {
+   "Азербайджанцы": "Azerbaijanis",
+   "Арабы": "Arabs",
+   "Армяне": "Armenians",
+   "Белорусы": "Belarusians",
+   "Грузины": "Georgians",
+   "Евреи": "Jews",
+   "Казахи": "Kazakhs",
+   "Китайцы": "Chinese",
+   "Латыши": "Latvians",
+   "Литовцы": "Lithuanians",
+   "Молдоване": "Moldovans",
+   "Немцы": "Germans",
+   "Поляки": "Poles",
+   "Русские": "Russians",
+   "Татары": "Tatars",
+   "Туркмены": "Turkmens",
+   "Узбеки": "Uzbeks",
+   "Украинцы": "Ukrainians",
+   "Цыгане": "Roma",
+   "Чуваши": "Chuvash"
+  },
+  "language_at_home": {
+   "белорусский": "Belarusian",
+   "русский": "Russian"
+  },
+  "mother_tongue": {
+   "белорусский": "Belarusian",
+   "русский": "Russian"
+  }
+ },
  "belarus/belstat_census2019": {
   "ethnicity": {
    "азербайджанцы": "Azerbaijanis",
@@ -544,6 +576,71 @@
    "Rimokatolička": "Roman Catholic",
    "Romska": "Romani",
    "Srpska": "Serbian"
+  }
+ },
+ "canada/census_timeline": {
+  "ethnic_origin": {
+   "Acadian - Total responses": "Acadian",
+   "African (Black), n.i.e. - Total responses": "African (Black), n.i.e.",
+   "American (USA) - Total responses": "American (USA)",
+   "Arab, n.i.e. - Total responses": "Arab, n.i.e.",
+   "Armenian - Total responses": "Armenian",
+   "Austrian - Total responses": "Austrian",
+   "Belgian - Total responses": "Belgian",
+   "Black - Total responses": "Black",
+   "British, n.i.e. - Total responses": "British, n.i.e.",
+   "Canadian - Total responses": "Canadian",
+   "Chinese - Total responses": "Chinese",
+   "Croatian - Total responses": "Croatian",
+   "Czech - Total responses": "Czech",
+   "Danish - Total responses": "Danish",
+   "Dutch (Netherlands) - Total responses": "Dutch (Netherlands)",
+   "East Indian - Total responses": "East Indian",
+   "Egyptian - Total responses": "Egyptian",
+   "English - Total responses": "English",
+   "Filipino - Total responses": "Filipino",
+   "Finnish - Total responses": "Finnish",
+   "French - Total responses": "French",
+   "German - Total responses": "German",
+   "Greek - Total responses": "Greek",
+   "Guyanese - Total responses": "Guyanese",
+   "Haitian - Total responses": "Haitian",
+   "Hungarian (Magyar) - Total responses": "Hungarian (Magyar)",
+   "Icelandic - Total responses": "Icelandic",
+   "Inuit - Total responses": "Inuit",
+   "Iranian - Total responses": "Iranian",
+   "Irish - Total responses": "Irish",
+   "Italian - Total responses": "Italian",
+   "Jamaican - Total responses": "Jamaican",
+   "Japanese - Total responses": "Japanese",
+   "Jewish - Total responses": "Jewish",
+   "Korean - Total responses": "Korean",
+   "Latin/Central/South American, n.i.e. - Total responses": "Latin/Central/South American, n.i.e.",
+   "Lebanese - Total responses": "Lebanese",
+   "Métis - Total responses": "Métis",
+   "North American Indian - Total responses": "North American Indian",
+   "Norwegian - Total responses": "Norwegian",
+   "Pakistani - Total responses": "Pakistani",
+   "Polish - Total responses": "Polish",
+   "Portuguese - Total responses": "Portuguese",
+   "Punjabi - Total responses": "Punjabi",
+   "Québécois - Total responses": "Québécois",
+   "Romanian - Total responses": "Romanian",
+   "Russian - Total responses": "Russian",
+   "Scottish - Total responses": "Scottish",
+   "Serbian - Total responses": "Serbian",
+   "Slovak - Total responses": "Slovak",
+   "South Asian, n.i.e. - Total responses": "South Asian, n.i.e.",
+   "Spanish - Total responses": "Spanish",
+   "Sri Lankan - Total responses": "Sri Lankan",
+   "Swedish - Total responses": "Swedish",
+   "Swiss - Total responses": "Swiss",
+   "Trinidadian/Tobagonian - Total responses": "Trinidadian/Tobagonian",
+   "Ukrainian - Total responses": "Ukrainian",
+   "Vietnamese - Total responses": "Vietnamese",
+   "Welsh - Total responses": "Welsh",
+   "West Indian - Total responses": "West Indian",
+   "Yugoslav, n.i.e. - Total responses": "Yugoslav, n.i.e."
   }
  },
  "cesko/czso_census2001_timeline": {
@@ -2048,6 +2145,13 @@
   }
  },
  "eslovenia/surs_foreigners": {
+  "foreign_citizenship_country": {
+   "Druge države": "Other countries",
+   "Evropska unija": "European Union",
+   "Nekdanja Jugoslavija": "Former Yugoslavia"
+  }
+ },
+ "eslovenia/surs_foreigners_timeline": {
   "foreign_citizenship_country": {
    "Druge države": "Other countries",
    "Evropska unija": "European Union",
@@ -8556,6 +8660,50 @@
    "česká": "Czech",
    "čínska": "Chinese",
    "židovská": "Jewish"
+  }
+ },
+ "slovensko/susr_census_timeline": {
+  "citizenship_country": {
+   "Bez štátnej príslušnosti": "Stateless",
+   "Nezistené": "Unknown",
+   "Ostatné": "Other",
+   "Slovenská republika": "Slovakia",
+   "Česká republika": "Czechia"
+  },
+  "ethnicity": {
+   "Iná": "other",
+   "Maďarská": "Hungarian",
+   "Nemecká": "German",
+   "Nezistená": "not found out",
+   "Poľská": "Polish",
+   "Ruská": "Russian",
+   "Rusínska": "Ruthenian",
+   "Rómska": "Romani",
+   "Slovenská": "Slovak",
+   "Ukrajinská": "Ukrainian",
+   "Česká": "Czech"
+  },
+  "mother_tongue": {
+   "Iný jazyk": "other",
+   "Maďarský": "Hungarian",
+   "Nemecký": "German",
+   "Nezistený": "not found out",
+   "Poľský": "Polish",
+   "Rusínsky": "Ruthenian",
+   "Rómsky": "Romani",
+   "Slovenský": "Slovak",
+   "Ukrajinský": "Ukrainian",
+   "Český": "Czech"
+  },
+  "religion": {
+   "Evanjelická cirkev augsburského vyznania na Slovensku (evanjelické) / Evanjelická cirkev augsburského vyznania": "Evangelical Church of the Augsburg Confession in Slovakia",
+   "Gréckokatolícka cirkev na Slovensku (gréckokatolícke) / Gréckokatolícka cirkev": "Greek Catholic Church in Slovakia (Greek Catholic)",
+   "Pravoslávna cirkev na Slovensku (pravoslávne) / Pravoslávna cirkev": "Orthodox Church in Slovakia (Orthodox)",
+   "Reformovaná kresťanská cirkev na Slovensku (kalvínske) / Reformovaná kresťanská cirkev": "Reformed Christian Church in Slovakia (Calvinist)",
+   "Rímskokatolícka cirkev v Slovenskej republike (rímskokatolícke) / Rímskokatolícka cirkev": "Roman Catholic Church in the Slovak Republic (Roman Catholic)",
+   "bez náboženského vyznania": "with no religious belief",
+   "nezistené": "not found out",
+   "ostatné": "other"
   }
  },
  "slovensko/susr_register": {

@@ -184,6 +184,37 @@
    ]
   }
  },
+ "canada/census_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Canadian citizens",
+    "Canadian citizenship"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "immigrant_place_of_birth": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "immigrant_status_place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Non-immigrants",
+    "Non-immigrant population"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": [
+    "Non-permanent residents"
+   ]
+  }
+ },
  "cesko/czso_census2001_timeline": {
   "citizenship": {
    "foreign_only": false,
@@ -578,6 +609,15 @@
   }
  },
  "eslovenia/surs_foreigners": {
+  "foreign_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "eslovenia/surs_foreigners_timeline": {
   "foreign_citizenship_country": {
    "foreign_only": true,
    "native": [],
@@ -1432,6 +1472,26 @@
    "unranked": []
   }
  },
+ "norge/ssb_05185_timeline": {
+  "foreign_born_country_of_birth": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "norge/ssb_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Norway"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "osterreich/statistik_austria_bevstand": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1640,6 +1700,19 @@
     "Вкупно родени во РС Македонија"
    ],
    "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "slovensko/susr_census_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Slovenská republika"
+   ],
+   "neutral": [
+    "Nezistené"
+   ],
    "partly_native": [],
    "unranked": []
   }

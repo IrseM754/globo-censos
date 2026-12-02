@@ -1,0 +1,102 @@
+CHARSET="ANSI";
+AXIS-VERSION="2010";
+CODEPAGE="windows-1250";
+LANGUAGE="sl";
+LANGUAGES="sl","en";
+CREATION-DATE="20110419 10:10";
+DECIMALS=1;
+SHOWDECIMALS=0;
+MATRIX="05E1014S";
+COPYRIGHT=YES;
+SUBJECT-CODE="05E10";
+SUBJECT-AREA="Prebivalstvo - Population";
+DESCRIPTION="Tujci po skupinah državljanstva, kohezijski regiji, Slovenija, letno";
+TITLE="Tujci po: KOHEZIJSKA REGIJA, MERITVE, SKUPINA DRŽAVLJANSTEV, LETO ,  SPOL";
+CONTENTS="Tujci";
+STUB="KOHEZIJSKA REGIJA","MERITVE","SKUPINA DRŽAVLJANSTEV";
+HEADING="LETO","SPOL";
+VARIABLECODE("KOHEZIJSKA REGIJA")="KOHEZIJSKA REGIJA";
+VALUES("KOHEZIJSKA REGIJA")="SLOVENIJA","Vzhodna Slovenija","Zahodna Slovenija";
+VARIABLECODE("MERITVE")="MERITVE";
+VALUES("MERITVE")="Število";
+VARIABLECODE("SKUPINA DRŽAVLJANSTEV")="SKUPINA DRŽAVLJANSTEV";
+VALUES("SKUPINA DRŽAVLJANSTEV")="Tujci - SKUPAJ","Nekdanja Jugoslavija","Evropska unija","Druge države";
+VARIABLECODE("LETO")="LETO";
+VALUES("LETO")="2011";
+VARIABLECODE("SPOL")="SPOL";
+VALUES("SPOL")="Spol - SKUPAJ";
+TIMEVAL("LETO")=TLIST(A1),"2011";
+CODES("KOHEZIJSKA REGIJA")="0","1","2";
+CODES("MERITVE")="1";
+CODES("SKUPINA DRŽAVLJANSTEV")="0","1","2","3";
+CODES("LETO")="2011";
+CODES("SPOL")="0";
+LAST-UPDATED="20260518 10:30";
+UNITS="število, deleži";
+CONTACT="Statistièni urad RS, T: (01) 241 64 04, E: gp.surs@gov.si";
+DATABASE="SI-STAT";
+SOURCE="Statistièni urad Republike Slovenije";
+NOTEX("LETO")="Stanje na 1.1.";
+NOTE="Povezane vsebine:#- <A class=seznam HREF=http://www.stat.si/StatWeb/File/DocSysFile/7808 target=_blank>Metodološka pojasnila</A>#";
+NOTE("KOHEZIJSKA REGIJA")="Podatki so teritorialno razvršèeni po Klasifikaciji Statistiènih teritorialnih enot v Evropski uniji (The Classification  of Territorial Units for Statistics) – NUTS (<A class='seznam' HREF=http://www.stat.si/StatWeb/glavnanavigacija/metode-in-klasifikac"
+"ije/klasifikacije TARGET=_blank>opis in pojasnila</A>), raven NUTS 2. Podatki o spremembah posameznih kohezijskih regij so dostopni na <A class=seznam HREF=https://www.stat.si/StatWeb/File/DocSysFile/9428/ TARGET=_blank>povezavi</A>.";
+VALUENOTEX("SKUPINA DRŽAVLJANSTEV","Nekdanja Jugoslavija")="Državljani Hrvaške so v to skupino šteti do leta 2013.";
+VALUENOTEX("SKUPINA DRŽAVLJANSTEV","Evropska unija")="Od leta 2014 naprej so v to skupino šteti tudi državljani Hrvaške.#Državljani Združenega kraljestva so v to skupino šteti do leta 2020.";
+VALUENOTEX("SKUPINA DRŽAVLJANSTEV","Druge države")="Od leta 2021 naprej so v to skupino šteti tudi državljani Združenega kraljestva.";
+VALUENOTEX("LETO","2011")="Podatke o prebivalstvu za stanje 1. 1. 2011 smo v Sloveniji pripravili tudi v skladu z Uredbo (ES) št. 763/2008 Evropskega parlamenta in Sveta z dne 9. julija 2008 o popisih prebivalstva in stanovanj (Uradni list Evropske unije L 218/14, 13. avgust 2008)"
+".";
+DATASYMBOL1="N";
+DATASYMBOL2="-";
+DATASYMBOL4="z";
+SUBJECT-AREA[en]="Prebivalstvo - Population";
+DESCRIPTION[en]="Foreigners by groups of citizenship, cohesion regions, Slovenia, annually";
+TITLE[en]="Foreigners by COHESION REGION, MEASURES, GROUP OF CITIZENSHIP, YEAR and SEX";
+CONTENTS[en]="Foreigners";
+STUB[en]="COHESION REGION","MEASURES","GROUP OF CITIZENSHIP";
+HEADING[en]="YEAR","SEX";
+VARIABLECODE[en]("COHESION REGION")="KOHEZIJSKA REGIJA";
+VALUES[en]("COHESION REGION")="SLOVENIA","Vzhodna Slovenija","Zahodna Slovenija";
+VARIABLECODE[en]("MEASURES")="MERITVE";
+VALUES[en]("MEASURES")="Number";
+VARIABLECODE[en]("GROUP OF CITIZENSHIP")="SKUPINA DRŽAVLJANSTEV";
+VALUES[en]("GROUP OF CITIZENSHIP")="Foreigners - TOTAL","Former Yugoslavia","European Union","Other countries";
+VARIABLECODE[en]("YEAR")="LETO";
+VALUES[en]("YEAR")="2011";
+VARIABLECODE[en]("SEX")="SPOL";
+VALUES[en]("SEX")="Sex - TOTAL";
+TIMEVAL[en]("YEAR")=TLIST(A1),"2011";
+CODES[en]("COHESION REGION")="0","1","2";
+CODES[en]("MEASURES")="1";
+CODES[en]("GROUP OF CITIZENSHIP")="0","1","2","3";
+CODES[en]("SEX")="0";
+LAST-UPDATED[en]="20260518 10:30";
+UNITS[en]="Number, Shares";
+CONTACT[en]="Statistical Office of the Republic of Slovenia, T: +386 1 241 64 04, E: gp.surs@gov.si";
+DATABASE[en]="SI-STAT";
+SOURCE[en]="Statistical Office of the Republic of Slovenia";
+NOTEX[en]("YEAR")="As of 1. 1.";
+NOTE[en]="Linked content:#- <A class=seznam HREF=http://www.stat.si/StatWeb/File/DocSysFile/7989 target=_blank>Methodological Explanations</A>";
+NOTE[en]("COHESION REGION")="Data are territorially classsified according to The Classification of Territorial Units for Statistics – NUTS, (<A class='seznam' HREF=https://www.stat.si/StatWeb/en/Methods/Classifications TARGET=_blank>description and explanations</A>), level NUTS 2.Da"
+"ta on changes of individual cohesion regions are available at the <A class=seznam HREF=https://www.stat.si/StatWeb/File/DocSysFile/9429/ TARGET=_blank>link</A>.";
+VALUENOTEX[en]("GROUP OF CITIZENSHIP","Former Yugoslavia")="Citizens of Croatia are counted in this group until 2013.";
+VALUENOTEX[en]("GROUP OF CITIZENSHIP","European Union")="This group includes citizens of Croatia from 2014 on.#Citizens of the United Kingdom are counted in this group until 2020.";
+VALUENOTEX[en]("GROUP OF CITIZENSHIP","Other countries")="This group includes citizens of the United Kingdom from 2021 on.";
+VALUENOTEX[en]("YEAR","2011")="Data on population as of 1 January 2011 in Slovenia are produced also according to the Regulation (EC) No. 763/2008 of the European Parliament and the Council of 9 July 2008 on Population and Housing Censuses, Official Journal of the European Union L 218"
+"/14, 13 August, 2008.";
+DATASYMBOL1[en]="N";
+DATASYMBOL2[en]="-";
+DATASYMBOL4[en]="z";
+DATA=
+82746.0 
+72595.0 
+5363.0 
+4788.0 
+33676.0 
+29775.0 
+2040.0 
+1861.0 
+49070.0 
+42820.0 
+3323.0 
+2927.0 
+;

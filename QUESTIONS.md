@@ -862,3 +862,26 @@ Es una agregación de datos, así que la decides tú. **Recomendación**: A si c
 5. **Un solo identificador por país para los dos censos** (`lietuva/lsd_census_timeline`, etc.), como en los registros. ¿Separarlo por censo?
 6. **Estonia 2000, «EV endine ala»** (antiguo territorio de Estonia, hoy en Rusia): en `config/natives.yaml` se cuenta como neutral (ni nativo ni extranjero), decisión de diseño.
 7. Licencias: Estonia CC BY-SA 4.0 (crudos versionados); Lituania sin verificar y Letonia sin licencia de reutilización (Q17): crudos no versionados.
+
+## Q97 — Línea temporal: Eslovaquia 2001/2011 y Bielorrusia 1999/2009 (no bloquea) · ABIERTA · 2026-12-02
+1. **Eslovaquia, listas cortas**: la serie de censos de STATdata (ŠÚ SR) agrupa en «Iná / Iný jazyk / ostatné» categorías que el censo publicó por separado (morava, croata, judía…). La agrupación es oficial, no nuestra. ¿Se acepta, o se busca además el desglose completo nacional/por kraj (tablas antiguas solo en Internet Archive)?
+2. **Eslovaquia, municipios de 2001**: «no data» (ocho municipios se crearon después a partir de otros); 2011 sí por municipio (2926, todos coinciden con LAU 2024).
+3. **Eslovaquia, ciudadanía**: `citizenship_country` por kraj y municipio; el dato nacional de 2011 lo da ya Eurostat y no se duplica.
+4. **Bielorrusia 1999**: solo nacionalidad (de la tabla 1.2 del volumen III de 2009). Se mantiene.
+5. **Bielorrusia, fronteras de Minsk ciudad y óblast** entre 1999, 2009 y la geometría actual: emparejadas por nombre, sin marcar «no data». ¿Comprobar con una fuente oficial?
+6. **Bielorrusia 2009, etiquetas en mayúscula** tal como se imprimieron («Белорусы»), distintas de las de 2019 («белорусы»): entradas propias en `categories.yaml`. Ficheros descargados del Internet Archive (belstat.gov.by ya no los tiene), comprobados con su resumen; no se versionan.
+
+## Q98 — Línea temporal: Noruega y Eslovenia; Bélgica pendiente (no bloquea) · ABIERTA · 2026-12-02
+1. **Noruega 2021, NUTS 3 en dos geometrías**: el censo de Eurostat 2021 da Viken, Vestfold og Telemark y Troms og Finnmark (NUTS 2021) y la tabla 11366 de SSB da los condados de 2024 para la misma fecha. Los códigos son distintos y no se repiten cifras. Se mantienen los dos; ¿quitar las filas SSB 2021 de NUTS 3?
+2. **Noruega, nivel país 2011–2021**: lo da la serie nacional de Eurostat; no se duplican las cifras de SSB. ¿Debería ganar SSB?
+3. **Noruega 2016**: 48 municipios fusionados o divididos entre 2017 y 2020 quedan «no data» (solo se pinta un municipio de 2024 si le corresponde exactamente uno antiguo).
+4. **Eslovenia**: grupos de ciudadanía de SURS con composición cambiante (Croacia pasa a la UE en 2014; Reino Unido sale en 2021), explicado en la nota. 2011 solo en las 8 regiones estadísticas que no cambiaron en 2015.
+5. **Bélgica**: sin serie descargable por país (solo belga / no belga en datos abiertos de Statbel); espera la descarga manual de be.STAT (Q63 = A). Cuando esté, se pueden bajar también 2011, 2016 y 2021.
+
+## Q99 — Línea temporal: censos de Canadá 2001–2016 (no bloquea) · ABIERTA · 2026-12-02
+1. **Procedencia**: www12.statcan.gc.ca sigue detrás del desafío de Cloudflare (Q6), así que los cinco ficheros oficiales se bajaron de capturas del Internet Archive de las URL exactas de Statistics Canada, comprobados con el resumen (SHA-1) que el Archive anotó al rastrear; el de 2016 es idéntico en todas las capturas 2019–2026. ¿Se acepta, o descargas tú los cinco a mano para comparar los SHA-256 de SOURCE.md?
+2. **Tolerancia geográfica**: una división censal solo se usa si cada censo posterior republicó su población anterior con la misma cifra exacta. Quedan fuera divisiones que solo movieron unas pocas personas (Peel, 5; varias de Quebec y Ontario, 5–20). ¿Aceptar una tolerancia (p. ej. 0,1 %)? Recuperaría unos 30–40 casos división-año. Recomendación: estricto por ahora.
+3. **Residual de la NHS 2011**: las estimaciones pequeñas salen como 0 y la diferencia con el total se muestra como «Not published (total minus the published items)» (como Q16 = B); en lugar de nacimiento de inmigrantes es un 16 % de media.
+4. **2001**: religión con el residual «Other religions (total minus the selected religions published)»; origen étnico solo los 60 más declarados, etiqueta inglesa sin el sufijo « - Total responses».
+5. **Lengua hablada en casa**: existe en 2001–2021 pero la fuente de 2021 no tiene ese modo. ¿Añadir el modo para Canadá (implica cambiar también el transform de 2021)?
+6. **Tipo de fuente 2011**: mezcla censo y NHS; se muestra «census 2011» y la nota lo explica. ¿Cambiarlo?

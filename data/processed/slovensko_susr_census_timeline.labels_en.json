@@ -1,0 +1,44 @@
+{
+ "citizenship_country": {
+  "Bez štátnej príslušnosti": "Stateless",
+  "Nezistené": "Unknown",
+  "Ostatné": "Other",
+  "Slovenská republika": "Slovakia",
+  "Česká republika": "Czechia"
+ },
+ "ethnicity": {
+  "Iná": "other",
+  "Maďarská": "Hungarian",
+  "Nemecká": "German",
+  "Nezistená": "not found out",
+  "Poľská": "Polish",
+  "Ruská": "Russian",
+  "Rusínska": "Ruthenian",
+  "Rómska": "Romani",
+  "Slovenská": "Slovak",
+  "Ukrajinská": "Ukrainian",
+  "Česká": "Czech"
+ },
+ "mother_tongue": {
+  "Iný jazyk": "other",
+  "Maďarský": "Hungarian",
+  "Nemecký": "German",
+  "Nezistený": "not found out",
+  "Poľský": "Polish",
+  "Rusínsky": "Ruthenian",
+  "Rómsky": "Romani",
+  "Slovenský": "Slovak",
+  "Ukrajinský": "Ukrainian",
+  "Český": "Czech"
+ },
+ "religion": {
+  "Evanjelická cirkev augsburského vyznania na Slovensku (evanjelické) / Evanjelická cirkev augsburského vyznania": "Evangelical Church of the Augsburg Confession in Slovakia",
+  "Gréckokatolícka cirkev na Slovensku (gréckokatolícke) / Gréckokatolícka cirkev": "Greek Catholic Church in Slovakia (Greek Catholic)",
+  "Pravoslávna cirkev na Slovensku (pravoslávne) / Pravoslávna cirkev": "Orthodox Church in Slovakia (Orthodox)",
+  "Reformovaná kresťanská cirkev na Slovensku (kalvínske) / Reformovaná kresťanská cirkev": "Reformed Christian Church in Slovakia (Calvinist)",
+  "Rímskokatolícka cirkev v Slovenskej republike (rímskokatolícke) / Rímskokatolícka cirkev": "Roman Catholic Church in the Slovak Republic (Roman Catholic)",
+  "bez náboženského vyznania": "with no religious belief",
+  "nezistené": "not found out",
+  "ostatné": "other"
+ }
+}

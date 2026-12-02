@@ -622,3 +622,42 @@ def test_latvia_censuses():
     nat = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")].groupby("year")["value"].sum()
     assert nat[2000] == 2377383 and nat[2011] == 2070371
     assert d[d["level"] == "LAU"]["region_id"].nunique() == 7              # state cities
+
+
+import transform_susr_slovakia_census_timeline as sk_cen  # noqa: E402
+
+
+@pytest.mark.skipif(not sk_cen.have_raw(), reason="run download_susr_slovakia_census_timeline.py")
+def test_slovakia_censuses():
+    d = _check(_df(sk_cen), [2001, 2011], "slovensko/")
+    eth = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")]
+    tot = eth.groupby("year")["value"].sum()
+    assert tot[2001] == 5379455 and tot[2011] == 5397036
+    e01 = eth[eth["year"] == 2001].set_index("category")["value"]
+    assert e01["Slovenská"] == 4614854 and e01["Maďarská"] == 520528
+    lau = d[d["level"] == "LAU"].groupby("year")["region_id"].nunique()
+    assert 2001 not in lau and lau[2011] == 2926
+
+
+import transform_ssb_norway_timeline as no_tl  # noqa: E402
+import transform_surs_slovenia_timeline as si_tl  # noqa: E402
+
+
+@pytest.mark.skipif(not no_tl.have_raw(), reason="run download_ssb_norway_timeline.py")
+def test_norway_registers():
+    d = _check(_df(no_tl), [2001, 2006, 2011, 2016, 2021], "norge/")
+    ctz = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "NO") & (d["year"] == 2001)].set_index("category")["value"]
+    assert ctz["Norway"] == 4319099
+    lau = d[(d["level"] == "LAU") & (d["variable"] == "citizenship_country")].groupby("year")["region_id"].nunique()
+    assert lau.to_dict() == {2016: 309, 2021: 355}
+    oslo = d[(d["region_id"] == "NO_0301") & (d["year"] == 2016)].set_index("category")["value"]
+    assert oslo["Poland"] == 15091
+
+
+@pytest.mark.skipif(not si_tl.have_raw(), reason="run download_surs_slovenia_timeline.py")
+def test_slovenia_foreigners():
+    d = _check(_df(si_tl), [2011, 2016, 2021], "eslovenia/")
+    si11 = d[(d["region_id"] == "SI") & (d["year"] == 2011)].set_index("category")["value"]
+    assert si11["Nekdanja Jugoslavija"] == 72595
+    n3 = set(d[(d["level"] == "NUTS3") & (d["year"] == 2011)]["region_id"])
+    assert len(n3) == 8 and not n3 & {"SI034", "SI035", "SI036", "SI041"}
