@@ -1487,3 +1487,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Pregunta nueva **Q88** (no bloquea): 15 traducciones dudosas o sensibles (Roma, Yupik, territorios disputados…) se muestran en ruso hasta la respuesta; aviso enviado.
 - Problemas: no se pudo arrancar el servidor de desarrollo para verlo en el navegador (permiso denegado en el turno automático): comprobado solo con los ficheros generados (`web/public/dev/europe_ADM1*`: 60 sujetos con los tres modos). Rosstat sigue inalcanzable por TLS (no se ha buscado nada más nuevo que el censo: estado `unknown` en freshness_candidates). Andorra: `www.ideandorra.ad` sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-02 01:06 → 01:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (último cambio: Q88, añadida por el turno de las 00:05); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Ficheros sin commit de la sesión interactiva (`pipeline/download_hagstova_register_timeline.py`, `.claude/launch.json`): no tocados.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
