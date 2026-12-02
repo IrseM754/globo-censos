@@ -297,3 +297,16 @@ def test_poland_census2011():
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "PL22")].set_index("category")["value"]
     assert eth["śląska"] == 722143 and "Inna niż polska" not in eth      # the subtotal is not an item
     assert all(e for v in labels.values() for e in v.values())
+
+
+import transform_ins_romania_census2011_timeline as ro  # noqa: E402
+
+
+@pytest.mark.skipif(not (ro.RAW / "sR_Tab_8.xls").is_file(), reason="run download_ins_romania_census2011_timeline.py")
+def test_romania_census2011():
+    df, labels = ro.transform()
+    d = _check(df, [2011], "romania/")
+    assert d.groupby("variable")["region_id"].nunique().eq(51).all()     # country + 42 counties + 8 NUTS 2
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "RO124")].set_index("category")["share"]
+    assert eth.idxmax() == "Maghiari"                                    # Harghita
+    assert labels["ethnicity"]["Romani"] == "Romanians" and "Romano-catolica" in labels["religion"]

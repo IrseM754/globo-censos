@@ -38018,6 +38018,220 @@ portugal/ine_estimativas:
   - en: Portugal
     original: Portugal
     status: ok
+romania/ins_census2011_timeline:
+  ethnicity:
+  - en: Other ethnicity
+    original: Alta etnie
+    status: ok
+  - en: Armenians
+    original: Armeni
+    status: ok
+  - en: Bulgarians
+    original: Bulgari
+    status: ok
+  - en: Csángós
+    original: Ceangai
+    status: ok
+  - en: Czechs
+    original: Cehi
+    status: ok
+  - en: Chinese
+    original: Chinezi
+    status: ok
+  - en: Croats
+    original: Croati
+    status: ok
+  - en: Jews
+    original: Evrei
+    status: ok
+  - en: Germans
+    original: Germani
+    status: ok
+  - en: Greeks
+    original: Greci
+    status: ok
+  - en: Information not available
+    original: Informatie nedisponibila
+    status: ok
+  - en: Italians
+    original: Italieni
+    status: ok
+  - en: Macedonians
+    original: Macedoneni
+    status: ok
+  - en: Hungarians
+    original: Maghiari
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Poles
+    original: Polonezi
+    status: ok
+  - en: Romanians
+    original: Romani
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Lipovan Russians
+    original: Rusi-Lipoveni
+    status: ok
+  - en: Serbs
+    original: Sarbi
+    status: ok
+  - en: Slovaks
+    original: Slovaci
+    status: ok
+  - en: Tatars
+    original: Tatari
+    status: ok
+  - en: Turks
+    original: Turci
+    status: ok
+  - en: Ukrainians
+    original: Ucraineni
+    status: ok
+  mother_tongue:
+  - en: Other mother tongue
+    original: Alta limba materna
+    status: ok
+  - en: Armenian
+    original: Armeana
+    status: ok
+  - en: Bulgarian
+    original: Bulgara
+    status: ok
+  - en: Czech
+    original: Ceha
+    status: ok
+  - en: Chinese
+    original: Chineza
+    status: ok
+  - en: Croatian
+    original: Croata
+    status: ok
+  - en: German
+    original: Germana
+    status: ok
+  - en: Greek
+    original: Greaca
+    status: ok
+  - en: Yiddish
+    original: Idis
+    status: ok
+  - en: Information not available
+    original: Informatie nedisponibila
+    status: ok
+  - en: Italian
+    original: Italiana
+    status: ok
+  - en: Macedonian
+    original: Macedoneana
+    status: ok
+  - en: Hungarian
+    original: Maghiara
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Polish
+    original: Poloneza
+    status: ok
+  - en: Romanian
+    original: Romana
+    status: ok
+  - en: Romani
+    original: Romani
+    status: ok
+  - en: Russian
+    original: Rusa
+    status: ok
+  - en: Serbian
+    original: Sarba
+    status: ok
+  - en: Slovak
+    original: Slovaca
+    status: ok
+  - en: Tatar
+    original: Tatara
+    status: ok
+  - en: Turkish
+    original: Turca
+    status: ok
+  - en: Ukrainian
+    original: Ucraineana
+    status: ok
+  religion:
+  - en: Seventh-day Adventist
+    original: Adventista de ziua a saptea
+    status: ok
+  - en: Other religion
+    original: Alta religie
+    status: ok
+  - en: Armenian
+    original: Armeana
+    status: ok
+  - en: Atheists
+    original: Atei
+    status: ok
+  - en: Baptist
+    original: Baptista
+    status: ok
+  - en: Old Rite Christian
+    original: Crestina de rit vechi
+    status: ok
+  - en: Christian according to the Gospel
+    original: Crestina dupa Evanghelie
+    status: ok
+  - en: Evangelical
+    original: Evanghelica
+    status: ok
+  - en: Evangelical Church of the Augsburg Confession
+    original: Evanghelica de confesiune augustana
+    status: ok
+  - en: Evangelical Lutheran
+    original: Evanghelica lutherana
+    status: ok
+  - en: No religion
+    original: Fara religie
+    status: ok
+  - en: Greek Catholic
+    original: Greco-catolica
+    status: ok
+  - en: Information not available
+    original: Informatie nedisponibila
+    status: ok
+  - en: Jehovah's Witnesses
+    original: Martorii lui Iehova
+    status: ok
+  - en: Jewish (Mosaic)
+    original: Mozaica
+    status: ok
+  - en: Muslim
+    original: Musulmana
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Orthodox
+    original: Ortodoxa
+    status: ok
+  - en: Serbian Orthodox
+    original: Ortodoxa sarba
+    status: ok
+  - en: Pentecostal
+    original: Penticostala
+    status: ok
+  - en: Reformed
+    original: Reformata
+    status: ok
+  - en: Roman Catholic
+    original: Romano-catolica
+    status: ok
+  - en: Unitarian
+    original: Unitariana
+    status: ok
 romania/ins_census2021:
   ethnicity:
   - en: Albanians
