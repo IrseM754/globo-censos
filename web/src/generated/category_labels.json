@@ -333,6 +333,30 @@
    "Srpska": "Serbian"
   }
  },
+ "cesko/czso_census2011_timeline": {
+  "ethnicity": {
+   "národnost moravská": "Moravian",
+   "národnost neuvedena": "Not stated",
+   "národnost německá": "German",
+   "národnost polská": "Polish",
+   "národnost romská": "Roma",
+   "národnost slezská": "Silesian",
+   "národnost slovenská": "Slovak",
+   "národnost ukrajinská": "Ukrainian",
+   "národnost vietnamská": "Vietnamese",
+   "národnost česká": "Czech"
+  },
+  "religion": {
+   "bez náboženské víry": "No religious belief",
+   "náboženské vyznání Církev československá husitská": "Czechoslovak Hussite Church",
+   "náboženské vyznání Církev římskokatolická": "Roman Catholic Church",
+   "náboženské vyznání Pravoslavná církev v českých zemích": "Orthodox Church in the Czech Lands",
+   "náboženské vyznání Svědkové Jehovovi": "Jehovah's Witnesses",
+   "náboženské vyznání neuvedeno": "Not stated",
+   "náboženské vyznání Českobratrská církev evangelická": "Evangelical Church of Czech Brethren",
+   "věřící nehlásící se k církvi, náboženské společnosti": "Believers – not affiliated with any church or religious society"
+  }
+ },
  "cesko/czso_census2021": {
   "ethnicity": {
    "Afghánská celkem": "Afghan (alone or with another)",

@@ -257,3 +257,17 @@ def test_hungary():
     assert counts.xs("NUTS3", level="level").eq(20).all()
     assert counts.xs("LAU", level="level").eq(3155).all()                 # today's settlements in both years
     assert set(labels) == {"religion", "ethnicity", "mother_tongue", "language_at_home"}
+
+
+import transform_czso_census2011_timeline as cz  # noqa: E402
+
+
+def test_czechia_census2011():
+    df, labels = cz.transform()
+    d = _check(df, [2011], "cesko/")
+    regions = set(d["region_id"])
+    assert d.groupby("variable")["region_id"].nunique().eq(19).all()     # country + 12 kraje + 6 cohesion regions
+    assert not regions & {"CZ020", "CZ032", "CZ02", "CZ03"}              # boundary changed in 2016 (Brdy)
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "CZ")].set_index("category")["value"]
+    assert eth["národnost česká"] == 6711624 and eth[cz.RESIDUAL_ETHNICITY] > 0
+    assert labels["religion"]["náboženské vyznání Církev římskokatolická"] == "Roman Catholic Church"

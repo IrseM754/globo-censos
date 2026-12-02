@@ -2927,6 +2927,69 @@ canada/census2021_profile:
   - en: West Asian
     original: West Asian
     status: ok
+cesko/czso_census2011_timeline:
+  ethnicity:
+  - en: Not published (other or two nationalities)
+    original: Not published (other or two nationalities)
+    status: ok
+  - en: Moravian
+    original: národnost moravská
+    status: ok
+  - en: Not stated
+    original: národnost neuvedena
+    status: ok
+  - en: German
+    original: národnost německá
+    status: ok
+  - en: Polish
+    original: národnost polská
+    status: ok
+  - en: Roma
+    original: národnost romská
+    status: ok
+  - en: Silesian
+    original: národnost slezská
+    status: ok
+  - en: Slovak
+    original: národnost slovenská
+    status: ok
+  - en: Ukrainian
+    original: národnost ukrajinská
+    status: ok
+  - en: Vietnamese
+    original: národnost vietnamská
+    status: ok
+  - en: Czech
+    original: národnost česká
+    status: ok
+  religion:
+  - en: Not published (other churches and religious societies, other)
+    original: Not published (other churches and religious societies, other)
+    status: ok
+  - en: No religious belief
+    original: bez náboženské víry
+    status: ok
+  - en: Czechoslovak Hussite Church
+    original: náboženské vyznání Církev československá husitská
+    status: ok
+  - en: Roman Catholic Church
+    original: náboženské vyznání Církev římskokatolická
+    status: ok
+  - en: Orthodox Church in the Czech Lands
+    original: náboženské vyznání Pravoslavná církev v českých zemích
+    status: ok
+  - en: Jehovah's Witnesses
+    original: náboženské vyznání Svědkové Jehovovi
+    status: ok
+  - en: Not stated
+    original: náboženské vyznání neuvedeno
+    status: ok
+  - en: Evangelical Church of Czech Brethren
+    original: náboženské vyznání Českobratrská církev evangelická
+    status: ok
+  - en: Believers – not affiliated with any church or religious society
+    original: věřící nehlásící se k církvi, náboženské společnosti
+    status: ok
 cesko/czso_census2021:
   ethnicity:
   - en: Afghan (alone or with another)
@@ -37537,19 +37600,19 @@ russia/rosstat_vpn2020:
   - en: Congo (Democratic Republic of the)
     original: Конго (Демократическая Республика)
     status: ok
-  - en: "Korea (Democratic People's Republic of)"
+  - en: Korea (Democratic People's Republic of)
     original: Корея (Народно-Демократическая Республика)
     status: ok
   - en: Korea (Republic of)
     original: Корея (Республика)
     status: ok
-  - en: "Côte d'Ivoire"
+  - en: Côte d'Ivoire
     original: Кот д’Ивуар
     status: ok
   - en: Cuba
     original: Куба
     status: ok
-  - en: "Lao People's Democratic Republic"
+  - en: Lao People's Democratic Republic
     original: Лаосская Народно-Демократическая Республика
     status: ok
   - en: Latvia
