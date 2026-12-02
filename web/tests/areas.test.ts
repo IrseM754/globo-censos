@@ -57,3 +57,12 @@ test("source notes depend on source, variable, level and region", () => {
   assert.deepEqual(notesFor(null, "religion", "LAU"), []);
   for (const n of ["note.gus2021_religion", "note.lvmerge2025", "note.susr2021_nuts2"]) assert.ok(tMaybe(n));
 });
+
+test("an older year uses its own notes when it has them, else those of its source", () => {
+  assert.deepEqual(notesFor("uk/ons_census2021_ew_timeline", "main_language", "local_authority"),
+    ["note.ons2011_ew", "note.ons2011_ew_main_language"]);
+  assert.deepEqual(notesFor("uk/ons_census2021_ew", "main_language", "local_authority"),
+    ["note.ons2021_ew", "note.ons2021_ew_main_language"]);
+  assert.deepEqual(notesFor("kosovo/kas_census2011_timeline", "ethnicity", "LAU"), ["note.kas2011"]);
+  for (const n of ["note.ons2011_ew", "note.ons2011_ew_main_language"]) assert.ok(tMaybe(n));
+});

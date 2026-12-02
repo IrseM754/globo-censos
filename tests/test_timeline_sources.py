@@ -266,8 +266,10 @@ def test_czechia_census2011():
     df, labels = cz.transform()
     d = _check(df, [2011], "cesko/")
     regions = set(d["region_id"])
-    assert d.groupby("variable")["region_id"].nunique().eq(19).all()     # country + 12 kraje + 6 cohesion regions
-    assert not regions & {"CZ020", "CZ032", "CZ02", "CZ03"}              # boundary changed in 2016 (Brdy)
+    assert d.groupby("variable")["region_id"].nunique().eq(11).all()     # country + 7 kraje + 3 cohesion regions
+    assert not regions & {"CZ020", "CZ032", "CZ041", "CZ042", "CZ064", "CZ071", "CZ080",
+                          "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"}         # boundary changed in 2016 (military areas)
+    assert "CZ04" in regions                                              # change only between its own kraje
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "CZ")].set_index("category")["value"]
     assert eth["národnost česká"] == 6711624 and eth[cz.RESIDUAL_ETHNICITY] > 0
     assert labels["religion"]["náboženské vyznání Církev římskokatolická"] == "Roman Catholic Church"
@@ -487,3 +489,136 @@ def test_bulgaria_census2001():
     eth = nat[nat["variable"] == "ethnicity"].set_index("category")["value"]
     rel = nat[nat["variable"] == "religion"].set_index("category")["value"]
     assert eth["Българска"] == 6655210 and rel["Мюсюлманско"] == 966978
+
+
+def _df(module):
+    out = module.transform()
+    return out[0] if isinstance(out, tuple) else out
+
+
+def _national(d, variable):
+    nat = d[(d["level"] == "NUTS0") & (d["variable"] == variable)]
+    return nat.set_index("category")["value"]
+
+
+import transform_nrs_scotland_census2011_timeline as sco11  # noqa: E402
+import transform_nisra_ni_census2011_timeline as ni11  # noqa: E402
+
+
+@pytest.mark.skipif(not sco11.have_raw(), reason="run download_nrs_scotland_census2011_timeline.py")
+def test_scotland_census2011():
+    _check(_df(sco11), [2011], "uk/")
+
+
+@pytest.mark.skipif(not ni11.have_raw(), reason="run download_nisra_ni_census2011_timeline.py")
+def test_northern_ireland_census2011():
+    _check(_df(ni11), [2011], "uk/")
+
+
+import transform_elstat_greece_census2011_timeline as el11  # noqa: E402
+
+
+@pytest.mark.skipif(not el11.have_raw(), reason="run download_elstat_greece_census2011_timeline.py")
+def test_greece_census2011():
+    d = _check(_df(el11), [2011], "ellada/")
+    ctz = _national(d, "citizenship_country")
+    assert ctz.sum() == 10816286 and ctz["Ελλάδα(1)"] == 9904286
+    nd = _df(el11)
+    assert set(nd[nd["category"] == schema.NO_DATA_CATEGORY]["region_id"]) >= {"EL52", "EL527"}   # Mount Athos
+
+
+import transform_destatis_germany_zensus2011_timeline as de11  # noqa: E402
+
+
+@pytest.mark.skipif(not de11.have_raw(), reason="run download_destatis_germany_zensus2011_timeline.py")
+def test_germany_zensus2011():
+    d = _check(_df(de11), [2011], "deutschland/")
+    assert {"religion", "citizenship_group", "country_of_birth_group", "citizenship_country", "country_of_birth"} <= set(d["variable"])
+    assert (d["level"] == "LAU").any()
+
+
+import transform_rosstat_russia_vpn2010_timeline as ru10  # noqa: E402
+
+
+@pytest.mark.skipif(not ru10.have_raw(), reason="run download_rosstat_russia_vpn2010_timeline.py")
+def test_russia_census2010():
+    df = _df(ru10)
+    d = _check(df, [2010], "russia/")
+    assert "RU-ARK" not in set(d["region_id"])
+    assert d[d["region_id"] == "RU-MOW"].groupby("variable")["value"].sum().eq(11738547).all()
+
+
+import transform_czso_czechia_census2001_timeline as cz01  # noqa: E402
+import transform_gus_poland_census2002_timeline as pl02  # noqa: E402
+
+
+@pytest.mark.skipif(not cz01.have_raw(), reason="run download_czso_czechia_census2001_timeline.py")
+def test_czechia_census2001():
+    d = _check(_df(cz01), [2001], "cesko/")
+    eth, rel = _national(d, "ethnicity"), _national(d, "religion")
+    assert eth.sum() == 10230060 and eth["česká"] == 9249777 and rel["Církev římskokatolická"] == 2740780
+
+
+@pytest.mark.skipif(not pl02.have_raw(), reason="run download_gus_poland_census2002_timeline.py")
+def test_poland_census2002():
+    d = _check(_df(pl02), [2002], "polska/")
+    eth, cob = _national(d, "ethnicity"), _national(d, "country_of_birth")
+    assert eth.sum() == 38230080 and eth["Polska"] == 36983720 and cob["Urodzeni w Polsce"] == 36871281
+
+
+import transform_ins_romania_census2002_timeline as ro02  # noqa: E402
+import transform_rzs_serbia_census2002_timeline as rs02  # noqa: E402
+
+
+@pytest.mark.skipif(not ro02.have_raw(), reason="run download_ins_romania_census2002_timeline.py")
+def test_romania_census2002():
+    eth = _national(_check(_df(ro02), [2002], "romania/"), "ethnicity")
+    assert eth.sum() == 21680974 and eth["Romani"] == 19399597 and eth["Maghiari"] == 1431807
+
+
+@pytest.mark.skipif(not rs02.have_raw(), reason="run download_rzs_serbia_census2002_timeline.py")
+def test_serbia_census2002():
+    d = _check(_df(rs02), [2002], "srbija/")
+    eth = _national(d, "ethnicity")
+    assert eth.sum() == 7498001 and eth["Срби"] == 6212838
+    assert _national(d, "religion")["Православна"] == 6371584 and _national(d, "mother_tongue")["Српски"] == 6620699
+
+
+import transform_census_us_decennial_timeline as usdec  # noqa: E402
+
+
+@pytest.mark.skipif(not usdec.have_raw(), reason="run download_census_us_decennial_timeline.py")
+def test_us_decennial():
+    d = _check(_df(usdec), [2000, 2010], "eeuu/")
+    tot = d[(d["level"] == "state") & (d["region_id"] != "72")].groupby("year")["value"].sum()   # 50 states + DC
+    assert tot[2010] == 308745538 and tot[2000] == 281421906
+
+
+import transform_lsd_lithuania_census_timeline as lt_cen  # noqa: E402
+import transform_stat_estonia_census_timeline as ee_cen  # noqa: E402
+import transform_csp_latvia_census_timeline as lv_cen  # noqa: E402
+
+
+@pytest.mark.skipif(not lt_cen.have_raw(), reason="run download_lsd_lithuania_census_timeline.py")
+def test_lithuania_censuses():
+    d = _check(_df(lt_cen), [2001, 2011], "lietuva/")
+    nat = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")].groupby("year")["value"].sum()
+    assert nat[2001] == 3483972 and nat[2011] == 3043429
+    assert d[d["level"] == "LAU"]["region_id"].nunique() == 60
+
+
+@pytest.mark.skipif(not ee_cen.have_raw(), reason="run download_stat_estonia_census_timeline.py")
+def test_estonia_censuses():
+    d = _check(_df(ee_cen), [2000, 2011], "estonia/")
+    nat = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")].groupby("year")["value"].sum()
+    assert nat[2000] == 1370052 and nat[2011] == 1294455
+    rel = d[(d["level"] == "NUTS0") & (d["variable"] == "religion")].groupby("year")["value"].sum()
+    assert rel[2000] == 1121141 and rel[2011] == 1094564                  # aged 15 and over
+
+
+@pytest.mark.skipif(not lv_cen.have_raw(), reason="run download_csp_latvia_census_timeline.py")
+def test_latvia_censuses():
+    d = _check(_df(lv_cen), [2000, 2011], "latvija/")
+    nat = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")].groupby("year")["value"].sum()
+    assert nat[2000] == 2377383 and nat[2011] == 2070371
+    assert d[d["level"] == "LAU"]["region_id"].nunique() == 7              # state cities

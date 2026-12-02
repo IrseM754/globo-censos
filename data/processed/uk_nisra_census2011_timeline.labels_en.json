@@ -1,0 +1,61 @@
+{
+ "country_of_birth": {
+  "England": "England",
+  "Northern Ireland": "Northern Ireland",
+  "Other": "Other",
+  "Other EU: Accession countries 2004 onwards": "Other EU: Accession countries 2004 onwards",
+  "Other EU: Member countries prior to 2004 expansion": "Other EU: Member countries prior to 2004 expansion",
+  "Republic of Ireland": "Republic of Ireland",
+  "Scotland": "Scotland",
+  "Wales": "Wales"
+ },
+ "ethnicity": {
+  "Bangladeshi": "Bangladeshi",
+  "Black African": "Black African",
+  "Black Caribbean": "Black Caribbean",
+  "Black other": "Black other",
+  "Chinese": "Chinese",
+  "Indian": "Indian",
+  "Irish Traveller": "Irish Traveller",
+  "Mixed": "Mixed",
+  "Other": "Other",
+  "Other Asian": "Other Asian",
+  "Pakistani": "Pakistani",
+  "White": "White"
+ },
+ "main_language": {
+  "Chinese": "Chinese",
+  "English": "English",
+  "Hungarian": "Hungarian",
+  "Irish (Gaelic)": "Irish (Gaelic)",
+  "Latvian": "Latvian",
+  "Lithuanian": "Lithuanian",
+  "Malayalam": "Malayalam",
+  "Other": "Other",
+  "Polish": "Polish",
+  "Portuguese": "Portuguese",
+  "Russian": "Russian",
+  "Slovak": "Slovak",
+  "Tagalog/Filipino": "Tagalog/Filipino"
+ },
+ "passports_held": {
+  "EU/EEA (not United Kingdom or Ireland)": "EU/EEA (not United Kingdom or Ireland)",
+  "Ireland and other (not United Kingdom)": "Ireland and other (not United Kingdom)",
+  "Ireland only": "Ireland only",
+  "No passport": "No passport",
+  "Other": "Other",
+  "United Kingdom and Ireland only": "United Kingdom and Ireland only",
+  "United Kingdom and other (not Ireland)": "United Kingdom and other (not Ireland)",
+  "United Kingdom only": "United Kingdom only"
+ },
+ "religion": {
+  "Catholic": "Catholic",
+  "Church of Ireland": "Church of Ireland",
+  "Methodist Church in Ireland": "Methodist Church in Ireland",
+  "No religion": "No religion",
+  "Other Christian (including Christian related)": "Other Christian (including Christian related)",
+  "Other religions": "Other religions",
+  "Presbyterian Church in Ireland": "Presbyterian Church in Ireland",
+  "Religion not stated": "Religion not stated"
+ }
+}

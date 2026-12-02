@@ -19,10 +19,13 @@ English labels: the ones of the same categories in the 2021 census where the wor
 plain English name (ČSÚ publishes no English labels for this file).
 
 Geography: the file is on the territorial structure of 26 March 2011. The country and the kraje (NUTS 3, matched by
-name and checked to add up to the country) are used, and the NUTS 2 cohesion regions as sums of their kraje. The
-Středočeský and Plzeňský kraje (and so NUTS 2 CZ02 and CZ03) are left as 'no data': their boundary changed on
-1 January 2016, when the Brdy military area (27 inhabitants in this file) was abolished and its land shared among
-municipalities of both kraje (Act No. 15/2015 Coll.). Municipalities are not used (no 2011 municipal boundaries to
+name and checked to add up to the country) are used, and the NUTS 2 cohesion regions as sums of their kraje. Kraje whose
+boundary changed on 1 January 2016 are left as 'no data' (Act No. 15/2015 Coll.): Středočeský and Plzeňský, when the
+Brdy military area (27 inhabitants in this file) was abolished and its land shared among municipalities of both;
+Karlovarský and Ústecký (Hradiště area), Jihomoravský and Olomoucký (Březina area), Olomoucký and Moravskoslezský
+(Libavá area), whose military areas were reduced and land handed to municipalities across the kraj boundary. NUTS 2
+regions containing a changed kraj are 'no data' too (CZ02, CZ03, CZ06, CZ07, CZ08), except Severozápad (CZ04), whose
+only change is between its own two kraje, so the sum of both is still exact. Municipalities are not used (no 2011 municipal boundaries to
 check the many changes since 2011 against). Every other region of the levels used gets 'no data'.
 """
 from __future__ import annotations
@@ -60,7 +63,10 @@ VARIABLES = [
      RESIDUAL_RELIGION),
 ]
 CHURCHES_OF = ("vse5131", ["vse5141", "vse5151", "vse5161", "vse5171", "vse5181"])
-CHANGED_NUTS3 = {"CZ020", "CZ032"}          # Středočeský, Plzeňský: Brdy military area abolished 2016
+CHANGED_NUTS3 = {"CZ020", "CZ032",          # Středočeský, Plzeňský: Brdy military area abolished 2016
+                 "CZ041", "CZ042",          # Karlovarský, Ústecký: Hradiště military area reduced 2016
+                 "CZ064", "CZ071", "CZ080"}  # Jihomoravský, Olomoucký, Moravskoslezský: Březina, Libavá reduced 2016
+INTERNAL_NUTS2 = {"CZ04"}                   # changes only between its own kraje: the sum is still exact
 NUTS3_TO_NUTS2 = lambda r: r[:4]            # noqa: E731
 
 
@@ -106,13 +112,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
             raise ValueError(f"{variable}: kraje do not add up to the country")
         values = {rid: {c: int(r[c]) for c in cols} for rid, (_, r) in units.items()}
         # NUTS 2 = sums of their (unchanged) kraje
-        for rid, (lv, r) in list(units.items()):
-            if lv == "NUTS3":
-                n2 = NUTS3_TO_NUTS2(rid)
-                if not any(NUTS3_TO_NUTS2(x) == n2 for x in CHANGED_NUTS3):
-                    acc = values.setdefault(n2, {c: 0 for c in cols})
-                    for c in cols:
-                        acc[c] += int(r[c])
+        for _, r in kraje.iterrows():
+            n2 = NUTS3_TO_NUTS2(nuts3_by_name[r["nazev"]])
+            if n2 in INTERNAL_NUTS2 or not any(NUTS3_TO_NUTS2(x) == n2 for x in CHANGED_NUTS3):
+                acc = values.setdefault(n2, {c: 0 for c in cols})
+                for c in cols:
+                    acc[c] += int(r[c])
         for rid, v in values.items():
             level = "NUTS0" if rid == "CZ" else "NUTS2" if len(rid) == 4 else "NUTS3"
             total = v[total_col]

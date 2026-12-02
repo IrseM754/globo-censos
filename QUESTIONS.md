@@ -845,3 +845,20 @@ Es una agregación de datos, así que la decides tú. **Recomendación**: A si c
 2. **Croacia 2001**: se usa la tabla de etnia estándar, como en 2011. El DZS publica también una «clasificación detallada» (tabla 3.10) que desglosa «Ostali». ¿Se cambia a la detallada?
 3. **Croacia 2001**: «Pravoslavna crkva, svega» y «Nisu se izjasnili…, svega» se muestran como totales publicados, sin sus subconjuntos (las iglesias ortodoxas por separado no suman el total, y la afiliación regional es parte de los no declarados). No se calcula ningún resto.
 4. **Croacia 2001, límites de los condados**: igual que en el transform de 2011, se da por hecho que no han cambiado desde 1997. No se ha podido comprobar con una fuente oficial descargada.
+
+## Q95 — Línea temporal: Rusia 2010, Chequia 2001, Polonia 2002, Rumanía y Serbia 2002, EE. UU. 2000 y 2010 (no bloquea) · ABIERTA · 2026-12-02
+1. **Rusia 2010 (Rosstat, tomo 4)**: el óblast de Arjánguelsk solo se publica junto con el distrito de los Nenets, así que el óblast sin él queda «no data» (no se resta). Los nombres de países de la ciudadanía vienen en genitivo («граждане Украины»): se muestran con el nombre inglés del país, sin más. Los etnónimos dudosos (Цыгане, Эскимосы, Тофалары…) siguen como en Q88 (traducción propuesta, pendiente de revisión). Los ficheros se descargaron de la copia de gks.ru en Internet Archive (comprobada con su resumen); no se versionan.
+2. **Chequia 2001**: solo los kraje cuya frontera no ha cambiado desde 2001 (cambios de 2005 y de 2016); NUTS 2 = suma de sus kraje.
+3. **Chequia 2011 (corrección)**: además de Brdy, la ley 15/2015 redujo en 2016 las áreas militares de Hradiště, Březina y Libavá y pasó terreno a municipios del kraj vecino. Ahora quedan «no data» también Karlovarský, Ústecký, Jihomoravský, Olomoucký y Moravskoslezský (y CZ06, CZ07, CZ08); Severozápad (CZ04) se mantiene porque el cambio es entre sus dos kraje. Si se prefiere tolerar cambios de pocos habitantes, habría que decidir un umbral.
+4. **Polonia 2002**: Mazowieckie queda «no data» porque NUTS 2024 la divide (¿mostrarla en NUTS 1 PL9?). Las lenguas y países no listados por el GUS van a un residual «Not published (...)», total menos lo publicado.
+5. **Rumanía 2002**: solo etnia (las tablas de lengua materna y religión de 2002 solo existen escaneadas). ¿Se piden al INS o se dejan sin datos?
+6. **EE. UU. 2000 y 2010**: tabla P5/P8 (origen hispano por raza) por condado; los condados cuyo territorio cambió después (Broomfield, las regiones de planificación de Connecticut de 2022…) quedan «no data».
+
+## Q96 — Línea temporal: censos bálticos 2000/2001/2011 (no bloquea) · ABIERTA · 2026-12-02
+1. **Ciudades estatales de Letonia**: se da por hecho que las siete ciudades estatales (Riga, Daugavpils, Jelgava, Jūrmala, Liepāja, Rēzekne, Ventspils) tienen el mismo territorio en 2000, 2011 y LAU 2024; el resto de unidades de esos censos son anteriores a las reformas de 2009 y 2021 y quedan «no data». Si no se acepta, solo queda el nivel país.
+2. **Municipios de Lituania**: Statistics Lithuania republica 2001 y 2011 en los territorios «desde 2000»; se toman como los de LAU 2024 (nombres y códigos comprobados, fronteras no).
+3. **Lituania, mismo año con dos fuentes**: en 2001 y 2011 la ciudadanía y el país de nacimiento del país entero vienen del registro (1 de enero) y los de condados y municipios, del censo. Cada nivel muestra su dato.
+4. **Letonia, símbolo «.» de la CSP**: tratado como dato confidencial (residual «Not published (confidential)», los livonios de Jūrmala en 2011, 4 personas).
+5. **Un solo identificador por país para los dos censos** (`lietuva/lsd_census_timeline`, etc.), como en los registros. ¿Separarlo por censo?
+6. **Estonia 2000, «EV endine ala»** (antiguo territorio de Estonia, hoy en Rusia): en `config/natives.yaml` se cuenta como neutral (ni nativo ni extranjero), decisión de diseño.
+7. Licencias: Estonia CC BY-SA 4.0 (crudos versionados); Lituania sin verificar y Letonia sin licencia de reutilización (Q17): crudos no versionados.

@@ -9,7 +9,7 @@ test("configured category gets its palette colour", () => {
 
 test("unknown category falls back to a stable colour", () => {
   assert.equal(colorFor("culture__ancestry", "Zzz"), colorFor("culture__ancestry", "Zzz"));
-  assert.match(colorFor(undefined, "Zzz"), /^hsl/);
+  assert.match(colorFor(undefined, "Zzz"), /^#[0-9a-f]{6}$/);
 });
 
 test("residual categories never paint or hatch", () => {

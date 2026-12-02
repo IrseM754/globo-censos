@@ -1,0 +1,602 @@
+{
+  "variables": {
+    "P006006": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!Black or African American alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006007": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!American Indian and Alaska Native alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006008": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!Asian alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006009": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!Native Hawaiian and Other Pacific Islander alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006001": {
+      "label": "Total",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006002": {
+      "label": "Total!!Hispanic or Latino",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006003": {
+      "label": "Total!!Not Hispanic or Latino",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006004": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006005": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!White alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006017": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!White; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006018": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Black or African American; American Indian and Alaska Native",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006019": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Black or African American; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006010": {
+      "label": "Total!!Not Hispanic or Latino!!Population of one race!!Some other race alone",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006011": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006012": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006013": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!White; Black or African American",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006014": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!White; American Indian and Alaska Native",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006015": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!White; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006016": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!White; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006028": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006029": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Black or African American; American Indian and Alaska Native",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006020": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Black or African American; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006021": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Black or African American; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006022": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!American Indian and Alaska Native; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006023": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006024": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!American Indian and Alaska Native; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006025": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006026": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006027": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of two races!!Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006039": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; American Indian and Alaska Native; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006031": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006032": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Black or African American; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006033": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; American Indian and Alaska Native; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006034": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006035": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; American Indian and Alaska Native; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006036": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006037": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006038": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006030": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!White; Black or African American; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006042": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006043": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006044": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006045": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006046": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!American Indian and Alaska Native; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006047": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006048": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006049": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006040": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006041": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of three races!!Black or African American; American Indian and Alaska Native; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006053": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006054": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006055": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006056": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006057": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; American Indian and Alaska Native; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006058": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006059": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006050": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; American Indian and Alaska Native; Asian",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006051": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006052": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!White; Black or African American; American Indian and Alaska Native; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006064": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006065": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006066": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006067": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!White; Black or African American; American Indian and Alaska Native; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006068": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006069": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006060": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006061": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!Black or African American; American Indian and Alaska Native; Asian; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006062": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006063": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of four races!!Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006070": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006071": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of five races!!Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006072": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of six races",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "P006073": {
+      "label": "Total!!Not Hispanic or Latino!!Population of two or more races!!Population of six races!!White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some other race",
+      "concept": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73]",
+      "predicateType": "int",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "NAME": {
+      "label": "Label for GEO_ID",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    },
+    "GEO_ID": {
+      "label": "Geography",
+      "concept": "HOUSING UNITS [1];URBAN AND RURAL [6];OCCUPANCY STATUS [3];TENURE [3];VACANCY STATUS [7];RACE OF HOUSEHOLDER [8];HISPANIC OR LATINO HOUSEHOLDER BY RACE OF HOUSEHOLDER [17];TOTAL RACES TALLIED FOR HOUSEHOLDERS [7];HISPANIC OR LATINO BY TOTAL RACES TALLIED FOR HOUSEHOLDERS [15];TOTAL POPULATION IN OCCUPIED HOUSING UNITS[1];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (WHITE ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (ASIAN ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (SOME OTHER RACE ALONE HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (TWO OR MORE RACES HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (HISPANIC OR LATINO HOUSEHOLDER) [3];TOTAL POPULATION IN OCCUPIED HOUSING UNITS BY TENURE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (WHITE ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (ASIAN ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (SOME OTHER RACE ALONE HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (TWO OR MORE RACES HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (HISPANIC OR LATINO HOUSEHOLDER) [3];AVERAGE HOUSEHOLD SIZE OF OCCUPIED HOUSING UNITS BY TENURE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [3];HOUSEHOLD SIZE [8];TENURE BY RACE OF HOUSEHOLDER [17];TENURE BY HOUSEHOLD SIZE [17];TENURE BY HOUSEHOLD SIZE (WHITE ALONE HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [17];IMPUTATION OF TENURE [5];TOTAL POPULATION [1];URBAN AND RURAL [6];RACE [71];HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE [73];RACE FOR THE POPULATION 18 YEARS AND OVER [71];HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER [73];RACE [8];HISPANIC OR LATINO BY RACE [17];RACE (TOTAL RACES TALLIED) [7];HISPANIC OR LATINO BY RACE (TOTAL RACES TALLIED) [15];HISPANIC OR LATINO [1];SEX BY AGE [49];SEX BY AGE (WHITE ALONE) [49];SEX BY AGE (BLACK OR AFRICAN AMERICAN ALONE) [49];SEX BY AGE (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [49];SEX BY AGE (ASIAN ALONE) [49];SEX BY AGE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [49];SEX BY AGE (SOME OTHER RACE ALONE) [49];SEX BY AGE (TWO OR MORE RACES) [49];SEX BY AGE (HISPANIC OR LATINO) [49];SEX BY AGE (WHITE ALONE, NOT HISPANIC OR LATINO) [49];MEDIAN AGE BY SEX [3];MEDIAN AGE BY SEX (WHITE ALONE) [3];MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) [3];MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [3];MEDIAN AGE BY SEX (ASIAN ALONE) [3];MEDIAN AGE BY SEX (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [3];MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) [3];MEDIAN AGE BY SEX (TWO OR MORE RACES) [3];MEDIAN AGE BY SEX (HISPANIC OR LATINO) [3];MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) [3];SEX BY AGE FOR THE POPULATION UNDER 20 YEARS [43];HOUSEHOLDS [1];HOUSEHOLDS (WHITE ALONE HOUSEHOLDER) [1];HOUSEHOLDS (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];HOUSEHOLDS (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];HOUSEHOLDS (ASIAN ALONE HOUSEHOLDER) [1];HOUSEHOLDS (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [1];HOUSEHOLDS (SOME OTHER RACE ALONE HOUSEHOLDER) [1];HOUSEHOLDS (TWO OR MORE RACES HOUSEHOLDER) [1];HOUSEHOLDS (HISPANIC OR LATINO HOUSEHOLDER) [1];HOUSEHOLDS (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS [1];POPULATION IN HOUSEHOLDS (WHITE ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (ASIAN ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (SOME OTHER RACE ALONE HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (TWO OR MORE RACES HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (HISPANIC OR LATINO HOUSEHOLDER) [1];POPULATION IN HOUSEHOLDS (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE [1];AVERAGE HOUSEHOLD SIZE (WHITE ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (ASIAN ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (SOME OTHER RACE ALONE HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (TWO OR MORE RACES HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (HISPANIC OR LATINO HOUSEHOLDER) [1];AVERAGE HOUSEHOLD SIZE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];HOUSEHOLD SIZE, HOUSEHOLD TYPE, AND PRESENCE OF OWN CHILDREN [19];HOUSEHOLDS BY PRESENCE OF PEOPLE UNDER 18 YEARS BY HOUSEHOLD TYPE [19];HOUSEHOLDS BY AGE OF HOUSEHOLDER BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY PRESENCE OF OWN CHILDREN [31];HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER [19];HOUSEHOLDS BY PRESENCE OF PEOPLE 60 YEARS AND OVER, HOUSEHOLD SIZE, AND HOUSEHOLD TYPE [11];HOUSEHOLDS BY PRESENCE OF PEOPLE 65 YEARS AND OVER, HOUSEHOLD SIZE, AND HOUSEHOLD TYPE [11];HOUSEHOLDS BY PRESENCE OF PEOPLE 75 YEARS AND OVER, HOUSEHOLD SIZE, AND HOUSEHOLD TYPE [11];HOUSEHOLDS BY PRESENCE OF NONRELATIVES [3];HOUSEHOLD TYPE BY HOUSEHOLD SIZE [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (WHITE ALONE HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (ASIAN ALONE HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [16];TENURE BY HOUSEHOLD SIZE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (ASIAN ALONE HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (SOME OTHER RACE ALONE HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (TWO OR MORE RACES HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (HISPANIC OR LATINO HOUSEHOLDER) [17];TENURE BY HOUSEHOLD SIZE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [17];TENURE BY AGE OF HOUSEHOLDER [19];TENURE BY AGE OF HOUSEHOLDER (WHITE ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (ASIAN ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (SOME OTHER RACE ALONE HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (TWO OR MORE RACES HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (HISPANIC OR LATINO HOUSEHOLDER) [19];TENURE BY AGE OF HOUSEHOLDER (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [19];TENURE BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY AGE OF HOUSEHOLDER [69];OCCUPIED HOUSING UNITS SUBSTITUTED [3];IMPUTATION OF VACANCY STATUS [5];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (SOME OTHER RACE ALONE HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (TWO OR MORE RACES HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (HISPANIC OR LATINO HOUSEHOLDER) [16];HOUSEHOLD TYPE BY HOUSEHOLD SIZE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [16];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (WHITE ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (BLACK OR AFRICAN AMERICAN ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (ASIAN ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (SOME OTHER RACE ALONE) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (TWO OR MORE RACES) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (HISPANIC OR LATINO) [27];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) (WHITE ALONE, NOT HISPANIC OR LATINO) [27];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (WHITE ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (BLACK OR AFRICAN AMERICAN ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (ASIAN ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (SOME OTHER RACE ALONE) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (TWO OR MORE RACES) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (HISPANIC OR LATINO) [17];RELATIONSHIP BY HOUSEHOLD TYPE FOR THE POPULATION UNDER 18 YEARS (WHITE ALONE, NOT HISPANIC OR LATINO) [17];RELATIONSHIP BY AGE FOR THE POPULATION UNDER 18 YEARS [46];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (WHITE ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (ASIAN ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (SOME OTHER RACE ALONE) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (TWO OR MORE RACES) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (HISPANIC OR LATINO) [22];RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) [22];FAMILIES [1];FAMILIES (WHITE ALONE HOUSEHOLDER) [1];FAMILIES (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];FAMILIES (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];FAMILIES (ASIAN ALONE HOUSEHOLDER) [1];FAMILIES (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [1];FAMILIES (SOME OTHER RACE ALONE HOUSEHOLDER) [1];FAMILIES (TWO OR MORE RACES HOUSEHOLDER) [1];FAMILIES (HISPANIC OR LATINO HOUSEHOLDER) [1];FAMILIES (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];POPULATION IN FAMILIES [1];POPULATION IN FAMILIES (WHITE ALONE HOUSEHOLDER) [1];POPULATION IN FAMILIES (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];POPULATION IN FAMILIES (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];POPULATION IN FAMILIES (ASIAN ALONE HOUSEHOLDER) [1];POPULATION IN FAMILIES (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER)  [1];POPULATION IN FAMILIES (SOME OTHER RACE ALONE HOUSEHOLDER) [1];POPULATION IN FAMILIES (TWO OR MORE RACES HOUSEHOLDER) [1];POPULATION IN FAMILIES (HISPANIC OR LATINO HOUSEHOLDER) [1];POPULATION IN FAMILIES (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];AVERAGE FAMILY SIZE [1];AVERAGE FAMILY SIZE (WHITE ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (ASIAN ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (SOME OTHER RACE ALONE HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (TWO OR MORE RACES HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (HISPANIC OR LATINO HOUSEHOLDER) [1];AVERAGE FAMILY SIZE (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [1];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (WHITE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (ASIAN ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (SOME OTHER RACE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (TWO OR MORE RACES HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (HISPANIC OR LATINO HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF OWN CHILDREN (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (WHITE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (BLACK OR AFRICAN AMERICAN ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (AMERICAN INDIAN AND ALASKA NATIVE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (ASIAN ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (SOME OTHER RACE ALONE HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (TWO OR MORE RACES HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (HISPANIC OR LATINO HOUSEHOLDER) [20];FAMILY TYPE BY PRESENCE AND AGE OF RELATED CHILDREN (WHITE ALONE, NOT HISPANIC OR LATINO HOUSEHOLDER) [20];OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE [20];GROUP QUARTERS POPULATION BY GROUP QUARTERS TYPE [9];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE [57];POPULATION SUBSTITUTED [5];IMPUTATION OF POPULATION ITEMS [3];IMPUTATION OF RACE [3];IMPUTATION OF HISPANIC OR LATINO [3];IMPUTATION OF SEX [3];IMPUTATION OF AGE [3];IMPUTATION OF RELATIONSHIP [3];AMERICAN INDIAN AND ALASKA NATIVE ALONE WITH ONE TRIBE REPORTED FOR SELECTED TRIBES [47];AMERICAN INDIAN AND ALASKA NATIVE ALONE WITH ONE OR MORE TRIBES REPORTED FOR SELECTED TRIBES [47];AMERICAN INDIAN AND ALASKA NATIVE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES AND WITH ONE OR MORE TRIBES REPORTED FOR SELECTED TRIBES [47];AMERICAN INDIAN AND ALASKA NATIVE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES [9];ASIAN ALONE WITH ONE ASIAN CATEGORY FOR SELECTED GROUPS [19];ASIAN ALONE WITH ONE OR MORE ASIAN CATEGORIES FOR SELECTED GROUPS [19];ASIAN ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES, AND WITH ONE OR MORE ASIAN CATEGORIES FOR SELECTED GROUPS [19];NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE WITH ONE NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER CATEGORY FOR SELECTED GROUPS [14];NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE WITH ONE OR MORE NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER CATEGORIES FOR SELECTED GROUPS [14];NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES, AND WITH ONE OR MORE NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER CATEGORIES FOR SELECTED GROUPS [14];HISPANIC OR LATINO BY SPECIFIC ORIGIN [31];SEX BY AGE [209];SEX BY AGE (WHITE ALONE) [209];SEX BY AGE (BLACK OR AFRICAN AMERICAN ALONE) [209];SEX BY AGE (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [209];SEX BY AGE (ASIAN ALONE) [209];SEX BY AGE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [209];SEX BY AGE (SOME OTHER RACE ALONE) [209];SEX BY AGE (TWO OR MORE RACES) [209];SEX BY AGE (HISPANIC OR LATINO) [209];SEX BY AGE (WHITE ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (BLACK OR AFRICAN AMERICAN ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (AMERICAN INDIAN AND ALASKA NATIVE ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (ASIAN ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (SOME OTHER RACE ALONE, NOT HISPANIC OR LATINO) [209];SEX BY AGE (TWO OR MORE RACES, NOT HISPANIC OR LATINO) [209];SEX BY AGE [49];SEX BY AGE (WHITE ALONE) [49];SEX BY AGE (BLACK OR AFRICAN AMERICAN ALONE) [49];SEX BY AGE (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [49];SEX BY AGE (ASIAN ALONE) [49];SEX BY AGE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [49];SEX BY AGE (SOME OTHER RACE ALONE) [49];SEX BY AGE (TWO OR MORE RACES) [49];SEX BY AGE (HISPANIC OR LATINO) [49];SEX BY AGE (WHITE ALONE, NOT HISPANIC OR LATINO) [49];UNMARRIED-PARTNER HOUSEHOLDS BY SEX OF PARTNERS [7];NONRELATIVES BY HOUSEHOLD TYPE [13];NONRELATIVES BY HOUSEHOLD TYPE (WHITE ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (BLACK OR AFRICAN AMERICAN ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (ASIAN ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (SOME OTHER RACE ALONE) [13];NONRELATIVES BY HOUSEHOLD TYPE (TWO OR MORE RACES) [13];NONRELATIVES BY HOUSEHOLD TYPE (HISPANIC OR LATINO) [13];NONRELATIVES BY HOUSEHOLD TYPE (WHITE ALONE, NOT HISPANIC OR LATINO) [13];GROUP QUARTERS POPULATION BY GROUP QUARTERS TYPE [52];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (WHITE ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (BLACK OR AFRICAN AMERICAN ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (AMERICAN INDIAN AND ALASKA NATIVE ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (ASIAN ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (SOME OTHER RACE ALONE) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (TWO OR MORE RACES) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (HISPANIC OR LATINO) [75];GROUP QUARTERS POPULATION BY SEX BY AGE BY GROUP QUARTERS TYPE (WHITE ALONE, NOT HISPANIC OR LATINO) [75]",
+      "predicateType": "string",
+      "group": "P006",
+      "limit": 0,
+      "predicateOnly": true
+    }
+  }
+}

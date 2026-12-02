@@ -1,0 +1,35 @@
+{
+ "citizenship": {
+  "Slovenská republika": "Slovak Republic",
+  "ostatní": "Other",
+  "státy EU": "EU states",
+  "Česká republika": "Czech Republic"
+ },
+ "ethnicity": {
+  "moravská": "Moravian",
+  "nezjištěna": "Not identified",
+  "německá": "German",
+  "ostatní": "Other",
+  "polská": "Polish",
+  "romská": "Roma",
+  "ruská": "Russian",
+  "slezská": "Silesian",
+  "slovenská": "Slovak",
+  "ukrajinská": "Ukrainian",
+  "vietnamská": "Vietnamese",
+  "česká": "Czech"
+ },
+ "religion": {
+  "Církev adventistů sedmého dne": "Seventh-Day Adventists Church",
+  "Církev československá husitská": "Czechoslovak Hussite Church",
+  "Církev římskokatolická": "Roman Catholic Church",
+  "Náb. spol. Svědkové Jehovovi": "Jehovah's Witnesses",
+  "Pravoslavná církev v čes. zemích": "Orthodox Church in the Czech Lands",
+  "Slezská církev evangelická a. v.": "Silesian Evangelical Church of Augsburg Confession",
+  "Starokatolická církev v ČR": "Old Catholic Church in the CR",
+  "bez vyznání": "Nondenominational",
+  "nezjištěno": "Not identified",
+  "ostatní a nepřesně určené": "Others and not clearly stated",
+  "Českobratr. církev evangelická": "Evangelical Church of Czech Brethren"
+ }
+}

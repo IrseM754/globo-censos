@@ -304,6 +304,48 @@ sources:
   cyprus/cystat_census2021:
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
+  uk/nrs_census2011_timeline:   # 2011 census for the timeline (Q84)
+    country_of_birth:
+      native:
+        - "Europe: United Kingdom: England"
+        - "Europe: United Kingdom: Northern Ireland"
+        - "Europe: United Kingdom: Scotland"
+        - "Europe: United Kingdom: Wales"
+        - "Europe: United Kingdom: UK part not specified"
+  uk/nisra_census2011_timeline:   # 2011 census for the timeline (Q84); Irish passports neutral until Q91
+    country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
+    passports_held:
+      native: ["United Kingdom only", "United Kingdom and Ireland only", "United Kingdom and other (not Ireland)"]
+      neutral: ["No passport", "Ireland only", "Ireland and other (not United Kingdom)"]
+  ellada/elstat_census2011_timeline:   # 2011 census (timeline, Q84): Greek citizens (dual included) / born in any region of Greece
+    citizenship_country: {native: ["Ελλάδα(1)"]}
+    citizenship_group: {native: ["Ελλάδα(1)"]}
+    place_of_birth:
+      native: ["Περιφέρεια Ανατολικής Μακεδονίας και Θράκης", "Περιφέρεια Κεντρικής Μακεδονίας", "Περιφέρεια Δυτικής Μακεδονίας",
+               "Περιφέρεια Ηπείρου", "Περιφέρεια Θεσσαλίας", "Περιφέρεια Στερεάς Ελλάδας", "Περιφέρεια Ιόνιων Νησιών",
+               "Περιφέρεια Δυτικής Ελλάδας", "Περιφέρεια Πελοποννήσου", "Περιφέρεια Αττικής", "Περιφέρεια Βόρειου Αιγαίου",
+               "Περιφέρεια Νότιου Αιγαίου", "Περιφέρεια Κρήτης"]
+  deutschland/zensus2011_timeline:   # Zensus 2011, 9 May 2011 (timeline, Q84)
+    citizenship_country: {native: ["Deutschland"], neutral: ["Ohne Angabe", "Ungeklärt"]}
+    country_of_birth: {native: ["Deutschland"], neutral: ["Ohne Angabe", "Ungeklärt"]}
+    citizenship_group: {native: ["Deutschland"], neutral: ["Sonstige"]}
+    country_of_birth_group: {native: ["Deutschland"], neutral: ["Sonstige"]}
+  russia/rosstat_vpn2010_timeline:   # 2010 census (timeline, Q84)
+    citizenship_country: {native: ["граждане России"]}
+  cesko/czso_census2001_timeline:   # 2001 census by kraj (timeline, Q84)
+    citizenship: {native: ["Česká republika"]}
+  polska/gus_census2002_timeline:   # 2002 census by voivodeship (timeline, Q84)
+    citizenship: {native: ["wyłącznie polskie", "polskie i inne"], neutral: ["nieustalone"]}
+    country_of_birth: {native: ["Urodzeni w Polsce"], neutral: ["Nieustalone miejsce urodzenia"], unranked: ["Kraj nieustalony"]}
+  lietuva/lsd_census_timeline:   # 2001 and 2011 censuses (timeline, Q84)
+    country_of_birth: {native: ["Lietuva"]}
+    citizenship_country: {native: ["Lietuvos Respublikos"], neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]}
+  estonia/stat_census_timeline:   # 2000 and 2011 censuses (timeline, Q84); "EV endine ala" (former territory of Estonia, 2000) neutral: DESIGN DECISION
+    citizenship_country: {native: ["Eesti kodakondsus"]}
+    country_of_birth: {native: ["Eesti"], neutral: ["EV endine ala"]}
+  latvija/csp_census_timeline:   # 2000 and 2011 censuses (timeline, Q84)
+    citizenship: {native: ["Latvijas pilsoņi"]}
+    country_of_birth: {native: ["Latvija"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

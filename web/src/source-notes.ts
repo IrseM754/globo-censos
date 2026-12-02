@@ -47,6 +47,21 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "severna_makedonija/makstat_census2002", note: "note.makstat2002" },
   { source: "hrvatska/dzs_census2001", note: "note.dzs2001" },
   { source: "balgariya/nsi_census2001", note: "note.nsi2001" },
+  { source: "lietuva/lsd_census", note: "note.lsd_census_timeline" },
+  { source: "estonia/stat_census", note: "note.estonia_census_timeline" },
+  { source: "latvija/csp_census", note: "note.csp_census_timeline" },
+  { source: "uk/nrs_census2011", note: "note.nrs2011" },
+  { source: "uk/nrs_census2011", variable: "language_at_home", note: "note.nrs2011_language_at_home" },
+  { source: "uk/nisra_census2011", note: "note.nisra2011" },
+  { source: "uk/nisra_census2011", variable: "passports_held", note: "note.nisra2011_passports_held" },
+  { source: "ellada/elstat_census2011", note: "note.elstat2011" },
+  { source: "deutschland/zensus2011", note: "note.zensus2011" },
+  { source: "russia/rosstat_vpn2010", note: "note.rosstat2010" },
+  { source: "cesko/czso_census2001", note: "note.czso2001" },
+  { source: "polska/gus_census2002", note: "note.gus2002" },
+  { source: "romania/ins_census2002", note: "note.ins2002" },
+  { source: "srbija/rzs_census2002", note: "note.rzs2002" },
+  { source: "eeuu/census_decennial", note: "note.us_decennial" },
   { source: "armenia/armstat_ilcs2024", note: "note.armstat_ilcs2024" },
   { source: "cyprus/cystat_census2021", note: "note.cystat2021" },
   { source: "greenland/statgl_bexst8g", note: "note.statgl_bexst8g" },
@@ -82,7 +97,9 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "magyarorszag/ksh_census2022", variable: "mother_tongue", note: "note.ksh2022_mother_tongue" },
   { source: "magyarorszag/ksh_census2022", variable: "language_at_home", note: "note.ksh2022_language_at_home" },
   { source: "magyarorszag/ksh_census2022", variable: "religion", note: "note.ksh2022_religion" },
+  { source: "magyarorszag/ksh_census2022_timeline", note: "note.ksh_timeline" },
   { source: "eire/cso_saps2022", note: "note.cso2022_saps" },
+  { source: "eire/cso_saps2022_timeline", note: "note.cso_timeline" },
   { source: "switzerland/bfs_statpop", note: "note.bfs_statpop" },
   { source: "switzerland/bfs_structural_survey", variable: "main_language", note: "note.bfs_se_main_language" },
   { source: "switzerland/bfs_structural_survey", variable: "religion", note: "note.bfs_se_religion" },
@@ -128,6 +145,9 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "uk/ons_census2021_ew", note: "note.ons2021_ew" },
   { source: "uk/ons_census2021_ew", variable: "main_language", note: "note.ons2021_ew_main_language" },
   { source: "uk/ons_census2021_ew", variable: "passports_held", note: "note.ons2021_ew_passports_held" },
+  // Older year (timeline): its own notes, so the panel does not show the 2021 census date for 2011 figures.
+  { source: "uk/ons_census2021_ew_timeline", note: "note.ons2011_ew" },
+  { source: "uk/ons_census2021_ew_timeline", variable: "main_language", note: "note.ons2011_ew_main_language" },
   { source: "uk/nisra_census2021", note: "note.nisra2021" },
   { source: "uk/nisra_census2021", variable: "passports_held", note: "note.nisra2021_passports_held" },
   { source: "uk/nrs_census2022", note: "note.nrs2022" },
@@ -143,9 +163,13 @@ export function notesFor(
   regionId = "",
 ): MessageKey[] {
   if (!sourceId) return [];
+  // An older year (timeline, "<source>_timeline") uses the notes written for it under its own id when there are
+  // any, because a note of the newest figures may name their date; otherwise those of the source itself.
+  const own = SOURCE_NOTES.some((n) => n.source === sourceId);
+  const key = own ? sourceId : baseSource(sourceId);
   const out: MessageKey[] = [];
   for (const n of SOURCE_NOTES) {
-    if (n.source !== baseSource(sourceId)) continue;
+    if (n.source !== key) continue;
     if (n.variable && n.variable !== variable) continue;
     if (n.level && n.level !== level) continue;
     if (n.regionPrefix && !regionId.startsWith(n.regionPrefix)) continue;
