@@ -103,10 +103,21 @@ export function classifyRegion(
 }
 
 /**
- * Fallback colour for categories missing from config/palette.yaml (stable hash -> hue).
+ * Fallback colour for categories missing from config/palette.yaml (stable hash -> hue), as #rrggbb because the
+ * hatch canvas (hatch.ts) only parses hex colours.
  */
 export function provisionalColor(category: string): string {
   let h = 0;
   for (let i = 0; i < category.length; i++) h = (h * 31 + category.charCodeAt(i)) >>> 0;
-  return `hsl(${h % 360} 45% 55%)`;
+  return hslToHex(h % 360, 0.45, 0.55);
+}
+
+function hslToHex(hue: number, s: number, l: number): string {
+  const a = s * Math.min(l, 1 - l);
+  const f = (n: number) => {
+    const k = (n + hue / 30) % 12;
+    const c = l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1));
+    return Math.round(c * 255).toString(16).padStart(2, "0");
+  };
+  return `#${f(0)}${f(8)}${f(4)}`;
 }
