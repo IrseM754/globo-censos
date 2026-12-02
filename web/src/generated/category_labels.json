@@ -6603,6 +6603,84 @@
    "Švédske kráľovstvo": "Sweden"
   }
  },
+ "srbija/rzs_census2011_timeline": {
+  "citizenship": {
+   "Без држављанства": "Without citizenship",
+   "Друге државе": "Citizenship of another country",
+   "Републике Србије": "Citizenship of the Republic of Serbia",
+   "Републике Србије и друге државе": "Citizenship of the Republic of Serbia and another country"
+  },
+  "ethnicity": {
+   "Југословени": "Yugoslavs",
+   "Албанци": "Albanians",
+   "Бошњаци": "Bosniaks",
+   "Бугари": "Bulgarians",
+   "Буњевци": "Bunjevci",
+   "Власи": "Vlachs",
+   "Горанци": "Goranci",
+   "Изјаснили се у смислу регионалне припадности": "Declared in terms of regional affiliation",
+   "Македонци": "Macedonians",
+   "Мађари": "Hungarians",
+   "Муслимани": "Muslims",
+   "Не желе да се изјасне": "Do not wish to declare",
+   "Немци": "Germans",
+   "Непознато": "Unknown",
+   "Остали": "Other",
+   "Роми": "Roma people",
+   "Румуни": "Romanians",
+   "Руси": "Russians",
+   "Русини": "Ruthenians",
+   "Словаци": "Slovaks",
+   "Словенци": "Slovenians",
+   "Срби": "Serbs",
+   "Украјинци": "Ukrainians",
+   "Хрвати": "Croats",
+   "Црногорци": "Montenegrins"
+  },
+  "mother_tongue": {
+   "Албански": "Albanian",
+   "Босански": "Bosnian",
+   "Бугарски": "Bulgarian",
+   "Буњевачки": "Bunjevački",
+   "Влашки": "Vlach language",
+   "Македонски": "Macedonian",
+   "Мађарски": "Hungarian",
+   "Немачки": "German",
+   "Непознато": "Unknown",
+   "Није се изјаснио": "Did not declare",
+   "Остали језици": "Other languages",
+   "Ромски": "Roma language",
+   "Румунски": "Romanian",
+   "Русински": "Ruthenian",
+   "Руски": "Russian",
+   "Словачки": "Slovak",
+   "Словеначки": "Slovenian",
+   "Српски": "Serbian",
+   "Хрватски": "Croatian",
+   "Црногорски": "Montenegrin"
+  },
+  "place_of_birth": {
+   "Непознато": "Unknown",
+   "Рођени у Републици Србији": "Born in the Republic of Serbia",
+   "Рођени у бившим републикама СФРЈ након проглашења самосталности": "Born in the former SFRY republics, after the declaration of independence",
+   "Рођени у бившим републикама СФРЈ пре проглашења самосталности": "Born in the former SFRY republics, before the declaration of independence",
+   "Рођени у осталим државама": "Born in other countries"
+  },
+  "religion": {
+   "Јудаистичка": "Judaism",
+   "Агностици": "Agnostics",
+   "Исламска": "Islam",
+   "Источњачке вероисповести": "Eastern religions",
+   "Католичка": "Catholic",
+   "Непознато": "Unknown",
+   "Нису верници (атеисти)": "Not believers (atheists)",
+   "Нису се изјаснили": "Did not declare",
+   "Остале вероисповести": "Other religions",
+   "Остале хришћанске": "Other Christian",
+   "Православна": "Orthodox",
+   "Протестантска": "Protestant"
+  }
+ },
  "srbija/rzs_census2022": {
   "citizenship": {
    "Без држављанства": "Without citizenship",

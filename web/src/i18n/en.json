@@ -96,6 +96,7 @@
   "sourcekind.europa/eurostat_migr_pop_groups": "official annual population statistics (Eurostat), 1 Jan {year}",
   "sourcekind.hrvatska/dzs_census2021": "census {year}",
   "sourcekind.srbija/rzs_census2022": "census {year}",
+  "sourcekind.srbija/rzs_census2011_timeline": "census {year}",
   "sourcekind.crna_gora/monstat_census2023": "census {year}",
   "sourcekind.severna_makedonija/makstat_census2021": "census {year}",
   "sourcekind.estonia/stat_census2021": "census {year}",

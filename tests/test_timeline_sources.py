@@ -310,3 +310,18 @@ def test_romania_census2011():
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "RO124")].set_index("category")["share"]
     assert eth.idxmax() == "Maghiari"                                    # Harghita
     assert labels["ethnicity"]["Romani"] == "Romanians" and "Romano-catolica" in labels["religion"]
+
+
+import transform_rzs_serbia_census2011_timeline as rs  # noqa: E402
+
+
+def test_serbia_census2011():
+    df, labels = rs.transform()
+    d = _check(df, [2011], "srbija/")
+    assert d.groupby("variable")["region_id"].nunique().eq(30).all()     # country + 4 regions + 25 areas
+    rel = d[(d["variable"] == "religion") & (d["region_id"] == "RS")].set_index("category")["value"]
+    assert "Свега хришћанска" not in rel and rel["Православна"] == 6079396
+    assert rel["Not published (rest of «Christian, all»)"] == 45083      # subtotal minus its four parts
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "RS124")].set_index("category")["share"]
+    assert eth.idxmax() == "Мађари"                                      # North Banat
+    assert all(e for v in labels.values() for e in v.values())
