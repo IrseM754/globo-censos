@@ -810,3 +810,38 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 **Opciones**: A) aceptar las propuestas tal cual (pasan a `ok` y se ven en inglés); B) aceptar con cambios que indiques; C) dejarlas en ruso.
 **Recomendación**: A, con *Roma* y *Yupik* (sin «Eskimo») si prefieres los términos que usan hoy los propios grupos.
 **Punto 2 (informativo)**: Rosstat incluye la República de Crimea y Sebastopol; no se leen ni se dibujan (la geometría de geoBoundaries tampoco los trae, y el censo ucraniano de 2001 está oculto por Q77). Si algún día quieres mostrarlos, habría que decidir cómo (es territorio disputado).
+
+## Q89 — Línea temporal: Chipre 2011 por distrito, siete aldeas fuera de los distritos dibujados (no bloquea) · ABIERTA · 2026-12-02
+**Contexto** (sesión interactiva, línea temporal): el censo 2011 de CYSTAT (país de nacimiento, ciudadanía, lengua hablada mejor) va por distrito sobre la geometría `CYDIST2021`. Siete comunidades tenían 34 habitantes en 2011 y ninguno en 2021 (Louroukina 11, Pano Zodeia 15, Kato Kivides 5, Vretsia 1, Sarama 2, Evretou 3, Melandra 2). La geometría de 2021 las dibuja dentro de la zona «no data» CY_DX, pero CYSTAT las cuenta en su distrito de 2011 (como mucho un 0,008 % del distrito). No se reparte ni se mueve nada; el script comprueba esa lista exacta.
+**Opciones**: A) mostrar la cifra del distrito tal como se publica, con una nota que lo explica (es lo que hay ahora); B) dejar «no data» los distritos afectados (Lefkosia, Lemesos, Pafos); C) construir una geometría de distritos de 2011.
+**Recomendación**: A. También: las lenguas «Yugoslavian» y «Sri Lankan» se muestran tal como las publica CYSTAT.
+
+## Q90 — Línea temporal: Macedonia del Norte 2002, lengua, religión y ciudadanía solo a nivel de país; etiquetas inglesas antiguas (no bloquea) · ABIERTA · 2026-12-02
+**Contexto**: la etnia de 2002 está por municipio, porque la MAKSTAT la recalculó a los municipios de 2004. Lengua materna, religión y ciudadanía solo se publican por los municipios de 1996, que no coinciden con los actuales, así que se muestran para el país entero.
+**Punto 1**:
+- A) sumar los municipios de 1996 a las 8 regiones NUTS 3, y aceptarlo solo si la etnia de 1996 sumada coincide exactamente, categoría por categoría, con las regiones de la MAKSTAT;
+- B) buscar la correspondencia oficial de localidad a municipio de 2004 (la ley de 2004) y sumar;
+- C) dejarlo a nivel de país (es lo que hay ahora).
+
+Es una agregación de datos, así que la decides tú. **Recomendación**: A si cuadra exactamente, y si no, C.
+**Punto 2**: las etiquetas inglesas oficiales de 2002 dicen «Rhomas», «Moslems (Islamic)», «Bosniac» y «Republic of Macedonia». **Propuesta**: mostrar Roma / Romani, Muslims (Islam), Bosniak y «Citizen of the Republic of Macedonia (now North Macedonia)».
+
+## Q91 — Línea temporal: Escocia e Irlanda del Norte 2011 (no bloquea) · ABIERTA · 2026-12-02
+1. **Escocia**: Fife, Perth and Kinross, North Lanarkshire y Glasgow cambiaron de límites en 2018–19 y tienen códigos nuevos, así que en 2011 quedan «no data», como en el criterio de Inglaterra y Gales. ¿Se mantiene así? **Recomendación**: sí.
+2. **Irlanda del Norte 2011, pasaportes irlandeses en la vista «no nativos»**: en 2021 una tabla cruzada (DT-0021) permite contarlos como parcialmente nacionales; en 2011 no hay tabla equivalente. Opciones: a) neutros (es lo que hay ahora); b) no nativos; c) buscar una tabla de NISRA de 2011 de país de nacimiento por pasaporte. **Recomendación**: a.
+3. **Escocia 2011, lengua**: el censo preguntó por la «lengua distinta del inglés usada en casa», no por la lengua principal, así que va en el modo «language at home» y no se mezcla con la lengua principal de 2022. ¿Te parece bien? ¿Se añade también la identidad nacional (KS202SC)?
+
+## Q92 — Línea temporal: Grecia 2011 (ELSTAT) (no bloquea) · ABIERTA · 2026-12-02
+1. **Monte Athos**: las cifras de ELSTAT de Macedonia Central y de la unidad de Calcídica incluyen el Athos, pero los polígonos NUTS no. EL52 y EL527 quedan «no data» y Grecia entera se muestra tal como se publica. **Recomendación**: mantenerlo así. La alternativa es mostrarlos con una nota.
+2. **Traducciones**: «Former Yugoslav Republic of Macedonia» y «Taiwan, Province of China» son traducciones literales de los nombres griegos de 2011. ¿Se cambian? Además, la fila «Λοιπά κράτη» («otros países») se guarda como «<continente>: Λοιπά κράτη» y «Ελλάδα(1)» conserva la marca de nota.
+3. **Municipios**: ELSTAT publica grupos de ciudadanía y lugar de nacimiento por los 325 municipios de 2011, pero no hay geometría de esos municipios. ¿Merece la pena construirla más adelante?
+
+## Q93 — Línea temporal: Alemania, Zensus 2011 (no bloquea) · ABIERTA · 2026-12-02
+1. **Etiquetas sensibles**: en vez de la edición inglesa de la base de datos se muestra «Taiwan» (no «Taiwan, Province of China»), «Serbia (including Kosovo)» para «Serbien (einschließlich Kosovo)», «North Macedonia (until 2019: Macedonia)» y «Eswatini». ¿Las confirmas?
+2. **Variable principal**: a nivel de distrito hay dos versiones de la ciudadanía y del país de nacimiento: grupos sobre las fronteras actuales (completo) y países concretos sobre las de 2011 (383 de 400 distritos). **Recomendación**: los países como variable principal donde existan y los grupos como variante; en municipios, solo los grupos.
+
+## Q94 — Línea temporal: Croacia y Bulgaria 2001 (no bloquea) · ABIERTA · 2026-12-02
+1. **Bulgaria 2001, etiqueta inglesa de los romaníes (traducción sensible)**: la edición inglesa oficial del NSI traduce «Ромска (циганска)» y «Ромски (цигански)» como «Gypsies». Mientras no contestes, se muestra la traducción literal del original, «Roma (Gypsy)» y «Romani (Gypsy)», en `config/categories.yaml`. Opciones: A) mantener «Roma (Gypsy)» / «Romani (Gypsy)»; B) «Roma» / «Romani», como en 2011 y 2021 y como Moldavia (Q33); C) la etiqueta oficial «Gypsies». **Recomendación**: A o B.
+2. **Croacia 2001**: se usa la tabla de etnia estándar, como en 2011. El DZS publica también una «clasificación detallada» (tabla 3.10) que desglosa «Ostali». ¿Se cambia a la detallada?
+3. **Croacia 2001**: «Pravoslavna crkva, svega» y «Nisu se izjasnili…, svega» se muestran como totales publicados, sin sus subconjuntos (las iglesias ortodoxas por separado no suman el total, y la afiliación regional es parte de los no declarados). No se calcula ningún resto.
+4. **Croacia 2001, límites de los condados**: igual que en el transform de 2011, se da por hecho que no han cambiado desde 1997. No se ha podido comprobar con una fuente oficial descargada.

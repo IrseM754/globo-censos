@@ -226,6 +226,26 @@
    "unranked": []
   }
  },
+ "cyprus/cystat_census2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "CYPRIOTS*"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "CYPRUS"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "cyprus/cystat_census2021": {
   "citizenship_country": {
    "foreign_only": false,
@@ -848,6 +868,26 @@
    "unranked": []
   }
  },
+ "hrvatska/dzs_census2001_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Hrvatsko, svega"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Rođeni na području Republike Hrvatske - svega"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "hrvatska/dzs_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
@@ -1363,6 +1403,18 @@
    "foreign_only": false,
    "native": [
     "Sammarinesi"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "severna_makedonija/makstat_census2002_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Државјанин на Република Македонија",
+    "Државјанин на Република Македонија и на друга држава"
    ],
    "neutral": [],
    "partly_native": [],

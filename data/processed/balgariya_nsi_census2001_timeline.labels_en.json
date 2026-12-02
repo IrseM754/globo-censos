@@ -1,0 +1,35 @@
+{
+ "ethnicity": {
+  "Арменска": "Armenian",
+  "Българска": "Bulgarian",
+  "Влашка": "Vlach",
+  "Гръцка": "Greek",
+  "Друга": "Other",
+  "Еврейска": "Jewish",
+  "Македонска": "Macedonian",
+  "Не се самоопределя": "Not stated",
+  "Непоказано": "Unknown",
+  "Ромска (циганска)": "Gypsies",
+  "Румънска": "Romanian",
+  "Руска": "Russian",
+  "Турска": "Turkish",
+  "Украинска": "Ukrainian"
+ },
+ "mother_tongue": {
+  "Български": "Bulgarian",
+  "Друг": "Other",
+  "Не се самоопределя": "Not stated",
+  "Непоказано": "Unknown",
+  "Ромски (цигански)": "Gypsies",
+  "Турски": "Turkish"
+ },
+ "religion": {
+  "Друго": "Other",
+  "Източно православно": "Eastern Orthodox",
+  "Католическо": "Catholic",
+  "Мюсюлманско": "Moslem",
+  "Не се самоопределя": "Not stated",
+  "Непоказано": "Unknown",
+  "Протестантско": "Protestant"
+ }
+}

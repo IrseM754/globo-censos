@@ -304,6 +304,12 @@ sources:
   cyprus/cystat_census2021:
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
+  hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
+    citizenship: {native: ["Hrvatsko, svega"]}
+    country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}
+  cyprus/cystat_census2011_timeline:   # 2011 census (timeline, Q84)
+    country_of_birth: {native: ["CYPRUS"]}
+    citizenship_country: {native: ["CYPRIOTS*"]}   # includes those with Cypriot as second citizenship
   switzerland/bfs_statpop:
     country_of_birth: {native: ["In Switzerland"]}
     citizenship_country: {native: ["Switzerland"]}
@@ -385,6 +391,8 @@ sources:
   severna_makedonija/makstat_census2021:
     citizenship: {native: ["Државјани на Република Северна Македонија", "Државјани на Република Северна Македонија и друга држава"]}
     place_of_birth: {native: ["Вкупно родени во РС Македонија"]}
+  severna_makedonija/makstat_census2002_timeline:   # 2002 census (timeline, Q84); stateless persons are not native
+    citizenship: {native: ["Државјанин на Република Македонија", "Државјанин на Република Македонија и на друга држава"]}
   turkey/tuik_adnks_t4:
     place_of_birth: {native: ["Born in the province of residence", "Born in a different province"]}
   kosovo/kas_census2011_timeline:   # 2011 census (timeline, Q84), same labels as 2024

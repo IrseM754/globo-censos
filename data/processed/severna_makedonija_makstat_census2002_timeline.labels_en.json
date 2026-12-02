@@ -1,0 +1,35 @@
+{
+ "citizenship": {
+  "Без државјанство": "Without citizenship",
+  "Државјанин на Република Македонија": "Citizen of the Republic of Macedonia",
+  "Државјанин на Република Македонија и на друга држава": "Citizen of the Republic of Macedonia and other country",
+  "Државјанин на друга држава": "Citizen of other country"
+ },
+ "ethnicity": {
+  "Албанци": "Albanians",
+  "Бошњаци": "Bosniaks",
+  "Власи": "Vlachs",
+  "Македонци": "Macedonians",
+  "Останати": "Others",
+  "Роми": "Rhomas",
+  "Срби": "Serbs",
+  "Турци": "Turks"
+ },
+ "mother_tongue": {
+  "албански": "Albanian",
+  "бошњачки": "Bosniac",
+  "влашки": "Vlach",
+  "македонски": "Macedonian",
+  "останати": "Other",
+  "ромски": "Rhoma",
+  "српски": "Serbian",
+  "турски": "Turkish"
+ },
+ "religion": {
+  "католици": "Catholics",
+  "муслимани (ислам)": "Moslems (Islamic)",
+  "останати": "Other",
+  "православни": "Orthodox",
+  "протестанти": "Protestants"
+ }
+}

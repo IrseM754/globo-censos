@@ -391,3 +391,99 @@ def test_armenia_census2011():
     assert mt["Հունարեն"] == 332 and labels["mother_tongue"]["Անգլերեն"] == "English"   # column order differs by edition
     rel = d[d["variable"] == "religion"].set_index("category")["value"]
     assert rel.sum() == 3018854 and rel["Հայ առաքելական"] == 2796519                  # "follower" subtotal not counted
+
+
+import transform_geostat_georgia_census2014_timeline as ge  # noqa: E402
+
+
+@pytest.mark.skipif(not ge.have_raw(), reason="run download_geostat_georgia_census2014_timeline.py")
+def test_georgia_census2014():
+    df, labels = ge.transform()
+    d = _check(df, [2014], "georgia/")
+    assert d.groupby("variable")["region_id"].nunique().eq(11).all()     # Abkhazia and Tskhinvali not enumerated
+    assert set(df.loc[df["category"] == schema.NO_DATA_CATEGORY, "region_id"]) == {"GE12", "GE48"}
+    eth = d[d["variable"] == "ethnicity"].groupby("category")["value"].sum()
+    assert eth.sum() == 3713804 and eth["ქართველი"] == 3224564 and labels["ethnicity"]["აზერბაიჯანელი"] == "Azerbaijanis"
+    rel = d[d["variable"] == "religion"].groupby("category")["value"].sum()
+    assert rel["მართლმადიდებელი"] == 3097573 and labels["religion"]["სომხური-სამოციქულო"] == "Armenian Apostolic"
+
+
+import transform_bns_moldova_census2014_timeline as md14  # noqa: E402
+
+
+@pytest.mark.skipif(not md14.have_raw(), reason="run download_bns_moldova_census2014_timeline.py")
+def test_moldova_census2014():
+    df, labels = md14.transform()
+    d = _check(df, [2014], "moldova/")
+    assert d.groupby("variable")["region_id"].nunique().eq(35).all()     # Bender and the Left Bank not enumerated
+    assert set(df.loc[df["category"] == schema.NO_DATA_CATEGORY, "region_id"]) == {"MD-BD", "MD-SN"}
+    rel = d[d["variable"] == "religion"].groupby("category")["value"].sum()
+    assert rel.sum() == 2804801 and rel["Ortodoxă"] == 2528152
+    eth = d[d["variable"] == "ethnicity"].groupby("category")["value"].sum()
+    assert eth["Moldoveni"] == 2068058                                   # counts rebuilt exactly from full-precision %
+    mt = d[d["variable"] == "mother_tongue"].groupby("category")["value"].sum()
+    assert mt["Moldovenească"] == 1544726
+
+
+import transform_cystat_cyprus_census2011_timeline as cy11  # noqa: E402
+
+
+@pytest.mark.skipif(not cy11.have_raw(), reason="run download_cystat_cyprus_census2011_timeline.py")
+def test_cyprus_census2011():
+    df, labels = cy11.transform()
+    d = _check(df, [2011], "cyprus/")
+    assert d.groupby("variable")["region_id"].nunique().eq(5).all()      # government-controlled districts
+    assert (df.loc[df["region_id"] == "CY_DX", "category"] == schema.NO_DATA_CATEGORY).all()
+    tot = d.groupby("variable")["value"].sum()
+    assert tot.eq(840407).all()
+    cob = d[d["variable"] == "country_of_birth"].groupby("category")["value"].sum()
+    cit = d[d["variable"] == "citizenship_country"].groupby("category")["value"].sum()
+    lang = d[d["variable"] == "main_language"].groupby("category")["value"].sum()
+    assert cob["CYPRUS"] == 638124 and cit["CYPRIOTS*"] == 667398 and lang["Greek"] == 679833
+
+
+import transform_makstat_north_macedonia_census2002_timeline as mk02  # noqa: E402
+
+
+@pytest.mark.skipif(not mk02.have_raw(), reason="run download_makstat_north_macedonia_census2002_timeline.py")
+def test_north_macedonia_census2002():
+    df, labels = mk02.transform()
+    d = _check(df, [2002], "severna_makedonija/")
+    nat = d[d["region_id"] == "MK"].groupby("variable")["value"].sum()
+    assert nat.eq(2022547).all() and set(nat.index) == {"ethnicity", "mother_tongue", "religion", "citizenship"}
+    assert d[(d["variable"] == "ethnicity") & (d["level"] == "LAU")]["region_id"].nunique() == 80   # Kičevo merged
+    assert set(d.loc[d["variable"] != "ethnicity", "level"]) == {"NUTS0", "NUTS2"}                  # 1996 municipalities
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "MK")].set_index("category")["value"]
+    assert eth["Македонци"] == 1297981 and eth["Албанци"] == 509083
+    rel = d[(d["variable"] == "religion") & (d["region_id"] == "MK")].set_index("category")["value"]
+    assert rel["православни"] == 1310184
+
+
+import transform_dzs_croatia_census2001_timeline as hr01  # noqa: E402
+
+
+@pytest.mark.skipif(not hr01.have_raw(), reason="run download_dzs_croatia_census2001_timeline.py")
+def test_croatia_census2001():
+    df, labels = hr01.transform()
+    d = _check(df, [2001], "hrvatska/")
+    assert d[d["level"] == "NUTS3"].groupby("variable")["region_id"].nunique().eq(21).all()   # counties
+    nat = d[d["level"] == "NUTS0"]
+    assert nat.groupby("variable")["value"].sum().eq(4437460).all()
+    eth = nat[nat["variable"] == "ethnicity"].set_index("category")["value"]
+    rel = nat[nat["variable"] == "religion"].set_index("category")["value"]
+    assert eth["Hrvati"] == 3977171 and rel["Katolička crkva"] == 3897332
+
+
+import transform_nsi_bulgaria_census2001_timeline as bg01  # noqa: E402
+
+
+@pytest.mark.skipif(not bg01.have_raw(), reason="run download_nsi_bulgaria_census2001_timeline.py")
+def test_bulgaria_census2001():
+    df, labels = bg01.transform()
+    d = _check(df, [2001], "balgariya/")
+    assert d[d["level"] == "NUTS3"].groupby("variable")["region_id"].nunique().eq(28).all()   # oblasti
+    nat = d[d["level"] == "NUTS0"]
+    assert nat.groupby("variable")["value"].sum().eq(7928901).all()                          # whole population
+    eth = nat[nat["variable"] == "ethnicity"].set_index("category")["value"]
+    rel = nat[nat["variable"] == "religion"].set_index("category")["value"]
+    assert eth["Българска"] == 6655210 and rel["Мюсюлманско"] == 966978
