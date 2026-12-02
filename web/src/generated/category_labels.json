@@ -1,4 +1,53 @@
 {
+ "albania/instat_census2011_timeline": {
+  "citizenship": {
+   "Pa shtetësi": "Stateless",
+   "Shqiptare": "Albanian",
+   "Shqiptare dhe tjetër": "Albanian and other",
+   "Shtetësi tjetër": "Other Citizenship"
+  },
+  "country_of_birth": {
+   "Jashtë vendit": "Foreign countries",
+   "Shqiperi": "Albania"
+  },
+  "ethnicity": {
+   "Arumune": "Aromanian",
+   "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+   "Egjiptiane": "Egyptian",
+   "Greke": "Greek",
+   "Malazeze": "Montenegrin",
+   "Maqedonase": "Macedonian",
+   "Preferoj të mos përgjigjem": "Prefer not to answer",
+   "Rome": "Roma",
+   "Shqiptare": "Albanian",
+   "Tjeter": "Other"
+  },
+  "mother_tongue": {
+   "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+   "Greqisht": "Greek",
+   "Italisht": "Italian",
+   "Maqedonisht": "Macedonian",
+   "Rome": "Roma",
+   "Rumanisht": "Aromanian",
+   "Serbokroatisht": "Serbo-Croatian",
+   "Shqip": "Albanian",
+   "Tjetër": "Others",
+   "Turqisht": "Turkish"
+  },
+  "religion": {
+   "Ateist": "Atheists",
+   "Bektashinj": "Bektashi",
+   "Besimtarë të pacilësuar*": "Believers without denomination*",
+   "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+   "Katolikë": "Catholics",
+   "Myslimanë": "Muslims",
+   "Ortodoks": "Orthodox",
+   "Preferojnë të mos përgjigjem": "Prefer not to answer",
+   "Tjetër": "Others",
+   "Të tjerë të krishterë": "Other Christians",
+   "Ungjillorë": "Evangelists"
+  }
+ },
  "albania/instat_census2023": {
   "citizenship_country": {
    "Francë": "France",
@@ -775,6 +824,82 @@
    "Španělsko": "Spain",
    "Švédsko": "Sweden",
    "Švýcarsko": "Switzerland"
+  }
+ },
+ "crna_gora/monstat_census2011_timeline": {
+  "citizenship": {
+   "Bez odgovora": "No response",
+   "Državljani Crne Gore": "Citizens of Montenegro",
+   "Lica bez državljanstva": "Persons without citizenship",
+   "Lica sa državljanstvom strane države": "Persons with citizenship of foreign country",
+   "Lica u proceduri sticanja crnogorskog državljanstva": "Persons waiting for Montenegrin citizenship"
+  },
+  "ethnicity": {
+   "Albanci": "Albanians",
+   "Bosanci": "Bosnians",
+   "Bošnjaci": "Bosniaks",
+   "Bošnjaci – Muslimani": "Bosniaks-Muslims",
+   "Crnogorci": "Montenegrins",
+   "Crnogorci-Muslimani": "Montenegrins-Muslims",
+   "Crnogorci-Srbi": "Montenegrins-Serbs",
+   "Egipćani": "Egyptians",
+   "Goranci": "Gorani",
+   "Hrvati": "Croats",
+   "Italijani": "Italians",
+   "Jugosloveni": "Yugoslavs",
+   "Makedonci": "Macedonians",
+   "Mađari": "Hungarians",
+   "Muslimani": "Muslims",
+   "Muslimani Bošnjaci": "Muslims-Bosniaks",
+   "Muslimani-Crnogorci": "Muslims-Montenegrins",
+   "Ne želi da se izjasni": "Does not want to declare",
+   "Njemci": "Germans",
+   "Ostalo": "Other",
+   "Regionalna pripadnost": "Regional affiliation",
+   "Romi": "Roma",
+   "Rusi": "Russians",
+   "Slovenci": "Slovenians",
+   "Srbi": "Serbs",
+   "Srbi-Crnogorci": "Serbs-Montenegrins",
+   "Turci": "Turkish"
+  },
+  "mother_tongue": {
+   "Albanski": "Albanian",
+   "Bosanski": "Bosnian",
+   "Bošnjački": "Bosniaks",
+   "Crnogorski": "Montenegrin",
+   "Crnogorsko-Srpski": "Montenegrin-Serbian",
+   "Engleski": "English",
+   "Hrvatski": "Croatian",
+   "Hrvatsko-Srpski": "Croatian-Serbian",
+   "Makedonski": "Macedonian",
+   "Maternji": "Mother tongue",
+   "Mađarski": "Hungarian",
+   "Ne želi da se izjasni": "Does not want to declare",
+   "Njemački": "German",
+   "Ostali": "Other",
+   "Regionalni jezici": "Regional languages",
+   "Romski": "Roma",
+   "Rumunski": "Romanian",
+   "Ruski": "Russian",
+   "Slovenački": "Slovenian",
+   "Srpski": "Serbian",
+   "Srpsko-crnogorski": "Serbo-Montenegrin",
+   "Srpskohrvatski": "Serbo-Croat"
+  },
+  "religion": {
+   "Agnostik": "Agnostic",
+   "Ateista": "Atheist",
+   "Budisti": "Buddhist",
+   "Hrišćani": "Christians",
+   "Islamska": "Islam",
+   "Jehovini svjedoci": "Jehovah witness",
+   "Katolička": "Catholics",
+   "Muslimanska": "Muslims",
+   "Ne želi da se izjasni": "Does not want to declare",
+   "Ostale vjeroispovijesti": "Other religions",
+   "Pravoslavna": "Orthodox",
+   "Protestant": "Protestants"
   }
  },
  "crna_gora/monstat_census2023": {

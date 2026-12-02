@@ -1,3 +1,120 @@
+albania/instat_census2011_timeline:
+  citizenship:
+  - en: Stateless
+    original: Pa shtetësi
+    status: ok
+  - en: Albanian
+    original: Shqiptare
+    status: ok
+  - en: Albanian and other
+    original: Shqiptare dhe tjetër
+    status: ok
+  - en: Other Citizenship
+    original: Shtetësi tjetër
+    status: ok
+  country_of_birth:
+  - en: Foreign countries
+    original: Jashtë vendit
+    status: ok
+  - en: Albania
+    original: Shqiperi
+    status: ok
+  ethnicity:
+  - en: Aromanian
+    original: Arumune
+    status: ok
+  - en: Not relevant/not stated
+    original: E pavlefshme /e papërcaktuar
+    status: ok
+  - en: Egyptian
+    original: Egjiptiane
+    status: ok
+  - en: Greek
+    original: Greke
+    status: ok
+  - en: Montenegrin
+    original: Malazeze
+    status: ok
+  - en: Macedonian
+    original: Maqedonase
+    status: ok
+  - en: Prefer not to answer
+    original: Preferoj të mos përgjigjem
+    status: ok
+  - en: Roma
+    original: Rome
+    status: ok
+  - en: Albanian
+    original: Shqiptare
+    status: ok
+  - en: Other
+    original: Tjeter
+    status: ok
+  mother_tongue:
+  - en: Not relevant/not stated
+    original: E pavlefshme /e papërcaktuar
+    status: ok
+  - en: Greek
+    original: Greqisht
+    status: ok
+  - en: Italian
+    original: Italisht
+    status: ok
+  - en: Macedonian
+    original: Maqedonisht
+    status: ok
+  - en: Roma
+    original: Rome
+    status: ok
+  - en: Aromanian
+    original: Rumanisht
+    status: ok
+  - en: Serbo-Croatian
+    original: Serbokroatisht
+    status: ok
+  - en: Albanian
+    original: Shqip
+    status: ok
+  - en: Others
+    original: Tjetër
+    status: ok
+  - en: Turkish
+    original: Turqisht
+    status: ok
+  religion:
+  - en: Atheists
+    original: Ateist
+    status: ok
+  - en: Bektashi
+    original: Bektashinj
+    status: ok
+  - en: Believers without denomination*
+    original: Besimtarë të pacilësuar*
+    status: ok
+  - en: Not relevant/not stated
+    original: E pavlefshme /e papërcaktuar
+    status: ok
+  - en: Catholics
+    original: Katolikë
+    status: ok
+  - en: Muslims
+    original: Myslimanë
+    status: ok
+  - en: Orthodox
+    original: Ortodoks
+    status: ok
+  - en: Prefer not to answer
+    original: Preferojnë të mos përgjigjem
+    status: ok
+  - en: Others
+    original: Tjetër
+    status: ok
+  - en: Other Christians
+    original: Të tjerë të krishterë
+    status: ok
+  - en: Evangelists
+    original: Ungjillorë
+    status: ok
 albania/instat_census2023:
   citizenship_country:
   - en: France
@@ -4337,6 +4454,212 @@ cesko/czso_cizinci:
     status: ok
   - en: Switzerland
     original: Švýcarsko
+    status: ok
+crna_gora/monstat_census2011_timeline:
+  citizenship:
+  - en: No response
+    original: Bez odgovora
+    status: ok
+  - en: Citizens of Montenegro
+    original: Državljani Crne Gore
+    status: ok
+  - en: Persons without citizenship
+    original: Lica bez državljanstva
+    status: ok
+  - en: Persons with citizenship of foreign country
+    original: Lica sa državljanstvom strane države
+    status: ok
+  - en: Persons waiting for Montenegrin citizenship
+    original: Lica u proceduri sticanja crnogorskog državljanstva
+    status: ok
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Bosnians
+    original: Bosanci
+    status: ok
+  - en: Bosniaks
+    original: Bošnjaci
+    status: ok
+  - en: Bosniaks-Muslims
+    original: Bošnjaci – Muslimani
+    status: ok
+  - en: Montenegrins
+    original: Crnogorci
+    status: ok
+  - en: Montenegrins-Muslims
+    original: Crnogorci-Muslimani
+    status: ok
+  - en: Montenegrins-Serbs
+    original: Crnogorci-Srbi
+    status: ok
+  - en: Egyptians
+    original: Egipćani
+    status: ok
+  - en: Gorani
+    original: Goranci
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Italians
+    original: Italijani
+    status: ok
+  - en: Yugoslavs
+    original: Jugosloveni
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Hungarians
+    original: Mađari
+    status: ok
+  - en: Muslims
+    original: Muslimani
+    status: ok
+  - en: Muslims-Bosniaks
+    original: Muslimani Bošnjaci
+    status: ok
+  - en: Muslims-Montenegrins
+    original: Muslimani-Crnogorci
+    status: ok
+  - en: Does not want to declare
+    original: Ne želi da se izjasni
+    status: ok
+  - en: Germans
+    original: Njemci
+    status: ok
+  - en: Other
+    original: Ostalo
+    status: ok
+  - en: Regional affiliation
+    original: Regionalna pripadnost
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Russians
+    original: Rusi
+    status: ok
+  - en: Slovenians
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  - en: Serbs-Montenegrins
+    original: Srbi-Crnogorci
+    status: ok
+  - en: Turkish
+    original: Turci
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Bosniaks
+    original: Bošnjački
+    status: ok
+  - en: Montenegrin
+    original: Crnogorski
+    status: ok
+  - en: Montenegrin-Serbian
+    original: Crnogorsko-Srpski
+    status: ok
+  - en: English
+    original: Engleski
+    status: ok
+  - en: Croatian
+    original: Hrvatski
+    status: ok
+  - en: Croatian-Serbian
+    original: Hrvatsko-Srpski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: Mother tongue
+    original: Maternji
+    status: ok
+  - en: Hungarian
+    original: Mađarski
+    status: ok
+  - en: Does not want to declare
+    original: Ne želi da se izjasni
+    status: ok
+  - en: German
+    original: Njemački
+    status: ok
+  - en: Other
+    original: Ostali
+    status: ok
+  - en: Regional languages
+    original: Regionalni jezici
+    status: ok
+  - en: Roma
+    original: Romski
+    status: ok
+  - en: Romanian
+    original: Rumunski
+    status: ok
+  - en: Russian
+    original: Ruski
+    status: ok
+  - en: Slovenian
+    original: Slovenački
+    status: ok
+  - en: Serbian
+    original: Srpski
+    status: ok
+  - en: Serbo-Montenegrin
+    original: Srpsko-crnogorski
+    status: ok
+  - en: Serbo-Croat
+    original: Srpskohrvatski
+    status: ok
+  religion:
+  - en: Adventist
+    original: Adventist
+    status: ok
+  - en: Agnostic
+    original: Agnostik
+    status: ok
+  - en: Atheist
+    original: Ateista
+    status: ok
+  - en: Buddhist
+    original: Budisti
+    status: ok
+  - en: Christians
+    original: Hrišćani
+    status: ok
+  - en: Islam
+    original: Islamska
+    status: ok
+  - en: Jehovah witness
+    original: Jehovini svjedoci
+    status: ok
+  - en: Catholics
+    original: Katolička
+    status: ok
+  - en: Muslims
+    original: Muslimanska
+    status: ok
+  - en: Does not want to declare
+    original: Ne želi da se izjasni
+    status: ok
+  - en: Other religions
+    original: Ostale vjeroispovijesti
+    status: ok
+  - en: Orthodox
+    original: Pravoslavna
+    status: ok
+  - en: Protestants
+    original: Protestant
     status: ok
 crna_gora/monstat_census2023:
   citizenship:

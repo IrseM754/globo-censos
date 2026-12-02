@@ -325,3 +325,33 @@ def test_serbia_census2011():
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "RS124")].set_index("category")["share"]
     assert eth.idxmax() == "Мађари"                                      # North Banat
     assert all(e for v in labels.values() for e in v.values())
+
+
+import transform_monstat_montenegro_census2011_timeline as me  # noqa: E402
+
+
+@pytest.mark.skipif(not (me.RAW / "O17_ethnicity.xls").is_file(),
+                    reason="run download_monstat_montenegro_census2011_timeline.py")
+def test_montenegro_census2011():
+    df, labels = me.transform()
+    d = _check(df, [2011], "crna_gora/")
+    assert set(d["region_id"]) == {"ME", "ME00", "ME000"}                # one region at every NUTS level
+    cit = d[(d["variable"] == "citizenship") & (d["region_id"] == "ME")].set_index("category")["value"]
+    assert cit.sum() == 620029 and cit["Državljani Crne Gore"] == 571130  # "of which dual" is not a category
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "ME")].set_index("category")["value"]
+    assert eth["Crnogorci"] == 278865 and labels["ethnicity"]["Regionalna pripadnost"] == "Regional affiliation"
+
+
+import transform_instat_albania_census2011_timeline as al  # noqa: E402
+
+
+@pytest.mark.skipif(not (al.RAW / "Census_P_1112.sq.json").is_file(),
+                    reason="run download_instat_albania_census2011_timeline.py")
+def test_albania_census2011():
+    df, labels = al.transform()
+    d = _check(df, [2011], "albania/")
+    assert d.groupby("variable")["region_id"].nunique().eq(13).all()     # country + 12 prefectures
+    cit = d[(d["variable"] == "citizenship") & (d["region_id"] == "AL")].set_index("category")["value"]
+    assert cit.sum() == 2800138 and len(cit) == 4                        # country breakdowns not used
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "AL035")].set_index("category")["share"]
+    assert eth.idxmax() == "Shqiptare" and labels["ethnicity"]["Greke"] == "Greek"

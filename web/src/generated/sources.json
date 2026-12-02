@@ -1,6 +1,31 @@
 {
  "data_sources": [
   {
+   "source_id": "albania/instat_census2011_timeline",
+   "title": "INSTAT — Population and Housing Census 2011, prefecture level data (Institute of Statistics, Albania; timeline)",
+   "downloaded": "2026-12-02",
+   "licence": "not clear, as for the 2023 census (see data/raw/albania/instat_census2023/SOURCE.md): shown citing the source; raw files not versioned; permission to be requested before launch (Phase 7). Source: INSTAT, Population and Housing Census 2011.",
+   "reference": "1 October 2011 (census moment). Ethnic and cultural affiliation and religious affiliation were voluntary questions; the tables publish \"Prefer not to answer\" and \"Not relevant/not stated\".",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "2011"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "albania/instat_census2023",
    "title": "INSTAT — Population and Housing Census 2023, tables by prefecture (Institute of Statistics, Albania)",
    "downloaded": "2026-11-25",
@@ -281,6 +306,31 @@
    ],
    "years": [
     "2024"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "crna_gora/monstat_census2011_timeline",
+   "title": "MONSTAT — 2011 Census of Population, Households and Dwellings: ethnicity, mother tongue, religion, citizenship by municipality (timeline)",
+   "downloaded": "2026-12-02",
+   "licence": "no reuse licence stated (as for the 2023 census). Source cited as: Statistical Office of Montenegro (MONSTAT), Census 2011.",
+   "reference": "1 April 2011, 00:00 (census moment).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2011"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -2346,7 +2396,7 @@
    "licence": "SORS terms of use (https://www.stat.gov.rs/en-us/copyright/): data \"may be downloaded, reproduced, distributed, shared, and used for commercial and non-commercial purposes (unless otherwise indicated), provided that any changes to the data are clearly indicated\" and SORS is cited. Changes made by this project: reshaping to the common long format and computing shares (value / published Total).",
    "reference": "30 September 2011, 24:00 (census moment). The census was not conducted in AP Kosovo and Metohija; in Preševo and Bujanovac coverage was reduced by the boycott of most of the Albanian community (SORS note in the census publications).",
    "url": "https://data.stat.gov.rs/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship",
     "culture/ethnicity",

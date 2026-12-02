@@ -1,0 +1,49 @@
+{
+ "citizenship": {
+  "Pa shtetësi": "Stateless",
+  "Shqiptare": "Albanian",
+  "Shqiptare dhe tjetër": "Albanian and other",
+  "Shtetësi tjetër": "Other Citizenship"
+ },
+ "country_of_birth": {
+  "Jashtë vendit": "Foreign countries",
+  "Shqiperi": "Albania"
+ },
+ "ethnicity": {
+  "Arumune": "Aromanian",
+  "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+  "Egjiptiane": "Egyptian",
+  "Greke": "Greek",
+  "Malazeze": "Montenegrin",
+  "Maqedonase": "Macedonian",
+  "Preferoj të mos përgjigjem": "Prefer not to answer",
+  "Rome": "Roma",
+  "Shqiptare": "Albanian",
+  "Tjeter": "Other"
+ },
+ "mother_tongue": {
+  "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+  "Greqisht": "Greek",
+  "Italisht": "Italian",
+  "Maqedonisht": "Macedonian",
+  "Rome": "Roma",
+  "Rumanisht": "Aromanian",
+  "Serbokroatisht": "Serbo-Croatian",
+  "Shqip": "Albanian",
+  "Tjetër": "Others",
+  "Turqisht": "Turkish"
+ },
+ "religion": {
+  "Ateist": "Atheists",
+  "Bektashinj": "Bektashi",
+  "Besimtarë të pacilësuar*": "Believers without denomination*",
+  "E pavlefshme /e papërcaktuar": "Not relevant/not stated",
+  "Katolikë": "Catholics",
+  "Myslimanë": "Muslims",
+  "Ortodoks": "Orthodox",
+  "Preferojnë të mos përgjigjem": "Prefer not to answer",
+  "Tjetër": "Others",
+  "Të tjerë të krishterë": "Other Christians",
+  "Ungjillorë": "Evangelists"
+ }
+}
