@@ -33397,6 +33397,631 @@ osterreich/statistik_austria_bevstand_timeline:
   - en: Austria
     original: Österreich
     status: ok
+polska/gus_census2011_timeline:
+  ethnicity:
+  - en: No national-ethnic affiliation
+    original: Bez przynależności narodowo-etnicznej
+    status: ok
+  - en: Not established
+    original: Nieustalona
+    status: ok
+  - en: Not determined or no national identity
+    original: Nieustalona lub bez identyfikacji narodowościowej
+    status: ok
+  - en: Polish
+    original: Polska
+    status: ok
+  - en: Afghan
+    original: afgańska
+    status: ok
+  - en: Albanian
+    original: albańska
+    status: ok
+  - en: Algerian
+    original: algierska
+    status: ok
+  - en: American
+    original: amerykańska
+    status: ok
+  - en: English
+    original: angielska
+    status: ok
+  - en: Arab
+    original: arabska
+    status: ok
+  - en: Argentine
+    original: argentyńska
+    status: ok
+  - en: Australian
+    original: australijska
+    status: ok
+  - en: Austrian
+    original: austriacka
+    status: ok
+  - en: Azerbaijani
+    original: azerska
+    status: ok
+  - en: Belgian
+    original: belgijska
+    status: ok
+  - en: Belarusian
+    original: białoruska
+    status: ok
+  - en: Boyko
+    original: bojkowska
+    status: ok
+  - en: Borowiak
+    original: borowiacka
+    status: ok
+  - en: Bosniak
+    original: bośniacka
+    status: ok
+  - en: Brazilian
+    original: brazylijska
+    status: ok
+  - en: Bulgarian
+    original: bułgarska
+    status: ok
+  - en: Chinese
+    original: chińska
+    status: ok
+  - en: Croatian
+    original: chorwacka
+    status: ok
+  - en: Chechen
+    original: czeczeńska
+    status: ok
+  - en: Czech
+    original: czeska
+    status: ok
+  - en: Danish
+    original: duńska
+    status: ok
+  - en: Egyptian
+    original: egipska
+    status: ok
+  - en: Filipino
+    original: filipińska
+    status: ok
+  - en: Finnish
+    original: fińska
+    status: ok
+  - en: French
+    original: francuska
+    status: ok
+  - en: Greek
+    original: grecka
+    status: ok
+  - en: Georgian
+    original: gruzińska
+    status: ok
+  - en: Goral (Highlander)
+    original: góralska
+    status: ok
+  - en: Indian (Hindu)
+    original: hinduska
+    status: ok
+  - en: Spanish
+    original: hiszpańska
+    status: ok
+  - en: Dutch
+    original: holenderska
+    status: ok
+  - en: Indonesian
+    original: indonezyjska
+    status: ok
+  - en: Other – not classified
+    original: inne - niesklasyfikowane
+    status: ok
+  - en: Iraqi
+    original: iracka
+    status: ok
+  - en: Iranian
+    original: irańska
+    status: ok
+  - en: Irish
+    original: irlandzka
+    status: ok
+  - en: Icelandic
+    original: islandzka
+    status: ok
+  - en: Japanese
+    original: japońska
+    status: ok
+  - en: Canadian
+    original: kanadyjska
+    status: ok
+  - en: Karaim
+    original: karaimska
+    status: ok
+  - en: Kashubian
+    original: kaszubska
+    status: ok
+  - en: Catalan
+    original: katalońska
+    status: ok
+  - en: Kazakh
+    original: kazachska
+    status: ok
+  - en: Kociewiak
+    original: kociewska
+    status: ok
+  - en: Korean
+    original: koreańska
+    status: ok
+  - en: Cuban
+    original: kubańska
+    status: ok
+  - en: Kurdish
+    original: kurdyjska
+    status: ok
+  - en: Kurpie
+    original: kurpiowska
+    status: ok
+  - en: Lebanese
+    original: libańska
+    status: ok
+  - en: Lithuanian
+    original: litewska
+    status: ok
+  - en: Macedonian
+    original: macedońska
+    status: ok
+  - en: Moroccan
+    original: marokańska
+    status: ok
+  - en: Masovian
+    original: mazowiecka
+    status: ok
+  - en: Masurian
+    original: mazurska
+    status: ok
+  - en: Mexican
+    original: meksykańska
+    status: ok
+  - en: Mongolian
+    original: mongolska
+    status: ok
+  - en: Moldovan
+    original: mołdawska
+    status: ok
+  - en: German
+    original: niemiecka
+    status: ok
+  - en: Nigerian
+    original: nigeryjska
+    status: ok
+  - en: Norwegian
+    original: norweska
+    status: ok
+  - en: Armenian
+    original: ormiańska
+    status: ok
+  - en: Pakistani
+    original: pakistańska
+    status: ok
+  - en: Palestinian
+    original: palestyńska
+    status: ok
+  - en: Peruvian
+    original: peruwiańska
+    status: ok
+  - en: Supranational (European, global, etc.)
+    original: ponadnarodowa (europejska, ogólnoświatowa itp.)
+    status: ok
+  - en: Portuguese
+    original: portugalska
+    status: ok
+  - en: Roma
+    original: romska
+    status: ok
+  - en: Russian
+    original: rosyjska
+    status: ok
+  - en: Romanian
+    original: rumuńska
+    status: ok
+  - en: Rusyn
+    original: rusińska
+    status: ok
+  - en: Serbian
+    original: serbska
+    status: ok
+  - en: Syrian
+    original: syryjska
+    status: ok
+  - en: Scottish
+    original: szkocka
+    status: ok
+  - en: Swiss
+    original: szwajcarska
+    status: ok
+  - en: Swedish
+    original: szwedzka
+    status: ok
+  - en: Slovak
+    original: słowacka
+    status: ok
+  - en: Slovene
+    original: słoweńska
+    status: ok
+  - en: Tatar
+    original: tatarska
+    status: ok
+  - en: Tunisian
+    original: tunezyjska
+    status: ok
+  - en: Turkish
+    original: turecka
+    status: ok
+  - en: Tibetan
+    original: tybetańska
+    status: ok
+  - en: Ukrainian
+    original: ukraińska
+    status: ok
+  - en: Greater Polish
+    original: wielkopolska
+    status: ok
+  - en: Vietnamese
+    original: wietnamska
+    status: ok
+  - en: Hungarian
+    original: węgierska
+    status: ok
+  - en: Italian
+    original: włoska
+    status: ok
+  - en: Zagłębie (regional identity)
+    original: zagłębiowska
+    status: ok
+  - en: Lemko
+    original: łemkowska
+    status: ok
+  - en: Latvian
+    original: łotewska
+    status: ok
+  - en: Silesian
+    original: śląska
+    status: ok
+  - en: Cieszyn Silesian
+    original: śląsko-cieszyńska
+    status: ok
+  - en: Jewish
+    original: żydowska
+    status: ok
+  language_at_home:
+  - en: Not established
+    original: Nieustalony
+    status: ok
+  - en: Polish
+    original: Polski
+    status: ok
+  - en: English
+    original: angielski
+    status: ok
+  - en: Arabic
+    original: arabski
+    status: ok
+  - en: Belarusian
+    original: białoruski
+    status: ok
+  - en: Bulgarian
+    original: bułgarski
+    status: ok
+  - en: Chinese
+    original: chiński
+    status: ok
+  - en: Croatian
+    original: chorwacki
+    status: ok
+  - en: Chechen
+    original: czeczeński
+    status: ok
+  - en: Czech
+    original: czeski
+    status: ok
+  - en: Danish
+    original: duński
+    status: ok
+  - en: Flemish
+    original: flamandzki
+    status: ok
+  - en: French
+    original: francuski
+    status: ok
+  - en: Greek
+    original: grecki
+    status: ok
+  - en: Belarusian dialect ("simple language")
+    original: gwara białoruska ("język prosty")
+    status: ok
+  - en: Belarusian dialect (so-called "simple language")
+    original: gwara białoruska (tzw. "język prosty")
+    status: ok
+  - en: Belarusian-Ukrainian dialect
+    original: gwara białorusko-ukraińka
+    status: ok
+  - en: Belarusian-Ukrainian dialect
+    original: gwara białorusko-ukraińska
+    status: ok
+  - en: Goral (Highland) dialect
+    original: gwara góralska
+    status: ok
+  - en: Polish-Belarusian borderland dialect
+    original: gwara pogranicza polsko-białoruskiego
+    status: ok
+  - en: Silesian dialect
+    original: gwara śląska
+    status: ok
+  - en: Hebrew
+    original: hebrajski
+    status: ok
+  - en: Hindi
+    original: hindi
+    status: ok
+  - en: Spanish
+    original: hiszpański
+    status: ok
+  - en: Other – not classified
+    original: inne - niesklasyfikowane
+    status: ok
+  - en: Japanese
+    original: japoński
+    status: ok
+  - en: Kashubian
+    original: kaszubski
+    status: ok
+  - en: Kurdish
+    original: kurdyjski
+    status: ok
+  - en: Lithuanian
+    original: litewski
+    status: ok
+  - en: Mongolian
+    original: mongolski
+    status: ok
+  - en: Dutch
+    original: niderlandzki
+    status: ok
+  - en: German
+    original: niemiecki
+    status: ok
+  - en: Norwegian
+    original: norweski
+    status: ok
+  - en: Armenian
+    original: ormiański
+    status: ok
+  - en: Portuguese
+    original: portugalski
+    status: ok
+  - en: Romani
+    original: romski
+    status: ok
+  - en: Russian
+    original: rosyjski
+    status: ok
+  - en: Romanian
+    original: rumuński
+    status: ok
+  - en: Rusyn
+    original: ruski
+    status: ok
+  - en: Serbian
+    original: serbski
+    status: ok
+  - en: Swedish
+    original: szwedzki
+    status: ok
+  - en: Slovak
+    original: słowacki
+    status: ok
+  - en: Turkish
+    original: turecki
+    status: ok
+  - en: Ukrainian
+    original: ukraiński
+    status: ok
+  - en: Vietnamese
+    original: wietnamski
+    status: ok
+  - en: Hungarian
+    original: węgierski
+    status: ok
+  - en: Italian
+    original: włoski
+    status: ok
+  - en: Lemko
+    original: łemkowski
+    status: ok
+  - en: Silesian
+    original: śląski
+    status: ok
+  religion:
+  - en: Diamond Way Buddhist Union of the Karma Kagyu Lineage
+    original: Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu
+    status: ok
+  - en: '"Canaan" Christian Centre'
+    original: Centrum Chrześcijańskie "Kanaan"
+    status: ok
+  - en: Christian Evangelical Community
+    original: Chrześcijańska Wspólnota Ewangeliczna
+    status: ok
+  - en: Christian Pentecostal Community
+    original: Chrześcijańska Wspólnota Zielonoświątkowa
+    status: ok
+  - en: '"Sword of the Spirit" Christian Church in Kalisz'
+    original: Chrześcijański Kościół "Miecz Ducha" w Kaliszu
+    status: ok
+  - en: Evangelical Christian Church
+    original: Ewangeliczny Kościół Chrześcijański
+    status: ok
+  - en: Ahl ul-Bayt Islamic Assembly
+    original: Islamskie Zgromadzenie Ahl-Ul-Bayt
+    status: ok
+  - en: Seventh-day Adventist Church
+    original: Kościół Adwentystów Dnia Siódmego
+    status: ok
+  - en: Church of God in Christ
+    original: Kościół Boży w Chrystusie
+    status: ok
+  - en: Church of Christ
+    original: Kościół Chrystusowy
+    status: ok
+  - en: Baptist Christian Church (Baptist Union of Poland)
+    original: Kościół Chrześcijan Baptystów
+    status: ok
+  - en: Church of Sabbath Day Christians
+    original: Kościół Chrześcijan Dnia Sobotniego
+    status: ok
+  - en: Church of Christians of Evangelical Faith
+    original: Kościół Chrześcijan Wiary Ewangelicznej
+    status: ok
+  - en: Evangelical Church of the Augsburg Confession (Lutheran)
+    original: Kościół Ewangelicko-Augsburski
+    status: ok
+  - en: Evangelical Methodist Church in Poland
+    original: Kościół Ewangelicko-Metodystyczny
+    status: ok
+  - en: Evangelical Reformed Church in the Republic of Poland
+    original: Kościół Ewangelicko-Reformowany
+    status: ok
+  - en: Evangelical Church
+    original: Kościół Ewangeliczny
+    status: ok
+  - en: Church of Evangelical Christians
+    original: Kościół Ewangelicznych Chrześcijan
+    status: ok
+  - en: The Church of Jesus Christ of Latter-day Saints
+    original: Kościół Jezusa Chrystusa Świętych w Dniach Ostatnich
+    status: ok
+  - en: Catholic Church – Armenian rite (Armenian Church)
+    original: Kościół Katolicki - obrządek ormiański (Kościół ormiański)
+    status: ok
+  - en: Catholic Church of the Mariavites
+    original: Kościół Katolicki Mariawitów
+    status: ok
+  - en: Polish Catholic Church
+    original: Kościół Polskokatolicki
+    status: ok
+  - en: Old Catholic Mariavite Church
+    original: Kościół Starokatolicki Mariawitów
+    status: ok
+  - en: Church of Free Christians
+    original: Kościół Wolnych Chrześcijan
+    status: ok
+  - en: Pentecostal Church in Poland
+    original: Kościół Zielonoświątkowy
+    status: ok
+  - en: Catholic Church – Byzantine-Ukrainian rite (Greek Catholic Church)
+    original: Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki)
+    status: ok
+  - en: Catholic Church – Latin rite (Roman Catholic Church)
+    original: Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki)
+    status: ok
+  - en: Orthodox Church
+    original: Kościół prawosławny
+    status: ok
+  - en: Muslim League
+    original: Liga Muzułmańska
+    status: ok
+  - en: Three Refuges Buddhist Mission
+    original: Misja Buddyjska Trzy Schronienia
+    status: ok
+  - en: International Society for Krishna Consciousness
+    original: Międzynarodowe Towarzystwo Świadomości Kryszny
+    status: ok
+  - en: Muslim Religious Union
+    original: Muzułmański Związek Religijny
+    status: ok
+  - en: Not established
+    original: Nie ustalono
+    status: ok
+  - en: Not belonging to any religious denomination
+    original: Nienależący do żadnego wyznania
+    status: ok
+  - en: Not published (below threshold)
+    original: Not published (below threshold)
+    status: ok
+  - en: New Apostolic Church
+    original: Nowoapostolski Kościół
+    status: ok
+  - en: Refused to answer the question on religion
+    original: Odmawiający odpowiedzi na pytanie o wyznanie
+    status: ok
+  - en: Armenian Apostolic Church
+    original: Ormiański Kościół Apostolski
+    status: ok
+  - en: Polish National Catholic Church
+    original: Polski Narodowy Katolicki Kościół
+    status: ok
+  - en: Native Faith
+    original: Rodzima Wiara
+    status: ok
+  - en: Bible Students Association
+    original: Stowarzyszenie Badaczy Pisma Świętego'
+    status: ok
+  - en: Eastern Old Believer Church
+    original: Wschodni Kościół Staroobrzędowy
+    status: ok
+  - en: Fellowship of Churches of Christ
+    original: Wspólnota Kościołów Chrystusowych
+    status: ok
+  - en: Assembly of Steadfast Christians
+    original: Zbór Stanowczych Chrześcijan
+    status: ok
+  - en: Association of Free Bible Students
+    original: Zrzeszenie Wolnych Badaczy Pisma Świętego
+    status: ok
+  - en: Karma Kamtsang Tradition Buddhist Union
+    original: Związek Buddyjski Tradycji Karma Kamtzang
+    status: ok
+  - en: Union of Jewish Religious Communities in Poland
+    original: Związek Gmin Wyznaniowych Żydowskich
+    status: ok
+  - en: Jehovah's Witnesses
+    original: Związek Wyznania Świadków Jehowy
+    status: ok
+  - en: Hindu Bhavan Religious Union
+    original: Związek Wyznaniowy Hindu Bhavan
+    status: ok
+  - en: Agnosticism (declared as a denomination)
+    original: agnostycyzm (zadeklarowano jako wyznanie)
+    status: ok
+  - en: Atheism (declared as a denomination)
+    original: ateizm (zadeklarowano jako wyznanie)
+    status: ok
+  - en: Buddhism (general declaration)
+    original: buddyzm (ogólna deklaracja wyznaniowa)
+    status: ok
+  - en: Christianity (general declaration)
+    original: chrześcijaństwo (ogólna deklaracja wyznaniowa)
+    status: ok
+  - en: Other – not classified
+    original: inne - niesklasyfikowane
+    status: ok
+  - en: Islam (general declaration)
+    original: islam (ogólna deklaracja wyznaniowa)
+    status: ok
+  - en: Jediism (Jedi religion)
+    original: jediizm (jedaizm - religia Jedi)
+    status: ok
+  - en: Pastafarianism
+    original: pastafarianizm
+    status: ok
+  - en: Paganism – Slavic Native Faith (general declaration)
+    original: pogaństwo - rodzimowierstwo (ogólna deklaracja wyznaniowa)
+    status: ok
+  - en: Protestantism (general declaration)
+    original: protestantyzm (ogólna deklaracja wyznaniowa)
+    status: ok
+  - en: Non-practising believers (declared as a denomination)
+    original: wierzący niepraktykujący (zadeklarowano jako wyznanie)
+    status: ok
+  - en: '"Epiphany" Laymen''s Home Missionary Movement'
+    original: Świecki Ruch Misyjny "Epifania"
+    status: ok
 polska/gus_census2021:
   ethnicity:
   - en: Ashanti

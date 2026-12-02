@@ -1,0 +1,1783 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,Polska,37393651.0,0.948524764390454,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,afgańska,359.0,9.10636916454542e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,albańska,430.0,1.0907350252798135e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,algierska,667.0,1.6919075857247338e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,amerykańska,11838.0,0.0003002818890526147,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,angielska,10495.0,0.0002662154439607359,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,arabska,1328.0,3.368595612957191e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,argentyńska,299.0,7.584413315317773e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,australijska,1595.0,4.0458659658634945e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,austriacka,1708.0,4.332500984134701e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,azerska,274.0,6.950265044806253e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,belgijska,1191.0,3.0210823607168787e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,białoruska,46787.0,0.0011867958052968984,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,bojkowska,258.0,6.544410151678881e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,borowiacka,838.0,2.1256650027546134e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,bośniacka,380.0,9.639053711775096e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,brazylijska,374.0,9.48685812685233e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,bułgarska,2171.0,5.506943581122035e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,chińska,1539.0,3.903816753268914e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,chorwacka,823.0,2.087616106523922e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,czeczeńska,388.0,9.841981158338782e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,czeska,3447.0,8.74363635381283e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,duńska,914.0,2.3184460769901153e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,egipska,580.0,1.4712239875867251e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,filipińska,244.0,6.18928712019243e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,fińska,308.0,7.81270669270192e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,francuska,7999.0,0.00020290208063286576,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,góralska,2935.0,7.444900695805238e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,grecka,3600.0,9.13173509536588e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,gruzińska,536.0,1.3596138919766978e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,hinduska,1357.0,3.4421568123365275e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,hiszpańska,3967.0,0.0001006266475647679,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,holenderska,3927.0,9.961201033194948e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,indonezyjska,249.0,6.316116774294734e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,iracka,420.0,1.0653690944593527e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,irańska,202.0,5.123918025733077e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,irlandzka,2131.0,5.405479857840192e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,islandzka,249.0,6.316116774294734e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,japońska,1460.0,3.7034258997872734e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kanadyjska,2991.0,7.586949908399818e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,karaimska,346.0,8.77661206387943e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kaszubska,232547.0,0.005898771114505693,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,katalońska,263.0,6.671239805781185e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kazachska,391.0,9.918078950800164e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kociewska,3065.0,7.774657796471229e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,koreańska,203.0,5.149283956553538e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kubańska,265.0,6.721971667422106e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kurdyjska,224.0,5.681968503783215e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,kurpiowska,269.0,6.823435390703949e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,libańska,361.0,9.15710102618634e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,litewska,7863.0,0.0001994523140412831,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,łemkowska,10531.0,0.00026712861747027244,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,łotewska,293.0,7.432217730395008e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,macedońska,525.0,1.3317113680741908e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,marokańska,283.0,7.178558422190401e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,mazowiecka,332.0,8.421489032392978e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,mazurska,1376.0,3.490352080895403e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,meksykańska,523.0,1.3266381819100987e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,mołdawska,338.0,8.573684617315744e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,mongolska,578.0,1.466150801422633e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,niemiecka,147814.0,0.0037494396982955896,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,nigeryjska,682.0,1.729956481955425e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,norweska,1489.0,3.77698709916661e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,ormiańska,3623.0,9.19007673625294e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,pakistańska,248.0,6.290750843474273e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,palestyńska,477.0,1.2099549001359792e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,peruwiańska,200.0,5.073186164092156e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,"ponadnarodowa (europejska, ogólnoświatowa itp.)",504.0,1.2784429133512232e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,portugalska,391.0,9.918078950800164e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,romska,17049.0,0.0004324637545580358,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,rosyjska,13046.0,0.00033092393348373134,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,rumuńska,917.0,2.3260558562362535e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,rusińska,638.0,1.6183463863453976e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,serbska,844.0,2.1408845612468898e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,słowacka,3240.0,8.218561585829292e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,słoweńska,244.0,6.18928712019243e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,syryjska,411.0,1.042539756720938e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,szkocka,632.0,1.6031268278531212e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,szwajcarska,828.0,2.1002990719341526e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,szwedzka,1909.0,4.842356193625962e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,śląska,846719.0,0.02147781557836973,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,śląsko-cieszyńska,926.0,2.348885193974668e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,tatarska,1916.0,4.860112345200285e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,tunezyjska,507.0,1.2860526925973615e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,turecka,1162.0,2.9475211613375424e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,tybetańska,306.0,7.761974831060998e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,ukraińska,51001.0,0.0012936878377743201,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,węgierska,1728.0,4.383232845775622e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,wielkopolska,1515.0,3.842938519299808e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,wietnamska,4027.0,0.00010214860341399555,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,włoska,8641.0,0.0002191870082196016,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,zagłębiowska,853.0,2.1637138989853043e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,żydowska,7508.0,0.00019044740860001952,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,inne - niesklasyfikowane,3608.0,9.152027840022249e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,Bez przynależności narodowo-etnicznej,399.0,1.012100639736385e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,culture,ethnicity,Nieustalona,521470.0,0.013227571944945683,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2853133.0,0.9727081653560891,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,5032.0,0.001715541297258782,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,4940.0,0.0016841760748128741,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,3747.0,0.0012774509620088743,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,3429.0,0.0011690363887719322,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,romska,2033.0,0.0006931032307883751,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,1126.0,0.00038388304863143645,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,981.0,0.00033444873064603835,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,944.0,0.0003218344564014885,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,919.0,0.00031331129812814395,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,883.0,0.00030103795021452787,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,883.0,0.00030103795021452787,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,785.0,0.00026762716978301744,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,620.0,0.0002113743251789437,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,czeska,463.0,0.00015784889122234021,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,392.0,0.00013364312172604184,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,385.0,0.00013125663740950536,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,kanadyjska,289.0,9.852770963986247e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,chorwacka,259.0,8.829991971184907e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,bułgarska,245.0,8.352695107877615e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,austriacka,213.0,7.261730848889518e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,irlandzka,210.0,7.159452949609384e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,205.0,6.988989784142494e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,51069.0,0.01741076679445722,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2070969.0,0.9841020706368723,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,2507.0,0.00119129928602825,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1080.0,0.0005132043194696888,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,borowiacka,816.0,0.0003877543747104316,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,756.0,0.00035924302362878223,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,669.0,0.0003179015645603906,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,568.0,0.0002699074569062808,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,527.0,0.0002504247003338204,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,522.0,0.00024804875441034963,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,511.0,0.0002428216733787139,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,365.0,0.00017344405241336708,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,330.0,0.0001568124309490716,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,252.0,0.0001197476745429274,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,248.0,0.00011784691780415078,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,206.0,9.788897204699621e-05,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,24099.0,0.011451584161944474,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2146597.0,0.9844986873943999,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,2233.0,0.001024125892727743,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,819.0,0.0003756198415333728,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,romska,816.0,0.00037424394467793924,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,654.0,0.00029994551448452484,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,642.0,0.0002944419270627904,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,565.0,0.0002591272411066614,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,467.0,0.00021418127716249708,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,403.0,0.00018482881091324695,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,403.0,0.00018482881091324695,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,332.0,0.0001522659186679851,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,250.0,0.00011465807128613334,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,215.0,9.860594130607468e-05,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,26000.0,0.011924439413757868,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,1005057.0,0.9792298136645963,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,1846.0,0.0017985629034222384,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,1566.0,0.001525758129338692,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,1227.0,0.001195469492144684,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,romska,511.0,0.0004978687127024723,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,433.0,0.00042187309706491293,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,412.0,0.00040141273900864695,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,251.0,0.0002445499939106077,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,242.0,0.00023578126902935086,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,209.0,0.00020362927779807576,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,14621.0,0.014245280720984046,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2509664.0,0.9864779398325122,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,1489.0,0.000585283787953531,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1193.0,0.0004689345594550454,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,985.0,0.00038717564213178516,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,784.0,0.00030816822683382694,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,778.0,0.0003058097965264252,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,623.0,0.00024488368025188037,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,480.0,0.00018867442459213896,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,452.0,0.00017766841649093085,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,449.0,0.00017648920133722998,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,426.0,0.00016744855182552332,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,czeska,318.0,0.00012499680629229207,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,312.0,0.00012263837598489033,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,303.0,0.00011910073052378772,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,252.0,9.905407291087295e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,206.0,8.097277388745963e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,irlandzka,203.0,7.979355873375876e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,hinduska,202.0,7.940048701585847e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,24946.0,0.009805567074740621,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,3277988.0,0.9778415753628363,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,3496.0,0.0010428757358075978,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,2253.0,0.0006720821031963724,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,góralska,2020.0,0.0006025769411702939,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,2018.0,0.0006019803303374521,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1745.0,0.0005205429516545361,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,1662.0,0.0004957836020915982,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,słowacka,1483.0,0.00044238693255225044,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,1315.0,0.0003922716225935329,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,992.0,0.00029591897308957007,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,937.0,0.00027951217518641853,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,745.0,0.00022223753523359848,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,603.0,0.00017987816610182537,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,573.0,0.00017092900360919723,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,węgierska,394.0,0.0001175323340698494,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,czeska,350.0,0.00010440689574732815,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,kanadyjska,333.0,9.933570366817222e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,315.0,9.396620617259534e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,289.0,8.621026534565096e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,277.0,8.26306003485997e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,austriacka,276.0,8.233229493217877e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,australijska,259.0,7.726110285302283e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,wietnamska,258.0,7.69627974366019e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,231.0,6.890855119323659e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,205.0,6.11526103662922e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,51252.0,0.015288749202405893,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,895696.0,0.8101916174597661,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,106375.0,0.0962202949519509,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,78595.0,0.071092212284358,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1078.0,0.0009750926247539655,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,794.0,0.0007182036586777816,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,375.0,0.000339201979854116,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,353.0,0.00031930213036934123,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,295.0,0.0002668388908185713,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,242.0,0.00021889834433252287,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,21733.0,0.019658337675118674,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2088154.0,0.9792928601309004,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,4131.0,0.0019373373827795985,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1023.0,0.00047976183553220266,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,990.0,0.0004642856472892284,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,685.0,0.00032124814989204186,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,590.0,0.00027669548676832804,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,453.0,0.00021244585678991965,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,441.0,0.00020681815197429263,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,435.0,0.00020400429956647913,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,291.0,0.00013647184177895501,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,291.0,0.00013647184177895501,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,229.0,0.00010739536689821546,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,34595.0,0.01622420400805137,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,1144373.0,0.9400178249458886,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,39105.0,0.03212186677290444,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,litewska,4904.0,0.004028273485598347,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,2686.0,0.002206350445007578,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,831.0,0.0006826050706631783,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,590.0,0.0004846413859100785,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,tatarska,541.0,0.00044439150809720757,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,romska,527.0,0.0004328915430078159,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,438.0,0.00035978462208239724,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,rusińska,219.0,0.00017989231104119862,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,23181.0,0.019041477909799202,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,2223273.0,0.8887425377579256,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,227947.0,0.09112070144076137,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,4830.0,0.0019307689417227575,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,4238.0,0.001694119829196904,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,kociewska,3020.0,0.0012072302699798608,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,1319.0,0.0005272638165905419,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,768.0,0.00030700425408759373,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,617.0,0.0002466427405886007,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,582.0,0.00023265166130075464,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,502.0,0.00020067205149996363,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,492.0,0.00019667460027486473,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,475.0,0.00018987893319219665,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,389.0,0.0001555008526563463,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,litewska,354.0,0.00014150977336850024,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,285.0,0.00011392735991531799,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,243.0,9.713806476990272e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,229.0,9.154163305476429e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,szwedzka,217.0,8.674469158464563e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,210.0,8.394647572707641e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,207.0,8.274724035954676e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,australijska,201.0,8.034876962448743e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,31196.0,0.012470448841818457,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,4197383.0,0.8321790554271482,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,722143.0,0.14317308656925687,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,35187.0,0.006976224095660335,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1739.0,0.0003447765851693331,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,1654.0,0.0003279243656527182,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,1211.0,0.0002400945627602429,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,1163.0,0.0002305780152685074,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,1051.0,0.0002083727377877913,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,1026.0,0.00020341620263584573,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,śląsko-cieszyńska,922.0,0.00018279701640375222,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,896.0,0.00017764221984572882,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,zagłębiowska,848.0,0.00016812567235399337,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,czeska,704.0,0.00013957602987878695,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,566.0,0.00011221595584004746,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,564.0,0.0001118194330278918,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,góralska,445.0,8.822632570463096e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,435.0,8.624371164385273e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,426.0,8.445935898915233e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,425.0,8.42610975830745e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,ormiańska,385.0,7.63306413399616e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,357.0,7.077932196978258e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,słowacka,333.0,6.602104822391485e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,irlandzka,320.0,6.344364994490315e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,austriacka,279.0,5.531493229571244e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,wietnamska,226.0,4.4807077773587856e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,bułgarska,214.0,4.2427940900653985e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,72944.0,0.014461980004940674,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,1265598.0,0.9867441135194137,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,541.0,0.00042179946982691407,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,430.0,0.0003352565102136286,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,romska,381.0,0.0002970528613753314,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,356.0,0.00027756120380477157,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,330.0,0.00025728987993138937,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,326.0,0.0002541712147200998,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,306.0,0.00023857788866365196,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,229.0,0.00017854358334632776,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,14103.0,0.010995633868704195,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,1417087.0,0.9689490385976333,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,13381.0,0.009149407965407155,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,4843.0,0.003311455255695901,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,mazurska,816.0,0.0005579490994523757,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,romska,775.0,0.0005299148922494989,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,694.0,0.0004745302389950352,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,633.0,0.00043282080876636496,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,litewska,418.0,0.0002858121612390846,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,411.0,0.00028102583318005686,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,409.0,0.0002796583108774775,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,291.0,0.00019897449502529575,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,290.0,0.00019829073387400608,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,267.0,0.00018256422739434353,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,212.0,0.00014495736407341134,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,21972.0,0.015023600016136764,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,3411583.0,0.9868306224474713,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,3421.0,0.0009895545731681743,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1441.0,0.0004168220227814496,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,1416.0,0.0004095905511856576,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,wielkopolska,1313.0,0.00037979688821099467,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,1151.0,0.00033293695227026263,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,861.0,0.0002490518817590757,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,737.0,0.00021318378264394752,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,630.0,0.00018223308421395784,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,619.0,0.00017905123671180936,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,555.0,0.0001605386694265819,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,526.0,0.0001521501623754632,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,414.0,0.00011975316962631515,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,hiszpańska,330.0,9.545542506445411e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,308.0,8.909173006015716e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,284.0,8.214951732819687e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,267.0,7.723211664305833e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,31255.0,0.009040785789059131,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,Polska,1691546.0,0.9762463756071436,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,ukraińska,4978.0,0.0028729661846455022,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,niemiecka,3535.0,0.002040163813322991,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,romska,1002.0,0.0005782868857000388,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,śląska,884.0,0.0005101852364858626,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,kaszubska,838.0,0.000483637135944743,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,rosyjska,722.0,0.000416689751971485,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,białoruska,532.0,0.00030703455408425214,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,angielska,430.0,0.00024816702679742185,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,amerykańska,360.0,0.0002077677433652834,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,włoska,350.0,0.0002019964171606922,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,łemkowska,338.0,0.00019507082571518274,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,żydowska,316.0,0.00018237390806508208,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,norweska,300.0,0.00017313978613773615,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,szwedzka,298.0,0.0001719855208968179,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,francuska,298.0,0.0001719855208968179,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,litewska,273.0,0.0001575572053853399,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,grecka,242.0,0.00013966609415110717,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,holenderska,213.0,0.00012292924815779268,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,culture,ethnicity,Nieustalona lub bez identyfikacji narodowościowej,25249.0,0.014572021533972334,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,Polski,37815606.0,0.9615705211994868,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,angielski,103541.0,0.0026328276568016937,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,arabski,2287.0,5.815355126090605e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,białoruski,26448.0,0.0006725164511361798,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,bułgarski,1200.0,3.0513450596015416e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,chiński,1279.0,3.25222527602531e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,chorwacki,346.0,8.798044921851112e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,czeczeński,371.0,9.4337418092681e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,czeski,1451.0,3.6895847345681974e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,duński,647.0,1.6451835446351645e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,flamandzki,432.0,1.098484221456555e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,francuski,10677.0,0.00027149342667804715,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,grecki,1609.0,4.091345167415734e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,"gwara białoruska (tzw. ""język prosty"")",549.0,1.3959903647677053e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,gwara białorusko-ukraińska,516.0,1.312078375628663e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,gwara góralska,604.0,1.5358436799994426e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,gwara pogranicza polsko-białoruskiego,669.0,1.7011248707278595e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,gwara śląska,467.0,1.1874817856949333e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,hebrajski,321.0,8.162348034434123e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,hindi,563.0,1.4315893904630566e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,hiszpański,5770.0,0.0001467188416158408,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,japoński,692.0,1.7596089843702223e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,kaszubski,108140.0,0.0027497704562109227,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,kurdyjski,268.0,6.81467063311011e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,litewski,5303.0,0.00013484402375889146,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,łemkowski,6279.0,0.00015966163024365066,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,mongolski,241.0,6.128117994699762e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,niderlandzki,2653.0,6.746015369269074e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,niemiecki,96461.0,0.0024527982982852025,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,norweski,913.0,2.3215650328468395e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,ormiański,1847.0,4.696528604236706e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,portugalski,575.0,1.462102841059072e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,romski,14468.0,0.0003678905026859592,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,rosyjski,19805.0,0.0005035990742117377,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,rumuński,435.0,1.1061125841055588e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,ruski,626.0,1.5917850060921376e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,serbski,351.0,8.92518429933451e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,słowacki,765.0,1.9452324754959828e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,szwedzki,1583.0,4.025232691124367e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,śląski,529377.0,0.01346093244680571,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,turecki,889.0,2.2605381316548088e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,ukraiński,24539.0,0.0006239746368130186,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,węgierski,888.0,2.257995344105141e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,wietnamski,3360.0,8.543766166884317e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,włoski,10295.0,0.0002617799782383156,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,inne - niesklasyfikowane,1115.0,2.8352081178797658e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,language,language_at_home,Nieustalony,519698.0,0.01321481603987335,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2862336.0,0.9741101568160478,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,angielski,8630.0,0.0029369615074269734,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,5303.0,0.0018047169031153232,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,łemkowski,3115.0,0.00106009676658575,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,romski,1773.0,0.000603387340981231,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1603.0,0.0005455329428048016,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,1313.0,0.0004468401459155986,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,francuski,935.0,0.0003181991899703615,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,włoski,877.0,0.0002984606305925209,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,522.0,0.00017764703440056547,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,czeski,392.0,0.00013340543579506067,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,grecki,333.0,0.00011332655642794694,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,śląski,315.0,0.00010720079662103089,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,niderlandzki,227.0,7.725263756499686e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,50737.0,0.01726681529574998,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2073028.0,0.9835218430940904,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,angielski,5755.0,0.002730386761301097,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,2336.0,0.0011082855733100542,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,romski,1026.0,0.00048677268759251527,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,995.0,0.00047206513075492466,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,francuski,349.0,0.00016557862375222985,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,włoski,318.0,0.00015087106691463923,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,23953.0,0.01136419706228413,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2149121.0,0.9842668151761825,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,angielski,3568.0,0.0016340931927744504,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,984.0,0.0004506579881418327,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,956.0,0.00043783438685324395,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,816.0,0.0003737163804103003,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,włoski,723.0,0.0003311237047017734,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,romski,698.0,0.0003196740606941049,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,francuski,314.0,0.00014380752873631653,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,ormiański,293.0,0.00013418982776987497,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,26001.0,0.011908087753735561,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,Polski,1007678.0,0.9789544961290768,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,2418.0,0.0023490757678942156,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,angielski,2261.0,0.002196550997191407,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,łemkowski,868.0,0.0008432579679620262,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,540.0,0.000524607491589279,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,419.0,0.00040705655365908867,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,włoski,298.0,0.0002895056157288984,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,romski,240.0,0.00023315888515079066,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,14619.0,0.014202290591747536,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2512787.0,0.9858412100078623,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,angielski,6254.0,0.0024536305414621976,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,1580.0,0.0006198810769923684,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,romski,1189.0,0.00046648012692653544,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1058.0,0.000415084923707548,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,francuski,412.0,0.00016163987577269353,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,włoski,406.0,0.00015928589699930478,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,238.0,9.337449134442006e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,ormiański,208.0,8.160459747747635e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,24744.0,0.009707808461455168,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,Polski,3284405.0,0.9778489737126824,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,angielski,10947.0,0.0032591938921152338,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,2597.0,0.0007731914257626074,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,łemkowski,1901.0,0.0005659749327588435,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,romski,1493.0,0.000444503195480775,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,włoski,1449.0,0.0004314033022449049,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1327.0,0.00039508087099999226,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,francuski,1223.0,0.0003641174869879356,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,642.0,0.00019113935130519595,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,628.0,0.0001869712034574191,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,gwara góralska,603.0,0.0001795280823006747,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,śląski,412.0,0.00012266263666314755,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,słowacki,221.0,6.579719102562042e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,50958.0,0.015171462716215226,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,Polski,943054.0,0.8360541214310158,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,śląski,116374.0,0.1031700860474724,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,42211.0,0.037421696445510653,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,angielski,2490.0,0.002207482034287781,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,romski,899.0,0.0007969985336645442,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,377.0,0.00033422519153674437,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,niderlandzki,350.0,0.00031028863935772023,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,268.0,0.00023759244385105436,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,włoski,252.0,0.00022340782033755858,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,21707.0,0.01924410141296581,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2091612.0,0.9787022583579458,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,angielski,4398.0,0.0020579020068053947,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,2498.0,0.0011688583931332144,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,włoski,879.0,0.0004112996507462351,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,romski,844.0,0.00039492253154701075,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,841.0,0.00039351877847279153,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,francuski,542.0,0.0002536113887422747,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,521.0,0.00024378511722274006,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,316.0,0.00014786199048442581,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,34677.0,0.01622598178490011,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,Polski,1169703.0,0.9482312618001675,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,białoruski,25549.0,0.02071154857919701,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,litewski,4859.0,0.0039389962247570656,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,angielski,2765.0,0.0022414744929930615,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,2052.0,0.0016634740179463877,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1524.0,0.0012354456156677851,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,gwara pogranicza polsko-białoruskiego,669.0,0.0005423314415234569,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,578.0,0.00046856139491862194,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,"gwara białoruska (""język prosty"")",549.0,0.00044505225918741077,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,gwara białorusko-ukraińka,512.0,0.0004150578446337966,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,francuski,493.0,0.0003996553074305893,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,romski,420.0,0.00034047713817616127,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,włoski,302.0,0.0002448192755457159,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,ruski,259.0,0.00020996090187529943,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,23329.0,0.018911883705980157,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,Polski,2240139.0,0.9357008716515265,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,kaszubski,107742.0,0.045003583846126856,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,angielski,6697.0,0.0027973213882934375,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,3856.0,0.0016106422686664919,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,2128.0,0.0008888606710898067,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1218.0,0.0005087557788474551,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,francuski,558.0,0.00023307530755080458,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,włoski,495.0,0.0002067603534724879,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,227.0,9.481737421869649e-05,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,31016.0,0.012955311360207446,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,Polski,4466462.0,0.8950310873903645,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,śląski,411306.0,0.08242131163999185,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,20933.0,0.0041947487188612595,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,angielski,11217.0,0.002247766511224705,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1880.0,0.00037673183927096777,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,włoski,1200.0,0.0002404671314495539,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,romski,1194.0,0.00023926479579230612,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,francuski,970.0,0.00019437759792172274,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,683.0,0.00013686587565003776,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,gwara śląska,464.0,9.298062416049417e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,383.0,7.674909278764929e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,arabski,321.0,6.432495766275567e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,niderlandzki,309.0,6.192028634826013e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,czeski,237.0,4.74922584612869e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,ormiański,214.0,4.288330510850378e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,72514.0,0.014531027974944126,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,Polski,1266371.0,0.9860966839170052,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,angielski,2083.0,0.0016219886530875406,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,709.0,0.0005520835117806367,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,romski,379.0,0.0002951193948728651,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,włoski,366.0,0.00028499656602498316,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,287.0,0.0002234809137955469,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,14031.0,0.010925647043433165,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,Polski,1427901.0,0.9746391946792478,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,7999.0,0.005459859554856606,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,angielski,3060.0,0.00208865736190289,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,2047.0,0.0013972162156258873,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,778.0,0.0005310377214249831,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,romski,704.0,0.0004805277067907302,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,włoski,317.0,0.00021637398160889414,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,francuski,284.0,0.00019384924535307865,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,21966.0,0.014993283533189175,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,Polski,3415380.0,0.9865477587637722,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,angielski,7485.0,0.0021620756619605535,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,3207.0,0.0009263562655855037,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,romski,1464.0,0.0004228829350848698,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,1128.0,0.0003258278352293259,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,francuski,711.0,0.0002053755238014634,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,472.0,0.0001363393069399307,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,niderlandzki,453.0,0.00013085107212667076,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,włoski,397.0,0.0001146752221507468,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,348.0,0.00010052135342181331,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,30906.0,0.008927336059926903,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,Polski,1696269.0,0.9777223028856102,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,angielski,4538.0,0.0026156840751643162,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,niemiecki,3329.0,0.0019188215703442063,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,ukraiński,2567.0,0.001479607981698281,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,rosyjski,904.0,0.0005210617902046147,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,romski,763.0,0.00043978998443154984,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,włoski,398.0,0.0002294055226785804,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,hiszpański,312.0,0.00017983548511486702,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,francuski,243.0,0.00014006417590677143,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,szwedzki,228.0,0.00013141823912240282,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,norweski,204.0,0.00011758474026741306,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,language,language_at_home,Nieustalony,25164.0,0.014504423549456776,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),33728734.0,0.8758020393944468,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół prawosławny,156284.0,0.004058078370943947,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,137308.0,0.0035653465803125815,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,70766.0,0.0018375135906312824,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),33281.0,0.0008641761553542621,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,26433.0,0.000686360635632319,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Starokatolicki Mariawitów,9990.0,0.0002594008530990378,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,8807.0,0.00022868301433866129,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,5982.0,0.00015532891924308753,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,4947.0,0.0001284540560841782,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,3602.0,9.35297170032767e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Muzułmański Związek Religijny,2585.0,6.712224276887015e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Wolnych Chrześcijan,1643.0,4.2662222386558474e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Boży w Chrystusie,1350.0,3.505416933770782e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,jediizm (jedaizm - religia Jedi),1343.0,3.487240697817896e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Islamskie Zgromadzenie Ahl-Ul-Bayt,1276.0,3.31326815369742e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Zrzeszenie Wolnych Badaczy Pisma Świętego,1269.0,3.295091917744535e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Reformowany,1179.0,3.061397455493149e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,"Świecki Ruch Misyjny ""Epifania""",1004.0,2.606991556671011e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Ewangeliczny Kościół Chrześcijański,1003.0,2.6043949515348845e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,ateizm (zadeklarowano jako wyznanie),935.0,2.427825802278282e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Wspólnota Kościołów Chrystusowych,860.0,2.233080417068794e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Ewangelicznych Chrześcijan,793.0,2.0591078729483185e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Metodystyczny,743.0,1.9292776161419933e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Liga Muzułmańska,732.0,1.9007149596446016e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Związek Buddyjski Tradycji Karma Kamtzang,653.0,1.6955831538906077e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Chrześcijańska Wspólnota Ewangeliczna,615.0,1.5969121587178005e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Chrystusowy,602.0,1.563156291948156e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Misja Buddyjska Trzy Schronienia,562.0,1.4592920865030958e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Chrześcijan Wiary Ewangelicznej,540.0,1.4021667735083126e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,agnostycyzm (zadeklarowano jako wyznanie),511.0,1.326865224560644e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,pastafarianizm,492.0,1.2775297269742404e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Chrześcijańska Wspólnota Zielonoświątkowa,476.0,1.2359840447962164e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Polski Narodowy Katolicki Kościół,453.0,1.1762621266653067e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,islam (ogólna deklaracja wyznaniowa),438.0,1.1373130496234091e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Ewangeliczny,438.0,1.1373130496234091e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Związek Gmin Wyznaniowych Żydowskich,430.0,1.116540208534397e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,chrześcijaństwo (ogólna deklaracja wyznaniowa),411.0,1.0672047109479936e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Stowarzyszenie Badaczy Pisma Świętego',389.0,1.0100793979532105e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Katolicki Mariawitów,380.0,9.867099517280718e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,"Centrum Chrześcijańskie ""Kanaan""",343.0,8.906355616913911e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Związek Wyznaniowy Hindu Bhavan,341.0,8.854423514191382e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Ormiański Kościół Apostolski,335.0,8.698627206023792e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Nowoapostolski Kościół,326.0,8.464932743772406e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Wschodni Kościół Staroobrzędowy,326.0,8.464932743772406e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,buddyzm (ogólna deklaracja wyznaniowa),318.0,8.257204332882285e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Rodzima Wiara,300.0,7.789815408379514e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,pogaństwo - rodzimowierstwo (ogólna deklaracja wyznaniowa),285.0,7.400324637960539e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Międzynarodowe Towarzystwo Świadomości Kryszny,285.0,7.400324637960539e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Jezusa Chrystusa Świętych w Dniach Ostatnich,255.0,6.621343097122587e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,protestantyzm (ogólna deklaracja wyznaniowa),248.0,6.439580737593732e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Zbór Stanowczych Chrześcijan,242.0,6.283784429426142e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Chrześcijan Dnia Sobotniego,241.0,6.257818378064877e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Kościół Katolicki - obrządek ormiański (Kościół ormiański),227.0,5.894293659007166e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,wierzący niepraktykujący (zadeklarowano jako wyznanie),214.0,5.5567349913107206e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,"Chrześcijański Kościół ""Miecz Ducha"" w Kaliszu",200.0,5.19321027225301e-06,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,inne - niesklasyfikowane,1445.0,3.7520944217028e-05,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Not published (below threshold),5783.0,0.00015016167502219577,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,929420.0,0.024133367456186963,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,2733843.0,0.07098710775163493,polska/gus_census2011_timeline
+PL,NUTS0,NUTS2024,2011,religion,religion,Nie ustalono,626608.0,0.01627053551137957,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),2461001.0,0.844184408767577,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,15371.0,0.005272634406555067,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,5015.0,0.0017202694391304184,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,4495.0,0.001541896536169737,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),3584.0,0.0012294009311751583,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,2140.0,0.0007340731006458814,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,994.0,0.00034096666450561037,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,546.0,0.00018729154810871555,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,"Centrum Chrześcijańskie ""Kanaan""",298.0,0.00010222139438900592,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Boży w Chrystusie,287.0,9.844812144176073e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,253.0,8.678527778663925e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Kościół Wolnych Chrześcijan,251.0,8.60992281598674e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,218.0,7.477940931813185e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,jediizm (jedaizm - religia Jedi),207.0,7.100613637088666e-05,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),2592.0,0.0008891203162963199,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,105778.0,0.03628447871033647,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,251005.0,0.08610094328393433,polska/gus_census2011_timeline
+PL51,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,61206.0,0.02099517672809898,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1847966.0,0.8809759562554973,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,6616.0,0.0031540282270271043,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,756.0,0.0003604058856760113,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,744.0,0.00035468515733194764,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,688.0,0.0003279884250596505,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,264.0,0.00012585602356940078,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1544.0,0.0007360670469361924,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,43195.0,0.02059223840181919,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,165020.0,0.07866954927811559,polska/gus_census2011_timeline
+PL61,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,30842.0,0.014703225298967646,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1997308.0,0.9180070781817347,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,10793.0,0.004960702302707174,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,4441.0,0.0020411821482741186,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,2055.0,0.0009445236015994852,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1029.0,0.00047295123408558164,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),497.0,0.000228432228708002,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,339.0,0.0001558119225996231,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,250.0,0.00011490554763984005,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,235.0,0.00010801121478144964,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1660.0,0.0007629728363285379,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,23082.0,0.010608999402491152,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,103579.0,0.04760720687594797,polska/gus_census2011_timeline
+PL81,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,30432.0,0.01398722250310245,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),879577.0,0.85993353818719,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,5329.0,0.005209988238664194,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1474.0,0.0014410813780805069,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1299.0,0.0012699896269515458,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),1277.0,0.001248480949666762,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,630.0,0.0006159303040642601,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),755.0,0.0007381386977278038,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,32126.0,0.03140853483868003,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,82215.0,0.08037890468038594,polska/gus_census2011_timeline
+PL43,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,18161.0,0.017755413098588933,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),2230240.0,0.8785051735629124,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,8078.0,0.00318197359568531,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Starokatolicki Mariawitów,4926.0,0.0019403815217065904,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,1462.0,0.0005758907398974899,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1220.0,0.0004805654601059765,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Reformowany,588.0,0.00023161679552648702,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,535.0,0.00021073977143991592,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),360.0,0.00014180620134274715,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,326.0,0.0001284133934381544,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,274.0,0.00010793027546642423,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,246.0,9.690090425087723e-05,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1955.0,0.0007700864545140853,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,74978.0,0.029534292678545824,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,184525.0,0.07268552584102894,polska/gus_census2011_timeline
+PL71,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,28963.0,0.01140870280413885,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),2998794.0,0.8985231327922049,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,7245.0,0.002170806029717121,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,3303.0,0.000989671817274762,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,2164.0,0.0006483953413813458,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1832.0,0.0005489187917794017,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),1660.0,0.0004973827480097199,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,994.0,0.0002978303924829287,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,537.0,0.0001609003226995299,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Zrzeszenie Wolnych Badaczy Pisma Świętego,459.0,0.00013752932610630207,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,333.0,9.977617776339563e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,204.0,6.112414493613425e-05,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1807.0,0.0005414280877431108,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,53512.0,0.01603370217560008,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,204647.0,0.061318004356593465,polska/gus_census2011_timeline
+PL21,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,59979.0,0.017971397495707826,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),895933.0,0.8816398546759928,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,3749.0,0.003689190838132201,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,1601.0,0.0015754586641370109,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1330.0,0.0013087820257977666,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,435.0,0.0004280602866331041,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),227.0,0.00022337858635796467,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),531.0,0.0005225287636831684,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,20445.0,0.020118833471755894,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,64156.0,0.06313249597524925,polska/gus_census2011_timeline
+PL52,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,27805.0,0.027361416712260826,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1967369.0,0.9248258109158806,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,4030.0,0.0018944326244802062,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),2712.0,0.0012748638405931313,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1399.0,0.0006576454693915158,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1013.0,0.0004761936100740568,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1131.0,0.0005316633494508966,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,18870.0,0.008870457474923448,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,90248.0,0.04242400880746641,polska/gus_census2011_timeline
+PL82,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,40514.0,0.019044923907739722,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),977013.0,0.8125753722244309,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,119653.0,0.09951462366700323,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,2450.0,0.0020376491018541773,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Muzułmański Związek Religijny,883.0,0.0007343853701784648,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,770.0,0.0006404040034398844,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,690.0,0.0005738685225630132,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Wschodni Kościół Staroobrzędowy,213.0,0.0001771507178346693,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1252.0,0.0010412802757230328,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,10364.0,0.008619671547598651,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,62023.0,0.05158412663032721,polska/gus_census2011_timeline
+PL84,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,27055.0,0.022501467939046844,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1978383.0,0.8691703709821833,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,9406.0,0.004132373008390395,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),3436.0,0.0015095506758270676,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1796.0,0.0007890433683892356,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1769.0,0.0007771813578399542,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,921.0,0.00040462635984770935,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,636.0,0.00027941624849418367,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,534.0,0.00023460420864134288,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,236.0,0.00010368275887520023,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1519.0,0.0006673479268280896,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,64875.0,0.028501775347578875,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,173206.0,0.0760952370073641,polska/gus_census2011_timeline
+PL63,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,39457.0,0.017334790749740574,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),4007784.0,0.8655438610131166,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,51009.0,0.011016194187715224,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,24084.0,0.005201317822677046,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,4902.0,0.001058663841835363,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,2000.0,0.0004319313920176919,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,1483.0,0.00032027712718111855,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Wolnych Chrześcijan,1022.0,0.00022071694132104057,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,549.0,0.00011856516710885643,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),519.0,0.00011208619622859104,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,514.0,0.00011100636774854683,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Starokatolicki Mariawitów,331.0,7.148464537892802e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,314.0,6.781322854677764e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Kościół Boży w Chrystusie,308.0,6.651743437072456e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Zbór Stanowczych Chrześcijan,242.0,5.226369843414072e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Zrzeszenie Wolnych Badaczy Pisma Świętego,210.0,4.535279616185765e-05,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),4130.0,0.0008919383245165338,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,112789.0,0.024358554887141726,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,333839.0,0.07209777198989713,polska/gus_census2011_timeline
+PL22,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,84336.0,0.01821368293860203,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1177276.0,0.919229090488873,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,3092.0,0.0024142650897424184,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,745.0,0.0005817035872762295,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,330.0,0.00025766736080692047,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,243.0,0.00018973687477600508,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1013.0,0.0007909607166588195,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,13848.0,0.0108126594316795,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,67388.0,0.05261723669714169,polska/gus_census2011_timeline
+PL72,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,16786.0,0.013106679753045355,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1266964.0,0.8724764090687789,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),12724.0,0.008762198317387978,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,4996.0,0.003440423042570759,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,4466.0,0.003075446218599081,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,3149.0,0.0021685132428053084,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1286.0,0.0008855852747690144,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,577.0,0.00039734269326727943,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1202.0,0.0008277398913470881,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,29086.0,0.020029652645358907,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,100314.0,0.0690797832450847,polska/gus_census2011_timeline
+PL62,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,27383.0,0.018856906360031043,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),3067098.0,0.8896738189283008,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,10530.0,0.003054439510349851,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1579.0,0.00045802089143802605,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1421.0,0.00041218979527133314,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,1300.0,0.00037709129757405565,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół Polskokatolicki,1079.0,0.0003129857769864662,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,547.0,0.0001586684152100065,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),453.0,0.00013140181369311325,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,"Świecki Ruch Misyjny ""Epifania""",259.0,7.512818928590801e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,222.0,6.439559081649258e-05,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),2163.0,0.000627421905117448,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,64050.0,0.01857899816124482,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,259061.0,0.0751458835698711,polska/gus_census2011_timeline
+PL41,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,37679.0,0.010929556154840649,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek łaciński (Kościół rzymskokatolicki),1441555.0,0.8367099371112988,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Związek Wyznania Świadków Jehowy,9724.0,0.005644021510431631,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół katolicki - obrządek bizantyjsko-ukraiński (Kościół greckokatolicki),3926.0,0.0022787359574202573,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół prawosławny,1928.0,0.001119053215972047,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół Zielonoświątkowy,1305.0,0.0007574504392341915,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół Ewangelicko-Augsburski,1194.0,0.0006930236202648465,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół Chrześcijan Baptystów,305.0,0.00017702864671756966,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Kościół Adwentystów Dnia Siódmego,273.0,0.00015845514935703775,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Buddyjski Związek Diamentowej Drogi Linii Karma Kagyu,226.0,0.00013117532510875654,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Not published (below threshold),1920.0,0.001114409841631914,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Nienależący do żadnego wyznania,61588.0,0.035747017357513705,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Odmawiający odpowiedzi na pytanie o wyznanie,166421.0,0.09659437513240872,polska/gus_census2011_timeline
+PL42,NUTS2,NUTS2024,2011,religion,religion,Nie ustalono,32520.0,0.018875316692640542,polska/gus_census2011_timeline
+AT11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT34,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG34,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BA01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE24,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE25,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BA02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BA03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE10,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE34,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE35,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT13,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AL01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AL02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AL03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL63,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DED4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DED5,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL43,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL64,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEE0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL51,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEF0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL65,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEA3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL52,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEA4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEG0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL53,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEA5,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK05,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL54,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEB1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEB2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL61,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEB3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EE00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEC0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL62,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DED2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL30,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE92,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE24,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE27,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE30,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE93,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE25,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEA2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE26,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE40,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE50,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE60,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE94,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DEA1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE13,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ05,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE71,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE72,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE14,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ06,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE73,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ07,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH05,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ08,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE80,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH06,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH07,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE91,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CY00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRB0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRF1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRE1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRI1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRF2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRE2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRI2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRF3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRC1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRG0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRC2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FR10,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRD1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRH0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRI3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRD2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES52,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES24,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI19,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI1B,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI1C,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI1D,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI20,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES30,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES53,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES13,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES61,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES62,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES63,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES64,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES70,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES43,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES51,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITI3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITC4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LT02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LU00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITI4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LI00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LV00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LT01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ME00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+MK00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+MT00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF5,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL13,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITH3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IS00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITF6,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITH4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITC1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITG1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITC2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL34,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITH5,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITG2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL35,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL36,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITC3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITH1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITI1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITH2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ITI2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IE06,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRK2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRL0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRJ1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRM0,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRY1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRY2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRY3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRY4,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRJ2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRY5,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IE04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IE05,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HR03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HR05,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HR06,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FRK1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HR02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PL92,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT15,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT19,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT1A,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT1B,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PL91,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO08,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO09,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO0A,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO0B,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO06,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO07,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SK04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR90,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR72,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR81,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR10,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR82,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRA1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR83,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRA2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRB1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRB2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRC1,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SI03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRC2,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SI04,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TRC3,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR51,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR52,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SK01,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR61,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SK02,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR62,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SK03,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR63,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR71,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE33,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT1C,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO41,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT1D,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT20,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO42,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RS11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT30,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE23,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE32,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RS12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO11,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RS21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE31,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO12,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RS22,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO21,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+XK00,NUTS2,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EL,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ES,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FI,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+FR,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HR,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+EE,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DE,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+DK,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BA,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BG,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CH,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CY,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+BE,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+CZ,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AL,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LU,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LV,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+ME,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IE,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IS,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+IT,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+MK,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+MT,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LI,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NL,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+LT,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+HU,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RS,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SE,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SI,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+TR,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+UA,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+SK,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+RO,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+NO,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+PT,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+XK,NUTS0,NUTS2024,2011,culture,ethnicity,no data,,,polska/gus_census2011_timeline
+AT11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT34,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG34,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BA01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE24,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE25,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BA02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BA03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE10,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE34,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE35,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT13,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AL01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AL02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AL03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL63,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DED4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DED5,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL43,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL64,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEE0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL51,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEF0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL65,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEA3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL52,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEA4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEG0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL53,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEA5,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK05,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL54,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEB1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEB2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL61,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEB3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EE00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEC0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL62,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DED2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL30,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE92,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE24,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE27,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE30,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE93,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE25,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEA2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE26,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE40,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE50,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE60,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE94,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DEA1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE13,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ05,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE71,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE72,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE14,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ06,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE73,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ07,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH05,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ08,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE80,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH06,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH07,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE91,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CY00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRB0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRF1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRE1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRI1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRF2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRE2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRI2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRF3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRC1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRG0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRC2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FR10,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRD1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRH0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRI3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRD2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES52,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES24,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI19,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI1B,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI1C,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI1D,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI20,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES30,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES53,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES13,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES61,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES62,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES63,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES64,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES70,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES43,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES51,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITI3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITC4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LT02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LU00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITI4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LI00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LV00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LT01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ME00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+MK00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+MT00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF5,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL13,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITH3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IS00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITF6,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITH4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITC1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITG1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITC2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL34,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITH5,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITG2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL35,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL36,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITC3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITH1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITI1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITH2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ITI2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IE06,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRK2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRL0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRJ1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRM0,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRY1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRY2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRY3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRY4,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRJ2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRY5,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IE04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IE05,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HR03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HR05,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HR06,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FRK1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HR02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PL92,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT15,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT19,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT1A,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT1B,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PL91,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO08,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO09,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO0A,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO0B,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO06,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO07,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SK04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR90,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR72,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR81,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR10,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR82,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRA1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR83,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRA2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRB1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRB2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRC1,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SI03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRC2,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SI04,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TRC3,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR51,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR52,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SK01,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR61,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SK02,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR62,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SK03,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR63,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR71,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE33,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT1C,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO41,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT1D,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT20,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO42,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RS11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT30,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE23,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE32,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RS12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO11,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RS21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE31,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO12,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RS22,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO21,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+XK00,NUTS2,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EL,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ES,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FI,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+FR,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HR,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+EE,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DE,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+DK,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BA,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BG,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CH,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CY,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+BE,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+CZ,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AL,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LU,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LV,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+ME,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IE,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IS,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+IT,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+MK,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+MT,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LI,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NL,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+LT,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+HU,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RS,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SE,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SI,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+TR,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+UA,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+SK,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+RO,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+NO,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+PT,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+XK,NUTS0,NUTS2024,2011,language,language_at_home,no data,,,polska/gus_census2011_timeline
+AT11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT34,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG34,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BA01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE24,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE25,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BA02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BA03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE10,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE34,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE35,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT13,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AL01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AL02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AL03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL63,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DED4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DED5,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL43,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL64,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEE0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL51,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEF0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL65,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEA3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL52,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEA4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEG0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL53,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEA5,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK05,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL54,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEB1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEB2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL61,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEB3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EE00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEC0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL62,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DED2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL30,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE92,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE24,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE27,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE30,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE93,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE25,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEA2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE26,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE40,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE50,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE60,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE94,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DEA1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE13,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ05,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE71,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE72,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE14,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ06,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE73,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ07,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH05,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ08,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE80,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH06,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH07,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE91,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CY00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRB0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRF1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRE1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRI1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRF2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRE2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRI2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRF3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRC1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRG0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRC2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FR10,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRD1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRH0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRI3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRD2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES52,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES24,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI19,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI1B,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI1C,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI1D,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI20,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES30,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES53,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES13,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES61,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES62,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES63,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES64,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES70,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES43,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES51,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITI3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITC4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LT02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LU00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITI4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LI00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LV00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LT01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ME00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+MK00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+MT00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF5,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL13,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITH3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IS00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITF6,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITH4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITC1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITG1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITC2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL34,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITH5,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITG2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL35,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL36,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITC3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITH1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITI1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITH2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ITI2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IE06,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRK2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRL0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRJ1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRM0,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRY1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRY2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRY3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRY4,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRJ2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRY5,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IE04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IE05,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HR03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HR05,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HR06,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FRK1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HR02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PL92,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT15,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT19,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT1A,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT1B,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PL91,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO08,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO09,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO0A,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO0B,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO06,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO07,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SK04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR90,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR72,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR81,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR10,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR82,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRA1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR83,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRA2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRB1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRB2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRC1,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SI03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRC2,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SI04,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TRC3,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR51,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR52,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SK01,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR61,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SK02,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR62,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SK03,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR63,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR71,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE33,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT1C,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO41,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT1D,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT20,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO42,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RS11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT30,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE23,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE32,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RS12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO11,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RS21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE31,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO12,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RS22,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO21,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+XK00,NUTS2,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EL,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ES,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FI,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+FR,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HR,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+EE,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DE,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+DK,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BA,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AT,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BG,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CH,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CY,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+BE,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+CZ,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+AL,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LU,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LV,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+ME,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IE,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IS,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+IT,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+MK,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+MT,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LI,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NL,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+LT,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+HU,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RS,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SE,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SI,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+TR,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+UA,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+SK,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+RO,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+NO,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+PT,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline
+XK,NUTS0,NUTS2024,2011,religion,religion,no data,,,polska/gus_census2011_timeline

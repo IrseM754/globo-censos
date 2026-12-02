@@ -94,7 +94,7 @@
    "downloaded": "2026-12-02",
    "licence": "https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485 (re-use with the source cited). Source to cite: National Statistical Institute, Census 2011.",
    "reference": "1 February 2011 (census moment).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue",
@@ -2020,6 +2020,30 @@
     "2011",
     "2016",
     "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "polska/gus_census2011_timeline",
+   "title": "GUS — National Population and Housing Census 2011 (NSP 2011): national-ethnic, language and religious structure (timeline)",
+   "downloaded": "2026-12-02",
+   "licence": "https://stat.gov.pl/copyright (copying and use allowed with the source cited). Source to cite: Statistics Poland (GUS), National Population and Housing Census 2011.",
+   "reference": "31 March 2011 (census moment). NSP 2011 combined registers with a 20 % sample survey: every figure comes with a precision indicator (\"Wskaźnik precyzji\").",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/22/1/1/struktura_narodowo-etniczna_jezykowa_i_wyznaniowa_ludnosci_polski_-_nsp_2011.zip",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/language_at_home",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2011"
    ],
    "boundary_versions": [
     "NUTS2024"

@@ -284,3 +284,16 @@ def test_bulgaria_census2011():
     assert eth["Българска"] == 5664624 and "Арменска" in eth             # finer national list
     assert "BG411" in set(d["region_id"]) and "BG412" in set(d["region_id"])   # Sofia city / Sofia district
     assert labels["religion"]["Източноправославно"] == "Eastern Orthodox"
+
+
+import transform_gus_poland_census2011_timeline as pl  # noqa: E402
+
+
+def test_poland_census2011():
+    df, labels = pl.transform()
+    d = _check(df, [2011], "polska/")
+    assert d.groupby("variable")["region_id"].nunique().eq(16).all()     # country + 15 voivodeships
+    assert not set(d["region_id"]) & {"PL91", "PL92"}                    # Mazowieckie split in NUTS 2024
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "PL22")].set_index("category")["value"]
+    assert eth["śląska"] == 722143 and "Inna niż polska" not in eth      # the subtotal is not an item
+    assert all(e for v in labels.values() for e in v.values())
