@@ -1493,3 +1493,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sin respuestas nuevas en QUESTIONS.md (último cambio: Q88, añadida por el turno de las 00:05); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Ficheros sin commit de la sesión interactiva (`pipeline/download_hagstova_register_timeline.py`, `.claude/launch.json`): no tocados.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-02 01:35 → 01:38 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (último cambio: Q88, del turno de las 00:05); siguen sin aparecer `data/raw/belgique/` (Q63), `data/raw/malta/` (Q74) ni `ZENSUS_TOKEN` (Q75). Ficheros sin commit de la sesión interactiva (`data/raw/cesko/czso_census2011_timeline/`, `pipeline/download_czso_census2011_timeline.py`, `pipeline/download_hagstova_register_timeline.py`, `.claude/launch.json`): no tocados.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
