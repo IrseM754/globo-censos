@@ -1,0 +1,50 @@
+{
+ "ethnicity": {
+  "Арменска": "Armenian",
+  "Българска": "Bulgarian",
+  "Влашка": "Vlach",
+  "Гръцка": "Greek",
+  "Друга": "Other",
+  "Еврейска": "Jewish",
+  "Каракачанска": "Karakachan",
+  "Македонска": "Macedonian",
+  "Не се самоопределя": "Do not self-identify",
+  "Ромска": "Roma",
+  "Румънска": "Romanian",
+  "Руска": "Russian",
+  "Турска": "Turkish",
+  "Украинска": "Ukrainian"
+ },
+ "mother_tongue": {
+  "Not published (confidential)": "Not published (confidential)",
+  "Арабски": "Arabic",
+  "Арменски": "Armenian",
+  "Български": "Bulgarian",
+  "Влашки": "Vlach",
+  "Гръцки": "Greek",
+  "Друг": "Other",
+  "Еврейски": "Hebrew",
+  "Македонски": "Macedonian",
+  "Не се самоопределя": "Do not self-identify",
+  "Ромски": "Roma",
+  "Румънски": "Romanian",
+  "Руски": "Russian",
+  "Татарски": "Tatar",
+  "Турски": "Turkish",
+  "Украински": "Ukrainian"
+ },
+ "religion": {
+  "Not published (confidential)": "Not published (confidential)",
+  "Арменско апостолическо православно": "Armenian Apostolic Orthodox",
+  "Друго": "Other",
+  "Израилтянско/юдаизъм": "Israelite / Judaism",
+  "Източноправославно": "Eastern Orthodox",
+  "Католическо": "Catholic",
+  "Мюсюлманско": "Muslim",
+  "Мюсюлманско-шиитско": "Muslim – Shia",
+  "Мюсюлмаснко-сунитско": "Muslim – Sunni",
+  "Не се самоопределя": "Do not self-identify",
+  "Няма": "None",
+  "Протестантско": "Protestant"
+ }
+}

@@ -476,6 +476,136 @@ armenia/armstat_ilcs2024:
   - en: Yerevan
     original: Yerevan
     status: ok
+balgariya/nsi_census2011_timeline:
+  ethnicity:
+  - en: Armenian
+    original: Арменска
+    status: ok
+  - en: Bulgarian
+    original: Българска
+    status: ok
+  - en: Vlach
+    original: Влашка
+    status: ok
+  - en: Greek
+    original: Гръцка
+    status: ok
+  - en: Other
+    original: Друга
+    status: ok
+  - en: Jewish
+    original: Еврейска
+    status: ok
+  - en: Karakachan
+    original: Каракачанска
+    status: ok
+  - en: Macedonian
+    original: Македонска
+    status: ok
+  - en: Do not self-identify
+    original: Не се самоопределя
+    status: ok
+  - en: Roma
+    original: Ромска
+    status: ok
+  - en: Romanian
+    original: Румънска
+    status: ok
+  - en: Russian
+    original: Руска
+    status: ok
+  - en: Turkish
+    original: Турска
+    status: ok
+  - en: Ukrainian
+    original: Украинска
+    status: ok
+  mother_tongue:
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Arabic
+    original: Арабски
+    status: ok
+  - en: Armenian
+    original: Арменски
+    status: ok
+  - en: Bulgarian
+    original: Български
+    status: ok
+  - en: Vlach
+    original: Влашки
+    status: ok
+  - en: Greek
+    original: Гръцки
+    status: ok
+  - en: Other
+    original: Друг
+    status: ok
+  - en: Hebrew
+    original: Еврейски
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Do not self-identify
+    original: Не се самоопределя
+    status: ok
+  - en: Roma
+    original: Ромски
+    status: ok
+  - en: Romanian
+    original: Румънски
+    status: ok
+  - en: Russian
+    original: Руски
+    status: ok
+  - en: Tatar
+    original: Татарски
+    status: ok
+  - en: Turkish
+    original: Турски
+    status: ok
+  - en: Ukrainian
+    original: Украински
+    status: ok
+  religion:
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Armenian Apostolic Orthodox
+    original: Арменско апостолическо православно
+    status: ok
+  - en: Other
+    original: Друго
+    status: ok
+  - en: Israelite / Judaism
+    original: Израилтянско/юдаизъм
+    status: ok
+  - en: Eastern Orthodox
+    original: Източноправославно
+    status: ok
+  - en: Catholic
+    original: Католическо
+    status: ok
+  - en: Muslim
+    original: Мюсюлманско
+    status: ok
+  - en: Muslim – Shia
+    original: Мюсюлманско-шиитско
+    status: ok
+  - en: Muslim – Sunni
+    original: Мюсюлмаснко-сунитско
+    status: ok
+  - en: Do not self-identify
+    original: Не се самоопределя
+    status: ok
+  - en: None
+    original: Няма
+    status: ok
+  - en: Protestant
+    original: Протестантско
+    status: ok
 balgariya/nsi_census2021:
   ethnicity:
   - en: English

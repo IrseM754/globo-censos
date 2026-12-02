@@ -1,0 +1,1024 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1"><title>
+
+</title><link href="../../../Styles/def.css" rel="stylesheet" type="text/css" /><link href="../../../jquery-ui-1.8.13c/jquery-ui-1.8.13.custom.css" rel="stylesheet" type="text/css" />
+
+	<script src="/Census/jquery-3.6.1.min.js" type="text/javascript"></script>
+	<script src="/Census/jquery-migrate-3.4.0.min.js" type="text/javascript"></script>
+	<script src="/Census/jquery-migrate-1.4.1.min.js" type="text/javascript"></script>
+
+	
+</head>
+<body class="bodycolor">
+	<form method="post" action="./R10.aspx?OBL=SHU" id="Form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/Census/WebResource.axd?d=b24Li5HVPAxkEwd4F4Prux1WiL_uY3VfgM9NeRj3WOfmdkoAs0V3SdrdAYFJR-0WN-4aOy2GHdDs09bJTsPZ1pzw3nn0ewAfEOYwB2ygbGs1&amp;t=639192081026372022" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="AE6D60B0" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdACB3vwPmTl8w77ukvMB1Oqi4Ru2lU6Ukn9mRUxCTlk8RxVSBkQol+7KR6Hu4I6AOKJMAuaLLEiasZuchEv4jlFWA2PO4VxAUFHTPohcveS7r/XFcoWP6ioWE+0GH7j4nIbrOFaqX9autd3UaIbn7V65Tot38ZiUW2v94kXH4HLjLlh/1hGNuohVuE8NXYCxISH4+B2EVEMQ2NwOEoTr6h53JIPAPfP7I+ekkD/5pju78IeFlxck31IxOSTYpiTNRLHkH0EP7cVgIWwadOHvNr+Mhc//vmW1p0jFh4rdwM/mpUKap4YMVdWLz3RSCB076BIf/NbMzJB0Gv0tUZ2dNFkfd0vRnp7BV/58lXsFRPK0I/pKiJP1iHdv9jWjMHMz0britDNXgA4Q4Fy7tY8SAL5fiCRVFmg7li4UJ6jnxfETTRePoHU83bRKzshw54r8/8oEBiBxCoqHHnx4o3SY5lBNrPg4YSY2cb9dIdkgjZ+0EJY+n933fr45TEvoLRQJ3rxACkwRrXlEAFljxOTp+Vfp2pCIP4amWnnLKgq9b20rglfLrPPfJvHfE6vnPtlKDgXmHd3+cEM+WmxYdrcODoBO6A2Bgl6NkLd21VlZM7nXbQGllZLq9FkvhZUhZCm0m9/WdOgh/RiLXpULfeKKU5fCRPecSZUAtWkafu3bd8jx14V7IVAMF04JTq94XtLEQUCUHwfWwvfX7vZ/dF1D5zfnK" />
+		<div class="header">
+			<div class="centerContent logo">
+				<img src="/Census/Images/head.png" width="1000" height="150"
+					usemap="#headmap" style="border: none; padding: 0px; margin: 0px;" />
+				<map id="headmap" name="headmap">
+					<area href="https://www.nsi.bg/census2011/" shape="rect" coords="0 0 200 150" />
+					<area href="/Census/Welcome.aspx" shape="rect" coords="200 0 800 150" />
+					<area href="https://www.nsi.bg" shape="rect" coords="800 0 1000 150" />
+				</map>
+			</div>
+			<div class="centerContent headerMenu">
+				<table id="Menu1" class="zInFront" cellpadding="0" cellspacing="0" border="0" style="padding-top: 6px">
+	<tr>
+		<td onmouseover="Menu_HoverRoot(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" title="Начало" id="Menu1n0"><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td nowrap="nowrap"><a class="zInFront" href="/Census/Welcome.aspx"><font face="Tahoma" color="White" size="2">Начало</font></a></td>
+			</tr>
+		</table></td><td width="3"></td><td><table border="0" cellpadding="0" cellspacing="0" width="100%" class="zInFront">
+			<tr>
+				<td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n1"><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+					<tr>
+						<td nowrap="nowrap"><a class="zInFront" href="#"><font face="Tahoma" color="White" size="2">Сравнителни таблици по години на преброяванията   </font></a></td>
+					</tr>
+				</table></td><td width="3"></td><td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n2"><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+					<tr>
+						<td nowrap="nowrap"><a class="zInFront" href="#"><font face="Tahoma" color="White" size="2">Преброяване 2011 окончателни резултати  </font></a></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table><div id="Menu1n1Items" class="zInFront" style="display:none;">
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n3">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="#"><font face="Tahoma" color="White" size="2">Жилища</font></a></td><td width="0"><img src="/Census/WebResource.axd?d=t6DjNgZ-zyaEJmGIHd2oobPsXNZg8fGpZPV1CawCXH8XLAE5N1lw-wOghISU13MyEBo4qQlAEYWWTgp9QVGXVKFe60oA8mBjwW03-azGXILHeRPvCzmeYLHbgYU1T_Ut0&amp;t=639192081026372022" alt="Expand Жилища" valign="middle" /></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n4">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="#"><font face="Tahoma" color="White" size="2">Население</font></a></td><td width="0"><img src="/Census/WebResource.axd?d=t6DjNgZ-zyaEJmGIHd2oobPsXNZg8fGpZPV1CawCXH8XLAE5N1lw-wOghISU13MyEBo4qQlAEYWWTgp9QVGXVKFe60oA8mBjwW03-azGXILHeRPvCzmeYLHbgYU1T_Ut0&amp;t=639192081026372022" alt="Expand Население" valign="middle" /></td>
+						</tr>
+					</table></td>
+				</tr>
+			</table><div class="zInFront" id="Menu1n1ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=NnchZNemcddyx3nXThUMHKDvT3_rFRPTs5Kqh2YLy-zQZl5e3GRGDUctXt-QnyAbKGkOWemNsFegY33qpfG8XHX2w7TMNDEPNfFus8b2WGWOFYKVFDU4m9vKsOdY71c_0&amp;t=639192081026372022" alt="Scroll up" />
+			</div><div class="zInFront" id="Menu1n1ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=Lhim00fjJ2-TEPoYhyS4QnesaPYuWtYF9qDUW3wBEsZcjls_AfacrCA2m2_Q5mniXyZoNK0gk35DRoxKZ2ajQW60fOfcpLifTcT2bcowXm2YRd7UWA2kCQ9H1wBhFmWQ0&amp;t=639192081026372022" alt="Scroll down" />
+			</div>
+		</div><div id="Menu1n3Items" class="zInFront" style="display:none;">
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n5">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/1/R1.aspx"><font face="Tahoma" color="White" size="2">Жилища по вид и години на преброяванията</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n6">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/1/R2.aspx"><font face="Tahoma" color="White" size="2">Обитавани жилища според форма на собственост и години на преброяванията</font></a></td>
+						</tr>
+					</table></td>
+				</tr>
+			</table><div class="zInFront" id="Menu1n3ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=NnchZNemcddyx3nXThUMHKDvT3_rFRPTs5Kqh2YLy-zQZl5e3GRGDUctXt-QnyAbKGkOWemNsFegY33qpfG8XHX2w7TMNDEPNfFus8b2WGWOFYKVFDU4m9vKsOdY71c_0&amp;t=639192081026372022" alt="Scroll up" />
+			</div><div class="zInFront" id="Menu1n3ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=Lhim00fjJ2-TEPoYhyS4QnesaPYuWtYF9qDUW3wBEsZcjls_AfacrCA2m2_Q5mniXyZoNK0gk35DRoxKZ2ajQW60fOfcpLifTcT2bcowXm2YRd7UWA2kCQ9H1wBhFmWQ0&amp;t=639192081026372022" alt="Scroll down" />
+			</div>
+		</div><div id="Menu1n4Items" class="zInFront" style="display:none;">
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n7">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R1.aspx"><font face="Tahoma" color="White" size="2">Население на страната според преброяванията</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n8">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R2.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n9">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R3.aspx"><font face="Tahoma" color="White" size="2">Прираст на населението между преброяванията</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n10">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R4.aspx"><font face="Tahoma" color="White" size="2">Население под, в и над трудоспособна възраст по местоживеене и пол</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n11">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R5.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, пол и юридическо семейно положение</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n12">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R6.aspx"><font face="Tahoma" color="White" size="2">Население на 7 и повече години по местоживеене, пол и образование</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n13">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/1/2/R7.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, пол и етническа група</font></a></td>
+						</tr>
+					</table></td>
+				</tr>
+			</table><div class="zInFront" id="Menu1n4ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=NnchZNemcddyx3nXThUMHKDvT3_rFRPTs5Kqh2YLy-zQZl5e3GRGDUctXt-QnyAbKGkOWemNsFegY33qpfG8XHX2w7TMNDEPNfFus8b2WGWOFYKVFDU4m9vKsOdY71c_0&amp;t=639192081026372022" alt="Scroll up" />
+			</div><div class="zInFront" id="Menu1n4ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=Lhim00fjJ2-TEPoYhyS4QnesaPYuWtYF9qDUW3wBEsZcjls_AfacrCA2m2_Q5mniXyZoNK0gk35DRoxKZ2ajQW60fOfcpLifTcT2bcowXm2YRd7UWA2kCQ9H1wBhFmWQ0&amp;t=639192081026372022" alt="Scroll down" />
+			</div>
+		</div><div id="Menu1n2Items" class="zInFront" style="display:none;">
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n14">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="#"><font face="Tahoma" color="White" size="2">Население</font></a></td><td width="0"><img src="/Census/WebResource.axd?d=t6DjNgZ-zyaEJmGIHd2oobPsXNZg8fGpZPV1CawCXH8XLAE5N1lw-wOghISU13MyEBo4qQlAEYWWTgp9QVGXVKFe60oA8mBjwW03-azGXILHeRPvCzmeYLHbgYU1T_Ut0&amp;t=639192081026372022" alt="Expand Население" valign="middle" /></td>
+						</tr>
+					</table></td>
+				</tr>
+			</table><div class="zInFront" id="Menu1n2ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=NnchZNemcddyx3nXThUMHKDvT3_rFRPTs5Kqh2YLy-zQZl5e3GRGDUctXt-QnyAbKGkOWemNsFegY33qpfG8XHX2w7TMNDEPNfFus8b2WGWOFYKVFDU4m9vKsOdY71c_0&amp;t=639192081026372022" alt="Scroll up" />
+			</div><div class="zInFront" id="Menu1n2ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=Lhim00fjJ2-TEPoYhyS4QnesaPYuWtYF9qDUW3wBEsZcjls_AfacrCA2m2_Q5mniXyZoNK0gk35DRoxKZ2ajQW60fOfcpLifTcT2bcowXm2YRd7UWA2kCQ9H1wBhFmWQ0&amp;t=639192081026372022" alt="Scroll down" />
+			</div>
+		</div><div id="Menu1n14Items" class="zInFront" style="display:none;">
+			<table border="0" cellpadding="0" cellspacing="0">
+				<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n15">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R1.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n16">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R3.aspx"><font face="Tahoma" color="White" size="2">Население под, във и над трудоспособна възраст по местоживеене и пол </font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n17">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R4.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, възраст и юридическо семейно положение</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n18">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R5.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, възраст и фактическо семейно положение</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n19">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R6.aspx"><font face="Tahoma" color="White" size="2">Население на 7 и повече години по местоживеене, възраст и образование</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n20">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R7.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, възраст и етническа група</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n21">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R8.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, възраст и майчин език</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n22">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R9.aspx"><font face="Tahoma" color="White" size="2">Население по етническа група и майчин език</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n23">
+					<td><table class="zInFront zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront zInFront" href="/Census/Reports/2/2/R10.aspx"><font face="Tahoma" color="White" size="2">Население по местоживеене, възраст и вероизповедание</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n24">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R11.aspx"><font face="Tahoma" color="White" size="2">Население с чуждо гражданство по страни</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n25">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R12.aspx"><font face="Tahoma" color="White" size="2">Миграция през периода 2001 - 2011 по пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n26">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R13.aspx"><font face="Tahoma" color="White" size="2">Лица пребивавали в чужбина по пол, образование и престой</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n27">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R14.aspx"><font face="Tahoma" color="White" size="2">Население на 15 и повече навършени години по пол, възраст и икономическа активност</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n28">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R15.aspx"><font face="Tahoma" color="White" size="2">Население по области, местоживеене и пол</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n29">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R16.aspx"><font face="Tahoma" color="White" size="2">Разпределение на населените места според броя на населението по пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n30">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R17.aspx"><font face="Tahoma" color="White" size="2">Разпределение на градовете според броя на населението по пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="Menu1n31">
+					<td><table class="zInFront" cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td nowrap="nowrap" width="100%"><a class="zInFront" href="/Census/Reports/2/2/R18.aspx"><font face="Tahoma" color="White" size="2">Разпределение на селата според броя на постоянното население по пол и възраст</font></a></td>
+						</tr>
+					</table></td>
+				</tr>
+			</table><div class="zInFront" id="Menu1n14ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=NnchZNemcddyx3nXThUMHKDvT3_rFRPTs5Kqh2YLy-zQZl5e3GRGDUctXt-QnyAbKGkOWemNsFegY33qpfG8XHX2w7TMNDEPNfFus8b2WGWOFYKVFDU4m9vKsOdY71c_0&amp;t=639192081026372022" alt="Scroll up" />
+			</div><div class="zInFront" id="Menu1n14ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" align="center" style="display:none;">
+				<img src="/Census/WebResource.axd?d=Lhim00fjJ2-TEPoYhyS4QnesaPYuWtYF9qDUW3wBEsZcjls_AfacrCA2m2_Q5mniXyZoNK0gk35DRoxKZ2ajQW60fOfcpLifTcT2bcowXm2YRd7UWA2kCQ9H1wBhFmWQ0&amp;t=639192081026372022" alt="Scroll down" />
+			</div>
+		</div></td>
+	</tr>
+</table>
+			</div>
+		</div>
+		<div class="centerContent breadcrumbBar">
+			<span id="SiteMapPath1"><a href="#SiteMapPath1_SkipLink"><img alt="Skip Navigation Links" src="/Census/WebResource.axd?d=qxAp8Nzrfy8kZsGGVO642molO4L6_RDzq9ygvUGZQ3uc2SkOv_jGx2ZaPIm0AdWVhl-qifWKDLelB6H9Rgs0YYTCP0bPIsGUbkDR7Xh9z181&amp;t=639192081026372022" width="0" height="0" border="0" /></a><span><a title="Начало" class="breadcrumb" href="/Census/Welcome.aspx">Начало</a></span><span class="breadcrumb"> &gt; </span><span><a class="breadcrumb">Преброяване 2011 окончателни резултати  </a></span><span class="breadcrumb"> &gt; </span><span><a class="breadcrumb">Население</a></span><span class="breadcrumb"> &gt; </span><span class="breadcrumb">Население по местоживеене, възраст и вероизповедание</span><a id="SiteMapPath1_SkipLink"></a></span>
+		</div>
+		<div class="centerContent borders content">
+			
+    <div class="centered reportTitle">
+		Население по местоживеене, възраст и вероизповедание  
+        <br />
+        Област: Шумен
+	</div>
+
+	<br />
+	<table width="100%" cellpadding="0px" cellspacing="0px">
+		<tr>
+			<td width="40%">
+			</td>
+			<td width="20%">
+				&nbsp;</td>
+			<td width="1%">
+			<td width="20%">
+				<span class="caption controlSpace">Изберете област</span>
+			</td>
+			<td align="right" style="padding-right: 20px" class="caption">
+				<input id="MainContent_chStruct" type="checkbox" name="ctl00$MainContent$chStruct" /><label for="MainContent_chStruct">Структура за страната</label>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			</td>
+			<td width="20%">
+				&nbsp;</td>
+			<td width="1%">
+			</td>
+			<td width="20%">
+				<select name="ctl00$MainContent$ddlObl" id="MainContent_ddlObl">
+	<option value="BBB">&lt;Общо за България&gt;</option>
+	<option value="BLG">Благоевград</option>
+	<option value="BGS">Бургас</option>
+	<option value="VAR">Варна</option>
+	<option value="VTR">Велико Търново</option>
+	<option value="VID">Видин</option>
+	<option value="VRC">Враца</option>
+	<option value="GAB">Габрово</option>
+	<option value="DOB">Добрич</option>
+	<option value="KRZ">Кърджали</option>
+	<option value="KNL">Кюстендил</option>
+	<option value="LOV">Ловеч</option>
+	<option value="MON">Монтана</option>
+	<option value="PAZ">Пазарджик</option>
+	<option value="PER">Перник</option>
+	<option value="PVN">Плевен</option>
+	<option value="PDV">Пловдив</option>
+	<option value="RAZ">Разград</option>
+	<option value="RSE">Русе</option>
+	<option value="SLS">Силистра</option>
+	<option value="SLV">Сливен</option>
+	<option value="SML">Смолян</option>
+	<option value="SFO">Софийска</option>
+	<option value="SOF">София</option>
+	<option value="SZR">Стара Загора</option>
+	<option value="TGV">Търговище</option>
+	<option value="HKV">Хасково</option>
+	<option selected="selected" value="SHU">Шумен</option>
+	<option value="JAM">Ямбол</option>
+
+</select>
+			</td>
+			<td>
+				<div align="right" style="padding-right: 20px; padding-top: 10px">
+					<input type="image" name="ctl00$MainContent$excel" id="MainContent_excel" src="../../../Images/ex.png" />
+					&nbsp;
+					<img src="../../../Images/Printer.png" id="printButton" style="cursor: pointer;
+						height: 24px; width: 30px;" />
+				</div>
+			</td>
+		</tr>
+	</table>
+<table  align="center" class="reportPlaceholder" cellpadding="0" cellspacing="0"><tr><td>    
+   
+
+    <table cellpadding="0" cellpadding="0" class="reportTable reportHeader" style="padding-left:5px;">
+        <thead>
+            <tr>
+                <td class="reportHeaderCell" align="center" >Вероизповедание</td>
+                <td class="reportHeaderCell" align="center" colspan="10">Възраст</td>            
+            </tr>
+            <tr>
+                <td  class="reportHeaderCell" align="center" style="width:10%"></td>       
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        Общо                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        0-9                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        10-19                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        20-29                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        30-39                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        40-49                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        50-59                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        60-69                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        70-79                    
+                    </td>
+                                                
+                    <td class="reportHeaderCell" align="center" style="width:5%">
+                        80 +                    
+                    </td>
+                                    
+            </tr>
+        </thead>
+        <tbody>
+                      
+                <tr class="reportRow bold" >
+                    <td class="reportHeader">
+                        Общо
+                    </td>
+                    
+                        <td class="gridCell">
+                            152 940
+                        </td>
+                    
+                        <td class="gridCell">
+                            12 095
+                        </td>
+                    
+                        <td class="gridCell">
+                            15 195
+                        </td>
+                    
+                        <td class="gridCell">
+                            19 599
+                        </td>
+                    
+                        <td class="gridCell">
+                            21 750
+                        </td>
+                    
+                        <td class="gridCell">
+                            21 909
+                        </td>
+                    
+                        <td class="gridCell">
+                            21 833
+                        </td>
+                    
+                        <td class="gridCell">
+                            21 051
+                        </td>
+                    
+                        <td class="gridCell">
+                            13 718
+                        </td>
+                    
+                        <td class="gridCell">
+                            5 790
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Източноправославно
+                    </td>
+                    
+                        <td class="gridCell">
+                            83 930
+                        </td>
+                    
+                        <td class="gridCell">
+                            4 731
+                        </td>
+                    
+                        <td class="gridCell">
+                            6 768
+                        </td>
+                    
+                        <td class="gridCell">
+                            9 559
+                        </td>
+                    
+                        <td class="gridCell">
+                            11 350
+                        </td>
+                    
+                        <td class="gridCell">
+                            12 041
+                        </td>
+                    
+                        <td class="gridCell">
+                            12 793
+                        </td>
+                    
+                        <td class="gridCell">
+                            13 035
+                        </td>
+                    
+                        <td class="gridCell">
+                            9 390
+                        </td>
+                    
+                        <td class="gridCell">
+                            4 263
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportRow" >
+                    <td class="reportHeader">
+                        Католическо
+                    </td>
+                    
+                        <td class="gridCell">
+                            565
+                        </td>
+                    
+                        <td class="gridCell">
+                            18
+                        </td>
+                    
+                        <td class="gridCell">
+                            29
+                        </td>
+                    
+                        <td class="gridCell">
+                            54
+                        </td>
+                    
+                        <td class="gridCell">
+                            74
+                        </td>
+                    
+                        <td class="gridCell">
+                            95
+                        </td>
+                    
+                        <td class="gridCell">
+                            92
+                        </td>
+                    
+                        <td class="gridCell">
+                            103
+                        </td>
+                    
+                        <td class="gridCell">
+                            78
+                        </td>
+                    
+                        <td class="gridCell">
+                            22
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Протестантско
+                    </td>
+                    
+                        <td class="gridCell">
+                            1 673
+                        </td>
+                    
+                        <td class="gridCell">
+                            135
+                        </td>
+                    
+                        <td class="gridCell">
+                            213
+                        </td>
+                    
+                        <td class="gridCell">
+                            285
+                        </td>
+                    
+                        <td class="gridCell">
+                            291
+                        </td>
+                    
+                        <td class="gridCell">
+                            244
+                        </td>
+                    
+                        <td class="gridCell">
+                            203
+                        </td>
+                    
+                        <td class="gridCell">
+                            162
+                        </td>
+                    
+                        <td class="gridCell">
+                            96
+                        </td>
+                    
+                        <td class="gridCell">
+                            44
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportRow" >
+                    <td class="reportHeader">
+                        Мюсюлмаснко-сунитско
+                    </td>
+                    
+                        <td class="gridCell">
+                            51 029
+                        </td>
+                    
+                        <td class="gridCell">
+                            4 500
+                        </td>
+                    
+                        <td class="gridCell">
+                            6 192
+                        </td>
+                    
+                        <td class="gridCell">
+                            7 441
+                        </td>
+                    
+                        <td class="gridCell">
+                            7 720
+                        </td>
+                    
+                        <td class="gridCell">
+                            7 495
+                        </td>
+                    
+                        <td class="gridCell">
+                            6 880
+                        </td>
+                    
+                        <td class="gridCell">
+                            6 210
+                        </td>
+                    
+                        <td class="gridCell">
+                            3 415
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 176
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Мюсюлманско-шиитско
+                    </td>
+                    
+                        <td class="gridCell">
+                            753
+                        </td>
+                    
+                        <td class="gridCell">
+                            88
+                        </td>
+                    
+                        <td class="gridCell">
+                            104
+                        </td>
+                    
+                        <td class="gridCell">
+                            140
+                        </td>
+                    
+                        <td class="gridCell">
+                            112
+                        </td>
+                    
+                        <td class="gridCell">
+                            104
+                        </td>
+                    
+                        <td class="gridCell">
+                            104
+                        </td>
+                    
+                        <td class="gridCell">
+                            73
+                        </td>
+                    
+                        <td class="gridCell">
+                            24
+                        </td>
+                    
+                        <td class="gridCell">
+                            4
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportRow" >
+                    <td class="reportHeader">
+                        Мюсюлманско
+                    </td>
+                    
+                        <td class="gridCell">
+                            35
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                        <td class="gridCell">
+                            6
+                        </td>
+                    
+                        <td class="gridCell">
+                            6
+                        </td>
+                    
+                        <td class="gridCell">
+                            6
+                        </td>
+                    
+                        <td class="gridCell">
+                            10
+                        </td>
+                    
+                        <td class="gridCell">
+                            3
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Арменско апостолическо православно
+                    </td>
+                    
+                        <td class="gridCell">
+                            82
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            5
+                        </td>
+                    
+                        <td class="gridCell">
+                            5
+                        </td>
+                    
+                        <td class="gridCell">
+                            9
+                        </td>
+                    
+                        <td class="gridCell">
+                            10
+                        </td>
+                    
+                        <td class="gridCell">
+                            15
+                        </td>
+                    
+                        <td class="gridCell">
+                            17
+                        </td>
+                    
+                        <td class="gridCell">
+                            8
+                        </td>
+                    
+                        <td class="gridCell">
+                            13
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportRow" >
+                    <td class="reportHeader">
+                        Израилтянско/юдаизъм
+                    </td>
+                    
+                        <td class="gridCell">
+                            3
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                        <td class="gridCell">
+                            -
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Друго
+                    </td>
+                    
+                        <td class="gridCell">
+                            134
+                        </td>
+                    
+                        <td class="gridCell">
+                            3
+                        </td>
+                    
+                        <td class="gridCell">
+                            11
+                        </td>
+                    
+                        <td class="gridCell">
+                            26
+                        </td>
+                    
+                        <td class="gridCell">
+                            27
+                        </td>
+                    
+                        <td class="gridCell">
+                            24
+                        </td>
+                    
+                        <td class="gridCell">
+                            20
+                        </td>
+                    
+                        <td class="gridCell">
+                            13
+                        </td>
+                    
+                        <td class="gridCell">
+                            9
+                        </td>
+                    
+                        <td class="gridCell">
+                            ..
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportRow" >
+                    <td class="reportHeader">
+                        Няма
+                    </td>
+                    
+                        <td class="gridCell">
+                            4 466
+                        </td>
+                    
+                        <td class="gridCell">
+                            439
+                        </td>
+                    
+                        <td class="gridCell">
+                            490
+                        </td>
+                    
+                        <td class="gridCell">
+                            611
+                        </td>
+                    
+                        <td class="gridCell">
+                            742
+                        </td>
+                    
+                        <td class="gridCell">
+                            645
+                        </td>
+                    
+                        <td class="gridCell">
+                            596
+                        </td>
+                    
+                        <td class="gridCell">
+                            546
+                        </td>
+                    
+                        <td class="gridCell">
+                            278
+                        </td>
+                    
+                        <td class="gridCell">
+                            119
+                        </td>
+                    
+                </tr>
+                      
+                <tr class="reportAltRow" >
+                    <td class="reportHeader">
+                        Не се самоопределя
+                    </td>
+                    
+                        <td class="gridCell">
+                            10 270
+                        </td>
+                    
+                        <td class="gridCell">
+                            2 179
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 382
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 472
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 419
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 245
+                        </td>
+                    
+                        <td class="gridCell">
+                            1 119
+                        </td>
+                    
+                        <td class="gridCell">
+                            889
+                        </td>
+                    
+                        <td class="gridCell">
+                            419
+                        </td>
+                    
+                        <td class="gridCell">
+                            146
+                        </td>
+                    
+                </tr>
+                               
+        </tbody>
+    </table>
+
+
+</td></tr>
+<tr>
+    <td class="chartInfo">
+	.. Данните са конфиденциални съгласно Чл. 25 от Закона за статистиката
+	</td>
+</tr></table>
+
+		</div>
+		<div class="footer" >
+            <div style="width:1000px;margin-left:auto;margin-right:auto">
+			<span class="captionText">© 2011 НАЦИОНАЛЕН СТАТИСТИЧЕСКИ ИНСТИТУТ. Всички
+				права запазени.</span>                 
+
+                </div>		
+			
+		</div>
+		
+	
+
+<script type="text/javascript">
+//<![CDATA[
+var Menu1_Data = new Object();
+Menu1_Data.disappearAfter = 500;
+Menu1_Data.horizontalOffset = 0;
+Menu1_Data.verticalOffset = 0;
+Menu1_Data.hoverClass = 'zInFront';
+//]]>
+</script>
+</form>
+
+	<script src='/Census/jquery-ui-1.8.13c/js/jQuery.printElement.js'
+		type="text/javascript"></script>
+
+	<script type="text/javascript">
+		$(document).ready(function () {
+			$("div .headerMenu").show();
+		});
+	</script>
+
+	
+
+
+	<script type="text/javascript">
+	    $(document).ready(function () {
+	        $("#printButton").printButton({
+	            pageTitle: $(".reportTitle").html(),
+	            selector: ".reportPlaceholder"
+	        })
+	    });
+	</script>
+
+
+</body>
+</html>

@@ -271,3 +271,16 @@ def test_czechia_census2011():
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "CZ")].set_index("category")["value"]
     assert eth["národnost česká"] == 6711624 and eth[cz.RESIDUAL_ETHNICITY] > 0
     assert labels["religion"]["náboženské vyznání Církev římskokatolická"] == "Roman Catholic Church"
+
+
+import transform_nsi_bulgaria_census2011_timeline as bg  # noqa: E402
+
+
+def test_bulgaria_census2011():
+    df, labels = bg.transform()
+    d = _check(df, [2011], "balgariya/")
+    assert d.groupby("variable")["region_id"].nunique().eq(35).all()     # country + 28 districts + 6 NUTS 2
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "BG")].set_index("category")["value"]
+    assert eth["Българска"] == 5664624 and "Арменска" in eth             # finer national list
+    assert "BG411" in set(d["region_id"]) and "BG412" in set(d["region_id"])   # Sofia city / Sofia district
+    assert labels["religion"]["Източноправославно"] == "Eastern Orthodox"

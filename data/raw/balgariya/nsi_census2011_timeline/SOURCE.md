@@ -1,0 +1,104 @@
+# NSI — Census 2011 final results: population by ethnic group, mother tongue and religion, by district (timeline)
+
+- **Page**: https://censusresults.nsi.bg/Census/ (National Statistical Institute, Bulgaria, "Преброяване 2011
+  окончателни резултати" → "Население"), tables R7 (ethnic group), R8 (mother tongue) and R10 (religion), one page
+  per district (`OBL` = district code; `BBB` = Bulgaria).
+- **URL pattern**: https://censusresults.nsi.bg/Census/Reports/2/2/{R7|R8|R10}.aspx?OBL={district}
+- **Download date**: 2026-12-02
+- **Licence**: https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485 (re-use with the source cited). Source to cite: National Statistical Institute, Census
+  2011.
+- **Reference date**: 1 February 2011 (census moment).
+- **Layout**: each page holds one HTML table: rows = categories (as published, in Bulgarian), first for the whole
+  district ("Общо") then for towns ("В градовете") and villages ("В селата"); columns = total and age groups.
+  Footnote: the ethnic group, mother tongue and religion questions were voluntary and the tables distribute only the
+  persons who answered them; ".." = confidential data (Statistics Act, art. 25).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84). Transform:
+  `pipeline/transform_nsi_bulgaria_census2011_timeline.py`.
+- **Files** (SHA-256):
+  - `R7_BBB.html` (187660 bytes) — 1339f23a0a8abc7fb0abdfe6b7fd7e500be6b6538d1d530518b9c90a9ed09107
+  - `R7_BLG.html` (56237 bytes) — 6e2c3f5ae23767e1354faeeb724e2187837fda151c0e03541bf3d8ef30710f58
+  - `R7_BGS.html` (56232 bytes) — c58b904c28923d52cd39fdea3ce7ad1e2d8b0a32bc272366e46ef50e8e7e2700
+  - `R7_VAR.html` (56234 bytes) — 658d76ef0ca521589f33b7ea421932efdb1d97841dd990097cacab2f193a002b
+  - `R7_VTR.html` (56229 bytes) — 127e3ded6853fe4bc7e24b62050f7d95d764a603a35c8313ce6bf629af675fae
+  - `R7_VID.html` (56164 bytes) — a2695620e11913ddfd183aeef690cb282e7ce30dba8dc7e858131475012449d9
+  - `R7_VRC.html` (56178 bytes) — 511d6cbe9a2bd767b87b8bfae63809fc640998a3186c5d727ad6bf5b04598ed3
+  - `R7_GAB.html` (56177 bytes) — 3dcbe97a57db0c4327b41802d0f13c44f2246eb9739d1dec3893485c1823fd07
+  - `R7_DOB.html` (56226 bytes) — c5fd68bc913d156f1af60fdf52efcc32062c4dd0124992127cb816823ee7cfd5
+  - `R7_KRZ.html` (56207 bytes) — e5a063e02e36d2ddeadcfe1b22c00468fe8b2fe496fb83085eaa89991c8c0b82
+  - `R7_KNL.html` (56177 bytes) — 752c7a85ff1ae15c4dd3070c903854afae1885397edaa19f928eb76f0854ee64
+  - `R7_LOV.html` (56187 bytes) — 495731508ca13675937739c1eab2b489e4f45b2f5f1411cf2204411c2bc3181a
+  - `R7_MON.html` (56186 bytes) — f9616cf253b3282bcdde54fc47048a618d901a4aab4a165e85a239981b79ddd0
+  - `R7_PAZ.html` (56238 bytes) — 3fe87ffea4abc47c4f5ee2e797d25dfefa91c00169c750c131c82370f3053df1
+  - `R7_PER.html` (56162 bytes) — 384369d136e6af3673915fa0bfe58f91bc566e571b843b166c999356f9597216
+  - `R7_PVN.html` (56211 bytes) — 1b81e5f1d146e1ba803fcc7559d8efcc2b8c8efd7b8b8db25cafeb7e9e1ec835
+  - `R7_PDV.html` (56240 bytes) — bc312fc7233eb703802cc292ad48c680aff1fb0d4b9f73ffe8681f7322c3b0a0
+  - `R7_RAZ.html` (56205 bytes) — f58ff6565fcf7f2fb7ca00c4152c8e7b7140af544a71ec64c2f561887cbb8f91
+  - `R7_RSE.html` (56218 bytes) — 4b74d394d0d0f1959c47b36b5ef43dcc65730ecc2393be4d8f5ab2b35e4ec095
+  - `R7_SLS.html` (56201 bytes) — 36b91d843eb21cbdbe38027296826aa70e6d0854d1e2c8554741e5cab14abe0b
+  - `R7_SLV.html` (56222 bytes) — 23fc0bd7ae7a66475e5a8f68f38011fdd222bf178a1c70632317b20d0050a9c8
+  - `R7_SML.html` (56183 bytes) — 73a4f4cf93c52fa60d0c7c618bf36dac2e957dc6fe86739adca74ebcd767fcaf
+  - `R7_SFO.html` (56197 bytes) — 56f64286b5adf5aa680682323fab9b06286403eae3cacd6e13f8219c8807b46f
+  - `R7_SOF.html` (56245 bytes) — 41d756a725efeb65f081a78e886ff13f04aad4579dd6ffc22d6a117b06df90bb
+  - `R7_SZR.html` (56239 bytes) — bce28ae8132d772755fcdd824ff4ac53aec47effab8e377a2344b602de41fa3d
+  - `R7_TGV.html` (56214 bytes) — 1e1bb7cb1242a2525d21d12ca0b14506f88d2157df3fbfa00b5c9ede35ac041e
+  - `R7_HKV.html` (56227 bytes) — 40c4a6c65d60dc2386903d1c0035e112bdfe564f678a7cc6538a75a081731e8e
+  - `R7_SHU.html` (56227 bytes) — 70a01929511616377c59bb1a7374d3c670afeb67f0d36382c6ba26050ddbd0c8
+  - `R7_JAM.html` (56198 bytes) — 8eef7c35f1db7d67e5833789d31225b14ecd047fabf5e005e6c56129af40510c
+  - `R8_BBB.html` (196552 bytes) — 7013164acb362a672a74fb2c1c0ccc63ee724cc2b764a6f5e021d945c9e5e0c3
+  - `R8_BLG.html` (73758 bytes) — d8a5e4c92939eecd1a7d191c99e06d0f4369fbf7a11860ad322002aba778df1e
+  - `R8_BGS.html` (73788 bytes) — 71fe23d7a9a200a1209f0b207737854f3699f40bbacbf08b2305499141e1e316
+  - `R8_VAR.html` (73829 bytes) — b99875699233488a756f518a897e169f30d9cff044921c5d5a1702971e168aef
+  - `R8_VTR.html` (73774 bytes) — 7f1d7a2c8def08c5615930fb87ce461856a5e31674365863c67477cece9b19ea
+  - `R8_VID.html` (73701 bytes) — f7a8db01de557c08a060d6f6290c816522d53e70a10e311d050a8c351c0001f2
+  - `R8_VRC.html` (73711 bytes) — b30ea9adfa74e92f089e815755655b3f9fbcb538fe40610f81ca4bde475fba8c
+  - `R8_GAB.html` (73707 bytes) — 1f729361a4bb59a7aaaf7777a6fa6c86f446ec734729f751646796c580dfb9da
+  - `R8_DOB.html` (73770 bytes) — 6874d99b8b9fa2efebb2321ac49c9659ea991e8838e67a4423e0e670a49abb2d
+  - `R8_KRZ.html` (73732 bytes) — 609779a393c731398f9612bff4c4216b4537bb53c5732166a076283632f417d8
+  - `R8_KNL.html` (73711 bytes) — 19748b633a8941f2e9c8fa61bca269685e59b47a6088ec470c020ce48124a96c
+  - `R8_LOV.html` (73717 bytes) — e2c59bb85f51413e0040c4012b8071869d0079a441ee111b87a4963b8e735ecf
+  - `R8_MON.html` (73727 bytes) — 51daa2f55611f4245befeb4ed3cf6c3bbb050e6a2420c6d04c2709dece1dcf6d
+  - `R8_PAZ.html` (73767 bytes) — bfae484a38bb7598f320a0cb6792c101f43ee172985ccd3e52f28044760c3c22
+  - `R8_PER.html` (73693 bytes) — 03dc49b26fd042dabd9cc553b44de555b47b3152ed6c3d5b9a2f1d4eb0e39b2d
+  - `R8_PVN.html` (73748 bytes) — 597d1454f26b26bc6e66b7c24d22c5a1911a378ed9de84b7fd032c25594d85c9
+  - `R8_PDV.html` (73818 bytes) — bc5d355ae36018fcb730888d7693d25a802334d46e5319639bcb66c5ca4c1271
+  - `R8_RAZ.html` (73746 bytes) — 1f3f547ce61145e1db9ae81dbc7f98c1626dbd7186768d09e8f5e33d9d5bbae6
+  - `R8_RSE.html` (73766 bytes) — 849df8296b90749995e74b0537a0aeab8c1d5f9bea6521ea941a72f030e79ded
+  - `R8_SLS.html` (73730 bytes) — 93203bf5659767d8b08e4c31a5a6f5f0fe3d81fa46c0741d8ae6ddfd0db97a60
+  - `R8_SLV.html` (73769 bytes) — 06134cafeec0a2f04079dcacd4953b694c572b2611be99fe3796c3940635f8c7
+  - `R8_SML.html` (73691 bytes) — b98510403398e365f98054dcc32313e85f381f23c187ec88629b91a6169ce88c
+  - `R8_SFO.html` (73745 bytes) — 70e9666e857e764e0c01405d4101ce0a2cb2326d91b180ef334ad5665d45c44a
+  - `R8_SOF.html` (73842 bytes) — 7a543e5e462dc7c7a9ede0c56448f9dc331c8aab0e1f4839df2b50b8df4230cc
+  - `R8_SZR.html` (73781 bytes) — e6e44b2b02c18738daccc0ee524fc228000ae545cfceaab1f5529661d9adee3f
+  - `R8_TGV.html` (73743 bytes) — 76d3299cd7a34d155de721062045e8f9ae5a46ca8573ee5c56dbad02177eb143
+  - `R8_HKV.html` (73757 bytes) — 1d26c414f352e2b22271168d2f35baaa296d86ced73279ba01ef84e1defe5d49
+  - `R8_SHU.html` (73783 bytes) — e8bd30bfb2629d2aed5fc66a0ca027518fc2f98606482d385f9a707b399c6c67
+  - `R8_JAM.html` (73723 bytes) — b3de3267eb2d840282f70f982bc42dba26309baebadfe7406ca59d6c99c6c770
+  - `R10_BBB.html` (64108 bytes) — 2fc6d4bc1a6dedd47171ef73a0fca90d25469e1dbd0df9a2840698ef88da08fd
+  - `R10_BLG.html` (63926 bytes) — 66edf141319cb9f19f5196e06ea97c40800d336d7d03d961162e3b767a7cbe48
+  - `R10_BGS.html` (63947 bytes) — 1e8dd466873971c8541eec4d3c51d2f7df492d0e3d5e8034615d3ad5f5360629
+  - `R10_VAR.html` (63962 bytes) — 914dff3047be7963ce664cfb8ebd5922709d0fb51c6a294d02066a36af2c942b
+  - `R10_VTR.html` (63961 bytes) — 96255ca2d30bc1ee6e5e04bcfc52caf5ac5fb6457bd9ffa3bc016435b90cb92b
+  - `R10_VID.html` (63831 bytes) — 77a476fd9738ba34082d09108e7bc8b3e2073714de546c98ba14bba7c16b0789
+  - `R10_VRC.html` (63879 bytes) — 8b492a3cac851b44ccc2d5e8ae1697e9dd51aaa8df8e928e53ec65ec5484528d
+  - `R10_GAB.html` (63865 bytes) — faad7a6b626a46a5c51e6eb148f519ddc156e84dc56a4d8755c5b57cfb1b6e55
+  - `R10_DOB.html` (63920 bytes) — 2f34f0455e291f60408ff27962567e66398350e56f077e6453754b1cde386963
+  - `R10_KRZ.html` (63906 bytes) — 41101d3837bcdcefe72114d105973b62e80e40978523e8f269dae5c3b71524fa
+  - `R10_KNL.html` (63854 bytes) — 4b96274ddbadb006f72a3617fe61b600e6642618101cd0d0b7a1100ecbed9b63
+  - `R10_LOV.html` (63897 bytes) — 65852cd4190832054cb732dfcbe79a7f80cd665fc13e3fd5140caef39fe67f08
+  - `R10_MON.html` (63882 bytes) — 57409289e3673b6a43d6fcc034f346167e4cfb5533e472ac8288f0d8b8b372b6
+  - `R10_PAZ.html` (63943 bytes) — 17b11f8e0f595cf2368b7ed41865a71b9f6ce7e4e9beb2511eeb2e704edbfe07
+  - `R10_PER.html` (63852 bytes) — c860e893aa749d43cf9e72d86c5088e6f0a5e1c0a826c7d0a4774d7633b608f4
+  - `R10_PVN.html` (63929 bytes) — 611d2eef1d133e0332882c6fcc6de6835717482681ba6204e5b35e8beb77ee4f
+  - `R10_PDV.html` (63989 bytes) — 3681fc89328835f3ba74bb4e1d98a144e4245fe47f5ed186e3e668046324e1e2
+  - `R10_RAZ.html` (63889 bytes) — 92f53ee92069331aeb1bd490364c51f9b3aa929b4345950e96552ad8ffe05893
+  - `R10_RSE.html` (63935 bytes) — 266a63f712854f315d44ddc9cac2395f4a94ed929a7984244d238eb3945ab5b5
+  - `R10_SLS.html` (63895 bytes) — e2d4e17931d9e2e5d2f155b80809eb425d1ac8e5836fc4c78fb25ecb19c8e861
+  - `R10_SLV.html` (63928 bytes) — 60a1b3143aaa9dbb950a3c0ddc28927290d35ffd3fd8edac0d9e1a7e399aa15f
+  - `R10_SML.html` (63888 bytes) — 6ab793705bcc74396ba117257a334e94527e7c618a14526f403002c3535f39e4
+  - `R10_SFO.html` (63893 bytes) — ca4ef99693acee07a0378f0f5690528787f26d2833751ed038c63a4661875917
+  - `R10_SOF.html` (63995 bytes) — 4175c5fc346b55d27eb8ae3ac70aa7fa8539c4e53d0773e8efcc882809157ae4
+  - `R10_SZR.html` (63956 bytes) — cdee866b536de932169960265f0cce85d4f81d44ba7fcf0a92733d43c670b872
+  - `R10_TGV.html` (63885 bytes) — f0b163cb354f09a6d23ce70902335a3a1378254f7f22c9d281f54605a9f4e855
+  - `R10_HKV.html` (63933 bytes) — 3e8fe0629ec51bfba111061733ac101366361ecb0971bed7278f163fae7750dd
+  - `R10_SHU.html` (63912 bytes) — 7afa22dd89b52f604df796e85632865c5c3f3e60a9d034e14e2dc38d9fbea845
+  - `R10_JAM.html` (63888 bytes) — 318a3357f2192e3ede244935be3562392b2bfed7e0b7d9e868320670d0a173fc

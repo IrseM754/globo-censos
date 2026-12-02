@@ -169,6 +169,54 @@
    "Տրանսցենդետալ մեդիտացիա": "Transcendental Meditation"
   }
  },
+ "balgariya/nsi_census2011_timeline": {
+  "ethnicity": {
+   "Арменска": "Armenian",
+   "Българска": "Bulgarian",
+   "Влашка": "Vlach",
+   "Гръцка": "Greek",
+   "Друга": "Other",
+   "Еврейска": "Jewish",
+   "Каракачанска": "Karakachan",
+   "Македонска": "Macedonian",
+   "Не се самоопределя": "Do not self-identify",
+   "Ромска": "Roma",
+   "Румънска": "Romanian",
+   "Руска": "Russian",
+   "Турска": "Turkish",
+   "Украинска": "Ukrainian"
+  },
+  "mother_tongue": {
+   "Арабски": "Arabic",
+   "Арменски": "Armenian",
+   "Български": "Bulgarian",
+   "Влашки": "Vlach",
+   "Гръцки": "Greek",
+   "Друг": "Other",
+   "Еврейски": "Hebrew",
+   "Македонски": "Macedonian",
+   "Не се самоопределя": "Do not self-identify",
+   "Ромски": "Roma",
+   "Румънски": "Romanian",
+   "Руски": "Russian",
+   "Татарски": "Tatar",
+   "Турски": "Turkish",
+   "Украински": "Ukrainian"
+  },
+  "religion": {
+   "Арменско апостолическо православно": "Armenian Apostolic Orthodox",
+   "Друго": "Other",
+   "Израилтянско/юдаизъм": "Israelite / Judaism",
+   "Източноправославно": "Eastern Orthodox",
+   "Католическо": "Catholic",
+   "Мюсюлманско": "Muslim",
+   "Мюсюлманско-шиитско": "Muslim – Shia",
+   "Мюсюлмаснко-сунитско": "Muslim – Sunni",
+   "Не се самоопределя": "Do not self-identify",
+   "Няма": "None",
+   "Протестантско": "Protestant"
+  }
+ },
  "balgariya/nsi_census2021": {
   "ethnicity": {
    "Английска": "English",

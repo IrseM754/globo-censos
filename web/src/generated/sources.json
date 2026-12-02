@@ -89,6 +89,30 @@
    ]
   },
   {
+   "source_id": "balgariya/nsi_census2011_timeline",
+   "title": "NSI — Census 2011 final results: population by ethnic group, mother tongue and religion, by district (timeline)",
+   "downloaded": "2026-12-02",
+   "licence": "https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485 (re-use with the source cited). Source to cite: National Statistical Institute, Census 2011.",
+   "reference": "1 February 2011 (census moment).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2011"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "balgariya/nsi_census2021",
    "title": "NSI — Census 2021: ethnocultural characteristics (National Statistical Institute, Bulgaria)",
    "downloaded": "2026-11-19",
@@ -196,7 +220,7 @@
    "licence": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu (ČSÚ terms of use: free re-use with the source cited). Source to cite: Czech Statistical Office (ČSÚ), Population and Housing Census 2011.",
    "reference": "26 March 2011 (census moment; usual residence), territorial structure of that date.",
    "url": "https://csu.gov.cz/otevrena_data_pro_vysledky_scitani_lidu_domu_a_bytu_2011_sldb_2011",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "religion/religion"
