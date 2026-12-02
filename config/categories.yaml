@@ -343,6 +343,219 @@ andorra/estadistica_poblacio:
   - en: Portugal
     original: PORTUGAL
     status: ok
+armenia/armstat_census2011_timeline:
+  citizenship_country:
+  - en: United States
+    original: ԱՄՆ
+    status: ok
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Iran
+    original: Իրան
+    status: ok
+  - en: Armenia
+    original: Հայաստան
+    status: ok
+  - en: Ukraine
+    original: Ուկրաինա
+    status: ok
+  - en: Russia
+    original: Ռուսաստան
+    status: ok
+  - en: Georgia
+    original: Վրաստան
+    status: ok
+  - en: Stateless
+    original: Քաղաքացիություն չունեցողներ
+    status: ok
+  ethnicity:
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Assyrian
+    original: Ասորի
+    status: ok
+  - en: Yezidi
+    original: Եզդի
+    status: ok
+  - en: Armenian
+    original: Հայ
+    status: ok
+  - en: Greek
+    original: Հույն
+    status: ok
+  - en: Refused to answer
+    original: Հրաժարվել են պատասխանել
+    status: ok
+  - en: Ukrainian
+    original: Ուկրաինացի
+    status: ok
+  - en: Persian
+    original: Պարսիկ
+    status: ok
+  - en: Russian
+    original: Ռուս
+    status: ok
+  - en: Georgian
+    original: Վրացի
+    status: ok
+  - en: Kurd
+    original: Քուրդ
+    status: ok
+  mother_tongue:
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: English
+    original: Անգլերեն
+    status: ok
+  - en: Assyrian
+    original: Ասորերեն
+    status: ok
+  - en: Yezidi
+    original: Եզդիերեն
+    status: ok
+  - en: Armenian
+    original: Հայերեն
+    status: ok
+  - en: Greek
+    original: Հունարեն
+    status: ok
+  - en: Refused to answer
+    original: Հրաժարվել են պատասխանել
+    status: ok
+  - en: Ukrainian
+    original: Ուկրաիներեն
+    status: ok
+  - en: Persian
+    original: Պարսկերեն
+    status: ok
+  - en: Russian
+    original: Ռուսերեն
+    status: ok
+  - en: Georgian
+    original: Վրացերեն
+    status: ok
+  - en: Kurdish
+    original: Քրդերեն
+    status: ok
+  place_of_birth:
+  - en: Azerbaijan
+    original: Ադրբեջան
+    status: ok
+  - en: Other
+    original: Այլ
+    status: ok
+  - en: Aragatsotn
+    original: Արագածոտն
+    status: ok
+  - en: Ararat
+    original: Արարատ
+    status: ok
+  - en: Armavir
+    original: Արմավիր
+    status: ok
+  - en: Gegharkunik
+    original: Գեղարքունիք
+    status: ok
+  - en: Germany
+    original: Գերմանիա
+    status: ok
+  - en: Turkey
+    original: Թուրքիա
+    status: ok
+  - en: Turkmenistan
+    original: Թուրքմենիա
+    status: ok
+  - en: Iran
+    original: Իրան
+    status: ok
+  - en: Lebanon
+    original: Լիբանան
+    status: ok
+  - en: Lori
+    original: Լոռի
+    status: ok
+  - en: Nagorno-Karabakh
+    original: Ծննդավայրը` ԼՂՀ
+    status: ok
+  - en: Kotayk
+    original: Կոտայք
+    status: ok
+  - en: Greece
+    original: Հունաստան
+    status: ok
+  - en: Kazakhstan
+    original: Ղազախստան
+    status: ok
+  - en: Shirak
+    original: Շիրակ
+    status: ok
+  - en: Uzbekistan
+    original: Ուզբեկստան
+    status: ok
+  - en: Ukraine
+    original: Ուկրաինա
+    status: ok
+  - en: Russia
+    original: Ռուսաստան
+    status: ok
+  - en: Syria
+    original: Սիրիա
+    status: ok
+  - en: Syunik
+    original: Սյունիք
+    status: ok
+  - en: Vayots Dzor
+    original: Վայոց ձոր
+    status: ok
+  - en: Georgia
+    original: Վրաստան
+    status: ok
+  - en: Tavush
+    original: Տավուշ
+    status: ok
+  - en: Yerevan
+    original: ք. Երևան
+    status: ok
+  religion:
+  - en: Other religious groups
+    original: Այլ
+    status: ok
+  - en: Evangelical
+    original: Ավետարանական
+    status: ok
+  - en: Jehovah's Witness
+    original: Եհովայի վկա
+    status: ok
+  - en: Catholic
+    original: Կաթոլիկ
+    status: ok
+  - en: No religion
+    original: Կրոնական դավանանք չունեցողներ
+    status: ok
+  - en: Religious belief not stated
+    original: Կրոնական դավանանքը չնշածներ
+    status: ok
+  - en: Armenian Apostolic
+    original: Հայ առաքելական
+    status: ok
+  - en: Pagan
+    original: Հեթանոսական
+    status: ok
+  - en: Refused to answer
+    original: Հրաժարվել են պատասխանել
+    status: ok
+  - en: Molokan
+    original: Մոլոկան
+    status: ok
+  - en: Shar-fadinian
+    original: Շարֆադինական
+    status: ok
+  - en: Orthodox
+    original: Ուղղափառ
+    status: ok
 armenia/armstat_census2022:
   citizenship_country:
   - en: Not published (published total minus the listed citizenships)
@@ -28028,6 +28241,129 @@ jersey/statsjersey_census2021_report:
     status: ok
   - en: 'White: South African'
     original: 'White: South African'
+    status: ok
+kosovo/kas_census2011_timeline:
+  citizenship:
+  - en: Bosnia and Herzegovina
+    original: Bosnie e Hercegovinë
+    status: ok
+  - en: Germany
+    original: Gjermani
+    status: ok
+  - en: Kosovo
+    original: Kosovë
+    status: ok
+  - en: Croatia
+    original: Kroaci
+    status: ok
+  - en: Montenegro
+    original: Mali i Zi
+    status: ok
+  - en: Macedonia
+    original: Maqedoni
+    status: ok
+  - en: USA
+    original: SHBA
+    status: ok
+  - en: Serbia
+    original: Serbi
+    status: ok
+  - en: Albania
+    original: Shqipëri
+    status: ok
+  - en: Other countries
+    original: Shtete tjera
+    status: ok
+  - en: Turkey
+    original: Turqi
+    status: ok
+  ethnicity:
+  - en: Ashkali
+    original: Ashkali
+    status: ok
+  - en: Bosniak
+    original: Boshnjak
+    status: ok
+  - en: Egyptian
+    original: Egjiptian
+    status: ok
+  - en: Gorani
+    original: Goran
+    status: ok
+  - en: Prefers not to answer
+    original: Preferon mos të përgjigjet
+    status: ok
+  - en: Romani
+    original: Rom
+    status: ok
+  - en: Serb
+    original: Serb
+    status: ok
+  - en: Albanian
+    original: Shqiptar
+    status: ok
+  - en: Turk
+    original: Turk
+    status: ok
+  - en: Others
+    original: Të tjerë
+    status: ok
+  mother_tongue:
+  - en: Bosnian
+    original: Boshnjake
+    status: ok
+  - en: Not available
+    original: Nuk janë në dispozicion
+    status: ok
+  - en: Romani
+    original: Rome
+    status: ok
+  - en: Serb
+    original: Serbe
+    status: ok
+  - en: Albanian
+    original: Shqipe
+    status: ok
+  - en: Turkish
+    original: Turke
+    status: ok
+  - en: Other (specify)
+    original: Të tjera, specifikacione
+    status: ok
+  place_of_birth:
+  - en: Abroad
+    original: Jashtë vendit
+    status: ok
+  - en: Same municipality and settlement as current place of usual residence
+    original: Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm
+    status: ok
+  - en: Different municipality from the one of current usual residence
+    original: Komuna e ndryshme nga vendi aktual i banimit të zakonshëm
+    status: ok
+  - en: Same municipality as current usual residence but different settlement
+    original: Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm
+    status: ok
+  - en: Not available
+    original: Nuk janë në dispozicio
+    status: ok
+  religion:
+  - en: No religious affiliation
+    original: Asnjë besim fetar
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: Catholic
+    original: Katolik
+    status: ok
+  - en: Orthodox
+    original: Ortodoks
+    status: ok
+  - en: Prefers not to answer
+    original: Preferon të mos përgjigjet
+    status: ok
+  - en: Others
+    original: Të tjerë
     status: ok
 kosovo/kas_census2024:
   citizenship:

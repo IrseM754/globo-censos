@@ -30,6 +30,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "latvija/csp_register", regionPrefix: "LV_0038001", note: "note.lvmerge2025" },
   { source: "romania/ins_census2021", note: "note.ins2021" },
   { source: "kosovo/kas_census2024", note: "note.kas2024" },
+  { source: "kosovo/kas_census2011", note: "note.kas2011" },
   { source: "belarus/belstat_census2019", note: "note.belstat2019" },
   { source: "russia/rosstat_vpn2020", note: "note.rosstat2020" },
   // Hidden from the map (config/hidden_sources.yaml, Q77): the regions show "no data" with this note.
@@ -39,6 +40,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "georgia/geostat_census2024", note: "note.geostat2024" },
   { source: "georgia/geostat_census2024_migration", note: "note.geostat2024_migration" },
   { source: "armenia/armstat_census2022", note: "note.armstat2022" },
+  { source: "armenia/armstat_census2011", note: "note.armstat2011" },
   { source: "armenia/armstat_ilcs2024", note: "note.armstat_ilcs2024" },
   { source: "cyprus/cystat_census2021", note: "note.cystat2021" },
   { source: "greenland/statgl_bexst8g", note: "note.statgl_bexst8g" },

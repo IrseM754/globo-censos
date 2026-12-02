@@ -246,6 +246,9 @@ sources:
     country_of_birth: {native: ["Finland"]}
     country_of_origin: {native: ["Finland"]}
     citizenship_country: {native: ["Finland"]}
+  albania/instat_census2011_timeline:   # 2011 census (timeline, Q84)
+    citizenship: {native: ["Shqiptare", "Shqiptare dhe tjetër"]}
+    country_of_birth: {native: ["Shqiperi"]}
   albania/instat_census2023:
     country_of_birth: {native: ["Shqipëri"]}
     citizenship_country: {native: ["Shqipëri"]}
@@ -276,6 +279,11 @@ sources:
                "born in the country with both parents born in another country"]
     citizenship_country: {native: ["Republic of Moldova", "Republic of Moldova and another country"]}
   armenia/armstat_census2022:   # 2022 census by marz: born in any marz of Armenia / Armenian citizens
+    place_of_birth:
+      native: ["ք. Երևան", "Արագածոտն", "Արարատ", "Արմավիր", "Գեղարքունիք", "Լոռի", "Կոտայք", "Շիրակ", "Սյունիք",
+               "Վայոց ձոր", "Տավուշ"]
+    citizenship_country: {native: ["Հայաստան"]}
+  armenia/armstat_census2011_timeline:   # 2011 census (timeline, Q84), same labels as 2022: born in any marz of Armenia / Armenian citizens
     place_of_birth:
       native: ["ք. Երևան", "Արագածոտն", "Արարատ", "Արմավիր", "Գեղարքունիք", "Լոռի", "Կոտայք", "Շիրակ", "Սյունիք",
                "Վայոց ձոր", "Տավուշ"]
@@ -314,6 +322,8 @@ sources:
     citizenship: {native: ["Hrvatsko, svega"]}
   hrvatska/dzs_census2011_timeline:   # census 2011 by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
+  crna_gora/monstat_census2011_timeline:   # 2011 census (timeline, Q84)
+    citizenship: {native: ["Državljani Crne Gore"]}
   crna_gora/monstat_census2023:
     citizenship: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
     citizenship_country: {native: ["Državljanstvo Crne Gore", "Državljanstvo Crne Gore i strane države"]}
@@ -366,6 +376,9 @@ sources:
         - "Kanton Sarajevo"
         - "Kanton 10"
         - "BiH - nepoznata općina/naselje"
+  srbija/rzs_census2011_timeline:   # 2011 census (timeline, Q84)
+    citizenship: {native: ["Републике Србије", "Републике Србије и друге државе"]}
+    place_of_birth: {native: ["Рођени у Републици Србији"]}
   srbija/rzs_census2022:
     citizenship: {native: ["Држављанство Републике Србије", "Држављанство Републике Србије и друге државе"]}
     place_of_birth: {native: ["Рођени у Републици Србији"]}
@@ -374,6 +387,13 @@ sources:
     place_of_birth: {native: ["Вкупно родени во РС Македонија"]}
   turkey/tuik_adnks_t4:
     place_of_birth: {native: ["Born in the province of residence", "Born in a different province"]}
+  kosovo/kas_census2011_timeline:   # 2011 census (timeline, Q84), same labels as 2024
+    citizenship: {native: ["Kosovë"]}   # no dual-citizenship category published for 2011
+    place_of_birth:
+      native:
+        - "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm"
+        - "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm"
+        - "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm"
   kosovo/kas_census2024:
     citizenship: {native: ["Kosovë", "Shtetesi Kosovare dhe tjetër"]}
     place_of_birth:

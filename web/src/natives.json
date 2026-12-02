@@ -1,4 +1,25 @@
 {
+ "albania/instat_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Shqiptare",
+    "Shqiptare dhe tjetër"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Shqiperi"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "albania/instat_census2023": {
   "citizenship_country": {
    "foreign_only": false,
@@ -33,6 +54,36 @@
    "foreign_only": false,
    "native": [
     "ANDORRA"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "armenia/armstat_census2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Հայաստան"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "ք. Երևան",
+    "Արագածոտն",
+    "Արարատ",
+    "Արմավիր",
+    "Գեղարքունիք",
+    "Լոռի",
+    "Կոտայք",
+    "Շիրակ",
+    "Սյունիք",
+    "Վայոց ձոր",
+    "Տավուշ"
    ],
    "neutral": [],
    "partly_native": [],
@@ -137,6 +188,17 @@
   "foreign_citizenship_country": {
    "foreign_only": true,
    "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "crna_gora/monstat_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Državljani Crne Gore"
+   ],
    "neutral": [],
    "partly_native": [],
    "unranked": []
@@ -919,6 +981,28 @@
    "unranked": []
   }
  },
+ "kosovo/kas_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Kosovë"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm",
+    "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm",
+    "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "kosovo/kas_census2024": {
   "citizenship": {
    "foreign_only": false,
@@ -1320,6 +1404,27 @@
    "foreign_only": false,
    "native": [
     "Slovenská republika"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "srbija/rzs_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Републике Србије",
+    "Републике Србије и друге државе"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Рођени у Републици Србији"
    ],
    "neutral": [],
    "partly_native": [],

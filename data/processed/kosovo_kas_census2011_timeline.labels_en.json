@@ -1,0 +1,51 @@
+{
+ "citizenship": {
+  "Bosnie e Hercegovinë": "Bosnia and Herzegovina",
+  "Gjermani": "Germany",
+  "Kosovë": "Kosovo",
+  "Kroaci": "Croatia",
+  "Mali i Zi": "Montenegro",
+  "Maqedoni": "Macedonia",
+  "SHBA": "USA",
+  "Serbi": "Serbia",
+  "Shqipëri": "Albania",
+  "Shtete tjera": "Other countries",
+  "Turqi": "Turkey"
+ },
+ "ethnicity": {
+  "Ashkali": "Ashkali",
+  "Boshnjak": "Bosniak",
+  "Egjiptian": "Egyptian",
+  "Goran": "Gorani",
+  "Preferon mos të përgjigjet": "Prefers not to answer",
+  "Rom": "Romani",
+  "Serb": "Serb",
+  "Shqiptar": "Albanian",
+  "Turk": "Turk",
+  "Të tjerë": "Others"
+ },
+ "mother_tongue": {
+  "Boshnjake": "Bosnian",
+  "Nuk janë në dispozicion": "Not available",
+  "Rome": "Romani",
+  "Serbe": "Serb",
+  "Shqipe": "Albanian",
+  "Turke": "Turkish",
+  "Të tjera, specifikacione": "Other (specify)"
+ },
+ "place_of_birth": {
+  "Jashtë vendit": "Abroad",
+  "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm": "Same municipality and settlement as current place of usual residence",
+  "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm": "Different municipality from the one of current usual residence",
+  "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm": "Same municipality as current usual residence but different settlement",
+  "Nuk janë në dispozicio": "Not available"
+ },
+ "religion": {
+  "Asnjë besim fetar": "No religious affiliation",
+  "Islam": "Islam",
+  "Katolik": "Catholic",
+  "Ortodoks": "Orthodox",
+  "Preferon të mos përgjigjet": "Prefers not to answer",
+  "Të tjerë": "Others"
+ }
+}

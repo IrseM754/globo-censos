@@ -139,6 +139,87 @@
    "PORTUGAL": "Portugal"
   }
  },
+ "armenia/armstat_census2011_timeline": {
+  "citizenship_country": {
+   "ԱՄՆ": "United States",
+   "Այլ": "Other",
+   "Իրան": "Iran",
+   "Հայաստան": "Armenia",
+   "Ուկրաինա": "Ukraine",
+   "Ռուսաստան": "Russia",
+   "Վրաստան": "Georgia",
+   "Քաղաքացիություն չունեցողներ": "Stateless"
+  },
+  "ethnicity": {
+   "Այլ": "Other",
+   "Ասորի": "Assyrian",
+   "Եզդի": "Yezidi",
+   "Հայ": "Armenian",
+   "Հույն": "Greek",
+   "Հրաժարվել են պատասխանել": "Refused to answer",
+   "Ուկրաինացի": "Ukrainian",
+   "Պարսիկ": "Persian",
+   "Ռուս": "Russian",
+   "Վրացի": "Georgian",
+   "Քուրդ": "Kurd"
+  },
+  "mother_tongue": {
+   "Այլ": "Other",
+   "Անգլերեն": "English",
+   "Ասորերեն": "Assyrian",
+   "Եզդիերեն": "Yezidi",
+   "Հայերեն": "Armenian",
+   "Հունարեն": "Greek",
+   "Հրաժարվել են պատասխանել": "Refused to answer",
+   "Ուկրաիներեն": "Ukrainian",
+   "Պարսկերեն": "Persian",
+   "Ռուսերեն": "Russian",
+   "Վրացերեն": "Georgian",
+   "Քրդերեն": "Kurdish"
+  },
+  "place_of_birth": {
+   "Ադրբեջան": "Azerbaijan",
+   "Այլ": "Other",
+   "Արագածոտն": "Aragatsotn",
+   "Արարատ": "Ararat",
+   "Արմավիր": "Armavir",
+   "Գեղարքունիք": "Gegharkunik",
+   "Գերմանիա": "Germany",
+   "Թուրքիա": "Turkey",
+   "Թուրքմենիա": "Turkmenistan",
+   "Իրան": "Iran",
+   "Լիբանան": "Lebanon",
+   "Լոռի": "Lori",
+   "Ծննդավայրը` ԼՂՀ": "Nagorno-Karabakh",
+   "Կոտայք": "Kotayk",
+   "Հունաստան": "Greece",
+   "Ղազախստան": "Kazakhstan",
+   "Շիրակ": "Shirak",
+   "Ուզբեկստան": "Uzbekistan",
+   "Ուկրաինա": "Ukraine",
+   "Ռուսաստան": "Russia",
+   "Սիրիա": "Syria",
+   "Սյունիք": "Syunik",
+   "Վայոց ձոր": "Vayots Dzor",
+   "Վրաստան": "Georgia",
+   "Տավուշ": "Tavush",
+   "ք. Երևան": "Yerevan"
+  },
+  "religion": {
+   "Այլ": "Other religious groups",
+   "Ավետարանական": "Evangelical",
+   "Եհովայի վկա": "Jehovah's Witness",
+   "Կաթոլիկ": "Catholic",
+   "Կրոնական դավանանք չունեցողներ": "No religion",
+   "Կրոնական դավանանքը չնշածներ": "Religious belief not stated",
+   "Հայ առաքելական": "Armenian Apostolic",
+   "Հեթանոսական": "Pagan",
+   "Հրաժարվել են պատասխանել": "Refused to answer",
+   "Մոլոկան": "Molokan",
+   "Շարֆադինական": "Shar-fadinian",
+   "Ուղղափառ": "Orthodox"
+  }
+ },
  "armenia/armstat_census2022": {
   "citizenship_country": {
    "ԱՄՆ": "United States",
@@ -2760,6 +2841,53 @@
    "Turchia": "Turkey",
    "Ucraina": "Ukraine",
    "Ungheria": "Hungary"
+  }
+ },
+ "kosovo/kas_census2011_timeline": {
+  "citizenship": {
+   "Bosnie e Hercegovinë": "Bosnia and Herzegovina",
+   "Gjermani": "Germany",
+   "Kosovë": "Kosovo",
+   "Kroaci": "Croatia",
+   "Mali i Zi": "Montenegro",
+   "Maqedoni": "Macedonia",
+   "SHBA": "USA",
+   "Serbi": "Serbia",
+   "Shqipëri": "Albania",
+   "Shtete tjera": "Other countries",
+   "Turqi": "Turkey"
+  },
+  "ethnicity": {
+   "Boshnjak": "Bosniak",
+   "Egjiptian": "Egyptian",
+   "Goran": "Gorani",
+   "Preferon mos të përgjigjet": "Prefers not to answer",
+   "Rom": "Romani",
+   "Shqiptar": "Albanian",
+   "Të tjerë": "Others"
+  },
+  "mother_tongue": {
+   "Boshnjake": "Bosnian",
+   "Nuk janë në dispozicion": "Not available",
+   "Rome": "Romani",
+   "Serbe": "Serb",
+   "Shqipe": "Albanian",
+   "Turke": "Turkish",
+   "Të tjera, specifikacione": "Other (specify)"
+  },
+  "place_of_birth": {
+   "Jashtë vendit": "Abroad",
+   "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm": "Same municipality and settlement as current place of usual residence",
+   "Komuna e ndryshme nga vendi aktual i banimit të zakonshëm": "Different municipality from the one of current usual residence",
+   "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm": "Same municipality as current usual residence but different settlement",
+   "Nuk janë në dispozicio": "Not available"
+  },
+  "religion": {
+   "Asnjë besim fetar": "No religious affiliation",
+   "Katolik": "Catholic",
+   "Ortodoks": "Orthodox",
+   "Preferon të mos përgjigjet": "Prefers not to answer",
+   "Të tjerë": "Others"
   }
  },
  "kosovo/kas_census2024": {

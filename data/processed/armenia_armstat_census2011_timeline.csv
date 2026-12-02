@@ -1,0 +1,400 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Հայ,2961801.0,0.9811011065788541,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Եզդի,35308.0,0.011695828947011018,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Ռուս,11911.0,0.003945536948789176,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Ասորի,2769.0,0.0009172354807486549,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Քուրդ,2162.0,0.0007161658033147678,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Ուկրաինացի,1176.0,0.0003895517968076628,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Հույն,900.0,0.0002981263751079052,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Վրացի,617.0,0.0002043821927128639,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Պարսիկ,476.0,0.00015767572727929207,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Այլ,1634.0,0.0005412649965847967,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,ethnicity,Հրաժարվել են պատասխանել,100.0,3.312515278976724e-05,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Հայերեն,2956615.0,0.9793832361551768,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Եզդիերեն,30973.0,0.010259853573574607,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Ռուսերեն,23484.0,0.007779110881148939,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Ասորերեն,2402.0,0.0007956661700102091,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Քրդերեն,2030.0,0.000672440601632275,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Ուկրաիներեն,733.0,0.00024280736994899388,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Հունարեն,332.0,0.00010997550726202724,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Վրացերեն,455.0,0.00015071944519344095,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Պարսկերեն,397.0,0.00013150685657537596,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Անգլերեն,491.0,0.00016264450019775717,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Այլ,913.0,0.00030243264497057493,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,language,mother_tongue,Հրաժարվել են պատասխանել,29.0,9.6062943090325e-06,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Հայ առաքելական,2796519.0,0.926351191544871,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Ավետարանական,29280.0,0.009699044736843849,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Շարֆադինական,25204.0,0.008348863509132935,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Կաթոլիկ,13843.0,0.004585514900687479,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Եհովայի վկա,8695.0,0.0028802320350702617,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Ուղղափառ,7532.0,0.0024949865081252687,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Հեթանոսական,5434.0,0.001800020802595952,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Մոլոկան,2872.0,0.0009513543881221152,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Այլ,7888.0,0.00261291205205684,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Կրոնական դավանանք չունեցողներ,34373.0,0.011386108768426694,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Կրոնական դավանանքը չնշածներ,76273.0,0.02526554778733917,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,religion,religion,Հրաժարվել են պատասխանել,10941.0,0.003624222966728434,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Հայաստան,2995964.0,0.9924176525264222,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Ռուսաստան,13351.0,0.004422539148961824,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Վրաստան,3336.0,0.0011050550970666353,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Ուկրաինա,764.0,0.00025307616731382173,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Իրան,1527.0,0.0005058210830997458,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,ԱՄՆ,546.0,0.00018086333423212914,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Այլ,2970.0,0.000983817037856087,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,citizenship_country,Քաղաքացիություն չունեցողներ,396.0,0.00013117560504747827,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,ք. Երևան,851629.0,0.2821034074519669,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Արագածոտն,151528.0,0.050193881519278505,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Արարատ,219821.0,0.07281604211399426,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Արմավիր,242197.0,0.08022812630223257,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Գեղարքունիք,265091.0,0.08781179878192188,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Լոռի,243006.0,0.08049610878830178,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Կոտայք,202182.0,0.06697309641340721,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Շիրակ,278327.0,0.09219624400517547,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Սյունիք,164153.0,0.05437593205898662,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Վայոց ձոր,60550.0,0.020057280014204065,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Տավուշ,142542.0,0.047217255289590025,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,20436.0,0.006769456224116834,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Վրաստան,49322.0,0.016337987858969,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ադրբեջան,73062.0,0.02420189913125974,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ռուսաստան,24820.0,0.00822166292242023,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ուկրաինա,3190.0,0.001056692373993575,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Իրան,10532.0,0.003488741091818286,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Լիբանան,1104.0,0.00036570168679903037,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Սիրիա,3411.0,0.0011298989616589606,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Հունաստան,1322.0,0.00043791451988072297,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Գերմանիա,821.0,0.0002719575044039891,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ղազախստան,1024.0,0.00033920156456721657,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Թուրքիա,701.0,0.00023220732105626838,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Թուրքմենիա,1055.0,0.0003494703619320444,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Ուզբեկստան,1280.0,0.00042400195570902073,armenia/armstat_census2011_timeline
+AM,NUTS0,AMADM2024,2011,culture,place_of_birth,Այլ,5748.0,0.001904033782355821,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,799107.0,0.7537763951485561,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,18973.0,0.017896726652567873,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,13505.0,0.012738907576183478,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,14720.0,0.013884984784999688,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,24209.0,0.02283570629484086,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,20659.0,0.01948708564356716,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,16215.0,0.01529517855222622,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,23679.0,0.02233577138070704,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,21064.0,0.019869111379839228,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,7437.0,0.007015124446062683,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,15982.0,0.015075395844691917,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,9874.0,0.009313881777655362,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,25245.0,0.023812937560959046,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,22469.0,0.0211944105390053,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,12286.0,0.011589057273675691,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,1769.0,0.001668650685099487,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Իրան,3457.0,0.00326089622294456,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,782.0,0.0007376398167031085,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,1449.0,0.0013668031897734068,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,1003.0,0.0009461032431626826,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,468.0,0.00044145196191439225,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,552.0,0.0005206869294374884,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,351.0,0.0003310889714357942,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,514.0,0.0004848425393675163,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,626.0,0.0005904891627316444,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,place_of_birth,Այլ,3743.0,0.003530672421892244,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,3697.0,0.027812676321233777,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,114623.0,0.8623133345871732,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,552.0,0.0041527176979499715,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,2526.0,0.01900319729170585,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,775.0,0.005830355463607297,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,947.0,0.007124318224562724,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,1239.0,0.009321045702463795,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,3187.0,0.023975926274214784,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,340.0,0.0025578333646793304,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,97.0,0.0007297348128643972,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,295.0,0.0022192965958247133,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,321.0,0.0024148956178296033,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,1601.0,0.012044385931916495,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,1156.0,0.008696633439909724,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,565.0,0.004250517208952417,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,56.0,0.0004212902012413015,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Իրան,556.0,0.004182809855181493,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,2.0,1.5046078615760767e-05,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,176.0,0.0013240549181869476,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,10.0,7.523039307880384e-05,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,14.0,0.00010532255031032538,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,20.0,0.00015046078615760767,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,19.0,0.0001429377468497273,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,17.0,0.00012789166823396652,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,21.0,0.00015798382546548806,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,place_of_birth,Այլ,113.0,0.0008501034417904834,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,12544.0,0.04817814853648888,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,1590.0,0.006106764682160181,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,198151.0,0.7610449864998252,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,2629.0,0.010097285754339068,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,8478.0,0.03256173017317863,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,1516.0,0.00582255047682694,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,2723.0,0.010458314609762374,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,1989.0,0.007639216951456982,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,3338.0,0.012820365100031879,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,3333.0,0.012801161437509362,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,1410.0,0.005415432831349595,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,2361.0,0.009067969443132195,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,1611.0,0.00618742006475475,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,13187.0,0.05064773953688447,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,1623.0,0.006233508854808789,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,216.0,0.0008295982209727039,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Իրան,2106.0,0.008088582654483863,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,48.0,0.00018435516021615643,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,636.0,0.0024427058728640726,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,94.0,0.00036102885542330635,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,74.0,0.00028421420533324116,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,70.0,0.0002688512753152281,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,94.0,0.00036102885542330635,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,78.0,0.00029957713535125417,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,107.0,0.0004109583779818487,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,place_of_birth,Այլ,361.0,0.0013865044341256764,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,8633.0,0.03248297400007525,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,7585.0,0.028539714790984685,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,2119.0,0.00797305941227377,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,216643.0,0.8151521992700456,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,3148.0,0.011844828234939986,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,2295.0,0.008635286149678293,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,2063.0,0.007762350904917786,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,6007.0,0.02260225006584641,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,1923.0,0.007235579636527825,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,581.0,0.002186100763818339,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,921.0,0.0034654024156225306,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,963.0,0.003623433796139519,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,4411.0,0.016597057606200852,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,3207.0,0.012066824698047183,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,1577.0,0.005933702073221206,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,177.0,0.0006659893893215938,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Իրան,2150.0,0.008089701621702977,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,81.0,0.0003047748052827633,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,563.0,0.0021183730293110586,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,65.0,0.00024457237460962487,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,60.0,0.0002257591150242691,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,59.0,0.00022199646310719796,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,101.0,0.0003800278436241863,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,69.0,0.00025962298227790944,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,79.0,0.000297249501448621,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,place_of_birth,Այլ,290.0,0.001091169055950634,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,2218.0,0.009435286610656174,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,219.0,0.0009316175688610019,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,781.0,0.0033223439327874082,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,496.0,0.0021099649048176112,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,218723.0,0.9304392215250452,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,476.0,0.0020248856747846432,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,1669.0,0.007099861746251196,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,731.0,0.0031096458577049876,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,177.0,0.0007529511857917685,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,137.0,0.0005827927257258321,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,802.0,0.003411677124322025,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,526.0,0.002237583749867064,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,248.0,0.0010549824524088056,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,6818.0,0.02900350951823886,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,717.0,0.00305009039668191,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,107.0,0.00045517388067637987,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Իրան,21.0,8.933319153461661e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,2.0,8.50792300329682e-06,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,7.0,2.977773051153887e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,9.0,3.828565351483569e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,6.0,2.552376900989046e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,40.0,0.0001701584600659364,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,3.0,1.276188450494523e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,5.0,2.126980750824205e-05,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,54.0,0.00022971392108901416,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,place_of_birth,Այլ,83.0,0.00035307880463681805,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,2391.0,0.01015127135014881,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,1207.0,0.005124460275880222,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,414.0,0.001757685629009455,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,966.0,0.004101266467688728,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,842.0,0.003574809902478167,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,209742.0,0.8904842975838191,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,493.0,0.002093089408458119,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,2941.0,0.012486360953905332,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,331.0,0.001405299379715289,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,75.0,0.0003184213096031621,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,3688.0,0.015657837197552826,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,573.0,0.0024327388053681587,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,5080.0,0.021567736703787515,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,3337.0,0.014167625468610027,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,1981.0,0.008410568190984857,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,218.0,0.0009255446065798579,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Իրան,404.0,0.0017152294543957,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,64.0,0.0002717195175280317,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,159.0,0.0006750531763587037,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,45.0,0.0001910527857618973,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,64.0,0.0002717195175280317,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,52.0,0.00022077210799152574,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,32.0,0.00013585975876401584,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,41.0,0.0001740703159163953,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,92.0,0.00039059680644654555,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,place_of_birth,Այլ,305.0,0.001294913325719526,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,17426.0,0.06849923544695889,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,5008.0,0.019685766734670613,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,2546.0,0.01000797965384812,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,2161.0,0.00849459702748067,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,7039.0,0.027669351446754482,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,2756.0,0.010833461086412182,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,176325.0,0.6931095885564689,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,2710.0,0.010652641344041007,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,3605.0,0.014170764592349753,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,713.0,0.002802706006753224,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,3912.0,0.015377539829479122,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,4122.0,0.016203021262043184,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,6004.0,0.023600907243403028,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,15042.0,0.05912805575537448,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,2189.0,0.008604661218489212,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,229.0,0.000900167847891288,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Իրան,1406.0,0.005526794734214633,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,58.0,0.00022799010994626508,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,270.0,0.00106133327043951,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,50.0,0.00019654319822953888,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,48.0,0.0001886814703003573,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,98.0,0.0003852246685298962,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,48.0,0.0001886814703003573,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,92.0,0.00036163948474235154,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,166.0,0.0006525234181220691,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,place_of_birth,Այլ,374.0,0.0014701431227569508,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,1412.0,0.005604486764758416,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,1966.0,0.00780341429144125,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,343.0,0.0013614298585780003,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,1303.0,0.005171845789291938,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,294.0,0.0011669398787811432,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,2126.0,0.008438483613226907,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,368.0,0.0014606594401070092,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,236071.0,0.9370090616453852,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,215.0,0.0008533744011494755,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,75.0,0.0002976887445870263,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,279.0,0.001107402129863738,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,176.0,0.0006985762539642217,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,3657.0,0.014515303186063405,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,579.0,0.0022981571082118435,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,1990.0,0.007898674689709098,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,233.0,0.0009248196998503618,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Իրան,234.0,0.0009287888831115221,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,46.0,0.00018258243001337615,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,106.0,0.0004207334256829972,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,26.0,0.00010319876479016913,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,67.0,0.0002659352784977435,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,56.0,0.00022227426262497966,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,41.0,0.00016273651370757439,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,8.0,3.175346608928281e-05,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,18.0,7.144529870088632e-05,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,place_of_birth,Այլ,252.0,0.0010002341818124085,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,1660.0,0.011709023707246193,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,120.0,0.0008464354487165923,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,537.0,0.0037877986330067505,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,304.0,0.0021443031367487002,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,209.0,0.0014742084065147315,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,216.0,0.001523583807689866,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,421.0,0.0029695776992473776,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,290.0,0.002045552334398431,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,132284.0,0.933082224150214,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,394.0,0.0027791297232861445,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,111.0,0.0007829527900628478,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,1005.0,0.00708889688300146,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,82.0,0.0005783975566230047,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,2783.0,0.019630248781485636,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,684.0,0.004824682057684576,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,52.0,0.00036678869444385664,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Իրան,156.0,0.00110036608333157,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,8.0,5.642902991443948e-05,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,10.0,7.053628739304936e-05,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,7.0,4.937540117513455e-05,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,9.0,6.348265865374442e-05,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,36.0,0.0002539306346149777,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,4.0,2.821451495721974e-05,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,204.0,0.0014389402628182067,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,82.0,0.0005783975566230047,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,place_of_birth,Այլ,103.0,0.0007265237601484084,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,860.0,0.016436052289580307,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,66.0,0.0012613714547817444,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,594.0,0.0113523430930357,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,140.0,0.0026756364192340033,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,298.0,0.005695283235226664,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,117.0,0.0022360675789312745,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,156.0,0.0029814234385750326,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,142.0,0.002713859796651632,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,703.0,0.01343551716229646,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,47552.0,0.9087990214815381,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,128.0,0.0024462961547282317,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,221.0,0.004223683204647962,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,67.0,0.0012804831434905589,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,853.0,0.016302270468618606,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,300.0,0.005733506612644293,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,28.0,0.0005351272838468007,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Իրան,18.0,0.0003440103967586576,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,1.0,1.911168870881431e-05,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,1.0,1.911168870881431e-05,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,2.0,3.822337741762862e-05,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,2.0,3.822337741762862e-05,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,6.0,0.00011467013225288586,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,3.0,5.733506612644293e-05,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,14.0,0.00026756364192340035,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,14.0,0.00026756364192340035,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,place_of_birth,Այլ,38.0,0.0007262441709349438,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,ք. Երևան,1681.0,0.013070624917385252,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Արագածոտն,171.0,0.0013296114579850556,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Արարատ,279.0,0.0021693660630282482,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Արմավիր,309.0,0.002402631231095802,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Գեղարքունիք,1076.0,0.008366444028022921,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Լոռի,2156.0,0.016763990078454853,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Կոտայք,510.0,0.003965507857148411,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Շիրակ,580.0,0.0045097932493060365,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Սյունիք,173.0,0.001345162469189559,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Վայոց ձոր,156.0,0.0012129788739512787,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Տավուշ,115014.0,0.894292001337387,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,294.0,0.002285998647062025,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Վրաստան,1316.0,0.01023256537256335,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ադրբեջան,3631.0,0.028232860841776238,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ռուսաստան,908.0,0.007060159086844622,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ուկրաինա,105.0,0.0008164280882364376,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Իրան,24.0,0.00018661213445404288,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Լիբանան,12.0,9.330606722702144e-05,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Սիրիա,34.0,0.00026436719047656074,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Հունաստան,11.0,8.553056162476966e-05,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Գերմանիա,9.0,6.997955042026608e-05,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ղազախստան,35.0,0.00027214269607881255,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Թուրքիա,5.0,3.887752801125893e-05,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Թուրքմենիա,13.0,0.00010108157282927322,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Ուզբեկստան,21.0,0.0001632856176472875,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,place_of_birth,Այլ,86.0,0.0006686934817936536,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,ethnicity,no data,,,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,language,mother_tongue,no data,,,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,religion,religion,no data,,,armenia/armstat_census2011_timeline
+AM01,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM02,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM03,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM04,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM05,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM06,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM07,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM08,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM09,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM10,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline
+AM11,marz,AMADM2023,2011,culture,citizenship_country,no data,,,armenia/armstat_census2011_timeline

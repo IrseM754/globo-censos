@@ -355,3 +355,39 @@ def test_albania_census2011():
     assert cit.sum() == 2800138 and len(cit) == 4                        # country breakdowns not used
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "AL035")].set_index("category")["share"]
     assert eth.idxmax() == "Shqiptare" and labels["ethnicity"]["Greke"] == "Greek"
+
+
+import transform_kas_kosovo as kas  # noqa: E402
+import transform_kas_kosovo_census2011_timeline as xk  # noqa: E402
+
+
+@pytest.mark.skipif(not (kas.RAW / "census2024_05.sq.json").is_file(), reason="run download_kas_kosovo.py")
+def test_kosovo_census2011():
+    df, labels = xk.transform()
+    d = _check(df, [2011], "kosovo/")
+    munis = d[d["level"] == "municipality"].groupby("variable")["region_id"].nunique()
+    assert munis.eq(33).all()                                            # 38 minus the 4 northern ones and Mitrovicë
+    assert "XK_11" not in set(d["region_id"]) and "XK002" not in set(d["region_id"])
+    assert d[d["level"] == "NUTS3"].groupby("variable")["region_id"].nunique().eq(6).all()
+    eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "XK")].set_index("category")["value"]
+    assert eth.sum() == 1739825 and labels["ethnicity"]["Goran"] == "Gorani"
+    pob = d[(d["variable"] == "place_of_birth") & (d["region_id"] == "XK")]
+    assert pob["value"].sum() == 1739825 and len(pob) == 5               # parent item "Kosovo" not counted twice
+
+
+import transform_armstat_armenia_census2011_timeline as am  # noqa: E402
+
+
+@pytest.mark.skipif(not (am.RAW / "national_hy_6.4.pdf").is_file(),
+                    reason="run download_armstat_armenia_census2011_timeline.py")
+def test_armenia_census2011():
+    df, labels = am.transform()
+    d = _check(df, [2011], "armenia/")
+    assert set(d.loc[d["variable"] != "place_of_birth", "region_id"]) == {"AM"}      # national tables only
+    assert d[d["variable"] == "place_of_birth"]["region_id"].nunique() == 12          # Armenia + 11 marzes
+    eth = d[(d["variable"] == "ethnicity")].set_index("category")["value"]
+    assert eth.sum() == 3018854 and eth["Եզդի"] == 35308
+    mt = d[d["variable"] == "mother_tongue"].set_index("category")["value"]
+    assert mt["Հունարեն"] == 332 and labels["mother_tongue"]["Անգլերեն"] == "English"   # column order differs by edition
+    rel = d[d["variable"] == "religion"].set_index("category")["value"]
+    assert rel.sum() == 3018854 and rel["Հայ առաքելական"] == 2796519                  # "follower" subtotal not counted
