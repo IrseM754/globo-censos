@@ -3,8 +3,8 @@
 Files: see data/raw/suomi/statfi_vaerak/SOURCE.md (year = latest in the extracts).
   11rm  language by municipality             -> language/registered_language (LAU, NUTS0)
   11rl  language by region                   -> language/registered_language (NUTS3)
-  11rh  citizenship by municipality          -> culture/citizenship_country  (LAU)
-  11rq  country of birth by municipality     -> culture/country_of_birth     (LAU)
+  11rh  citizenship by municipality          -> culture/citizenship_country  (LAU, NUTS0)
+  11rq  country of birth by municipality     -> culture/country_of_birth     (LAU, NUTS0)
   11rv  origin and background country        -> culture/country_of_origin    (LAU, NUTS0): "Finland" = persons with
         by municipality                         Finnish background (at least one parent born in Finland); for persons
                                                 with foreign background, the parents' country of birth (or their own
@@ -32,9 +32,10 @@ Geography:
                          correspondence) add up to the region's total population; every fully published language
                          is checked to add up as well.
   WHOLE COUNTRY       -> NUTS0 FI.
-Citizenship and country of birth are written at LAU only: at NUTS 0/2/3 Eurostat's census 2021 tables
-(cens_21ctz_r3 / cens_21cob_r3) already fill these modes. Mainland Finland / Åland (NUTS1) and the NUTS2 regions
-(groups of regions, not published as such) are not written. Regions of the written levels without data get
+Citizenship and country of birth are written at LAU and, from the published WHOLE COUNTRY row, at NUTS 0 (newer
+than Eurostat's census 2021 tables, and the only national figures for the timeline years before 2011); at NUTS 2/3
+Eurostat's cens_21ctz_r3 / cens_21cob_r3 fill these modes, the tables do not publish those levels. Mainland
+Finland / Åland (NUTS1) and the NUTS2 regions (groups of regions, not published as such) are not written. Regions of the written levels without data get
 'no data' (validator coverage).
 
 Writes data/processed/suomi_statfi_vaerak.parquet.
@@ -62,8 +63,8 @@ COUNTRY_SUBTOTALS = {"SSS", "ULK", "EUR", "AFR", "AME", "AAS", "OSE"}
 # variable -> (layer, table, category dimension, levels)
 TABLES = {
     "registered_language": ("language", "11rm", LANG, ("LAU", "NUTS0")),
-    "citizenship_country": ("culture", "11rh", COUNTRY, ("LAU",)),
-    "country_of_birth": ("culture", "11rq", COUNTRY, ("LAU",)),
+    "citizenship_country": ("culture", "11rh", COUNTRY, ("LAU", "NUTS0")),
+    "country_of_birth": ("culture", "11rq", COUNTRY, ("LAU", "NUTS0")),
     "country_of_origin": ("culture", "11rv", COUNTRY, ("LAU", "NUTS0")),
 }
 MUNI_RE = re.compile(r"^KU(\d{3})$")
