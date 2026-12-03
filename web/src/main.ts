@@ -40,7 +40,7 @@ import { STALE_YEARS, coverageByYear, fadeColor, payloadAsOf, regionYears, slide
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
-import { OUTLINE_MINZOOM, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
+import { OUTLINE_MINZOOM, SELECTED_OUTLINE, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
@@ -370,6 +370,13 @@ let selected: Marked = null;
 let hovered: Marked = null;
 function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
   if (prev && next && prev.source === next.source && prev.id === next.id) return prev;
+  if (key === "sel") {
+    if (prev && map.getLayer(`${prev.source}-mark`)) map.setFilter(`${prev.source}-mark`, ["==", ["id"], -1]);
+    if (next && map.getLayer(`${next.source}-mark`)) {
+      map.setFilter(`${next.source}-mark`, ["==", ["id"], next.id]);
+      map.moveLayer(`${next.source}-mark`);
+    }
+  }
   if (prev && map.getSource(prev.source)) map.setFeatureState({ source: prev.source, sourceLayer: TILE_LAYER, id: prev.id }, { [key]: false });
   if (next) {
     map.setFeatureState({ source: next.source, sourceLayer: TILE_LAYER, id: next.id }, { [key]: true });
@@ -845,6 +852,20 @@ function addRegionLayers(d: DrawnLayer): void {
     minzoom: OUTLINE_MINZOOM[d.spec.level.id] ?? 0,
     paint: regionOutlinePaint(true),
   }, lakes);
+  // Below that zoom a level without outlines (municipalities) still shows which region is selected (user review
+  // 2026-12-03: a clicked municipality looked unselectable): one light outline, filtered to that feature alone.
+  const minzoom = OUTLINE_MINZOOM[d.spec.level.id];
+  if (minzoom) {
+    map.addLayer({
+      id: `${id}-mark`,
+      type: "line",
+      source: id,
+      "source-layer": TILE_LAYER,
+      maxzoom: minzoom,
+      filter: ["==", ["id"], selected && selected.source === id ? selected.id : -1],
+      paint: { "line-color": SELECTED_OUTLINE.color, "line-width": SELECTED_OUTLINE.width, "line-opacity": SELECTED_OUTLINE.opacity },
+    });
+  }
   applyPaint(d, next);
 }
 
@@ -878,7 +899,7 @@ function syncLayer(d: DrawnLayer, next: FeaturePaint[]): number {
 }
 
 function removeRegionLayers(d: DrawnLayer): void {
-  for (const suffix of ["outline", "hatch", "fill"]) if (map.getLayer(`${d.id}-${suffix}`)) map.removeLayer(`${d.id}-${suffix}`);
+  for (const suffix of ["mark", "outline", "hatch", "fill"]) if (map.getLayer(`${d.id}-${suffix}`)) map.removeLayer(`${d.id}-${suffix}`);
   for (const src of [d.id, `${d.id}-h`]) if (map.getSource(src)) map.removeSource(src);
 }
 
@@ -1307,16 +1328,22 @@ function renderFlyout(kind: ModeKind): void {
   main.setAttribute("aria-pressed", String(kind === currentKind && variant === null));
   main.append(el("span", t("mode.main"), "mode-name"), el("span", t("mode.main.help"), "mode-areas"));
   main.addEventListener("click", () => selectVariant(kind, null));
-  if (modes.length) list.append(main, el("p", t("mode.variants"), "help variants-label"));
+  // The exact census variables are extras (user review 2026-12-03): folded away under one discreet toggle, open only
+  // while one of them is drawn, so the panel shows the general view of the mode first.
+  const extras = el("details", undefined, "mode-extras");
+  extras.open = variant !== null;
+  const summary = el("summary", t("mode.extras").replace("{n}", String(modes.length)), "help variants-label");
+  extras.append(summary);
+  if (modes.length) list.append(main, extras);
   for (const mode of modes) {
-    const b = el("button", undefined, "mode-btn");
+    const b = el("button", undefined, "mode-btn mode-btn-extra");
     b.type = "button";
     b.title = modeTitle(mode);
     b.dataset.mode = mode.key;
     b.setAttribute("aria-pressed", String(kind === currentKind && mode.key === variant));
     b.append(el("span", t(mode.label), "mode-name"), el("span", modeAreas(mode), "mode-areas"));
     b.addEventListener("click", () => selectVariant(kind, mode.key));
-    list.append(b);
+    extras.append(b);
   }
   flyout.append(head, list);
 }
@@ -1395,13 +1422,15 @@ function buildModeRail(): void {
     b.setAttribute("aria-expanded", "false");
     b.classList.toggle("active", kind === currentKind);
     if ((MODES_BY_KIND.get(kind) ?? []).length === 0) b.classList.add("empty");
+    b.title = t("controls.rail.more").replace("{kind}", t(`kind.${kind}`));
     b.append(icon(kind as IconName, 22), el("span", t(`kind.${kind}`), "rail-label"));
     b.addEventListener("click", () => {
-      // Paradox style: the icon switches the map mode at once; its panel lists the variants.
+      // Paradox style: the icon switches the map mode at once, to its general view (user review 2026-12-03: no
+      // panel in the way); clicking the active icon again opens or closes the panel with the mode's extra variables.
       if (kind !== currentKind || focus) {
         focus = null;
-        selectKind(kind);
-        setFlyout(SMALL_SCREEN.matches ? null : kind);
+        selectVariant(kind, null);
+        setFlyout(null);
       } else setFlyout(openKind === kind ? null : kind);
     });
     rail.append(b);

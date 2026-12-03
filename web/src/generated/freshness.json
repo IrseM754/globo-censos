@@ -2947,7 +2947,7 @@
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "eslovenia/surs_census2002",
-     "levels": "NUTS0 (1), NUTS3 (12)"
+     "levels": "LAU (168), NUTS0 (1), NUTS3 (12)"
     }
    ],
    "nationality": [
@@ -2965,7 +2965,7 @@
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "eslovenia/surs_census2002",
-     "levels": "NUTS0 (1), NUTS3 (8)"
+     "levels": "LAU (168), NUTS0 (1), NUTS3 (8)"
     }
    ],
    "religion": [
@@ -2974,7 +2974,7 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "eslovenia/surs_census2002",
-     "levels": "NUTS0 (1), NUTS3 (8)"
+     "levels": "LAU (168), NUTS0 (1), NUTS3 (8)"
     }
    ]
   },

@@ -5,10 +5,10 @@ import { MODE_KINDS } from "../src/modes.ts";
 import { tMaybe } from "../src/i18n.ts";
 import { NEWEST_TIE_ORDER, WORLD_LEVELS, defaultWorldLevel, layersFor, modeForArea, worldModes } from "../src/world.ts";
 
-test("one global detail selector; 'Regions' is every area's priority level, 'Newest data' the default (F3)", () => {
-  assert.deepEqual(WORLD_LEVELS.map((l) => l.id), ["newest", "municipalities", "regions", "large_regions", "countries"]);
-  assert.equal(defaultWorldLevel().id, "newest");
-  assert.ok(defaultWorldLevel().newest);
+test("one global detail selector, coarse to fine; 'Countries' the default (review 2026-12-03); 'Regions' is every area's priority level", () => {
+  assert.deepEqual(WORLD_LEVELS.map((l) => l.id), ["countries", "large_regions", "regions", "municipalities", "newest"]);
+  assert.equal(defaultWorldLevel().id, "countries");
+  assert.ok(!defaultWorldLevel().newest);
   for (const spec of layersFor(WORLD_LEVELS.find((l) => l.id === "regions")!)) {
     assert.ok(spec.level.priority || spec.level.always, `${spec.area} ${spec.level.id}`);
   }
@@ -47,7 +47,7 @@ test("world modes: every area mode listed once, grouped by kind, with each area'
 });
 
 test("'Newest data' draws every level of every area, with the area's priority level first in the tie order", () => {
-  const newest = defaultWorldLevel();
+  const newest = WORLD_LEVELS.find((l) => l.newest)!;
   for (const a of AREAS) {
     assert.deepEqual([...newest.layers[a.id]].sort(), a.levels.map((l) => l.id).sort(), a.id);
     assert.deepEqual([...NEWEST_TIE_ORDER[a.id]].sort(), a.levels.map((l) => l.id).sort(), a.id);

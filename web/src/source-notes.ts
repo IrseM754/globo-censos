@@ -23,6 +23,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "severna_makedonija/makstat_census2021", level: "NUTS3", note: "note.makstat2021_nuts3" },
   { source: "eslovenia/surs_census2002", level: "NUTS3", note: "note.surs2002_regions" },
   { source: "eslovenia/surs_census2002", level: "NUTS3", note: "note.surs2002_nuts3" },
+  { source: "eslovenia/surs_census2002", level: "LAU", note: "note.surs2002_lau" },
   { source: "bih/bhas_census2013", note: "note.bhas2013" },
   { source: "albania/instat_census2023", note: "note.instat2023" },
   { source: "balgariya/nsi_census2021", note: "note.nsi2021" },

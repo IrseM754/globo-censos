@@ -8,8 +8,8 @@
  *    level(s), drawn bottom to top (Europe's municipalities sit on top of NUTS 3, which shows
  *    through where a country has no municipal data; the first-level regions of countries outside NUTS, such
  *    as the Belarus and Ukraine oblasts, the Moldova raioane, the Georgia regions and the Armenia marzes, are their only level and are drawn under every option). Every official level stays reachable by hand
- *    (Q3); "Regions" = the priority level of every area. The default option, "Newest data" (F3, Q58.4),
- *    draws each country at the level of its newest figures in the current mode (newest.ts).
+ *    (Q3). The default option is "Countries" (every country as a whole, user review 2026-12-03); "Newest data"
+ *    (F3, Q58.4) draws each country at the level of its newest figures in the current mode (newest.ts).
  *  - worldModes(): every map mode of every area, listed once per mode key. A key shared by several
  *    areas (e.g. "religion__religion") is one button: each region keeps its own census variable,
  *    which the tooltip and the panel always name (as the European national modes already do).
@@ -46,30 +46,17 @@ export const NEWEST_TIE_ORDER: Record<AreaId, string[]> = {
   uk: ["local_authority", "ITL1"],
 };
 
+/**
+ * Order of the Detail selector, coarse to fine (user review 2026-12-03): the default view shows every country as a
+ * whole, the same unit everywhere, and the user drills down by hand to large regions, regions and municipalities.
+ * "Newest data" (each country at the level of its newest figures, F3) stays available as the last option.
+ */
 export const WORLD_LEVELS: WorldLevel[] = [
   {
-    id: "newest",
-    label: "level.world.newest",
+    id: "countries",
+    label: "level.world.countries",
     priority: true,
-    newest: true,
-    layers: {
-      us: ["state", "county"],
-      canada: ["census_division"],
-      europe: ["ADM1", "NUTS0", "NUTS2", "NUTS3", "LAU"],
-      uk: ["ITL1", "local_authority"],
-    },
-  },
-  {
-    id: "municipalities",
-    label: "level.world.municipalities",
-    priority: false,
-    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3", "LAU"], uk: ["local_authority"] },
-  },
-  {
-    id: "regions",
-    label: "level.world.regions",
-    priority: false,
-    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3"], uk: ["local_authority"] },
+    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS0"], uk: ["ITL1"] },
   },
   {
     id: "large_regions",
@@ -78,10 +65,28 @@ export const WORLD_LEVELS: WorldLevel[] = [
     layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS2"], uk: ["ITL1"] },
   },
   {
-    id: "countries",
-    label: "level.world.countries",
+    id: "regions",
+    label: "level.world.regions",
     priority: false,
-    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS0"], uk: ["ITL1"] },
+    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3"], uk: ["local_authority"] },
+  },
+  {
+    id: "municipalities",
+    label: "level.world.municipalities",
+    priority: false,
+    layers: { us: ["county"], canada: ["census_division"], europe: ["ADM1", "NUTS3", "LAU"], uk: ["local_authority"] },
+  },
+  {
+    id: "newest",
+    label: "level.world.newest",
+    priority: false,
+    newest: true,
+    layers: {
+      us: ["state", "county"],
+      canada: ["census_division"],
+      europe: ["ADM1", "NUTS0", "NUTS2", "NUTS3", "LAU"],
+      uk: ["ITL1", "local_authority"],
+    },
   },
 ];
 

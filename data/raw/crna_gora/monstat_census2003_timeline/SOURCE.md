@@ -1,7 +1,7 @@
 # MONSTAT — Census of Population, Households and Dwellings 2003: ethnicity, religion, mother tongue (timeline)
 
 
-- **Raw files not versioned** (QUESTIONS.md Q14 = B, pending Q119.1 on MONSTAT's CC BY 4.0 terms): regenerate with `pipeline/download_monstat_montenegro_census2003_timeline.py`.
+- **Licence**: MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1).
 
 - **Publisher**: Statistical Office of Montenegro (MONSTAT; in 2003 "Zavod za statistiku Republike Crne Gore").
 - **Page**: https://www.monstat.org/eng/page.php?id=184&page_id=184 ("Population census 2003"; it links the publication `Popis01a.zip`, the other books of the series

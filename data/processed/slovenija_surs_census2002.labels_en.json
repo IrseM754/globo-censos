@@ -8,6 +8,9 @@
   "Madžari": "Hungarians",
   "Makedonci": "Macedonians",
   "Muslimani": "Muslims",
+  "Narodno neopredeljeni": "Undeclared",
+  "Narodno opredeljeni - Slovenci": "Declared - Slovenes",
+  "Narodno opredeljeni - drugi": "Declared - other than Slovenes",
   "Nemci": "Germans",
   "Neopredeljeni - drugi": "Undeclared - others",
   "Neopredeljeni - opredelili so se kot Bosanci": "Undeclared - declared as Bosnians",
@@ -49,6 +52,7 @@
   "Makedonski": "Macedonian",
   "Nemški": "German",
   "Neznano": "Unknown",
+  "Not published (confidential)": "Not published (confidential)",
   "Romski": "Romany",
   "Slovenski": "Slovene",
   "Srbski": "Serbian",
@@ -69,6 +73,8 @@
   "Ni želel odgovoriti": "Did not want to reply",
   "Not published (confidential)": "Not published (confidential)",
   "Orientalske": "Oriental",
-  "Pravoslavna": "Orthodox"
+  "Pravoslavna": "Orthodox",
+  "druge veroizpovedi": "Other religions (all others, municipal table)",
+  "evangeličanska in druge protestantske": "Evangelical and other Protestant"
  }
 }

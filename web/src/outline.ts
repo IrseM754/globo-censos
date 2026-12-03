@@ -25,7 +25,7 @@ export const REGION_OUTLINE_STOPS: [number, number, number][] = [
  * outline layer the largest GPU cost per frame (vertex processing, measured on an integrated GPU, 2026-11-28).
  * The selected / hovered outline of these levels shows from this zoom on; the tooltip and panel work at any zoom.
  */
-export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 6 };
+export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 5 }; // 6 until 2026-12-03 (review: municipal borders appeared too late)
 
 /**
  * Country borders above every level and mode (user request 2026-11-29: "I must still see the border between France and

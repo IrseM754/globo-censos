@@ -21624,6 +21624,15 @@ eslovenia/surs_census2002:
   - en: Not published (confidential)
     original: Not published (confidential)
     status: ok
+  - en: Undeclared
+    original: Narodno neopredeljeni
+    status: ok
+  - en: Declared - Slovenes
+    original: Narodno opredeljeni - Slovenci
+    status: ok
+  - en: Declared - other than Slovenes
+    original: Narodno opredeljeni - drugi
+    status: ok
   language_at_home:
   - en: Albanian
     original: Albanski
@@ -21710,6 +21719,9 @@ eslovenia/surs_census2002:
   - en: Serbo-Croatian
     original: Srbsko-hrvaški
     status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
   religion:
   - en: Agnostic
     original: Agnostiki
@@ -21755,6 +21767,12 @@ eslovenia/surs_census2002:
     status: ok
   - en: Not published (confidential)
     original: Not published (confidential)
+    status: ok
+  - en: Other religions (all others, municipal table)
+    original: druge veroizpovedi
+    status: ok
+  - en: Evangelical and other Protestant
+    original: evangeličanska in druge protestantske
     status: ok
 eslovenia/surs_foreigners:
   foreign_citizenship_country:

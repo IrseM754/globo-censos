@@ -3,8 +3,7 @@
 - **Publisher**: Statistical Office of Montenegro (MONSTAT).
 - **Page**: https://www.monstat.org/eng/page.php?id=394 ("Census 2011 data - Municipalities"; tables in Excel, bilingual Montenegrin / English).
 - **Download date**: 2026-12-02
-- **Raw files not versioned** (no clear reuse licence; QUESTIONS.md Q14 = B): regenerate with
-  `pipeline/download_monstat_montenegro_census2011_timeline.py`. Only aggregated figures are shown, citing MONSTAT.
+- **Licence**: MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1).
 - **Licence**: no reuse licence stated (as for the 2023 census). Source cited as: Statistical Office of Montenegro
   (MONSTAT), Census 2011.
 - **Reference date**: 1 April 2011, 00:00 (census moment).

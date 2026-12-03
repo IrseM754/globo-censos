@@ -68,7 +68,7 @@ SOURCE_MD = """# SURS — Census 2002 (Statistical Office of the Republic of Slo
 - **Geography**: statistical regions as of 2002 (12; names differ from today for Spodnjeposavska → Posavska and
   Notranjsko-kraška → Primorsko-notranjska, and some municipalities moved between regions in 2015, so 2002
   regions are not identical to NUTS2024 NUTS3); municipalities as of 2002 (193).
-- **Use** (`pipeline/transform_surs_slovenia.py` -> `data/processed/slovenija_surs_census2002.csv`): the four
+- **Use** (`pipeline/transform_surs_slovenia.py` -> `data/processed/slovenija_surs_census2002.parquet`): the four
   regional tables only. A 2002 region is used for religion, mother tongue and language of conversation when its
   2002 population equals the 2002 population of the current NUTS3 territory (0558601S summed by NUTS 2024 via
   the official LAU 2024 -> NUTS 2024 table; Mirna and Ankaran, created after 2007, were split from Trebnje and

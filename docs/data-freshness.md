@@ -494,15 +494,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |
 | SI | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
 | SI | Country of birth | **main** | `country_of_birth` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
-| SI | Ethnicity | **main** | `ethnicity` | 2002 | census | NUTS0 (1), NUTS3 (12) | `eslovenia/surs_census2002` |
+| SI | Ethnicity | **main** | `ethnicity` | 2002 | census | LAU (168), NUTS0 (1), NUTS3 (12) | `eslovenia/surs_census2002` |
 | SI | Nationality | **main** | `citizenship_country` | 2025 | population register, 1 Jan | NUTS0 (1) | `eslovenia/surs_register` |
 | SI | Nationality | *variant* | `foreign_citizenship_country` | 2026 | population register, 1 Jan , foreign residents only | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `eslovenia/surs_foreigners` |
 | SI | Nationality | *variant* | `foreign_citizenship_country` | 2011–2021 | population register, 1 Jan , foreign residents only | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `eslovenia/surs_foreigners_timeline` |
 | SI | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21ctz_r3` |
 | SI | Nationality | *variant* | `citizenship_country` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
-| SI | Language | **main** | `mother_tongue` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
+| SI | Language | **main** | `mother_tongue` | 2002 | census | LAU (168), NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
 | SI | Language | *variant* | `language_at_home` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
-| SI | Religion | **main** | `religion` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
+| SI | Religion | **main** | `religion` | 2002 | census | LAU (168), NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
 | SK | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_register` |
 | SK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (4), NUTS3 (8) | `europa/eurostat_cens_21cob_r3` |
 | SK | Country of birth | *variant* | `country_of_birth` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |

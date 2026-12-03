@@ -1470,6 +1470,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Montenegro, censo 2003** (MONSTAT; agente): etnia, religión y lengua materna a nivel de país. MONSTAT ya publica bajo CC BY 4.0 (**Q119**).
 - **Hungría, ciudadanía 2001 y 2011** (KSH tabla 1.1.2.3; agente): por país, condado y NUTS 2. Dudas en **Q120**.
 - **Irlanda 2011 y 2016** (CSO E7002/E7050; agente): nacionalidad y país de nacimiento por condado y NUTS3. Dudas en **Q121**.
+- **Respuestas Q119.1 y Q119.4** (usuario): crudos de MONSTAT versionados (CC BY 4.0, Q14 → A); Eslovenia 2002 por municipio (168 con dato).
+- **Revisión de la interfaz (usuario, 2026-12-03)**: el nivel por defecto es ahora «Countries» (cada país entero; se baja a mano a regiones grandes → regiones → municipios; «Newest data» queda como opción); las variantes de cada modo se pliegan en «Other census variables (n)» bajo la variable principal; el municipio seleccionado se resalta también con poco zoom (capa `-mark`) y los contornos municipales salen desde zoom 5. Pendiente: EE. UU., Canadá y Reino Unido como país entero (agentes en curso).
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 

@@ -6,7 +6,7 @@ processed data it came from.
 
 Usage:
   .venv\\Scripts\\python.exe pipeline/e2e_smoke.py [--country SI] [--level NUTS3]
-      [--data data/processed/slovenija_surs_census2002.csv]
+      [--data data/processed/slovenija_surs_census2002.parquet]
       [--geometry data/boundaries/NUTS2024.geojson] [--out tiles/e2e]
 
 Defaults: Slovenia, census 2002 (SURS), 12 NUTS3 regions. Output (git-ignored):
@@ -93,7 +93,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--country", default="SI")
     ap.add_argument("--level", default="NUTS3")
     ap.add_argument("--data", type=Path,
-                    default=schema.PROCESSED_DIR / "slovenija_surs_census2002.csv")
+                    default=schema.PROCESSED_DIR / "slovenija_surs_census2002.parquet")
     ap.add_argument("--geometry", type=Path, default=schema.BOUNDARIES_DIR / "NUTS2024.geojson")
     ap.add_argument("--out", type=Path, default=schema.ROOT / "tiles" / "e2e")
     a = ap.parse_args(argv)

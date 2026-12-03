@@ -438,8 +438,8 @@
   {
    "source_id": "crna_gora/monstat_census2003_timeline",
    "title": "MONSTAT — Census of Population, Households and Dwellings 2003: ethnicity, religion, mother tongue (timeline)",
+   "licence": "MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1).",
    "downloaded": "2026-12-03",
-   "licence": "MONSTAT terms of use (https://www.monstat.org/eng/page.php?id=2242&pageid=1, read on 2026-12-03): statistical data and publications on the MONSTAT website \"may be freely used, reproduced, adapted and further distributed by anyone\", citing MONSTAT as the source (Article 51 of the Law on Official Statistics); unless otherwise stated the content is available under Creative Commons Attribution 4.0 International (CC BY 4.0). Cited as: Statistical Office of Montenegro (MONSTAT), Census of Population, Households and Dwellings 2003.",
    "reference": "31 October 2003 (census moment; permanent population); municipalities as of 1 January 2003 (21).",
    "raw_versioned": false,
    "variables": [
@@ -463,7 +463,7 @@
    "source_id": "crna_gora/monstat_census2011_timeline",
    "title": "MONSTAT — 2011 Census of Population, Households and Dwellings: ethnicity, mother tongue, religion, citizenship by municipality (timeline)",
    "downloaded": "2026-12-02",
-   "licence": "no reuse licence stated (as for the 2023 census). Source cited as: Statistical Office of Montenegro (MONSTAT), Census 2011.",
+   "licence": "MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1).",
    "reference": "1 April 2011, 00:00 (census moment).",
    "raw_versioned": false,
    "variables": [
@@ -488,7 +488,7 @@
    "source_id": "crna_gora/monstat_census2023",
    "title": "MONSTAT — 2023 Census of Population, Households and Dwellings: final results, releases II and III (Statistical Office of Montenegro)",
    "downloaded": "2026-11-18",
-   "licence": "no reuse licence is stated on the release pages; the site footer reads \"Copyrights © 2025 All Rights Reserved by MONSTAT\" (checked 2026-11-18). The tables are published openly for download. Source cited as: Statistical Office of Montenegro (MONSTAT), 2023 Census. Redistribution terms are an open question (QUESTIONS.md Q14).",
+   "licence": "MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1).",
    "reference": "2023 (census reference moment 31 October 2023, midnight).",
    "url": "https://www.monstat.org/eng/page.php?id=1990&pageid=1758",
    "raw_versioned": false,
@@ -1163,6 +1163,7 @@
     "religion/religion"
    ],
    "levels": [
+    "LAU",
     "NUTS0",
     "NUTS3"
    ],
@@ -1170,6 +1171,7 @@
     "2002"
    ],
    "boundary_versions": [
+    "LAU2024",
     "NUTS2024"
    ]
   },
@@ -2538,7 +2540,7 @@
    "downloaded": "2026-12-03",
    "licence": "https://www.ksh.hu/copyright_eng (HCSO terms of use: all content of ksh.hu, including tables, is published under Creative Commons Attribution 4.0 International (CC BY 4.0); source to cite: \"Source: HCSO / ksh.hu\"). Small files, versioned.",
    "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/XX/XX_1_1_2_3.xls",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -4272,7 +4274,7 @@
    "title": "MONSTAT — Population estimates and main demographic indicators (Statistical Office of Montenegro)",
    "downloaded": "2026-11-28",
    "reference": "31 December 2025.",
-   "licence": "no reuse licence is stated (site footer \"All Rights Reserved by MONSTAT\"; same situation as the 2023 Census tables, QUESTIONS.md Q14 = B). Shown citing \"Source: Statistical Office of Montenegro (MONSTAT)\"; raw file not versioned (regenerate with pipeline/download_monstat_population.py).",
+   "licence": "MONSTAT terms of use, CC BY 4.0 (https://www.monstat.org/eng/page.php?id=2242&pageid=1); raw files versioned since 2026-12-03 (QUESTIONS.md Q119.1). Cite \"Source: Statistical Office of Montenegro (MONSTAT)\".",
    "url": "https://www.monstat.org/uploads/files/demografija/osnovni%20demografski%20pokazatelji/2025/Procjene%20stanovnistva%20i%20osnovni%20demografski%20indikatori_excel.xlsx",
    "raw_versioned": false
   },
