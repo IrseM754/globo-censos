@@ -1465,6 +1465,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Chipre, censo 2001** (CYSTAT Volumen I; agente): ciudadanía, religión y lengua por distrito. Dudas en **Q114**.
 - **Rusia, censo 2002** (Rosstat, tomo 4; agente): nacionalidad y ciudadanía por sujeto federal (57 de 60). Dudas en **Q115**.
 - **Moldavia, censo 2004** (BNS vol. 1; agente): etnicidad y religión por raion. Dudas en **Q116**.
+- **Georgia, censo 2002** (Geostat vol. I; agente): etnicidad por región y municipio, religión por región. Dudas en **Q117**.
+- **Países Bajos, nacionalidad 2016/2021 por municipio** (CBS 84727NED; agente): sustituye a la provincial de 85644NED donde la cubre. Dudas en **Q118**.
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 

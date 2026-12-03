@@ -186,7 +186,6 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Nationality | **main** | `citizenship_country` | 2001 | census | NUTS0 (1), NUTS2 (13), NUTS3 (48) | `ellada/elstat_census2001_timeline` |
 | EL | Nationality | **main** | `citizenship_country` | 2011 | census | NUTS0 (1), NUTS2 (12) | `ellada/elstat_census2011_timeline` |
 | EL | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (13), NUTS3 (52) | `europa/eurostat_cens_21ctz_r3` |
-| EL | Nationality | *variant* | `citizenship_country` | 2001 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | EL | Nationality | *variant* | `citizenship_group` | 2011 | census | NUTS0 (1), NUTS2 (12), NUTS3 (51) | `ellada/elstat_census2011_timeline` |
 | EL | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
 | ES | Country of birth | **main** | `country_of_birth` | 2001 | census | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_censo2001_timeline` |
@@ -232,11 +231,13 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (7), NUTS3 (52) | `france/insee_rp2023` |
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2008–2018 | census (INSEE RP ), 1 Jan | NUTS0 (1), NUTS2 (6), NUTS3 (51) | `france/insee_rp_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
+| GE | Ethnicity | **main** | `ethnicity` | 2002 | census | municipality (56), region (7) | `georgia/geostat_census2002_timeline` |
 | GE | Ethnicity | **main** | `ethnicity` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
 | GE | Ethnicity | **main** | `ethnicity` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
 | GE | Nationality | **main** | `citizenship_country` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
 | GE | Language | **main** | `mother_tongue` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
 | GE | Language | **main** | `mother_tongue` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Religion | **main** | `religion` | 2002 | census | region (7) | `georgia/geostat_census2002_timeline` |
 | GE | Religion | **main** | `religion` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
 | GE | Religion | **main** | `religion` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
 | GG | Country of birth | **main** | `country_of_birth` | 2023 | population register, 31 Mar | island (1) | `guernsey/ecensus` |
@@ -402,12 +403,11 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NL | Country of birth | **main** | `country_of_birth` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Country of birth | **main** | `country_of_birth` | 2001–2021 | population register (CBS), 1 Jan | LAU (334), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline_older_timeline` |
 | NL | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21cob_r3` |
-| NL | Country of birth | *variant* | `country_of_birth` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | NL | Ethnicity | **main** | `country_of_origin` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Ethnicity | **main** | `country_of_origin` | 2001–2016 | population register (CBS), 1 Jan | LAU (307), NUTS0 (1), NUTS2 (10), NUTS3 (35) | `nederland/cbs_statline_older_timeline` |
 | NL | Nationality | **main** | `citizenship_country` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
-| NL | Nationality | **main** | `citizenship_country` | 2001–2011 | population register (CBS), 1 Jan | LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26) | `nederland/cbs_statline_older_timeline` |
-| NL | Nationality | **main** | `citizenship_country` | 2016–2021 | population register (CBS), 1 Jan | NUTS0 (1), NUTS2 (12) | `nederland/cbs_statline_timeline` |
+| NL | Nationality | **main** | `citizenship_country` | 2001–2021 | population register (CBS), 1 Jan | LAU (334), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline_older_timeline` |
+| NL | Nationality | **main** | `citizenship_country` | 2016 | population register (CBS), 1 Jan | NUTS2 (2) | `nederland/cbs_statline_timeline` |
 | NL | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21ctz_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |

@@ -3,7 +3,14 @@ timeline (QUESTIONS.md Q84).
 
 Reads   data/raw/nederland/cbs_statline_timeline/85644NED.<year>.data.json, and ../cbs_statline/ (code lists, English
         labels, newest year)
-Writes  data/processed/nederland_cbs_statline_timeline.parquet and the .labels_en.json sidecar
+Writes  <out-dir>/nederland_cbs_statline_timeline.parquet and the .labels_en.json sidecar (<out-dir> = data/processed)
+
+Only what nederland/cbs_statline_older_timeline (84727NED, every municipality, same variable) does not cover
+(QUESTIONS.md Q112.2): a region and year with data there is left out here, so no region, mode and year has two
+sources, and a year left with no region at all is not written. With the current files this keeps only Groningen
+(NL11) and Friesland (NL12) for 2016: 84727NED leaves both out because of a border change between Het Hogeland and
+Schiermonnikoog on 1 January 2021 (no inhabitants moved; the older source links every change), while this table's
+province rows are kept since no province border with inhabitants changed there.
 
 Nationality (citizenship_country) on 1 January, same categories, residuals and checks as transform_cbs_netherlands.py,
 for the Netherlands (NUTS 0) and the 12 provinces (NUTS 2 regions of NUTS 2024, one each). Municipalities are left
@@ -18,6 +25,7 @@ add up to the published national row in every older year.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -27,11 +35,11 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 import transform_cbs_netherlands as base  # noqa: E402
+import transform_cbs_netherlands_timeline_older as older  # noqa: E402
 
 SOURCE_ID = "nederland/cbs_statline_timeline"
 RAW = schema.RAW_DIR / "nederland" / "cbs_statline_timeline"
-OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.parquet"
-LABELS_OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.labels_en.json"
+STEM = "nederland_cbs_statline_timeline"
 VARIABLE = "citizenship_country"
 # province border changes: {date (1 January of that year): provinces whose territory changed} (CBS 70739ned)
 PROVINCE_CHANGES = {2019: {"PV26", "PV28"}}   # Utrecht, Zuid-Holland: Vijfheerenlanden (Leerdam, Zederik)
@@ -66,6 +74,7 @@ def province_nuts2() -> dict[str, str]:
 
 def transform() -> tuple[pd.DataFrame, dict]:
     pv2 = province_nuts2()
+    covered = older.regions_with_data(VARIABLE)   # {year: region_ids with data in the older source}
     nl, en = base.names(base.NAT)
     cat = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     rows, labels = [], {}
@@ -87,6 +96,10 @@ def transform() -> tuple[pd.DataFrame, dict]:
         changed = set().union(*[pvs for y, pvs in PROVINCE_CHANGES.items() if y > year])
         levels = [("NUTS0", {"NL": frame.loc["NL01"]}),
                   ("NUTS2", {pv2[p]: provs.loc[p] for p in pv2 if p.strip() not in changed})]
+        levels = [(level, {r: s for r, s in series.items() if r not in covered.get(year, set())})
+                  for level, series in levels]
+        levels = [(level, series) for level, series in levels if series]
+        print(year, "kept (not in the older source):", sorted(r for _lv, sr in levels for r in sr))
         for level, series in levels:
             for rid, s in series.items():
                 s = s[s > 0]
@@ -104,11 +117,17 @@ def transform() -> tuple[pd.DataFrame, dict]:
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out-dir", type=Path, default=schema.PROCESSED_DIR)
+    args = ap.parse_args(argv)
+    args.out_dir.mkdir(parents=True, exist_ok=True)
     df, labels = transform()
-    df.to_parquet(OUT, index=False)
-    LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(OUT, len(df), "rows")
+    out = args.out_dir / f"{STEM}.parquet"
+    df.to_parquet(out, index=False)
+    (args.out_dir / f"{STEM}.labels_en.json").write_text(
+        json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(out, len(df), "rows")
     return 0
 
 

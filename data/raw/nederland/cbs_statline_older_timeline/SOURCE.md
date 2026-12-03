@@ -6,7 +6,7 @@
   - 84727NED — Bevolking; geslacht, leeftijd, nationaliteit, regio, 1 januari; 1995-2022
     (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84727NED/table).
     Selection: Geslacht = T001038 (men and women), Leeftijd = 10000 (all ages), column Bevolking_1.
-    Perioden = 2001JJ00, 2006JJ00, 2011JJ00.
+    Perioden = 2001JJ00, 2006JJ00, 2011JJ00, 2016JJ00, 2021JJ00.
   - 70648ned — Bevolking op 1 januari; leeftijd, geboorteland en regio; 1996-2023
     (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70648ned/table).
     Selection: Leeftijd = 10000 (all ages), column MannenEnVrouwen_1 (men and women).
@@ -31,7 +31,8 @@
   both born in the Netherlands have a Dutch background (*Nederlandse achtergrond*). It was replaced in 2022 by
   *herkomstland* (used by the current table 85458NED), whose rule differs for persons born abroad to two parents
   born in the Netherlands.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); transform_cbs_netherlands_timeline_older.py.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; nationality 2016 and 2021 added for Q112.2, replacing
+  the provincial 85644NED rows of `../cbs_statline_timeline/`); transform_cbs_netherlands_timeline_older.py.
 - **Files** (SHA-256):
   - `84727NED.Nationaliteit.json` — b4f8447b6430a9a9d427a903490a014e287ddf25daaa712c14cb80f5186fb61a
   - `84727NED.RegioS.json` — e286291eda8d9a058021d308f20b880ad85c0f52c5a9453602ebe8e2cfcaf37a
@@ -39,6 +40,8 @@
   - `84727NED.2001.data.json` — 32e68188b838d8d2eecc0282af82ab2acbe8404ffac89390208fda5bb39f5f1c
   - `84727NED.2006.data.json` — 448b538dc6dbb235cb46717d32b5dcc52f98d41938f2ab6a8ee18ee195b48e3a
   - `84727NED.2011.data.json` — 9ff30b4ae8a13d58d0a2cb3dc90d1c8f010dd176f948898ea013c64efffc00dc
+  - `84727NED.2016.data.json` — 0fe4cd16f70ceb42397c3493666f86d974604767f4464312e27c2eff6d48bea8
+  - `84727NED.2021.data.json` — a7322523bf72f7ff01118454f2854cac8c655a93811d11107815ee09131fed83
   - `70648ned.Geboorteland.json` — 5e48fb32616318deeda2cb1aafb542877fee1c990e1943eb002ae5a7686cd28d
   - `70648ned.RegioS.json` — c909a72525320428eb23940d36b856207d06fcada433aa086c42e4735e5b8d7d
   - `70648ned.CategoryGroups.json` — fdadbbba8154a073c0a15eb4c314e8926ae56ddf19e05e0c9bd54240ebf8abfa

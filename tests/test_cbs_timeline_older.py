@@ -17,8 +17,8 @@ pytestmark = pytest.mark.skipif(not (t.RAW / "70739ned.RegioS.json").is_file(),
 
 # Published population of the Netherlands on 1 January (NL01, total of each table; all tables of a year agree).
 NATIONAL = {2001: 15_987_075, 2006: 16_334_210, 2011: 16_655_799, 2016: 16_979_120, 2021: 17_475_415}
-# Years per variable: 2016/2021 nationality come from nederland/cbs_statline_timeline; 37713 ends in 2020.
-YEARS = {"citizenship_country": {2001, 2006, 2011}, "country_of_birth": {2001, 2006, 2011, 2016, 2021},
+# Years per variable (nationality 2016/2021 since Q112.2); 37713 ends in 2020.
+YEARS = {"citizenship_country": {2001, 2006, 2011, 2016, 2021}, "country_of_birth": {2001, 2006, 2011, 2016, 2021},
          "country_of_origin": {2001, 2006, 2011, 2016}}
 
 
@@ -37,7 +37,8 @@ def test_national_total_per_year(result):
 
 
 def test_provinces_equal_published_rows(result):
-    """Every NUTS 2 region built from municipality groups equals a published province row of that year."""
+    """Every NUTS 2 region built from municipality groups equals a published province row of that year, except
+    Utrecht (NL35) and Zuid-Holland (NL36) in 2016 (Vijfheerenlanden moved in 2019, see below)."""
     df, _ = result
     d = df[(df["level"] == "NUTS2") & (df["category"] != schema.NO_DATA_CATEGORY)
            & (df["variable"] == "citizenship_country")]
@@ -46,12 +47,28 @@ def test_provinces_equal_published_rows(result):
         rows = json.loads((t.RAW / f"84727NED.{year}.data.json").read_text(encoding="utf-8"))
         published = {r["Bevolking_1"] for r in rows if r["RegioS"].startswith("PV") and r["Nationaliteit"] == "T001059"}
         for rid, gg in g.groupby("region_id"):
-            assert round(gg["value"].sum()) in published, (year, rid)
+            assert (round(gg["value"].sum()) in published) != (year == 2016 and rid in ("NL35", "NL36")), (year, rid)
 
 
 def test_years_per_variable(result):
     df, _ = result
     assert {v: set(g["year"]) for v, g in df.groupby("variable")} == YEARS
+
+
+def test_nationality_categories_same_every_year(result):
+    """84727NED: 2016 and 2021 use the leaves of 2001-2011 (one code list for every year)."""
+    df, _ = result
+    d = df[(df["variable"] == "citizenship_country") & (df["category"] != schema.NO_DATA_CATEGORY)]
+    cats = {y: set(g["category"]) for y, g in d[d["level"] == "NUTS0"].groupby("year")}
+    assert cats[2016] == cats[2021] == cats[2011]
+
+
+def test_nationality_municipalities_recent_years(result):
+    df, _ = result
+    d = df[(df["variable"] == "citizenship_country") & (df["level"] == "LAU")
+           & (df["category"] != schema.NO_DATA_CATEGORY)]
+    n = d.groupby("year")["region_id"].nunique()
+    assert n[2011] < n[2016] < n[2021] <= 342
 
 
 def test_recent_provinces_equal_published_rows(result):

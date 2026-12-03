@@ -39,6 +39,9 @@ SOURCE_MD = """# CBS StatLine — 85644NED, older years (Netherlands and provinc
 - **Licence**: CBS, CC BY 4.0 (as `../cbs_statline/SOURCE.md`). Raw files versioned.
 - **Reference dates**: population on 1 January of each year, municipal population registers (BRP).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84). Category codes and labels: `../cbs_statline/`.
+  Since Q112.2 transform_cbs_netherlands_timeline.py keeps only the regions and years that
+  `../cbs_statline_older_timeline/` (84727NED, every municipality) does not cover (currently Groningen and
+  Friesland, 2016).
 - **Files** (SHA-256):
 {files}
 """

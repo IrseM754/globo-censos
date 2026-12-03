@@ -1,6 +1,6 @@
 r"""Download the Netherlands' population by nationality, country of birth and migration background on 1 January
-2001, 2006 and 2011, plus country of birth on 1 January 2016 and 2021 and migration background on 1 January 2016
-(CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84, Q108.4).
+2001, 2006 and 2011, plus nationality and country of birth on 1 January 2016 and 2021 and migration background on
+1 January 2016 (CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84, Q108.4, Q112.2).
 
 The current tables (85644NED nationality, 85458NED country of birth / origin) start in 2014 and 2022. Older years
 come from CBS's discontinued regional series, which publish every region of their own year (the Netherlands, the
@@ -8,8 +8,10 @@ come from CBS's discontinued regional series, which publish every region of thei
   84727NED  Bevolking; geslacht, leeftijd, nationaliteit, regio, 1 januari; 1995-2022
   70648ned  Bevolking op 1 januari; leeftijd, geboorteland en regio; 1996-2023
   37713     Bevolking; leeftijd, migratieachtergrond, geslacht, regio, 1 jan. 1996-2020
-Both sexes, all ages. Years per table (TABLES): nationality only 2001-2011 (2016 and 2021 come from 85644NED in
-nederland/cbs_statline_timeline); country of birth 2001-2021; migration background 2001-2016 (37713 ends in 2020;
+Both sexes, all ages. Years per table (TABLES): nationality and country of birth 2001-2021 (84727NED replaces the
+provincial 85644NED rows of nederland/cbs_statline_timeline for 2016 and 2021, Q112.2: it publishes every
+municipality, so municipal, COROP and provincial figures come from one table with the same categories in every
+year); migration background 2001-2016 (37713 ends in 2020;
 its successor herkomstland starts in 2022). For the municipal boundary changes since each year (mergers, border changes, name/code
 changes, all with their date) the per-municipality notes of
   70739ned  Gebieden; overzicht vanaf 1830
@@ -38,11 +40,11 @@ API = "https://opendata.cbs.nl/ODataApi/odata"
 FEED = "https://opendata.cbs.nl/ODataFeed/odata"
 HEADERS = {"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"}
 TOTAL_SEX, TOTAL_AGE = "T001038", "10000"
-# table -> (category dimension, extra fixed filter, value column, reference years). Years of config/timeline.yaml
-# that no other Netherlands source covers for the variable and that the table publishes.
+# table -> (category dimension, extra fixed filter, value column, reference years): years of config/timeline.yaml
+# that the table publishes (2016 and 2021 nationality: Q112.2, no longer taken from 85644NED).
 TABLES = {
     "84727NED": ("Nationaliteit", f"Geslacht eq '{TOTAL_SEX}' and Leeftijd eq '{TOTAL_AGE}'", "Bevolking_1",
-                 [2001, 2006, 2011]),
+                 [2001, 2006, 2011, 2016, 2021]),
     "70648ned": ("Geboorteland", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2001, 2006, 2011, 2016, 2021]),
     "37713": ("Migratieachtergrond", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2001, 2006, 2011, 2016]),
 }
@@ -82,7 +84,8 @@ SOURCE_MD = """# CBS StatLine — population by nationality, country of birth an
   both born in the Netherlands have a Dutch background (*Nederlandse achtergrond*). It was replaced in 2022 by
   *herkomstland* (used by the current table 85458NED), whose rule differs for persons born abroad to two parents
   born in the Netherlands.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); transform_cbs_netherlands_timeline_older.py.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; nationality 2016 and 2021 added for Q112.2, replacing
+  the provincial 85644NED rows of `../cbs_statline_timeline/`); transform_cbs_netherlands_timeline_older.py.
 - **Files** (SHA-256):
 {files}
 """

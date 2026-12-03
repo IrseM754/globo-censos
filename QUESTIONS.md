@@ -999,3 +999,16 @@ Añadidas etnicidad (vol. 1, tabla 7) y religión (tabla 10) del censo 2004 por 
 3. Lengua materna, lengua hablada y ciudadanía de 2004 solo a nivel nacional: omitidas. ¿Mostrar a nivel país? Recomendación: no.
 4. Cinco pueblos de Căușeni y uno de Dubăsari (bajo control de Transnistria) no se censaron; las cifras del raion se publican sin ellos y se muestran con la nota.
 5. «Țigani» → «Roma», como el precedente «Romi/Țigani».
+
+## Q117 — Línea temporal: Georgia, censo 2002 (no bloquea) · ABIERTA · 2026-12-03
+Añadidas etnicidad (vol. I, tabla 22, por región y distrito) y religión (tabla 29, por región) del censo 2002 de Geostat (PDF georgianos con capa de texto en codificación AcadNusx, decodificada); total 4 371 535, cuadra en todas las tablas. Regiones con dato: 7; municipios: 56 (solo etnicidad). Sin lengua materna (la tabla 23 solo separa «lengua de su etnia» / otras) ni ciudadanía por unidad.
+1. «no data» por cambios de límites: Tbilisi, Kvemo Kartli, Mtskheta-Mtianeti (ampliación de Tbilisi 2006), Batumi/Kobuleti/Khelvachauri (2011), Shida Kartli, Gori y Kareli (pueblos de la antigua óblast de Osetia del Sur). Para el resto de distritos no se ha podido comprobar en matsne que coincidan con los municipios de 2019. ¿Mantener los 56 municipios? Recomendación: sí.
+2. Oni (y Racha): no se censaron 28 pueblos de la antigua zona de Java; se deja con dato porque toda la población censada está fuera de esa zona. ¿Correcto?
+3. Religión: «სხვა სარწმუნოება» incluye «ninguna» (nacional 62 111 = 33 468 + 28 631): etiqueta «Other religion or none».
+4. Etnicidad: 10 grupos publicados; el resto como residual explícito «Other ethnicities (not listed separately)» (incluye los no declarados, si los hubo).
+5. Traducciones nuevas: მაჰმადიანური → «Muslim», სომხურ-გრიგორიანული → «Armenian Gregorian» (en 2014, «Armenian Apostolic»). ¿Aceptadas?
+
+## Q118 — Línea temporal: Países Bajos, nacionalidad municipal 2016 y 2021 (no bloquea) · ABIERTA · 2026-12-03
+Hecho lo recomendado en Q112.2: la nacionalidad 2016/2021 sale ahora de 84727NED por municipio, COROP y provincia (307/334 municipios con dato), con la misma regla de territorio sin cambios; se retiran de 85644NED (nederland/cbs_statline_timeline) las regiones y años que cubre la fuente municipal (el transform lo calcula, no está fijado a mano). Totales nacionales y provinciales idénticos a 85644NED.
+1. En 2016, Groningen (NL11) y Friesland (NL12) siguen saliendo de 85644NED (55 categorías frente a 34), porque una corrección de límite sin habitantes de 2021 (Het Hogeland/Schiermonnikoog) los excluye de la regla estricta. ¿Dejarlos así, pasarlos a «no data», o activar `IGNORE_EMPTY_CHANGES` (Q108.1)? Recomendación: activar IGNORE_EMPTY_CHANGES si se acepta Q108.1; mientras tanto, así.
+2. Utrecht y Holanda Meridional 2016 se reconstruyen sumando municipios en las fronteras de NUTS 2024 (Leerdam y Zederik en Utrecht), así que no coinciden con la fila provincial publicada de 2016. Es lo correcto para la geometría actual.

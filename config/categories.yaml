@@ -32359,6 +32359,60 @@ france/insee_rp_timeline:
   - en: United States
     original: États-Unis d'Amérique
     status: ok
+georgia/geostat_census2002_timeline:
+  ethnicity:
+  - en: Other ethnicities (not listed separately)
+    original: Other ethnicities (not listed separately)
+    status: ok
+  - en: Azerbaijanis
+    original: აზერბაიჯანელი
+    status: ok
+  - en: Abkhazians
+    original: აფხაზი
+    status: ok
+  - en: Greeks
+    original: ბერძენი
+    status: ok
+  - en: Yezidis
+    original: იეზიდი
+    status: ok
+  - en: Ossetians
+    original: ოსი
+    status: ok
+  - en: Russians
+    original: რუსი
+    status: ok
+  - en: Armenians
+    original: სომეხი
+    status: ok
+  - en: Ukrainians
+    original: უკრაინელი
+    status: ok
+  - en: Georgians
+    original: ქართველი
+    status: ok
+  - en: Kists
+    original: ქისტი
+    status: ok
+  religion:
+  - en: Judaism
+    original: იუდეური
+    status: ok
+  - en: Catholic
+    original: კათოლიკური
+    status: ok
+  - en: Orthodox
+    original: მართლმადიდებელი
+    status: ok
+  - en: Muslim
+    original: მაჰმადიანური
+    status: ok
+  - en: Armenian Gregorian
+    original: სომხურ-გრიგორიანული
+    status: ok
+  - en: Other religion or none
+    original: სხვა სარწმუნოება
+    status: ok
 georgia/geostat_census2014_timeline:
   ethnicity:
   - en: Not published (10 or fewer persons)

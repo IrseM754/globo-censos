@@ -5112,6 +5112,28 @@
    "États-Unis d'Amérique": "United States"
   }
  },
+ "georgia/geostat_census2002_timeline": {
+  "ethnicity": {
+   "აზერბაიჯანელი": "Azerbaijanis",
+   "აფხაზი": "Abkhazians",
+   "ბერძენი": "Greeks",
+   "იეზიდი": "Yezidis",
+   "ოსი": "Ossetians",
+   "რუსი": "Russians",
+   "სომეხი": "Armenians",
+   "უკრაინელი": "Ukrainians",
+   "ქართველი": "Georgians",
+   "ქისტი": "Kists"
+  },
+  "religion": {
+   "იუდეური": "Judaism",
+   "კათოლიკური": "Catholic",
+   "მართლმადიდებელი": "Orthodox",
+   "მაჰმადიანური": "Muslim",
+   "სომხურ-გრიგორიანული": "Armenian Gregorian",
+   "სხვა სარწმუნოება": "Other religion or none"
+  }
+ },
  "georgia/geostat_census2014_timeline": {
   "ethnicity": {
    "აზერბაიჯანელი": "Azerbaijanis",

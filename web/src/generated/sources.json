@@ -753,7 +753,7 @@
    "downloaded": "2026-12-03",
    "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0); the editions state «Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet». Source: Statistisches Bundesamt (Destatis).",
    "url": "https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000018",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/foreign_citizenship_country"
    ],
@@ -1082,7 +1082,7 @@
    "downloaded": "2026-12-03",
    "licence": "ELSTAT \"Copyright and reuse of data\" (https://www.statistics.gr/en/pneumatika-diakaiomata-kai-epanachresimopoiese-stoicheion, Copyright_Reuse_Policy_EN.pdf): the statistical data published on ELSTAT's website can be reused, for commercial and non-commercial purposes, without payment or written licence, provided the source is indicated and any modification of the data or text, including translation, is stated clearly to the end user, together with the fact that ELSTAT bears no responsibility for the result of the modification. The map shows the tables re-arranged (sex and age totals only, nomoi summed into NUTS 2 / NUTS 3 regions, Greek citizenship from Μ17 and foreign citizenships from Μ28 in one breakdown) and the category names translated into English by this project. Raw files are versioned.",
    "url": "https://www.statistics.gr/el/statistics/-/publication/SAM03/2001",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -1673,6 +1673,30 @@
    "boundary_versions": [
     "LAU2024",
     "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "georgia/geostat_census2002_timeline",
+   "title": "Geostat — 2002 First National General Population Census of Georgia: ethnicity and religion (timeline)",
+   "reference": "census of 17-24 January 2002 (permanent population; reference date 17 January 2002). Coverage: the territory under Georgian jurisdiction. In Abkhazia only the Kodori gorge (23 villages) was enumerated, in the former South Ossetian autonomous oblast only 19 villages of the Didi and Patara Liakhvi valleys and 83 villages of Akhalgori district (volume II, introduction).",
+   "downloaded": "2026-12-03",
+   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): Geostat allows downloading, using, adapting, modifying, creating derivative works of and sharing its statistical data for any purpose without prior permission; users should indicate Geostat as the source. Files versioned.",
+   "url": "https://www.geostat.ge/ka/modules/categories/877",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "religion/religion"
+   ],
+   "levels": [
+    "municipality",
+    "region"
+   ],
+   "years": [
+    "2002"
+   ],
+   "boundary_versions": [
+    "GEADM2019",
+    "GEMUN2019"
    ]
   },
   {
@@ -2544,7 +2568,7 @@
    "reference": "2004 (Population Census 2004; the census day is not stated on the results page). Population without the eastern raioane (Left Bank of the Dniester) and Bender municipality (footnote \"*) Fara raioanele de Est si mun. Bender\" of table 7). Table 7 also lists localities of Causeni raion (Chitcani, Meresenii, Zahorna, Cremenciug, Gisca) and of Dubasari raion (Roghi) where the census was not carried out (de facto under Transnistrian jurisdiction); the raion figures are those published, without these villages.",
    "downloaded": "2026-12-03",
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "religion/religion"
@@ -2713,12 +2737,10 @@
     "culture/citizenship_country"
    ],
    "levels": [
-    "NUTS0",
     "NUTS2"
    ],
    "years": [
-    "2016",
-    "2021"
+    "2016"
    ],
    "boundary_versions": [
     "NUTS2024"

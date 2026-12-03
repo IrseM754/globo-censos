@@ -1,0 +1,656 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GE11,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE12,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,ქართველი,351132.0,0.933821965022765,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,აფხაზი,1558.0,0.004143440704650866,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,ოსი,208.0,0.0005531679502999873,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,სომეხი,8848.0,0.023530913578145612,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,რუსი,9073.0,0.024129292370537424,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,542.0,0.00144142802433939,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,ბერძენი,2168.0,0.00576571209735756,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,1056.0,0.002808391132292243,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,ქისტი,8.0,2.1275690396153355e-05,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,იეზიდი,76.0,0.00020211905876345686,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),1347.0,0.0035822943704523214,georgia/geostat_census2002_timeline
+GE1511,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,19958.0,0.9967039552536956,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,15.0,0.0007491010787055533,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,2.0,9.988014382740711e-05,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,8.0,0.00039952057530962844,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,26.0,0.0012984418697562924,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,7.0,0.0003495805033959249,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,3.0,0.00014982021574111066,georgia/geostat_census2002_timeline
+GE1523,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),5.0,0.00024970035956851775,georgia/geostat_census2002_timeline
+GE1525,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,21796.0,0.9975286041189931,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,25.0,0.0011441647597254005,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,5.0,0.0002288329519450801,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,5.0,0.0002288329519450801,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,14.0,0.0006407322654462242,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1.0,4.576659038901602e-05,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,4.576659038901602e-05,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,2.0,9.153318077803204e-05,georgia/geostat_census2002_timeline
+GE1529,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),1.0,4.576659038901602e-05,georgia/geostat_census2002_timeline
+GE1532,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,33377.0,0.9984145976667663,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,23.0,0.0006880047861202512,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,4.0,0.00011965300628178283,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,5.0,0.00014956625785222854,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,12.0,0.0003589590188453485,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,3.0,8.973975471133713e-05,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,2.0,5.982650314089142e-05,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,2.0,5.982650314089142e-05,georgia/geostat_census2002_timeline
+GE1535,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),2.0,5.982650314089142e-05,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,ქართველი,138942.0,0.9692027595443543,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,აფხაზი,78.0,0.000544096207370411,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,ოსი,152.0,0.001060290045132083,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,სომეხი,2134.0,0.014885914186262268,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,რუსი,1558.0,0.010867972962603849,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,91.0,0.0006347789085988127,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,ბერძენი,49.0,0.00034180402770705304,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,194.0,0.0013532649260238425,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,ქისტი,2.0,1.3951184804369511e-05,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,იეზიდი,23.0,0.0001604386252502494,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),134.0,0.0009347293818927572,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,39868.0,0.9842249487742859,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,7.0,0.00017280963784037327,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,33.0,0.0008146740069617597,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,160.0,0.003949934579208532,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,345.0,0.008517046436418397,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,33.0,0.0008146740069617597,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,18.0,0.0004443676401609598,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,28.0,0.0006912385513614931,georgia/geostat_census2002_timeline
+GE2323,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),15.0,0.00037030636680079985,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,75142.0,0.9540629761300152,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,59.0,0.0007491112239715592,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,103.0,0.0013077704418486542,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,1944.0,0.024682579989842558,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,1133.0,0.014385474860335196,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,55.0,0.0006983240223463687,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,29.0,0.0003682072117826308,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,159.0,0.0020187912646013203,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,2.0,2.5393600812595227e-05,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,23.0,0.0002920264093448451,georgia/geostat_census2002_timeline
+GE2325,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),111.0,0.0014093448450990351,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,23932.0,0.9934412619344126,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,12.0,0.00049813200498132,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,16.0,0.0006641760066417601,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,30.0,0.0012453300124533001,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,80.0,0.0033208800332088003,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,3.0,0.00012453300124533,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,2.0,8.302200083022001e-05,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,7.0,0.00029057700290577,georgia/geostat_census2002_timeline
+GE2327,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),8.0,0.00033208800332088005,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,ქართველი,689490.0,0.9854559175377966,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,აფხაზი,388.0,0.0005545503140069691,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,ოსი,639.0,0.0009132929140475599,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,სომეხი,1890.0,0.00270128890070405,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,რუსი,4924.0,0.007037643675696689,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,274.0,0.0003916154279327565,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,ბერძენი,242.0,0.0003458793195610477,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,636.0,0.0009090051538877121,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,იეზიდი,56.0,8.003818965049038e-05,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),1127.0,0.0016107685667161187,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,181465.0,0.9758018982066518,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,92.0,0.0004947167477751189,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,245.0,0.0013174522087489582,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,613.0,0.003296319199849434,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,2223.0,0.011953862285914016,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,132.0,0.0007098109859382142,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,127.0,0.0006829242061678273,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,293.0,0.0015755652945446724,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,52.0,0.0002796225096120238,georgia/geostat_census2002_timeline
+GE2611,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),723.0,0.0038878283547979457,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,30656.0,0.9847102659642811,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,29.0,0.0009315174097391751,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,35.0,0.0011242451496852113,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,41.0,0.0013169728896312476,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,282.0,0.009058203777463704,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,6.0,0.00019272773994603623,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,10.0,0.0003212128999100604,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,40.0,0.0012848515996402416,georgia/geostat_census2002_timeline
+GE2636,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),33.0,0.0010600025697031993,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,72885.0,0.9864120505081947,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,48.0,0.0006496230832735589,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,58.0,0.0007849612256222171,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,130.0,0.0017593958505325556,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,576.0,0.007795476999282708,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,55.0,0.0007443597829176197,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,16.0,0.000216541027757853,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,73.0,0.0009879684391452042,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,2.0,2.7067628469731626e-05,georgia/geostat_census2002_timeline
+GE2638,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),46.0,0.0006225554548038274,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,55802.0,0.9904332546458174,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,17.0,0.00030173408352709394,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,22.0,0.00039047940221153334,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,217.0,0.0038515468309046697,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,190.0,0.003372322110008697,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,10.0,0.0001774906373688788,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,40.0,0.0007099625494755152,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,20.0,0.0003549812747377576,georgia/geostat_census2002_timeline
+GE2640,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),23.0,0.00040822846594842124,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,29073.0,0.9944586967675731,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,7.0,0.00023943902856165555,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,10.0,0.0003420557550880794,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,22.0,0.0007525226611937746,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,91.0,0.0031127073713015222,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,5.0,0.0001710278775440397,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,3.4205575508807936e-05,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,7.0,0.00023943902856165555,georgia/geostat_census2002_timeline
+GE2623,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),19.0,0.0006499059346673508,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,34279.0,0.9946320798514392,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,24.0,0.0006963788300835655,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,13.0,0.00037720519962859797,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,8.0,0.00023212627669452182,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,96.0,0.002785515320334262,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,18.0,0.0005222841225626741,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,9.0,0.00026114206128133706,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,9.0,0.00026114206128133706,georgia/geostat_census2002_timeline
+GE2627,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),8.0,0.00023212627669452182,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,75412.0,0.9895549023724544,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,53.0,0.0006954650430401008,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,56.0,0.0007348309888725593,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,141.0,0.001850199454125551,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,370.0,0.004855133319336552,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,7.0,9.185387360906991e-05,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,6.0,7.873189166491708e-05,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,72.0,0.0009447826999790048,georgia/geostat_census2002_timeline
+GE2629,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),91.0,0.0011941003569179089,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,45220.0,0.9939335326182521,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,29.0,0.0006374186741691577,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,13.0,0.0002857394056620362,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,38.0,0.0008352382627044135,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,150.0,0.003296993142254264,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,4.0,8.791981712678038e-05,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,2.1979954281695095e-05,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,15.0,0.0003296993142254264,georgia/geostat_census2002_timeline
+GE2631,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),26.0,0.0005714788113240724,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,58883.0,0.973981077147016,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,33.0,0.0005458515283842794,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,39.0,0.0006450972608177849,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,615.0,0.0101726875744343,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,635.0,0.010503506682545984,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,24.0,0.0003969829297340214,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,22.0,0.000363901018922853,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,80.0,0.001323276432446738,georgia/geostat_census2002_timeline
+GE2633,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),125.0,0.002067619425698028,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,46591.0,0.9945566323698929,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,11.0,0.00023481193698501472,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,117.0,0.0024975451479315202,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,20.0,0.0004269307945182086,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,84.0,0.0017931093369764762,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,5.0,0.00010673269862955215,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,8.0,0.00017077231780728344,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,1.0,2.134653972591043e-05,georgia/geostat_census2002_timeline
+GE2635,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),9.0,0.00019211885753319386,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,27728.0,0.9943697328312713,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,7.0,0.0002510310202617895,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,22.0,0.0007889546351084812,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,20.0,0.0007172314864622557,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,85.0,0.0030482338174645865,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,8.0,0.00028689259458490227,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,2.0,7.172314864622557e-05,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,5.0,0.00017930787161556393,georgia/geostat_census2002_timeline
+GE2642,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),8.0,0.00028689259458490227,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,31496.0,0.9920312450785852,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,38.0,0.0011968880909634949,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,9.0,0.00028347349522819614,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,25.0,0.0007874263756338782,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,142.0,0.004472581813600428,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,5.0,0.00015748527512677565,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,3.0,9.44911650760654e-05,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,14.0,0.0004409587703549718,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,1.0,3.149705502535513e-05,georgia/geostat_census2002_timeline
+GE2644,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),16.0,0.0005039528804056821,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,ქართველი,341503.0,0.8386986654616363,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,აფხაზი,175.0,0.00042978324189183213,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,ოსი,6109.0,0.015003118998384015,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,სომეხი,3789.0,0.009305421163018012,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,რუსი,3844.0,0.009440495896184016,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,40036.0,0.09832458212789368,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,ბერძენი,285.0,0.0006999327082238409,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,222.0,0.0005452107411427813,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,ქისტი,6997.0,0.01718396196295514,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,იეზიდი,495.0,0.0012156725984940396,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),3727.0,0.009153155100176334,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,31237.0,0.7501500924569535,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,10.0,0.00024014793112557336,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,1961.0,0.04709300929372493,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,100.0,0.0024014793112557336,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,134.0,0.003217982277082683,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,152.0,0.003650248553108715,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,6.0,0.00014408875867534402,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,6.0,0.00014408875867534402,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,6928.0,0.16637448668379723,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,2.0,4.802958622511467e-05,georgia/geostat_census2002_timeline
+GE2924,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),1105.0,0.026536346389375857,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,71148.0,0.979757085020243,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,32.0,0.0004406620947974331,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,463.0,0.006375829684100361,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,484.0,0.006665014183811177,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,350.0,0.004819741661846925,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,58.0,0.0007987000468203476,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,16.0,0.00022033104739871656,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,36.0,0.0004957448566471123,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,6.0,8.262414277451872e-05,georgia/geostat_census2002_timeline
+GE2926,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),25.0,0.00034426726156049466,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,27441.0,0.8906234786277628,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,8.0,0.0002596475284800883,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,102.0,0.0033105059881211258,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,1286.0,0.04173834020317419,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,701.0,0.022751614683067734,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1019.0,0.03307260394015125,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,153.0,0.004965758982181688,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,21.0,0.0006815747622602317,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,6.0,0.00019473564636006622,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,5.0,0.00016227970530005519,georgia/geostat_census2002_timeline
+GE2928,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),69.0,0.0022394599331407613,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,60370.0,0.8552324016489822,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,38.0,0.0005383275014520676,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,412.0,0.005836603436796101,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,460.0,0.00651659607020924,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,381.0,0.005397441527716783,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,8373.0,0.11861621499100426,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,20.0,0.00028333026392214086,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,63.0,0.0008924903313547437,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,58.0,0.0008216577653742084,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,357.0,0.005057445211010214,georgia/geostat_census2002_timeline
+GE2930,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),57.0,0.0008074912521781015,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,35376.0,0.6927505581012807,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,15.0,0.0002937375161555634,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,2239.0,0.04384521991148709,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,561.0,0.01098578310421807,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,1204.0,0.023577331296753223,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,11392.0,0.2230838522696119,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,16.0,0.00031332001723260094,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,48.0,0.0009399600516978028,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,25.0,0.000489562526925939,georgia/geostat_census2002_timeline
+GE2932,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),190.0,0.0037206752046371363,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,39409.0,0.6655576572316423,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,21.0,0.00035465783962710263,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,125.0,0.002111058569208944,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,231.0,0.003901236235898129,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,377.0,0.006366952644734175,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,18907.0,0.31931027494426806,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,27.0,0.00045598865094913194,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,21.0,0.00035465783962710263,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,4.0,6.755387421468622e-05,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,33.0,0.0005573194622711613,georgia/geostat_census2002_timeline
+GE2934,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),57.0,0.0009626427075592785,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,42226.0,0.9687750934911785,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,26.0,0.0005965081331589695,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,45.0,0.0010324179227751394,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,419.0,0.009612957992061853,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,539.0,0.012366072452795559,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,118.0,0.0027072292197214765,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,16.0,0.00036708192809782733,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,15.0,0.00034413930759171315,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,60.0,0.0013765572303668526,georgia/geostat_census2002_timeline
+GE2936,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),123.0,0.0028219423222520476,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,34296.0,0.9107228211800945,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,25.0,0.0006638695629082798,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,762.0,0.02023474427744437,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,248.0,0.006585586064050135,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,158.0,0.004195655637580328,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,17.0,0.00045143130277763025,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,31.0,0.0008231982580062669,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,12.0,0.0003186573901959743,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,1.0,2.6554782516331192e-05,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,7.0,0.00018588347761431834,georgia/geostat_census2002_timeline
+GE2938,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),2101.0,0.05579159806681183,georgia/geostat_census2002_timeline
+GE32,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,32229.0,0.958169818052087,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,31.0,0.0009216315852063266,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,1167.0,0.03469496967534784,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,43.0,0.001278392198834582,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,103.0,0.003062195266975859,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,5.0,0.00014865025567843977,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,19.0,0.0005648709715780711,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,18.0,0.0005351409204423831,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,3.0,8.919015340706386e-05,georgia/geostat_census2002_timeline
+GE3225,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),18.0,0.0005351409204423831,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,13777.0,0.9830883402311974,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,3.0,0.00021407164264307122,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,147.0,0.01048951048951049,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,20.0,0.0014271442842871413,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,37.0,0.002640216925931212,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,4.0,0.0002854288568574283,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,13.0,0.0009276437847866419,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,6.0,0.00042814328528614244,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,1.0,7.135721421435707e-05,georgia/geostat_census2002_timeline
+GE3227,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),6.0,0.00042814328528614244,georgia/geostat_census2002_timeline
+GE3229,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,5142.0,0.9773807260977001,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,89.0,0.016916935943736933,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,5.0,0.0009503896597605018,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,14.0,0.002661091047329405,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1.0,0.00019007793195210037,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,5.0,0.0009503896597605018,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,1.0,0.00019007793195210037,georgia/geostat_census2002_timeline
+GE3231,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),4.0,0.0007603117278084015,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,ქართველი,50565.0,0.9920736133728345,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,აფხაზი,36.0,0.0007063116796484138,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,ოსი,121.0,0.002373992034373835,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,სომეხი,28.0,0.0005493535286154329,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,რუსი,109.0,0.002138554807824364,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,47.0,0.0009221291373187624,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,ბერძენი,8.0,0.00015695815103298084,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,16.0,0.0003139163020659617,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),39.0,0.0007651709862857816,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,15991.0,0.9945270228248025,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,10.0,0.0006219292244542571,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,6.0,0.00037315753467255427,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,9.0,0.0005597363020088314,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,46.0,0.0028608744324895826,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,3.0,0.00018657876733627713,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,8.0,0.0004975433795634057,georgia/geostat_census2002_timeline
+GE3523,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),6.0,0.00037315753467255427,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,9093.0,0.9801660019402825,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,7.0,0.0007545542740109949,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,108.0,0.011641694513312493,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,13.0,0.0014013150803061335,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,19.0,0.002048075886601272,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,4.0,0.00043117387086342567,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,0.00010779346771585642,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,2.0,0.00021558693543171284,georgia/geostat_census2002_timeline
+GE3529,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),30.0,0.0032338040314756926,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,16539.0,0.9950066177355312,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,10.0,0.0006016123210203345,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,5.0,0.00030080616051016726,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,6.0,0.0003609673926122007,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,29.0,0.00174467573095897,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,22.0,0.0013235471062447359,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,4.0,0.0002406449284081338,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,4.0,0.0002406449284081338,georgia/geostat_census2002_timeline
+GE3531,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),3.0,0.00018048369630610034,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,8942.0,0.9945501056612168,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,9.0,0.001001001001001001,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,2.0,0.00022244466688911134,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,15.0,0.001668335001668335,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,21.0,0.002335669002335669,georgia/geostat_census2002_timeline
+GE3526,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,2.0,0.00022244466688911134,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,ქართველი,459614.0,0.9860845312164771,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,აფხაზი,423.0,0.0009075305728384466,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,ოსი,163.0,0.0003497103625831367,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,სომეხი,476.0,0.0010212400772366445,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,რუსი,4163.0,0.008931559751126368,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,142.0,0.0003046556532932847,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,ბერძენი,86.0,0.00018450976185367947,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,528.0,0.0011328041192877065,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,იეზიდი,2.0,4.290924694271615e-06,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),503.0,0.0010791675606093114,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,166039.0,0.9897412970910825,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,172.0,0.0010252742012398664,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,44.0,0.00026227944682880304,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,90.0,0.000536480686695279,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,1142.0,0.006807343824511206,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,47.0,0.00028016213638531236,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,13.0,7.749165474487363e-05,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,109.0,0.0006497377205531712,georgia/geostat_census2002_timeline
+GE3825,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),104.0,0.000619933237958989,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,28474.0,0.9918835127320863,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,32.0,0.0011147106977392274,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,14.0,0.000487685930260912,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,11.0,0.0003831818023478594,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,124.0,0.004319503953739506,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,10.0,0.00034834709304350854,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,15.0,0.0005225206395652628,georgia/geostat_census2002_timeline
+GE3823,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),27.0,0.0009405371512174731,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,44399.0,0.9948909852779707,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,37.0,0.0008290944943643982,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,8.0,0.00017926367445716718,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,16.0,0.00035852734891433436,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,131.0,0.0029354426692361126,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,8.0,0.00017926367445716718,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,6.0,0.0001344477558428754,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,14.0,0.00031371143030004255,georgia/geostat_census2002_timeline
+GE3828,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),8.0,0.00017926367445716718,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,51532.0,0.9888701258827142,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,36.0,0.0006908197727970525,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,19.0,0.0003645993245317777,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,92.0,0.0017654283082591342,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,263.0,0.005046822229045134,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,10.0,0.00019189438133251457,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,5.0,9.594719066625729e-05,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,41.0,0.0007867669634633098,georgia/geostat_census2002_timeline
+GE3832,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),114.0,0.0021875959471906663,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,29895.0,0.9923980879033328,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,36.0,0.001195060416943301,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,2.0,6.639224538573895e-05,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,30.0,0.0009958836807860841,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,127.0,0.004215907581994423,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1.0,3.3196122692869474e-05,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,3.3196122692869474e-05,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,20.0,0.0006639224538573894,georgia/geostat_census2002_timeline
+GE3834,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),12.0,0.00039835347231443366,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,39764.0,0.9908055714748462,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,42.0,0.001046520319936212,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,5.0,0.00012458575237335858,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,26.0,0.0006478459123414646,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,224.0,0.005581441706326465,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,7.0,0.00017442005332270202,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,7.0,0.00017442005332270202,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,42.0,0.001046520319936212,georgia/geostat_census2002_timeline
+GE3836,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),16.0,0.00039867440759474746,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,40929.0,0.992458777885548,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,29.0,0.0007032007759456838,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,6.0,0.0001454898157129001,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,6.0,0.0001454898157129001,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,216.0,0.0052376333656644035,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,16.0,0.0003879728419010669,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1.0,2.4248302618816682e-05,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,21.0,0.0005092143549951504,georgia/geostat_census2002_timeline
+GE3838,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),16.0,0.0003879728419010669,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,14168.0,0.9943851768669287,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,12.0,0.0008422234699606962,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,3.0,0.00021055586749017406,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,11.0,0.0007720381807973049,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,52.0,0.0036496350364963502,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,1.0,7.018528916339136e-05,georgia/geostat_census2002_timeline
+GE3830,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),1.0,7.018528916339136e-05,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,44414.0,0.9419924070499904,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,27.0,0.0005726526543510997,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,62.0,0.0013149801692506735,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,194.0,0.0041146153683004946,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,1884.0,0.03995842965916562,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,43.0,0.0009120023754480476,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,53.0,0.0011240959511336402,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,265.0,0.005620479755668201,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,2.0,4.2418715137118495e-05,georgia/geostat_census2002_timeline
+GE3814,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),205.0,0.004347918301554646,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,ქართველი,89995.0,0.4335061031416488,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,აფხაზი,42.0,0.0002023140878043141,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,ოსი,822.0,0.0039595757184558615,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,სომეხი,113347.0,0.5459927359608474,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,რუსი,2230.0,0.010741914661990964,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,აზერბაიჯანელი,59.0,0.00028420312334415554,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,ბერძენი,740.0,0.0035645815470283916,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,უკრაინელი,162.0,0.000780354338673783,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,იეზიდი,1.0,4.817002090578908e-06,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,culture,ethnicity,Other ethnicities (not listed separately),200.0,0.0009634004181157815,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,19860.0,0.9570161912104858,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,13.0,0.0006264456437933693,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,28.0,0.0013492675404780262,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,698.0,0.033635312259059365,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,101.0,0.004867000771010023,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,17.0,0.0008191981495759444,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,7.0,0.00033731688511950655,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,20.0,0.0009637625289128759,georgia/geostat_census2002_timeline
+GE4123,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),8.0,0.00038550501156515033,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,10671.0,0.8202152190622598,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,4.0,0.00030745580322828596,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,9.0,0.0006917755572636434,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,2273.0,0.17471176018447349,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,34.0,0.0026133743274404306,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,8.0,0.0006149116064565719,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,5.0,0.0003843197540353574,georgia/geostat_census2002_timeline
+GE4125,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),6.0,0.0004611837048424289,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,3214.0,0.052710127101271015,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,3.0,4.920049200492005e-05,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,10.0,0.00016400164001640017,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,57516.0,0.9432718327183272,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,157.0,0.0025748257482574827,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,3.0,4.920049200492005e-05,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,51.0,0.0008364083640836408,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,14.0,0.00022960229602296024,georgia/geostat_census2002_timeline
+GE4127,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),7.0,0.00011480114801148012,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,28473.0,0.6171803875666536,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,12.0,0.00026011184809468074,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,52.0,0.0011271513417436163,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,16879.0,0.36586899033250964,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,410.0,0.008887154809901592,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,13.0,0.0002817878354359041,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,129.0,0.002796202367017818,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,42.0,0.0009103914683313824,georgia/geostat_census2002_timeline
+GE4129,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),124.0,0.0026878224303117006,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,27301.0,0.8420516932946764,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,10.0,0.00030843254580223303,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,719.0,0.022176300043180556,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,3124.0,0.09635432730861761,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,585.0,0.018043303929430633,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,24.0,0.0007402381099253593,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,540.0,0.016655357473320583,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,75.0,0.002313244093516748,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,1.0,3.0843254580223306e-05,georgia/geostat_census2002_timeline
+GE4131,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),43.0,0.001326259946949602,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,476.0,0.013875528348637225,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,4.0,0.00011660107855997668,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,32857.0,0.9577904095612885,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,943.0,0.027488704270514502,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,2.0,5.830053927998834e-05,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,5.0,0.00014575134819997084,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,6.0,0.00017490161783996502,georgia/geostat_census2002_timeline
+GE4133,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),12.0,0.00034980323567993004,georgia/geostat_census2002_timeline
+GE44,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,102151.0,0.8777065576024196,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,44.0,0.00037805883970305196,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,1410.0,0.012115067363211439,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,2809.0,0.024135620016497113,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,3563.0,0.03061417376959032,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,4993.0,0.04290108605993951,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,257.0,0.002208207313720099,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,395.0,0.00339393731097058,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,15.0,0.00012888369535331317,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,293.0,0.0025175281825680507,georgia/geostat_census2002_timeline
+GE4411,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),454.0,0.0039008798460269454,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,19926.0,0.268179432309121,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,35.0,0.0004710569171343589,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,80.0,0.0010767015248785345,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,4316.0,0.05808804726719694,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,414.0,0.0055719303912464165,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,49026.0,0.659829611983688,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,438.0,0.005894940848709977,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,14.0,0.00018842276685374356,georgia/geostat_census2002_timeline
+GE4424,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),52.0,0.0006998559911710475,georgia/geostat_census2002_timeline
+GE4426,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,8759.0,0.3124420346721838,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,9.0,0.0003210387386744667,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,12.0,0.00042805165156595563,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,147.0,0.005243632731682956,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,156.0,0.005564671470357423,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,18716.0,0.6676178925590355,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,218.0,0.007776271670114861,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,7.0,0.00024969679674680746,georgia/geostat_census2002_timeline
+GE4428,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),10.0,0.00035670970963829634,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,9503.0,0.08038334982786476,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,29.0,0.0002453032879099314,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,47.0,0.00039756050109540604,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,9329.0,0.07891153010040518,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,523.0,0.0044239179164446245,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,98245.0,0.8310283283003865,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,396.0,0.0033496586900804426,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,29.0,0.0002453032879099314,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,1.0,8.458734065859704e-06,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,6.0,5.075240439515822e-05,georgia/geostat_census2002_timeline
+GE4432,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),113.0,0.0009558369494421465,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,18769.0,0.7402776682180326,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,16.0,0.0006310641318924035,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,205.0,0.00808550918987142,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,2632.0,0.10381004969630038,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,689.0,0.027175199179616628,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1641.0,0.06472351502721464,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,1281.0,0.05052457205963556,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,14.0,0.0005521811154058532,georgia/geostat_census2002_timeline
+GE4430,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),107.0,0.0042202413820304485,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,2510.0,0.12016468785905783,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,2.0,9.574875526618154e-05,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,18.0,0.0008617387973956338,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,11484.0,0.5497893527384144,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,125.0,0.005984297204136346,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,1992.0,0.09536576024511681,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,4589.0,0.21969551895825354,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,3.0,0.00014362313289927232,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,2.0,9.574875526618154e-05,georgia/geostat_census2002_timeline
+GE4434,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),163.0,0.007803523554193796,georgia/geostat_census2002_timeline
+GE47,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE4724,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,44162.0,0.84573989313825,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,13.0,0.0002489610663193979,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,3479.0,0.06662581151732194,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,254.0,0.004864316218855928,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,271.0,0.005189880690196679,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,3962.0,0.07587567267365035,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,27.0,0.0005170729838941341,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,35.0,0.0006702797939368405,georgia/geostat_census2002_timeline
+GE4726,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),14.0,0.0002681119175747362,georgia/geostat_census2002_timeline
+GE4728,municipality,GEMUN2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,ქართველი,60670.0,0.9674075963899608,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,აფხაზი,21.0,0.00033485346174697835,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,ოსი,744.0,0.011863379787607233,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,სომეხი,753.0,0.012006888414070223,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,რუსი,322.0,0.0051344197467870015,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,აზერბაიჯანელი,16.0,0.00025512644704531683,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,ბერძენი,42.0,0.0006697069234939567,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,უკრაინელი,46.0,0.0007334885352552859,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,ქისტი,3.0,4.7836208820996906e-05,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,იეზიდი,1.0,1.5945402940332302e-05,georgia/geostat_census2002_timeline
+GE4731,municipality,GEMUN2019,2002,culture,ethnicity,Other ethnicities (not listed separately),96.0,0.001530758682271901,georgia/geostat_census2002_timeline
+GE11,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE12,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,240552.0,0.6397387345219352,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,კათოლიკური,683.0,0.0018164120675715927,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,3162.0,0.008409216629079614,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,იუდეური,161.0,0.0004281732692225863,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,მაჰმადიანური,115161.0,0.30626622271392706,georgia/geostat_census2002_timeline
+GE15,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,16297.0,0.0433412407982639,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,127217.0,0.8874139386287381,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,კათოლიკური,724.0,0.005050328899181763,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,341.0,0.0023786770091450016,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,იუდეური,13.0,9.068270122840183e-05,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,მაჰმადიანური,13736.0,0.09581673723640981,georgia/geostat_census2002_timeline
+GE23,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,1326.0,0.009249635525296986,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,693462.0,0.991132911989435,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,კათოლიკური,478.0,0.0006831831188024,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,591.0,0.0008446887514899967,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,იუდეური,365.0,0.0005216774861148034,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,მაჰმადიანური,1549.0,0.0022139134958680286,georgia/geostat_census2002_timeline
+GE26,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,3221.0,0.004603625158289813,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,350126.0,0.8598759277178264,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,კათოლიკური,737.0,0.0018100014244244588,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,1146.0,0.002814466258331655,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,იუდეური,73.0,0.00017928100947487856,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,მაჰმადიანური,51256.0,0.12587982769375858,georgia/geostat_census2002_timeline
+GE29,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,3844.0,0.009440495896184016,georgia/geostat_census2002_timeline
+GE32,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,50670.0,0.9941336891051423,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,კათოლიკური,3.0,5.8859306637367814e-05,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,6.0,0.00011771861327473563,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,იუდეური,32.0,0.0006278326041319233,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,მაჰმადიანური,75.0,0.0014714826659341952,georgia/geostat_census2002_timeline
+GE35,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,183.0,0.0035904177048794363,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,462435.0,0.9921368804977473,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,კათოლიკური,64.0,0.0001373095902166917,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,190.0,0.0004076378459558035,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,იუდეური,51.0,0.0001094185797039262,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,მაჰმადიანური,1015.0,0.0021776442823428447,georgia/geostat_census2002_timeline
+GE38,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,2345.0,0.0050311092040334696,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,მართლმადიდებელი,85011.0,0.4094981647222035,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,კათოლიკური,27871.0,0.13425466526652471,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,სომხურ-გრიგორიანული,87827.0,0.4230628426092737,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,იუდეური,69.0,0.00033237314424994463,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,მაჰმადიანური,5859.0,0.028222815248701818,georgia/geostat_census2002_timeline
+GE41,region,GEADM2019,2002,religion,religion,სხვა სარწმუნოება,961.0,0.00462913900904633,georgia/geostat_census2002_timeline
+GE44,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE47,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE48,region,GEADM2019,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE48,region,GEADM2019,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline

@@ -1,5 +1,5 @@
 r"""Netherlands, CBS StatLine 1 January 2001-2021 (download_cbs_netherlands_timeline_older.py) -> common format, for
-the timeline (QUESTIONS.md Q84, Q108.4).
+the timeline (QUESTIONS.md Q84, Q108.4, Q112.2).
 
 Reads   data/raw/nederland/cbs_statline_older_timeline/*.json
 Writes  <out-dir>/nederland_cbs_statline_older_timeline.{csv|parquet} (parquet when the CSV would exceed 20 MB) and
@@ -9,7 +9,8 @@ Variables (layer culture), as published by CBS's discontinued regional series, a
 years of config/timeline.yaml that no other Netherlands source covers for the variable):
   citizenship_country  84727NED Nationaliteit (same variable as 85644NED in nederland/cbs_statline and
                        nederland/cbs_statline_timeline; the older table lists fewer single nationalities).
-                       2001, 2006, 2011 (2016 and 2021: 85644NED, nederland/cbs_statline_timeline).
+                       2001, 2006, 2011, 2016, 2021 (2016 and 2021 replace the provincial 85644NED rows of
+                       nederland/cbs_statline_timeline, Q112.2: same categories in every year and municipal data).
   country_of_birth     70648ned Geboorteland ("Nederland" = born in the Netherlands, as in 85458NED).
                        2001, 2006, 2011, 2016, 2021.
   country_of_origin    37713 Migratieachtergrond: CBS's migration background until 2022, the predecessor of
@@ -78,7 +79,7 @@ IGNORE_EMPTY_CHANGES = False
 SPECS = {
     "citizenship_country": dict(
         table="84727NED", dim="Nationaliteit", col="Bevolking_1", total="T001059", leaf_groups={6, 7, 8, 9},
-        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"), years=[2001, 2006, 2011],
+        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"), years=[2001, 2006, 2011, 2016, 2021],
         continent={6: "NAT9269", 7: "NAT9270", 8: "NAT9271", 9: "NAT9272"}),
     "country_of_birth": dict(
         table="70648ned", dim="Geboorteland", col="MannenEnVrouwen_1", total="T001175", leaf_groups={4, 6, 7, 8, 9, 10},
@@ -200,9 +201,49 @@ def groups(year: int, old: set[str], new: set[str], links) -> list[tuple[set[str
     return out
 
 
-def transform() -> tuple[pd.DataFrame, dict]:
+def lau_catalogue() -> pd.DataFrame:
+    """Dutch municipalities of LAU 2024 (index GMxxxx) with their NUTS 2024 region (column nuts3)."""
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
-    lau = lau[lau["lau_id"].str.startswith("NL_")].assign(gm=lambda d: d["lau_id"].str[3:]).set_index("gm")
+    return lau[lau["lau_id"].str.startswith("NL_")].assign(gm=lambda d: d["lau_id"].str[3:]).set_index("gm")
+
+
+def year_levels(data: dict[str, dict[str, float]], year: int, lau: pd.DataFrame, links
+                ) -> list[tuple[str, str, dict[str, pd.Series]]]:
+    """[(level, boundary_version, {region_id: leaf counts})] for the regions with data in one year (module doc)."""
+    old = {k for k in data if k.startswith("GM")}
+    comps = groups(year, old, set(lau.index), links)
+    frame = pd.DataFrame({k: data[k] for k in old}).T
+    gsum = [frame.loc[sorted(o)].sum() for o, _n in comps]
+    lau_series = {lau.loc[next(iter(n)), "lau_id"]: s for (o, n), s in zip(comps, gsum) if len(n) == 1}
+    levels = [("NUTS0", "NUTS2024", {"NL": pd.Series(data["NL01"])}), ("LAU", "LAU2024", lau_series)]
+    for level, width in (("NUTS3", 5), ("NUTS2", 4)):
+        region_of = lau["nuts3"].str[:width]
+        series: dict[str, pd.Series] = {}
+        ok: dict[str, bool] = {}
+        for (o, n), s in zip(comps, gsum):
+            regs = set(region_of.loc[sorted(n)])
+            for r in regs:
+                ok[r] = ok.get(r, True) and len(regs) == 1
+            if len(regs) == 1:
+                r = regs.pop()
+                series[r] = series.get(r, 0.0) + s
+        levels.append((level, "NUTS2024", {r: s for r, s in series.items() if ok[r]}))
+    return levels
+
+
+def regions_with_data(variable: str) -> dict[int, set[str]]:
+    """{year: region_ids with data} of one variable, all levels (used by transform_cbs_netherlands_timeline.py to
+    leave out what this source already covers)."""
+    spec = SPECS[variable]
+    leaves, _nl, _en = labels(spec)
+    lau, links = lau_catalogue(), change_links()
+    return {year: {rid for _lv, _bv, series in year_levels(counts(spec, year, leaves), year, lau, links)
+                   for rid in series}
+            for year in spec["years"]}
+
+
+def transform() -> tuple[pd.DataFrame, dict]:
+    lau = lau_catalogue()
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
     links = change_links()
@@ -213,23 +254,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
         for year in spec["years"]:
             data = counts(spec, year, leaves)
             old = {k for k in data if k.startswith("GM")}
-            comps = groups(year, old, set(lau.index), links)
-            frame = pd.DataFrame({k: data[k] for k in old}).T
-            gsum = [frame.loc[sorted(o)].sum() for o, _n in comps]
-            lau_series = {lau.loc[next(iter(n)), "lau_id"]: s for (o, n), s in zip(comps, gsum) if len(n) == 1}
-            levels = [("NUTS0", "NUTS2024", {"NL": pd.Series(data["NL01"])}), ("LAU", "LAU2024", lau_series)]
-            for level, width in (("NUTS3", 5), ("NUTS2", 4)):
-                region_of = lau["nuts3"].str[:width]
-                series: dict[str, pd.Series] = {}
-                ok: dict[str, bool] = {}
-                for (o, n), s in zip(comps, gsum):
-                    regs = set(region_of.loc[sorted(n)])
-                    for r in regs:
-                        ok[r] = ok.get(r, True) and len(regs) == 1
-                    if len(regs) == 1:
-                        r = regs.pop()
-                        series[r] = series.get(r, 0.0) + s
-                levels.append((level, "NUTS2024", {r: s for r, s in series.items() if ok[r]}))
+            levels = year_levels(data, year, lau, links)
             stats = {}
             for level, bv, series in levels:
                 stats[level] = len(series)

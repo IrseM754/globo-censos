@@ -47,6 +47,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "severna_makedonija/makstat_census2002", note: "note.makstat2002" },
   { source: "hrvatska/dzs_census2001", note: "note.dzs2001" },
   { source: "balgariya/nsi_census2001", note: "note.nsi2001" },
+  { source: "georgia/geostat_census2002_timeline", note: "note.geostat2002" },
   { source: "moldova/bns_census2004_timeline", note: "note.bns2004" },
   { source: "russia/rosstat_vpn2002_timeline", note: "note.rosstat_vpn2002" },
   { source: "cyprus/cystat_census2001_timeline", note: "note.cystat2001" },
