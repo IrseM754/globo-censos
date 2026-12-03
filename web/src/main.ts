@@ -1236,6 +1236,18 @@ function buildTopBar(): void {
   topBar.replaceChildren();
   const brand = el("div", undefined, "brand");
   brand.append(el("span", undefined, "brand-mark"), el("h1", t("app.title")));
+  // Work-in-progress notice: a badge in the top-right corner; where the top bar reaches that corner
+  // (narrower screens) the badge is hidden and this compact tag next to the title takes over (style.css).
+  const wipTag = el("span", t("wip.badge"), "wip-tag");
+  wipTag.title = t("wip.help");
+  brand.append(wipTag);
+  if (!document.getElementById("wip-badge")) {
+    const badge = el("div", t("wip.badge"), "glass");
+    badge.id = "wip-badge";
+    badge.title = t("wip.help");
+    badge.setAttribute("role", "note");
+    document.body.append(badge);
+  }
   const current = el("div", undefined, "current-mode");
   current.setAttribute("aria-live", "polite");
   current.append(el("span", t("controls.current"), "current-label"));
