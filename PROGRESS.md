@@ -1563,3 +1563,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sesión interactiva trabajando a la vez (línea temporal Q84 fase 2 y Portugal/Luxemburgo; ficheros de `pipeline/` modificados hasta las 01:34): sus cambios sin commit no se tocan; este commit lleva solo esta entrada.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-03 02:05 → 02:12 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q85–Q104 siguen ABIERTAS; solo Q86 bloquea, Gales escolar). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75); `data/raw/malta/nso_census_timeline/` es de la línea temporal de la sesión interactiva (Q102), no la descarga manual de Q74.
+- Sesión interactiva trabajando a la vez (línea temporal Q84 fase 2: Irlanda, Austria, Suiza, Italia, Luxemburgo; ficheros de `config/` modificados hasta las 01:39): sus cambios sin commit no se tocan; este commit lleva solo esta entrada.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
