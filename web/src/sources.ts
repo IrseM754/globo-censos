@@ -137,7 +137,14 @@ const main = document.getElementById("page")!;
 const header = el("header");
 const back = el("a", t("nav.map"), "back");
 back.href = "./";
-header.append(back, el("h1", t("about.title")), el("p", t("about.intro"), "intro"));
+// Work-in-progress notice, as on the map page: fixed in the top-right corner on wide screens, at the right of
+// the back link's row where the text column reaches that corner (sources.css).
+const wip = el("span", t("wip.badge"), "wip-badge");
+wip.title = t("wip.help");
+wip.setAttribute("role", "note");
+const headRow = el("div", undefined, "head-row");
+headRow.append(back, wip);
+header.append(headRow, el("h1", t("about.title")), el("p", t("about.intro"), "intro"));
 
 const pct = (x: number) => formatPercent(x);
 main.append(

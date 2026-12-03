@@ -32,3 +32,14 @@ dl.gaps { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; 
 dl.gaps dt { color: #9aa0a6; font-weight: 600; }
 dl.gaps dd { margin: 0; }
 @media (max-width: 600px) { dl.gaps { grid-template-columns: 1fr; } dl.gaps dd { margin-bottom: 6px; } }
+
+/* Work-in-progress notice (same look as the map page's badge). */
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wip-badge {
+  flex: none; padding: 6px 12px; border: 1px solid rgba(255, 212, 121, 0.45); border-radius: 999px;
+  background: rgba(14, 20, 28, 0.72); color: #ffd479; cursor: default;
+  font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap;
+}
+@media (min-width: 1200px) {
+  .wip-badge { position: fixed; top: 24px; right: 12px; }
+}
