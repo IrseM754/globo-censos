@@ -110,6 +110,29 @@ before publishing; they have not been verified here.
   `VITE_TILES_URL`, rebuild and redeploy the site; delete the old prefix later.
 - Text or UI changes only: rebuild and redeploy the site; the tiles stay.
 
+## Prototype on GitHub Pages (published 2026-12-03)
+
+A public prototype is live at <https://cri-lab.github.io/orbis-gentium/>. It is a **plain build** served
+under a sub-path that keeps the development data (`dev/`: PMTiles per level, region properties, per-mode
+breakdowns), so it needs no separate tile host: GitHub Pages answers range requests on the `.pmtiles` files.
+
+```powershell
+$env:VITE_BASE = "/orbis-gentium/"; npm --prefix web run build
+```
+
+```powershell
+.venv\Scripts\python.exe pipeline\prune_site_for_prototype.py web\dist
+```
+
+From Git Bash, prefix the build with `MSYS_NO_PATHCONV=1`, or the shell rewrites the base path.
+
+`prune_site_for_prototype.py` (settings in `config/prototype_site.yaml`) removes the per-level GeoJSON the app
+never requests and blanks every breakdown from the sources whose reuse permission is still pending
+(`docs/permission-requests/`): those regions show "no data" in the prototype. The result (about 195 MB) is
+committed, with an empty `.nojekyll` file, to the `main` branch of the separate repository
+`cri-lab/orbis-gentium`, whose GitHub Pages source is that branch. To update the prototype, rebuild, prune,
+and push a new commit there.
+
 ## Other hosts
 
 The same `web/dist/` + tiles folder works elsewhere: GitHub Pages or Netlify for the site, and

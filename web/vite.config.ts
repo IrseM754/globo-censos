@@ -30,7 +30,9 @@ export default defineConfig(({ mode }) => {
     if (problem) throw new Error(`deploy build: ${problem} (see web/.env.deploy.example)`);
   }
   return {
-    base: deploy ? env.VITE_BASE || "/" : "/",
+    // VITE_BASE also applies to the plain build: the GitHub Pages prototype (docs/deploy.md) is a plain build
+    // served under a sub-path that keeps public/dev/. The development server never sets it, so it stays "/".
+    base: env.VITE_BASE || "/",
     plugins: deploy ? [dropDevData(outDir)] : [],
     build: {
       outDir,

@@ -16,8 +16,8 @@ region opens a panel with the full breakdown exactly as published, the reference
 
 > **Status: working prototype, in active development.** The data pipeline, the validator, the world map,
 > the five map modes, the geographic-level switch and a timeline starting in 2000 all run locally.
-> Public deployment (vector tiles on a file host) is prepared but not published yet; see
-> [`docs/deploy.md`](docs/deploy.md).
+> **Live prototype: <https://cri-lab.github.io/orbis-gentium/>** (sources whose reuse permission is still
+> pending are left out there; see [`docs/deploy.md`](docs/deploy.md)).
 
 ![Europe, country-of-birth mode](docs/screenshots/2026-11-28-desktop-europe-birth.png)
 

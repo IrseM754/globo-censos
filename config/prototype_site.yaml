@@ -1,0 +1,27 @@
+# Public prototype of the site (pipeline/prune_site_for_prototype.py, docs/deploy.md "Prototype on GitHub Pages").
+#
+# Sources left OUT of the published prototype: institutions whose reuse terms are restrictive or unclear and
+# whose permission has not been requested yet (docs/permission-requests/). Their regions show "no data" in the
+# prototype; nothing changes in data/processed or in the development build. A source id matches when it starts
+# with one of these prefixes (so the timeline sources of the same institution are left out too).
+# MONSTAT (Montenegro) is not listed: CC BY 4.0 (QUESTIONS.md Q119.1).
+excluded_source_prefixes:
+  - eeuu/asarb_            # ASARB, U.S. Religion Census (all rights reserved)
+  - severna_makedonija/makstat_   # State Statistical Office, North Macedonia
+  - bih/bhas_              # BHAS, Bosnia and Herzegovina
+  - latvija/csp_           # CSP, Latvia
+  - albania/instat_        # INSTAT, Albania
+  - kosovo/kas_            # KAS, Kosovo
+  - balgariya/nsi_census   # NSI, Bulgaria (censuses)
+  - romania/ins_           # INS, Romania
+  - monaco/                # IMSEE, Monaco
+
+# Files of web/dist/dev that the app never requests (level GeoJSON kept only for development tools, test folders).
+# The three world_* GeoJSON files are the basemap and stay.
+keep_geojson:
+  - world_admin0.geojson
+  - world_lakes.geojson
+  - world_borders.geojson
+drop_dirs:
+  - e2e
+  - r3test

@@ -1690,3 +1690,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Commits futuros con el correo noreply de GitHub (configuración local del repositorio); el historial no se reescribe.
 - Rutas absolutas con el usuario de Windows quitadas de CLAUDE.md, HANDOVER.md, PROGRESS.md y `scripts/night-prompt.txt`.
 - README en inglés actualizado como portada (estado de prototipo, qué contiene, nota sobre las notas de trabajo en español).
+
+### 2026-12-03 — sesión interactiva · prototipo público en GitHub Pages
+- Usuario de GitHub renombrado a `cri-lab`; rama por defecto del repositorio: `night`.
+- Prototipo publicado en https://cri-lab.github.io/orbis-gentium/ (repositorio aparte `cri-lab/orbis-gentium`, solo el sitio construido). Es una build normal con `VITE_BASE=/orbis-gentium/` que conserva `dev/` (PMTiles + desgloses), sin alojamiento de teselas aparte.
+- `pipeline/prune_site_for_prototype.py` + `config/prototype_site.yaml`: quita los GeoJSON por nivel que la web no pide y deja en "no data" las fuentes con permiso pendiente (ASARB, SSO Macedonia del Norte, BHAS, CSP Letonia, INSTAT, KAS, NSI Bulgaria, INS Rumanía, IMSEE). No toca `data/processed` ni `web/public/dev`.
+- Comprobado en el navegador sobre la URL pública: el mapa carga sin errores de consola y las teselas responden con 206.
+- Pendiente de decisión del usuario: volver a incluir esas fuentes cuando haya permiso; reconstruir capas ocultándolas para que Eurostat rellene donde pueda.
