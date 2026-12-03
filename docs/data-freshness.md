@@ -269,29 +269,28 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | HU | Country of birth | **main** | `country_of_birth` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | HU | Ethnicity | **main** | `ethnicity` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Ethnicity | **main** | `ethnicity` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
-| HU | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (20) | `europa/eurostat_cens_21ctz_r3` |
-| HU | Nationality | **main** | `citizenship_country` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz` |
-| HU | Nationality | **main** | `citizenship_country` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
+| HU | Nationality | **main** | `citizenship_country` | 2001–2011 | census | NUTS0 (1), NUTS2 (6), NUTS3 (18) | `magyarorszag/ksh_census2001_2011_timeline` |
+| HU | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (20) | `europa/eurostat_cens_21ctz_r3` |
+| HU | Nationality | *variant* | `citizenship_country` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz` |
+| HU | Nationality | *variant* | `citizenship_country` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | HU | Language | **main** | `mother_tongue` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Language | **main** | `mother_tongue` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
 | HU | Language | *variant* | `language_at_home` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Language | *variant* | `language_at_home` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
 | HU | Religion | **main** | `religion` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Religion | **main** | `religion` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
-| IE | Country of birth | **main** | `country_of_birth` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
+| IE | Country of birth | **main** | `country_of_birth` | 2002–2016 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Country of birth | **main** | `country_of_birth` | 2022 | census | LAU (166) | `eire/cso_saps2022` |
 | IE | Country of birth | **main** | `country_of_birth` | 2016 | census | LAU (136) | `eire/cso_saps2022_timeline` |
 | IE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (3), NUTS3 (8) | `europa/eurostat_cens_21cob_r3` |
-| IE | Country of birth | *variant* | `country_of_birth` | 2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | IE | Ethnicity | **main** | `ethnicity` | 2006 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Ethnicity | **main** | `ethnicity` | 2022 | census | LAU (166), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022` |
 | IE | Ethnicity | **main** | `ethnicity` | 2011–2016 | census | LAU (136), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022_timeline` |
-| IE | Nationality | **main** | `citizenship_country` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
+| IE | Nationality | **main** | `citizenship_country` | 2002–2016 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Nationality | **main** | `citizenship_country` | 2026 | official population estimate (CSO), April | NUTS0 (1) | `eire/cso_pea25` |
 | IE | Nationality | **main** | `citizenship_country` | 2022 | census | LAU (166) | `eire/cso_saps2022` |
 | IE | Nationality | **main** | `citizenship_country` | 2016 | census | LAU (136) | `eire/cso_saps2022_timeline` |
 | IE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (3), NUTS3 (8) | `europa/eurostat_cens_21ctz_r3` |
-| IE | Nationality | *variant* | `citizenship_country` | 2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | IE | Religion | **main** | `religion` | 2002–2006 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Religion | **main** | `religion` | 2022 | census | LAU (166), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022` |
 | IE | Religion | **main** | `religion` | 2011–2016 | census | LAU (136), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022_timeline` |
@@ -377,15 +376,18 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MD | Religion | **main** | `religion` | 2004 | census | raion (35) | `moldova/bns_census2004_timeline` |
 | MD | Religion | **main** | `religion` | 2014 | census | raion (35) | `moldova/bns_census2014_timeline` |
 | MD | Religion | **main** | `religion` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
+| ME | Ethnicity | **main** | `ethnicity` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
 | ME | Nationality | **main** | `citizenship_country` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
 | ME | Nationality | *variant* | `citizenship_country` | 2011 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | ME | Nationality | *variant* | `citizenship` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Nationality | *variant* | `citizenship` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
+| ME | Language | **main** | `mother_tongue` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Language | **main** | `mother_tongue` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Language | **main** | `mother_tongue` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
 | ME | Language | *variant* | `language_usually_spoken` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
+| ME | Religion | **main** | `religion` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
 | MK | Country of birth | **main** | `place_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (8) | `severna_makedonija/makstat_census2021` |

@@ -1527,25 +1527,11 @@
    ],
    "nationality": [
     {
-     "years": "2021",
+     "years": "2001–2011",
      "kind": "census",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (8), NUTS3 (20)"
-    },
-    {
-     "years": "2025",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_migr_pop1ctz",
-     "levels": "NUTS0 (1)"
-    },
-    {
-     "years": "2011–2021",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
-     "levels": "NUTS0 (1)"
+     "source_id": "magyarorszag/ksh_census2001_2011_timeline",
+     "levels": "NUTS0 (1), NUTS2 (6), NUTS3 (18)"
     }
    ],
    "language": [
@@ -1584,7 +1570,7 @@
   "IE": {
    "birthplace": [
     {
-     "years": "2002",
+     "years": "2002–2016",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "eire/cso_census_timeline",
@@ -1630,7 +1616,7 @@
    ],
    "nationality": [
     {
-     "years": "2002",
+     "years": "2002–2016",
      "kind": "census",
      "variable": "citizenship_country",
      "source_id": "eire/cso_census_timeline",
@@ -2184,6 +2170,13 @@
   "ME": {
    "ethnicity": [
     {
+     "years": "2003",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "crna_gora/monstat_census2003_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "ethnicity",
@@ -2209,6 +2202,13 @@
    ],
    "language": [
     {
+     "years": "2003",
+     "kind": "census",
+     "variable": "mother_tongue",
+     "source_id": "crna_gora/monstat_census2003_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "mother_tongue",
@@ -2224,6 +2224,13 @@
     }
    ],
    "religion": [
+    {
+     "years": "2003",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "crna_gora/monstat_census2003_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
     {
      "years": "2011",
      "kind": "census",

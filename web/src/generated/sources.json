@@ -436,6 +436,30 @@
    ]
   },
   {
+   "source_id": "crna_gora/monstat_census2003_timeline",
+   "title": "MONSTAT — Census of Population, Households and Dwellings 2003: ethnicity, religion, mother tongue (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "MONSTAT terms of use (https://www.monstat.org/eng/page.php?id=2242&pageid=1, read on 2026-12-03): statistical data and publications on the MONSTAT website \"may be freely used, reproduced, adapted and further distributed by anyone\", citing MONSTAT as the source (Article 51 of the Law on Official Statistics); unless otherwise stated the content is available under Creative Commons Attribution 4.0 International (CC BY 4.0). Cited as: Statistical Office of Montenegro (MONSTAT), Census of Population, Households and Dwellings 2003.",
+   "reference": "31 October 2003 (census moment; permanent population); municipalities as of 1 January 2003 (21).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2003"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "crna_gora/monstat_census2011_timeline",
    "title": "MONSTAT — 2011 Census of Population, Households and Dwellings: ethnicity, mother tongue, religion, citizenship by municipality (timeline)",
    "downloaded": "2026-12-02",
@@ -974,9 +998,9 @@
   },
   {
    "source_id": "eire/cso_census_timeline",
-   "title": "CSO — Census of Population 2002 and 2006, tables by county (PxStat)",
+   "title": "CSO — Census of Population 2002, 2006, 2011 and 2016, tables by county (PxStat)",
    "downloaded": "2026-12-03",
-   "licence": "CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source to cite: Central Statistics Office, Census of Population 2002 / 2006. Raw files versioned.",
+   "licence": "CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source to cite: Central Statistics Office, Census of Population 2002 / 2006 / 2011 / 2016. Raw files versioned.",
    "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
@@ -992,7 +1016,9 @@
    ],
    "years": [
     "2002",
-    "2006"
+    "2006",
+    "2011",
+    "2016"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -1682,7 +1708,7 @@
    "downloaded": "2026-12-03",
    "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): Geostat allows downloading, using, adapting, modifying, creating derivative works of and sharing its statistical data for any purpose without prior permission; users should indicate Geostat as the source. Files versioned.",
    "url": "https://www.geostat.ge/ka/modules/categories/877",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "religion/religion"
@@ -2501,6 +2527,29 @@
    ],
    "years": [
     "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "magyarorszag/ksh_census2001_2011_timeline",
+   "title": "KSH — Population Census 2011, regional data: population by country of citizenship, 2001 and 2011 (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "https://www.ksh.hu/copyright_eng (HCSO terms of use: all content of ksh.hu, including tables, is published under Creative Commons Attribution 4.0 International (CC BY 4.0); source to cite: \"Source: HCSO / ksh.hu\"). Small files, versioned.",
+   "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/XX/XX_1_1_2_3.xls",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2001",
+    "2011"
    ],
    "boundary_versions": [
     "NUTS2024"

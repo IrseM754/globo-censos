@@ -1075,6 +1075,56 @@
    "Švýcarsko": "Switzerland"
   }
  },
+ "crna_gora/monstat_census2003_timeline": {
+  "ethnicity": {
+   "Albanci": "Albanians",
+   "Bošnjaci": "Bosniaks",
+   "Crnogorci": "Montenegrins",
+   "Egipćani": "Egyptians",
+   "Hrvati": "Croats",
+   "Italijani": "Italians",
+   "Jugosloveni": "Yugoslavs",
+   "Madjari": "Hungarians",
+   "Makedonci": "Macedonians",
+   "Muslimani": "Muslims",
+   "Neizjašnjeni / neopredeljeni": "Undeclared / undefined",
+   "Nemci": "Germans",
+   "Nepoznato": "Unknown",
+   "Ostali": "The others",
+   "Regionalna pripadnost": "Regional affiliation",
+   "Romi": "Roma",
+   "Rusi": "Russians",
+   "Slovenci": "Slovenians",
+   "Srbi": "Serbs"
+  },
+  "mother_tongue": {
+   "Њемачки": "German",
+   "Албански": "Albanian",
+   "Босански": "Bosnian",
+   "Бошњачки": "Bosniaks",
+   "Македонски": "Macedonian",
+   "Мађарски": "Hungarian",
+   "Није се изјаснио и непознато": "Undeclared and unknown",
+   "Остали језици": "Other languages",
+   "Ромски": "Roma",
+   "Словеначки": "Slovenian",
+   "Српски": "Serbian",
+   "Хрватски": "Croatian",
+   "Црногорски": "Montenegrin"
+  },
+  "religion": {
+   "Јудаистичка": "Judaism",
+   "Друге вјероисповјести": "Other religions",
+   "Исламска": "Islam",
+   "Католичка": "Catholics",
+   "Неизјашњен": "Undeclared",
+   "Непознато": "Unknown",
+   "Није вјерник": "Not a believer",
+   "Православна": "Orthodox",
+   "Прооријенталних култова": "Pro-oriental cults",
+   "Протестантска": "Protestant"
+  }
+ },
  "crna_gora/monstat_census2011_timeline": {
   "citizenship": {
    "Bez odgovora": "No response",
@@ -6877,6 +6927,29 @@
    "Érythrée": "State of Eritrea",
    "États-Unis": "United States of America",
    "Éthiopie": "Ethiopia"
+  }
+ },
+ "magyarorszag/ksh_census2001_2011_timeline": {
+  "citizenship_country": {
+   "Afrika": "Africa",
+   "Ausztria": "Austria",
+   "Ausztrália és Óceánia": "Australia and Oceania",
+   "Egyesült Államok": "United States of America",
+   "Egyéb amerikai ország": "Other American country",
+   "Egyéb európai ország": "Other European country",
+   "Egyéb ázsiai ország": "Other Asian country",
+   "Hontalan": "Stateless",
+   "Horvátország": "Croatia",
+   "Kína": "China",
+   "Lengyelország": "Poland",
+   "Magyarország": "Hungary",
+   "Németország": "Germany",
+   "Oroszország": "Russia",
+   "Románia": "Romania",
+   "Szerbia": "Serbia",
+   "Szlovákia": "Slovakia",
+   "Ukrajna": "Ukraine",
+   "Vietnám": "Vietnam"
   }
  },
  "magyarorszag/ksh_census2022": {

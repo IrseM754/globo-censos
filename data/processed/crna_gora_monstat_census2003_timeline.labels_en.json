@@ -1,0 +1,50 @@
+{
+ "ethnicity": {
+  "Albanci": "Albanians",
+  "Bošnjaci": "Bosniaks",
+  "Crnogorci": "Montenegrins",
+  "Egipćani": "Egyptians",
+  "Hrvati": "Croats",
+  "Italijani": "Italians",
+  "Jugosloveni": "Yugoslavs",
+  "Madjari": "Hungarians",
+  "Makedonci": "Macedonians",
+  "Muslimani": "Muslims",
+  "Neizjašnjeni / neopredeljeni": "Undeclared / undefined",
+  "Nemci": "Germans",
+  "Nepoznato": "Unknown",
+  "Ostali": "The others",
+  "Regionalna pripadnost": "Regional affiliation",
+  "Romi": "Roma",
+  "Rusi": "Russians",
+  "Slovenci": "Slovenians",
+  "Srbi": "Serbs"
+ },
+ "mother_tongue": {
+  "Њемачки": "German",
+  "Албански": "Albanian",
+  "Босански": "Bosnian",
+  "Бошњачки": "Bosniaks",
+  "Македонски": "Macedonian",
+  "Мађарски": "Hungarian",
+  "Није се изјаснио и непознато": "Undeclared and unknown",
+  "Остали језици": "Other languages",
+  "Ромски": "Roma",
+  "Словеначки": "Slovenian",
+  "Српски": "Serbian",
+  "Хрватски": "Croatian",
+  "Црногорски": "Montenegrin"
+ },
+ "religion": {
+  "Јудаистичка": "Judaism",
+  "Друге вјероисповјести": "Other religions",
+  "Исламска": "Islam",
+  "Католичка": "Catholics",
+  "Неизјашњен": "Undeclared",
+  "Непознато": "Unknown",
+  "Није вјерник": "Not a believer",
+  "Православна": "Orthodox",
+  "Прооријенталних култова": "Pro-oriental cults",
+  "Протестантска": "Protestant"
+ }
+}

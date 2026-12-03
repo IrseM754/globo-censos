@@ -1467,6 +1467,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Moldavia, censo 2004** (BNS vol. 1; agente): etnicidad y religión por raion. Dudas en **Q116**.
 - **Georgia, censo 2002** (Geostat vol. I; agente): etnicidad por región y municipio, religión por región. Dudas en **Q117**.
 - **Países Bajos, nacionalidad 2016/2021 por municipio** (CBS 84727NED; agente): sustituye a la provincial de 85644NED donde la cubre. Dudas en **Q118**.
+- **Montenegro, censo 2003** (MONSTAT; agente): etnia, religión y lengua materna a nivel de país. MONSTAT ya publica bajo CC BY 4.0 (**Q119**).
+- **Hungría, ciudadanía 2001 y 2011** (KSH tabla 1.1.2.3; agente): por país, condado y NUTS 2. Dudas en **Q120**.
+- **Irlanda 2011 y 2016** (CSO E7002/E7050; agente): nacionalidad y país de nacimiento por condado y NUTS3. Dudas en **Q121**.
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 
@@ -1640,3 +1643,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sesión interactiva trabajando a la vez (commit `ad656e3` a las 07:29; quedan sin commit sus ficheros de línea temporal de Países Bajos, Malta y Feroe): no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-03 05:00 → 09:45 — sesión interactiva (bucle autónomo, agentes en paralelo) · línea temporal
+- Commits: `db75ad1` (lo hizo por error el turno nocturno con el índice preparado: Países Bajos 2001/2006/2011 y censo 2001 del Reino Unido), `ad656e3` (Alemania AZR 2005–2020, Suecia 2001, Países Bajos 2016/2021, Grecia 2001, Chipre 2001, Rusia 2002, Moldavia 2004), `c717e2d` (Georgia 2002; nacionalidad municipal de Países Bajos 2016/2021) y el último de la sesión (Montenegro 2003, ciudadanía de Hungría 2001/2011, Irlanda 2011/2016).
+- Preguntas nuevas, ninguna bloquea: Q110–Q121 (Q119.1: MONSTAT ya publica bajo CC BY 4.0, ¿versionar sus crudos?; Q119.4: Eslovenia 2002 por municipio).
+- Problemas: cada fuente nacional nueva choca con la línea temporal de Eurostat en NUTS0 (`merge_sources`); se resuelve regenerando `transform_eurostat_migr_pop_timeline.py` antes de construir las capas. Para no volver a mezclar commits con el turno nocturno, el índice se prepara justo antes de hacer el commit.
+- Siguen sin commit (ajenos a esta sesión): Malta (Q102.6), Feroe (`download_hagstova_register_timeline.py`) y `.claude/launch.json`.
+- Siguientes candidatos: Dinamarca 2001/2006, Austria 2001–2010 (registro), Irlanda 2011 por área, Eslovenia por municipio (Q119.4).

@@ -1,4 +1,4 @@
-r"""Download Irish Census 2002 and 2006 tables by county (CSO PxStat), for the timeline (QUESTIONS.md Q84).
+r"""Download Irish Census 2002, 2006, 2011 and 2016 tables by county (CSO PxStat), for the timeline (QUESTIONS.md Q84).
 
   2002  B0436  population usually resident and present in the State by sex, county and nationality
         B0442  ... by sex, birthplace (countries and groups) and province or county
@@ -8,6 +8,10 @@ r"""Download Irish Census 2002 and 2006 tables by county (CSO PxStat), for the t
                province, county or city
         C1307  population by sex, province, county or city and religion
         C0905  population aged 3 years and over by sex, ability to speak Irish and province, county or city
+  2011 and 2016 (one table, both years)
+        E7002  population usually resident and present in the State by sex, county of usual residence, nationality
+        E7050  ... by sex, aggregate town or rural area, birthplace and county of usual residence
+(Ethnicity and religion by county for 2011/2016 come from the SAPS county tables, download_cso_ireland_timeline.py.)
 The CSO publishes no 2006 table of nationality or birthplace by county on PxStat (only for the State, which
 Eurostat's migr_pop1ctz already gives for 2006), and no 2002/2006 table on today's local electoral areas.
 JSON-stat 2.0 from the PxStat RESTful API (no key). CC BY 4.0 (CSO copyright policy): raw files versioned.
@@ -29,18 +33,19 @@ import schema  # noqa: E402
 
 RAW = schema.RAW_DIR / "eire" / "cso_census_timeline"
 API = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/{table}/JSON-stat/2.0/en"
-TABLES = ["B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905"]
+TABLES = ["B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905", "E7002", "E7050"]
 
-SOURCE_MD = """# CSO — Census of Population 2002 and 2006, tables by county (PxStat)
+SOURCE_MD = """# CSO — Census of Population 2002, 2006, 2011 and 2016, tables by county (PxStat)
 
 - **API**: {api}
 - **Tables**: {tables}
   (2002: nationality, birthplace, religion, ability to speak Irish; 2006: ethnic or cultural background, religion,
-  ability to speak Irish; by province, county or city).
+  ability to speak Irish; by province, county or city; 2011 and 2016: nationality (E7002) and birthplace (E7050)
+  by county of usual residence, the 2014 local authorities).
 - **Download date**: {date}
 - **Licence**: CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source
-  to cite: Central Statistics Office, Census of Population 2002 / 2006. Raw files versioned.
-- **Reference dates**: census night 28 April 2002 and 23 April 2006. Nationality, birthplace and ethnicity:
+  to cite: Central Statistics Office, Census of Population 2002 / 2006 / 2011 / 2016. Raw files versioned.
+- **Reference dates**: census night 28 April 2002, 23 April 2006, 10 April 2011 and 24 April 2016. Nationality, birthplace and ethnicity:
   population usually resident and present in the State; religion: whole population (de facto); ability to speak
   Irish: population aged 3 years and over.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
@@ -53,7 +58,7 @@ def main() -> int:
     RAW.mkdir(parents=True, exist_ok=True)
     files = []
     for t in TABLES:
-        r = requests.get(API.format(table=t), timeout=300, headers={"User-Agent": "census-globe-pipeline"})
+        r = requests.get(API.format(table=t), timeout=300, headers={"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"})
         r.raise_for_status()
         if not r.content.lstrip().startswith(b'{"class":"dataset"'):
             raise ValueError(f"{t}: not a JSON-stat dataset")

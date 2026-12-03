@@ -541,10 +541,57 @@
    "foreign_only": false,
    "native": [
     "Irish",
-    "Irish-English",
+    "Irish-Algerian",
     "Irish-American",
+    "Irish-Australian",
+    "Irish-Belarusian",
+    "Irish-Bosnian",
+    "Irish-Brazilian",
+    "Irish-Bulgarian",
+    "Irish-Canadian",
+    "Irish-Chinese",
+    "Irish-Congolese",
+    "Irish-Croatian",
+    "Irish-Czech",
+    "Irish-Dutch",
+    "Irish-Egyptian",
+    "Irish-English",
     "Irish-European",
-    "Irish-Other"
+    "Irish-Filipino",
+    "Irish-Finnish",
+    "Irish-French",
+    "Irish-German",
+    "Irish-Hungarian",
+    "Irish-Indian",
+    "Irish-Iranian",
+    "Irish-Iraqi",
+    "Irish-Italian",
+    "Irish-Japanese",
+    "Irish-Latvian",
+    "Irish-Libyan",
+    "Irish-Lithuanian",
+    "Irish-Malaysian",
+    "Irish-Mexican",
+    "Irish-New Zealander",
+    "Irish-Nigerian",
+    "Irish-Other",
+    "Irish-Other African",
+    "Irish-Other American",
+    "Irish-Other Asian",
+    "Irish-Other European",
+    "Irish-Pakistani",
+    "Irish-Polish",
+    "Irish-Portuguese",
+    "Irish-Romanian",
+    "Irish-Slovakian",
+    "Irish-South African",
+    "Irish-Spanish",
+    "Irish-Sudanese",
+    "Irish-Swedish",
+    "Irish-Thai",
+    "Irish-UK",
+    "Irish-Vietnamese",
+    "Irish-Zimbabwean"
    ],
    "neutral": [
     "Not stated",
@@ -1557,6 +1604,19 @@
    ],
    "neutral": [
     "APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "magyarorszag/ksh_census2001_2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Magyarország"
+   ],
+   "neutral": [
+    "Hontalan"
    ],
    "partly_native": [],
    "unranked": []

@@ -376,8 +376,8 @@ sources:
   portugal/ine_census2001_timeline:   # INE census 2001 definitive results (timeline, Q84), 12 Mar 2001
     citizenship_country: {native: ["Portuguesa", "Portuguesa e outra"]}
     country_of_birth: {native: ["Portuguesa"]}
-  eire/cso_census_timeline:   # 2002 and 2006 censuses by county (timeline, Q84)
-    citizenship_country: {native: ["Irish", "Irish-English", "Irish-American", "Irish-European", "Irish-Other"], neutral: ["Not stated", "No nationality"]}
+  eire/cso_census_timeline:   # 2002, 2006, 2011 and 2016 censuses by county (timeline, Q84); every Irish and dual Irish nationality
+    citizenship_country: {native: ["Irish", "Irish-Algerian", "Irish-American", "Irish-Australian", "Irish-Belarusian", "Irish-Bosnian", "Irish-Brazilian", "Irish-Bulgarian", "Irish-Canadian", "Irish-Chinese", "Irish-Congolese", "Irish-Croatian", "Irish-Czech", "Irish-Dutch", "Irish-Egyptian", "Irish-English", "Irish-European", "Irish-Filipino", "Irish-Finnish", "Irish-French", "Irish-German", "Irish-Hungarian", "Irish-Indian", "Irish-Iranian", "Irish-Iraqi", "Irish-Italian", "Irish-Japanese", "Irish-Latvian", "Irish-Libyan", "Irish-Lithuanian", "Irish-Malaysian", "Irish-Mexican", "Irish-New Zealander", "Irish-Nigerian", "Irish-Other", "Irish-Other African", "Irish-Other American", "Irish-Other Asian", "Irish-Other European", "Irish-Pakistani", "Irish-Polish", "Irish-Portuguese", "Irish-Romanian", "Irish-Slovakian", "Irish-South African", "Irish-Spanish", "Irish-Sudanese", "Irish-Swedish", "Irish-Thai", "Irish-UK", "Irish-Vietnamese", "Irish-Zimbabwean"], neutral: ["Not stated", "No nationality"]}
     country_of_birth: {native: ["Ireland"]}
   osterreich/statistik_austria_vz2001_timeline:   # Volkszählung 2001 (timeline, Q84), 15 May 2001
     citizenship_country: {native: ["Österreich"], neutral: ["Staatenlos, ungeklärt, unbekannt"]}
@@ -403,6 +403,8 @@ sources:
     country_of_birth: {native: ["England", "Scotland", "Northern Ireland", "Wales", "UK part not specified"]}
   uk/nisra_census2001_timeline:   # 2001 census for the timeline (Q84), Northern Ireland (11 districts of 2015 as published)
     country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
+  magyarorszag/ksh_census2001_2011_timeline:   # 2001 and 2011 censuses, citizenship (timeline, Q84)
+    citizenship_country: {native: ["Magyarország"], neutral: ["Hontalan"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

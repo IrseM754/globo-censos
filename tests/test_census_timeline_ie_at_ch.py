@@ -1,4 +1,4 @@
-"""Older censuses for the timeline (QUESTIONS.md Q84): Ireland 2002/2006 (CSO), Austria 2001 (Statistik Austria),
+"""Older censuses for the timeline (QUESTIONS.md Q84): Ireland 2002/2006/2011/2016 (CSO), Austria 2001 (Statistik Austria),
 Switzerland 2000 (FSO)."""
 from __future__ import annotations
 
@@ -26,13 +26,21 @@ def _data(df, source_id, years):
 @pytest.mark.skipif(not ie.have_raw(), reason="run download_cso_ireland_census_timeline.py")
 def test_ireland():
     df, _ = ie.transform()
-    d = _data(df, ie.SOURCE_ID, [2002, 2006])
+    d = _data(df, ie.SOURCE_ID, [2002, 2006, 2011, 2016])
     assert set(d["level"]) == {"NUTS0", "NUTS3"}
     assert d.groupby(["variable", "year"])["region_id"].nunique().eq(9).all()     # the State and 8 NUTS 3 regions
     assert "citizenship_country" not in set(d[d["year"] == 2006]["variable"])        # no 2006 county table
-    n3 = d[(d["level"] == "NUTS3") & (d["variable"] == "religion")].groupby("year")["value"].sum()
-    state = d[(d["region_id"] == "IE") & (d["variable"] == "religion")].groupby("year")["value"].sum()
+    # 2011/2016 ethnicity and religion are in eire/cso_saps2022_timeline, not repeated here
+    assert set(d[d["year"] >= 2011]["variable"]) == {"citizenship_country", "country_of_birth"}
+    n3 = d[d["level"] == "NUTS3"].groupby(["variable", "year"])["value"].sum()
+    state = d[d["region_id"] == "IE"].groupby(["variable", "year"])["value"].sum()
     assert (n3 == state).all()
+    # CSO published totals, population usually resident and present in the State (E7002 / E7050 "State" row)
+    for var in ("citizenship_country", "country_of_birth"):
+        assert state[(var, 2011)] == 4525281 and state[(var, 2016)] == 4689921
+    cob = d[(d["region_id"] == "IE") & (d["variable"] == "country_of_birth")].set_index(["year", "category"])["value"]
+    assert not any(c.startswith("Ireland - ") for _, c in cob.index)                 # summed into "Ireland"
+    assert cob[(2016, "Ireland")] > cob[(2011, "Ireland")] > 3_500_000
 
 
 @pytest.mark.skipif(not at.have_raw(), reason="run download_statistik_austria_vz2001_timeline.py")

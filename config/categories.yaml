@@ -7421,6 +7421,136 @@ cesko/czso_cizinci:
   - en: Switzerland
     original: Švýcarsko
     status: ok
+crna_gora/monstat_census2003_timeline:
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Bosniaks
+    original: Bošnjaci
+    status: ok
+  - en: Montenegrins
+    original: Crnogorci
+    status: ok
+  - en: Egyptians
+    original: Egipćani
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Italians
+    original: Italijani
+    status: ok
+  - en: Yugoslavs
+    original: Jugosloveni
+    status: ok
+  - en: Hungarians
+    original: Madjari
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Muslims
+    original: Muslimani
+    status: ok
+  - en: Undeclared / undefined
+    original: Neizjašnjeni / neopredeljeni
+    status: ok
+  - en: Germans
+    original: Nemci
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: The others
+    original: Ostali
+    status: ok
+  - en: Regional affiliation
+    original: Regionalna pripadnost
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Russians
+    original: Rusi
+    status: ok
+  - en: Slovenians
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  mother_tongue:
+  - en: German
+    original: Њемачки
+    status: ok
+  - en: Albanian
+    original: Албански
+    status: ok
+  - en: Bosnian
+    original: Босански
+    status: ok
+  - en: Bosniaks
+    original: Бошњачки
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Hungarian
+    original: Мађарски
+    status: ok
+  - en: Undeclared and unknown
+    original: Није се изјаснио и непознато
+    status: ok
+  - en: Other languages
+    original: Остали језици
+    status: ok
+  - en: Roma
+    original: Ромски
+    status: ok
+  - en: Slovenian
+    original: Словеначки
+    status: ok
+  - en: Serbian
+    original: Српски
+    status: ok
+  - en: Croatian
+    original: Хрватски
+    status: ok
+  - en: Montenegrin
+    original: Црногорски
+    status: ok
+  religion:
+  - en: Judaism
+    original: Јудаистичка
+    status: ok
+  - en: Other religions
+    original: Друге вјероисповјести
+    status: ok
+  - en: Islam
+    original: Исламска
+    status: ok
+  - en: Catholics
+    original: Католичка
+    status: ok
+  - en: Undeclared
+    original: Неизјашњен
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Not a believer
+    original: Није вјерник
+    status: ok
+  - en: Orthodox
+    original: Православна
+    status: ok
+  - en: Pro-oriental cults
+    original: Прооријенталних култова
+    status: ok
+  - en: Protestant
+    original: Протестантска
+    status: ok
 crna_gora/monstat_census2011_timeline:
   citizenship:
   - en: No response
@@ -19293,6 +19423,426 @@ eire/cso_census_timeline:
   - en: ''
     original: UK (1)
     status: needs_review
+  - en: ''
+    original: Afghan
+    status: needs_review
+  - en: ''
+    original: Algerian
+    status: needs_review
+  - en: ''
+    original: Angolan
+    status: needs_review
+  - en: ''
+    original: Argentine
+    status: needs_review
+  - en: ''
+    original: Australian
+    status: needs_review
+  - en: ''
+    original: Austrian
+    status: needs_review
+  - en: ''
+    original: Bangladeshi
+    status: needs_review
+  - en: ''
+    original: Batswana
+    status: needs_review
+  - en: ''
+    original: Belarusian
+    status: needs_review
+  - en: ''
+    original: Belgian
+    status: needs_review
+  - en: ''
+    original: Bosnian and Herzegovinian
+    status: needs_review
+  - en: ''
+    original: Brazilian
+    status: needs_review
+  - en: ''
+    original: Bulgarian
+    status: needs_review
+  - en: ''
+    original: Cameroonian
+    status: needs_review
+  - en: ''
+    original: Canadian
+    status: needs_review
+  - en: ''
+    original: Chilean
+    status: needs_review
+  - en: ''
+    original: Chinese
+    status: needs_review
+  - en: ''
+    original: Colombian
+    status: needs_review
+  - en: ''
+    original: Congolese
+    status: needs_review
+  - en: ''
+    original: Croatian
+    status: needs_review
+  - en: ''
+    original: Cypriot
+    status: needs_review
+  - en: ''
+    original: Czech
+    status: needs_review
+  - en: ''
+    original: Danish
+    status: needs_review
+  - en: ''
+    original: Dutch
+    status: needs_review
+  - en: ''
+    original: Egyptian
+    status: needs_review
+  - en: ''
+    original: Estonian
+    status: needs_review
+  - en: ''
+    original: Ethiopian
+    status: needs_review
+  - en: ''
+    original: Filipino
+    status: needs_review
+  - en: ''
+    original: Finnish
+    status: needs_review
+  - en: ''
+    original: French
+    status: needs_review
+  - en: ''
+    original: Georgian
+    status: needs_review
+  - en: ''
+    original: German
+    status: needs_review
+  - en: ''
+    original: Ghanaian
+    status: needs_review
+  - en: ''
+    original: Greek
+    status: needs_review
+  - en: ''
+    original: Hungarian
+    status: needs_review
+  - en: ''
+    original: Indian
+    status: needs_review
+  - en: ''
+    original: Iranian
+    status: needs_review
+  - en: ''
+    original: Iraqi
+    status: needs_review
+  - en: ''
+    original: Irish-Algerian
+    status: needs_review
+  - en: ''
+    original: Irish-Australian
+    status: needs_review
+  - en: ''
+    original: Irish-Belarusian
+    status: needs_review
+  - en: ''
+    original: Irish-Bosnian
+    status: needs_review
+  - en: ''
+    original: Irish-Brazilian
+    status: needs_review
+  - en: ''
+    original: Irish-Bulgarian
+    status: needs_review
+  - en: ''
+    original: Irish-Canadian
+    status: needs_review
+  - en: ''
+    original: Irish-Chinese
+    status: needs_review
+  - en: ''
+    original: Irish-Congolese
+    status: needs_review
+  - en: ''
+    original: Irish-Croatian
+    status: needs_review
+  - en: ''
+    original: Irish-Czech
+    status: needs_review
+  - en: ''
+    original: Irish-Dutch
+    status: needs_review
+  - en: ''
+    original: Irish-Egyptian
+    status: needs_review
+  - en: ''
+    original: Irish-Filipino
+    status: needs_review
+  - en: ''
+    original: Irish-Finnish
+    status: needs_review
+  - en: ''
+    original: Irish-French
+    status: needs_review
+  - en: ''
+    original: Irish-German
+    status: needs_review
+  - en: ''
+    original: Irish-Hungarian
+    status: needs_review
+  - en: ''
+    original: Irish-Indian
+    status: needs_review
+  - en: ''
+    original: Irish-Iranian
+    status: needs_review
+  - en: ''
+    original: Irish-Iraqi
+    status: needs_review
+  - en: ''
+    original: Irish-Italian
+    status: needs_review
+  - en: ''
+    original: Irish-Japanese
+    status: needs_review
+  - en: ''
+    original: Irish-Latvian
+    status: needs_review
+  - en: ''
+    original: Irish-Libyan
+    status: needs_review
+  - en: ''
+    original: Irish-Lithuanian
+    status: needs_review
+  - en: ''
+    original: Irish-Malaysian
+    status: needs_review
+  - en: ''
+    original: Irish-Mexican
+    status: needs_review
+  - en: ''
+    original: Irish-New Zealander
+    status: needs_review
+  - en: ''
+    original: Irish-Nigerian
+    status: needs_review
+  - en: ''
+    original: Irish-Other African
+    status: needs_review
+  - en: ''
+    original: Irish-Other American
+    status: needs_review
+  - en: ''
+    original: Irish-Other Asian
+    status: needs_review
+  - en: ''
+    original: Irish-Other European
+    status: needs_review
+  - en: ''
+    original: Irish-Pakistani
+    status: needs_review
+  - en: ''
+    original: Irish-Polish
+    status: needs_review
+  - en: ''
+    original: Irish-Portuguese
+    status: needs_review
+  - en: ''
+    original: Irish-Romanian
+    status: needs_review
+  - en: ''
+    original: Irish-Slovakian
+    status: needs_review
+  - en: ''
+    original: Irish-South African
+    status: needs_review
+  - en: ''
+    original: Irish-Spanish
+    status: needs_review
+  - en: ''
+    original: Irish-Sudanese
+    status: needs_review
+  - en: ''
+    original: Irish-Swedish
+    status: needs_review
+  - en: ''
+    original: Irish-Thai
+    status: needs_review
+  - en: ''
+    original: Irish-UK
+    status: needs_review
+  - en: ''
+    original: Irish-Vietnamese
+    status: needs_review
+  - en: ''
+    original: Irish-Zimbabwean
+    status: needs_review
+  - en: ''
+    original: Israeli
+    status: needs_review
+  - en: ''
+    original: Italian
+    status: needs_review
+  - en: ''
+    original: Japanese
+    status: needs_review
+  - en: ''
+    original: Kenyan
+    status: needs_review
+  - en: ''
+    original: Kosovan
+    status: needs_review
+  - en: ''
+    original: Kuwaiti
+    status: needs_review
+  - en: ''
+    original: Latvian
+    status: needs_review
+  - en: ''
+    original: Libyan
+    status: needs_review
+  - en: ''
+    original: Lithuanian
+    status: needs_review
+  - en: ''
+    original: Luxembourger
+    status: needs_review
+  - en: ''
+    original: Malawian
+    status: needs_review
+  - en: ''
+    original: Malaysian
+    status: needs_review
+  - en: ''
+    original: Maltese
+    status: needs_review
+  - en: ''
+    original: Mauritian
+    status: needs_review
+  - en: ''
+    original: Mexican
+    status: needs_review
+  - en: ''
+    original: Moldovan
+    status: needs_review
+  - en: ''
+    original: Mongolian
+    status: needs_review
+  - en: ''
+    original: Moroccan
+    status: needs_review
+  - en: ''
+    original: Nepalese
+    status: needs_review
+  - en: ''
+    original: New Zealander
+    status: needs_review
+  - en: ''
+    original: Nigerian
+    status: needs_review
+  - en: ''
+    original: Norwegian
+    status: needs_review
+  - en: ''
+    original: Omani
+    status: needs_review
+  - en: ''
+    original: Other African
+    status: needs_review
+  - en: ''
+    original: Other American
+    status: needs_review
+  - en: ''
+    original: Other Asian
+    status: needs_review
+  - en: ''
+    original: Other European
+    status: needs_review
+  - en: ''
+    original: Other nationalities
+    status: needs_review
+  - en: ''
+    original: Pakistani
+    status: needs_review
+  - en: ''
+    original: Polish
+    status: needs_review
+  - en: ''
+    original: Portuguese
+    status: needs_review
+  - en: ''
+    original: Romanian
+    status: needs_review
+  - en: ''
+    original: Russian
+    status: needs_review
+  - en: ''
+    original: Saudi
+    status: needs_review
+  - en: ''
+    original: Serbian
+    status: needs_review
+  - en: ''
+    original: Singaporean
+    status: needs_review
+  - en: ''
+    original: Slovak
+    status: needs_review
+  - en: ''
+    original: Slovenian
+    status: needs_review
+  - en: ''
+    original: Somali
+    status: needs_review
+  - en: ''
+    original: South African
+    status: needs_review
+  - en: ''
+    original: South Korean
+    status: needs_review
+  - en: ''
+    original: Spanish
+    status: needs_review
+  - en: ''
+    original: Sri Lankan
+    status: needs_review
+  - en: ''
+    original: Sudanese
+    status: needs_review
+  - en: ''
+    original: Swedish
+    status: needs_review
+  - en: ''
+    original: Swiss
+    status: needs_review
+  - en: ''
+    original: Syrian
+    status: needs_review
+  - en: ''
+    original: Taiwanese
+    status: needs_review
+  - en: ''
+    original: Thai
+    status: needs_review
+  - en: ''
+    original: Turk
+    status: needs_review
+  - en: ''
+    original: UK
+    status: needs_review
+  - en: ''
+    original: Ukrainian
+    status: needs_review
+  - en: ''
+    original: Venezuelan
+    status: needs_review
+  - en: ''
+    original: Vietnamese
+    status: needs_review
+  - en: ''
+    original: Zimbabwean
+    status: needs_review
   country_of_birth:
   - en: ''
     original: Australia
@@ -19428,6 +19978,249 @@ eire/cso_census_timeline:
     status: needs_review
   - en: ''
     original: Zimbabwe
+    status: needs_review
+  - en: ''
+    original: Afghanistan
+    status: needs_review
+  - en: ''
+    original: Albania
+    status: needs_review
+  - en: ''
+    original: Algeria
+    status: needs_review
+  - en: ''
+    original: Angola
+    status: needs_review
+  - en: ''
+    original: Argentina
+    status: needs_review
+  - en: ''
+    original: Bahrain
+    status: needs_review
+  - en: ''
+    original: Bangladesh
+    status: needs_review
+  - en: ''
+    original: Belarus
+    status: needs_review
+  - en: ''
+    original: Botswana
+    status: needs_review
+  - en: ''
+    original: Bulgaria
+    status: needs_review
+  - en: ''
+    original: Cameroon
+    status: needs_review
+  - en: ''
+    original: Chile
+    status: needs_review
+  - en: ''
+    original: Colombia
+    status: needs_review
+  - en: ''
+    original: Cote d'Ivoire
+    status: needs_review
+  - en: ''
+    original: Croatia
+    status: needs_review
+  - en: ''
+    original: Cuba
+    status: needs_review
+  - en: ''
+    original: Cyprus
+    status: needs_review
+  - en: ''
+    original: Czech Republic
+    status: needs_review
+  - en: ''
+    original: Egypt
+    status: needs_review
+  - en: ''
+    original: Estonia
+    status: needs_review
+  - en: ''
+    original: Ethiopia
+    status: needs_review
+  - en: ''
+    original: Georgia
+    status: needs_review
+  - en: ''
+    original: Ghana
+    status: needs_review
+  - en: ''
+    original: Guatemala
+    status: needs_review
+  - en: ''
+    original: Hungary
+    status: needs_review
+  - en: ''
+    original: Indonesia
+    status: needs_review
+  - en: ''
+    original: Iran, Islamic Republic of
+    status: needs_review
+  - en: ''
+    original: Iraq
+    status: needs_review
+  - en: ''
+    original: Israel
+    status: needs_review
+  - en: ''
+    original: Jamaica
+    status: needs_review
+  - en: ''
+    original: Japan
+    status: needs_review
+  - en: ''
+    original: Jordan
+    status: needs_review
+  - en: ''
+    original: Kazakhstan
+    status: needs_review
+  - en: ''
+    original: Kenya
+    status: needs_review
+  - en: ''
+    original: Korea, Republic of
+    status: needs_review
+  - en: ''
+    original: Kosovo
+    status: needs_review
+  - en: ''
+    original: Kuwait
+    status: needs_review
+  - en: ''
+    original: Lao People's Democratic Republic
+    status: needs_review
+  - en: ''
+    original: Lebanon
+    status: needs_review
+  - en: ''
+    original: Liberia
+    status: needs_review
+  - en: ''
+    original: Libya
+    status: needs_review
+  - en: ''
+    original: Malawi
+    status: needs_review
+  - en: ''
+    original: Malta
+    status: needs_review
+  - en: ''
+    original: Mauritius
+    status: needs_review
+  - en: ''
+    original: Mexico
+    status: needs_review
+  - en: ''
+    original: Mongolia
+    status: needs_review
+  - en: ''
+    original: Morocco
+    status: needs_review
+  - en: ''
+    original: Myanmar
+    status: needs_review
+  - en: ''
+    original: Nepal
+    status: needs_review
+  - en: ''
+    original: Norway
+    status: needs_review
+  - en: ''
+    original: Oman
+    status: needs_review
+  - en: ''
+    original: Other Africa
+    status: needs_review
+  - en: ''
+    original: Other America
+    status: needs_review
+  - en: ''
+    original: Other Asia
+    status: needs_review
+  - en: ''
+    original: Other Countries
+    status: needs_review
+  - en: ''
+    original: Other Europe
+    status: needs_review
+  - en: ''
+    original: Peru
+    status: needs_review
+  - en: ''
+    original: Saudi Arabia
+    status: needs_review
+  - en: ''
+    original: Serbia
+    status: needs_review
+  - en: ''
+    original: Sierra Leone
+    status: needs_review
+  - en: ''
+    original: Singapore
+    status: needs_review
+  - en: ''
+    original: Slovakia
+    status: needs_review
+  - en: ''
+    original: Slovenia
+    status: needs_review
+  - en: ''
+    original: Somalia
+    status: needs_review
+  - en: ''
+    original: Sri Lanka
+    status: needs_review
+  - en: ''
+    original: Sudan
+    status: needs_review
+  - en: ''
+    original: Switzerland
+    status: needs_review
+  - en: ''
+    original: Syrian Arab Republic
+    status: needs_review
+  - en: ''
+    original: Taiwan, Province of China
+    status: needs_review
+  - en: ''
+    original: Tanzania, United Republic of
+    status: needs_review
+  - en: ''
+    original: Thailand
+    status: needs_review
+  - en: ''
+    original: Togo
+    status: needs_review
+  - en: ''
+    original: Trinidad and Tobago
+    status: needs_review
+  - en: ''
+    original: Tunisia
+    status: needs_review
+  - en: ''
+    original: Turkey
+    status: needs_review
+  - en: ''
+    original: Uganda
+    status: needs_review
+  - en: ''
+    original: United Arab Emirates
+    status: needs_review
+  - en: ''
+    original: Uzbekistan
+    status: needs_review
+  - en: ''
+    original: Venezuela
+    status: needs_review
+  - en: ''
+    original: Vietnam
+    status: needs_review
+  - en: ''
+    original: Zambia
     status: needs_review
   ethnicity:
   - en: ''
@@ -41806,6 +42599,65 @@ luxembourg/statec_lustat:
     status: ok
   - en: Ethiopia
     original: Éthiopie
+    status: ok
+magyarorszag/ksh_census2001_2011_timeline:
+  citizenship_country:
+  - en: Africa
+    original: Afrika
+    status: ok
+  - en: Austria
+    original: Ausztria
+    status: ok
+  - en: Australia and Oceania
+    original: Ausztrália és Óceánia
+    status: ok
+  - en: United States of America
+    original: Egyesült Államok
+    status: ok
+  - en: Other American country
+    original: Egyéb amerikai ország
+    status: ok
+  - en: Other European country
+    original: Egyéb európai ország
+    status: ok
+  - en: Other Asian country
+    original: Egyéb ázsiai ország
+    status: ok
+  - en: Stateless
+    original: Hontalan
+    status: ok
+  - en: Croatia
+    original: Horvátország
+    status: ok
+  - en: China
+    original: Kína
+    status: ok
+  - en: Poland
+    original: Lengyelország
+    status: ok
+  - en: Hungary
+    original: Magyarország
+    status: ok
+  - en: Germany
+    original: Németország
+    status: ok
+  - en: Russia
+    original: Oroszország
+    status: ok
+  - en: Romania
+    original: Románia
+    status: ok
+  - en: Serbia
+    original: Szerbia
+    status: ok
+  - en: Slovakia
+    original: Szlovákia
+    status: ok
+  - en: Ukraine
+    original: Ukrajna
+    status: ok
+  - en: Vietnam
+    original: Vietnám
     status: ok
 magyarorszag/ksh_census2022:
   ethnicity:

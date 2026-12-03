@@ -1012,3 +1012,22 @@ Añadidas etnicidad (vol. I, tabla 22, por región y distrito) y religión (tabl
 Hecho lo recomendado en Q112.2: la nacionalidad 2016/2021 sale ahora de 84727NED por municipio, COROP y provincia (307/334 municipios con dato), con la misma regla de territorio sin cambios; se retiran de 85644NED (nederland/cbs_statline_timeline) las regiones y años que cubre la fuente municipal (el transform lo calcula, no está fijado a mano). Totales nacionales y provinciales idénticos a 85644NED.
 1. En 2016, Groningen (NL11) y Friesland (NL12) siguen saliendo de 85644NED (55 categorías frente a 34), porque una corrección de límite sin habitantes de 2021 (Het Hogeland/Schiermonnikoog) los excluye de la regla estricta. ¿Dejarlos así, pasarlos a «no data», o activar `IGNORE_EMPTY_CHANGES` (Q108.1)? Recomendación: activar IGNORE_EMPTY_CHANGES si se acepta Q108.1; mientras tanto, así.
 2. Utrecht y Holanda Meridional 2016 se reconstruyen sumando municipios en las fronteras de NUTS 2024 (Leerdam y Zederik en Utrecht), así que no coinciden con la fila provincial publicada de 2016. Es lo correcto para la geometría actual.
+
+## Q119 — Línea temporal: Montenegro, censo 2003; licencia de MONSTAT; Eslovenia por municipio (no bloquea) · ABIERTA · 2026-12-03
+Añadidos etnia (libro 1), religión y lengua materna (libro 3) del censo 2003 de MONSTAT, solo para Montenegro entero (como 2011: no hay geometría municipal); total 620 145, cuadra en las tres tablas. PDF con capa de texto.
+1. **Licencia**: MONSTAT publica ahora condiciones de uso con **CC BY 4.0** (https://www.monstat.org/eng/page.php?id=2242&pageid=1). ¿Cambiar Q14 = B por A y versionar los crudos de MONSTAT (2003, 2011, 2023, población)? Recomendación: sí. Mientras tanto siguen sin versionar.
+2. Religión y lengua materna de 2003 solo existen en cirílico (libro 3): `category` en cirílico tal cual. Ocho etiquetas inglesas son traducción del agente (Pro-oriental cults, Not a believer, Undeclared and unknown…).
+3. Grafías de 2003 «Nemci», «Madjari», «neopredeljeni» frente a «Njemci», «Mađari» de 2011: se guardan tal cual; misma etiqueta inglesa (Germans, Hungarians).
+4. **Eslovenia**: el censo 2002 ya es la fuente principal (2011 y 2021 no preguntaron etnia, lengua ni religión), así que no hay línea temporal más antigua. Pero ahora hay geometría LAU de Eslovenia: unos 166 de 212 municipios actuales coinciden con los de 2002 (quitando Koper/Ankaran, Trebnje y los 25 cambiados en 2006). ¿Añadir el nivel municipio a `eslovenia/surs_census2002` (religión, lengua materna, etnia eslovenos/otros; Q12 opción C)? Recomendación: sí.
+
+## Q120 — Línea temporal: Hungría, ciudadanía 2001 y 2011 (no bloquea) · ABIERTA · 2026-12-03
+Etnicidad, lengua y religión de 2001/2011 ya estaban (`ksh_census2022_timeline`, hasta municipios). Añadida la **ciudadanía** (KSH, censo 2011, datos territoriales, tabla 1.1.2.3, que trae 2001 y 2011): 10 países + resto por continente + apátridas, por país, condado y NUTS 2 (no hay tabla por municipio). Totales 10 198 315 y 9 937 628, cuadran. CC BY 4.0.
+1. **Errata de KSH**: Croacia 2001 en el fichero nacional (1246) contradice su subtotal y su total (369, que es la suma de los condados). NUTS0 se construye con la suma de los condados. ¿De acuerdo? Recomendación: sí.
+2. **Balatonvilágos** pasó de Veszprém a Somogy después de 2011: Veszprém, Somogy, HU21 y HU23 quedan «no data» (nunca se reparte). ¿O mostrarlos con nota «límites del año del censo» (0,3 % de su población)? Recomendación: «no data».
+3. País de nacimiento por país no se publica (solo mismo municipio / otro / extranjero). No se añade.
+
+## Q121 — Línea temporal: Irlanda 2011 y 2016, nacionalidad y país de nacimiento por condado (no bloquea) · ABIERTA · 2026-12-03
+Añadidas a `eire/cso_census_timeline` la nacionalidad (CSO E7002, 148 partidas) y el país de nacimiento (E7050, 123) de 2011 y 2016 por condado → NUTS3 y Estado; totales 4 525 281 y 4 689 921, cuadran. Etnicidad y religión de esos años ya estaban (SAPS).
+1. E7050 no publica la fila «Ireland»: se escribe la suma exacta de «nacidos en el condado de residencia» + «en otro condado» como «Ireland» (la categoría de 2002). No es agrupar categorías distintas, pero ¿aceptado (regla 3)? Recomendación: sí.
+2. «Irish-Other» cambia de alcance (17 726 en 2011, 2 245 en 2016, porque CSO amplió el desglose de dobles nacionalidades): se deja tal cual y se avisa en la nota.
+3. «Congo» mezcla las dos repúblicas (nota de CSO).

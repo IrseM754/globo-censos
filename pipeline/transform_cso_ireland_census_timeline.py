@@ -1,4 +1,4 @@
-"""Ireland, Census of Population 2002 and 2006 by county (CSO PxStat; download_cso_ireland_census_timeline.py) ->
+"""Ireland, Census of Population 2002, 2006, 2011 and 2016 by county (CSO PxStat; download_cso_ireland_census_timeline.py) ->
 common format, for the timeline (QUESTIONS.md Q84).
 
 Reads   data/raw/eire/cso_census_timeline/<table>.json
@@ -14,12 +14,23 @@ Tables (both sexes; categories as published by the CSO, in English):
   2006  C0501 ethnic or cultural background -> culture/ethnicity
         C1307 religion                -> religion/religion
         C0905 ability to speak Irish  -> language/irish_speaking_ability   (population aged 3+)
+  2011 and 2016 (census 10 April 2011, 24 April 2016; population usually resident and present in the State, as
+  B0436/B0442; one table holds both years):
+        E7002 nationality             -> culture/citizenship_country
+        E7050 birthplace              -> culture/country_of_birth       (Aggregate Town or Rural Area = "State")
+  Ethnicity and religion for 2011 and 2016 by county are already in eire/cso_saps2022_timeline
+  (transform_cso_ireland_timeline.py), so they are not repeated here.
 Each table lists a total, some published subtotals and the items inside them. The subtotals named in GROUPS are left
 out and their published items kept, except in B0442, where the published "Ireland" row is kept instead of its split
 into "county of usual residence" / "other county" (a split by county, not by country of birth). The remaining items
 must add up exactly to the published total of every area (checked); share = value / total; zeros not written.
+E7050 publishes no "Ireland" row, only its split into "county of usual residence" / "other county"; their exact sum
+is written as "Ireland", the category of B0442 (the same country, split by county of residence, not by country).
+E7002 changed its dual-nationality breakdown in 2016 (CSO note): in 2011 "Irish-Other" holds the dual Irish not in
+"Irish-American", "Irish-UK" or "Irish-Other European"; in 2016 it is a narrower residual. Labels kept as published.
 
-Geography: the tables are by county (the 2002/2006 administrative counties and cities, or the 26 counties). Each
+Geography: the tables are by county (the 2002/2006 administrative counties and cities, or the 26 counties; E7002 and
+E7050 give 2011 too on the 2014 local authorities: Limerick and Waterford "City and County", one Tipperary). Each
 county is taken whole (the four Dublin authorities, the cities and counties of Cork, Galway, Limerick and Waterford,
 and North and South Tipperary as their county; where the table has both the county row and its parts, the parts are
 checked to add up to the county row) and assigned to the one NUTS 3 region of today that the 2019 local electoral
@@ -27,10 +38,12 @@ areas of that county belong to, as in transform_cso_ireland_timeline.py (checked
 covered). NUTS 3 = sum of its whole counties; NUTS 0 = the published State row (checked against the counties).
 NUTS 2 is not published (as in the base source) and there are no figures on today's local electoral areas (LAU):
 'no data'. Nationality and birthplace are written for NUTS 3 and the State (2002 only: the CSO publishes no 2006
-county table of them; the 2006 State figure is Eurostat's, europa/eurostat_migr_pop1ctz_timeline).
+county table of them; the 2006 State figure is Eurostat's, europa/eurostat_migr_pop1ctz_timeline) and for 2011
+and 2016.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -48,19 +61,27 @@ RAW = schema.RAW_DIR / "eire" / "cso_census_timeline"
 OUT = schema.PROCESSED_DIR / "eire_cso_census_timeline.parquet"
 BOTH = "Both sexes"
 PROVINCES = {"state", "leinster", "munster", "connacht", "ulster (part of)"}
-# table -> (year, layer, variable, total item, published subtotals left out)
+IRELAND_SPLIT = ("Ireland - county of usual residence", "Ireland - county other than county of usual residence")
+# dimensions other than sex, area and item: the category taken
+FIXED = {"Aggregate Town or Rural Area": "State"}
+# (table, year) -> (layer, variable, total item, published subtotals left out, {new item: published items summed})
 TABLES = {
-    "B0436": (2002, "culture", "citizenship_country", "All nationalities", {"All Irish"}),
-    "B0442": (2002, "culture", "country_of_birth", "All countries",
+    ("B0436", 2002): ("culture", "citizenship_country", "All nationalities", {"All Irish"}, {}),
+    ("B0442", 2002): ("culture", "country_of_birth", "All countries",
               {"Ireland - county of usual residence", "Ireland - county other than county of usual residence",
                "All countries excluding Ireland", "EU 15 excluding Ireland", "Other Europe (19)", "Africa (2)",
-               "Asia (2)", "America (2)"}),
-    "B1206": (2002, "religion", "religion", "All religions", set()),
-    # "B1105": (2002, "language", "irish_speaking_ability", "Population", set()),   # not shown until QUESTIONS.md Q102.1
-    "C0501": (2006, "culture", "ethnicity", "All ethnic or cultural backgrounds", set()),
-    "C1307": (2006, "religion", "religion", "All religions", set()),
-    # "C0905": (2006, "language", "irish_speaking_ability", "Population", set()),   # not shown until QUESTIONS.md Q102.1
+               "Asia (2)", "America (2)"}, {}),
+    ("B1206", 2002): ("religion", "religion", "All religions", set(), {}),
+    # ("B1105", 2002): ("language", "irish_speaking_ability", "Population", set(), {}),  # not shown until Q102.1
+    ("C0501", 2006): ("culture", "ethnicity", "All ethnic or cultural backgrounds", set(), {}),
+    ("C1307", 2006): ("religion", "religion", "All religions", set(), {}),
+    # ("C0905", 2006): ("language", "irish_speaking_ability", "Population", set(), {}),  # not shown until Q102.1
+    ("E7002", 2011): ("culture", "citizenship_country", "All nationalities", set(), {}),
+    ("E7002", 2016): ("culture", "citizenship_country", "All nationalities", set(), {}),
+    ("E7050", 2011): ("culture", "country_of_birth", "All countries", set(), {"Ireland": IRELAND_SPLIT}),
+    ("E7050", 2016): ("culture", "country_of_birth", "All countries", set(), {"Ireland": IRELAND_SPLIT}),
 }
+RAW_TABLES = sorted({t for t, _ in TABLES})
 
 
 def clean(label: str) -> str:
@@ -73,34 +94,43 @@ def county_key(label: str) -> str:
     return tl.county_key(label)
 
 
-def read(table: str) -> tuple[int, dict[str, dict[str, float]]]:
-    """(year, {area label: {item label: value}}) for both sexes."""
+def read(table: str, year: int) -> dict[str, dict[str, float]]:
+    """{area label: {item label: value}} for both sexes and the given census year."""
     d = json.loads((RAW / f"{table}.json").read_text(encoding="utf-8"))
     ids, size = d["id"], d["size"]
     dims = {k: d["dimension"][k] for k in ids}
-    (year,) = tl.ordered(dims[ids[-1]]["category"])
-    if not ids[-1].startswith("TLIST") or size[0] != 1 or size[-1] != 1:
+    if not ids[-1].startswith("TLIST") or size[0] != 1:
         raise ValueError(f"{table}: unexpected dimensions {ids} {size}")
+    pos = {k: {c: i for i, c in enumerate(tl.ordered(dims[k]["category"]))} for k in ids}
+    labels = {k: dims[k]["category"]["label"] for k in ids}
+    fixed = {ids[0]: 0}
+    years = {labels[ids[-1]][c]: i for c, i in pos[ids[-1]].items()}
+    if str(year) not in years:
+        raise ValueError(f"{table}: no year {year} in {sorted(years)}")
+    fixed[ids[-1]] = years[str(year)]
     sex = next(k for k in ids if dims[k]["label"] == "Sex")
-    area = next(k for k in ids if re.search(r"County|Province", dims[k]["label"]) and k != sex)
-    item = next(k for k in ids[1:-1] if k not in (sex, area))
+    (fixed[sex],) = [i for c, i in pos[sex].items() if labels[sex][c] == BOTH]
+    for k in ids[1:-1]:
+        if dims[k]["label"] in FIXED:
+            (fixed[k],) = [i for c, i in pos[k].items() if labels[k][c] == FIXED[dims[k]["label"]]]
+    free = [k for k in ids if k not in fixed]
+    area = next(k for k in free if re.search(r"County|Province", dims[k]["label"]))
+    (item,) = [k for k in free if k != area]
     stride, s = {}, 1
     for k, n in zip(reversed(ids), reversed(size)):
         stride[k] = s
         s *= n
-    pos = {k: {c: i for i, c in enumerate(tl.ordered(dims[k]["category"]))} for k in ids}
-    labels = {k: dims[k]["category"]["label"] for k in ids}
-    (si,) = [i for c, i in pos[sex].items() if labels[sex][c] == BOTH]
+    off = sum(i * stride[k] for k, i in fixed.items())
     out: dict[str, dict[str, float]] = {}
     for a, ai in pos[area].items():
         row = {}
         for c, ci in pos[item].items():
-            v = d["value"][si * stride[sex] + ai * stride[area] + ci * stride[item]]
+            v = d["value"][off + ai * stride[area] + ci * stride[item]]
             if v is None:
                 raise ValueError(f"{table} {labels[area][a]} {labels[item][c]}: no value")
             row[clean(labels[item][c])] = float(v)
         out[clean(labels[area][a])] = row
-    return int(year), out
+    return out
 
 
 def counties(table: str, data: dict[str, dict[str, float]]) -> tuple[pd.DataFrame, pd.Series]:
@@ -155,10 +185,13 @@ def transform() -> tuple[pd.DataFrame, dict]:
     if set(c_n3.values()) != ie_n3:
         raise ValueError("counties do not cover the Irish NUTS 3 regions")
     rows = []
-    for table, (year, layer, variable, total, groups) in TABLES.items():
-        y, data = read(table)
-        if y != year:
-            raise ValueError(f"{table}: year {y}")
+    for (table, year), (layer, variable, total, groups, merge) in TABLES.items():
+        data = read(table, year)
+        for row in data.values():
+            for new, parts in merge.items():
+                if new in row:
+                    raise ValueError(f"{table}: {new} is already published")
+                row[new] = sum(row.pop(p) for p in parts)
         df, state = counties(table, data)
         if set(df.index) != set(c_n3):
             raise ValueError(f"{table}: counties {sorted(set(df.index) ^ set(c_n3))}")
@@ -190,13 +223,18 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 
 def have_raw() -> bool:
-    return all((RAW / f"{t}.json").is_file() for t in TABLES)
+    return all((RAW / f"{t}.json").is_file() for t in RAW_TABLES)
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--out-dir", type=Path, default=OUT.parent, help="output folder (default data/processed)")
+    args = ap.parse_args()
     df, _ = transform()
-    df.to_parquet(OUT, index=False)
-    print(OUT, len(df), "rows")
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    out = args.out_dir / OUT.name
+    df.to_parquet(out, index=False)
+    print(out, len(df), "rows")
     return 0
 
 

@@ -1,13 +1,14 @@
-# CSO — Census of Population 2002 and 2006, tables by county (PxStat)
+# CSO — Census of Population 2002, 2006, 2011 and 2016, tables by county (PxStat)
 
 - **API**: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/<table>/JSON-stat/2.0/en
-- **Tables**: B0436, B0442, B1206, B1105, C0501, C1307, C0905
+- **Tables**: B0436, B0442, B1206, B1105, C0501, C1307, C0905, E7002, E7050
   (2002: nationality, birthplace, religion, ability to speak Irish; 2006: ethnic or cultural background, religion,
-  ability to speak Irish; by province, county or city).
+  ability to speak Irish; by province, county or city; 2011 and 2016: nationality (E7002) and birthplace (E7050)
+  by county of usual residence, the 2014 local authorities).
 - **Download date**: 2026-12-03
 - **Licence**: CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source
-  to cite: Central Statistics Office, Census of Population 2002 / 2006. Raw files versioned.
-- **Reference dates**: census night 28 April 2002 and 23 April 2006. Nationality, birthplace and ethnicity:
+  to cite: Central Statistics Office, Census of Population 2002 / 2006 / 2011 / 2016. Raw files versioned.
+- **Reference dates**: census night 28 April 2002, 23 April 2006, 10 April 2011 and 24 April 2016. Nationality, birthplace and ethnicity:
   population usually resident and present in the State; religion: whole population (de facto); ability to speak
   Irish: population aged 3 years and over.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
@@ -19,3 +20,5 @@
   - `C0501.json` (9622 bytes, SHA-256 589f3a0318d105296cde34faa6b1fca43ddc4934607b7c23a83021c0f6d73b55)
   - `C1307.json` (13330 bytes, SHA-256 4674ca047729190a4c3c35e235306ebc574a62b66b817e422c23c348bc8dde0b)
   - `C0905.json` (7488 bytes, SHA-256 3a0d948e3e9b81096116069e6590e7c649df8743dbf3beb579ab6497e439e0ca)
+  - `E7002.json` (141628 bytes, SHA-256 2249204f2604be09ad12988546168c0521d71248b99aafb6f886c67031eaad97)
+  - `E7050.json` (338444 bytes, SHA-256 ea3db1a53ec33594784ef5590181fb255de8b5e4eccc4b385478bb45ed71d954)
