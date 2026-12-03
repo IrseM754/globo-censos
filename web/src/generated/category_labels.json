@@ -6058,6 +6058,21 @@
    "États-Unis d'Amérique": "United States"
   }
  },
+ "georgia/geostat_census1989_timeline": {
+  "ethnicity": {
+   "აზერბაიჯანელი": "Azerbaijanian",
+   "აფხაზი": "Abkhaz",
+   "ბერძენი": "Greek",
+   "ებრაელი": "Jewish",
+   "იეზიდი": "Yezidis",
+   "ოსი": "Ossetian",
+   "რუსი": "Russian",
+   "სომეხი": "Armenian",
+   "სხვა": "Other",
+   "უკრაინელი": "Ukrainian",
+   "ქართველი": "Georgian"
+  }
+ },
  "georgia/geostat_census2002_timeline": {
   "ethnicity": {
    "აზერბაიჯანელი": "Azerbaijanis",
@@ -8268,6 +8283,19 @@
    "Ortodox keresztény": "Orthodox Christian",
    "Református": "Calvinist",
    "Vallási közösséghez, felekezethez nem tartozó": "Not belong to any church, denomination"
+  }
+ },
+ "moldova/bns_census1989_timeline": {
+  "ethnicity": {
+   "Alte naţionalităţi": "Other nationalities",
+   "Bulgari": "Bulgarians",
+   "Evrei": "Jews",
+   "Găgăuzi": "Gagauz",
+   "Moldoveni": "Moldovans",
+   "Români": "Romanians",
+   "Ruşi": "Russians",
+   "Ucraineni": "Ukrainians",
+   "Ţigani": "Roma"
   }
  },
  "moldova/bns_census2004_timeline": {

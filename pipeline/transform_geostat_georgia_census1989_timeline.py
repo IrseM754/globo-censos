@@ -117,7 +117,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out-dir", type=Path, default=None)
     ap.add_argument("--whole-republic", action="store_true",
-                    help="write the published whole-republic figure on GE, GE12 and GE48 (needs approval)")
+                    help="write the published whole-republic figure on GE, GE12 and GE48 (approved by the user on 2026-12-03, QUESTIONS.md Q131.1 = B)")
     args = ap.parse_args(argv)
     total, values, labels = read_table()
     print("total (thousands)", total / 10, {labels[k]: v / 10 for k, v in values.items()})

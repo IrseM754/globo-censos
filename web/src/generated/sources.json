@@ -147,7 +147,7 @@
    "downloaded": "2026-12-03",
    "licence": "https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485 (re-use with the source cited). Source to cite: National Statistical Institute.",
    "reference": "4 December 1992 (census date \"4.12.1992\" as printed in NSI's comparative tables by census year, SrTables.htm, saved only for the date), column \"1992\" of the second table \"Население по вероизповедание и години на преброявания\" (national figures of the censuses of 1910, 1920, 1926, 1934, 1946, 1992 and 2001; block \"Брой\" = counts, block \"Структура - %\" = percentages).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/religion"
    ],
@@ -545,7 +545,7 @@
    "licence": "MONSTAT terms of use (https://www.monstat.org/eng/page.php?id=2242&pageid=1): data and publications on the MONSTAT website may be freely used, reproduced and further distributed citing MONSTAT as the source; CC BY 4.0 unless otherwise stated. Raw files versioned (QUESTIONS.md Q119.1).",
    "reference": "31 March 1991 (column \"1991\"; the census date is printed in the same yearbook, housing chapter: \"31.03.1981. i 31.03.1991. prikupljeni su popisima stanovništva\"). The 1991 census counted as permanent population also the citizens working or staying abroad (methodological notes of the yearbook).",
    "url": "https://www.monstat.org/userfiles/file/publikacije/Statisticki%20godi%C5%A1njak%20CG.-2010,%20za%20WEB.pdf",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity"
    ],
@@ -753,7 +753,7 @@
    "reference": "1 January of each year (persons in the Central Person Register). 1 January 2000 is the first position of the timeline (QUESTIONS.md Q125).",
    "licence": "DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).",
    "url": "https://api.statbank.dk/v1/data",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth"
    ],
@@ -763,10 +763,7 @@
    "years": [
     "2000",
     "2001",
-    "2006",
-    "2011",
-    "2016",
-    "2021"
+    "2006"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -1863,7 +1860,7 @@
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw file versioned.",
    "reference": "1 January 2000; figures transmitted to Eurostat by the national statistical institutes, national level only, whole population (age TOTAL, sex T).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth"
    ],
@@ -2021,6 +2018,26 @@
    "boundary_versions": [
     "LAU2024",
     "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "georgia/geostat_census1989_timeline",
+   "title": "Geostat — Statistical Yearbook of Georgia 2018: population by ethnicity at the 1989 census",
+   "reference": "1989 (population census; the table gives only the year).",
+   "downloaded": "2026-12-03",
+   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): free reuse for any purpose citing Geostat as the source.",
+   "raw_versioned": true,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1989"
+   ],
+   "boundary_versions": [
+    "GEADM2024"
    ]
   },
   {
@@ -2358,7 +2375,7 @@
    "reference": "1 January of each year (registration in religious and life stance organisations recorded in the National Registry; table note: \"Tölur miðast við 1. janúar ár hvert\"); whole country only. 1 January 2000 is the first position of the timeline (QUESTIONS.md Q125).",
    "licence": "CC BY 4.0 (Statistics Iceland, https://www.statice.is/about-statistics-iceland/terms-of-use/).",
    "url": "https://px.hagstofa.is/pxen/api/v1/en/Samfelag/menning/5_trufelog/trufelog/MAN10001.px",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/religion"
    ],
@@ -3082,6 +3099,26 @@
    "boundary_versions": [
     "LAU2024",
     "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "moldova/bns_census1989_timeline",
+   "title": "BNS Moldova — Statistical Yearbook 2017, chapter 2 \"Population\": nationalities at the 1989 census",
+   "reference": "1989 (population census of 12 January 1989, whole republic).",
+   "downloaded": "2026-12-03",
+   "licence": "BNS terms of use, Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite: National Bureau of Statistics of the Republic of Moldova, Statistical Yearbook 2017.",
+   "raw_versioned": true,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1989"
+   ],
+   "boundary_versions": [
+    "MDADM2024"
    ]
   },
   {
@@ -5050,14 +5087,6 @@
    "raw_versioned": true
   },
   {
-   "source_id": "georgia/geostat_census1989_timeline",
-   "title": "Geostat — Statistical Yearbook of Georgia 2018: population by ethnicity at the 1989 census",
-   "reference": "1989 (population census; the table gives only the year).",
-   "downloaded": "2026-12-03",
-   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): free reuse for any purpose citing Geostat as the source.",
-   "raw_versioned": false
-  },
-  {
    "source_id": "georgia/geostat_population",
    "title": "Geostat — population as of 1 January 2026 by regions and self-governed units",
    "reference": "1 January 2026. Estimate based on the 2024 General Population Census plus natural and migration movement; no figures for the occupied territories (Abkhazia, Tskhinvali region / South Ossetia).",
@@ -5207,14 +5236,6 @@
    "title": "NSO Malta — Census of Population and Housing 2005 (Volume 1: Population) and 2011 (Final Report)",
    "downloaded": "2026-12-03",
    "licence": "no reuse licence stated in the reports or on the publication pages. Figures are shown citing the source (National Statistics Office, Malta). Raw files not versioned: regenerate with pipeline/download_nso_malta_census_timeline.py.",
-   "raw_versioned": false
-  },
-  {
-   "source_id": "moldova/bns_census1989_timeline",
-   "title": "BNS Moldova — Statistical Yearbook 2017, chapter 2 \"Population\": nationalities at the 1989 census",
-   "reference": "1989 (population census of 12 January 1989, whole republic).",
-   "downloaded": "2026-12-03",
-   "licence": "BNS terms of use, Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite: National Bureau of Statistics of the Republic of Moldova, Statistical Yearbook 2017.",
    "raw_versioned": false
   },
   {

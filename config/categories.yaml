@@ -37984,6 +37984,41 @@ france/insee_rp_timeline:
   - en: United States
     original: États-Unis d'Amérique
     status: ok
+georgia/geostat_census1989_timeline:
+  ethnicity:
+  - en: Azerbaijanian
+    original: აზერბაიჯანელი
+    status: ok
+  - en: Abkhaz
+    original: აფხაზი
+    status: ok
+  - en: Greek
+    original: ბერძენი
+    status: ok
+  - en: Jewish
+    original: ებრაელი
+    status: ok
+  - en: Yezidis
+    original: იეზიდი
+    status: ok
+  - en: Ossetian
+    original: ოსი
+    status: ok
+  - en: Russian
+    original: რუსი
+    status: ok
+  - en: Armenian
+    original: სომეხი
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Ukrainian
+    original: უკრაინელი
+    status: ok
+  - en: Georgian
+    original: ქართველი
+    status: ok
 georgia/geostat_census2002_timeline:
   ethnicity:
   - en: Other ethnicities (not listed separately)
@@ -48831,6 +48866,35 @@ magyarorszag/ksh_census2022_timeline:
     status: ok
   - en: Not belong to any church, denomination
     original: Vallási közösséghez, felekezethez nem tartozó
+    status: ok
+moldova/bns_census1989_timeline:
+  ethnicity:
+  - en: Other nationalities
+    original: Alte naţionalităţi
+    status: ok
+  - en: Bulgarians
+    original: Bulgari
+    status: ok
+  - en: Jews
+    original: Evrei
+    status: ok
+  - en: Gagauz
+    original: Găgăuzi
+    status: ok
+  - en: Moldovans
+    original: Moldoveni
+    status: ok
+  - en: Romanians
+    original: Români
+    status: ok
+  - en: Russians
+    original: Ruşi
+    status: ok
+  - en: Ukrainians
+    original: Ucraineni
+    status: ok
+  - en: Roma
+    original: Ţigani
     status: ok
 moldova/bns_census2004_timeline:
   ethnicity:

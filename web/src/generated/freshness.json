@@ -1329,6 +1329,13 @@
    ],
    "ethnicity": [
     {
+     "years": "1989",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "georgia/geostat_census1989_timeline",
+     "levels": "NUTS0 (3)"
+    },
+    {
      "years": "2002",
      "kind": "census",
      "variable": "ethnicity",
@@ -2236,6 +2243,13 @@
     }
    ],
    "ethnicity": [
+    {
+     "years": "1989",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "moldova/bns_census1989_timeline",
+     "levels": "NUTS0 (3)"
+    },
     {
      "years": "2004",
      "kind": "census",

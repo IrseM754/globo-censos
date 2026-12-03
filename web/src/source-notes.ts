@@ -50,6 +50,8 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "balgariya/nsi_census2001", note: "note.nsi2001" },
   { source: "magyarorszag/ksh_census2001_2011_timeline", note: "note.ksh2001_2011" },
   { source: "crna_gora/monstat_census2003_timeline", note: "note.monstat2003" },
+  { source: "moldova/bns_census1989_timeline", note: "note.bns1989" },
+  { source: "georgia/geostat_census1989_timeline", note: "note.geostat1989" },
   { source: "georgia/geostat_census2002_timeline", note: "note.geostat2002" },
   { source: "moldova/bns_census2004_timeline", note: "note.bns2004" },
   { source: "russia/rosstat_vpn2002_timeline", note: "note.rosstat_vpn2002" },

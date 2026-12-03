@@ -252,6 +252,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (7), NUTS3 (52) | `france/insee_rp2023` |
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2008–2018 | census (INSEE RP ), 1 Jan | NUTS0 (1), NUTS2 (6), NUTS3 (51) | `france/insee_rp_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
+| GE | Ethnicity | **main** | `ethnicity` | 1989 | census | NUTS0 (3) | `georgia/geostat_census1989_timeline` |
 | GE | Ethnicity | **main** | `ethnicity` | 2002 | census | municipality (56), region (7) | `georgia/geostat_census2002_timeline` |
 | GE | Ethnicity | **main** | `ethnicity` | 2014 | census | NUTS0 (1), region (11) | `georgia/geostat_census2014_timeline` |
 | GE | Ethnicity | **main** | `ethnicity` | 2024 | census | NUTS0 (1), municipality (63), region (11) | `georgia/geostat_census2024` |
@@ -404,6 +405,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MC | Nationality | **main** | `citizenship_country` | 2000 | census | country (1) | `monaco/census2000_timeline` |
 | MC | Nationality | **main** | `citizenship_country` | 2025 | register-based census | country (1) | `monaco/imsee_census2025` |
 | MD | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
+| MD | Ethnicity | **main** | `ethnicity` | 1989 | census | NUTS0 (3) | `moldova/bns_census1989_timeline` |
 | MD | Ethnicity | **main** | `ethnicity` | 2004 | census | NUTS0 (1), raion (35) | `moldova/bns_census2004_timeline` |
 | MD | Ethnicity | **main** | `ethnicity` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
 | MD | Ethnicity | **main** | `ethnicity` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |

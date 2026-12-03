@@ -156,7 +156,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out-dir", type=Path, default=None)
     ap.add_argument("--whole-republic", action="store_true",
-                    help="write the published whole-republic figure on MD, MD-BD and MD-SN (needs approval)")
+                    help="write the published whole-republic figure on MD, MD-BD and MD-SN (approved by the user on 2026-12-03, QUESTIONS.md Q131.1 = B)")
     args = ap.parse_args(argv)
     totals, values, printed = read_table()
     print("total", totals[YEAR], {ro: v[YEAR] for ro, v in values.items()})
