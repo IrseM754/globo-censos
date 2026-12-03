@@ -9,6 +9,10 @@
 - **Reference dates**: 31 December 2005, 31 December 2010 (table 3 of the 2015 edition: the 2010 edition is only a
   PDF), 31 December 2015, 31 December 2020. Shown as years 2005/2010/2015/2020 (as `destatis_azr2025` shows
   31 December 2025 as 2025), i.e. the timeline steps 1 January 2006/2011/2016/2021.
+- **31 December 2000** (first step of the timeline, QUESTIONS.md Q125): Germany only, from table 3 of the 2005
+  edition (Germany 1998-2005). That table gives no figure for the citizenship of the former Yugoslavia / Serbia and
+  Montenegro before 2004, so those persons are inside the residual of citizenships not shown separately. The
+  editions before 2003 are scanned PDFs only (no Länder figures for 2000).
 - **Population covered**: foreign residents only (persons without German citizenship registered in the
   Ausländerzentralregister); never subtracted from another source (QUESTIONS.md Q58).
 - **Tables used**: table 10 (Länder x selected citizenships, with continent subtotals), table 3 (Germany, selected

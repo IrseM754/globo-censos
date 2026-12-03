@@ -13,6 +13,12 @@ www2.census.gov are used instead (no key). Only the files that hold the table an
         segment: usgeo_uf1.zip + us00002_uf1.zip are saved as published (zips).
 Both National files hold every state (50, DC and Puerto Rico) and every county / county equivalent (Puerto Rico's
 municipios included; checked by the transform), so the per-state files are not needed.
+2000 Summary File 3 (sample data; timeline start, QUESTIONS.md Q125): the 2000 equivalents of the ACS tables of the
+other United States modes. Final National file (Summary_File_3/0_National/, one zip per segment, saved as published):
+usgeo_uf3.zip and the segments 02 (matrices P15 to P24: P21 «Place of birth by citizenship status»), 20 (PCT9 to
+PCT15: PCT10 «Age by language spoken at home for the population 5 years and over») and 22 (PCT18 «Ancestry (total
+categories tallied) for people with one or more ancestry categories reported», PCT19 «Place of birth for the
+foreign-born population»); segmentation from the release's README (Figure 2-2), saved too.
 Also saved:
   - the table metadata of the Census Data API (groups P5 of 2010 SF1; P008, P006, P007 of 2000 SF1: labels as
     published and number of cells; metadata needs no key), used by the transform for category names and offsets;
@@ -24,7 +30,7 @@ Public domain (U.S. Government Work). The data files are large and are not versi
 regenerates them. SOURCE.md lists each file with its SHA-256.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_census_us_decennial_timeline.py
-Writes  data/raw/eeuu/census_decennial_timeline/{2010,2000}/... , county-changes.*.html, SOURCE.md
+Writes  data/raw/eeuu/census_decennial_timeline/{2010,2000,2000_sf3}/... , county-changes.*.html, SOURCE.md
 """
 from __future__ import annotations
 
@@ -55,6 +61,15 @@ SEGMENT_2010 = "00003"
 FOLDERS_2000 = [("0Final_National", "us")]
 SEGMENT_2000 = "00002"
 META = [(2010, "P5"), (2000, "P008"), (2000, "P006"), (2000, "P007")]
+# 2000 Summary File 3: segments and the table groups whose metadata gives labels and offsets (segment -> tables in
+# file order up to the last one used)
+SF3_2000 = "https://www2.census.gov/census_2000/datasets/Summary_File_3"
+SF3_FOLDER = "2000_sf3"
+SF3_API_META = "https://api.census.gov/data/2000/dec/sf3/groups/{group}.json"
+SF3_SEGMENTS = {"00002": ["P015", "P016", "P017", "P018", "P019", "P020", "P021"],
+                "00020": ["PCT009", "PCT010"],
+                "00022": ["PCT018", "PCT019"]}
+SF3_README = f"{SF3_2000}/0README_SF3.txt"
 READMES = [(2010, f"{SF1_2010}/0README_SF1_v2.pdf"), (2000, f"{SF1_2000}/0README_SF1.txt")]
 
 SOURCE_MD = """# U.S. Census Bureau — 2010 and 2000 Census Summary File 1 (timeline, race and Hispanic origin)
@@ -70,6 +85,13 @@ SOURCE_MD = """# U.S. Census Bureau — 2010 and 2000 Census Summary File 1 (tim
   - The National files hold every state (50, DC, Puerto Rico) and every county or county equivalent.
   - Table metadata (labels as published, cells): {meta}
   - Release READMEs: {readmes}
+- **2000 Summary File 3** (sample data, reference date 1 April 2000; folder `2000_sf3/`): tables **P21** «Place of
+  Birth by Citizenship Status» (segment 02), **PCT10** «Age by Language Spoken at Home for the Population 5 Years
+  and Over» (segment 20), **PCT18** «Ancestry (Total Categories Tallied) for People with One or More Ancestry
+  Categories Reported» and **PCT19** «Place of Birth for the Foreign-Born Population» (segment 22). Files:
+  {sf3}/0_National/{{usgeo_uf3.zip,us00002_uf3.zip,us00020_uf3.zip,us00022_uf3.zip}}, saved as published; README
+  with the segmentation: {sf3_readme}; table metadata: {sf3_meta}. Transform:
+  `pipeline/transform_census_us_sf3_timeline.py` (timeline start, QUESTIONS.md Q125).
 - **County changes**: «Substantial Changes to Counties and County Equivalent Entities: 1970-Present», U.S. Census
   Bureau: {changes}
 - **Download date**: {today}
@@ -153,6 +175,15 @@ def main() -> int:
                 if not content.startswith(b"PK"):
                     raise ValueError(f"{name}: not a zip archive")
                 save(OUT / "2000" / name, content)
+    for name in ["usgeo_uf3.zip", *(f"us{seg}_uf3.zip" for seg in SF3_SEGMENTS)]:
+        if not (OUT / SF3_FOLDER / name).is_file():
+            content = get(f"{SF3_2000}/0_National/{name}")
+            if not content.startswith(b"PK"):
+                raise ValueError(f"{name}: not a zip archive")
+            save(OUT / SF3_FOLDER / name, content)
+    for group in [g for groups in SF3_SEGMENTS.values() for g in groups]:
+        save(OUT / SF3_FOLDER / f"api_groups_{group}.json", get(SF3_API_META.format(group=group)))
+    save(OUT / SF3_FOLDER / "0README_SF3.txt", get(SF3_README))
     for year, group in META:
         save(OUT / str(year) / f"api_groups_{group}.json", get(API_META.format(year=year, group=group)))
     for year, url in READMES:
@@ -163,7 +194,8 @@ def main() -> int:
     files = "\n".join(f"  - `{p.relative_to(OUT).as_posix()}` ({p.stat().st_size} bytes) — "
                       f"{hashlib.sha256(p.read_bytes()).hexdigest()}" for p in on_disk)
     (OUT / "SOURCE.md").write_text(SOURCE_MD.format(
-        sf2010=SF1_2010, sf2000=SF1_2000,
+        sf2010=SF1_2010, sf2000=SF1_2000, sf3=SF3_2000, sf3_readme=SF3_README,
+        sf3_meta=", ".join(SF3_API_META.format(group=g) for groups in SF3_SEGMENTS.values() for g in groups),
         meta=", ".join(API_META.format(year=y, group=g) for y, g in META),
         readmes=", ".join(u for _, u in READMES),
         changes=", ".join(CHANGES.format(page=p) for p in CHANGE_PAGES),

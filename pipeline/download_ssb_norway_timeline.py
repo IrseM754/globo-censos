@@ -1,12 +1,13 @@
 """Download older years of Norway's population by citizenship and of the foreign-born by country of birth (SSB), for
-the timeline (QUESTIONS.md Q84).
+the timeline (QUESTIONS.md Q84, Q125).
 
-Same tables as the newest figures, for the years of config/timeline.yaml that StatBank publishes:
+Same tables as the newest figures, for the years of config/timeline.yaml that StatBank publishes, plus BASELINE_YEAR
+(2000, i.e. 1 January 2000: what Norway shows at the first position of the timeline, Q125):
 - 11366 "Population, by citizenship (M)" (country, counties, municipalities, historical codes included): the table
   starts in 2016, so 2016 and 2021;
-- 05196 "Population, by sex, age and citizenship" (whole country only): 2001 and 2006, the years before 11366 starts
+- 05196 "Population, by sex, age and citizenship" (whole country only): 2000, 2001 and 2006, the years before 11366 starts
   (sex and age eliminated, i.e. both sexes, all ages);
-- 05185 "Foreign-born, by sex, country background" (whole country, foreign-born only): every timeline year.
+- 05185 "Foreign-born, by sex, country background" (whole country, foreign-born only): every timeline year, 2000 included.
 - SSB KLASS, the official classification of municipalities (131): the code changes between each year of 11366 and
   1 January 2024 (the LAU 2024 division used by the map), to tell which municipalities kept their territory.
 
@@ -33,6 +34,7 @@ OUT_FB = schema.RAW_DIR / "norge" / "ssb_05185_timeline"
 API = "https://data.ssb.no/api/v0/en/table"
 KLASS = "https://data.ssb.no/api/klass/v1/classifications"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; open-data-research-client)"}
+BASELINE_YEAR = 2000        # Q125: the newest register figures with a reference date up to 31 December 2000
 DIVISION = "2024-01-01"     # LAU 2024 = the municipalities of 1 January 2024 (unchanged up to 2026)
 KLASS_TO = "2024-01-02"     # KLASS "to" is exclusive: changes in force on 1 January 2024 included
 
@@ -50,7 +52,8 @@ SOURCE_MD = """# SSB (Statistics Norway) — population by citizenship, older ye
 - **Download date**: {today}
 - **Reference date**: 1 January of each year (persons registered as residents in Norway).
 - **Licence**: CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest year comes from `../ssb/`.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125); the newest year comes
+  from `../ssb/`.
 - **Files** (SHA-256):
 {files}
 - **Reproduce**: `pipeline/download_ssb_norway_timeline.py` + `pipeline/transform_ssb_norway_timeline.py`.
@@ -68,7 +71,8 @@ SOURCE_MD_FB = """# SSB (Statistics Norway) — foreign-born population by count
 - **Download date**: {today}
 - **Reference date**: 1 January of each year (persons registered as residents in Norway).
 - **Licence**: CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest year comes from `../ssb_05185/`.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125); the newest year comes
+  from `../ssb_05185/`.
 - **Files** (SHA-256):
 {files}
 - **Reproduce**: `pipeline/download_ssb_norway_timeline.py` + `pipeline/transform_ssb_norway_timeline.py`.
@@ -106,7 +110,8 @@ def everything(code: str) -> dict:
 
 
 def main() -> int:
-    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
+    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["years"]})]
     OUT.mkdir(parents=True, exist_ok=True)
     OUT_FB.mkdir(parents=True, exist_ok=True)
     files, files_fb, got = [], [], {}

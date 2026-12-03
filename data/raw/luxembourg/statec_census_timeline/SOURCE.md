@@ -11,9 +11,10 @@
   - `DF_B1753.csv`: https://lustat.statec.lu/rest/data/LU1,DSD_CENSUS_HIST@DF_B1753,/all (Accept: `application/vnd.sdmx.data+csv;version=1.0.0`)
   - `DF_B1754.csv`: https://lustat.statec.lu/rest/data/LU1,DSD_CENSUS_HIST@DF_B1754,/all (Accept: `application/vnd.sdmx.data+csv;version=1.0.0`)
   - `DSD_CENSUS_HIST.structure.xml`: https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_HIST@DF_B1753/latest?references=all
-- **Selection**: everything (all codes, all census years); the transform uses the censuses of 2001 and 2011 only
+- **Selection**: everything (all codes, all census years); the transform uses the censuses of 1991, 2001 and 2011 only
   (the 2021 census and the newer register figures are other sources).
-- **Reference dates**: census of 15 February 2001; census of 1 February 2011 (population of usual residence).
+- **Reference dates**: census of 1 March 1991 (first step of the timeline, QUESTIONS.md Q125); census of
+  15 February 2001; census of 1 February 2011 (population of usual residence).
 - **Geography**: Luxembourg as a whole (the dataflows have no regional dimension).
 - **Download date**: 2026-12-03
 - **Licence**: Creative Commons CC0 1.0 (STATEC portal legal notice, https://statistiques.public.lu/en/support/notice.html:

@@ -1,5 +1,5 @@
 r"""Download older years of Sweden's population by country of birth and by foreign/Swedish background (SCB), for the
-timeline (QUESTIONS.md Q84).
+timeline (QUESTIONS.md Q84, Q125).
 
 The newest year comes from download_scb_sweden.py (the "CKM" tables, 2025 on). The same variables before 2025 are
 published in SCB's earlier tables, PxWeb API v1 (no key), English edition:
@@ -8,8 +8,9 @@ published in SCB's earlier tables, PxWeb API v1 (no key), English edition:
                           sex. Year 2002 - 2024 (country, counties, municipalities; one cell per age and sex)
   BE0101A/BefolkningNy    Population by region, marital status, age and sex. Year 1968 - 2024: only Sweden's total
                           (region 00, other variables eliminated), to check the national sum of the counties in tests.
-Years: every year of config/timeline.yaml that a table publishes (2001 on; UtlSvBakgFin starts in 2002, so it has no
-2001). Knivsta was split from Uppsala municipality on 1 January 2003 and Heby moved from Västmanland to Uppsala county
+Years: every year of config/timeline.yaml that a table publishes, plus BASELINE_YEAR (2000, i.e. 31 December 2000:
+what Sweden shows at the first position of the timeline, Q125). UtlSvBakgFin starts in 2002, so it has no 2000 or
+2001; SCB publishes no older table of foreign/Swedish background. Knivsta was split from Uppsala municipality on 1 January 2003 and Heby moved from Västmanland to Uppsala county
 on 1 January 2007: the transform leaves the affected regions of the earlier years as 'no data'.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_scb_sweden_timeline.py
@@ -31,7 +32,7 @@ import schema  # noqa: E402
 
 OUT = schema.RAW_DIR / "sverige" / "scb_timeline"
 API = "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101"
-FIRST_YEAR = 2001
+BASELINE_YEAR = 2000     # Q125: the newest register figures with a reference date up to 31 December 2000
 HEADERS = {"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"}
 # table -> (selection, split): None = every value; `split` = a variable queried one value at a time (SCB answers at
 # most 150 000 cells per query).
@@ -46,17 +47,17 @@ SOURCE_MD = """# SCB (Statistics Sweden) — population by country of birth and 
 
 - **API**: PxWeb v1, {api}/<table> (POST query, json-stat2), English edition.
 - **Tables**: `BE0101E/FolkmRegFlandK` (population by region, country of birth and sex, 2000-2024),
-  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024: no 2001)
+  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024: no 2000 or 2001)
   and `BE0101A/BefolkningNy` (population by region, marital status, age and sex, 1968-2024; only Sweden's total,
   region 00 with the other variables eliminated, used to check the national sum of the counties).
 - **Selection**: both sexes, every age (summed in the transform), every region; years {years} (each table only the
   years it publishes).
-- **Regional division**: each year as of 1 January of the following year (SCB table note). 2001: Knivsta (0330) is
+- **Regional division**: each year as of 1 January of the following year (SCB table note). 2000 and 2001: Knivsta (0330) is
   empty and included in Uppsala (0380); Heby (0331) is counted in Västmanland county (19), not Uppsala county (03).
 - **Download date**: {today}
 - **Licence**: CC0 (SCB open data).
 - **Reference dates**: 31 December of each year (population register).
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest year comes from `../scb/`.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125); the newest year comes from `../scb/`.
 - **Files** (sha256):
 {files}
 """
@@ -64,7 +65,7 @@ SOURCE_MD = """# SCB (Statistics Sweden) — population by country of birth and 
 
 def years() -> list[int]:
     cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
-    return [y for y in cfg["years"] if y >= FIRST_YEAR]
+    return sorted({BASELINE_YEAR, *cfg["years"]})
 
 
 def main() -> int:

@@ -1,8 +1,9 @@
 r"""Download older years of Finland's population structure statistics (Statistics Finland, StatFin vaerak), for the
-timeline (QUESTIONS.md Q84).
+timeline (QUESTIONS.md Q84, Q125).
 
 Same tables and selection as download_statfi_finland.py (newest year), for the years of config/timeline.yaml that the
-tables publish (they start in 1990). Every year is given in the regional division of the tables (1 January 2026):
+tables publish (they start in 1990), plus BASELINE_YEAR (2000, i.e. 31 December 2000: what Finland shows at the first
+position of the timeline, Q125). Every year is given in the regional division of the tables (1 January 2026):
 Statistics Finland recalculates past figures on today's municipalities, so the older years map onto the same LAU 2024
 municipalities and FIMERGE2026 derived units as the newest year (transform_statfi_finland_timeline.py uses the
 newest year's merger check, ../statfi_vaerak/11re + 11rf).
@@ -29,6 +30,7 @@ import schema  # noqa: E402
 import download_statfi_finland as base  # noqa: E402
 
 OUT = schema.RAW_DIR / "suomi" / "statfi_vaerak_timeline"
+BASELINE_YEAR = 2000     # Q125: the newest register figures with a reference date up to 31 December 2000
 
 SOURCE_MD = """# Statistics Finland — Population structure (vaerak), older years
 
@@ -41,14 +43,15 @@ SOURCE_MD = """# Statistics Finland — Population structure (vaerak), older yea
 - **Download date**: {date}
 - **Licence**: Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use
   ({terms}). Source to cite: Statistics Finland, Population structure. Raw files versioned.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125).
 - **Files**:
 {files}
 """
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
+    years = sorted({BASELINE_YEAR, *cfg["years"]})
     files: list[str] = []
     meta = {}
     for table in base.TABLES:

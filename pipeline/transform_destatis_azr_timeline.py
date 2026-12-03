@@ -10,10 +10,17 @@ Same variable and rules as transform_destatis_azr.py (31 Dec 2025): `foreign_cit
 only (base = foreign residents registered in the AZR; nothing is subtracted from another source). Reference dates
 31 Dec 2005, 2010, 2015 and 2020, stored as years 2005/2010/2015/2020 like destatis_azr2025 stores 31 Dec 2025 as
 2025; they are the timeline steps 1 Jan 2006/2011/2016/2021 of the other register timelines.
+31 Dec 2000 (year 2000) is the first step of the timeline (QUESTIONS.md Q125: the last official figures up to 2000):
+Germany only, from table 3 of the 2005 edition (Germany 1998-2005). That table has no figure for the citizenship of
+the former Yugoslavia / Serbia and Montenegro before 2004 (the row is 0 with the footnote "Vor 2004 war die
+Staatsangehörigkeit von Serbien und Montenegro mit der des früheren Jugoslawien identisch"), so in 2000 those
+persons are part of the residual "Übrige Staatsangehörigkeiten (nicht einzeln ausgewiesen)" (published total minus
+the listed citizenships). The editions before 2003 exist only as scanned PDFs, so there are no Länder for 2000.
 
 Levels and tables:
   NUTS0  Germany. Table 10 ("nach Staatsangehörigkeit und Ländern", column Deutschland) of the 2005, 2015 and 2020
          editions; 31 Dec 2010 from table 3 of the 2015 edition (Germany 2008-2015; the 2010 edition is only a PDF).
+         31 Dec 2000 from table 3 of the 2005 edition (Germany 1998-2005).
   NUTS2  - the Länder that are a single NUTS 2 2024 unit (Berlin, Brandenburg, Bremen, Hamburg,
            Mecklenburg-Vorpommern, Saarland, Sachsen-Anhalt, Schleswig-Holstein, Thüringen): table 10 (2005, 2015,
            2020). The other Länder are NUTS 1 units, not drawn (as in transform_destatis_azr.py).
@@ -68,7 +75,7 @@ VARIABLE = "foreign_citizenship_country"
 BV, DERIVED_VERSION = "NUTS2024", "DEAZR2025"
 WB = {2005: "2010200057005.xls", 2015: "2010200157005_korr03082016.xlsx", 2020: "2010200207005_akt12042021.xlsx"}
 # (year: (workbook year, sheet, kind)) kind "t10" = table 10 (Länder), "t3" = table 3 (Germany, several years)
-NATIONAL = {2005: (2005, "Tabelle 10 I", "t10"), 2010: (2015, "Tabelle 3a", "t3"),
+NATIONAL = {2000: (2005, "Tabelle 3a", "t3"), 2005: (2005, "Tabelle 10 I", "t10"), 2010: (2015, "Tabelle 3a", "t3"),
             2015: (2015, "Tabelle 10 I", "t10"), 2020: (2020, "Tab10I", "t10")}
 KREISE = {2015: "Tabelle 18", 2020: "Tab18"}
 OTHER = "Übrige Staatsangehörigkeiten (nicht einzeln ausgewiesen)"
@@ -77,7 +84,7 @@ OTHER5 = "Übrige Staatsangehörigkeiten (nicht unter den 5 häufigsten)"   # = 
 OTHER5_EN = "Other citizenships (not among the 5 most frequent)"
 # Continent and group subtotals of tables 3 and 10 (not categories); TOP = the ones that add up to "Insgesamt"
 TOP = {"Europa", "Afrika", "Amerika", "Asien", "Australien und Ozeanien", "Sonstige Ausprägungen"}
-GROUPS = TOP | {"EU-Staaten", "EU-Kandidatenländer", "EWR-Staaten/Schweiz", "Sonstiges Europa", "Nordafrika",
+GROUPS = TOP | {"EU-Staaten", "Eu-Staaten", "EU-Kandidatenländer", "EWR-Staaten/Schweiz", "Sonstiges Europa", "Nordafrika",
                 "Westafrika", "Zentralafrika", "Ostafrika", "Südliches Afrika", "Nordamerika",
                 "Mittelamerika und Karibik", "Südamerika", "Vorderasien", "Süd- und Südostasien",
                 "Ost- und Zentralasien", "Insgesamt"}
@@ -214,7 +221,9 @@ def table10(year: int, sheet_name: str) -> dict[str, dict[str, float]]:
 def table3(year: int, sheet_name: str, ref: int) -> dict[str, float]:
     rows = sheet(year, sheet_name)
     hi = next(i for i, r in enumerate(rows) if f"31.12.{ref}" in r)
-    return listed_table(rows[hi + 1:], {"Deutschland": rows[hi].index(f"31.12.{ref}")}, 0)["Deutschland"]
+    # the 2005 edition has a running-number column before the names
+    name_col = next((j for j, x in enumerate(rows[hi]) if isinstance(x, str) and x.startswith("Staatsangeh")), 0)
+    return listed_table(rows[hi + 1:], {"Deutschland": rows[hi].index(f"31.12.{ref}")}, name_col)["Deutschland"]
 
 
 def table18(year: int) -> list[tuple[str, dict]]:

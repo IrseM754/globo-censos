@@ -1,6 +1,7 @@
 r"""Download the older Statistics Canada census profiles by census division (2016, 2011 Census, 2011 NHS, 2006,
-2001), for the timeline (QUESTIONS.md Q84), and the profiles for Canada, provinces and territories (2021, 2016, 2011
-Census, 2011 NHS) that give the `country` and `province` levels (the 2006 and 2001 files already include them).
+2001, 1996), for the timeline (QUESTIONS.md Q84), and the profiles for Canada, provinces and territories (2021, 2016, 2011
+Census, 2011 NHS) that give the `country` and `province` levels (the 2006, 2001 and 1996 files already include them). The 1996 Census profile
+is the newest census before 2001: what the timeline shows at its first year, 2000 (QUESTIONS.md Q125).
 
 The files are the official StatCan downloads, but www12.statcan.gc.ca sits behind a Cloudflare challenge that rejects
 automated clients (QUESTIONS.md Q6). They are therefore fetched from the Internet Archive's Wayback Machine captures
@@ -59,6 +60,13 @@ FILES = {
         "http://www12.statcan.gc.ca/open-gc-ouvert/2001/95F0495XCB2001001.ZIP",
         "AKRQNRO7RQFV4ZFJ74V6TLIGXL2FDXYX",
         "ddc969c67bc460daac841a9a12944496c9e913038132b97ff893bcf6cda7bf6e"),
+    # Profile of Census Divisions and Subdivisions, 1996 Census (also Canada, provinces and territories). Same digest
+    # in the captures of 2020-06, 2021-02, 2022-01 and 2026-02.
+    "95F0181XDB96001.ZIP": (
+        "20200605063032",
+        "https://www12.statcan.gc.ca/open-gc-ouvert/1996/95F0181XDB96001.ZIP",
+        "4MMHQCFUIUUTO2NTVRM5QECIBSNQRVXA",
+        "dc3c41093a725a2de1bf1cac7a2ba6af636c87c9a23e9ce9170bd20cd1af0543"),
     # Canada, provinces and territories (levels `country` and `province`)
     "98-401-X2016059_eng_CSV.zip": (
         "20190626192654",

@@ -4,7 +4,8 @@ common format, for the timeline (QUESTIONS.md Q84).
 Reads   data/raw/luxembourg/statec_census_timeline/{DF_B1753.csv, DF_B1754.csv, DSD_CENSUS_HIST.structure.xml}
 Writes  data/processed/luxembourg_statec_census_timeline.csv and the .labels_en.json sidecar
 
-Censuses of 15 February 2001 and 1 February 2011, Luxembourg as a whole, sex = total (the dataflows have no regional
+Censuses of 1 March 1991 (the last official figures up to 2000: first step of the timeline, QUESTIONS.md Q125),
+15 February 2001 and 1 February 2011, Luxembourg as a whole, sex = total (the dataflows have no regional
 dimension). Luxembourg is one region at every NUTS level (LU = LU00 = LU000, NUTS 2024): the same figures are written
 for the three, as in transform_statec_luxembourg.py. Eurostat's national series has no figures for Luxembourg in 2001
 or 2011 (europa/eurostat_migr_pop_timeline marks them 'no data'), so nothing here overlaps another source.
@@ -38,7 +39,7 @@ SOURCE_ID = "luxembourg/statec_census_timeline"
 RAW = schema.RAW_DIR / "luxembourg" / "statec_census_timeline"
 OUT = schema.PROCESSED_DIR / "luxembourg_statec_census_timeline.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "luxembourg_statec_census_timeline.labels_en.json"
-YEARS = (2001, 2011)
+YEARS = (1991, 2001, 2011)     # 1991: what Luxembourg shows at the first step of the timeline (Q125)
 LAYER, VERSION = "culture", "NUTS2024"
 REGIONS = {"NUTS0": "LU", "NUTS2": "LU00", "NUTS3": "LU000"}
 # file -> (variable, dimension, code list, national code, listed foreign codes, codes left out, residual name)

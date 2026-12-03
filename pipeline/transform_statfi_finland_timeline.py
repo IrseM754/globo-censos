@@ -1,10 +1,11 @@
 """Finland, Statistics Finland population structure, older years (download_statfi_finland_timeline.py) -> common
-format, for the timeline (QUESTIONS.md Q84).
+format, for the timeline (QUESTIONS.md Q84, Q125).
 
 Reads   data/raw/suomi/statfi_vaerak_timeline/<year>/<table>.<year>.json
 Writes  data/processed/suomi_statfi_vaerak_timeline.parquet
 
-Same tables, categories, checks and geography as transform_statfi_finland.py, one block per year at 31 December.
+Same tables, categories, checks and geography as transform_statfi_finland.py, one block per year at 31 December (2000 = the
+first position of the timeline, Q125).
 Statistics Finland gives every year in the regional division of 1 January 2026, so the older years use the same
 municipalities, merger check (../statfi_vaerak/11re + 11rf: LAU 2024 polygons of merged municipalities get 'no data',
 the merged one goes to FIMERGE2026) and region -> NUTS 3 matching as the newest year.

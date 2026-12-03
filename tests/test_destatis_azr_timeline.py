@@ -33,9 +33,10 @@ def test_national_total_matches_published_total(result):
     totals = azr.azr_totals()     # table 1 of the 2020 edition: foreign population according to the AZR
     d = df[(df["region_id"] == "DE") & (df["category"] != schema.NO_DATA_CATEGORY)]
     by_year = d.groupby("year")["value"].sum()
-    assert sorted(by_year.index) == [2005, 2010, 2015, 2020]
+    assert sorted(by_year.index) == [2000, 2005, 2010, 2015, 2020]
     for year, total in by_year.items():
-        assert total == pytest.approx(totals[year], abs=0.5), year
+        # table 1 gives the years before 2004 in thousands with one decimal (7 296.8 for 2000)
+        assert total == pytest.approx(totals[year], abs=50 if year == 2000 else 0.5), year
 
 
 def test_regions_add_up_and_changed_kreise_are_no_data(result):
@@ -63,3 +64,16 @@ def test_regions_add_up_and_changed_kreise_are_no_data(result):
 def test_validator(result):
     df, _ = result
     assert validate.validate(df, validate.load_region_catalog()) == []
+
+
+def test_2000_germany_only(result):
+    """31 Dec 2000 (QUESTIONS.md Q125): table 3 of the 2005 edition, Germany only; Yugoslavia is not listed there."""
+    df, labels = result
+    d = df[(df["year"] == 2000) & (df["category"] != schema.NO_DATA_CATEGORY)]
+    assert set(d["region_id"]) == {"DE"} and set(d["variable"]) == {"foreign_citizenship_country"}
+    values = dict(zip(d["category"], d["value"]))
+    assert values["Türkei"] == 1998534 and values["Italien"] == 619060
+    assert sum(values.values()) == 7296817
+    assert "Eu-Staaten" not in values and "Serbien und Montenegro" not in values
+    assert values[azr.OTHER] == 7296817 - sum(v for c, v in values.items() if c != azr.OTHER)
+    assert all(c in labels["foreign_citizenship_country"] for c in values)

@@ -1,5 +1,6 @@
-"""Statistics Canada, older censuses by census division (2016, 2011 Census + 2011 NHS, 2006, 2001) -> common format,
-for the timeline (QUESTIONS.md Q84). The newest figures (2021) stay in transform_statcan_profile2021.py.
+"""Statistics Canada, older censuses by census division (2016, 2011 Census + 2011 NHS, 2006, 2001, 1996) -> common
+format, for the timeline (QUESTIONS.md Q84; 1996 = the newest census before 2001, shown at the timeline's first year,
+2000: Q125). The newest figures (2021) stay in transform_statcan_profile2021.py.
 
 Reads   data/raw/canada/census_timeline/ (download_statcan_census_timeline.py; see SOURCE.md there)
           98-401-X2016060_eng_CSV.zip     Census Profile 2016, census divisions (CSV; hierarchy from *_meta.txt)
@@ -8,6 +9,8 @@ Reads   data/raw/canada/census_timeline/ (download_statcan_census_timeline.py; s
           94-581-XCB2006001.ZIP           2006 Census profile, Canada/PR/CD/CSD (SDMX 2.0 generic XML, 3.6 GB unpacked;
                                           streamed from the zip, only the census divisions are kept)
           95F0495XCB2001001.ZIP           2001 Census profile, Canada/PR/CD/CSD (SDMX 2.0 generic XML, 3.0 GB unpacked)
+          95F0181XDB96001.ZIP             1996 Census profile, Canada/PR/CD/CSD (SDMX 2.0 generic XML, 3.2 GB unpacked;
+                                          Canada has the code 00 there, written as 01 like the other years)
           98-401-X2016059_eng_CSV.zip     Census Profile 2016, Canada, provinces and territories (same layout as 060)
           98-316-XWE2011001-101_CSV.zip   Census Profile 2011, Canada, provinces and territories
           99-004-XWE2011001-101_CSV.zip   NHS Profile 2011, Canada, provinces and territories
@@ -16,13 +19,15 @@ Reads   data/raw/canada/census_timeline/ (download_statcan_census_timeline.py; s
 Writes  data/processed/canada_statcan_census_timeline.parquet (as CSV ~23 MB) and the .labels_en.json sidecar
 
 Map modes = the variables of the 2021 source (transform_statcan_profile2021.py), same partition rules:
-  culture/ethnic_origin               2016, 2011 (NHS), 2006, 2001 - multiple responses (see below)
-  culture/visible_minority            2016, 2011 (NHS), 2006, 2001 - leaves (2001 calls the rest "All others")
-  language/mother_tongue              2016, 2011 (census), 2006, 2001 - leaves (single languages + the published
+  culture/ethnic_origin               2016, 2011 (NHS), 2006, 2001, 1996 - multiple responses (see below)
+  culture/visible_minority            2016, 2011 (NHS), 2006, 2001, 1996 - leaves (2001 and 1996 call the rest
+                                      "All others")
+  language/mother_tongue              2016, 2011 (census), 2006, 2001, 1996 - leaves (single languages + the published
                                       multiple-response groups such as "English and French")
-  religion/religion                   2011 (NHS), 2001 - leaves (2011: Christian replaced by its denominations)
-  culture/citizenship                 2016, 2011 (NHS), 2006, 2001 - first level of the block (status)
-  culture/immigrant_place_of_birth    2016, 2011 (NHS), 2006, 2001 - leaves of the immigrants' places of birth
+  religion/religion                   2011 (NHS), 2001 - leaves (2011: Christian replaced by its denominations);
+                                      the 1996 census did not ask religion (asked every ten years: 1991, 2001)
+  culture/citizenship                 2016, 2011 (NHS), 2006, 2001, 1996 - first level of the block (status)
+  culture/immigrant_place_of_birth    2016, 2011 (NHS), 2006, 2001, 1996 - leaves of the immigrants' places of birth
   culture/immigrant_status_place_of_birth  non-immigrants + non-permanent residents (the published items) +
                                       the immigrants' places of birth (leaves), as the 2021 COMBINED mode
 Language spoken most often at home is published every year but not used: the 2021 source has no such mode.
@@ -30,14 +35,15 @@ Language spoken most often at home is published every year but not used: the 202
 Universes and samples differ by year and are named in the panel note: 2016 and 2011 mother tongue are 100% data
 (population excluding institutional residents); 2016 sample variables are a 25% sample of private households; 2011
 ethnicity, visible minority, religion, citizenship and place of birth come from the voluntary National Household Survey
-(about 1 in 3 households, population in private households), not from the census; 2006 and 2001 are a 20% sample.
+(about 1 in 3 households, population in private households), not from the census; 2006, 2001 and 1996 are a 20%
+sample.
 
 Ethnic origin is a multiple-response variable, as in 2021: value = published responses, share = responses / sum of
-the published responses in the division. 2016, 2011 and 2006 publish a hierarchical list (leaves used). 2001 publishes
-only the 60 origins most often reported in Canada, each as "<origin> - Total responses" / "- Single responses" /
+the published responses in the division. 2016, 2011 and 2006 publish a hierarchical list (leaves used). 2001 and 1996
+publish only the origins most often reported in Canada (2001: 60), each as "<origin> - Total responses" / "- Single responses" /
 "- Multiple responses"; the "Total responses" items are used (category = the published label; the English label
 in the sidecar drops the " - Total responses" suffix). Where the listed responses fall below 70% of the population
-the division keeps its data (the 2001 list is short) but is reported by transform() in `low_coverage`.
+the division keeps its data (the 2001 and 1996 lists are short) but is reported by transform() in `low_coverage`.
 
 2001 religion is a list of "selected religions" with no residual; the published total minus the listed religions is
 written as the residual category RELIGION_REST_2001 (a subtraction of two published figures, never an estimate).
@@ -60,12 +66,14 @@ Geography: data are published on the census divisions of each census. A division
 its 4-digit code exists in every later census up to 2021 AND, at each step, the next census republished the earlier
 census population on its own boundaries with exactly the same figure ("Population, 2016" in the 2021 profile =
 "Population, 2016" in the 2016 profile; "Population, 2011" of 2016 = 2011's own; "Population in 2006" of 2011 = 2006's
-own; "Population, 2001" of 2006 = 2001's own). StatCan adjusts those prior counts for every boundary change, so an
+own; "Population, 2001" of 2006 = 2001's own; "Population, 1996" of 2001 = 1996's own). StatCan adjusts those prior counts for every boundary change, so an
 identical count means no population moved between divisions. Every other division of CA2021 gets 'no data' for that
 year (the list is returned in `changed`). Land areas are not compared: StatCan recomputes them every census (e.g.
 Division No. 1, NL: 9,218.54 km2 in 2011, 9,104.58 km2 in 2021, with an identical population). The same check is
 applied to the provinces, territories and Canada (their boundaries have not changed since Nunavut was created in 1999,
-and every republished count matches).
+and every republished count from 2001 on matches). 1996: the Northwest Territories (61) still included Nunavut, so
+their 1996 count differs from the one republished in 2001 and they get 'no data', as does Nunavut (62, not in the
+1996 census) and its divisions; Canada and the other provinces are checked the same way.
 """
 from __future__ import annotations
 
@@ -97,7 +105,9 @@ FILES = {
     "2011n": "99-004-XWE2011001-701_CSV.zip",
     "2006": "94-581-XCB2006001.ZIP",
     "2001": "95F0495XCB2001001.ZIP",
+    "1996": "95F0181XDB96001.ZIP",
 }
+COUNTRY_ID_1996 = "00"   # Canada in the 1996 profile
 # Canada, provinces and territories (levels country and province); 2006 and 2001 are in the SDMX files above.
 FILES_PR = {
     "2016": "98-401-X2016059_eng_CSV.zip",
@@ -170,17 +180,29 @@ SPECS = {
          "Total population by immigrant status and place of birth - 20% Sample Data",
          (["Non-immigrant population", "Non-permanent residents"], "Total immigrants by selected places of birth")),
     ],
+    "1996": [
+        ("culture", "ethnic_origin", "suffix", "Total population by ethnic origin (single and multiple responses) (20% sample data)", TOTAL_SUFFIX_2001),
+        ("culture", "visible_minority", "leaves", "Total - Total population by visible minority population", None),
+        ("language", "mother_tongue", "leaves", "Total population by mother tongue (20% sample data)", None),
+        ("culture", "citizenship", "depth1", "Total population by citizenship (20% sample data)", None),
+        ("culture", "immigrant_place_of_birth", "node_leaves",
+         "Total population by place of birth (20% sample data)", "Total immigrants by selected countries of birth"),
+        ("culture", "immigrant_status_place_of_birth", "combined",
+         "Total population by place of birth (20% sample data)",
+         (["Non-immigrant population", "Non-permanent residents"], "Total immigrants by selected countries of birth")),
+    ],
 }
 MULTIPLE = {"ethnic_origin"}
-YEAR_OF = {"2016": 2016, "2011c": 2011, "2011n": 2011, "2006": 2006, "2001": 2001}
+YEAR_OF = {"2016": 2016, "2011c": 2011, "2011n": 2011, "2006": 2006, "2001": 2001, "1996": 1996}
 # (population of the census itself, population of the previous census on these boundaries): exact labels
 POP_LABELS = {
     "2016": ("Population, 2016", "Population, 2011"),
     "2011c": ("Population in 2011", "Population in 2006"),
     "2006": ("Population, 2006 - 100% data", "Population, 2001 - 100% data"),
     "2001": ("Population, 2001 - 100% Data", "Population, 1996 - 100% Data"),
+    "1996": ("Population, 1996 (100% data)", "Population, 1991 (100% data)"),
 }
-NEXT = {"2016": "2021", "2011c": "2016", "2006": "2011c", "2001": "2006"}
+NEXT = {"2016": "2021", "2011c": "2016", "2006": "2011c", "2001": "2006", "1996": "2001"}
 
 
 class Profile:
@@ -292,7 +314,7 @@ def read_2011(path: Path, level_code: str = "701", geo_digits: int = 4) -> Profi
 
 
 def read_sdmx(path: Path) -> Profile:
-    """SDMX 2.0 generic XML (2006, 2001), streamed; only Canada (01), the provinces/territories (2-digit codes) and the
+    """SDMX 2.0 generic XML (2006, 2001, 1996), streamed; only Canada (01), the provinces/territories (2-digit codes) and the
     census divisions (4 digits) are kept, not the census subdivisions."""
     with zipfile.ZipFile(path) as z:
         names = z.namelist()
@@ -365,7 +387,12 @@ def read(key: str) -> Profile:
         return merge_profiles(read_2016(path), read_2016(RAW / FILES_PR[key]), key)
     if key in ("2011c", "2011n"):
         return merge_profiles(read_2011(path), read_2011(RAW / FILES_PR[key], "101", 2), key)
-    return read_sdmx(path)
+    p = read_sdmx(path)
+    if key == "1996":
+        if COUNTRY_ID in p.values:
+            raise ValueError("1996: unexpected geography 01")
+        p.values[COUNTRY_ID] = p.values.pop(COUNTRY_ID_1996)
+    return p
 
 
 def have_raw() -> bool:
@@ -395,7 +422,7 @@ def unchanged_divisions(profiles: dict[str, Profile], regions: list[str]) -> tup
         own[key] = {cd: v[c_own] for cd, v in p.values.items()}
         prev_on_next[key] = {cd: v[c_prev] for cd, v in p.values.items()}
     ok, why = {}, {}
-    for key in ("2016", "2011c", "2006", "2001"):
+    for key in ("2016", "2011c", "2006", "2001", "1996"):
         good, bad = set(), {}
         for cd in regions:
             k, reason = key, None

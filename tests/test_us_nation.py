@@ -13,7 +13,8 @@ import transform_acs as acs  # noqa: E402
 
 FILES = ["eeuu_acs_B03002.csv", "eeuu_acs_B04006.parquet", "eeuu_acs_B05001.csv", "eeuu_acs_B05006.parquet",
          "eeuu_acs_B05012_B05006.parquet", "eeuu_acs_C16001.csv", "eeuu_asarb_usrc2020.parquet",
-         "eeuu_census_decennial_timeline.csv", "eeuu_acs5_2024_timeline.parquet"]
+         "eeuu_census_decennial_timeline.csv", "eeuu_census_decennial_timeline_sf3.parquet",
+         "eeuu_acs5_2024_timeline.parquet"]
 
 
 def _read(name: str) -> pd.DataFrame:

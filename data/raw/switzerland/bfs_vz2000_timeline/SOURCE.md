@@ -3,7 +3,8 @@
 - **API**: https://www.pxweb.bfs.admin.ch/api/v1/de/<table>/<table>.px (PxWeb, JSON-stat 2.0)
 - **Tables**: `px-x-4003000000_122` (Wohnbevölkerung 2000 nach Wohnsitztyp, Kanton / Bezirk / Gemeinde und
   Religion) -> `religion.partNN.json`; `px-x-4003000000_123` (... Staatsangehörigkeit (Kategorie) und Hauptsprache) ->
-  `language.json`. Type of residence fixed to "Wirtschaftlicher Wohnsitz" (economic residence); all regions
+  `language.partNN.json`; `px-x-4003000000_181` (... Staatsangehörigkeit (Kategorie), Geschlecht und Geburtsort; sex
+  fixed to its total) -> `birthplace.partNN.json`. Type of residence fixed to "Wirtschaftlicher Wohnsitz" (economic residence); all regions
   (Switzerland, cantons, districts, communes of 5 December 2000) and all categories; split by region into parts of at most 80 000 cells.
 - **Commune mutations**: https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=06-12-2000&endPeriod=31-12-2023&includeTerritoryExchange=true (FSO historicised commune register, CSV) -> `mutations.csv`.
 - **Download date**: 2026-12-03
@@ -20,4 +21,5 @@
   - `language.part02.json` (210084 bytes, SHA-256 16cd69b987b44789835fe82e0076c5b5acc9b14d5d6996b1647ffde93af23fb6)
   - `language.part03.json` (207294 bytes, SHA-256 dea0290ca407e8f498de46dbccf3321993f389d7a6f448f470d2cf96203a38b9)
   - `language.part04.json` (68574 bytes, SHA-256 3c9323b1aa4fab15b3b0360b13ad4142d25ca5e4fe0de852b03b7b5c3cc54d99)
+  - `birthplace.part00.json` (344680 bytes, SHA-256 532e11566d3e3760d70b8b34395de204cc898213a5ab39ba5528fb2b4009653b)
   - `mutations.csv` (299277 bytes, SHA-256 16428fa896ffd4fee38bb5ad6ffce363893c4a12a4fbf6066249a67ce8d082fe)

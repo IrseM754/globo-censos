@@ -5,14 +5,17 @@
 - **API**: PxWeb v0, https://data.ssb.no/api/v0/en/table/05185 (POST query, json-stat2), English edition.
 - **Selection**: `05185_<year>.json` every country background, sex eliminated (both sexes), contents
   "Foreign-born"; `05185_total_<year>.json` the same with the country eliminated (published total of the
-  foreign-born); years 2001, 2006, 2011, 2016, 2021.
+  foreign-born); years 2000, 2001, 2006, 2011, 2016, 2021.
 - **Coverage**: Norway as a whole only; foreign-born residents only (persons born in Norway are not in the table).
-- **Download date**: 2026-12-02
+- **Download date**: 2026-12-03
 - **Reference date**: 1 January of each year (persons registered as residents in Norway).
 - **Licence**: CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).
-- **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest year comes from `../ssb_05185/`.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125); the newest year comes
+  from `../ssb_05185/`.
 - **Files** (SHA-256):
   - `05185.meta.json` — cdab94899360e4b7c686fca74c911c9f4f1d71cecb6a063cc1624cde66fa1ebf
+  - `05185_2000.json` — 6cf06f1d54ec94776f54db03cd988561eae6ba492a4a2ac317bc8e033c33ec5e
+  - `05185_total_2000.json` — 45cfe2093f9687c44ae0e9da4508269cbe5587d0475ad3deb92f51c6618154d8
   - `05185_2001.json` — 4d410c13580d30d4ea072a75d6419c8037474220e1def895f84b065f0e1ce6ab
   - `05185_total_2001.json` — 4d172d99918caf8ccacfc038e53feafe036624a7c8f978c3e57693fa564a7f80
   - `05185_2006.json` — c42f259010d9ac8144d68f369679996fb05f858e420f3a6d0af473bb6326400c

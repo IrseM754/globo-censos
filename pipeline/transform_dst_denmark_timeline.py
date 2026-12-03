@@ -1,11 +1,19 @@
-"""Denmark, DST older years (download_dst_denmark_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84).
+"""Denmark, DST older years (download_dst_denmark_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84, Q125).
 
-Reads   data/raw/danmark/dst_folk1b_timeline/FOLK1B_<year>.csv, dst_folk1c_timeline/FOLK1C_<year>.csv
+Reads   data/raw/danmark/dst_folk1b_timeline/FOLK1B_<year>.csv, dst_folk1c_timeline/FOLK1C_<year>.csv and the
+        1 January 2000 extracts BEF2A_2000*.csv, BEF3_2000*.csv of the same folders
 Writes  data/processed/danmark_dst_timeline.parquet and the .labels_en.json sidecar
 
 Same variables, regions and rules as transform_dst_denmark.py (citizenship_country from FOLK1B, country_of_origin from
 FOLK1C; Denmark, the NUTS 2 and NUTS 3 units as sums of the 98 municipalities, which must add up to the published
 national row), one block per year at 1 January. Names as published in each year's English edition.
+
+1 January 2000 (first position of the timeline, Q125): FOLK1B and FOLK1C start in 2008, so the year comes from the
+discontinued tables of the same variables, BEF2A (citizenship) and BEF3 (country of origin), same code lists. Only
+Denmark (NUTS 0), from the published row "All Denmark": their other regions are the counties and 271 municipalities
+of before the 2007 reform, so 2000 has no NUTS 2, NUTS 3 or LAU rows (nothing is ever reallocated; as Norway's
+national years in transform_ssb_norway_timeline.py).
+The categories must add up exactly to the published total (second extract, category eliminated).
 """
 from __future__ import annotations
 
@@ -24,6 +32,8 @@ RAW = schema.RAW_DIR / "danmark"
 OUT = schema.PROCESSED_DIR / "danmark_dst_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "danmark_dst_timeline.labels_en.json"
 VARIABLES = {"FOLK1B": ("citizenship_country", "STATSB"), "FOLK1C": ("country_of_origin", "IELAND")}
+BASELINE = {"FOLK1B": "BEF2A", "FOLK1C": "BEF3"}     # discontinued tables with the same variable (1 January 2000)
+BASELINE_YEAR = 2000
 
 
 def read(path: Path) -> pd.DataFrame:
@@ -36,6 +46,19 @@ def read(path: Path) -> pd.DataFrame:
     return df
 
 
+def baseline(folder: Path, old: str, column: str) -> pd.Series:
+    """Denmark's categories on 1 January 2000 from a discontinued table, checked against its published total."""
+    df, tot = read(folder / f"{old}_{BASELINE_YEAR}.csv"), read(folder / f"{old}_{BASELINE_YEAR}_total.csv")
+    for d in (df, tot):
+        if set(d["OMRÅDE_code"]) != {"000"} or set(d["TID_code"]) != {str(BASELINE_YEAR)}:
+            raise ValueError(f"{old}: unexpected region or period")
+    s = df.set_index(column)["INDHOLD"].astype(float)
+    (total,) = tot["INDHOLD"]
+    if not s.index.is_unique or "Total" in s.index or s.sum() != total:
+        raise ValueError(f"{old}: categories add up to {s.sum()}, published total {total}")
+    return s
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
@@ -44,7 +67,13 @@ def transform() -> tuple[pd.DataFrame, dict]:
     rows, labels = [], {}
     for table, (variable, column) in VARIABLES.items():
         source_id = f"danmark/dst_{table.lower()}_timeline"
-        for path in sorted((RAW / f"dst_{table.lower()}_timeline").glob(f"{table}_*.csv")):
+        folder = RAW / f"dst_{table.lower()}_timeline"
+        if (folder / f"{BASELINE[table]}_{BASELINE_YEAR}.csv").is_file():
+            levels = [("NUTS0", "NUTS2024", {"DK": baseline(folder, BASELINE[table], column)})]
+            more, lab = rows_for(variable, source_id, BASELINE_YEAR, levels, cat)
+            rows += more
+            labels.setdefault(variable, {}).update(lab)
+        for path in sorted(folder.glob(f"{table}_*.csv")):
             year = int(re.search(r"_(\d{4})\.csv$", path.name).group(1))
             df = read(path)
             (period,) = df["TID_code"].unique()

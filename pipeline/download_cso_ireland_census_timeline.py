@@ -1,4 +1,10 @@
-r"""Download Irish Census 2002, 2006, 2011 and 2016 tables by county (CSO PxStat), for the timeline (QUESTIONS.md Q84).
+r"""Download Irish Census 1991, 1996, 2002, 2006, 2011 and 2016 tables by county (CSO PxStat), for the timeline
+(QUESTIONS.md Q84; 1996 and 1991 = the last censuses before 2001, shown at the timeline's first year, 2000: Q125).
+
+  1996  A0427  population usually resident in the State by sex, birthplace and county of usual residence
+               (the 1996 census asked neither nationality nor religion)
+  1991  B1203  "Population for relevant censuses" by province or county and religion, 1891 to 2002 (table of the
+               2002 census volume; the 1991 column is used: religion was asked in 1991, not in 1996)
 
   2002  B0436  population usually resident and present in the State by sex, county and nationality
         B0442  ... by sex, birthplace (countries and groups) and province or county
@@ -33,22 +39,23 @@ import schema  # noqa: E402
 
 RAW = schema.RAW_DIR / "eire" / "cso_census_timeline"
 API = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/{table}/JSON-stat/2.0/en"
-TABLES = ["B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905", "E7002", "E7050"]
+TABLES = ["A0427", "B1203", "B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905", "E7002", "E7050"]
 
-SOURCE_MD = """# CSO — Census of Population 2002, 2006, 2011 and 2016, tables by county (PxStat)
+SOURCE_MD = """# CSO — Census of Population 1991, 1996, 2002, 2006, 2011 and 2016, tables by county (PxStat)
 
 - **API**: {api}
 - **Tables**: {tables}
-  (2002: nationality, birthplace, religion, ability to speak Irish; 2006: ethnic or cultural background, religion,
+  (1996: birthplace by county of usual residence, A0427; 1991: religion by county, the 1991 column of B1203
+  "Population for relevant censuses", 1891 to 2002; 2002: nationality, birthplace, religion, ability to speak Irish; 2006: ethnic or cultural background, religion,
   ability to speak Irish; by province, county or city; 2011 and 2016: nationality (E7002) and birthplace (E7050)
   by county of usual residence, the 2014 local authorities).
 - **Download date**: {date}
 - **Licence**: CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source
-  to cite: Central Statistics Office, Census of Population 2002 / 2006 / 2011 / 2016. Raw files versioned.
-- **Reference dates**: census night 28 April 2002, 23 April 2006, 10 April 2011 and 24 April 2016. Nationality, birthplace and ethnicity:
+  to cite: Central Statistics Office, Census of Population 1991 / 1996 / 2002 / 2006 / 2011 / 2016. Raw files versioned.
+- **Reference dates**: census night 21 April 1991, 28 April 1996, 28 April 2002, 23 April 2006, 10 April 2011 and 24 April 2016. Nationality, birthplace and ethnicity:
   population usually resident and present in the State; religion: whole population (de facto); ability to speak
   Irish: population aged 3 years and over.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84, Q125).
 - **Files**:
 {files}
 """

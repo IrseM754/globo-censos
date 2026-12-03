@@ -1,4 +1,4 @@
-"""Netherlands, CBS StatLine 1 January 2001-2021 (timeline, QUESTIONS.md Q84, Q108.4): national totals, exact sums
+"""Netherlands, CBS StatLine 1 January 2000-2021 (timeline, QUESTIONS.md Q84, Q108.4, Q125): national totals, exact sums
 of municipalities for the provinces and 2024 municipalities, and the boundary-change groups."""
 from __future__ import annotations
 
@@ -16,10 +16,10 @@ pytestmark = pytest.mark.skipif(not (t.RAW / "70739ned.RegioS.json").is_file(),
                                 reason="CBS older timeline files not downloaded")
 
 # Published population of the Netherlands on 1 January (NL01, total of each table; all tables of a year agree).
-NATIONAL = {2001: 15_987_075, 2006: 16_334_210, 2011: 16_655_799, 2016: 16_979_120, 2021: 17_475_415}
+NATIONAL = {2000: 15_863_950, 2001: 15_987_075, 2006: 16_334_210, 2011: 16_655_799, 2016: 16_979_120, 2021: 17_475_415}
 # Years per variable (nationality 2016/2021 since Q112.2); 37713 ends in 2020.
-YEARS = {"citizenship_country": {2001, 2006, 2011, 2016, 2021}, "country_of_birth": {2001, 2006, 2011, 2016, 2021},
-         "country_of_origin": {2001, 2006, 2011, 2016}}
+YEARS = {"citizenship_country": {2000, 2001, 2006, 2011, 2016, 2021},
+         "country_of_birth": {2000, 2001, 2006, 2011, 2016, 2021}, "country_of_origin": {2000, 2001, 2006, 2011, 2016}}
 
 
 @pytest.fixture(scope="module")
@@ -68,7 +68,7 @@ def test_nationality_municipalities_recent_years(result):
     d = df[(df["variable"] == "citizenship_country") & (df["level"] == "LAU")
            & (df["category"] != schema.NO_DATA_CATEGORY)]
     n = d.groupby("year")["region_id"].nunique()
-    assert n[2011] < n[2016] < n[2021] <= 342
+    assert n[2000] < n[2001] < n[2011] < n[2016] < n[2021] <= 342
 
 
 def test_recent_provinces_equal_published_rows(result):

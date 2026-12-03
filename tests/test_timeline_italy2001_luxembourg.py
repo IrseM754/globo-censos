@@ -40,8 +40,11 @@ def test_italy_census2001():
 @pytest.mark.skipif(not lu.have_raw(), reason="run download_statec_census_timeline.py")
 def test_luxembourg_censuses():
     df, _ = lu.transform()
-    d = _check(df, [2001, 2011], lu.SOURCE_ID)
+    d = _check(df, [1991, 2001, 2011], lu.SOURCE_ID)
     tot = d[d["region_id"] == "LU"].groupby(["variable", "year"])["value"].sum()
     assert tot[("citizenship_country", 2001)] == 439539 and tot[("citizenship_country", 2011)] == 512353
     assert tot[("country_of_birth", 2011)] == 512353
+    assert tot[("citizenship_country", 1991)] == tot[("country_of_birth", 1991)] == 384634   # census of 1 March 1991
+    lux = d[(d["region_id"] == "LU") & (d["year"] == 1991) & (d["variable"] == "citizenship_country")]
+    assert dict(zip(lux["category"], lux["value"]))["Portuguese"] == 39303
     assert set(d["region_id"]) == {"LU", "LU00", "LU000"}

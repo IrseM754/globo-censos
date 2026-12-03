@@ -1,5 +1,6 @@
-"""Ireland, Census of Population 2002, 2006, 2011 and 2016 by county (CSO PxStat; download_cso_ireland_census_timeline.py) ->
-common format, for the timeline (QUESTIONS.md Q84).
+"""Ireland, Census of Population 1991, 1996, 2002, 2006, 2011 and 2016 by county (CSO PxStat;
+download_cso_ireland_census_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84; 1996 and 1991 = the
+last censuses before 2001, shown at the timeline's first year, 2000: Q125).
 
 Reads   data/raw/eire/cso_census_timeline/<table>.json
         (and, for the county -> NUTS 3 key, data/raw/eire/cso_saps2022_timeline/SAP2016T2T4LEA19.json, as
@@ -7,6 +8,12 @@ Reads   data/raw/eire/cso_census_timeline/<table>.json
 Writes  data/processed/eire_cso_census_timeline.parquet
 
 Tables (both sexes; categories as published by the CSO, in English):
+  1996  A0427 birthplace              -> culture/country_of_birth   (population usually resident in the State; as
+                                         E7050 it publishes Ireland only split by county, written as "Ireland")
+        The 1996 census asked neither nationality nor religion.
+  1991  B1203 religion                -> religion/religion          (the 1991 column of "Population for relevant
+                                         censuses", 1891 to 2002, a table of the 2002 census volume without a sex
+                                         dimension, by the 26 counties: Dublin and Tipperary each as one county)
   2002  B0436 nationality             -> culture/citizenship_country
         B0442 birthplace              -> culture/country_of_birth
         B1206 religion                -> religion/religion
@@ -66,6 +73,8 @@ IRELAND_SPLIT = ("Ireland - county of usual residence", "Ireland - county other 
 FIXED = {"Aggregate Town or Rural Area": "State"}
 # (table, year) -> (layer, variable, total item, published subtotals left out, {new item: published items summed})
 TABLES = {
+    ("A0427", 1996): ("culture", "country_of_birth", "All countries", set(), {"Ireland": IRELAND_SPLIT}),
+    ("B1203", 1991): ("religion", "religion", "All religions", set(), {}),
     ("B0436", 2002): ("culture", "citizenship_country", "All nationalities", {"All Irish"}, {}),
     ("B0442", 2002): ("culture", "country_of_birth", "All countries",
               {"Ireland - county of usual residence", "Ireland - county other than county of usual residence",
@@ -108,8 +117,8 @@ def read(table: str, year: int) -> dict[str, dict[str, float]]:
     if str(year) not in years:
         raise ValueError(f"{table}: no year {year} in {sorted(years)}")
     fixed[ids[-1]] = years[str(year)]
-    sex = next(k for k in ids if dims[k]["label"] == "Sex")
-    (fixed[sex],) = [i for c, i in pos[sex].items() if labels[sex][c] == BOTH]
+    for sex in [k for k in ids if dims[k]["label"] == "Sex"]:   # B1203 has no sex dimension (persons)
+        (fixed[sex],) = [i for c, i in pos[sex].items() if labels[sex][c] == BOTH]
     for k in ids[1:-1]:
         if dims[k]["label"] in FIXED:
             (fixed[k],) = [i for c, i in pos[k].items() if labels[k][c] == FIXED[dims[k]["label"]]]

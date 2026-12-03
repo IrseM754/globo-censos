@@ -12,14 +12,14 @@ Same variables, regions and rules as transform_scb_sweden.py (the newest year), 
 Before 2025 SCB published exact counts (no Cell Key noise), so every total is the sum of its categories.
 Every other region of the NUTS 2024 and LAU 2024 catalogues gets an explicit 'no data' row in every year.
 
-Years: every year downloaded (config/timeline.yaml: 2001, 2006, 2011, 2016, 2021). UtlSvBakgFin starts in 2002, so
-foreign_swedish_background has no 2001. Each year is published in the regional division of 1 January of the following
+Years: every year downloaded (2000, the first position of the timeline, Q125, and config/timeline.yaml: 2001, 2006,
+2011, 2016, 2021). UtlSvBakgFin starts in 2002, so foreign_swedish_background has no 2000 or 2001. Each year is published in the regional division of 1 January of the following
 year (SCB table note), so a change in force on 1 January D affects the years up to D-2. Changes since 2000 (SCB's
-municipality and county codes; checked against the 2001 cube, whose county totals differ from the sums of their
+municipality and county codes; checked against the 2000 and 2001 cubes, whose county totals differ from the sums of their
 municipalities exactly where Heby sits):
-  - 1 January 2003: Knivsta (0330) split from Uppsala (0380). In 2001 Knivsta is empty and Uppsala includes it: both
+  - 1 January 2003: Knivsta (0330) split from Uppsala (0380). In 2000 and 2001 Knivsta is empty and Uppsala includes it: both
     municipalities are 'no data' (never split, their sum shown on neither).
-  - 1 January 2007: Heby (0331, whole municipality) moved from Västmanland county (19) to Uppsala county (03). In 2001
+  - 1 January 2007: Heby (0331, whole municipality) moved from Västmanland county (19) to Uppsala county (03). In 2000 and 2001
     Heby is published under 0331 but counted in county 19: both counties (SE121, SE125) are 'no data'; Heby itself and
     the NUTS 2 region Östra Mellansverige (SE12, which holds both counties) keep their figures.
 Every county kept must equal the sum of its municipalities (checked).

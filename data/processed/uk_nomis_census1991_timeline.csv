@@ -1,0 +1,397 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,White,2507133.0,0.9856752460813919,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,1013.0,0.00039825929628801104,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Black African,1428.0,0.0005614158688048172,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,1616.0,0.0006353277618967679,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Indian,7470.0,0.00293681830530251,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,9257.0,0.0036393744380435523,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,3416.0,0.001342994823415445,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,2964.0,0.001165291761300755,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,4519.0,0.0017766374727793898,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,4753.0,0.0018686341907768178,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,White,6480131.0,0.9633218173114945,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,21763.0,0.003235239026826781,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Black African,9417.0,0.0013999102107075218,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,16298.0,0.0024228243192217468,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Indian,55823.0,0.008298522639091642,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,77150.0,0.011468946878632823,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,15016.0,0.002232245059359047,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,9086.0,0.0013507044891673083,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,17803.0,0.002646554261572264,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,24373.0,0.003623235803926349,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,White,4622503.0,0.9557490048638236,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,21513.0,0.004448029204445176,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Black African,4885.0,0.001010022900744419,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,10236.0,0.00211639599017807,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Indian,40752.0,0.008425886028891823,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,94820.0,0.019604989037581535,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,8347.0,0.0017258262338820194,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,7259.0,0.0015008712868994343,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,8177.0,0.0016906770234159905,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,18032.0,0.0037282974301378427,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,White,3765389.0,0.9524499591740924,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,24431.0,0.006179787786224013,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Black African,3467.0,0.0008769728727779728,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,10668.0,0.002698455900431328,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Indian,98859.0,0.025006247830965566,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,17407.0,0.004403076664680177,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,4161.0,0.00105251921650682,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,7242.0,0.00183185392115895,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,7588.0,0.0019193741444012858,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,14160.0,0.0035817524887614928,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,White,4725824.0,0.9176024093882417,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,78082.0,0.01516100289173966,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Black African,5305.0,0.0010300596852114302,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,18819.0,0.003654042076530425,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Indian,158731.0,0.03082043428714336,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,98612.0,0.01914726591481047,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,19415.0,0.003769766029854838,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,11483.0,0.002229627778564157,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,9588.0,0.0018616799739504604,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,24328.0,0.004723711973953567,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,White,4891675.0,0.9675918279344439,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,21892.0,0.004330320452021208,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Black African,6373.0,0.0012606035191271314,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,14045.0,0.0027781541544234364,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Indian,39292.0,0.007772106303709909,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,24713.0,0.004888324928320854,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,10934.0,0.0021627865805956465,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,12287.0,0.00243041510113213,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,12494.0,0.0024713604845401508,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,21810.0,0.004314100541685664,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,White,5333580.0,0.798476098997874,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,290968.0,0.04356004664282028,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Black African,163635.0,0.024497361333197798,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,80613.0,0.012068358170031315,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Indian,347091.0,0.05196207194366093,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,87816.0,0.013146700173166485,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,85738.0,0.01283560831109306,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,112807.0,0.016888036422000454,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,56579.0,0.008470291849977073,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,120872.0,0.018095426156178596,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,White,7271256.0,0.9694938196444985,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,23633.0,0.0031510439791500168,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Black African,9588.0,0.0012783907955862717,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,13415.0,0.0017886537883593904,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Indian,64888.0,0.008651671041301837,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,35946.0,0.004792765492088457,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,8546.0,0.0011394584625657362,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,21592.0,0.0028789126051625763,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,18226.0,0.0024301158364993104,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,32964.0,0.0043951683547878454,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,White,4546848.0,0.9864243341467394,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,12387.0,0.0026873205849581206,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Black African,2820.0,0.0006117901065295794,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,6572.0,0.001425774673798722,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Indian,10915.0,0.0023679748272235315,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,3925.0,0.0008515163716768082,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,2308.0,0.0005007133212305919,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,4533.0,0.0009834200542193558,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,6687.0,0.0014507235611217366,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,12429.0,0.002696432352502178,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,White,4935933.0,0.9874696087898792,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,934.0,0.00018685355222806857,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Black African,2773.0,0.0005547589939276597,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,2646.0,0.0005293517122007168,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Indian,10050.0,0.002010576231147847,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,21192.0,0.004239615073680117,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,1134.0,0.00022686501951459288,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,4604.0,0.0009210639769357898,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,10476.0,0.002095800656468144,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,8825.0,0.0017655059940178855,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,White,2793522.0,0.9853439399973123,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Black Caribbean,3348.0,0.0011809219727322718,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Black African,2671.0,0.0009421274161194439,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Black Other,3473.0,0.0012250125481777718,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Indian,6384.0,0.0022517938691525756,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Pakistani,5717.0,0.0020165265585753876,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Bangladeshi,3820.0,0.0013474079856144797,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Other Asian,3677.0,0.0012969683673048277,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Chinese,4801.0,0.0016934308217107638,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,ethnicity,Other Ethnic Group,7660.0,0.0027018704633002396,uk/nomis_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,ethnicity,no data,,,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,2446662.0,0.9741521376376076,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,8112.0,0.003229838097994849,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,2719.0,0.0010825850330927014,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,1661.0,0.0006613364251441622,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,1127.0,0.00044872134324953087,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,889.0,0.0003539603142403132,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,3389.0,0.0013493492744211715,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,8483.0,0.003377553819685688,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,8281.0,0.0032971263917030745,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,5447.0,0.0021687534664420536,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,682.0,0.0002715421083373381,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,1952.0,0.0007771997001092141,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,8783.0,0.0034970004949073912,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,3403.0,0.0013549234525981843,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,1135.0,0.0004519065879221096,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,China,901.0,0.0003587381812491813,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,155.0,6.17141155312132e-05,uk/nomis_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,7800.0,0.0031056135557642776,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,6232334.0,0.9400558000008749,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,94490.0,0.014252424940974387,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,9913.0,0.0014952300607458894,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,15328.0,0.002312003063766064,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,6199.0,0.0009350278570123846,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,18740.0,0.0028266530150688964,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,14793.0,0.0022313061927382166,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,54289.0,0.008188696133141693,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,69594.0,0.010497229985629923,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,15215.0,0.002294958677922799,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,3480.0,0.0005249067498633809,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,6608.0,0.0009967194836486269,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,30561.0,0.0046096767766019495,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,16537.0,0.0024943629087617043,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,5208.0,0.0007855501015196805,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,China,4507.0,0.000679814575182258,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,1634.0,0.00024646483599907027,uk/nomis_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,30319.0,0.004573174640548232,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4475138.0,0.9381006803588109,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,35510.0,0.007443782774864457,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,6528.0,0.0013684318207354315,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,8702.0,0.001824156511035497,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,3022.0,0.0006334866670132467,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,18777.0,0.003936128109367218,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,8038.0,0.0016849655292695157,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,40894.0,0.008572403627015125,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,89154.0,0.018688904801753472,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,10213.0,0.00214089984454212,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,2508.0,0.0005257394311281345,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,4895.0,0.0010261142405790344,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,22854.0,0.004790769122409245,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,15621.0,0.0032745516960337277,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,4669.0,0.0009787389967851913,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,China,1752.0,0.0003672629518885533,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,752.0,0.0001576379793494247,uk/nomis_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,21397.0,0.0044853455374197345,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,3623897.0,0.92850821589147,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,38367.0,0.009830322086722673,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,6700.0,0.0017166616618719708,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,39532.0,0.010128816241361605,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,2828.0,0.0007245849522050647,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,21108.0,0.005408252889372174,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,4229.0,0.0010835465922472485,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,66310.0,0.016989826089362746,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,16494.0,0.004226062306106909,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,9248.0,0.0023695055297002967,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,3088.0,0.0007912016734120367,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,5305.0,0.0013592373307807172,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,25107.0,0.006432869305167101,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,14854.0,0.0038058645261860083,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,5685.0,0.0014566002310062917,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,China,1359.0,0.0003482004773856729,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,1239.0,0.0003174542983670704,uk/nomis_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,17574.0,0.004502777917274331,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4562956.0,0.8963363201022104,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,96624.0,0.01898059078228148,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,7040.0,0.0013829210041735142,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,24473.0,0.004807418428286706,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,3383.0,0.0006645485450453123,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,60685.0,0.01192081834350422,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,19039.0,0.003739976278190275,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,137070.0,0.026925707676429485,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,91225.0,0.01792002394967739,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,10615.0,0.002085185576605377,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,4358.0,0.0008560752466176384,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,5221.0,0.0010256009322144768,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,24662.0,0.004844545142745342,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,15315.0,0.003008442497005308,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,3291.0,0.0006464762819225902,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,China,1951.0,0.00038324984078729065,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,2384.0,0.0004683073400496673,uk/nomis_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,20382.0,0.00400379203225349,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4613149.0,0.9254836212946241,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,63141.0,0.012667260765295866,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,14634.0,0.002935852996299389,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,19494.0,0.003910859526435717,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,5342.0,0.001071704708639561,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,20786.0,0.004170058793295004,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,10939.0,0.002194567167317139,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,35559.0,0.007133797778830803,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,24582.0,0.004931607103664861,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,15371.0,0.0030837089248406386,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,6528.0,0.001309638400973241,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,13222.0,0.0026525794941280934,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,51909.0,0.010413912340091907,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,15764.0,0.0031625520454874653,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,40827.0,0.008190656709027959,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,China,2243.0,0.00044998758170695154,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,1292.0,0.0002591992668592873,uk/nomis_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,29800.0,0.005978435102482013,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4641016.0,0.7053345509849042,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,275739.0,0.04190639371939818,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,49979.0,0.007595732383528633,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,154601.0,0.02349602477492367,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,109058.0,0.016574468922604807,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,250724.0,0.03810465207642876,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,84774.0,0.012883823547515083,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,238929.0,0.03631206592096906,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,76585.0,0.011639271786000927,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,49520.0,0.00752597426183673,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,83901.0,0.012751146335669698,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,70275.0,0.010680287585835545,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,144336.0,0.02193596569177032,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,61153.0,0.00929393990375811,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,31456.0,0.004780635023835545,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,China,8993.0,0.0013667424583339602,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,15886.0,0.0024143301115415647,uk/nomis_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,232954.0,0.035403994511145266,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,6785116.0,0.9224641676041833,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,86555.0,0.011767504936832337,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,31875.0,0.004333536131494781,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,31394.0,0.004268142221557558,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,10631.0,0.001445327768279875,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,25183.0,0.003423731463511626,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,8583.0,0.0011668938232665006,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,70020.0,0.009519504311443595,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,37204.0,0.005058035395643352,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,28526.0,0.003878225935279063,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,7833.0,0.0010649282672313292,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,26390.0,0.0035878280316908946,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,82316.0,0.01119119561412155,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,27353.0,0.003718751805640055,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,26613.0,0.003618145790352019,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,China,4171.0,0.0005670644456302661,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,1267.0,0.00017225381266208276,uk/nomis_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,64395.0,0.00875476264117981,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4306229.0,0.9543672278945864,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,34388.0,0.00762123431727366,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,14072.0,0.0031187044699509986,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,8901.0,0.0019726825246613017,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,4017.0,0.0008902669027709752,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,12336.0,0.002733963782071882,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,2407.0,0.0005334509422379231,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,18512.0,0.004102718671669478,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,5342.0,0.0011839197895450707,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,12627.0,0.0027984566047520795,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,3593.0,0.0007962979790032646,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,9574.0,0.0021218360286605216,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,34644.0,0.007677970271246617,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,11955.0,0.0026495247255730664,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,7606.0,0.0016856783824934123,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,China,1705.0,0.00037787031845270413,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,461.0,0.00010216904211536459,uk/nomis_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,23761.0,0.00526602735293531,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,4753805.0,0.9659945407080579,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,29956.0,0.006087193829248483,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,12961.0,0.0026337334497559617,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,4964.0,0.0010087071093733966,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,2981.0,0.0006057525973090441,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,1741.0,0.0003537790244599282,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,1201.0,0.00024404859757402284,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,15704.0,0.003191123377437514,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,18034.0,0.0036645898490007722,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,12791.0,0.0025991886857363246,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,1306.0,0.00026538506946850444,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,3691.0,0.0007500277882145864,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,21512.0,0.004371335079943696,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,8849.0,0.0017981565694692157,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,12568.0,0.0025538740835223304,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,China,2126.0,0.00043201275473969404,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,266.0,5.405239546602004e-05,uk/nomis_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,16695.0,0.0033924990312225738,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,United Kingdom,2706898.0,0.9677259977391467,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Irish Republic,17597.0,0.006290992265765376,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Old Commonwealth,3836.0,0.001371384118399499,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,3105.0,0.0011100489279537132,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other Africa,1247.0,0.00044580708958398725,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Caribbean,2672.0,0.0009552498342970441,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Bangladesh,3787.0,0.0013538664380549797,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: India,6922.0,0.002474640476423705,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Pakistan,5374.0,0.0019212247790090999,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: South East Asia,5904.0,0.002110701729674307,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Cyprus,1070.0,0.0003825289381354181,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,New Commonwealth: Other,3103.0,0.0011093339205927124,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Other European Community,15471.0,0.005530939441021545,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Other Europe,5298.0,0.0018940544992910701,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,U.S.A,2268.0,0.0008108183473748863,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,China,1004.0,0.0003589336952223923,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Vietnam,348.0,0.000124411280814136,uk/nomis_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,Rest of the World,11270.0,0.004029066479239404,uk/nomis_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,White,4935933.0,0.9874696087898792,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Black Caribbean,934.0,0.00018685355222806857,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Black African,2773.0,0.0005547589939276597,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Black Other,2646.0,0.0005293517122007168,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Indian,10050.0,0.002010576231147847,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Pakistani,21192.0,0.004239615073680117,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Bangladeshi,1134.0,0.00022686501951459288,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Other Asian,4604.0,0.0009210639769357898,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Chinese,10476.0,0.002095800656468144,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,ethnicity,Other Ethnic Group,8825.0,0.0017655059940178855,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,White,2793522.0,0.9853439399973123,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Black Caribbean,3348.0,0.0011809219727322718,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Black African,2671.0,0.0009421274161194439,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Black Other,3473.0,0.0012250125481777718,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Indian,6384.0,0.0022517938691525756,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Pakistani,5717.0,0.0020165265585753876,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Bangladeshi,3820.0,0.0013474079856144797,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Other Asian,3677.0,0.0012969683673048277,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Chinese,4801.0,0.0016934308217107638,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,ethnicity,Other Ethnic Group,7660.0,0.0027018704633002396,uk/nomis_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,ethnicity,no data,,,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,United Kingdom,4753805.0,0.9659945407080579,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Irish Republic,29956.0,0.006087193829248483,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Old Commonwealth,12961.0,0.0026337334497559617,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,4964.0,0.0010087071093733966,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other Africa,2981.0,0.0006057525973090441,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Caribbean,1741.0,0.0003537790244599282,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Bangladesh,1201.0,0.00024404859757402284,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: India,15704.0,0.003191123377437514,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Pakistan,18034.0,0.0036645898490007722,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: South East Asia,12791.0,0.0025991886857363246,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Cyprus,1306.0,0.00026538506946850444,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other,3691.0,0.0007500277882145864,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Other European Community,21512.0,0.004371335079943696,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Other Europe,8849.0,0.0017981565694692157,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,U.S.A,12568.0,0.0025538740835223304,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,China,2126.0,0.00043201275473969404,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Vietnam,266.0,5.405239546602004e-05,uk/nomis_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,Rest of the World,16695.0,0.0033924990312225738,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,United Kingdom,2706898.0,0.9677259977391467,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Irish Republic,17597.0,0.006290992265765376,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Old Commonwealth,3836.0,0.001371384118399499,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,3105.0,0.0011100489279537132,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other Africa,1247.0,0.00044580708958398725,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Caribbean,2672.0,0.0009552498342970441,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Bangladesh,3787.0,0.0013538664380549797,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: India,6922.0,0.002474640476423705,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Pakistan,5374.0,0.0019212247790090999,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: South East Asia,5904.0,0.002110701729674307,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Cyprus,1070.0,0.0003825289381354181,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other,3103.0,0.0011093339205927124,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Other European Community,15471.0,0.005530939441021545,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Other Europe,5298.0,0.0018940544992910701,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,U.S.A,2268.0,0.0008108183473748863,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,China,1004.0,0.0003589336952223923,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Vietnam,348.0,0.000124411280814136,uk/nomis_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,Rest of the World,11270.0,0.004029066479239404,uk/nomis_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,no data,,,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,White,44144339.0,0.9381393607389312,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Black Caribbean,495682.0,0.010534052726665471,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Black African,206918.0,0.004397345721846196,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Black Other,172282.0,0.003661274106897932,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Indian,823821.0,0.017507542842657743,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Pakistani,449646.0,0.009555712477625216,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Bangladeshi,157881.0,0.0033552293174629526,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Other Asian,189253.0,0.004021935597176457,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Chinese,141661.0,0.003010527804746102,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,ethnicity,Other Ethnic Group,273721.0,0.005817018665990695,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,United Kingdom,41686497.0,0.8996302293216136,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Irish Republic,732926.0,0.015817169417132196,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Old Commonwealth,143460.0,0.0030959893967218853,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Eastern Africa,304086.0,0.006562435743005516,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other Africa,145607.0,0.003142323491485317,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Caribbean,429228.0,0.009263107045700136,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Bangladesh,156191.0,0.0033707352562622893,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: India,670066.0,0.014460596898813934,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Pakistan,418461.0,0.009030745984536714,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: South East Asia,156782.0,0.003383489541313611,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Cyprus,115971.0,0.002502753285426138,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,New Commonwealth: Other,143442.0,0.0030956009413396117,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Other European Community,425172.0,0.009175575099561115,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Other Europe,181955.0,0.003926744393423468,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,U.S.A,126490.0,0.0027297622946560107,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,China,27582.0,0.0005952431307708284,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Vietnam,25070.0,0.0005410320240890679,uk/nomis_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,Rest of the World,448382.0,0.00967646673414856,uk/nomis_census1991_timeline

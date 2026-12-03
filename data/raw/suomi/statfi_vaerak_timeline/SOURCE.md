@@ -3,14 +3,20 @@
 - **API**: Statistics Finland StatFin PxWeb, https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak/<table>.px; English data and metadata (Finnish metadata in `../statfi_vaerak/`).
 - **Tables**: `11rm`, `11rl`, `11rh`, `11rq`, `11rv`, `11rx` (sex = total, age = total; every other dimension in full, JSON-stat 2), same selection as
   `../statfi_vaerak/`.
-- **Years**: 2001, 2006, 2011, 2016, 2021 (population on 31 December; register-based full count, Population Information System).
+- **Years**: 2000, 2001, 2006, 2011, 2016, 2021 (population on 31 December; register-based full count, Population Information System).
 - **Geography**: every year in the regional division of 1 January 2026 (Statistics Finland recalculates past figures
   on today's municipalities), mapped like the newest year.
-- **Download date**: 2026-12-01
+- **Download date**: 2026-12-03
 - **Licence**: Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use
   (https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use). Source to cite: Statistics Finland, Population structure. Raw files versioned.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125).
 - **Files**:
+  - `2000/11rm.2000.json` (960638 bytes, SHA-256 3911e59d4fcb94926d67e4ea72d2b32f65f4c212383538b3b8b60b63fb5b2500)
+  - `2000/11rl.2000.json` (17231 bytes, SHA-256 e23d640b0e0778eb0ae81b58a787ef718b40eebc5b9f1b7cfbaff6624d2c4529)
+  - `2000/11rh.2000.json` (1182273 bytes, SHA-256 4ec61aa2d9ad87f96b57789144ea8413a884b3d63ac2d8e6b95d5809c1cea753)
+  - `2000/11rq.2000.json` (1176264 bytes, SHA-256 46bccff5f9535d4dbd4aed82f894d1269a07195029df5bf4507e7b5968523209)
+  - `2000/11rv.2000.json` (1180351 bytes, SHA-256 8bfbc09d26f94ddbe2ca9a4bed0d8a050e036b1cbf097caa011fdaf652e06fb5)
+  - `2000/11rx.2000.json` (4164 bytes, SHA-256 61dffbeca70172e55b20f66744df3b6c69438184c7ea21950bfe456f7652eae9)
   - `2001/11rm.2001.json` (959806 bytes, SHA-256 613e523423e854377cf9805b8d73c5f649b4deb1bbd46c2274e2fa339d85c72c)
   - `2001/11rl.2001.json` (17278 bytes, SHA-256 4dabb796a23b7be80f275e5b349f56b91bd9c0b12655cbabad5104e0f85fde7d)
   - `2001/11rh.2001.json` (1181381 bytes, SHA-256 a95fafeda33bb420e489b207e9730761159de8316c5e6fa4dce869b3b1f0e1b1)

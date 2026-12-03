@@ -1336,6 +1336,24 @@ belarus/belstat_census2019:
   - en: Russian
     original: русский
     status: ok
+belgique/statbel_origin2000_timeline:
+  citizenship:
+  - en: Belgian of foreign origin
+    original: Belge ayant une origine étrangère
+    status: ok
+  - en: Belgian of Belgian origin
+    original: Belge d'origine belge
+    status: ok
+  - en: Non-Belgian
+    original: Non-belge
+    status: ok
+  country_of_birth:
+  - en: Born in Belgium
+    original: Né en Belgique
+    status: ok
+  - en: Born outside Belgium
+    original: Né hors Belgique
+    status: ok
 bih/bhas_census2013:
   ethnicity:
   - en: Albanian
@@ -4631,6 +4649,126 @@ canada/census_timeline:
   - en: Zulu
     original: Zulu
     status: ok
+  - en: Afghan
+    original: Afghan - Total responses
+    status: ok
+  - en: Algerian
+    original: Algerian - Total responses
+    status: ok
+  - en: American
+    original: American - Total responses
+    status: ok
+  - en: Bangladeshi
+    original: Bangladeshi - Total responses
+    status: ok
+  - en: Barbadian
+    original: Barbadian - Total responses
+    status: ok
+  - en: Bosnian
+    original: Bosnian - Total responses
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian - Total responses
+    status: ok
+  - en: Cambodian
+    original: Cambodian - Total responses
+    status: ok
+  - en: Caribbean, n.i.e.
+    original: Caribbean, n.i.e. - Total responses
+    status: ok
+  - en: Chilean
+    original: Chilean - Total responses
+    status: ok
+  - en: Colombian
+    original: Colombian - Total responses
+    status: ok
+  - en: Czechoslovakian
+    original: Czechoslovakian - Total responses
+    status: ok
+  - en: Ecuadorian
+    original: Ecuadorian - Total responses
+    status: ok
+  - en: Eritrean
+    original: Eritrean - Total responses
+    status: ok
+  - en: Estonian
+    original: Estonian - Total responses
+    status: ok
+  - en: Ethiopian
+    original: Ethiopian - Total responses
+    status: ok
+  - en: European, n.i.e.
+    original: European, n.i.e. - Total responses
+    status: ok
+  - en: Fijian
+    original: Fijian - Total responses
+    status: ok
+  - en: Ghanaian
+    original: Ghanaian - Total responses
+    status: ok
+  - en: Guatemalan
+    original: Guatemalan - Total responses
+    status: ok
+  - en: Hispanic
+    original: Hispanic - Total responses
+    status: ok
+  - en: Iraqi
+    original: Iraqi - Total responses
+    status: ok
+  - en: Laotian
+    original: Laotian - Total responses
+    status: ok
+  - en: Latvian
+    original: Latvian - Total responses
+    status: ok
+  - en: Lithuanian
+    original: Lithuanian - Total responses
+    status: ok
+  - en: Macedonian
+    original: Macedonian - Total responses
+    status: ok
+  - en: Maltese
+    original: Maltese - Total responses
+    status: ok
+  - en: Mexican
+    original: Mexican - Total responses
+    status: ok
+  - en: Moroccan
+    original: Moroccan - Total responses
+    status: ok
+  - en: Nigerian
+    original: Nigerian - Total responses
+    status: ok
+  - en: Palestinian
+    original: Palestinian - Total responses
+    status: ok
+  - en: Peruvian
+    original: Peruvian - Total responses
+    status: ok
+  - en: Salvadorean
+    original: Salvadorean - Total responses
+    status: ok
+  - en: Scandinavian, n.i.e.
+    original: Scandinavian, n.i.e. - Total responses
+    status: ok
+  - en: Slovenian
+    original: Slovenian - Total responses
+    status: ok
+  - en: Somali
+    original: Somali - Total responses
+    status: ok
+  - en: Syrian
+    original: Syrian - Total responses
+    status: ok
+  - en: Taiwanese
+    original: Taiwanese - Total responses
+    status: ok
+  - en: Tamil
+    original: Tamil - Total responses
+    status: ok
+  - en: Turk
+    original: Turk - Total responses
+    status: ok
   immigrant_place_of_birth:
   - en: Afghanistan
     original: Afghanistan
@@ -4871,6 +5009,15 @@ canada/census_timeline:
     status: ok
   - en: Yugoslavia, n.o.s.
     original: Yugoslavia, n.o.s.
+    status: ok
+  - en: Czechoslovakia, n.i.e.
+    original: Czechoslovakia, n.i.e.
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Ireland, Republic of (Eire)
+    original: Ireland, Republic of (Eire)
     status: ok
   immigrant_status_place_of_birth:
   - en: Afghanistan
@@ -5121,6 +5268,15 @@ canada/census_timeline:
     status: ok
   - en: Yugoslavia, n.o.s.
     original: Yugoslavia, n.o.s.
+    status: ok
+  - en: Czechoslovakia, n.i.e.
+    original: Czechoslovakia, n.i.e.
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Ireland, Republic of (Eire)
+    original: Ireland, Republic of (Eire)
     status: ok
   mother_tongue:
   - en: Aboriginal languages, n.o.s.
@@ -5888,6 +6044,9 @@ canada/census_timeline:
   - en: Yoruba
     original: Yoruba
     status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
   religion:
   - en: Aboriginal spirituality
     original: Aboriginal spirituality
@@ -6063,6 +6222,9 @@ canada/census_timeline:
     status: ok
   - en: West Asian
     original: West Asian
+    status: ok
+  - en: Arab/West Asian
+    original: Arab/West Asian
     status: ok
 cesko/czso_census2001_timeline:
   citizenship:
@@ -11452,6 +11614,12 @@ danmark/dst_folk1b_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Marshall Islands
+    original: Marshall Islands
+    status: ok
+  - en: North America not stated
+    original: North America not stated
+    status: ok
 danmark/dst_folk1c:
   country_of_origin:
   - en: Afghanistan
@@ -12703,6 +12871,18 @@ danmark/dst_folk1c_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: British West Indies
+    original: British West Indies
+    status: ok
+  - en: GDR
+    original: GDR
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: North America not stated
+    original: North America not stated
     status: ok
 deutschland/destatis_azr2025:
   foreign_citizenship_country:
@@ -19354,6 +19534,769 @@ eeuu/asarb_usrc2020:
     original: Wisler Mennonite Conference (Ohio-Indiana)
     status: ok
 eeuu/census_decennial_timeline:
+  ancestry:
+  - en: Acadian/Cajun
+    original: Acadian/Cajun
+    status: ok
+  - en: Afghan
+    original: Afghan
+    status: ok
+  - en: Albanian
+    original: Albanian
+    status: ok
+  - en: Alsatian
+    original: Alsatian
+    status: ok
+  - en: 'Arab: Arab/Arabic'
+    original: 'Arab: Arab/Arabic'
+    status: ok
+  - en: 'Arab: Egyptian'
+    original: 'Arab: Egyptian'
+    status: ok
+  - en: 'Arab: Iraqi'
+    original: 'Arab: Iraqi'
+    status: ok
+  - en: 'Arab: Jordanian'
+    original: 'Arab: Jordanian'
+    status: ok
+  - en: 'Arab: Lebanese'
+    original: 'Arab: Lebanese'
+    status: ok
+  - en: 'Arab: Moroccan'
+    original: 'Arab: Moroccan'
+    status: ok
+  - en: 'Arab: Other Arab'
+    original: 'Arab: Other Arab'
+    status: ok
+  - en: 'Arab: Palestinian'
+    original: 'Arab: Palestinian'
+    status: ok
+  - en: 'Arab: Syrian'
+    original: 'Arab: Syrian'
+    status: ok
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Assyrian/Chaldean/Syriac
+    original: Assyrian/Chaldean/Syriac
+    status: ok
+  - en: Australian
+    original: Australian
+    status: ok
+  - en: Austrian
+    original: Austrian
+    status: ok
+  - en: Basque
+    original: Basque
+    status: ok
+  - en: Belgian
+    original: Belgian
+    status: ok
+  - en: Brazilian
+    original: Brazilian
+    status: ok
+  - en: British
+    original: British
+    status: ok
+  - en: Bulgarian
+    original: Bulgarian
+    status: ok
+  - en: Canadian
+    original: Canadian
+    status: ok
+  - en: Carpatho Rusyn
+    original: Carpatho Rusyn
+    status: ok
+  - en: Celtic
+    original: Celtic
+    status: ok
+  - en: Croatian
+    original: Croatian
+    status: ok
+  - en: Cypriot
+    original: Cypriot
+    status: ok
+  - en: Czech
+    original: Czech
+    status: ok
+  - en: Czechoslovakian
+    original: Czechoslovakian
+    status: ok
+  - en: Danish
+    original: Danish
+    status: ok
+  - en: Dutch
+    original: Dutch
+    status: ok
+  - en: Eastern European
+    original: Eastern European
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: Estonian
+    original: Estonian
+    status: ok
+  - en: European
+    original: European
+    status: ok
+  - en: Finnish
+    original: Finnish
+    status: ok
+  - en: French (except Basque)
+    original: French (except Basque)
+    status: ok
+  - en: French Canadian
+    original: French Canadian
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: German Russian
+    original: German Russian
+    status: ok
+  - en: Greek
+    original: Greek
+    status: ok
+  - en: Guyanese
+    original: Guyanese
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Icelander
+    original: Icelander
+    status: ok
+  - en: Iranian
+    original: Iranian
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Israeli
+    original: Israeli
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Lithuanian
+    original: Lithuanian
+    status: ok
+  - en: Luxemburger
+    original: Luxemburger
+    status: ok
+  - en: Macedonian
+    original: Macedonian
+    status: ok
+  - en: Maltese
+    original: Maltese
+    status: ok
+  - en: New Zealander
+    original: New Zealander
+    status: ok
+  - en: Northern European
+    original: Northern European
+    status: ok
+  - en: Norwegian
+    original: Norwegian
+    status: ok
+  - en: Other groups
+    original: Other groups
+    status: ok
+  - en: Pennsylvania German
+    original: Pennsylvania German
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Scandinavian
+    original: Scandinavian
+    status: ok
+  - en: Scotch-Irish
+    original: Scotch-Irish
+    status: ok
+  - en: Scottish
+    original: Scottish
+    status: ok
+  - en: Serbian
+    original: Serbian
+    status: ok
+  - en: Slavic
+    original: Slavic
+    status: ok
+  - en: Slovak
+    original: Slovak
+    status: ok
+  - en: Slovene
+    original: Slovene
+    status: ok
+  - en: Soviet Union
+    original: Soviet Union
+    status: ok
+  - en: 'Subsaharan African: African'
+    original: 'Subsaharan African: African'
+    status: ok
+  - en: 'Subsaharan African: Cape Verdean'
+    original: 'Subsaharan African: Cape Verdean'
+    status: ok
+  - en: 'Subsaharan African: Ethiopian'
+    original: 'Subsaharan African: Ethiopian'
+    status: ok
+  - en: 'Subsaharan African: Ghanian'
+    original: 'Subsaharan African: Ghanian'
+    status: ok
+  - en: 'Subsaharan African: Kenyan'
+    original: 'Subsaharan African: Kenyan'
+    status: ok
+  - en: 'Subsaharan African: Liberian'
+    original: 'Subsaharan African: Liberian'
+    status: ok
+  - en: 'Subsaharan African: Nigerian'
+    original: 'Subsaharan African: Nigerian'
+    status: ok
+  - en: 'Subsaharan African: Other Subsaharan African'
+    original: 'Subsaharan African: Other Subsaharan African'
+    status: ok
+  - en: 'Subsaharan African: Senegalese'
+    original: 'Subsaharan African: Senegalese'
+    status: ok
+  - en: 'Subsaharan African: Sierra Leonean'
+    original: 'Subsaharan African: Sierra Leonean'
+    status: ok
+  - en: 'Subsaharan African: Somalian'
+    original: 'Subsaharan African: Somalian'
+    status: ok
+  - en: 'Subsaharan African: South African'
+    original: 'Subsaharan African: South African'
+    status: ok
+  - en: 'Subsaharan African: Sudanese'
+    original: 'Subsaharan African: Sudanese'
+    status: ok
+  - en: 'Subsaharan African: Ugandan'
+    original: 'Subsaharan African: Ugandan'
+    status: ok
+  - en: 'Subsaharan African: Zairian'
+    original: 'Subsaharan African: Zairian'
+    status: ok
+  - en: 'Subsaharan African: Zimbabwean'
+    original: 'Subsaharan African: Zimbabwean'
+    status: ok
+  - en: Swedish
+    original: Swedish
+    status: ok
+  - en: Swiss
+    original: Swiss
+    status: ok
+  - en: Turkish
+    original: Turkish
+    status: ok
+  - en: Ukrainian
+    original: Ukrainian
+    status: ok
+  - en: United States or American
+    original: United States or American
+    status: ok
+  - en: Welsh
+    original: Welsh
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Bahamian'
+    original: 'West Indian (excluding Hispanic groups): Bahamian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Barbadian'
+    original: 'West Indian (excluding Hispanic groups): Barbadian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Belizean'
+    original: 'West Indian (excluding Hispanic groups): Belizean'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Bermudan'
+    original: 'West Indian (excluding Hispanic groups): Bermudan'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): British West Indian'
+    original: 'West Indian (excluding Hispanic groups): British West Indian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Dutch West Indian'
+    original: 'West Indian (excluding Hispanic groups): Dutch West Indian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Haitian'
+    original: 'West Indian (excluding Hispanic groups): Haitian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Jamaican'
+    original: 'West Indian (excluding Hispanic groups): Jamaican'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Other West Indian'
+    original: 'West Indian (excluding Hispanic groups): Other West Indian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): Trinidadian and Tobagonian'
+    original: 'West Indian (excluding Hispanic groups): Trinidadian and Tobagonian'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): U.S. Virgin Islander'
+    original: 'West Indian (excluding Hispanic groups): U.S. Virgin Islander'
+    status: ok
+  - en: 'West Indian (excluding Hispanic groups): West Indian'
+    original: 'West Indian (excluding Hispanic groups): West Indian'
+    status: ok
+  - en: Yugoslavian
+    original: Yugoslavian
+    status: ok
+  citizenship:
+  - en: 'Foreign born: Naturalized citizen'
+    original: 'Foreign born: Naturalized citizen'
+    status: ok
+  - en: 'Foreign born: Not a citizen'
+    original: 'Foreign born: Not a citizen'
+    status: ok
+  - en: 'Native: Born in other state in the United States'
+    original: 'Native: Born in other state in the United States'
+    status: ok
+  - en: 'Native: Born in state of residence'
+    original: 'Native: Born in state of residence'
+    status: ok
+  - en: 'Native: Born outside the United States: Born abroad of American parent(s)'
+    original: 'Native: Born outside the United States: Born abroad of American parent(s)'
+    status: ok
+  - en: 'Native: Born outside the United States: Puerto Rico'
+    original: 'Native: Born outside the United States: Puerto Rico'
+    status: ok
+  - en: 'Native: Born outside the United States: U.S. Island Areas'
+    original: 'Native: Born outside the United States: U.S. Island Areas'
+    status: ok
+  language_at_home:
+  - en: African languages
+    original: African languages
+    status: ok
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: French (incl. Patois, Cajun)
+    original: French (incl. Patois, Cajun)
+    status: ok
+  - en: French Creole
+    original: French Creole
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Greek
+    original: Greek
+    status: ok
+  - en: Gujarathi
+    original: Gujarathi
+    status: ok
+  - en: Hebrew
+    original: Hebrew
+    status: ok
+  - en: Hindi
+    original: Hindi
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Japanese
+    original: Japanese
+    status: ok
+  - en: Korean
+    original: Korean
+    status: ok
+  - en: Laotian
+    original: Laotian
+    status: ok
+  - en: Miao, Hmong
+    original: Miao, Hmong
+    status: ok
+  - en: Mon-Khmer, Cambodian
+    original: Mon-Khmer, Cambodian
+    status: ok
+  - en: Navajo
+    original: Navajo
+    status: ok
+  - en: Other Asian languages
+    original: Other Asian languages
+    status: ok
+  - en: Other Indic languages
+    original: Other Indic languages
+    status: ok
+  - en: Other Indo-European languages
+    original: Other Indo-European languages
+    status: ok
+  - en: Other Native North American languages
+    original: Other Native North American languages
+    status: ok
+  - en: Other Pacific Island languages
+    original: Other Pacific Island languages
+    status: ok
+  - en: Other Slavic languages
+    original: Other Slavic languages
+    status: ok
+  - en: Other West Germanic languages
+    original: Other West Germanic languages
+    status: ok
+  - en: Other and unspecified languages
+    original: Other and unspecified languages
+    status: ok
+  - en: Persian
+    original: Persian
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese or Portuguese Creole
+    original: Portuguese or Portuguese Creole
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Scandinavian languages
+    original: Scandinavian languages
+    status: ok
+  - en: Serbo-Croatian
+    original: Serbo-Croatian
+    status: ok
+  - en: Spanish or Spanish Creole
+    original: Spanish or Spanish Creole
+    status: ok
+  - en: Speak only English
+    original: Speak only English
+    status: ok
+  - en: Tagalog
+    original: Tagalog
+    status: ok
+  - en: Thai
+    original: Thai
+    status: ok
+  - en: Urdu
+    original: Urdu
+    status: ok
+  - en: Vietnamese
+    original: Vietnamese
+    status: ok
+  - en: Yiddish
+    original: Yiddish
+    status: ok
+  nativity_place_of_birth:
+  - en: 'Africa: Africa, n.e.c.'
+    original: 'Africa: Africa, n.e.c.'
+    status: ok
+  - en: 'Africa: Eastern Africa: Ethiopia'
+    original: 'Africa: Eastern Africa: Ethiopia'
+    status: ok
+  - en: 'Africa: Eastern Africa: Other Eastern Africa'
+    original: 'Africa: Eastern Africa: Other Eastern Africa'
+    status: ok
+  - en: 'Africa: Middle Africa'
+    original: 'Africa: Middle Africa'
+    status: ok
+  - en: 'Africa: Northern Africa: Egypt'
+    original: 'Africa: Northern Africa: Egypt'
+    status: ok
+  - en: 'Africa: Northern Africa: Other Northern Africa'
+    original: 'Africa: Northern Africa: Other Northern Africa'
+    status: ok
+  - en: 'Africa: Southern Africa: Other Southern Africa'
+    original: 'Africa: Southern Africa: Other Southern Africa'
+    status: ok
+  - en: 'Africa: Southern Africa: South Africa'
+    original: 'Africa: Southern Africa: South Africa'
+    status: ok
+  - en: 'Africa: Western Africa: Ghana'
+    original: 'Africa: Western Africa: Ghana'
+    status: ok
+  - en: 'Africa: Western Africa: Nigeria'
+    original: 'Africa: Western Africa: Nigeria'
+    status: ok
+  - en: 'Africa: Western Africa: Other Western Africa'
+    original: 'Africa: Western Africa: Other Western Africa'
+    status: ok
+  - en: 'Africa: Western Africa: Sierra Leone'
+    original: 'Africa: Western Africa: Sierra Leone'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Barbados'
+    original: 'Americas: Latin America: Caribbean: Barbados'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Cuba'
+    original: 'Americas: Latin America: Caribbean: Cuba'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Dominican Republic'
+    original: 'Americas: Latin America: Caribbean: Dominican Republic'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Haiti'
+    original: 'Americas: Latin America: Caribbean: Haiti'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Jamaica'
+    original: 'Americas: Latin America: Caribbean: Jamaica'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Other Caribbean'
+    original: 'Americas: Latin America: Caribbean: Other Caribbean'
+    status: ok
+  - en: 'Americas: Latin America: Caribbean: Trinidad and Tobago'
+    original: 'Americas: Latin America: Caribbean: Trinidad and Tobago'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Mexico'
+    original: 'Americas: Latin America: Central America: Mexico'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Costa Rica'
+    original: 'Americas: Latin America: Central America: Other Central America: Costa Rica'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: El Salvador'
+    original: 'Americas: Latin America: Central America: Other Central America: El Salvador'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Guatemala'
+    original: 'Americas: Latin America: Central America: Other Central America: Guatemala'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Honduras'
+    original: 'Americas: Latin America: Central America: Other Central America: Honduras'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Nicaragua'
+    original: 'Americas: Latin America: Central America: Other Central America: Nicaragua'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Other Central America'
+    original: 'Americas: Latin America: Central America: Other Central America: Other Central America'
+    status: ok
+  - en: 'Americas: Latin America: Central America: Other Central America: Panama'
+    original: 'Americas: Latin America: Central America: Other Central America: Panama'
+    status: ok
+  - en: 'Americas: Latin America: South America: Argentina'
+    original: 'Americas: Latin America: South America: Argentina'
+    status: ok
+  - en: 'Americas: Latin America: South America: Bolivia'
+    original: 'Americas: Latin America: South America: Bolivia'
+    status: ok
+  - en: 'Americas: Latin America: South America: Brazil'
+    original: 'Americas: Latin America: South America: Brazil'
+    status: ok
+  - en: 'Americas: Latin America: South America: Chile'
+    original: 'Americas: Latin America: South America: Chile'
+    status: ok
+  - en: 'Americas: Latin America: South America: Colombia'
+    original: 'Americas: Latin America: South America: Colombia'
+    status: ok
+  - en: 'Americas: Latin America: South America: Ecuador'
+    original: 'Americas: Latin America: South America: Ecuador'
+    status: ok
+  - en: 'Americas: Latin America: South America: Guyana'
+    original: 'Americas: Latin America: South America: Guyana'
+    status: ok
+  - en: 'Americas: Latin America: South America: Other South America'
+    original: 'Americas: Latin America: South America: Other South America'
+    status: ok
+  - en: 'Americas: Latin America: South America: Peru'
+    original: 'Americas: Latin America: South America: Peru'
+    status: ok
+  - en: 'Americas: Latin America: South America: Venezuela'
+    original: 'Americas: Latin America: South America: Venezuela'
+    status: ok
+  - en: 'Americas: Northern America: Canada'
+    original: 'Americas: Northern America: Canada'
+    status: ok
+  - en: 'Americas: Northern America: Other Northern America'
+    original: 'Americas: Northern America: Other Northern America'
+    status: ok
+  - en: 'Asia: Asia, n.e.c.'
+    original: 'Asia: Asia, n.e.c.'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: China, excluding Hong Kong and Taiwan'
+    original: 'Asia: Eastern Asia: China: China, excluding Hong Kong and Taiwan'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: Hong Kong'
+    original: 'Asia: Eastern Asia: China: Hong Kong'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: Taiwan'
+    original: 'Asia: Eastern Asia: China: Taiwan'
+    status: ok
+  - en: 'Asia: Eastern Asia: Japan'
+    original: 'Asia: Eastern Asia: Japan'
+    status: ok
+  - en: 'Asia: Eastern Asia: Korea'
+    original: 'Asia: Eastern Asia: Korea'
+    status: ok
+  - en: 'Asia: Eastern Asia: Other Eastern Asia'
+    original: 'Asia: Eastern Asia: Other Eastern Asia'
+    status: ok
+  - en: 'Asia: South Central Asia: Afghanistan'
+    original: 'Asia: South Central Asia: Afghanistan'
+    status: ok
+  - en: 'Asia: South Central Asia: Bangladesh'
+    original: 'Asia: South Central Asia: Bangladesh'
+    status: ok
+  - en: 'Asia: South Central Asia: India'
+    original: 'Asia: South Central Asia: India'
+    status: ok
+  - en: 'Asia: South Central Asia: Iran'
+    original: 'Asia: South Central Asia: Iran'
+    status: ok
+  - en: 'Asia: South Central Asia: Other South Central Asia'
+    original: 'Asia: South Central Asia: Other South Central Asia'
+    status: ok
+  - en: 'Asia: South Central Asia: Pakistan'
+    original: 'Asia: South Central Asia: Pakistan'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Cambodia'
+    original: 'Asia: South Eastern Asia: Cambodia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Indonesia'
+    original: 'Asia: South Eastern Asia: Indonesia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Laos'
+    original: 'Asia: South Eastern Asia: Laos'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Malaysia'
+    original: 'Asia: South Eastern Asia: Malaysia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Other South Eastern Asia'
+    original: 'Asia: South Eastern Asia: Other South Eastern Asia'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Philippines'
+    original: 'Asia: South Eastern Asia: Philippines'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Thailand'
+    original: 'Asia: South Eastern Asia: Thailand'
+    status: ok
+  - en: 'Asia: South Eastern Asia: Vietnam'
+    original: 'Asia: South Eastern Asia: Vietnam'
+    status: ok
+  - en: 'Asia: Western Asia: Armenia'
+    original: 'Asia: Western Asia: Armenia'
+    status: ok
+  - en: 'Asia: Western Asia: Iraq'
+    original: 'Asia: Western Asia: Iraq'
+    status: ok
+  - en: 'Asia: Western Asia: Israel'
+    original: 'Asia: Western Asia: Israel'
+    status: ok
+  - en: 'Asia: Western Asia: Jordan'
+    original: 'Asia: Western Asia: Jordan'
+    status: ok
+  - en: 'Asia: Western Asia: Lebanon'
+    original: 'Asia: Western Asia: Lebanon'
+    status: ok
+  - en: 'Asia: Western Asia: Other Western Asia'
+    original: 'Asia: Western Asia: Other Western Asia'
+    status: ok
+  - en: 'Asia: Western Asia: Syria'
+    original: 'Asia: Western Asia: Syria'
+    status: ok
+  - en: 'Asia: Western Asia: Turkey'
+    original: 'Asia: Western Asia: Turkey'
+    status: ok
+  - en: Born at sea
+    original: Born at sea
+    status: ok
+  - en: 'Europe: Eastern Europe: Belarus'
+    original: 'Europe: Eastern Europe: Belarus'
+    status: ok
+  - en: 'Europe: Eastern Europe: Bosnia and Herzegovina'
+    original: 'Europe: Eastern Europe: Bosnia and Herzegovina'
+    status: ok
+  - en: 'Europe: Eastern Europe: Czechoslovakia (includes Czech Republic and Slovakia)'
+    original: 'Europe: Eastern Europe: Czechoslovakia (includes Czech Republic and Slovakia)'
+    status: ok
+  - en: 'Europe: Eastern Europe: Hungary'
+    original: 'Europe: Eastern Europe: Hungary'
+    status: ok
+  - en: 'Europe: Eastern Europe: Other Eastern Europe'
+    original: 'Europe: Eastern Europe: Other Eastern Europe'
+    status: ok
+  - en: 'Europe: Eastern Europe: Poland'
+    original: 'Europe: Eastern Europe: Poland'
+    status: ok
+  - en: 'Europe: Eastern Europe: Romania'
+    original: 'Europe: Eastern Europe: Romania'
+    status: ok
+  - en: 'Europe: Eastern Europe: Russia'
+    original: 'Europe: Eastern Europe: Russia'
+    status: ok
+  - en: 'Europe: Eastern Europe: Ukraine'
+    original: 'Europe: Eastern Europe: Ukraine'
+    status: ok
+  - en: 'Europe: Eastern Europe: Yugoslavia'
+    original: 'Europe: Eastern Europe: Yugoslavia'
+    status: ok
+  - en: 'Europe: Europe, n.e.c.'
+    original: 'Europe: Europe, n.e.c.'
+    status: ok
+  - en: 'Europe: Northern Europe: Ireland'
+    original: 'Europe: Northern Europe: Ireland'
+    status: ok
+  - en: 'Europe: Northern Europe: Other Northern Europe'
+    original: 'Europe: Northern Europe: Other Northern Europe'
+    status: ok
+  - en: 'Europe: Northern Europe: Sweden'
+    original: 'Europe: Northern Europe: Sweden'
+    status: ok
+  - en: 'Europe: Northern Europe: United Kingdom'
+    original: 'Europe: Northern Europe: United Kingdom'
+    status: ok
+  - en: 'Europe: Southern Europe: Greece'
+    original: 'Europe: Southern Europe: Greece'
+    status: ok
+  - en: 'Europe: Southern Europe: Italy'
+    original: 'Europe: Southern Europe: Italy'
+    status: ok
+  - en: 'Europe: Southern Europe: Other Southern Europe'
+    original: 'Europe: Southern Europe: Other Southern Europe'
+    status: ok
+  - en: 'Europe: Southern Europe: Portugal'
+    original: 'Europe: Southern Europe: Portugal'
+    status: ok
+  - en: 'Europe: Southern Europe: Spain'
+    original: 'Europe: Southern Europe: Spain'
+    status: ok
+  - en: 'Europe: Western Europe: Austria'
+    original: 'Europe: Western Europe: Austria'
+    status: ok
+  - en: 'Europe: Western Europe: France'
+    original: 'Europe: Western Europe: France'
+    status: ok
+  - en: 'Europe: Western Europe: Germany'
+    original: 'Europe: Western Europe: Germany'
+    status: ok
+  - en: 'Europe: Western Europe: Netherlands'
+    original: 'Europe: Western Europe: Netherlands'
+    status: ok
+  - en: 'Europe: Western Europe: Other Western Europe'
+    original: 'Europe: Western Europe: Other Western Europe'
+    status: ok
+  - en: Native
+    original: Native
+    status: ok
+  - en: 'Oceania: Australia and New Zealand Subregion: Australia'
+    original: 'Oceania: Australia and New Zealand Subregion: Australia'
+    status: ok
+  - en: 'Oceania: Australia and New Zealand Subregion: Other Australian and New Zealand Subregion'
+    original: 'Oceania: Australia and New Zealand Subregion: Other Australian and New Zealand Subregion'
+    status: ok
+  - en: 'Oceania: Melanesia'
+    original: 'Oceania: Melanesia'
+    status: ok
+  - en: 'Oceania: Micronesia'
+    original: 'Oceania: Micronesia'
+    status: ok
+  - en: 'Oceania: Oceania, n.e.c.'
+    original: 'Oceania: Oceania, n.e.c.'
+    status: ok
+  - en: 'Oceania: Polynesia'
+    original: 'Oceania: Polynesia'
+    status: ok
   race_hispanic_origin:
   - en: Hispanic or Latino
     original: Hispanic or Latino
@@ -20231,6 +21174,21 @@ eire/cso_census_timeline:
   - en: ''
     original: Zambia
     status: needs_review
+  - en: Africa
+    original: Africa (2)
+    status: ok
+  - en: Asia
+    original: Asia (2)
+    status: ok
+  - en: Other EU 15
+    original: Other EU 15 (1)
+    status: ok
+  - en: Other Europe
+    original: Other Europe (19)
+    status: ok
+  - en: Other countries
+    original: Other countries (20)
+    status: ok
   ethnicity:
   - en: ''
     original: Any other White background
@@ -20290,6 +21248,12 @@ eire/cso_census_timeline:
   - en: ''
     original: Roman Catholic
     status: needs_review
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Other stated religions
+    original: Other stated religions (2)
+    status: ok
 eire/cso_pea25:
   citizenship_country:
   - en: All countries excluding Ireland,United Kingdom and EU272020
@@ -24620,6 +25584,732 @@ espana/ine_ecp_timeline:
     status: ok
   - en: Africa
     original: África
+    status: ok
+espana/ine_padron2000_timeline:
+  citizenship_country:
+  - en: Stateless
+    original: APÁTRIDAS
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Saudi Arabia
+    original: Arabia Saudí
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarús
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnia y Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Cape Verde
+    original: Cabo Verde
+    status: ok
+  - en: Cameroon
+    original: Camerún
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Cyprus
+    original: Chipre
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Korea
+    original: Corea
+    status: ok
+  - en: Costa Rica
+    original: Costa Rica
+    status: ok
+  - en: Ivory Coast
+    original: Costa de Marfil
+    status: ok
+  - en: Croatia
+    original: Croacia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Dominica
+    original: Dominica
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egipto
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Slovenia
+    original: Eslovenia
+    status: ok
+  - en: Spanish
+    original: Españoles
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Ethiopia
+    original: Etiopía
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Grecia
+    status: ok
+  - en: Guatemala
+    original: Guatemala
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Guinea-Bissau
+    original: Guinea-Bissau
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hungary
+    original: Hungría
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesia
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Iran
+    original: Irán
+    status: ok
+  - en: Iceland
+    original: Islandia
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Japan
+    original: Japón
+    status: ok
+  - en: Jordan
+    original: Jordania
+    status: ok
+  - en: Kazakhstan
+    original: Kazajstán
+    status: ok
+  - en: Kenya
+    original: Kenia
+    status: ok
+  - en: Latvia
+    original: Letonia
+    status: ok
+  - en: Liberia
+    original: Liberia
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Luxembourg
+    original: Luxemburgo
+    status: ok
+  - en: Lebanon
+    original: Líbano
+    status: ok
+  - en: North Macedonia
+    original: Macedonia del Norte
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: New Zealand
+    original: Nueva Zelanda
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Panama
+    original: Panamá
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Czech Republic
+    original: República Checa
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: República Democrática del Congo
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Slovakia
+    original: República Eslovaca
+    status: ok
+  - en: Rest of Central America and Caribbean
+    original: Resto de América Central y Caribe
+    status: ok
+  - en: Rest of South America
+    original: Resto de América del Sur
+    status: ok
+  - en: Rest of Asia
+    original: Resto de Asia
+    status: ok
+  - en: Rest of European Nationalities
+    original: Resto de Nacionalidades Europeas
+    status: ok
+  - en: Rest of Oceania
+    original: Resto de Oceanía
+    status: ok
+  - en: Rest of Africa
+    original: Resto de África
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia and Montenegro (former Yugoslavia)
+    original: Serbia y Montenegro (Antigua Yugoslavia)
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leona
+    status: ok
+  - en: Syria
+    original: Siria
+    status: ok
+  - en: South Africa
+    original: Sudáfrica
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: Thailand
+    original: Tailandia
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Turkey
+    original: Turquía
+    status: ok
+  - en: Tunisia
+    original: Túnez
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  country_of_birth:
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Germany
+    original: Alemania
+    status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Saudi Arabia
+    original: Arabia Saudí
+    status: ok
+  - en: Algeria
+    original: Argelia
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarús
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnia y Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brasil
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso
+    status: ok
+  - en: Belgium
+    original: Bélgica
+    status: ok
+  - en: Cape Verde
+    original: Cabo Verde
+    status: ok
+  - en: Cameroon
+    original: Camerún
+    status: ok
+  - en: Canada
+    original: Canadá
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Cyprus
+    original: Chipre
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Korea
+    original: Corea
+    status: ok
+  - en: Costa Rica
+    original: Costa Rica
+    status: ok
+  - en: Ivory Coast
+    original: Costa de Marfil
+    status: ok
+  - en: Croatia
+    original: Croacia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Denmark
+    original: Dinamarca
+    status: ok
+  - en: Dominica
+    original: Dominica
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egipto
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Slovenia
+    original: Eslovenia
+    status: ok
+  - en: United States of America
+    original: Estados Unidos de América
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Ethiopia
+    original: Etiopía
+    status: ok
+  - en: Philippines
+    original: Filipinas
+    status: ok
+  - en: Finland
+    original: Finlandia
+    status: ok
+  - en: France
+    original: Francia
+    status: ok
+  - en: The Gambia
+    original: Gambia
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Grecia
+    status: ok
+  - en: Guatemala
+    original: Guatemala
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Equatorial Guinea
+    original: Guinea Ecuatorial
+    status: ok
+  - en: Guinea-Bissau
+    original: Guinea-Bissau
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hungary
+    original: Hungría
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesia
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Irlanda
+    status: ok
+  - en: Iran
+    original: Irán
+    status: ok
+  - en: Iceland
+    original: Islandia
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Japan
+    original: Japón
+    status: ok
+  - en: Jordan
+    original: Jordania
+    status: ok
+  - en: Kazakhstan
+    original: Kazajstán
+    status: ok
+  - en: Kenya
+    original: Kenia
+    status: ok
+  - en: Latvia
+    original: Letonia
+    status: ok
+  - en: Liberia
+    original: Liberia
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Lituania
+    status: ok
+  - en: Luxembourg
+    original: Luxemburgo
+    status: ok
+  - en: Lebanon
+    original: Líbano
+    status: ok
+  - en: North Macedonia
+    original: Macedonia del Norte
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marruecos
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Moldova
+    original: Moldavia
+    status: ok
+  - en: Mexico
+    original: México
+    status: ok
+  - en: Spain
+    original: NACIDOS EN ESPAÑA
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Norway
+    original: Noruega
+    status: ok
+  - en: New Zealand
+    original: Nueva Zelanda
+    status: ok
+  - en: Pakistan
+    original: Pakistán
+    status: ok
+  - en: Panama
+    original: Panamá
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Netherlands
+    original: Países Bajos
+    status: ok
+  - en: Peru
+    original: Perú
+    status: ok
+  - en: Poland
+    original: Polonia
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: United Kingdom
+    original: Reino Unido
+    status: ok
+  - en: Czech Republic
+    original: República Checa
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: República Democrática del Congo
+    status: ok
+  - en: Dominican Republic
+    original: República Dominicana
+    status: ok
+  - en: Slovakia
+    original: República Eslovaca
+    status: ok
+  - en: Rest of Central America and Caribbean
+    original: Resto de América Central y Caribe
+    status: ok
+  - en: Rest of South America
+    original: Resto de América del Sur
+    status: ok
+  - en: Rest of Africa
+    original: Resto de Países Africanos
+    status: ok
+  - en: Rest of Asia
+    original: Resto de Países Asiáticos
+    status: ok
+  - en: Rest of European countries
+    original: Resto de Países Europeos
+    status: ok
+  - en: Rest of Oceania
+    original: Resto de Países de Oceanía
+    status: ok
+  - en: Romania
+    original: Rumanía
+    status: ok
+  - en: Russia
+    original: Rusia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia and Montenegro (former Yugoslavia)
+    original: Serbia y Montenegro (Antigua Yugoslavia)
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leona
+    status: ok
+  - en: Syria
+    original: Siria
+    status: ok
+  - en: South Africa
+    original: Sudáfrica
+    status: ok
+  - en: Sweden
+    original: Suecia
+    status: ok
+  - en: Switzerland
+    original: Suiza
+    status: ok
+  - en: Thailand
+    original: Tailandia
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Turkey
+    original: Turquía
+    status: ok
+  - en: Tunisia
+    original: Túnez
+    status: ok
+  - en: Ukraine
+    original: Ucrania
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Vietnam
+    original: Vietnam
     status: ok
 estonia/stat_census2021:
   citizenship:
@@ -32429,6 +34119,255 @@ faroe/hagstova_register:
   - en: Zambia
     original: Zambia
     status: ok
+france/insee_rp1999_timeline:
+  citizenship_country:
+  - en: Algeria
+    original: Algériens
+    status: ok
+  - en: Germany
+    original: Allemands
+    status: ok
+  - en: United States
+    original: Américains (E.U.)
+    status: ok
+  - en: Other countries in Africa
+    original: Autres Africains
+    status: ok
+  - en: Other countries in America
+    original: Autres Américains
+    status: ok
+  - en: Other countries in Asia
+    original: Autres Asiatiques
+    status: ok
+  - en: Other countries in Europe
+    original: Autres Européens
+    status: ok
+  - en: Other countries in European Union
+    original: Autres UE
+    status: ok
+  - en: Belgium
+    original: Belges
+    status: ok
+  - en: United Kingdom
+    original: Britanniques
+    status: ok
+  - en: Brazil
+    original: Brésiliens
+    status: ok
+  - en: Cambodia
+    original: Cambodgiens
+    status: ok
+  - en: Cameroon
+    original: Camerounais
+    status: ok
+  - en: Canada
+    original: Canadiens
+    status: ok
+  - en: China
+    original: Chinois
+    status: ok
+  - en: Congo
+    original: Congolais
+    status: ok
+  - en: Spain
+    original: Espagnols
+    status: ok
+  - en: Former USSR (European republics)
+    original: Ex-Soviétiques
+    status: ok
+  - en: Former Yugoslavia
+    original: Ex-Yougoslaves
+    status: ok
+  - en: French by birth
+    original: Français de naissance
+    status: ok
+  - en: French by acquisition
+    original: Français par acquisition
+    status: ok
+  - en: Haiti
+    original: Haïtiens
+    status: ok
+  - en: Italy
+    original: Italiens
+    status: ok
+  - en: Côte d'Ivoire
+    original: Ivoiriens
+    status: ok
+  - en: Laos
+    original: Laotiens
+    status: ok
+  - en: Madagascar
+    original: Malgaches
+    status: ok
+  - en: Mali
+    original: Maliens
+    status: ok
+  - en: Morocco
+    original: Marocains
+    status: ok
+  - en: Mauritius
+    original: Mauriciens
+    status: ok
+  - en: Australia-Oceania
+    original: Nationalités d'Océanie
+    status: ok
+  - en: Netherlands
+    original: Néerlandais
+    status: ok
+  - en: Poland
+    original: Polonais
+    status: ok
+  - en: Portugal
+    original: Portugais
+    status: ok
+  - en: Romania
+    original: Roumains
+    status: ok
+  - en: Sri Lanka
+    original: Sri-Lankais
+    status: ok
+  - en: Switzerland
+    original: Suisses
+    status: ok
+  - en: Senegal
+    original: Sénégalais
+    status: ok
+  - en: Tunisia
+    original: Tunisiens
+    status: ok
+  - en: Türkiye
+    original: Turcs
+    status: ok
+  - en: Viet Nam
+    original: Vietnamiens
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Zaïrois
+    status: ok
+  country_of_birth:
+  - en: Algeria
+    original: Algérie
+    status: ok
+  - en: Germany
+    original: Allemagne
+    status: ok
+  - en: United States
+    original: Amérique (E.U.)
+    status: ok
+  - en: Other countries in Africa
+    original: Autres Afrique
+    status: ok
+  - en: Other countries in America
+    original: Autres Amérique
+    status: ok
+  - en: Other countries in Asia
+    original: Autres Asie
+    status: ok
+  - en: Other countries in Europe
+    original: Autres Europe
+    status: ok
+  - en: Other countries in European Union
+    original: Autres UE
+    status: ok
+  - en: Belgium
+    original: Belgique
+    status: ok
+  - en: Brazil
+    original: Brésil
+    status: ok
+  - en: Cambodia
+    original: Cambodge
+    status: ok
+  - en: Cameroon
+    original: Cameroun
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chine (Rép. Pop)
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Congo (Rép. Dém., ex-Zaïre)
+    status: ok
+  - en: Côte d'Ivoire
+    original: Côte-d'Ivoire
+    status: ok
+  - en: Spain
+    original: Espagne
+    status: ok
+  - en: Former USSR (European republics)
+    original: Ex-URSS
+    status: ok
+  - en: Former Yugoslavia
+    original: Ex-Yougoslavie
+    status: ok
+  - en: Haiti
+    original: Haïti
+    status: ok
+  - en: Italy
+    original: Italie
+    status: ok
+  - en: Laos
+    original: Laos
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Morocco
+    original: Maroc
+    status: ok
+  - en: Mauritius
+    original: Maurice (île)
+    status: ok
+  - en: Born in France
+    original: Nés en France
+    status: ok
+  - en: Born abroad, French by birth
+    original: Nés à l'étranger, Français de naissance
+    status: ok
+  - en: Australia-Oceania
+    original: Pays d'Océanie
+    status: ok
+  - en: Netherlands
+    original: Pays-Bas
+    status: ok
+  - en: Poland
+    original: Pologne
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roumanie
+    status: ok
+  - en: United Kingdom
+    original: Royaume-Uni
+    status: ok
+  - en: Sri Lanka
+    original: Sri-Lanka
+    status: ok
+  - en: Switzerland
+    original: Suisse
+    status: ok
+  - en: Senegal
+    original: Sénégal
+    status: ok
+  - en: Tunisia
+    original: Tunisie
+    status: ok
+  - en: Türkiye
+    original: Turquie
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
+    status: ok
 france/insee_rp2023:
   citizenship:
   - en: Foreigner
@@ -36947,6 +38886,12 @@ island/hagstofa_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: Americas, country not specified
+    original: Americas, country not specified
+    status: ok
+  - en: Cayman Islands
+    original: Cayman Islands
     status: ok
 isle_of_man/census2021:
   citizenship_country:
@@ -46699,6 +48644,9 @@ norge/ssb_05185_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Rest of Oceania
+    original: Rest of Oceania
+    status: ok
 norge/ssb_church_members:
   national_church_membership:
   - en: Members of the Church of Norway
@@ -48239,6 +50187,9 @@ osterreich/statistik_austria_vz2001_timeline:
     status: ok
   - en: Other
     original: Sonstiges
+    status: ok
+  - en: Unknown
+    original: Unbekannt
     status: ok
 polska/gus_census2002_timeline:
   citizenship:
@@ -66346,6 +68297,25 @@ switzerland/bfs_vz2000_timeline:
   - en: Swiss
     original: Schweizer
     status: ok
+  country_of_birth:
+  - en: 'In Switzerland: another canton'
+    original: Andere Gemeinde, anderer Kanton
+    status: ok
+  - en: 'In Switzerland: another commune of the same canton'
+    original: Andere Gemeinde, gleicher Kanton
+    status: ok
+  - en: 'In Switzerland: commune of residence'
+    original: Gleiche Gemeinde, gleicher Kanton
+    status: ok
+  - en: Abroad
+    original: Im Ausland
+    status: ok
+  - en: In Switzerland, not further specified
+    original: In der Schweiz, ohne weitere Angabe
+    status: ok
+  - en: Not stated
+    original: Ohne Angabe
+    status: ok
   main_language:
   - en: African languages
     original: Afrikanische Sprachen
@@ -67071,6 +69041,93 @@ uk/nomis_aps_nm17:
     status: ok
   - en: Not published (rest of the population counted)
     original: Not published (rest of the population counted)
+    status: ok
+uk/nomis_census1991_timeline:
+  country_of_birth:
+  - en: China
+    original: China
+    status: ok
+  - en: Irish Republic
+    original: Irish Republic
+    status: ok
+  - en: 'New Commonwealth: Bangladesh'
+    original: 'New Commonwealth: Bangladesh'
+    status: ok
+  - en: 'New Commonwealth: Caribbean'
+    original: 'New Commonwealth: Caribbean'
+    status: ok
+  - en: 'New Commonwealth: Cyprus'
+    original: 'New Commonwealth: Cyprus'
+    status: ok
+  - en: 'New Commonwealth: Eastern Africa'
+    original: 'New Commonwealth: Eastern Africa'
+    status: ok
+  - en: 'New Commonwealth: India'
+    original: 'New Commonwealth: India'
+    status: ok
+  - en: 'New Commonwealth: Other'
+    original: 'New Commonwealth: Other'
+    status: ok
+  - en: 'New Commonwealth: Other Africa'
+    original: 'New Commonwealth: Other Africa'
+    status: ok
+  - en: 'New Commonwealth: Pakistan'
+    original: 'New Commonwealth: Pakistan'
+    status: ok
+  - en: 'New Commonwealth: South East Asia'
+    original: 'New Commonwealth: South East Asia'
+    status: ok
+  - en: Old Commonwealth
+    original: Old Commonwealth
+    status: ok
+  - en: Other Europe
+    original: Other Europe
+    status: ok
+  - en: Other European Community
+    original: Other European Community
+    status: ok
+  - en: Rest of the World
+    original: Rest of the World
+    status: ok
+  - en: U.S.A
+    original: U.S.A
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  ethnicity:
+  - en: Bangladeshi
+    original: Bangladeshi
+    status: ok
+  - en: Black African
+    original: Black African
+    status: ok
+  - en: Black Caribbean
+    original: Black Caribbean
+    status: ok
+  - en: Black Other
+    original: Black Other
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Other Asian
+    original: Other Asian
+    status: ok
+  - en: Other Ethnic Group
+    original: Other Ethnic Group
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: White
+    original: White
     status: ok
 uk/nrs_census2001_timeline:
   country_of_birth:

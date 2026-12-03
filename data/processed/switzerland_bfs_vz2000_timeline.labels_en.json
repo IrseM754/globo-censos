@@ -3,6 +3,14 @@
   "Ausländer": "Foreign",
   "Schweizer": "Swiss"
  },
+ "country_of_birth": {
+  "Andere Gemeinde, anderer Kanton": "In Switzerland: another canton",
+  "Andere Gemeinde, gleicher Kanton": "In Switzerland: another commune of the same canton",
+  "Gleiche Gemeinde, gleicher Kanton": "In Switzerland: commune of residence",
+  "Im Ausland": "Abroad",
+  "In der Schweiz, ohne weitere Angabe": "In Switzerland, not further specified",
+  "Ohne Angabe": "Not stated"
+ },
  "main_language": {
   "Afrikanische Sprachen": "African languages",
   "Albanisch": "Albanian",

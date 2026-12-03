@@ -14,6 +14,11 @@ Resident population on 15 May 2001:
   language_usually_spoken  (layer language)  Umgangssprache.ods A2, column "Insgesamt": Austria only. Each person has
                                          one category: "Ausschließlich Deutsch" (German only) or the other language
                                          stated (with or without German).
+Census of 15 May 1991 (the last official figures up to 2000: first step of the timeline, QUESTIONS.md Q125), from the
+same workbooks: religion (Religion.ods A1, block 1991: Austria and the nine Bundesländer) and citizenship_country
+(Bevoelkerung.ods STAATB, column 1991: Austria only), with the same rules and checks. The page has no 1991 table of
+the whole population by colloquial language (A1 covers Austrian citizens only, A2 is 2001) or by country of birth.
+
 The page publishes the colloquial language by Bundesland only for Austrian citizens (Umgangssprache.ods A1) and no
 2001 table of citizenship or country of birth by Bundesland: those are not used ('no data' at NUTS 2).
 
@@ -47,6 +52,7 @@ RAW = schema.RAW_DIR / "osterreich" / "statistik_austria_vz2001_timeline"
 OUT = schema.PROCESSED_DIR / "osterreich_statistik_austria_vz2001_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "osterreich_statistik_austria_vz2001_timeline.labels_en.json"
 YEAR = 2001
+EARLIER = 1991                 # census of 15 May 1991: religion and citizenship only (QUESTIONS.md Q125)
 TOTAL = "Insgesamt"
 RESIDUAL = " (sonstige)"
 GAP_LEVELS = ("NUTS0", "NUTS2")
@@ -63,7 +69,7 @@ LABELS_EN = {
     "religion": {
         "Römisch-katholisch": "Roman Catholic", "Evangelisch": "Protestant (Lutheran and Reformed)",
         "Altkatholisch": "Old Catholic", "Israelitisch": "Jewish", "Islamisch": "Islamic", "Sonstiges": "Other",
-        "Ohne Bekenntnis": "No religious affiliation", "Ohne Angabe": "Not stated",
+        "Ohne Bekenntnis": "No religious affiliation", "Ohne Angabe": "Not stated", "Unbekannt": "Unknown",
     },
     "language_usually_spoken": {
         "Ausschließlich Deutsch": "German only", "Burgenland-Kroatisch": "Burgenland Croatian",
@@ -128,10 +134,10 @@ def leaves(rows: list[tuple[str, list[float]]], groups: set[str], what: str) -> 
     return out
 
 
-def religion() -> tuple[list[str], list[tuple[str, list[float]]]]:
+def religion(year: int = YEAR) -> tuple[list[str], list[tuple[str, list[float]]]]:
     df = pd.read_excel(RAW / "Religion.ods", sheet_name="A1", header=None, engine="odf")
     heads = [clean(h) for h in df.iloc[1, 1:11]]
-    start = next(i for i in range(len(df)) if pd.isna(df.iat[i, 0]) and str(df.iat[i, 1]).strip() == str(YEAR))
+    start = next(i for i in range(len(df)) if pd.isna(df.iat[i, 0]) and str(df.iat[i, 1]).strip().split(".")[0] == str(year))
     rows = []
     for i in range(start + 1, len(df)):
         label = df.iat[i, 0]
@@ -141,9 +147,9 @@ def religion() -> tuple[list[str], list[tuple[str, list[float]]]]:
     return heads, rows
 
 
-def citizenship() -> list[tuple[str, list[float]]]:
+def citizenship(year: int = YEAR) -> list[tuple[str, list[float]]]:
     df = pd.read_excel(RAW / "Bevoelkerung.ods", sheet_name="STAATB", header=None, engine="odf")
-    (col,) = [j for j in range(1, df.shape[1]) if str(df.iat[1, j]).startswith(str(YEAR))]
+    (col,) = [j for j in range(1, df.shape[1]) if str(df.iat[1, j]).startswith(str(year))]
     rows = []
     for i in range(3, len(df)):
         label = df.iat[i, 0]
@@ -181,8 +187,13 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError(f"Religion A1: Bundesländer {heads}")
     tables = {"religion": ("religion", regions, rel), "citizenship_country": ("culture", ["AT"], citizenship()),
               "language_usually_spoken": ("language", ["AT"], language())}
-    rows, labels = [], {}
-    for variable, (layer, regs, published) in tables.items():
+    heads_e, rel_e = religion(EARLIER)
+    if heads_e != heads:
+        raise ValueError("Religion A1: the 1991 block has other columns")
+    earlier = {"religion": ("religion", regions, rel_e),
+               "citizenship_country": ("culture", ["AT"], citizenship(EARLIER))}
+    rows, labels, gaps = [], {}, []
+    for year, variable, (layer, regs, published) in [(YEAR, v, x) for v, x in tables.items()] +             [(EARLIER, v, x) for v, x in earlier.items()]:
         if published[0][0] != TOTAL:
             raise ValueError(f"{variable}: first row {published[0][0]!r}")
         total, items = published[0][1], leaves(published[1:], GROUPS[variable], variable)
@@ -196,7 +207,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             raise ValueError(f"{variable}: Bundesländer do not add up to Austria")
         for col, rid in enumerate(regs):
             level = "NUTS0" if rid == "AT" else "NUTS2"
-            rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=YEAR, layer=layer,
+            rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=year, layer=layer,
                           variable=variable, category=c, value=v[col], share=v[col] / total[col], source_id=SOURCE_ID)
                      for c, v in items if v[col] > 0]
         lab, missing = {}, []
@@ -209,14 +220,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
                 missing.append(c)
         if missing:
             raise ValueError(f"{variable}: no English name for {missing}")
-        labels[variable] = lab
-        print(variable, len(items), "categories; Austria", int(total[0]), "; regions", regs)
-    have = {(r["variable"], r["region_id"]) for r in rows}
-    gaps = [dict(region_id=rid, level=lvl, boundary_version="NUTS2024", year=YEAR, layer=layer, variable=variable,
-                 category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
-            for variable, (layer, _, _) in tables.items()
-            for lvl, rid in zip(nuts["level"], nuts["region_id"])
-            if lvl in GAP_LEVELS and (variable, rid) not in have]
+        labels.setdefault(variable, {}).update(lab)
+        print(year, variable, len(items), "categories; Austria", int(total[0]), "; regions", regs)
+        gaps += [dict(region_id=rid, level=lvl, boundary_version="NUTS2024", year=year, layer=layer,
+                      variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
+                      source_id=SOURCE_ID)
+                 for lvl, rid in zip(nuts["level"], nuts["region_id"]) if lvl in GAP_LEVELS and rid not in regs]
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS)), labels
 
 

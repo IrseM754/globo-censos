@@ -46,6 +46,8 @@ SOURCE_MD = """# Statistik Austria — Volkszählung 2001 (census of 15 May 2001
   STATISTIK AUSTRIA, Volkszählung 2001. Raw files versioned.
 - **Reference date**: census day 15 May 2001 (resident population, Hauptwohnsitz).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Census of 15 May 1991** (first step of the timeline, QUESTIONS.md Q125): the 1991 block of `Religion.ods` A1
+  (Austria and Bundesländer) and the 1991 column of `Bevoelkerung.ods` STAATB (Austria) are used too.
 - **Files** (SHA-256):
 {files}
 """

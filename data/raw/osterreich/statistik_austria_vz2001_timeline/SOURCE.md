@@ -12,6 +12,8 @@
   STATISTIK AUSTRIA, Volkszählung 2001. Raw files versioned.
 - **Reference date**: census day 15 May 2001 (resident population, Hauptwohnsitz).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Census of 15 May 1991** (first step of the timeline, QUESTIONS.md Q125): the 1991 block of `Religion.ods` A1
+  (Austria and Bundesländer) and the 1991 column of `Bevoelkerung.ods` STAATB (Austria) are used too.
 - **Files** (SHA-256):
   - `Religion.ods` (18619 bytes) — 25b4ff16ebbf40ed2bb376f46b8319068fc7cafb9d4bc04dc2870873aefc8365
   - `Umgangssprache.ods` (16294 bytes) — 9f33893dada5b9dad4c5afaa26bd6e347014644041cb89056c1e2dd5ad601080

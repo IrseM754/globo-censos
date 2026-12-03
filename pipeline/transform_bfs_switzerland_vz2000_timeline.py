@@ -1,7 +1,7 @@
 """Switzerland, Federal Population Census 2000 (FSO; download_bfs_switzerland_vz2000_timeline.py) -> common format,
 for the timeline (QUESTIONS.md Q84).
 
-Reads   data/raw/switzerland/bfs_vz2000_timeline/{religion,language}.partNN.json and mutations.csv
+Reads   data/raw/switzerland/bfs_vz2000_timeline/{religion,language,birthplace}.partNN.json and mutations.csv
 Writes  data/processed/switzerland_bfs_vz2000_timeline.parquet and the .labels_en.json sidecar
 
 Resident population at economic residence on 5 December 2000 (the census 2000 results):
@@ -9,6 +9,12 @@ Resident population at economic residence on 5 December 2000 (the census 2000 re
   main_language   (layer language)  table px-x-4003000000_123, citizenship total, 36 published main languages
   citizenship     (layer culture)   table px-x-4003000000_123, main-language total, Swiss / foreign (the census
                                     tables by commune publish citizenship only as these two categories)
+  country_of_birth (layer culture)  table px-x-4003000000_181, citizenship and sex totals, place of birth as the
+                                    census publishes it (QUESTIONS.md Q125): born in the commune of residence, in
+                                    another commune of the canton, in another canton, in Switzerland without further
+                                    detail, abroad, not stated. The four Swiss categories are kept apart as published
+                                    (the later STATPOP figures have "In Switzerland" / "Abroad"); the census
+                                    tables give no country of birth and no country of citizenship.
 Categories as published (German; the FSO publishes these tables in German and French only); English labels in the
 sidecar, worded as the FSO's own English for the newer structural survey where the category is the same.
 In every region the published items must add up exactly to the published total; share = value / total; zeros are not
@@ -55,7 +61,12 @@ VARIABLES = {
                       {"Staatsangehörigkeit (Kategorie)": "Staatsangehörigkeit - Total"}),
     "citizenship": ("culture", "language", "Staatsangehörigkeit (Kategorie)", "Staatsangehörigkeit - Total",
                     {"Hauptsprache": "Hauptsprachen - Total"}),
+    "country_of_birth": ("culture", "birthplace", "Geburtsort", "Geburtsorte - Total",
+                         {"Staatsangehörigkeit (Kategorie)": "Staatsangehörigkeit - Total"}),
 }
+# non-region dimensions of each table with more than one value, in table order
+TABLE_DIMS = {"religion": ["Religion"], "language": ["Staatsangehörigkeit (Kategorie)", "Hauptsprache"],
+              "birthplace": ["Staatsangehörigkeit (Kategorie)", "Geburtsort"]}
 TERRITORIAL_STEPS = {"21", "26", "29"}   # FSO steps: 21 created, 26 territory changed, 29 abolished
 LABELS_EN = {
     "religion": {
@@ -95,6 +106,14 @@ LABELS_EN = {
         "Ostasiatische Sprachen": "East Asian languages", "Übrige Sprachangaben": "Other languages",
     },
     "citizenship": {"Schweizer": "Swiss", "Ausländer": "Foreign"},
+    "country_of_birth": {
+        "Gleiche Gemeinde, gleicher Kanton": "In Switzerland: commune of residence",
+        "Andere Gemeinde, gleicher Kanton": "In Switzerland: another commune of the same canton",
+        "Andere Gemeinde, anderer Kanton": "In Switzerland: another canton",
+        "In der Schweiz, ohne weitere Angabe": "In Switzerland, not further specified",
+        "Im Ausland": "Abroad",
+        "Ohne Angabe": "Not stated",
+    },
 }
 
 
@@ -181,8 +200,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
     tables = {name: read(name) for name in {v[1] for v in VARIABLES.values()}}
     swiss, cantons, communes, canton_of = parse_regions(tables["religion"])
-    if parse_regions(tables["language"])[2] != communes:
-        raise ValueError("the two tables list different communes")
+    if any(parse_regions(tables[name])[2] != communes for name in tables):
+        raise ValueError("the tables list different communes")
     numbers = set(communes.values())
     dest, touched = destinations(numbers)
     lost = sorted(set().union(*dest.values()) - set(ch_lau))
@@ -217,7 +236,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
         some = next(iter(data.values()))
         dims = len(next(iter(some)))
         # position of the item dimension in the key: the table's non-region dimensions in order
-        meta_order = ["Staatsangehörigkeit (Kategorie)", "Hauptsprache"] if table == "language" else ["Religion"]
+        meta_order = TABLE_DIMS[table]
         pos = meta_order.index(dim)
         if dims != len(meta_order):
             raise ValueError(f"{table}: {dims} dimensions")
@@ -267,7 +286,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 
 def have_raw() -> bool:
-    return (RAW / "mutations.csv").is_file() and any(RAW.glob("religion.part*.json"))
+    return (RAW / "mutations.csv").is_file() and all(any(RAW.glob(f"{t}.part*.json")) for t in TABLE_DIMS)
 
 
 def main() -> int:

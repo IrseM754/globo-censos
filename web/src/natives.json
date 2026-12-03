@@ -132,6 +132,27 @@
    "unranked": []
   }
  },
+ "belgique/statbel_origin2000_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Belge d'origine belge",
+    "Belge ayant une origine étrangère"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Né en Belgique"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "bih/bhas_census2013": {
   "place_of_birth": {
    "foreign_only": false,
@@ -536,6 +557,31 @@
    "unranked": []
   }
  },
+ "eeuu/census_decennial_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Native: Born in state of residence",
+    "Native: Born in other state in the United States",
+    "Native: Born outside the United States: Puerto Rico",
+    "Native: Born outside the United States: U.S. Island Areas",
+    "Native: Born outside the United States: Born abroad of American parent(s)",
+    "Foreign born: Naturalized citizen"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "nativity_place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Native"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eire/cso_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
@@ -824,6 +870,26 @@
    "unranked": []
   }
  },
+ "espana/ine_padron2000_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Españoles"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "NACIDOS EN ESPAÑA"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "estonia/stat_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1032,6 +1098,29 @@
    "neutral": [],
    "partly_native": [],
    "unranked": []
+  }
+ },
+ "france/insee_rp1999_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Français de naissance",
+    "Français par acquisition"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Nés en France"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": [
+    "Nés à l'étranger, Français de naissance"
+   ]
   }
  },
  "france/insee_rp2023": {
@@ -2259,6 +2348,20 @@
    "neutral": [],
    "partly_native": [],
    "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Gleiche Gemeinde, gleicher Kanton",
+    "Andere Gemeinde, gleicher Kanton",
+    "Andere Gemeinde, anderer Kanton",
+    "In der Schweiz, ohne weitere Angabe"
+   ],
+   "neutral": [
+    "Ohne Angabe"
+   ],
+   "partly_native": [],
+   "unranked": []
   }
  },
  "turkey/tuik_adnks_t4": {
@@ -2369,6 +2472,17 @@
    "neutral": [
     "Not published (suppressed survey estimate)"
    ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "uk/nomis_census1991_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "United Kingdom"
+   ],
+   "neutral": [],
    "partly_native": [],
    "unranked": []
   }

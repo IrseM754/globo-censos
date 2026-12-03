@@ -1,5 +1,5 @@
 """Iceland, Hagstofa older years (download_hagstofa_iceland_timeline.py) -> common format, for the timeline
-(QUESTIONS.md Q84).
+(QUESTIONS.md Q84, Q125).
 
 Reads   data/raw/island/hagstofa_timeline/<year>/{MAN04203,MAN12104}.json
 Writes  data/processed/island_hagstofa_timeline.csv and the .labels_en.json sidecar

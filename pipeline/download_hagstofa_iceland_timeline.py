@@ -1,8 +1,9 @@
 r"""Download older years of Statistics Iceland's population by citizenship and by country of birth per municipality
-(Hagstofa PxWeb, MAN04203 and MAN12104, 1 January), for the timeline (QUESTIONS.md Q84).
+(Hagstofa PxWeb, MAN04203 and MAN12104, 1 January), for the timeline (QUESTIONS.md Q84, Q125).
 
 Same tables and selection as download_hagstofa_iceland.py (newest year), one extract per year of
-config/timeline.yaml (the tables start in 1998). The tables give every year in today's municipalities, so the
+config/timeline.yaml (the tables start in 1998), plus BASELINE_YEAR (2000, i.e. 1 January 2000: what Iceland shows at
+the first position of the timeline, Q125). The tables give every year in today's municipalities, so the
 NUTS 3 sums of transform_hagstofa_iceland.py apply unchanged to the older years. Raw files versioned, as for the
 newest year.
 
@@ -25,6 +26,7 @@ import schema  # noqa: E402
 import download_hagstofa_iceland as base  # noqa: E402
 
 OUT = schema.RAW_DIR / "island" / "hagstofa_timeline"
+BASELINE_YEAR = 2000     # Q125: the newest register figures with a reference date up to 31 December 2000
 
 SOURCE_MD = """# Hagstofa Íslands (Statistics Iceland) — population by citizenship and by country of birth, older years
 
@@ -35,14 +37,15 @@ SOURCE_MD = """# Hagstofa Íslands (Statistics Iceland) — population by citize
 - **Geography**: every year in today's municipalities (the tables recalculate past years on the current division).
 - **Download date**: {today}
 - **Licence**: as `../hagstofa/SOURCE.md`. Raw files versioned.
-- **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125).
 - **Files**:
 {files}
 """
 
 
 def main() -> int:
-    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
+    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["years"]})]
     files, done = [], set()
     for table, folder in base.TABLES.items():
         url = f"{base.API}/{folder}/{table}.px"

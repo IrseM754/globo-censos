@@ -1,4 +1,4 @@
-"""Norway, SSB older years (download_ssb_norway_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84).
+"""Norway, SSB older years (download_ssb_norway_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84, Q125).
 
 Reads   data/raw/norge/ssb_timeline/ (source norge/ssb_timeline) and data/raw/norge/ssb_05185_timeline/
         (source norge/ssb_05185_timeline, the timeline of norge/ssb_05185)
@@ -17,9 +17,9 @@ English edition (rule 3):
   one county keeps the county; a municipality split between two counties, or moved between them, leaves both
   out unless it maps one to one). SSB rounds counts of one and two persons in counties and municipalities, so sums can differ slightly
   from the published county figures; shares are of the published categories, as in the newest year.
-- citizenship_country, Norway (NUTS 0), from table 05196 for the years before 11366 starts (2001, 2006): whole
+- citizenship_country, Norway (NUTS 0), from table 05196 for the years before 11366 starts (2000, 2001, 2006): whole
   population, every citizenship; the countries must add up to the published total "999".
-- foreign_born_country_of_birth, Norway (NUTS 0), every timeline year (table 05185): foreign-born only; the countries
+- foreign_born_country_of_birth, Norway (NUTS 0), every timeline year, 2000 included (table 05185): foreign-born only; the countries
   must add up exactly to the published total of the foreign-born.
 
 A (region, variable, year) already given with data by another processed file is 'no data' here, so none is ever

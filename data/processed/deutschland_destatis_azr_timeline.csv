@@ -1,4 +1,121 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Belgien,23494.0,0.003219760067985808,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Dänemark,20963.0,0.00287289649719871,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Estland,3649.0,0.0005000810627428371,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Finnland,15903.0,0.002179443447738925,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Frankreich,110173.0,0.015098775260500573,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Griechenland,365438.0,0.05008183705306026,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Irland,15690.0,0.0021502526375541554,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Italien,619060.0,0.08483973217363132,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Lettland,7915.0,0.0010847195427814622,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Litauen,9442.0,0.001293988872134247,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Luxemburg,5981.0,0.0008196724681460424,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Malta,356.0,4.878839636515483e-05,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Niederlande,110786.0,0.015182784493567537,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Österreich,187742.0,0.02572930087187331,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Polen,301366.0,0.041301022075790034,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Portugal,133726.0,0.018326621045861503,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Schweden,18875.0,0.0025867443297536447,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Slowakei,14657.0,0.002008684060460883,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Slowenien,18766.0,0.002571806309518246,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Spanien,129471.0,0.01774349007245214,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Tschechien,24361.0,0.003338578999582969,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Ungarn,54437.0,0.007460376216095319,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Vereinigtes Königreich,115353.0,0.015808673836825014,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Zypern,965.0,0.00013224944520329892,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Albanien,11787.0,0.0016153618762811237,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Bosnien und Herzegowina,156294.0,0.021419476464875027,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Bulgarien,34359.0,0.004708765479523469,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Island,1552.0,0.0002126954807829222,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Kroatien,216827.0,0.02971528544569502,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Mazedonien,51841.0,0.007104604651589864,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Moldau,9375.0,0.001284806786301479,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Norwegen,7597.0,0.001041138896590116,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Rumänien,90094.0,0.012347027477871515,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Russische Föderation,115856.0,0.01587760800359938,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Schweiz,37974.0,0.005204186976321319,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Türkei,1998534.0,0.27389120489111896,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Ukraine,89282.0,0.012235746079420656,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Weißrussland,9241.0,0.0012664426146359433,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Ägypten,14025.0,0.0019220709523070129,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Algerien,16798.0,0.0023020996689378397,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Marokko,80266.0,0.011000138827655949,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Tunesien,24136.0,0.0033077436367117334,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Ghana,22847.0,0.0031310912689738553,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Nigeria,15390.0,0.0021091388203925083,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Togo,11666.0,0.0015987793033592592,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Kamerun,9311.0,0.0012760358386403278,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,"Kongo, Demokratische Republik",14892.0,0.0020408898839041735,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Äthiopien,15305.0,0.0020974899055300413,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Südafrika,5234.0,0.0007172990634135405,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Vereinigte Staaten (USA),113623.0,0.015571584157859517,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Argentinien,4895.0,0.000670840450020879,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Brasilien,24142.0,0.003308565913054966,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Chile,6495.0,0.0008901141415496647,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Armenien,11107.0,0.0015221705573813897,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Aserbaidschan,10445.0,0.0014314460675113546,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Georgien,10243.0,0.0014037627639558454,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Irak,60913.0,0.008347886482558079,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Iran,107927.0,0.014790969816017038,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Israel,9259.0,0.0012689094436656421,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Jordanien,10922.0,0.001496817036798374,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Libanon,51375.0,0.007040741188932106,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Syrien,25982.0,0.00356073065831307,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Indien,35183.0,0.004821691430660794,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Indonesien,11207.0,0.0015358751631019388,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Pakistan,37016.0,0.0050728968535184585,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Philippinen,24475.0,0.003354202250104395,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Sri Lanka,50579.0,0.006931652527396534,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Thailand,37833.0,0.005184863482255345,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Vietnam,84138.0,0.01153078116115561,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Afghanistan,72199.0,0.009894588284179252,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,China,50885.0,0.006973588620901415,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Japan,32354.0,0.004433988134826459,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Kasachstan,41066.0,0.005627933385200698,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,"Korea, Republik",22181.0,0.0030398185948749983,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Taiwan,5272.0,0.0007225068135873491,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Australien,7724.0,0.0010585437458552132,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Staatenlos,17503.0,0.002398717139267711,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Ungeklärt und ohne Angabe,56835.0,0.007789012661274087,deutschland/destatis_azr_timeline
+DE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,Übrige Staatsangehörigkeiten (nicht einzeln ausgewiesen),893987.0,0.12251739354296538,deutschland/destatis_azr_timeline
+EL,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+ES,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+FI,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+FR,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+HR,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+EE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+DK,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+BA,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+AT,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+BG,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+CH,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+CY,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+BE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+CZ,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+AL,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+LU,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+LV,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+ME,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+IE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+IS,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+IT,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+MK,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+MT,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+LI,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+NL,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+LT,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+HU,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+RS,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+SE,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+SI,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+TR,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+UA,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+SK,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+RO,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+NO,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+PL,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+PT,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
+XK,NUTS0,NUTS2024,2000,culture,foreign_citizenship_country,no data,,,deutschland/destatis_azr_timeline
 DE,NUTS0,NUTS2024,2005,culture,foreign_citizenship_country,Belgien,22172.0,0.003281915376259046,deutschland/destatis_azr_timeline
 DE,NUTS0,NUTS2024,2005,culture,foreign_citizenship_country,Dänemark,18352.0,0.002716476230610951,deutschland/destatis_azr_timeline
 DE,NUTS0,NUTS2024,2005,culture,foreign_citizenship_country,Estland,3907.0,0.0005783169481798706,deutschland/destatis_azr_timeline

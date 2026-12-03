@@ -55,6 +55,18 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+  eeuu/census_decennial_timeline:   # Census 2000 Summary File 3, table P21 (timeline, Q125)
+    nativity_place_of_birth: {native: ["Native"]}
+    citizenship:
+      native:
+        - "Native: Born in state of residence"
+        - "Native: Born in other state in the United States"
+        - "Native: Born outside the United States: Puerto Rico"
+        - "Native: Born outside the United States: U.S. Island Areas"
+        - "Native: Born outside the United States: Born abroad of American parent(s)"
+        - "Foreign born: Naturalized citizen"
+  uk/nomis_census1991_timeline:   # 1991 census, Great Britain (timeline, Q125)
+    country_of_birth: {native: ["United Kingdom"]}
   eeuu/acs1_2025:   # same tables as the 5-year release (newest estimate where published, Q58)
     foreign_born_place_of_birth: {foreign_only: true}
     nativity_place_of_birth: {native: ["Native"]}
@@ -383,6 +395,7 @@ sources:
     citizenship_country: {native: ["Österreich"], neutral: ["Staatenlos, ungeklärt, unbekannt"]}
   switzerland/bfs_vz2000_timeline:   # Federal census 2000 (timeline, Q84), 5 Dec 2000
     citizenship: {native: ["Schweizer"]}
+    country_of_birth: {native: ["Gleiche Gemeinde, gleicher Kanton", "Andere Gemeinde, gleicher Kanton", "Andere Gemeinde, anderer Kanton", "In der Schweiz, ohne weitere Angabe"], neutral: ["Ohne Angabe"]}
   italia/istat_census2001_timeline:   # 2001 census, foreign residents by continent only (timeline, Q84)
     foreign_citizenship_country: {foreign_only: true}
   luxembourg/statec_census_timeline:   # 2001 and 2011 censuses, national (timeline, Q84)
@@ -405,6 +418,15 @@ sources:
     country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
   magyarorszag/ksh_census2001_2011_timeline:   # 2001 and 2011 censuses, citizenship (timeline, Q84)
     citizenship_country: {native: ["Magyarország"], neutral: ["Hontalan"]}
+  espana/ine_padron2000_timeline:   # INE Padrón, 1 Jan 2000 (timeline start, Q125)
+    citizenship_country: {native: ["Españoles"]}
+    country_of_birth: {native: ["NACIDOS EN ESPAÑA"]}
+  france/insee_rp1999_timeline:   # INSEE RP 1999, metropolitan France (timeline start, Q125)
+    citizenship_country: {native: ["Français de naissance", "Français par acquisition"]}
+    country_of_birth: {native: ["Nés en France"], unranked: ["Nés à l'étranger, Français de naissance"]}
+  belgique/statbel_origin2000_timeline:   # Statbel origin groups, 1 Jan 2000 (timeline start, Q125)
+    citizenship: {native: ["Belge d'origine belge", "Belge ayant une origine étrangère"]}
+    country_of_birth: {native: ["Né en Belgique"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

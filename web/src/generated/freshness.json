@@ -196,7 +196,7 @@
      "levels": "NUTS0 (1), NUTS2 (9)"
     },
     {
-     "years": "2001",
+     "years": "1991–2001",
      "kind": "census (Statistik Austria), 15 May",
      "variable": "citizenship_country",
      "source_id": "osterreich/statistik_austria_vz2001_timeline",
@@ -214,7 +214,7 @@
    ],
    "religion": [
     {
-     "years": "2001",
+     "years": "1991–2001",
      "kind": "census (Statistik Austria), 15 May",
      "variable": "religion",
      "source_id": "osterreich/statistik_austria_vz2001_timeline",
@@ -263,25 +263,11 @@
   "BE": {
    "birthplace": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2000",
+     "kind": "?",
      "variable": "country_of_birth",
-     "source_id": "europa/eurostat_cens_21cob_r3",
-     "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
-    },
-    {
-     "years": "2025",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
-     "variable": "country_of_birth",
-     "source_id": "europa/eurostat_migr_pop3ctb",
-     "levels": "NUTS0 (1)"
-    },
-    {
-     "years": "2011–2021",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
-     "variable": "country_of_birth",
-     "source_id": "europa/eurostat_migr_pop3ctb_timeline",
-     "levels": "NUTS0 (1)"
+     "source_id": "belgique/statbel_origin2000_timeline",
+     "levels": "LAU (563), NUTS0 (1), NUTS2 (11)"
     }
    ],
    "nationality": [
@@ -469,7 +455,7 @@
      "levels": "census_division (293), country (1), province (13)"
     },
     {
-     "years": "2001–2016",
+     "years": "1996–2016",
      "kind": "census",
      "variable": "immigrant_status_place_of_birth",
      "source_id": "canada/census_timeline",
@@ -485,7 +471,7 @@
      "levels": "census_division (293), country (1), province (13)"
     },
     {
-     "years": "2001–2016",
+     "years": "1996–2016",
      "kind": "census",
      "variable": "ethnic_origin",
      "source_id": "canada/census_timeline",
@@ -501,7 +487,7 @@
      "levels": "census_division (293), country (1), province (13)"
     },
     {
-     "years": "2001–2016",
+     "years": "1996–2016",
      "kind": "census",
      "variable": "citizenship",
      "source_id": "canada/census_timeline",
@@ -517,7 +503,7 @@
      "levels": "census_division (293), country (1), province (13)"
     },
     {
-     "years": "2001–2016",
+     "years": "1996–2016",
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "canada/census_timeline",
@@ -556,6 +542,13 @@
      "variable": "country_of_birth",
      "source_id": "switzerland/bfs_statpop_timeline",
      "levels": "LAU (2113)"
+    },
+    {
+     "years": "2000",
+     "kind": "census, 5 Dec",
+     "variable": "country_of_birth",
+     "source_id": "switzerland/bfs_vz2000_timeline",
+     "levels": "LAU (1853), NUTS0 (1), NUTS2 (7), NUTS3 (24)"
     }
    ],
    "nationality": [
@@ -847,7 +840,7 @@
      "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     },
     {
-     "years": "2011–2021",
+     "years": "2000–2021",
      "kind": "population register (Statistics Denmark), 1 Jan",
      "variable": "country_of_origin",
      "source_id": "danmark/dst_folk1c_timeline",
@@ -863,7 +856,7 @@
      "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     },
     {
-     "years": "2011–2021",
+     "years": "2000–2021",
      "kind": "population register (Statistics Denmark), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "danmark/dst_folk1b_timeline",
@@ -1046,6 +1039,13 @@
      "variable": "country_of_birth",
      "source_id": "espana/ine_ecp_timeline",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
+    },
+    {
+     "years": "2000",
+     "kind": "?",
+     "variable": "country_of_birth",
+     "source_id": "espana/ine_padron2000_timeline",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
    ],
    "nationality": [
@@ -1076,6 +1076,13 @@
      "variable": "citizenship_country",
      "source_id": "espana/ine_ecp_timeline",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
+    },
+    {
+     "years": "2000",
+     "kind": "?",
+     "variable": "citizenship_country",
+     "source_id": "espana/ine_padron2000_timeline",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
    ]
   },
@@ -1089,7 +1096,7 @@
      "levels": "LAU (308)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register, 31 Dec",
      "variable": "country_of_birth",
      "source_id": "suomi/statfi_vaerak_timeline",
@@ -1105,7 +1112,7 @@
      "levels": "LAU (308), NUTS0 (1)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register, 31 Dec",
      "variable": "country_of_origin",
      "source_id": "suomi/statfi_vaerak_timeline",
@@ -1121,7 +1128,7 @@
      "levels": "LAU (308)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register, 31 Dec",
      "variable": "citizenship_country",
      "source_id": "suomi/statfi_vaerak_timeline",
@@ -1137,7 +1144,7 @@
      "levels": "LAU (308), NUTS0 (1), NUTS3 (19)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register, 31 Dec",
      "variable": "registered_language",
      "source_id": "suomi/statfi_vaerak_timeline",
@@ -1153,7 +1160,7 @@
      "levels": "NUTS0 (1)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register, 31 Dec",
      "variable": "religion",
      "source_id": "suomi/statfi_vaerak_timeline",
@@ -1216,6 +1223,13 @@
   "FR": {
    "birthplace": [
     {
+     "years": "1999",
+     "kind": "?",
+     "variable": "country_of_birth",
+     "source_id": "france/insee_rp1999_timeline",
+     "levels": "NUTS0 (1), NUTS2 (22)"
+    },
+    {
      "years": "2023",
      "kind": "census (INSEE RP 2023, surveys 2021-2025), 1 Jan",
      "variable": "country_of_birth",
@@ -1231,6 +1245,13 @@
     }
    ],
    "nationality": [
+    {
+     "years": "1999",
+     "kind": "?",
+     "variable": "citizenship_country",
+     "source_id": "france/insee_rp1999_timeline",
+     "levels": "NUTS0 (1), NUTS2 (22)"
+    },
     {
      "years": "2023",
      "kind": "census (INSEE RP 2023, surveys 2021-2025), 1 Jan",
@@ -1570,7 +1591,7 @@
   "IE": {
    "birthplace": [
     {
-     "years": "2002–2016",
+     "years": "1996–2016",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "eire/cso_census_timeline",
@@ -1646,7 +1667,7 @@
    ],
    "religion": [
     {
-     "years": "2002–2006",
+     "years": "1991–2006",
      "kind": "census",
      "variable": "religion",
      "source_id": "eire/cso_census_timeline",
@@ -1725,7 +1746,7 @@
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (Statistics Iceland), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "island/hagstofa_timeline",
@@ -1741,7 +1762,7 @@
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (Statistics Iceland), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "island/hagstofa_timeline",
@@ -1970,7 +1991,7 @@
   "LU": {
    "birthplace": [
     {
-     "years": "2001–2011",
+     "years": "1991–2011",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "luxembourg/statec_census_timeline",
@@ -1979,7 +2000,7 @@
    ],
    "nationality": [
     {
-     "years": "2001–2011",
+     "years": "1991–2011",
      "kind": "census",
      "variable": "citizenship_country",
      "source_id": "luxembourg/statec_census_timeline",
@@ -2352,7 +2373,7 @@
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "nederland/cbs_statline_older_timeline",
@@ -2368,7 +2389,7 @@
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     },
     {
-     "years": "2001–2016",
+     "years": "2000–2016",
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_origin",
      "source_id": "nederland/cbs_statline_older_timeline",
@@ -2384,7 +2405,7 @@
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (CBS), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "nederland/cbs_statline_older_timeline",
@@ -2432,7 +2453,7 @@
      "levels": "LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (SSB), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "norge/ssb_timeline",
@@ -2884,7 +2905,7 @@
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     },
     {
-     "years": "2001–2021",
+     "years": "2000–2021",
      "kind": "population register (SCB), 31 Dec",
      "variable": "country_of_birth",
      "source_id": "sverige/scb_timeline",
@@ -3099,6 +3120,13 @@
      "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
+     "years": "1991",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/nomis_census1991_timeline",
+     "levels": "ITL1 (11), nation (3)"
+    },
+    {
      "years": "2001",
      "kind": "census",
      "variable": "country_of_birth",
@@ -3305,6 +3333,13 @@
      "variable": "nativity_place_of_birth",
      "source_id": "eeuu/acs5_2024_timeline",
      "levels": "county (3135), nation (1), state (51)"
+    },
+    {
+     "years": "2000",
+     "kind": "decennial census, 1 April",
+     "variable": "nativity_place_of_birth",
+     "source_id": "eeuu/census_decennial_timeline",
+     "levels": "county (3196), nation (1), state (52)"
     }
    ],
    "ethnicity": [
@@ -3328,6 +3363,13 @@
      "variable": "ancestry",
      "source_id": "eeuu/acs5_2024_timeline",
      "levels": "county (3213), nation (1), state (52)"
+    },
+    {
+     "years": "2000",
+     "kind": "decennial census, 1 April",
+     "variable": "ancestry",
+     "source_id": "eeuu/census_decennial_timeline",
+     "levels": "county (3196), nation (1), state (52)"
     }
    ],
    "nationality": [
@@ -3351,6 +3393,13 @@
      "variable": "citizenship",
      "source_id": "eeuu/acs5_2024_timeline",
      "levels": "county (3135), nation (1), state (51)"
+    },
+    {
+     "years": "2000",
+     "kind": "decennial census, 1 April",
+     "variable": "citizenship",
+     "source_id": "eeuu/census_decennial_timeline",
+     "levels": "county (3196), nation (1), state (52)"
     }
    ],
    "language": [
@@ -3374,6 +3423,13 @@
      "variable": "language_at_home",
      "source_id": "eeuu/acs5_2024_timeline",
      "levels": "county (3213), nation (1), state (52)"
+    },
+    {
+     "years": "2000",
+     "kind": "decennial census, 1 April",
+     "variable": "language_at_home",
+     "source_id": "eeuu/census_decennial_timeline",
+     "levels": "county (3196), nation (1), state (52)"
     }
    ],
    "religion": [

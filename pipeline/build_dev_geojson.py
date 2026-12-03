@@ -53,11 +53,12 @@ import math
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
-from build_tiles import build_geojson  # noqa: E402
+from build_tiles import mode_properties  # noqa: E402
 import build_dev_tiles  # noqa: E402
 from simplify import simplify_features  # noqa: E402
 
@@ -237,6 +238,46 @@ def hide_sources(df: pd.DataFrame, hidden: set[str]) -> pd.DataFrame:
     return schema.coerce(pd.concat([df[~mask], gone], ignore_index=True))
 
 
+# Memory (2026-12-03: europe_LAU reached ~16 GB): the ~28 million European rows are held with their text columns as
+# pandas categoricals (one small integer code per cell instead of one Python string object), each processed file is
+# read only at the level being built, and the breakdowns are built and written one mode at a time.
+CATEGORICAL = ["region_id", "level", "boundary_version", "layer", "variable", "category", "source_id"]
+# Rows given to build_tiles.mode_properties at once (whole regions only): bounds its per-row Python objects.
+PAYLOAD_BATCH_ROWS = 500_000
+
+
+def _read_level(path: Path, levels: set[str]) -> pd.DataFrame:
+    """Rows of one processed file at the given levels. Parquet rows are filtered while reading, so a large
+    timeline file never sits in memory whole."""
+    if path.suffix == ".parquet":
+        return schema.coerce(pd.read_parquet(path, columns=schema.COLUMNS, filters=[("level", "in", sorted(levels))]))
+    df = schema.read_table(path)
+    return df[df["level"].isin(levels)].copy()
+
+
+def _concat(frames: list[pd.DataFrame]) -> pd.DataFrame:
+    """Concatenate frames keeping the CATEGORICAL columns categorical: every frame gets the same (sorted) categories,
+    so pandas neither falls back to Python objects nor changes any value."""
+    frames = [f for f in frames if len(f)]
+    if not frames:
+        return pd.DataFrame(columns=schema.COLUMNS)
+    for col in CATEGORICAL:
+        for i, f in enumerate(frames):
+            if not isinstance(f[col].dtype, pd.CategoricalDtype):
+                frames[i] = f = f.assign(**{col: f[col].astype("category")})
+        cats = sorted(set().union(*(f[col].cat.categories for f in frames)))
+        for i, f in enumerate(frames):
+            frames[i] = f.assign(**{col: f[col].cat.set_categories(cats)})
+    return pd.concat(frames, ignore_index=True)
+
+
+def _prefix_mask(s: pd.Series, prefixes: set[str]) -> np.ndarray:
+    """Rows whose region code starts with one of `prefixes` (evaluated once per distinct code)."""
+    codes, uniques = pd.factorize(s.astype(str) if not isinstance(s.dtype, pd.CategoricalDtype) else s)
+    lut = np.array([_has_prefix(u, prefixes) for u in uniques] + [False], dtype=bool)
+    return lut[codes]  # code -1 (missing) -> the trailing False
+
+
 def load_level_data(area: str, level: str) -> pd.DataFrame:
     """All rows of an area's sources at a level, with national/Eurostat keys separated."""
     levels = LEVEL_ALIASES.get((area, level), {level})
@@ -245,16 +286,16 @@ def load_level_data(area: str, level: str) -> pd.DataFrame:
     for path in sorted(PROCESSED.glob("*")):
         if path.suffix not in (".csv", ".parquet") or not AREAS[area]["files"](path):
             continue
-        df = schema.coerce(schema.read_table(path))
-        df = df[df["level"].isin(levels)].copy()
+        df = _read_level(path, levels)
         if df.empty:
             continue
         df = hide_sources(df, hidden)
         if area == "europe" and not path.name.startswith(EUROSTAT_PREFIX):
             clash = df["variable"].isin(EUROSTAT_VARIABLES)
             df.loc[clash, "variable"] = df.loc[clash, "variable"] + NATIONAL_SUFFIX
-        frames.append(df)
-    return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=schema.COLUMNS)
+        frames.append(df.astype({c: "category" for c in CATEGORICAL}))
+        del df
+    return _concat(frames)
 
 
 def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
@@ -264,29 +305,36 @@ def merge_sources(df: pd.DataFrame) -> pd.DataFrame:
     if df.empty:
         return df
     keys = ["boundary_version", "region_id", "layer", "variable", "year"]
-    df = df.copy()
-    df["_nodata"] = df["category"] == schema.NO_DATA_CATEGORY
-    per_source = df.groupby(keys + ["source_id"], observed=True)["_nodata"].all().reset_index()
+    nodata = (df["category"] == schema.NO_DATA_CATEGORY).fillna(False).to_numpy(dtype=bool)
+    per_source = (pd.Series(nodata, index=df.index, name="_nodata")
+                  .groupby([df[k] for k in keys + ["source_id"]], observed=True).all().reset_index())
     with_data = per_source[~per_source["_nodata"]]
     dup = with_data.groupby(keys, observed=True)["source_id"].nunique()
     dup = dup[dup > 1]
     if not dup.empty:
         raise ValueError(f"several sources with data for the same region and mode: {dup.head(10).to_dict()}")
-    has_data = with_data[keys].drop_duplicates().assign(_has=True)
-    df = df.merge(has_data, on=keys, how="left")
-    df["_has"] = df["_has"].eq(True)
-    df = df[~(df["_has"] & df["_nodata"])]
+    del per_source, with_data, dup
+    # Whether some source has data for the row's (region, mode, year), without copying or merging the frame: a source
+    # has data when not all its rows are `no data`; rows with a missing key never match (as in a merge on the keys).
+    source_group = df.groupby(keys + ["source_id"], observed=True, sort=False, dropna=False).ngroup().to_numpy()
+    source_has = np.bincount(source_group, weights=~nodata)[source_group] > 0
+    del source_group
+    key_group = df.groupby(keys, observed=True, sort=False, dropna=False).ngroup().to_numpy()
+    has = np.bincount(key_group, weights=source_has)[key_group] > 0
+    del key_group, source_has
+    has &= ~df[keys].isna().any(axis=1).to_numpy()
+    df = df[~(has & nodata)]
     # Several sources all without data: keep a single `no data` marker.
-    df = df.drop_duplicates(subset=keys + ["category"], keep="first")
-    return df.drop(columns=["_nodata", "_has"])
+    return df.drop_duplicates(subset=keys + ["category"], keep="first")
 
 
 def regions_with_data(df: pd.DataFrame) -> set[tuple[str, str]]:
     """Regions kept in a multi-file level: those with data in some mode, plus every region of the
     KEEP_NO_DATA_VERSIONS (whose country the world background no longer draws, so an explicit
     `no data` region such as Transnistria must stay as a grey hatched feature)."""
-    real = df[(df["category"] != schema.NO_DATA_CATEGORY)
-              | df["boundary_version"].astype(str).isin(KEEP_NO_DATA_VERSIONS)]
+    real = df.loc[(df["category"] != schema.NO_DATA_CATEGORY)
+                  | df["boundary_version"].isin(KEEP_NO_DATA_VERSIONS),
+                  ["boundary_version", "region_id"]].drop_duplicates()
     return set(zip(real["boundary_version"].astype(str), real["region_id"].astype(str)))
 
 
@@ -308,8 +356,8 @@ def fill_down(area: str, level: str) -> tuple[pd.DataFrame, list[tuple[str, set[
     frames = []
     for src_level, prefixes in rules:
         df = load_level_data(area, src_level)
-        frames.append(df[df["region_id"].astype(str).map(lambda r: _has_prefix(r, prefixes))])
-    return (pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=schema.COLUMNS)), rules
+        frames.append(df[_prefix_mask(df["region_id"], prefixes)])
+    return _concat(frames), rules
 
 
 def build_level(area: str, level: str) -> Path:
@@ -317,9 +365,10 @@ def build_level(area: str, level: str) -> Path:
     extra, fill_rules = fill_down(area, level)
     replaced = replaced_prefixes(fill_rules)
     if replaced:
-        data = data[~data["region_id"].astype(str).map(lambda r: _has_prefix(r, replaced))]
+        data = data[~_prefix_mask(data["region_id"], replaced)]
     if not extra.empty:
-        data = pd.concat([data, extra], ignore_index=True)
+        data = _concat([data, extra])
+    del extra
     geoms = AREAS[area]["levels"][level]
     multi = len(geoms) > 1
     overlapping = (area, level) in OVERLAPPING
@@ -327,9 +376,12 @@ def build_level(area: str, level: str) -> Path:
     if multi and not overlapping:
         # Drop the (many) regions without data in any mode before merging: they are not drawn.
         keep = regions_with_data(data)
-        pairs = pd.Series(list(zip(data["boundary_version"].astype(str), data["region_id"].astype(str))), index=data.index)
+        pairs = pd.MultiIndex.from_arrays([data["boundary_version"], data["region_id"]])
         data = data[pairs.isin(keep)]
+        del pairs
     data = merge_sources(data)
+    versions = (mode_versions(data[~data["boundary_version"].isin(COMPLEMENTARY_VERSIONS)])
+                if overlapping else None)
     parts = []  # (features of one geometry file, its data rows)
     for file, version in geoms:
         geometry = json.loads((BOUNDARIES / file).read_text(encoding="utf-8"))
@@ -341,9 +393,10 @@ def build_level(area: str, level: str) -> Path:
             or any(f["properties"].get("level") == src and _has_prefix(f["properties"].get("region_id", ""), cc)
                    for src, cc in fill_rules)
         ]
+        del geometry  # the features not drawn are freed before the next file is read
         part = data
         if version is not None:
-            part = data[data["boundary_version"].astype(str) == version]
+            part = data[data["boundary_version"] == version]
             if keep is not None:
                 feats = [f for f in feats if (version, str(f["properties"]["region_id"])) in keep]
             excluded = EXCLUDED_COUNTRIES.get((area, version), set())
@@ -359,6 +412,7 @@ def build_level(area: str, level: str) -> Path:
                     else:
                         f["properties"]["boundary_version"] = version
         parts.append((feats, part))
+    del data
     # One coverage per simplification: each version of an overlapping level on its own; the
     # complementary files of a level (LAU + merged municipalities + Kosovo) together, so their
     # common borders are simplified once.
@@ -366,19 +420,28 @@ def build_level(area: str, level: str) -> Path:
     groups = [feats for feats, _ in parts] if overlapping else [[f for feats, _ in parts for f in feats]]
     for group in groups:
         simplify_features(group, tolerance, DEV_MIN_PART_AREA)
+    del groups
+    # The features as build_tiles.build_geojson makes them (copied properties), each file's data rows kept beside
+    # its span of features; the breakdowns are added and written mode by mode (write_level_modes).
     features = []
+    spans = []
     for feats, part in parts:
+        start = len(features)
         for f in feats:
             f["geometry"]["coordinates"] = _round(f["geometry"]["coordinates"])
-        features += build_geojson({"type": "FeatureCollection", "features": feats}, part)["features"]
-    gj = {"type": "FeatureCollection", "features": features}
-    if overlapping:
-        gj["default_version"] = geoms[0][1]
-        gj["mode_versions"] = mode_versions(data[~data["boundary_version"].astype(str).isin(COMPLEMENTARY_VERSIONS)])
+            features.append({"type": "Feature", "geometry": f["geometry"], "properties": dict(f.get("properties") or {})})
+        spans.append((start, len(features), part))
+    del parts, feats, part
     attach_population(features)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
-    gj["modes"] = write_mode_files(features, OUT_DIR / f"{area}_{level}")
+    modes = write_level_modes(features, spans, OUT_DIR / f"{area}_{level}")
+    del spans
+    gj = {"type": "FeatureCollection", "features": features}
+    if overlapping:
+        gj["default_version"] = geoms[0][1]
+        gj["mode_versions"] = versions
+    gj["modes"] = modes
     gj["history"] = history_keys(OUT_DIR / f"{area}_{level}")
     out.write_text(json.dumps(gj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{out} ({len(features)} features, {out.stat().st_size / 1e6:.1f} MB + {len(gj['modes'])} mode files)")
@@ -554,31 +617,90 @@ def write_mode_files(features: list[dict], folder: Path) -> list[str]:
     index of each row. Returns the mode keys; `history_keys(folder)` lists the ones with older years.
     """
     keys = sorted({k for f in features for k in f["properties"] if is_mode_key(k)})
+    _clear_mode_files(folder)
+    for key in keys:
+        _write_mode(folder, key, [f["properties"].pop(key, None) for f in features])
+    return keys
+
+
+def _clear_mode_files(folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("*.json"):
         old.unlink()
+
+
+def _dumps(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+
+def _write_mode(folder: Path, key: str, payloads: list[str | None]) -> None:
+    """Write one mode's file (and its older-years file) from its payloads, aligned with the features."""
+    older: list[str] = []
+    index: list[int] = []
+    for i, raw in enumerate(payloads):
+        if raw is None:
+            continue
+        p = json.loads(raw)
+        history = p.pop("history", None)
+        if not history:
+            continue
+        payloads[i] = _dumps(p)
+        for h in history:
+            older.append(_dumps(h))
+            index.append(i)
+    (folder / f"{key}.json").write_text(_dumps(encode_mode(payloads)), encoding="utf-8")
+    del payloads
+    if older:
+        enc = encode_mode(older)
+        del older
+        enc["features"] = index
+        (folder / f"{key}{HISTORY_SUFFIX}.json").write_text(_dumps(enc), encoding="utf-8")
+
+
+def _region_batches(df: pd.DataFrame, max_rows: int = PAYLOAD_BATCH_ROWS):
+    """Split rows into batches of whole regions (row order kept within each region)."""
+    if len(df) <= max_rows:
+        yield df
+        return
+    n = -(-len(df) // max_rows)
+    codes = pd.factorize(df["region_id"])[0] % n
+    for b in range(n):
+        yield df[codes == b]
+
+
+def write_level_modes(features: list[dict], spans: list[tuple[int, int, pd.DataFrame]], folder: Path) -> list[str]:
+    """Same files as build_tiles.build_geojson followed by write_mode_files, built one mode at a time.
+
+    `spans` = (first feature, end, data rows) per geometry file: those features get their breakdowns from those
+    rows only (build_geojson per file). Only one mode's breakdowns are in memory at once, and
+    build_tiles.mode_properties gets at most PAYLOAD_BATCH_ROWS rows (whole regions) per call."""
+    groups = []  # per span: (start, end, its rows of drawn regions, {mode key: row positions})
+    for start, end, part in spans:
+        rids = {str(features[i]["properties"].get("region_id")) for i in range(start, end)}
+        part = part[part["region_id"].isin(rids)]
+        index = part.groupby(["layer", "variable"], observed=True, sort=False).indices
+        groups.append((start, end, part, {f"{layer}__{var}": pos for (layer, var), pos in index.items()}))
+    del spans
+    # Geometry properties named like a mode would also be moved out (as write_mode_files does).
+    keys = sorted({k for _, _, _, idx in groups for k in idx} | {k for f in features for k in f["properties"]
+                                                                  if is_mode_key(k)})
+    _clear_mode_files(folder)
     for key in keys:
-        payloads = [f["properties"].pop(key, None) for f in features]
-        older: list[str] = []
-        index: list[int] = []
-        for i, raw in enumerate(payloads):
-            if raw is None:
+        payloads: list[str | None] = [f["properties"].pop(key, None) for f in features]
+        for start, end, part, idx in groups:
+            if key not in idx:
                 continue
-            p = json.loads(raw)
-            history = p.pop("history", None)
-            if not history:
-                continue
-            payloads[i] = json.dumps(p, ensure_ascii=False, separators=(",", ":"))
-            for h in history:
-                older.append(json.dumps(h, ensure_ascii=False, separators=(",", ":")))
-                index.append(i)
-        (folder / f"{key}.json").write_text(
-            json.dumps(encode_mode(payloads), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        if older:
-            enc = encode_mode(older)
-            enc["features"] = index
-            (folder / f"{key}{HISTORY_SUFFIX}.json").write_text(
-                json.dumps(enc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            by_region: dict[str, str] = {}
+            for batch in _region_batches(part.iloc[idx[key]]):
+                for rid, modes in mode_properties(batch).items():
+                    if key in modes:
+                        by_region[rid] = _dumps(modes[key])
+            for i in range(start, end):
+                raw = by_region.get(str(features[i]["properties"].get("region_id")))
+                if raw is not None:
+                    payloads[i] = raw
+            del by_region
+        _write_mode(folder, key, payloads)
     return keys
 
 
