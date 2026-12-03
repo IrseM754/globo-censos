@@ -1,0 +1,2052 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Romani,20408542.0,0.8947176977150627,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Maghiari,1624959.0,0.07123877714348092,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Romi,401087.0,0.017583795903864243,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Ucraineni,65472.0,0.002870315630817752,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Germani,119462.0,0.005237256321614587,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Turci,29832.0,0.0013078454285580885,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,38606.0,0.0016925006910335737,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Tatari,24596.0,0.0010782973371150023,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",33769.0,0.001480444900676391,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Slovaci,19594.0,0.0008590078884140248,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Bulgari,9851.0,0.00043187132330134523,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Greci,3940.0,0.0001727309931790986,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Evrei,8955.0,0.0003925903664768599,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Cehi,5797.0,0.00025414252981198845,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Polonezi,4232.0,0.00018553237642993534,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Armeni,1957.0,8.579557199276546e-05,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Alta etnie,8618.0,0.0003778161673140791,romania/ins_census1992_timeline
+RO,NUTS0,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,766.0,3.358171085664709e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,372951.0,0.901024113413494,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,24765.0,0.05983054655621027,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,12661.0,0.030588110234127934,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,39.0,9.422133315938626e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,3243.0,0.007834866241945888,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,23.0,5.556642724784318e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,27.0,6.523015372572895e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,3.0,7.247794858414327e-06,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",16.0,3.865490591154308e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,33.0,7.97257434425576e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,12.0,2.899117943365731e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,5.0,1.2079658097357212e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,48.0,0.00011596471773462923,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,25.0,6.039829048678606e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,17.0,4.1070837531014524e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,6.0,1.4495589716828654e-05,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,43.0,0.00010388505963727202,romania/ins_census1992_timeline
+RO121,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,4.831863238942885e-06,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,392600.0,0.805140099709403,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,61011.0,0.1251207402531085,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,13325.0,0.027326774907355567,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,797.0,0.001634479519787046,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,9392.0,0.019261018381229532,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,12.0,2.4609478340582877e-05,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,55.0,0.00011279344239433818,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,4.0,8.203159446860958e-06,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",1784.0,0.0036586091132999876,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,6760.0,0.01386333946519502,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,1122.0,0.002300986224844499,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,18.0,3.6914217510874315e-05,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,299.0,0.0006131861686528566,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,226.0,0.00046347850874764413,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,58.0,0.0001189458119794839,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,8.0,1.6406318893721917e-05,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,135.0,0.00027685663133155737,romania/ins_census1992_timeline
+RO421,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,11.0,2.2558688478867636e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,673764.0,0.9890752577047178,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,404.0,0.0005930658273708687,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,6477.0,0.009508137039309694,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,29.0,4.2571556915235624e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,184.0,0.000270109188703564,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,24.0,3.523163330916052e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,57.0,8.367512910925623e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",36.0,5.284744996374078e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,4.0,5.871938884860086e-06,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,16.0,2.3487755539440345e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,47.0,6.899528189710601e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,22.0,3.229566386673048e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,7.0,1.027589304850515e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,20.0,2.9359694424300433e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,47.0,6.899528189710601e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,60.0,8.807908327290129e-05,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,6.0,8.80790832729013e-06,romania/ins_census1992_timeline
+RO311,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,2.935969442430043e-06,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,723001.0,0.9803243879421623,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,4373.0,0.005929395047131436,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,8154.0,0.011056091290717981,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,48.0,6.508368677391012e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,204.0,0.000276605668789118,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,43.0,5.830413606829448e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,52.0,7.050732733840263e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,3.0,4.0677304233693826e-06,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",23.0,3.118593324583193e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,4.0,5.42364056449251e-06,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,8.0,1.084728112898502e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,106.0,0.00014372647495905153,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,238.0,0.00032270661358730436,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,8.0,1.084728112898502e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,19.0,2.5762292681339422e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,18.0,2.4406382540216294e-05,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,1196.0,0.0016216685287832604,romania/ins_census1992_timeline
+RO211,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,14.0,1.8982741975723784e-05,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,425097.0,0.665396180401745,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,181703.0,0.2844162206920733,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,21796.0,0.03411686073540023,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,100.0,0.00015652808192053697,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,1593.0,0.002493492344994154,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,5.0,7.826404096026847e-06,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,64.0,0.00010017797242914365,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",99.0,0.0001549628011013316,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,7793.0,0.012198233424067445,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,43.0,6.730707522583089e-05,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,96.0,0.00015026695864371546,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,354.0,0.0005541094099987008,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,17.0,2.6609773926491282e-05,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,35.0,5.478482867218793e-05,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,4.0,6.261123276821478e-06,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,61.0,9.548212997152754e-05,romania/ins_census1992_timeline
+RO111,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,4.695842457616108e-06,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,295549.0,0.9043173612386023,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,21098.0,0.06455541276543664,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,9004.0,0.027550333516920628,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,104.0,0.00031821797931583137,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,954.0,0.0029190380025702223,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,3.0,9.179364787956674e-06,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,12.0,3.6717459151826695e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",10.0,3.059788262652224e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,10.0,3.059788262652224e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,30.0,9.179364787956673e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,7.0,2.141851783856557e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,11.0,3.365767088917447e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,9.0,2.753809436387002e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,15.0,4.589682393978337e-05,romania/ins_census1992_timeline
+RO112,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,1.2239153050608898e-05,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,457359.0,0.9914460064382566,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,118.0,0.0002557960568387509,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,2025.0,0.004389720466936192,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,637.0,0.0013808651542905454,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,89.0,0.00019293092422583756,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,4.0,8.671052774194947e-06,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,695.0,0.001506595419516372,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,51.0,0.00011055592287098558,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,261.0,0.0005657861935162203,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3.0,6.50328958064621e-06,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,25.0,5.419407983871842e-05,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,21.0,4.552302706452347e-05,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,13.0,2.8180921516133577e-05,romania/ins_census1992_timeline
+RO212,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,8.671052774194947e-06,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,553101.0,0.8598391632634342,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,63558.0,0.09880592792039312,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,15612.0,0.024270086325768235,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,88.0,0.0001368029462379967,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,10059.0,0.015637509502363738,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,32.0,4.974652590472607e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,187.0,0.000290706260755743,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,18.0,2.7982420821408418e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",47.0,7.306520992256642e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,21.0,3.2646157624976486e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,16.0,2.4873262952363036e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,80.0,0.00012436631476181519,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,162.0,0.00025184178739267574,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,37.0,5.7519420577339525e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,59.0,9.172015713683871e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,21.0,3.2646157624976486e-05,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,145.0,0.00022541394550579003,romania/ins_census1992_timeline
+RO122,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,18.0,2.7982420821408418e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,384429.0,0.9806086763546761,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,212.0,0.000540773561274491,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,4216.0,0.010754251577043652,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,21.0,5.35671923903977e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,79.0,0.00020151467613530562,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,126.0,0.0003214031543423862,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,2359.0,0.006017381278521341,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,7.0,1.7855730796799233e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",23.0,5.866882976091176e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,3.0,7.6524560557711e-06,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,32.0,8.162619792822506e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,355.0,0.0009055406332662468,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,77.0,0.00019641303876479155,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,5.0,1.2754093426285166e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,12.0,3.06098242230844e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,14.0,3.5711461593598465e-05,romania/ins_census1992_timeline
+RO221,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,61.0,0.00015559993980067904,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,505510.0,0.9778493928942416,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,162.0,0.00031336986735943333,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,11129.0,0.021527736134834156,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,11.0,2.127820087008498e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,43.0,8.317842158305946e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,3.0,5.803145691841357e-06,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,24.0,4.642516553473086e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",7.0,1.3540673280963168e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,10.0,1.9343818972804525e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,7.0,1.3540673280963168e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,30.0,5.8031456918413574e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,8.0,1.547505517824362e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,10.0,1.9343818972804525e-05,romania/ins_census1992_timeline
+RO222,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),7.0,1.3540673280963168e-05,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,325758.0,0.8655788408038326,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,7876.0,0.020927495104252195,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,7776.0,0.020661782875909734,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,4112.0,0.010926086829441978,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,11936.0,0.03171541157495609,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,30.0,7.971366850273817e-05,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,55.0,0.0001461417255883533,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",11581.0,0.030772133164340357,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,555.0,0.001474702867300656,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,83.0,0.00022054114952424226,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,15.0,3.985683425136908e-05,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,65.0,0.00017271294842259935,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3658.0,0.009719753312767207,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,29.0,7.705654621931356e-05,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,2811.0,0.007469170738706566,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,3.0,7.971366850273817e-06,romania/ins_census1992_timeline
+RO422,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,1.0628489133698421e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,326517.0,0.9637341944014829,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,124.0,0.0003659933176703935,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,11515.0,0.03398720204011759,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,16.0,4.7224944215534645e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,31.0,9.149832941759838e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,469.0,0.0013842811773178592,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,37.0,0.00010920768349842386,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,3.0,8.854677040412745e-06,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",10.0,2.9515590134709154e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,55.0,0.00016233574574090034,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,4.0,1.1806236053883661e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,3.0,8.854677040412745e-06,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3.0,8.854677040412745e-06,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,5.0,1.4757795067354577e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,3.0,8.854677040412745e-06,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,5.0,1.4757795067354577e-05,romania/ins_census1992_timeline
+RO312,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,1.1806236053883661e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,571275.0,0.7758715525308264,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,146186.0,0.19854108577877796,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,16334.0,0.022183862306312228,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,126.0,0.00017112566735614918,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,1407.0,0.0019109032854769993,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,16.0,2.173024347379672e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,69.0,9.371167498074836e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,10.0,1.3581402171122952e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",38.0,5.160932825026721e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,54.0,7.333957172406394e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,18.0,2.4446523908021312e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,41.0,5.56837489016041e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,398.0,0.0005405398064106935,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,25.0,3.395350542780738e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,38.0,5.160932825026721e-05,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,97.0,0.00013173960105989263,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,157.0,0.00021322801408663034,romania/ins_census1992_timeline
+RO113,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,12.0,1.629768260534754e-05,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,686294.0,0.9165630521562725,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,1369.0,0.0018283342392647131,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,4620.0,0.0061701272355025386,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,255.0,0.00034055897079072453,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,542.0,0.0007238547536022458,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,24295.0,0.03244658900141432,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,5720.0,0.007639205148717429,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,24011.0,0.03206729979472975,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",50.0,6.6776268782495e-05,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,8.0,1.06842030051992e-05,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,184.0,0.0002457366691195816,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,466.0,0.0006223548250528534,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,79.0,0.0001055065046763421,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,22.0,2.9381558264297802e-05,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,57.0,7.61249464120443e-05,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,532.0,0.0007104994998457468,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,261.0,0.0003485721230446239,romania/ins_census1992_timeline
+RO223,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,4.0,5.3421015025996e-06,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,54586.0,0.23401756010563501,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,175502.0,0.7524007956922866,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,2641.0,0.011322323970230133,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,27.0,0.00011575264944953184,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,252.0,0.0010803580615289638,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,3.0,1.2861405494392427e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,27.0,0.00011575264944953184,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",14.0,6.001989230716466e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,10.0,4.287135164797476e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,21.0,9.002983846074699e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,5.0,2.143567582398738e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,3.0,1.2861405494392427e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,148.0,0.0006344960043900264,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,14.0,6.001989230716466e-05,romania/ins_census1992_timeline
+RO123,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,1.2861405494392427e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,549079.0,0.9769376255468907,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,380.0,0.000676107259078964,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,11315.0,0.02013198325389073,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,18.0,3.2026133324793034e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,95.0,0.000169026814769741,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,33.0,5.8714577762120556e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,33.0,5.8714577762120556e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",208.0,0.00037007976286427505,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,4.0,7.116918516620674e-06,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,809.0,0.0014393967699865313,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,21.0,3.736382221225854e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,6.0,1.067537777493101e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,7.0,1.2454607404086178e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,24.0,4.270151109972404e-05,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,4.0,7.116918516620674e-06,romania/ins_census1992_timeline
+RO313,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),5.0,8.896148145775841e-06,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,742954.0,0.9748235893048802,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,343.0,0.0004500473665012557,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,18037.0,0.023666193439017925,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,26.0,3.411437763566369e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,300.0,0.000393627434257658,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,18.0,2.361764605545948e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,33.0,4.329901776834238e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",38.0,4.9859475005970014e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,7.0,9.184640132678686e-06,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,17.0,2.2305554607933953e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,106.0,0.00013908169343770582,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,48.0,6.298038948122529e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,8.0,1.0496731580204213e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,24.0,3.1490194740612645e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,22.0,2.8866011845561588e-05,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,159.0,0.00020862254015655875,romania/ins_census1992_timeline
+RO411,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,2.6241828950510533e-06,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,632803.0,0.987195227538997,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,423.0,0.0006598950720034445,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,6378.0,0.009949907255881725,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,79.0,0.00012324281486589153,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,218.0,0.0003400877676046121,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,68.0,0.00010608242292253955,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,333.0,0.0005194918651942011,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,15.0,2.3400534468207254e-05,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",13.0,2.028046320577962e-05,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,5.0,7.800178156069085e-06,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,35.0,5.4601247092483594e-05,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,272.0,0.0004243296916901582,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,219.0,0.00034164780323582593,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,5.0,7.800178156069085e-06,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,28.0,4.368099767398688e-05,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,18.0,2.8080641361848703e-05,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,97.0,0.00015132345622774024,romania/ins_census1992_timeline
+RO224,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,3.120071262427634e-06,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,302328.0,0.9648191171589777,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,111.0,0.0003542342158339503,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,10714.0,0.03419158007608057,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,13.0,4.1486890142714904e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,26.0,8.297378028542981e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,19.0,6.0634685593198704e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,16.0,5.1060787867956804e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",5.0,1.5956496208736502e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,87.0,0.0002776430340320151,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,3.0,9.5738977252419e-06,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,5.0,1.5956496208736502e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,4.0,1.2765196966989201e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,16.0,5.1060787867956804e-05,romania/ins_census1992_timeline
+RO314,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),5.0,1.5956496208736502e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,395996.0,0.9874694841417282,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,506.0,0.0012617793083155246,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,4299.0,0.010720136850688617,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,33.0,8.22899548901429e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,85.0,0.00021195897471703478,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,7.0,1.745544497669698e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,11.0,2.742998496338097e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",19.0,4.7379064936748946e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,15.0,3.740452495006496e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,4.0,9.974539986683988e-06,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,3.0,7.480904990012992e-06,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,17.0,4.239179494340695e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,5.0,1.2468174983354986e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,17.0,4.239179494340695e-05,romania/ins_census1992_timeline
+RO412,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,9.974539986683988e-06,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,48948.0,0.1405199018186516,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,295104.0,0.8471844632322333,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,3827.0,0.010986550303587065,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,28.0,8.038239051487793e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,199.0,0.0005712891325878824,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,15.0,4.30619949186846e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",8.0,2.296639728996512e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,6.0,1.722479796747384e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,7.0,2.009559762871948e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,24.0,6.889919186989536e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,4.0,1.148319864498256e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,4.0,1.148319864498256e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,10.0,2.87079966124564e-05,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,145.0,0.0004162659508806178,romania/ins_census1992_timeline
+RO124,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),6.0,1.722479796747384e-05,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,503241.0,0.9184067889405968,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,33849.0,0.061773884478510815,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,5577.0,0.010177935943060499,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,182.0,0.00033214709371293,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,3634.0,0.006631991970070262,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,13.0,2.372479240806643e-05,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,121.0,0.00022082306779815677,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,4.0,7.299936125558901e-06,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",129.0,0.00023542294004927456,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,170.0,0.0003102472853362533,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,75.0,0.0001368738023542294,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,145.0,0.00026462268455151015,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,124.0,0.00022629801989232595,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,120.0,0.00021899808376676705,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,248.0,0.0004525960397846519,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,6.0,1.0949904188338353e-05,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,302.0,0.000551145177479697,romania/ins_census1992_timeline
+RO423,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,10.0,1.8249840313897253e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,295516.0,0.9652811576213886,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,106.0,0.0003462411602345294,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,9869.0,0.03223635858825066,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,11.0,3.59306864394323e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,29.0,9.472635515850333e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,30.0,9.799278119845172e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,517.0,0.001688742262653318,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,7.0,2.286498227963873e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",8.0,2.6131408319587124e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,11.0,3.59306864394323e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,11.0,3.59306864394323e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,5.0,1.633213019974195e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,6.0,1.9598556239690343e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,15.0,4.899639059922586e-05,romania/ins_census1992_timeline
+RO315,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,1.3065704159793562e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,801067.0,0.9873357967416946,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,484.0,0.0005965425184447495,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,5918.0,0.0072940880664380744,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,48.0,5.916124149865285e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,231.0,0.00028471347471226686,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,16.0,1.9720413832884282e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,2688.0,0.0033130295239245594,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,25.0,3.081314661388169e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",23.0,2.8348094884771156e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,7.0,8.627681051886874e-06,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,53.0,6.532387082142919e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,581.0,0.0007160975273066106,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,13.0,1.602283623921848e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,35.0,4.313840525943437e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,11.0,1.3557784510107944e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,109.0,0.00013434531923652417,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,31.0,3.82083018012133e-05,romania/ins_census1992_timeline
+RO213,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,2.4650517291105353e-06,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,278351.0,0.9699824020350913,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,284.0,0.0009896677295140523,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,7994.0,0.027857055738504697,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,33.0,0.0001149966023731117,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,96.0,0.0003345355705399613,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,17.0,5.9240673949784816e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,34.0,0.00011848134789956963,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,9.0,3.136270973812137e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",5.0,1.7423727632289652e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,31.0,0.00010802711132019585,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,8.0,2.7877964211663445e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,6.0,2.0908473158747582e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3.0,1.0454236579373791e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,5.0,1.7423727632289652e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,3.0,1.0454236579373791e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,17.0,5.9240673949784816e-05,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,67.0,0.00023347795027268135,romania/ins_census1992_timeline
+RO322,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,6.969491052915861e-06,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,437997.0,0.8109568801275322,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,54902.0,0.10165173421909687,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,6701.0,0.012406984645407602,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,36653.0,0.06786348428713995,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,3416.0,0.006324766385421932,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,4.0,7.406049631641606e-06,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,39.0,7.220898390850566e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",82.0,0.00015182401744865293,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,34.0,6.295142186895366e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,10.0,1.8515124079104015e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,9.0,1.6663611671193614e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,150.0,0.0002777268611865602,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,12.0,2.2218148894924818e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,26.0,4.813932260567044e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,5.0,9.257562039552007e-06,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,49.0,9.072410798760968e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,8.0,1.4812099263283213e-05,romania/ins_census1992_timeline
+RO114,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),2.0,3.703024815820803e-06,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,324363.0,0.9750205156414857,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,422.0,0.0012685129241026473,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,4992.0,0.01500572634388724,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,27.0,8.116077950419782e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,391.0,0.0011753283254126424,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,59.0,0.0001773513329906545,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,5.0,1.5029773982258854e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",1381.0,0.004151223573899895,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,6.0,1.8035728778710627e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,13.0,3.9077412353873024e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,14.0,4.2083367150324795e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,957.0,0.002876698740204345,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,5.0,1.5029773982258854e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,25.0,7.514886991129428e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,9.0,2.705359316806594e-05,romania/ins_census1992_timeline
+RO413,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,1.2023819185807084e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,317541.0,0.5205137914246795,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,252651.0,0.4141459840374525,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,34798.0,0.05704094562275737,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,35.0,5.737206439440508e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,4588.0,0.007520658041186586,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,15.0,2.4588027597602174e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,47.0,7.704248647248682e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,4.0,6.55680735936058e-06,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",16.0,2.622722943744232e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,11.0,1.8031220238241595e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,18.0,2.950563311712261e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,7.0,1.1474412878881016e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,199.0,0.00032620116612818887,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,11.0,1.8031220238241595e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,21.0,3.4423238636643045e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,13.0,2.1309623917921886e-05,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,71.0,0.0001163833306286503,romania/ins_census1992_timeline
+RO125,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,7.0,1.1474412878881016e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,573003.0,0.9906348328204418,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,413.0,0.0007140140382421078,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,3859.0,0.00667162269631064,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,42.0,7.26115971093669e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,136.0,0.0002351232668303309,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,9.0,1.5559627952007194e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,458.0,0.0007918121780021438,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",9.0,1.5559627952007194e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,5.0,8.644237751115106e-06,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,18.0,3.111925590401439e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,233.0,0.00040282147920196396,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,19.0,3.2848103454237406e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,9.0,1.5559627952007194e-05,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,204.0,0.00035268490024549634,romania/ins_census1992_timeline
+RO214,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,5.186542650669064e-06,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,517384.0,0.988711825733674,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,193.0,0.00036881964337242564,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,5533.0,0.010573466770878918,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,5.0,9.554913040736416e-06,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,64.0,0.00012230288692142614,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,10.0,1.9109826081472832e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,11.0,2.1020808689620116e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",12.0,2.29317912977674e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,14.0,2.6753756514061966e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,15.0,2.866473912220925e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,11.0,2.1020808689620116e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,5.0,9.554913040736416e-06,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,7.0,1.3376878257030983e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,24.0,4.58635825955348e-05,romania/ins_census1992_timeline
+RO414,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,5.73294782444185e-06,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,862473.0,0.986417323059785,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,922.0,0.0010544988328459232,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,9852.0,0.0112678118234252,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,33.0,3.7742366034615465e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,472.0,0.0005398302051011667,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,25.0,2.8592701541375356e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,102.0,0.00011665822228881144,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,8.0,9.149664493240114e-06,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",38.0,4.346090634289054e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,8.0,9.149664493240114e-06,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,21.0,2.4017869294755297e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,93.0,0.00010636484973391631,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,110.0,0.00012580788678205157,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,20.0,2.2874161233100284e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,30.0,3.4311241849650425e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,24.0,2.744899347972034e-05,romania/ins_census1992_timeline
+RO316,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,118.0,0.00013495755127529167,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,234541.0,0.5851981965572908,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,140392.0,0.35028905483932943,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,9823.0,0.024509155690400686,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,1320.0,0.003293503564219577,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,14351.0,0.03580687094705693,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,3.0,7.485235373226311e-06,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,18.0,4.491141223935787e-05,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",27.0,6.73671183590368e-05,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,147.0,0.0003667765332880892,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,5.0,1.2475392288710518e-05,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,79.0,0.0001971111981616262,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,4.0,9.980313830968414e-06,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,8.0,1.9960627661936828e-05,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,59.0,0.0001472096290067841,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,9.0,2.2455706119678934e-05,romania/ins_census1992_timeline
+RO115,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,7.485235373226311e-06,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,192552.0,0.7217172606888383,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,63151.0,0.23670056260002922,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,9224.0,0.034573102396203856,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,37.0,0.00013868221906543178,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,146.0,0.000547232540096028,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,9.0,3.373351274564557e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",13.0,4.8726185077043596e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,1608.0,0.006027054277222008,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,3.0,1.1244504248548521e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,5.0,1.8740840414247536e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,24.0,8.995603398838817e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3.0,1.1244504248548521e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,6.0,2.2489008497097043e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,15.0,5.622252124274261e-05,romania/ins_census1992_timeline
+RO116,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),1.0,3.748168082849507e-06,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,397205.0,0.8770781212392879,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,19309.0,0.04263667739079168,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,18730.0,0.04135817326270279,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,52.0,0.00011482247782490897,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,17122.0,0.037807508948424835,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,18.0,3.974624232400695e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,82.0,0.00018106621503158723,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",28.0,6.182748805956637e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,15.0,3.312186860333913e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,10.0,2.2081245735559418e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,34.0,7.507623550090202e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,85.0,0.00018769058875225505,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,30.0,6.624373720667825e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,77.0,0.00017002559216380752,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,7.0,1.5456872014891592e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,58.0,0.00012807122526624462,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,10.0,2.2081245735559418e-05,romania/ins_census1992_timeline
+RO126,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),1.0,2.2081245735559418e-06,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,678510.0,0.9667725802544775,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,440.0,0.0006269324480287249,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,5136.0,0.00731801148426257,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,9530.0,0.013578786885713064,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,2376.0,0.0033854352193551144,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,2614.0,0.003724548679879743,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",29.0,4.132054771098414e-05,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,4.0,5.699385891170226e-06,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,4.0,5.699385891170226e-06,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,33.0,4.701993360215437e-05,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,296.0,0.00042175455594659674,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,6.0,8.54907883675534e-06,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,2778.0,0.003958223501417722,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,26.0,3.7046008292606474e-05,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,45.0,6.411809127566504e-05,romania/ins_census1992_timeline
+RO215,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,4.27453941837767e-06,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,473082.0,0.977765376984127,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,103.0,0.000212880291005291,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,10560.0,0.021825396825396824,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,5.0,1.0333994708994708e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,34.0,7.027116402116402e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,8.0,1.6534391534391536e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,5.0,1.0333994708994708e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",3.0,6.200396825396825e-06,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,16.0,3.306878306878307e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,9.0,1.8601190476190478e-05,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,4.0,8.267195767195768e-06,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,4.0,8.267195767195768e-06,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,3.0,6.200396825396825e-06,romania/ins_census1992_timeline
+RO317,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),4.0,8.267195767195768e-06,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,561200.0,0.80167649239393,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,62866.0,0.08980433779550392,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,14836.0,0.02119328660220304,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,6437.0,0.00919528079390543,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,26722.0,0.03817248615422416,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,44.0,6.285417973152695e-05,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,160.0,0.0002285606535691889,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,6.0,8.571024508844583e-06,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",17548.0,0.02506738968020079,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,2229.0,0.0031841356050357626,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,6466.0,0.009236707412364846,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,55.0,7.856772466440868e-05,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,625.0,0.0008928150530046441,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,389.0,0.0005556880889900905,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,107.0,0.00015284993707439506,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,38.0,5.428315522268236e-05,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,270.0,0.00038569610289800624,romania/ins_census1992_timeline
+RO424,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,35.0,4.999764296826007e-05,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,240314.0,0.8867773443986465,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,176.0,0.0006494536839891217,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,1363.0,0.005029575973165754,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,3846.0,0.014192039026262284,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,135.0,0.0004981604962416558,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,3390.0,0.012509363572290468,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,20434.0,0.075403048742237,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,174.0,0.0006420735284892453,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",21.0,7.749163274870202e-05,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,5.0,1.8450388749690955e-05,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,127.0,0.00046863987424215027,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,764.0,0.002819219400952778,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,46.0,0.0001697435764971568,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,13.0,4.797101074919649e-05,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,36.0,0.00013284279899777488,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,149.0,0.0005498215847407904,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,3.0,1.1070233249814573e-05,romania/ins_census1992_timeline
+RO225,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),1.0,3.690077749938191e-06,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,458480.0,0.9937274315414393,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,67.0,0.00014521841282777096,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,2569.0,0.005568150784396173,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,9.0,1.9506950976864756e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,28.0,6.0688291928023685e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,8.0,1.733951197943534e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,126.0,0.0002730973136761066,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",3.0,6.502316992288252e-06,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,5.0,1.0837194987147086e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,14.0,3.0344145964011842e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,52.0,0.0001127068278663297,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,10.0,2.1674389974294173e-05,romania/ins_census1992_timeline
+RO216,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),3.0,6.502316992288252e-06,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,434139.0,0.9903076726552734,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,447.0,0.0010196446983037858,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,3431.0,0.007826400357674023,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,29.0,6.615144575125231e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,218.0,0.0004972763853025174,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,8.0,1.8248674690000638e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,19.0,4.334060238875152e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,5.0,1.1405421681250398e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",12.0,2.737301203500096e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,3.0,6.84325300875024e-06,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,6.0,1.368650601750048e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,7.0,1.596759035375056e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,4.0,9.124337345000319e-06,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,3.0,6.84325300875024e-06,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,13.0,2.9654096371251038e-05,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,3.0,6.84325300875024e-06,romania/ins_census1992_timeline
+RO415,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,41.0,9.352445778625328e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,389577.0,0.9902620180575891,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,153.0,0.00038890922401171304,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,3477.0,0.008838152757442656,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,13.0,3.304457458923052e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,47.0,0.00011946884659183341,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,8.0,2.033512282414186e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,27.0,6.863103953147877e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",6.0,1.5251342118106394e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,9.0,2.287701317715959e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,40.0,0.00010167561412070929,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,11.0,2.7960793883195053e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,22.0,5.5921587766390106e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,13.0,3.304457458923052e-05,romania/ins_census1992_timeline
+RO226,NUTS3,NUTS2024,1992,culture,ethnicity,Not published (confidential),5.0,1.2709451765088661e-05,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Romani,2018107.0,0.9760885494632523,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Maghiari,8301.0,0.004014906567934434,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Romi,24990.0,0.01208679859446832,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Ucraineni,518.0,0.00025053868235032367,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Germani,4295.0,0.0020773429357039386,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Turci,910.0,0.00044013552304786595,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Rusi-Lipoveni,1209.0,0.0005847514806207361,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Tatari,258.0,0.00012478567576521912,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,"Sarbi, Croati, Sloveni",346.0,0.00016734823184017761,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Slovaci,59.0,2.853625918661988e-05,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Bulgari,446.0,0.00021571477283444858,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Greci,935.0,0.0004522271582964337,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Evrei,3877.0,0.001875170794347886,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Cehi,132.0,6.38438341124377e-05,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Polonezi,350.0,0.00016928289347994843,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Armeni,906.0,0.0004382008614080951,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Alta etnie,1448.0,0.0007003475135970438,romania/ins_census1992_timeline
+RO321,NUTS3,NUTS2024,1992,culture,ethnicity,Informatie nedisponibila,458.0,0.0002215187577537611,romania/ins_census1992_timeline
+AL,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BA,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CY,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IS,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IT,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LI,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LU,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ME,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MT,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+UA,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK,NUTS0,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL011,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL012,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL013,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL014,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL015,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL033,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL034,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AL035,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT111,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT112,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT113,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT121,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT122,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT123,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT124,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT125,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT126,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT127,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT130,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT222,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT223,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT226,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT311,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT312,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT313,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT314,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT315,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT322,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT333,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT334,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT335,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT341,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+AT342,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE100,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE223,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE231,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE232,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE233,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE234,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE235,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE236,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE241,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE242,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE251,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE252,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE253,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE254,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE255,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE256,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE257,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE258,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE310,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE328,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE329,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE32A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE32B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE32C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE32D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE334,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE335,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE336,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE341,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE342,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE343,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE344,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE345,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE351,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE352,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BE353,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG311,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG312,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG313,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG314,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG315,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG322,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG324,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG325,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG333,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG334,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG341,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG342,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG343,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG344,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG412,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG413,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG414,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG415,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG421,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG422,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG423,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG424,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+BG425,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH011,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH012,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH013,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH023,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH024,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH025,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH033,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH040,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH051,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH052,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH053,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH054,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH055,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH056,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH057,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH061,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH062,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH063,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH064,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH065,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH066,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CH070,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CY000,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ010,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ020,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ041,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ042,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ051,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ052,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ053,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ063,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ064,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ071,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ072,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+CZ080,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE111,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE112,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE113,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE114,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE115,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE116,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE117,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE118,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE119,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE11A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE11B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE11C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE11D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE121,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE122,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE123,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE124,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE125,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE126,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE127,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE128,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE129,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE12A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE12B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE12C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE131,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE132,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE133,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE134,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE135,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE136,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE137,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE138,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE139,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE13A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE141,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE142,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE143,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE144,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE145,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE146,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE147,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE148,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE149,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE214,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE215,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE216,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE217,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE218,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE219,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21H,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21I,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21J,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21K,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21L,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21M,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE21N,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE222,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE223,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE226,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE227,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE228,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE229,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE22A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE22B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE22C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE231,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE232,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE233,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE234,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE235,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE236,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE237,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE238,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE239,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE23A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE241,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE242,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE243,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE244,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE245,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE246,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE247,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE248,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE249,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE24A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE24B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE24C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE24D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE251,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE252,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE253,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE254,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE255,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE256,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE257,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE258,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE259,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE25A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE25B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE25C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE261,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE262,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE263,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE264,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE265,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE266,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE267,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE268,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE269,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE26A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE26B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE26C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE271,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE272,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE273,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE274,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE275,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE276,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE277,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE278,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE279,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE27A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE27B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE27C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE27D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE27E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE300,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE401,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE402,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE403,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE404,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE405,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE406,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE407,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE408,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE409,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40H,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE40I,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE501,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE502,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE600,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE711,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE712,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE713,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE714,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE715,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE716,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE717,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE718,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE719,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE71A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE71B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE71C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE71D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE71E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE721,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE722,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE723,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE724,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE725,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE731,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE732,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE733,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE734,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE735,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE736,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE737,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE803,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE804,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80J,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80K,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80L,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80M,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80N,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE80O,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE911,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE912,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE913,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE914,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE916,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE917,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE918,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE91A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE91B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE91C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE922,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE923,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE925,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE926,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE927,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE928,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE929,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE931,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE932,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE933,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE934,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE935,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE936,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE937,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE938,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE939,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE93A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE93B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE941,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE942,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE943,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE944,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE945,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE946,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE947,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE948,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE949,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DE94H,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA16,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA17,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA18,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA19,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA1F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA26,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA27,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA28,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA29,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA2A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA2B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA2C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA2D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA35,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA36,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA37,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA38,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA41,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA42,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA45,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA46,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA47,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA51,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA52,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA53,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA54,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA55,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA56,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA57,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA58,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA59,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA5A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA5B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEA5C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB17,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB18,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB1A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB1B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB1C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB1D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB25,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB35,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB36,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB37,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB38,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB39,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3H,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3I,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3J,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEB3K,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEC06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED2C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED2D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED2E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED2F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED41,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED42,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED45,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED51,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED52,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DED53,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE07,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE08,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE09,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE0A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE0B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE0C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE0D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEE0E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF07,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF08,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF09,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEF0F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG07,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG09,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0J,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0K,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0L,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0M,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0Q,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0R,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0S,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0T,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0U,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DEG0V,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK011,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK012,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK013,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK014,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK041,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK042,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+DK050,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE001,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE004,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE008,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE009,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EE00A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL301,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL302,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL303,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL304,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL305,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL306,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL307,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL412,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL413,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL421,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL422,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL431,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL432,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL433,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL434,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL511,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL512,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL513,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL514,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL515,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL521,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL522,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL523,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL524,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL525,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL526,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL527,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL531,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL532,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL533,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL541,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL542,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL543,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL611,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL612,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL613,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL621,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL622,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL623,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL624,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL631,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL632,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL633,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL641,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL642,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL643,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL644,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL645,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL651,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL652,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+EL653,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES111,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES112,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES113,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES114,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES120,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES130,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES220,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES230,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES241,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES242,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES243,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES300,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES412,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES413,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES414,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES415,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES416,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES417,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES418,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES419,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES421,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES422,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES423,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES424,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES425,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES431,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES432,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES511,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES512,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES513,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES514,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES521,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES522,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES523,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES531,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES532,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES533,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES611,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES612,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES613,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES614,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES615,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES616,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES617,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES618,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES620,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES630,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES640,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES703,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES704,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES705,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES706,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES707,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES708,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ES709,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI196,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI198,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI199,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI19A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI19B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1B1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1C1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1C2,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1C5,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1C6,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1C7,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1D5,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1D7,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1D8,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1D9,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1DA,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1DB,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI1DC,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FI200,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR101,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR102,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR103,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR104,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR105,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR106,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR107,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FR108,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRB06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRC24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRD11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRD12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRD13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRD21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRD22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRE11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRE12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRE21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRE22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRE23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRF34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRG01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRG02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRG03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRG04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRG05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRH01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRH02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRH03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRH04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRI34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ25,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ26,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ27,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRJ28,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK25,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK26,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK27,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRK28,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL03,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL04,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL05,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRL06,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRM01,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRM02,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRY10,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRY20,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRY30,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRY40,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+FRY50,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR023,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR024,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR025,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR026,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR027,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR028,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR033,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR034,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR035,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR036,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR037,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR050,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR061,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR062,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR063,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR064,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HR065,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU110,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU120,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU222,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU223,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU231,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU232,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU233,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU311,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU312,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU313,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU322,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+HU333,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE041,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE042,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE051,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE052,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE053,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE061,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE062,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IE063,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IS001,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+IS002,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC16,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC17,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC18,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC20,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC41,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC42,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC46,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC47,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC48,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC49,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC4A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC4B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC4C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITC4D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF35,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF45,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF46,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF47,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF48,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF51,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF52,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF61,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF62,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF63,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF64,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITF65,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG16,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG17,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG18,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG19,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG2D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG2E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG2F,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG2G,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITG2H,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH10,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH20,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH35,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH36,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH37,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH41,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH42,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH51,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH52,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH53,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH54,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH55,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH56,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH57,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH58,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITH59,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI15,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI16,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI17,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI18,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI19,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI1A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI35,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI41,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI42,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI43,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI44,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ITI45,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LI000,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT011,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT023,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT024,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT025,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT026,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT027,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT028,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LT029,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LU000,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV005,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV009,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV00A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV00B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+LV00C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+ME000,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK001,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK002,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK003,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK004,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK005,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK006,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK007,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MK008,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MT001,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+MT002,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL112,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL114,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL115,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL126,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL127,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL128,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL131,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL132,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL133,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL226,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL230,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL325,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL327,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL328,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL32A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL32B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL341,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL342,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL350,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL361,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL362,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL363,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL364,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL365,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL366,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL414,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL415,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL416,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL421,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL422,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NL423,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO020,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO060,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO071,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO072,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO073,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO081,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO083,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO084,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO085,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO092,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO093,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO094,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO0A1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO0A2,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO0A3,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO0B1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+NO0B2,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL214,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL217,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL218,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL219,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL21A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL227,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL228,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL229,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL22A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL22B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL22C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL414,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL415,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL416,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL417,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL418,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL424,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL426,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL427,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL428,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL431,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL432,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL514,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL515,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL516,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL517,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL518,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL523,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL524,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL613,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL616,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL617,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL618,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL619,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL621,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL622,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL623,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL633,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL634,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL636,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL637,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL638,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL711,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL712,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL713,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL714,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL715,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL721,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL722,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL811,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL812,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL814,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL815,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL821,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL822,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL823,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL824,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL841,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL842,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL843,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL911,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL912,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL913,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL921,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL922,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL923,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL924,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL925,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PL926,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT111,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT112,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT119,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT11A,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT11B,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT11C,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT11D,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT11E,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT150,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT191,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT192,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT193,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT194,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT195,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT196,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1A0,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1B0,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1C1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1C2,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1C3,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1C4,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1D1,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1D2,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT1D3,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT200,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+PT300,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS110,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS121,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS122,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS123,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS124,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS125,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS126,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS127,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS214,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS215,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS216,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS217,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS218,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS222,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS223,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS225,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS226,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS227,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS228,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+RS229,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE110,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE121,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE122,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE123,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE124,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE125,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE214,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE224,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE231,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE232,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE311,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE312,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE313,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE322,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SE332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI033,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI034,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI035,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI036,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI037,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI038,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI041,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI042,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI043,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SI044,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK010,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK021,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK022,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK023,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK031,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK032,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK041,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+SK042,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR100,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR211,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR212,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR213,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR221,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR222,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR310,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR321,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR322,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR323,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR331,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR332,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR333,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR334,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR411,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR412,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR413,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR421,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR422,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR423,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR424,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR425,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR510,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR521,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR522,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR611,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR612,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR613,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR621,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR622,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR631,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR632,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR633,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR711,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR712,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR713,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR714,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR715,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR721,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR722,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR723,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR811,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR812,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR813,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR821,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR822,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR823,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR831,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR832,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR833,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR834,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR901,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR902,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR903,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR904,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR905,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TR906,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRA24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB14,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB23,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRB24,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC11,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC12,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC13,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC21,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC22,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC31,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC32,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC33,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+TRC34,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK001,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK002,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK003,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK004,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK005,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK006,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline
+XK007,NUTS3,NUTS2024,1992,culture,ethnicity,no data,,,romania/ins_census1992_timeline

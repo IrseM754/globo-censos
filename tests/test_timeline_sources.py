@@ -665,10 +665,11 @@ import transform_susr_slovakia_census_timeline as sk_cen  # noqa: E402
 
 @pytest.mark.skipif(not sk_cen.have_raw(), reason="run download_susr_slovakia_census_timeline.py")
 def test_slovakia_censuses():
-    d = _check(_df(sk_cen), [2001, 2011], "slovensko/")
+    d = _check(_df(sk_cen), [1991, 2001, 2011], "slovensko/")            # 1991: shown at year 2000 (Q125)
     eth = d[(d["level"] == "NUTS0") & (d["variable"] == "ethnicity")]
     tot = eth.groupby("year")["value"].sum()
-    assert tot[2001] == 5379455 and tot[2011] == 5397036
+    assert tot[1991] == 5274335 and tot[2001] == 5379455 and tot[2011] == 5397036
+    assert d[d["year"] == 1991].groupby("variable")["region_id"].nunique().eq(13).all()   # country, 4 areas, 8 kraje
     e01 = eth[eth["year"] == 2001].set_index("category")["value"]
     assert e01["Slovenská"] == 4614854 and e01["Maďarská"] == 520528
     lau = d[d["level"] == "LAU"].groupby("year")["region_id"].nunique()

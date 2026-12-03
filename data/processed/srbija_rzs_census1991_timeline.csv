@@ -1,0 +1,162 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+RS,NUTS0,NUTS2024,1991,religion,religion,Православна,6347026.0,0.8179609413974046,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Католичка,496226.0,0.06395018487491126,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Протестантска,86894.0,0.011198299493618913,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Остале хришћанске,1381.0,0.0001779737565388602,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Исламска,224120.0,0.028883040054662815,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Јудаистичка,740.0,9.536609691437839e-05,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Остало,13982.0,0.0018019037392659981,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Нису верници (атеисти),159642.0,0.020573560058925938,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,Непознато,429560.0,0.05535873052775727,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,"Српски, српскохрватски, хрватскосрпски, хрватски",6847226.0,0.8824232679873668,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Албански,19004.0,0.0024491044672443874,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Бугарски,25408.0,0.0032744078248655756,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Влашки,71534.0,0.00921880861712587,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Мађарски,348320.0,0.044889079563805785,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Македонски,27171.0,0.003501611107108885,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Немачки,4246.0,0.0005471951993222306,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Ромски,78406.0,0.010104424587390205,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Румунски,45565.0,0.00587210298095088,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Руски,2072.0,0.0002670250713602595,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Русински,16095.0,0.00207421260788773,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Словачки,66144.0,0.008524182586898167,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Словеначки,7443.0,0.0009592025126131329,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Остали језици,158642.0,0.02044468695498759,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,Непознато,42295.0,0.005450687931072478,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Срби,6252405.0,0.7992546142395397,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Албанци,78281.0,0.01000678146365845,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Бугари,26698.0,0.003412846687149542,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Буњевци,21434.0,0.0027399414148012316,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Власи,17804.0,0.002275912893026086,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Југословени,320168.0,0.04092757128366524,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Мађари,343800.0,0.04394848644250553,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Македонци,45068.0,0.005761112236738915,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Муслимани,180222.0,0.02303805736952074,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Немци,5172.0,0.0006611447698680586,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Роми,94492.0,0.012079058699608005,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Румуни,42316.0,0.005409319814720953,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Руси,2473.0,0.00031612741993111156,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Русини,18052.0,0.002307615117103286,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Словаци,66772.0,0.008535568169688711,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Словенци,8001.0,0.0010227802211357961,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Украјинци,5042.0,0.0006445266685372684,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Хрвати,97344.0,0.012443634276495806,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Црногорци,118934.0,0.015203517412893984,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Остали,14800.0,0.0018919069207361308,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Нису се изјаснили,10718.0,0.0013700985389493141,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Регионална припадност,4841.0,0.0006188325272488925,srbija/rzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,Непознато,47958.0,0.006130545412477254,srbija/rzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,srbija/rzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,srbija/rzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,religion,religion,no data,,,srbija/rzs_census1991_timeline

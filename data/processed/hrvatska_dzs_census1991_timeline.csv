@@ -1,0 +1,129 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Hrvati,3736356.0,0.780967609444711,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Albanci,12032.0,0.002514910858825755,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Austrijanci,214.0,4.4729963745737327e-05,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Bugari,458.0,9.573048315676494e-05,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Crnogorci,9724.0,0.002032496109642756,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Česi,13086.0,0.00273521638119962,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Mađari,22355.0,0.00467260906325214,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Makedonci,6280.0,0.001312636319267432,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Nijemci,2635.0,0.0005507638059346629,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Poljaci,679.0,0.00014192357655773666,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Romi,6695.0,0.001399379005970614,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Rumunji,810.0,0.00016930500296283754,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Rusi,706.0,0.0001475670766564979,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Rusini,3253.0,0.0006799372526396426,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Slovaci,5606.0,0.0011717578353205769,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Slovenci,22376.0,0.004676998452217843,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Srbi,581663.0,0.121578340664658,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Talijani,21303.0,0.004452721577922628,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Turci,320.0,6.688592709642965e-05,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Ukrajinci,2494.0,0.0005212921943077986,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Vlasi,22.0,4.598407487879538e-06,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Židovi,600.0,0.0001254111133058056,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Ostali,152803.0,0.031938657244111684,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Regionalna pripadnost,45493.0,0.009508879629368356,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Ne izjašnjavaju se,73376.0,0.015336943083211318,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,Nepoznato,62926.0,0.013152699526468538,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Hrvatski,3922725.0,0.8199221824041938,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Hrvatsko-srpski,166837.0,0.03487202318433448,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Albanski,12735.0,0.002661850879915724,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Bosanski,6933.0,0.0014491254142485837,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Bugarski,355.0,7.420157537260164e-05,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Crnogorski,528.0,0.00011036177970910892,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Češki,10378.0,0.0021691942231460842,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Mađarski,19684.0,0.004114320590519129,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Makedonski,5462.0,0.0011416591681271836,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Njemački,3586.0,0.0007495404205243647,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Poljski,627.0,0.00013105461340456686,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Romski,7657.0,0.0016004548243042558,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Rumunjski,2118.0,0.00044270122996949374,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Ruski,746.0,0.00015592781754355161,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Rusinski,2845.0,0.0005946576955916949,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Slovački,5265.0,0.001100482519258444,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Slovenski,19341.0,0.004042627237412643,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Srpski,207300.0,0.043329539647155836,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Srpsko-hrvatski,288578.0,0.060318147092604614,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Talijanski,26580.0,0.005555712319447187,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Turski,492.0,0.0001028371129107606,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Ukrajinski,1430.0,0.00029889648671217,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Vlaški,129.0,2.69633893607482e-05,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Hebrejski,23.0,4.807426010055881e-06,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Ostali jezici,7496.0,0.0015668028422338646,hrvatska/dzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,Nepoznato,64415.0,0.013463928105989112,hrvatska/dzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,hrvatska/dzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,hrvatska/dzs_census1991_timeline

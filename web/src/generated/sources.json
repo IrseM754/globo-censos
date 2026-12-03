@@ -314,6 +314,29 @@
    ]
   },
   {
+   "source_id": "bih/fzs_census1991_timeline",
+   "title": "FZS — 1991 census of Bosnia and Herzegovina, bulletin 233 \"Etnička obilježja stanovništva\" (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "no licence or reuse statement found on fzs.ba; treated as unclear (CLAUDE.md): figures shown citing the source, raw files not versioned (regenerate with pipeline/download_fzs_bih_census1991_timeline.py). The bulletin asks users to cite the source.",
+   "reference": "census of 31 March 1991, Republic of Bosnia and Herzegovina (whole country).",
+   "url": "https://fzs.ba/wp-content/uploads/2016/06/Etnicka-obiljezja-stanovnistva-bilten-233.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "canada/census2021_profile",
    "title": "Statistics Canada — Census Profile, 2021 Census of Population (census divisions; Canada, provinces and territories)",
    "downloaded": "2026-11-18, by hand in a web browser by the project owner. The page sits behind a Cloudflare challenge that rejects automated clients, so there is no download script; to refresh it, repeat the manual download and replace the zip (see QUESTIONS.md, Q6).",
@@ -369,6 +392,32 @@
    ],
    "boundary_versions": [
     "CA2021"
+   ]
+  },
+  {
+   "source_id": "cesko/czso_census1991_timeline",
+   "title": "ČSÚ — Population and Housing Census 1991 (SLDB 1991): tables of the source work for the Czech Republic (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu (ČSÚ terms of use: free re-use with the source cited). Source to cite: Czech Statistical Office (ČSÚ), Population and Housing Census 1991.",
+   "reference": "census moment, midnight 2/3 March 1991; permanently resident population; okresy of 1991.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
    ]
   },
   {
@@ -541,6 +590,26 @@
    ],
    "years": [
     "2023"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "cyprus/cystat_census1992_timeline",
+   "title": "CYSTAT — Census of Population 1992 (Cyprus), from the comparative tables of the 2001 census volume (timeline)",
+   "reference": "census of 1 October 1992, enumerated population of the area under the effective control of the Government of the Republic of Cyprus (602 025 persons). Reference year 1992.",
+   "licence": "Volume I states \"Copyright: 2004, Republic of Cyprus ... Quotations are permitted on the condition that the source is stated\"; no open licence, treated as unclear (QUESTIONS.md Q36): raw file not versioned (already in .gitignore with the 2001 source); figures shown citing CYSTAT.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_group",
+    "culture/ethnicity_cypriot_citizens"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1992"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -1149,6 +1218,30 @@
    ]
   },
   {
+   "source_id": "ellada/elstat_census1991_timeline",
+   "title": "ELSTAT — 1991 Population Census, population by citizenship (timeline)",
+   "reference": "census of 17 March 1991, de facto (πραγματικός) population, 10 259 900 persons; reference year 1991 (the last census up to 2000: what Greece shows at the first step of the timeline).",
+   "downloaded": "2026-12-03",
+   "licence": "ELSTAT \"Copyright and reuse of data\" (https://www.statistics.gr/en/pneumatika-diakaiomata-kai-epanachresimopoiese-stoicheion): the statistical data published on ELSTAT's website can be reused, for commercial and non-commercial purposes, without payment or written licence, provided the source is indicated and any modification of the data or text, including translation, is stated clearly to the end user, together with the fact that ELSTAT bears no responsibility for the result of the modification. The map shows the tables re-arranged (both sexes only, nomoi summed into NUTS 2 / NUTS 3 regions) and the category names translated into English by this project. Raw files are versioned.",
+   "url": "https://www.statistics.gr/el/statistics/-/publication/SAM03/1991",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/citizenship_group"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "ellada/elstat_census2001_timeline",
    "title": "ELSTAT — 2001 Population and Housing Census, demographic characteristics (timeline)",
    "reference": "census of 18 March 2001, resident (μόνιμος) population; reference year 2001.",
@@ -1193,6 +1286,30 @@
     "2011"
    ],
    "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "eslovenia/surs_census1991_timeline",
+   "title": "SURS — Census 1991 figures republished on SiStat (ethnic affiliation, religion, mother tongue) (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "SURS data are published under Creative Commons Attribution 4.0 International (CC BY 4.0), as for the other SiStat sources of this project (see data/raw/eslovenia/surs_census2002/SOURCE.md). Source to cite: Statistical Office of the Republic of Slovenia.",
+   "reference": "census of 31 March 1991 (year \"1991\" of the comparison tables). The municipal table gives the 1991 census by the 192 municipalities of the 2002 census.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "LAU2024",
     "NUTS2024"
    ]
   },
@@ -1380,7 +1497,7 @@
    "title": "INE (Spain) — Padrón municipal, main series since 1998: nationality and country of birth (timeline, 1 Jan 2000)",
    "downloaded": "2026-12-03",
    "url": "https://www.ine.es/jaxi/files/_px/es/px/t20/e245/p08/l0/04004.px",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1604,6 +1721,28 @@
    ]
   },
   {
+   "source_id": "europa/eurostat_migr_pop1ctz_y2000_timeline",
+   "title": "Eurostat — migr_pop1ctz: Population on 1 January by age group, sex and citizenship, 1 January 2000 (IT, PT, MT)",
+   "downloaded": "2026-12-03 (dataset last updated by Eurostat 2026-11-26T23:00:00+0100)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw file versioned.",
+   "reference": "1 January 2000; figures transmitted to Eurostat by the national statistical institutes (ISTAT, INE, NSO), national level only, whole population (age TOTAL, sex T).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/citizenship_group"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "europa/eurostat_migr_pop3ctb",
    "title": "Eurostat — migr_pop3ctb: Population on 1 January by age group, sex and country of birth",
    "downloaded": "2026-11-26 (dataset last updated by Eurostat 2026-11-26T11:00:00+0100)",
@@ -1721,7 +1860,7 @@
    "downloaded": "2026-12-03",
    "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, recensement de la population 1999, exploitation complémentaire.",
    "reference": "8 March 1999 (census day).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1980,6 +2119,26 @@
    ],
    "boundary_versions": [
     "GGISL2021"
+   ]
+  },
+  {
+   "source_id": "hrvatska/dzs_census1991_timeline",
+   "title": "DZS — Census 2011 summary tables: population by ethnicity (1971-2011) and by mother tongue (1991-2011); 1991 columns (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "DZS asks users to state the source (as ../dzs_census2021/SOURCE.md). Source: Croatian Bureau of Statistics (DZS), Census of Population, Households and Dwellings 2011 (comparison with earlier censuses).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
    ]
   },
   {
@@ -2460,6 +2619,31 @@
    ]
   },
   {
+   "source_id": "liechtenstein/statistik_timeline",
+   "title": "Amt für Statistik Liechtenstein — year 2000 from the time-series sheets (timeline)",
+   "licence": "CC BY 4.0 (sheet \"Metadaten\", \"Nutzungsbedingungen\", of both workbooks); source: Amt für Statistik Liechtenstein. The raw files are versioned in their own folders.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_group",
+    "culture/country_of_birth_group",
+    "language/main_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "lietuva/lsd_census2021",
    "title": "Statistics Lithuania (State Data Agency) — Population and Housing Census 2021",
    "downloaded": "2026-11-20",
@@ -2636,6 +2820,27 @@
    ]
   },
   {
+   "source_id": "magyarorszag/ksh_census1990_timeline",
+   "title": "KSH — Population Census 2011, regional data: mother tongue and nationality 1930-2011; rows of the 1990 census (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "https://www.ksh.hu/copyright_eng (HCSO terms of use: all content of ksh.hu, including tables, is free to use with the source cited). Source to cite: Hungarian Central Statistical Office, Population Census 2011.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "1990"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "magyarorszag/ksh_census2001_2011_timeline",
    "title": "KSH — Population Census 2011, regional data: population by country of citizenship, 2001 and 2011 (timeline)",
    "downloaded": "2026-12-03",
@@ -2806,6 +3011,26 @@
    ],
    "boundary_versions": [
     "MDADM2024"
+   ]
+  },
+  {
+   "source_id": "monaco/census2000_timeline",
+   "title": "Principauté de Monaco — general population census of 2000, residents by nationality (timeline)",
+   "downloaded": "2026-12-03",
+   "reference": "general population census of 2000 (32 020 residents counted; the report gives no census day). Reference year 2000.",
+   "licence": "no reuse licence; the terms of the Government / IMSEE sites do not allow redistribution. Shown citing the source as for IMSEE's 2025 figures (QUESTIONS.md Q42 = B). Raw file not versioned (.gitignore); regenerate with pipeline/download_monaco_census2000_timeline.py.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "MCADM2017"
    ]
   },
   {
@@ -3319,6 +3544,27 @@
    ]
   },
   {
+   "source_id": "romania/ins_census1992_timeline",
+   "title": "INS — Population and Housing Census 1992: ethnicity by county (timeline)",
+   "downloaded": "2026-12-02 (the workbook); 1992 rows first read on 2026-12-03.",
+   "licence": "no reuse licence found; treated as unclear (CLAUDE.md): figures shown citing the source, the raw workbook is not versioned.",
+   "reference": "7 January 1992 (census moment).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "1992"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "romania/ins_census2002_timeline",
    "title": "INS — Population and Housing Census 2002 (RPL 2002): ethnicity by county (timeline)",
    "downloaded": "2026-12-02",
@@ -3598,6 +3844,7 @@
     "NUTS3"
    ],
    "years": [
+    "1991",
     "2001",
     "2011"
    ],
@@ -3625,6 +3872,28 @@
    ],
    "years": [
     "2025"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "srbija/rzs_census1991_timeline",
+   "title": "SORS — 2011 Census book 4 \"Religion, mother tongue and ethnicity\": comparison tables with the 1991 census (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "SORS terms of use (https://www.stat.gov.rs/en-us/copyright/): data \"may be downloaded, reproduced, distributed, shared, and used for commercial and non-commercial purposes (unless otherwise indicated), provided that any changes to the data are clearly indicated\" and SORS is cited. Changes made by this project: reshaping to a common table and computing shares. Source to cite: Statistical Office of the Republic of Serbia, 2011 Census of Population, Households and Dwellings (comparative overview of earlier censuses).",
+   "url": "https://publikacije.stat.gov.rs/G2013/Pdf/G20134002.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity",
+    "language/mother_tongue",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1991"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -4101,7 +4370,7 @@
    "licence": "Open Government Licence v3.0 (Nomis: free for publication). Source to cite: Office for National Statistics, 1991 Census, via Nomis (Crown copyright). Raw files versioned.",
    "reference": "census day 21 April 1991 (all residents).",
    "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_520_1.data.csv?date=latest&geography=2092957698TYPE499&measures=20100&select=date,geography_code,geography_name,cell,cell_name,measures,obs_value,obs_status_name,record_offset,record_count",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/country_of_birth",
     "culture/ethnicity"

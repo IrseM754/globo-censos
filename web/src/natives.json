@@ -236,6 +236,28 @@
    ]
   }
  },
+ "cesko/czso_census1991_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Státní občanství ČR"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Narození v ČR celkem"
+   ],
+   "neutral": [
+    "Místo narození nezjištěno"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "cesko/czso_census2001_timeline": {
   "citizenship": {
    "foreign_only": false,
@@ -285,6 +307,19 @@
     "Državljanstvo Crne Gore i strane države"
    ],
    "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "cyprus/cystat_census1992_timeline": {
+  "citizenship_group": {
+   "foreign_only": false,
+   "native": [
+    "Cypriots"
+   ],
+   "neutral": [
+    "Not published (not in the citizenship rows)"
+   ],
    "partly_native": [],
    "unranked": []
   }
@@ -707,6 +742,32 @@
    "unranked": []
   }
  },
+ "ellada/elstat_census1991_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Ελληνική",
+    "Ελληνική και ΗΠΑ",
+    "Ελληνική και άλλη (εκτός ΗΠΑ)"
+   ],
+   "neutral": [
+    "Χωρίς Υπηκοότητα"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_group": {
+   "foreign_only": false,
+   "native": [
+    "Ελληνική (1)"
+   ],
+   "neutral": [
+    "Χωρίς υπηκοότητα"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "ellada/elstat_census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1005,6 +1066,28 @@
    "neutral": [
     "Unknown"
    ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "europa/eurostat_migr_pop1ctz_y2000_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [
+    "Not published (total minus the published citizenships)"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "citizenship_group": {
+   "foreign_only": false,
+   "native": [
+    "Reporting country"
+   ],
+   "neutral": [],
    "partly_native": [],
    "unranked": []
   }
@@ -1573,6 +1656,28 @@
    "unranked": []
   }
  },
+ "liechtenstein/statistik_timeline": {
+  "citizenship_group": {
+   "foreign_only": false,
+   "native": [
+    "Liechtenstein"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth_group": {
+   "foreign_only": false,
+   "native": [
+    "Liechtenstein"
+   ],
+   "neutral": [
+    "Ohne Angabe"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "lietuva/lsd_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1728,6 +1833,17 @@
     "born in the country with both parents also born in the country",
     "born in the country with one parent born in another country",
     "born in the country with both parents born in another country"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "monaco/census2000_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Monégasque"
    ],
    "neutral": [],
    "partly_native": [],

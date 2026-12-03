@@ -1,12 +1,13 @@
-"""Slovak censuses 2001 and 2011 (ŠÚ SR, STATdata census cubes; download_susr_slovakia_census_timeline.py) -> common
-format, for the timeline (QUESTIONS.md Q84).
+"""Slovak censuses 1991, 2001 and 2011 (ŠÚ SR, STATdata census cubes; download_susr_slovakia_census_timeline.py) ->
+common format, for the timeline (QUESTIONS.md Q84; 1991 = the last census up to 2000, shown by the timeline at its
+first position, Q125: the cubes give 1991 for the country, the NUTS 2 areas and the kraje in the current division).
 
 Reads   data/raw/slovensko/susr_census_timeline/om780{4,5,6,7}rr_SK.zip
 Writes  data/processed/slovensko_susr_census_timeline.parquet (parquet: the LAU "no data" rows of all Europe make a
         CSV of ~100 MB) and the .labels_en.json sidecar
 
 Cubes (indicator U_OM_0103 "Stav obyvateľstva k rozhodujúcemu okamihu sčítania", persons; sex = total, age = total;
-years 2001 and 2011; the census moments were 26 May 2001 and 21 May 2011):
+years 1991, 2001 and 2011; the census moments were 3 March 1991, 26 May 2001 and 21 May 2011):
   om7806rr  národnosť             -> culture/ethnicity
   om7804rr  materinský jazyk      -> language/mother_tongue
   om7805rr  náboženské vyznanie   -> religion/religion
@@ -58,7 +59,7 @@ SOURCE_ID = "slovensko/susr_census_timeline"
 RAW = schema.RAW_DIR / "slovensko" / "susr_census_timeline"
 OUT = schema.PROCESSED_DIR / "slovensko_susr_census_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "slovensko_susr_census_timeline.labels_en.json"
-YEARS = (2001, 2011)
+YEARS = (1991, 2001, 2011)   # 1991 (census of 3 March 1991) = what the timeline shows at year 2000 (Q125)
 INDICATOR, UNIT, TOTAL = "U_OM_0103", "UNIT_PERS", "TOTAL"
 # cube: (category dimension, layer, variable)
 CUBES = {

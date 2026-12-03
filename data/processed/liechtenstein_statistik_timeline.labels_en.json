@@ -1,0 +1,58 @@
+{
+ "citizenship_group": {
+  "Drittstaaten": "Third countries",
+  "EWR": "EEA countries",
+  "Liechtenstein": "Liechtenstein",
+  "Schweiz": "Switzerland"
+ },
+ "country_of_birth_group": {
+  "Ausland": "Abroad",
+  "Liechtenstein": "Liechtenstein",
+  "Ohne Angabe": "Not stated"
+ },
+ "main_language": {
+  "Afrikanische Sprachen": "African languages",
+  "Albanisch": "Albanian",
+  "Arabisch": "Arabic",
+  "Bulgarisch": "Bulgarian",
+  "Deutsch": "German",
+  "Dänisch": "Danish",
+  "Englisch": "English",
+  "Finnisch": "Finnish",
+  "Französisch": "French",
+  "Griechisch": "Greek",
+  "Indoarische und drawidische Sprachen": "Indo-Aryan and Dravidian languages",
+  "Italienisch": "Italian",
+  "Mazedonisch": "Macedonian",
+  "Niederländisch": "Dutch",
+  "Ostasiatische Sprachen": "East Asian languages",
+  "Polnisch": "Polish",
+  "Portugiesisch": "Portuguese",
+  "Rumänisch": "Romanian",
+  "Russisch": "Russian",
+  "Rätoromanisch": "Romansh",
+  "Schwedisch": "Swedish",
+  "Serbisch und Kroatisch": "Serbian and Croatian",
+  "Slowakisch": "Slovak",
+  "Slowenisch": "Slovenian",
+  "Spanisch": "Spanish",
+  "Tschechisch": "Czech",
+  "Türkisch": "Turkish",
+  "Ungarisch": "Hungarian",
+  "Westasiatische Sprachen": "West Asian languages",
+  "Übrige Sprachen": "Other languages",
+  "Übrige nordeuropäische Sprachen": "Other Northern European languages",
+  "Übrige osteuropäische Sprachen": "Other Eastern European languages",
+  "Übrige westeuropäische Sprachen": "Other Western European languages"
+ },
+ "religion": {
+  "Andere Religionen": "Other religions",
+  "Andere christliche Kirchen": "Other Christian churches",
+  "Christlich-orthodox": "Christian Orthodox",
+  "Islamisch": "Islamic",
+  "Keine Zugehörigkeit": "No religious affiliation",
+  "Ohne Angabe": "Not stated",
+  "Protestantisch": "Protestant",
+  "Römisch-katholisch": "Roman Catholic"
+ }
+}

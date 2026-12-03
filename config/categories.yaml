@@ -1569,6 +1569,484 @@ bih/bhas_census2013:
   - en: Serbian
     original: Srpska
     status: ok
+bih/fzs_census1991_timeline:
+  ethnicity:
+  - en: Albanians
+    original: ALBANCI
+    status: ok
+  - en: Albanians - Yugoslavs
+    original: ALBANCI - JUGOSLOVENI
+    status: ok
+  - en: Albanians - Muslims
+    original: ALBANCI - MUSLIMANI
+    status: ok
+  - en: Albanians - Roma
+    original: ALBANCI - ROMI
+    status: ok
+  - en: Austrians
+    original: AUSTRIJANCI
+    status: ok
+  - en: Bosnians
+    original: BOSANCI
+    status: ok
+  - en: Bosnians - Herzegovinians
+    original: BOSANCI - HERCEGOVCI
+    status: ok
+  - en: Bosnians - Croats
+    original: BOSANCI - HRVATI
+    status: ok
+  - en: Bosnians - Catholics
+    original: BOSANCI - KATOLICI
+    status: ok
+  - en: Bosnians - Muslims
+    original: BOSANCI - MUSLIMANI
+    status: ok
+  - en: Bosnians - Serbs
+    original: BOSANCI - SRBI
+    status: ok
+  - en: Bosniaks
+    original: BOŠNJACI
+    status: ok
+  - en: Bosniaks - Croats
+    original: BOŠNJACI - HRVATI
+    status: ok
+  - en: Bosniaks - Yugoslavs
+    original: BOŠNJACI - JUGOSLOVENI
+    status: ok
+  - en: Bosniaks - Muslims
+    original: BOŠNJACI - MUSLIMANI
+    status: ok
+  - en: Bosniaks - Serbs
+    original: BOŠNJACI - SRBI
+    status: ok
+  - en: Bulgarians
+    original: BUGARI
+    status: ok
+  - en: Montenegrins
+    original: CRNOGORCI
+    status: ok
+  - en: Montenegrins - Yugoslavs
+    original: CRNOGORCI - JUGOSLOVENI
+    status: ok
+  - en: Montenegrins - Muslims
+    original: CRNOGORCI - MUSLIMANI
+    status: ok
+  - en: Gorani
+    original: GORANCI
+    status: ok
+  - en: Greeks
+    original: GRCI
+    status: ok
+  - en: Herzegovinians
+    original: HERCEGOVCI
+    status: ok
+  - en: Herzegovinians - Bosnians
+    original: HERCEGOVCI - BOSANCI
+    status: ok
+  - en: Croats
+    original: HRVATI
+    status: ok
+  - en: Croats - Bosnians
+    original: HRVATI - BOSANCI
+    status: ok
+  - en: Croats - Bosniaks
+    original: HRVATI - BOŠNJACI
+    status: ok
+  - en: Croats - Yugoslavs
+    original: HRVATI - JUGOSLOVENI
+    status: ok
+  - en: Croats - Slovenes
+    original: HRVATI - SLOVENCI
+    status: ok
+  - en: Croats - Serbs
+    original: HRVATI - SRBI
+    status: ok
+  - en: Islamic (answer given as ethnic affiliation)
+    original: ISLAMSKA
+    status: ok
+  - en: Italians
+    original: ITALIJANI
+    status: ok
+  - en: Jews
+    original: JEVREJI
+    status: ok
+  - en: Yugoslavs
+    original: JUGOSLOVENI
+    status: ok
+  - en: Yugoslavs - Bosnians
+    original: JUGOSLOVENI - BOSANCI
+    status: ok
+  - en: Yugoslavs - Bosniaks
+    original: JUGOSLOVENI - BOŠNJACI
+    status: ok
+  - en: Yugoslavs - Montenegrins
+    original: JUGOSLOVENI - CRNOGORCI
+    status: ok
+  - en: Yugoslavs - Croats
+    original: JUGOSLOVENI - HRVATI
+    status: ok
+  - en: Yugoslavs - Muslims
+    original: JUGOSLOVENI - MUSLIMANI
+    status: ok
+  - en: Yugoslavs - Serbs
+    original: JUGOSLOVENI - SRBI
+    status: ok
+  - en: Catholic (answer given as ethnic affiliation)
+    original: KATOLIČKA
+    status: ok
+  - en: Krajina people
+    original: KRAJIŠNICI
+    status: ok
+  - en: Macedonians
+    original: MAKEDONCI
+    status: ok
+  - en: Hungarians
+    original: MAĐARI
+    status: ok
+  - en: Muslims
+    original: MUSLIMANI
+    status: ok
+  - en: Muslims - Albanians
+    original: MUSLIMANI - ALBANCI
+    status: ok
+  - en: Muslims - Bosnians
+    original: MUSLIMANI - BOSANCI
+    status: ok
+  - en: Muslims - Bosniaks
+    original: MUSLIMANI - BOŠNJACI
+    status: ok
+  - en: Muslims - Croats
+    original: MUSLIMANI - HRVATI
+    status: ok
+  - en: Muslims - Yugoslavs
+    original: MUSLIMANI - JUGOSLOVENI
+    status: ok
+  - en: Unknown
+    original: NEPOZNATO
+    status: ok
+  - en: Germans
+    original: NIJEMCI
+    status: ok
+  - en: Did not declare
+    original: NISU SE IZJASNILI
+    status: ok
+  - en: Other regional affiliations
+    original: OSTALE REGIONALNE PRIPADNOSTI
+    status: ok
+  - en: Others
+    original: OSTALI
+    status: ok
+  - en: Poles
+    original: POLJACI
+    status: ok
+  - en: Orthodox (answer given as ethnic affiliation)
+    original: PRAVOSLAVNA
+    status: ok
+  - en: Roma
+    original: ROMI
+    status: ok
+  - en: Roma - Muslims
+    original: ROMI - MUSLIMANI
+    status: ok
+  - en: Romanians
+    original: RUMUNI
+    status: ok
+  - en: Russians
+    original: RUSI
+    status: ok
+  - en: Ruthenians
+    original: RUSINI
+    status: ok
+  - en: Slovaks
+    original: SLOVACI
+    status: ok
+  - en: Slovenes
+    original: SLOVENCI
+    status: ok
+  - en: Serbs
+    original: SRBI
+    status: ok
+  - en: Serbs - Bosnians
+    original: SRBI - BOSANCI
+    status: ok
+  - en: Serbs - Bosniaks
+    original: SRBI - BOŠNJACI
+    status: ok
+  - en: Serbs - Croats
+    original: SRBI - HRVATI
+    status: ok
+  - en: Serbs - Yugoslavs
+    original: SRBI - JUGOSLOVENI
+    status: ok
+  - en: Serbs Montenegrins
+    original: SRBI CRNOGORCI
+    status: ok
+  - en: Turks
+    original: TURCI
+    status: ok
+  - en: Ukrainians
+    original: UKRAJINCI
+    status: ok
+  - en: Vlachs
+    original: VLASI
+    status: ok
+  - en: Czechs
+    original: ČESI
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: ALBANSKI
+    status: ok
+  - en: Bosnian
+    original: BOSANSKI
+    status: ok
+  - en: Bosnian-Herzegovinian
+    original: BOSANSKOHERCEGOVAČKI
+    status: ok
+  - en: Bosnian-Croatian
+    original: BOSANSKOHRVATSKI
+    status: ok
+  - en: Bosnian-Croato-Serbian
+    original: BOSANSKOHRVATSKOSRPSKI
+    status: ok
+  - en: Bosnian-Yugoslav
+    original: BOSANSKOJUGOSLOVENSKI
+    status: ok
+  - en: Bosnian-Muslim
+    original: BOSANSKOMUSLIMANSKI
+    status: ok
+  - en: Bosnian-Romani
+    original: BOSANSKOROMSKI
+    status: ok
+  - en: Bosnian-Serbian
+    original: BOSANSKOSRPSKI
+    status: ok
+  - en: Bosnian-Serbo-Croatian
+    original: BOSANSKOSRPSKOHRVATSKI
+    status: ok
+  - en: Bosniak
+    original: BOŠNJAČKI
+    status: ok
+  - en: Bosniak-Serbo-Croatian
+    original: BOŠNJAČKOSRPSKOHRVATSKI
+    status: ok
+  - en: Bulgarian
+    original: BUGARSKI
+    status: ok
+  - en: Montenegrin
+    original: CRNOGORSKI
+    status: ok
+  - en: Dalmatian
+    original: DALMATINSKI
+    status: ok
+  - en: Greek
+    original: GRČKI
+    status: ok
+  - en: Herzeg-Bosnian - Croato-Serbian
+    original: HERCEGBOSANSKI - HRVATSKOSRPSKI
+    status: ok
+  - en: Herzegovinian-Bosnian
+    original: HERCEGOVAČKOBOSANSKI
+    status: ok
+  - en: Croatian
+    original: HRVATSKI
+    status: ok
+  - en: Croatian-Bosnian
+    original: HRVATSKOBOSANSKI
+    status: ok
+  - en: Croatian-Bosnian - Serbian
+    original: HRVATSKOBOSANSKI-SRPSKI
+    status: ok
+  - en: Croato-Serbian
+    original: HRVATSKOSRPSKI
+    status: ok
+  - en: Croato-Serbian and Serbo-Croatian
+    original: HRVATSKOSRPSKI I SRPSKOHRVATSKI
+    status: ok
+  - en: Islamic (answer given as language)
+    original: ISLAMSKI
+    status: ok
+  - en: Italian
+    original: ITALIJANSKI
+    status: ok
+  - en: Jewish
+    original: JEVREJSKI
+    status: ok
+  - en: Yugoslav
+    original: JUGOSLOVENSKI
+    status: ok
+  - en: Catholic (answer given as language)
+    original: KATOLIČKI
+    status: ok
+  - en: Krajina speech
+    original: KRAJIŠKI
+    status: ok
+  - en: Macedonian
+    original: MAKEDONSKI
+    status: ok
+  - en: Hungarian
+    original: MAĐARSKI
+    status: ok
+  - en: Muslim (answer given as language)
+    original: MUSLIMANSKI
+    status: ok
+  - en: Undetermined
+    original: NEODREĐENO
+    status: ok
+  - en: Unknown
+    original: NEPOZNATO
+    status: ok
+  - en: German
+    original: NJEMAČKI
+    status: ok
+  - en: Others
+    original: OSTALI
+    status: ok
+  - en: Polish
+    original: POLJSKI
+    status: ok
+  - en: Orthodox (answer given as language)
+    original: PRAVOSLAVNI
+    status: ok
+  - en: Romani
+    original: ROMSKI
+    status: ok
+  - en: Romani Bosnian
+    original: ROMSKI BOSANSKI
+    status: ok
+  - en: Romanian
+    original: RUMUNSKI
+    status: ok
+  - en: Ruthenian
+    original: RUSINSKI
+    status: ok
+  - en: Russian
+    original: RUSKI
+    status: ok
+  - en: Sandžak speech
+    original: SANDŽAČKI
+    status: ok
+  - en: Slovak
+    original: SLOVAČKI
+    status: ok
+  - en: Slovenian
+    original: SLOVENAČKI
+    status: ok
+  - en: Slovenian-Croatian
+    original: SLOVENSKOHRVATSKI
+    status: ok
+  - en: Serbian
+    original: SRPSKI
+    status: ok
+  - en: Serbian-Herzegovinian
+    original: SRPSKOHERCEGOVAČKI
+    status: ok
+  - en: Serbo-Croatian
+    original: SRPSKOHRVATSKI
+    status: ok
+  - en: Serbo-Croatian and Croato-Serbian
+    original: SRPSKOHRVATSKI I HRVATSKOSRPSKI
+    status: ok
+  - en: Serbo-Croatian - Croato-Serbian - Bosnian
+    original: SRPSKOHRVATSKI-HRVATSKOSRPSKI-BOSANSKI
+    status: ok
+  - en: Turkish
+    original: TURSKI
+    status: ok
+  - en: Ukrainian
+    original: UKRAJINSKI
+    status: ok
+  - en: Czech
+    original: ČEŠKI
+    status: ok
+  religion:
+  - en: Atheists
+    original: ATEISTI
+    status: ok
+  - en: Bosnian Catholics
+    original: BOSANSKI KATOLICI
+    status: ok
+  - en: Greek Catholic
+    original: GRKOKATOLIČKA
+    status: ok
+  - en: Croatian (answer given as religion)
+    original: HRVATSKA
+    status: ok
+  - en: Islamic
+    original: ISLAMSKA
+    status: ok
+  - en: Islamic Community
+    original: ISLAMSKA ZAJEDNICA
+    status: ok
+  - en: Islamic-Catholic
+    original: ISLAMSKOKATOLIČKA
+    status: ok
+  - en: Judaic
+    original: JUDAISTIČKA
+    status: ok
+  - en: Catholics Croats
+    original: KATOLICI HRVATI
+    status: ok
+  - en: Catholics Muslims
+    original: KATOLICI MUSLIMANI
+    status: ok
+  - en: Catholic
+    original: KATOLIČKA
+    status: ok
+  - en: Catholic-Orthodox
+    original: KATOLIČKOPRAVOSLAVNA
+    status: ok
+  - en: Macedonian (answer given as religion)
+    original: MAKEDONSKA
+    status: ok
+  - en: Undeclared
+    original: NEOPREDIJELJENI
+    status: ok
+  - en: Unknown
+    original: NEPOZNATO
+    status: ok
+  - en: Other religions
+    original: OSTALE VJEROISPOVIJESTI
+    status: ok
+  - en: Orthodox Serbs
+    original: PRAVOSLAVCI SRBI
+    status: ok
+  - en: Orthodox
+    original: PRAVOSLAVNA
+    status: ok
+  - en: Orthodox-Islamic
+    original: PRAVOSLAVNOISLAMSKA
+    status: ok
+  - en: Orthodox-Catholic
+    original: PRAVOSLAVNOKATOLIČKA
+    status: ok
+  - en: Members of pro-oriental cults
+    original: PRIPADNICI PROORIJENTALNIH KULTOVA
+    status: ok
+  - en: Protestant
+    original: PROTESTANTSKA
+    status: ok
+  - en: Roman Catholic
+    original: RIMOKATOLIČKA
+    status: ok
+  - en: Romanian (answer given as religion)
+    original: RUMUNSKA
+    status: ok
+  - en: Free Catholic
+    original: SLOBODNA KATOLIČKA
+    status: ok
+  - en: Serbian (answer given as religion)
+    original: SRPSKA
+    status: ok
+  - en: Old Catholic
+    original: STAROKATOLIČKA
+    status: ok
+  - en: Believers who belong to no religion
+    original: VJERNICI KOJI NE PRIPADAJU NIJEDNOJ VJEROISPOVIJESTI
+    status: ok
+  - en: Zidra
+    original: ZIDRA
+    status: ok
 canada/census2021_profile:
   citizenship:
   - en: Canadian citizens
@@ -6226,6 +6704,204 @@ canada/census_timeline:
   - en: Arab/West Asian
     original: Arab/West Asian
     status: ok
+cesko/czso_census1991_timeline:
+  citizenship:
+  - en: Foreign citizenship and stateless
+    original: Cizí státní příslušnost a bez stát. příslušnosti
+    status: ok
+  - en: Citizenship of the Slovak Republic
+    original: Státní občanství SR
+    status: ok
+  - en: Citizenship of the Czech Republic
+    original: Státní občanství ČR
+    status: ok
+  country_of_birth:
+  - en: Place of birth not identified
+    original: Místo narození nezjištěno
+    status: ok
+  - en: Born in the Slovak Republic
+    original: Narození v SR celkem
+    status: ok
+  - en: Born abroad
+    original: Narození v cizině
+    status: ok
+  - en: Born in the Czech Republic
+    original: Narození v ČR celkem
+    status: ok
+  ethnicity:
+  - en: Bulgarian
+    original: bulharská
+    status: ok
+  - en: Hungarian
+    original: maďarská
+    status: ok
+  - en: Moravian
+    original: moravská
+    status: ok
+  - en: Not identified
+    original: nezjištěná
+    status: ok
+  - en: German
+    original: německá
+    status: ok
+  - en: Other
+    original: ostatní
+    status: ok
+  - en: Other and not identified
+    original: ostatní a nezj.
+    status: ok
+  - en: Polish
+    original: polská
+    status: ok
+  - en: Austrian
+    original: rakouská
+    status: ok
+  - en: Roma
+    original: romská
+    status: ok
+  - en: Romanian
+    original: rumunská
+    status: ok
+  - en: Russian
+    original: ruská
+    status: ok
+  - en: Ruthenian
+    original: rusínská
+    status: ok
+  - en: Silesian
+    original: slezská
+    status: ok
+  - en: Slovak
+    original: slovenská
+    status: ok
+  - en: Ukrainian
+    original: ukrajinská
+    status: ok
+  - en: Vietnamese
+    original: vietnamská
+    status: ok
+  - en: Czechoslovak
+    original: česko-slovens.
+    status: ok
+  - en: Czech
+    original: česká
+    status: ok
+  - en: Greek
+    original: řecká
+    status: ok
+  - en: Jewish
+    original: židovská
+    status: ok
+  mother_tongue:
+  - en: Hungarian
+    original: maďarský
+    status: ok
+  - en: German
+    original: německý
+    status: ok
+  - en: Other and not identified
+    original: ostatní a nezj.
+    status: ok
+  - en: Polish
+    original: polský
+    status: ok
+  - en: Romani
+    original: romský
+    status: ok
+  - en: Slovak
+    original: slovenský
+    status: ok
+  - en: Czech
+    original: český
+    status: ok
+  religion:
+  - en: Apostolic in the Czech and Slovak Republics
+    original: apoštolská v ČR a v SR
+    status: ok
+  - en: Nondenominational
+    original: bez vyznání
+    status: ok
+  - en: Baptist Union of Brethren
+    original: bratrská jednota baptistů
+    status: ok
+  - en: Seventh-Day Adventist Church
+    original: církev advent. sedmého dne
+    status: ok
+  - en: Church of Brethren
+    original: církev bratrská
+    status: ok
+  - en: Evangelical churches
+    original: evangel. církve
+    status: ok
+  - en: Evangelical Methodist
+    original: evangelická metodistická
+    status: ok
+  - en: Unity of Brethren (Moravian Church)
+    original: jednota bratrská
+    status: ok
+  - en: Christian Congregations in the Czech Republic
+    original: křesťanské sbory v ČR
+    status: ok
+  - en: Not identified
+    original: nezj.
+    status: ok
+  - en: Not identified
+    original: nezjištěno
+    status: ok
+  - en: New Apostolic
+    original: novoapoštolská
+    status: ok
+  - en: Religious Society of Czechoslovak Unitarians
+    original: nábož. společnost čs. unitářů
+    status: ok
+  - en: Other churches and religious societies
+    original: ost. církve a nábož. společnosti
+    status: ok
+  - en: Other
+    original: ostatní
+    status: ok
+  - en: Other Christian churches
+    original: ostatní křesťanské církve
+    status: ok
+  - en: Orthodox
+    original: pravoslavná
+    status: ok
+  - en: Reformed Christian in the Slovak Republic
+    original: reformovaná křesťanská v SR
+    status: ok
+  - en: Silesian Evangelical
+    original: slezská evangelická
+    status: ok
+  - en: Slovak Evangelical
+    original: slovenská evangelická
+    status: ok
+  - en: Old Catholic
+    original: starokatolická
+    status: ok
+  - en: Jehovah's Witnesses
+    original: svědkové Jehovovi
+    status: ok
+  - en: Evangelical of Czech Brethren
+    original: českobratrská evangelická
+    status: ok
+  - en: Czechoslovak Hussite
+    original: českoslov. husitské
+    status: ok
+  - en: Czechoslovak Hussite
+    original: československá husitská
+    status: ok
+  - en: Greek Catholic
+    original: řeckokatolická
+    status: ok
+  - en: Roman Catholic
+    original: římskokatolická
+    status: ok
+  - en: Roman Catholic
+    original: římskokatolické
+    status: ok
+  - en: Jewish religious communities
+    original: židovské náboženské obce
+    status: ok
 cesko/czso_census2001_timeline:
   citizenship:
   - en: Slovak Republic
@@ -8282,6 +8958,36 @@ crna_gora/monstat_census2023:
     status: ok
   - en: Other
     original: Ostalo
+    status: ok
+cyprus/cystat_census1992_timeline:
+  citizenship_group:
+  - en: Cypriots
+    original: Cypriots
+    status: ok
+  - en: Non Cypriots
+    original: Non Cypriots
+    status: ok
+  - en: Not published (not in the citizenship rows)
+    original: Not published (not in the citizenship rows)
+    status: ok
+  ethnicity_cypriot_citizens:
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Greek Cypriot
+    original: Greek Cypriot
+    status: ok
+  - en: Latin
+    original: Latin
+    status: ok
+  - en: Maronite
+    original: Maronite
+    status: ok
+  - en: Not Stated
+    original: Not Stated
+    status: ok
+  - en: Turkish Cypriot
+    original: Turkish Cypriot
     status: ok
 cyprus/cystat_census2001_timeline:
   citizenship_country:
@@ -21425,6 +22131,261 @@ eire/cso_saps2022_timeline:
   - en: Other religion
     original: Other religion
     status: ok
+ellada/elstat_census1991_timeline:
+  citizenship_country:
+  - en: United Kingdom
+    original: Αγγλική
+    status: ok
+  - en: Egypt (U.A.R.)
+    original: Αιγυπτιακή (Η.Α.Δ.)
+    status: ok
+  - en: Ethiopia
+    original: Αιθιοπική
+    status: ok
+  - en: Albania (1)
+    original: Αλβανική (1)
+    status: ok
+  - en: Algeria
+    original: Αλγερινή
+    status: ok
+  - en: United States
+    original: Αμερικανική (Η.Π.Α.)
+    status: ok
+  - en: Argentina
+    original: Αργεντινής
+    status: ok
+  - en: Australia
+    original: Αυστραλιανή
+    status: ok
+  - en: Austria
+    original: Αυστριακή
+    status: ok
+  - en: Belgium
+    original: Βελγική
+    status: ok
+  - en: Venezuela
+    original: Βενεζουέλας
+    status: ok
+  - en: Viet Nam
+    original: Βιετναμική
+    status: ok
+  - en: Bulgaria
+    original: Βουλγαρική
+    status: ok
+  - en: Brazil
+    original: Βραζιλιανή
+    status: ok
+  - en: France
+    original: Γαλλική
+    status: ok
+  - en: Germany
+    original: Γερμανική
+    status: ok
+  - en: Yugoslavia
+    original: Γιουγκοσλαβική
+    status: ok
+  - en: Denmark
+    original: Δανική
+    status: ok
+  - en: Switzerland
+    original: Ελβετική
+    status: ok
+  - en: Greek
+    original: Ελληνική
+    status: ok
+  - en: Greek and United States
+    original: Ελληνική και ΗΠΑ
+    status: ok
+  - en: Greek and other (not United States)
+    original: Ελληνική και άλλη (εκτός ΗΠΑ)
+    status: ok
+  - en: Zambia (Northern Rhodesia)
+    original: Ζάμπιας (Βόρειος Ροδεσία)
+    status: ok
+  - en: Zaire
+    original: Ζαϊρ
+    status: ok
+  - en: Zimbabwe (Southern Rhodesia)
+    original: Ζιμπάμπουε (Νότιος Ροδεσία)
+    status: ok
+  - en: Japan
+    original: Ιαπωνική
+    status: ok
+  - en: India
+    original: Ινδική
+    status: ok
+  - en: Indonesia
+    original: Ινδονησιακή
+    status: ok
+  - en: Jordan
+    original: Ιορδανική
+    status: ok
+  - en: Iraq
+    original: Ιρακινή
+    status: ok
+  - en: Iran
+    original: Ιρανική
+    status: ok
+  - en: Ireland
+    original: Ιρλανδική
+    status: ok
+  - en: Spain
+    original: Ισπανική
+    status: ok
+  - en: Israel
+    original: Ισραηλινή
+    status: ok
+  - en: Italy
+    original: Ιταλική
+    status: ok
+  - en: Kenya
+    original: Κένυας
+    status: ok
+  - en: Canada
+    original: Καναδική
+    status: ok
+  - en: China
+    original: Κινεζική
+    status: ok
+  - en: Colombia
+    original: Κολομβιανή
+    status: ok
+  - en: Congo
+    original: Κονγκολεζική
+    status: ok
+  - en: South Korea
+    original: Κορεατική (Νότιος)
+    status: ok
+  - en: Cyprus
+    original: Κυπριακή
+    status: ok
+  - en: Lebanon
+    original: Λιβανική
+    status: ok
+  - en: Libya
+    original: Λιβυακή
+    status: ok
+  - en: Other countries of Western Europe
+    original: Λοιπών Χωρών Δυτικής Ευρώπης
+    status: ok
+  - en: Other countries of America
+    original: Λοιπών χωρών Αμερικής
+    status: ok
+  - en: Other countries of Asia
+    original: Λοιπών χωρών Ασίας
+    status: ok
+  - en: Other countries of Africa
+    original: Λοιπών χωρών Αφρικής
+    status: ok
+  - en: Other countries of Central and Eastern Europe
+    original: Λοιπών χωρών Κεντρικής και Ανατολικής Ευρώπης
+    status: ok
+  - en: Other countries of the Middle East
+    original: Λοιπών χωρών Μέσης Ανατολής
+    status: ok
+  - en: Other countries of Oceania
+    original: Λοιπών χωρών Ωκεανίας
+    status: ok
+  - en: Luxembourg
+    original: Λουξεμβούργου
+    status: ok
+  - en: Malta
+    original: Μάλτας
+    status: ok
+  - en: Morocco
+    original: Μαροκινή
+    status: ok
+  - en: Mexico
+    original: Μεξικανική
+    status: ok
+  - en: New Zealand
+    original: Νεοζηλανδική
+    status: ok
+  - en: Nigeria
+    original: Νιγηριανή
+    status: ok
+  - en: Norway
+    original: Νορβηγική
+    status: ok
+  - en: South Africa (Union of South Africa)
+    original: Νοτιοαφρικανικής Ενώσεως
+    status: ok
+  - en: Netherlands
+    original: Ολλανδική
+    status: ok
+  - en: Hungary
+    original: Ουγγρική
+    status: ok
+  - en: Uganda
+    original: Ουγκάντας
+    status: ok
+  - en: Pakistan
+    original: Πακιστανική
+    status: ok
+  - en: Panama
+    original: Παναμαϊκή
+    status: ok
+  - en: Poland
+    original: Πολωνική
+    status: ok
+  - en: Portugal
+    original: Πορτογαλική
+    status: ok
+  - en: Romania
+    original: Ρουμανική
+    status: ok
+  - en: Russia (USSR)
+    original: Ρωσική (ΕΣΣΔ)
+    status: ok
+  - en: Saudi Arabia
+    original: Σαουδικής Αραβίας
+    status: ok
+  - en: Sudan
+    original: Σουδανική
+    status: ok
+  - en: Sweden
+    original: Σουηδική
+    status: ok
+  - en: Syria
+    original: Συριακή
+    status: ok
+  - en: Thailand (Siam)
+    original: Ταυλάνδης (Σιάμ)
+    status: ok
+  - en: Turkey (2)
+    original: Τουρκική (2)
+    status: ok
+  - en: Czechoslovakia
+    original: Τσεχοσλοβακική
+    status: ok
+  - en: Tunisia
+    original: Τυνησιακή
+    status: ok
+  - en: Yemen
+    original: Υεμενική
+    status: ok
+  - en: Philippines
+    original: Φιλιππιννέζικη
+    status: ok
+  - en: Finland
+    original: Φινλανδική
+    status: ok
+  - en: Chile
+    original: Χιλιανή
+    status: ok
+  - en: Stateless
+    original: Χωρίς Υπηκοότητα
+    status: ok
+  citizenship_group:
+  - en: Greek (dual Greek and other citizenship included)
+    original: Ελληνική (1)
+    status: ok
+  - en: Foreign
+    original: Ξένη
+    status: ok
+  - en: Stateless
+    original: Χωρίς υπηκοότητα
+    status: ok
 ellada/elstat_census2001_timeline:
   citizenship_country:
   - en: Saint Vincent and the Grenadines
@@ -22531,6 +23492,235 @@ ellada/elstat_census2011_timeline:
     status: ok
   - en: Abroad (foreign country)
     original: Χώρα εξωτερικού
+    status: ok
+eslovenia/surs_census1991_timeline:
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Austrians
+    original: Avstrijci
+    status: ok
+  - en: Bulgarians
+    original: Bolgari
+    status: ok
+  - en: Others
+    original: Drugi
+    status: ok
+  - en: Others undeclared
+    original: Drugi neopredeljeni
+    status: ok
+  - en: Others declared
+    original: Drugi opredeleljeni
+    status: ok
+  - en: Greeks
+    original: Grki
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Croats
+    original: Hrvatje
+    status: ok
+  - en: Italians
+    original: Italijani
+    status: ok
+  - en: Jews
+    original: Judje
+    status: ok
+  - en: Hungarians
+    original: Madžari
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Muslims
+    original: Muslimani
+    status: ok
+  - en: Undelcared by Article 214 of the Constitution of the SRS
+    original: Narodno se niso opredelili po čl. 214 Ustave SRS
+    status: ok
+  - en: Germans
+    original: Nemci
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Declared as Yugoslavs
+    original: Opredelili so se kot Jugoslovani
+    status: ok
+  - en: Regionally declared
+    original: Opredelili so se po regionalni pripadnosti
+    status: ok
+  - en: Poles
+    original: Poljaki
+    status: ok
+  - en: Regionally declared
+    original: Regionalno opredeljeni
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Romanians
+    original: Romuni
+    status: ok
+  - en: Russians
+    original: Rusi
+    status: ok
+  - en: Russinians
+    original: Rusini
+    status: ok
+  - en: Slovaks
+    original: Slovaki
+    status: ok
+  - en: Slovenes
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  - en: Turks
+    original: Turki
+    status: ok
+  - en: Ukrainians
+    original: Ukrajinci
+    status: ok
+  - en: Vlachs
+    original: Vlahi
+    status: ok
+  - en: Czechs
+    original: Čehi
+    status: ok
+  - en: Montenegrins
+    original: Črnogorci
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: English
+    original: Angleški
+    status: ok
+  - en: Bulgarian
+    original: Bolgarski
+    status: ok
+  - en: Danish
+    original: Danski
+    status: ok
+  - en: Other
+    original: Drugi
+    status: ok
+  - en: French
+    original: Francoski
+    status: ok
+  - en: Greek
+    original: Grški
+    status: ok
+  - en: Croatian
+    original: Hrvaški
+    status: ok
+  - en: Croatian-Serbian
+    original: Hrvaško-srbski
+    status: ok
+  - en: Italian
+    original: Italijanski
+    status: ok
+  - en: Hungarian
+    original: Madžarski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: German
+    original: Nemški
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Dutch
+    original: Nizozemski
+    status: ok
+  - en: Polish
+    original: Poljski
+    status: ok
+  - en: Romany
+    original: Romski
+    status: ok
+  - en: Romanian
+    original: Romunski
+    status: ok
+  - en: Russinian
+    original: Rusinski
+    status: ok
+  - en: Russian
+    original: Ruski
+    status: ok
+  - en: Slovak
+    original: Slovaški
+    status: ok
+  - en: Slovene
+    original: Slovenski
+    status: ok
+  - en: Serbian
+    original: Srbski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srbsko-hrvaški
+    status: ok
+  - en: Turkish
+    original: Turški
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinski
+    status: ok
+  - en: Vlach
+    original: Vlaški
+    status: ok
+  - en: Czech
+    original: Češki
+    status: ok
+  - en: Swedish
+    original: Švedski
+    status: ok
+  religion:
+  - en: Other Christian
+    original: Druge krščanske
+    status: ok
+  - en: Other Protestant
+    original: Druge protestantske
+    status: ok
+  - en: Other religion
+    original: Druge veroizpovedi
+    status: ok
+  - en: Evangelical
+    original: Evangeličanska
+    status: ok
+  - en: Islam
+    original: Islamska
+    status: ok
+  - en: Believer but belongs to no religion
+    original: Je vernik, vendar ne pripada nobeni veroizpovedi
+    status: ok
+  - en: Jewish
+    original: Judovska
+    status: ok
+  - en: Catholic
+    original: Katoliška
+    status: ok
+  - en: Unknown
+    original: Neznano
+    status: ok
+  - en: Unbeliever, atheist
+    original: Ni vernik, ateist
+    status: ok
+  - en: Did not want to reply
+    original: Ni želel odgovoriti
+    status: ok
+  - en: Oriental
+    original: Orientalske
+    status: ok
+  - en: Orthodox
+    original: Pravoslavna
     status: ok
 eslovenia/surs_census2002:
   ethnicity:
@@ -31788,6 +32978,591 @@ europa/eurostat_migr_pop1ctz_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+europa/eurostat_migr_pop1ctz_y2000_timeline:
+  citizenship_country:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Algeria
+    original: Algeria
+    status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Antigua and Barbuda
+    original: Antigua and Barbuda
+    status: ok
+  - en: Argentina
+    original: Argentina
+    status: ok
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Azerbaijan
+    original: Azerbaijan
+    status: ok
+  - en: Bahamas
+    original: Bahamas
+    status: ok
+  - en: Bahrain
+    original: Bahrain
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Barbados
+    original: Barbados
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Belize
+    original: Belize
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bhutan
+    original: Bhutan
+    status: ok
+  - en: Bolivia
+    original: Bolivia
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnia and Herzegovina
+    status: ok
+  - en: Botswana
+    original: Botswana
+    status: ok
+  - en: Brazil
+    original: Brazil
+    status: ok
+  - en: Brunei Darussalam
+    original: Brunei Darussalam
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Burkina Faso
+    original: Burkina Faso
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Cabo Verde
+    original: Cabo Verde
+    status: ok
+  - en: Cambodia
+    original: Cambodia
+    status: ok
+  - en: Cameroon
+    original: Cameroon
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Central African Republic
+    original: Central African Republic
+    status: ok
+  - en: Chad
+    original: Chad
+    status: ok
+  - en: Chile
+    original: Chile
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Comoros
+    original: Comoros
+    status: ok
+  - en: Congo
+    original: Congo
+    status: ok
+  - en: Costa Rica
+    original: Costa Rica
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czechia
+    original: Czechia
+    status: ok
+  - en: Côte d’Ivoire
+    original: Côte d’Ivoire
+    status: ok
+  - en: Democratic Republic of the Congo
+    original: Democratic Republic of the Congo
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Djibouti
+    original: Djibouti
+    status: ok
+  - en: Dominica
+    original: Dominica
+    status: ok
+  - en: Dominican Republic
+    original: Dominican Republic
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: El Salvador
+    original: El Salvador
+    status: ok
+  - en: Equatorial Guinea
+    original: Equatorial Guinea
+    status: ok
+  - en: Eritrea
+    original: Eritrea
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Eswatini
+    original: Eswatini
+    status: ok
+  - en: Ethiopia
+    original: Ethiopia
+    status: ok
+  - en: Fiji
+    original: Fiji
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Gabon
+    original: Gabon
+    status: ok
+  - en: Gambia, The
+    original: Gambia, The
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Guatemala
+    original: Guatemala
+    status: ok
+  - en: Guinea
+    original: Guinea
+    status: ok
+  - en: Guinea-Bissau
+    original: Guinea-Bissau
+    status: ok
+  - en: Guyana
+    original: Guyana
+    status: ok
+  - en: Haiti
+    original: Haiti
+    status: ok
+  - en: Holy See
+    original: Holy See
+    status: ok
+  - en: Honduras
+    original: Honduras
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Iceland
+    original: Iceland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesia
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Jordan
+    original: Jordan
+    status: ok
+  - en: Kazakhstan
+    original: Kazakhstan
+    status: ok
+  - en: Kenya
+    original: Kenya
+    status: ok
+  - en: Kiribati
+    original: Kiribati
+    status: ok
+  - en: Kuwait
+    original: Kuwait
+    status: ok
+  - en: Kyrgyzstan
+    original: Kyrgyzstan
+    status: ok
+  - en: Laos
+    original: Laos
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lesotho
+    original: Lesotho
+    status: ok
+  - en: Liberia
+    original: Liberia
+    status: ok
+  - en: Libya
+    original: Libya
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Madagascar
+    original: Madagascar
+    status: ok
+  - en: Malawi
+    original: Malawi
+    status: ok
+  - en: Malaysia
+    original: Malaysia
+    status: ok
+  - en: Maldives
+    original: Maldives
+    status: ok
+  - en: Mali
+    original: Mali
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Mauritania
+    original: Mauritania
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Moldova
+    original: Moldova
+    status: ok
+  - en: Monaco
+    original: Monaco
+    status: ok
+  - en: Mongolia
+    original: Mongolia
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Mozambique
+    original: Mozambique
+    status: ok
+  - en: Myanmar/Burma
+    original: Myanmar/Burma
+    status: ok
+  - en: Namibia
+    original: Namibia
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: New Zealand
+    original: New Zealand
+    status: ok
+  - en: Nicaragua
+    original: Nicaragua
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Korea
+    original: North Korea
+    status: ok
+  - en: North Macedonia
+    original: North Macedonia
+    status: ok
+  - en: Norway
+    original: Norway
+    status: ok
+  - en: Not published (total minus the published citizenships)
+    original: Not published (total minus the published citizenships)
+    status: ok
+  - en: Oman
+    original: Oman
+    status: ok
+  - en: Other European countries (aggregate changing according to the context)
+    original: Other European countries (aggregate changing according to the context)
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Palestine*
+    original: Palestine*
+    status: ok
+  - en: Panama
+    original: Panama
+    status: ok
+  - en: Papua New Guinea
+    original: Papua New Guinea
+    status: ok
+  - en: Paraguay
+    original: Paraguay
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Qatar
+    original: Qatar
+    status: ok
+  - en: Reporting country
+    original: Reporting country
+    status: ok
+  - en: Republic of Korea
+    original: Republic of Korea
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Kitts and Nevis
+    status: ok
+  - en: Saint Lucia
+    original: Saint Lucia
+    status: ok
+  - en: Saint Vincent and the Grenadines
+    original: Saint Vincent and the Grenadines
+    status: ok
+  - en: Samoa
+    original: Samoa
+    status: ok
+  - en: San Marino
+    original: San Marino
+    status: ok
+  - en: Saudi Arabia
+    original: Saudi Arabia
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia and Montenegro
+    original: Serbia and Montenegro
+    status: ok
+  - en: Seychelles
+    original: Seychelles
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapore
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Slovenia
+    original: Slovenia
+    status: ok
+  - en: Solomon Islands
+    original: Solomon Islands
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: Soviet Union
+    original: Soviet Union
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Stateless
+    original: Stateless
+    status: ok
+  - en: Sudan
+    original: Sudan
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: São Tomé and Príncipe
+    original: São Tomé and Príncipe
+    status: ok
+  - en: Taiwan
+    original: Taiwan
+    status: ok
+  - en: Tajikistan
+    original: Tajikistan
+    status: ok
+  - en: Tanzania
+    original: Tanzania
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Tonga
+    original: Tonga
+    status: ok
+  - en: Trinidad and Tobago
+    original: Trinidad and Tobago
+    status: ok
+  - en: Tunisia
+    original: Tunisia
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Türkiye
+    original: Türkiye
+    status: ok
+  - en: Uganda
+    original: Uganda
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Arab Emirates
+    original: United Arab Emirates
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
+  - en: Uruguay
+    original: Uruguay
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistan
+    status: ok
+  - en: Venezuela
+    original: Venezuela
+    status: ok
+  - en: Viet Nam
+    original: Viet Nam
+    status: ok
+  - en: Yemen
+    original: Yemen
+    status: ok
+  - en: Zambia
+    original: Zambia
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  citizenship_group:
+  - en: Foreign country and stateless
+    original: Foreign country and stateless
+    status: ok
+  - en: Reporting country
+    original: Reporting country
+    status: ok
 europa/eurostat_migr_pop3ctb:
   country_of_birth:
   - en: Afghanistan
@@ -35808,6 +37583,165 @@ guernsey/ecensus:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+hrvatska/dzs_census1991_timeline:
+  ethnicity:
+  - en: Albanians
+    original: Albanci
+    status: ok
+  - en: Austrians
+    original: Austrijanci
+    status: ok
+  - en: Bulgarian
+    original: Bugari
+    status: ok
+  - en: Montenegrins
+    original: Crnogorci
+    status: ok
+  - en: Croats
+    original: Hrvati
+    status: ok
+  - en: Macedonians
+    original: Makedonci
+    status: ok
+  - en: Hungarians
+    original: Mađari
+    status: ok
+  - en: Not declared
+    original: Ne izjašnjavaju se
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Germans
+    original: Nijemci
+    status: ok
+  - en: Others
+    original: Ostali
+    status: ok
+  - en: Poles
+    original: Poljaci
+    status: ok
+  - en: Regional affiliation
+    original: Regionalna pripadnost
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Romanians
+    original: Rumunji
+    status: ok
+  - en: Russians
+    original: Rusi
+    status: ok
+  - en: Ruthenians
+    original: Rusini
+    status: ok
+  - en: Slovaks
+    original: Slovaci
+    status: ok
+  - en: Slovenians
+    original: Slovenci
+    status: ok
+  - en: Serbs
+    original: Srbi
+    status: ok
+  - en: Italians
+    original: Talijani
+    status: ok
+  - en: Turks
+    original: Turci
+    status: ok
+  - en: Ukrainians
+    original: Ukrajinci
+    status: ok
+  - en: Vlachs
+    original: Vlasi
+    status: ok
+  - en: Czechs
+    original: Česi
+    status: ok
+  - en: Jews
+    original: Židovi
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Albanski
+    status: ok
+  - en: Bosnian
+    original: Bosanski
+    status: ok
+  - en: Bulgarian
+    original: Bugarski
+    status: ok
+  - en: Montenegrin
+    original: Crnogorski
+    status: ok
+  - en: Hebrew
+    original: Hebrejski
+    status: ok
+  - en: Croatian
+    original: Hrvatski
+    status: ok
+  - en: Croato-Serbian
+    original: Hrvatsko-srpski
+    status: ok
+  - en: Macedonian
+    original: Makedonski
+    status: ok
+  - en: Hungarian
+    original: Mađarski
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: German
+    original: Njemački
+    status: ok
+  - en: Other languages
+    original: Ostali jezici
+    status: ok
+  - en: Polish
+    original: Poljski
+    status: ok
+  - en: Romani
+    original: Romski
+    status: ok
+  - en: Romanian
+    original: Rumunjski
+    status: ok
+  - en: Ruthenian
+    original: Rusinski
+    status: ok
+  - en: Russian
+    original: Ruski
+    status: ok
+  - en: Slovak
+    original: Slovački
+    status: ok
+  - en: Slovenian
+    original: Slovenski
+    status: ok
+  - en: Serbian
+    original: Srpski
+    status: ok
+  - en: Serbo-Croatian
+    original: Srpsko-hrvatski
+    status: ok
+  - en: Italian
+    original: Talijanski
+    status: ok
+  - en: Turkish
+    original: Turski
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinski
+    status: ok
+  - en: Vlach
+    original: Vlaški
+    status: ok
+  - en: Czech
+    original: Češki
     status: ok
 hrvatska/dzs_census2001_timeline:
   citizenship:
@@ -42743,6 +44677,149 @@ liechtenstein/statistik_census2020:
   - en: Roman Catholic
     original: Römisch-katholisch
     status: ok
+liechtenstein/statistik_timeline:
+  citizenship_group:
+  - en: Third countries
+    original: Drittstaaten
+    status: ok
+  - en: EEA countries
+    original: EWR
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Switzerland
+    original: Schweiz
+    status: ok
+  country_of_birth_group:
+  - en: Abroad
+    original: Ausland
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
+  - en: Not stated
+    original: Ohne Angabe
+    status: ok
+  main_language:
+  - en: African languages
+    original: Afrikanische Sprachen
+    status: ok
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Arabic
+    original: Arabisch
+    status: ok
+  - en: Bulgarian
+    original: Bulgarisch
+    status: ok
+  - en: German
+    original: Deutsch
+    status: ok
+  - en: Danish
+    original: Dänisch
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: Finnish
+    original: Finnisch
+    status: ok
+  - en: French
+    original: Französisch
+    status: ok
+  - en: Greek
+    original: Griechisch
+    status: ok
+  - en: Indo-Aryan and Dravidian languages
+    original: Indoarische und drawidische Sprachen
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Macedonian
+    original: Mazedonisch
+    status: ok
+  - en: Dutch
+    original: Niederländisch
+    status: ok
+  - en: East Asian languages
+    original: Ostasiatische Sprachen
+    status: ok
+  - en: Polish
+    original: Polnisch
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romanian
+    original: Rumänisch
+    status: ok
+  - en: Russian
+    original: Russisch
+    status: ok
+  - en: Romansh
+    original: Rätoromanisch
+    status: ok
+  - en: Swedish
+    original: Schwedisch
+    status: ok
+  - en: Serbian and Croatian
+    original: Serbisch und Kroatisch
+    status: ok
+  - en: Slovak
+    original: Slowakisch
+    status: ok
+  - en: Slovenian
+    original: Slowenisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Czech
+    original: Tschechisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  - en: Hungarian
+    original: Ungarisch
+    status: ok
+  - en: West Asian languages
+    original: Westasiatische Sprachen
+    status: ok
+  - en: Other languages
+    original: Übrige Sprachen
+    status: ok
+  - en: Other Northern European languages
+    original: Übrige nordeuropäische Sprachen
+    status: ok
+  religion:
+  - en: Other religions
+    original: Andere Religionen
+    status: ok
+  - en: Other Christian churches
+    original: Andere christliche Kirchen
+    status: ok
+  - en: Christian Orthodox
+    original: Christlich-orthodox
+    status: ok
+  - en: Islamic
+    original: Islamisch
+    status: ok
+  - en: No religious affiliation
+    original: Keine Zugehörigkeit
+    status: ok
+  - en: Not stated
+    original: Ohne Angabe
+    status: ok
+  - en: Protestant
+    original: Protestantisch
+    status: ok
+  - en: Roman Catholic
+    original: Römisch-katholisch
+    status: ok
 lietuva/lsd_census2021:
   ethnicity:
   - en: Afghans
@@ -44572,6 +46649,90 @@ luxembourg/statec_lustat:
   - en: Ethiopia
     original: Éthiopie
     status: ok
+magyarorszag/ksh_census1990_timeline:
+  ethnicity:
+  - en: Roma (Romany, Bea)
+    original: Cigány (Romani, Beás)
+    status: ok
+  - en: Other
+    original: Egyéb
+    status: ok
+  - en: Croatian
+    original: Horvát
+    status: ok
+  - en: Hungarian
+    original: Magyar
+    status: ok
+  - en: German
+    original: Német
+    status: ok
+  - en: Romanian
+    original: Román
+    status: ok
+  - en: Serbian
+    original: Szerb
+    status: ok
+  - en: Slovakian
+    original: Szlovák
+    status: ok
+  - en: Slovenian
+    original: Szlovén
+    status: ok
+  mother_tongue:
+  - en: Arabic
+    original: Arab
+    status: ok
+  - en: Bulgarian
+    original: Bolgár
+    status: ok
+  - en: Roma (Romany, Bea)
+    original: Cigány (Romani, Beás)
+    status: ok
+  - en: Other
+    original: Egyéb
+    status: ok
+  - en: Greek
+    original: Görög
+    status: ok
+  - en: Croatian
+    original: Horvát
+    status: ok
+  - en: Chinese
+    original: Kínai
+    status: ok
+  - en: Polish
+    original: Lengyel
+    status: ok
+  - en: Hungarian
+    original: Magyar
+    status: ok
+  - en: German
+    original: Német
+    status: ok
+  - en: Russian
+    original: Orosz
+    status: ok
+  - en: Romanian
+    original: Román
+    status: ok
+  - en: Serbian
+    original: Szerb
+    status: ok
+  - en: Slovakian
+    original: Szlovák
+    status: ok
+  - en: Slovenian
+    original: Szlovén
+    status: ok
+  - en: Ukrainian
+    original: Ukrán
+    status: ok
+  - en: Vietnamese
+    original: Vietnami
+    status: ok
+  - en: Armenian
+    original: Örmény
+    status: ok
 magyarorszag/ksh_census2001_2011_timeline:
   citizenship_country:
   - en: Africa
@@ -45433,6 +47594,41 @@ moldova/bns_rpl2024_migration:
     status: ok
   - en: born in the country with one parent born in another country
     original: born in the country with one parent born in another country
+    status: ok
+monaco/census2000_timeline:
+  citizenship_country:
+  - en: German
+    original: Allemande
+    status: ok
+  - en: Other (including not declared)
+    original: Autres
+    status: ok
+  - en: Belgian
+    original: Belge
+    status: ok
+  - en: British
+    original: Britannique
+    status: ok
+  - en: French
+    original: Française
+    status: ok
+  - en: Italian
+    original: Italienne
+    status: ok
+  - en: Monegasque
+    original: Monégasque
+    status: ok
+  - en: Dutch
+    original: Néerlandaise
+    status: ok
+  - en: Portuguese
+    original: Portugaise
+    status: ok
+  - en: Swiss
+    original: Suisse
+    status: ok
+  - en: American
+    original: U.S.A.
     status: ok
 monaco/imsee_census2025:
   citizenship_country:
@@ -55684,6 +57880,65 @@ portugal/ine_foreign_residents:
   - en: Ukraine
     original: Ucrânia
     status: ok
+romania/ins_census1992_timeline:
+  ethnicity:
+  - en: Other ethnicity
+    original: Alta etnie
+    status: ok
+  - en: Armenians
+    original: Armeni
+    status: ok
+  - en: Bulgarians
+    original: Bulgari
+    status: ok
+  - en: Czechs
+    original: Cehi
+    status: ok
+  - en: Jews
+    original: Evrei
+    status: ok
+  - en: Germans
+    original: Germani
+    status: ok
+  - en: Greeks
+    original: Greci
+    status: ok
+  - en: Information not available
+    original: Informatie nedisponibila
+    status: ok
+  - en: Hungarians
+    original: Maghiari
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Poles
+    original: Polonezi
+    status: ok
+  - en: Romanians
+    original: Romani
+    status: ok
+  - en: Roma
+    original: Romi
+    status: ok
+  - en: Lipovan Russians
+    original: Rusi-Lipoveni
+    status: ok
+  - en: Serbs, Croats, Slovenes
+    original: Sarbi, Croati, Sloveni
+    status: ok
+  - en: Slovaks
+    original: Slovaci
+    status: ok
+  - en: Tatars
+    original: Tatari
+    status: ok
+  - en: Turks
+    original: Turci
+    status: ok
+  - en: Ukrainians
+    original: Ucraineni
+    status: ok
 romania/ins_census2002_timeline:
   ethnicity:
   - en: Other ethnicity
@@ -60657,6 +62912,151 @@ slovensko/susr_register:
     status: ok
   - en: Sweden
     original: Švédske kráľovstvo
+    status: ok
+srbija/rzs_census1991_timeline:
+  ethnicity:
+  - en: Yugoslavs
+    original: Југословени
+    status: ok
+  - en: Albanians
+    original: Албанци
+    status: ok
+  - en: Bulgarians
+    original: Бугари
+    status: ok
+  - en: Bunjevci
+    original: Буњевци
+    status: ok
+  - en: Vlachs
+    original: Власи
+    status: ok
+  - en: Macedonians
+    original: Македонци
+    status: ok
+  - en: Hungarians
+    original: Мађари
+    status: ok
+  - en: Muslims
+    original: Муслимани
+    status: ok
+  - en: Germans
+    original: Немци
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Did not declare
+    original: Нису се изјаснили
+    status: ok
+  - en: Other
+    original: Остали
+    status: ok
+  - en: Regional affiliation
+    original: Регионална припадност
+    status: ok
+  - en: Roma people
+    original: Роми
+    status: ok
+  - en: Romanians
+    original: Румуни
+    status: ok
+  - en: Russians
+    original: Руси
+    status: ok
+  - en: Ruthenians
+    original: Русини
+    status: ok
+  - en: Slovaks
+    original: Словаци
+    status: ok
+  - en: Slovenians
+    original: Словенци
+    status: ok
+  - en: Serbs
+    original: Срби
+    status: ok
+  - en: Ukrainians
+    original: Украјинци
+    status: ok
+  - en: Croats
+    original: Хрвати
+    status: ok
+  - en: Montenegrins
+    original: Црногорци
+    status: ok
+  mother_tongue:
+  - en: Albanian
+    original: Албански
+    status: ok
+  - en: Bulgarian
+    original: Бугарски
+    status: ok
+  - en: Vlach language
+    original: Влашки
+    status: ok
+  - en: Macedonian
+    original: Македонски
+    status: ok
+  - en: Hungarian
+    original: Мађарски
+    status: ok
+  - en: German
+    original: Немачки
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Other languages
+    original: Остали језици
+    status: ok
+  - en: Roma language
+    original: Ромски
+    status: ok
+  - en: Romanian
+    original: Румунски
+    status: ok
+  - en: Ruthenian
+    original: Русински
+    status: ok
+  - en: Russian
+    original: Руски
+    status: ok
+  - en: Slovak
+    original: Словачки
+    status: ok
+  - en: Slovenian
+    original: Словеначки
+    status: ok
+  - en: Serbian, Serbo-Croatian, Croato-Serbian, Croatian
+    original: Српски, српскохрватски, хрватскосрпски, хрватски
+    status: ok
+  religion:
+  - en: Judaism
+    original: Јудаистичка
+    status: ok
+  - en: Islam
+    original: Исламска
+    status: ok
+  - en: Catholic
+    original: Католичка
+    status: ok
+  - en: Unknown
+    original: Непознато
+    status: ok
+  - en: Not believers (atheists)
+    original: Нису верници (атеисти)
+    status: ok
+  - en: Other Christian
+    original: Остале хришћанске
+    status: ok
+  - en: Other
+    original: Остало
+    status: ok
+  - en: Orthodox
+    original: Православна
+    status: ok
+  - en: Protestant
+    original: Протестантска
     status: ok
 srbija/rzs_census2002_timeline:
   ethnicity:

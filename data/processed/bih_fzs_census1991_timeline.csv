@@ -1,0 +1,273 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI,1898963.0,0.4338470831725509,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI,1365093.0,0.3118763326664432,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI,759906.0,0.17361212492572023,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI,242032.0,0.05529590478298884,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI,10727.0,0.002450746887217894,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,CRNOGORCI,10048.0,0.002295618972943544,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ROMI,8864.0,0.002025116100335547,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ALBANCI,4922.0,0.0011245060295410156,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,UKRAJINCI,3929.0,0.00089764002236218,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,KATOLIČKA,2266.0,0.000517702288285238,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SLOVENCI,2190.0,0.000500338928219184,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MAKEDONCI,1596.0,0.0003646305613871314,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI - BOŠNJACI,1496.0,0.00034178403498442896,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOŠNJACI,1285.0,0.00029357786427472676,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,PRAVOSLAVNA,935.0,0.0002136150218652681,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MAĐARI,893.0,0.00020401948077613304,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOŠNJACI - MUSLIMANI,876.0,0.00020013557128767363,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI - JUGOSLOVENI,765.0,0.0001747759269806739,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ITALIJANI,732.0,0.0001672365732677821,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ČESI,590.0,0.00013479450577594457,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,POLJACI,526.0,0.00012017272887821499,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI - BOSANCI,500.0,0.00011423263201351235,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI - JUGOSLOVENI,477.0,0.00010897793094089078,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,NIJEMCI,470.0,0.00010737867409270161,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HERCEGOVCI,456.0,0.00010418016039632327,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JEVREJI,426.0,9.732620247551252e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI - JUGOSLOVENI,400.0,9.138610561080987e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI - MUSLIMANI,325.0,7.425121080878303e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,RUSI,297.0,6.785418341602634e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SLOVACI,297.0,6.785418341602634e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI - BOSANCI,287.0,6.556953077575609e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,TURCI,267.0,6.10002254952156e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI - HRVATI,229.0,5.231854546218866e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,OSTALE REGIONALNE PRIPADNOSTI,224.0,5.1176219142053536e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ROMI - MUSLIMANI,178.0,4.0666816996810394e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,RUMUNI,162.0,3.7011372772378004e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - BOSANCI,158.0,3.60975117162699e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ISLAMSKA,155.0,3.5412115924188826e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - SRBI,152.0,3.472672013210775e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BUGARI,142.0,3.244206749183751e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,RUSINI,133.0,3.0385880115594287e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - MUSLIMANI,131.0,2.9928949587540235e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOŠNJACI - JUGOSLOVENI,96.0,2.193266534659437e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - HRVATI,87.0,1.9876477970351148e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI CRNOGORCI,82.0,1.8734151650216026e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ALBANCI - MUSLIMANI,78.0,1.7820290594107925e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,GRCI,71.0,1.6221033745918755e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,AUSTRIJANCI,66.0,1.507870742578363e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI - HRVATI,62.0,1.4164846369675532e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI - BOSANCI,56.0,1.2794054785513384e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,GORANCI,41.0,9.367075825108013e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI - SRBI,38.0,8.681680033026938e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI - ALBANCI,35.0,7.996284240945865e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,MUSLIMANI - HRVATI,28.0,6.397027392756692e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - BOŠNJACI,22.0,5.026235808594543e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI - SRBI,21.0,4.797770544567519e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI - HERCEGOVCI,19.0,4.340840016513469e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOSANCI - KATOLICI,17.0,3.8839094884594196e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,VLASI,17.0,3.8839094884594196e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,KRAJIŠNICI,13.0,2.970048432351321e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,CRNOGORCI - JUGOSLOVENI,12.0,2.7415831683242964e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HERCEGOVCI - BOSANCI,11.0,2.5131179042972716e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,CRNOGORCI - MUSLIMANI,11.0,2.5131179042972716e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,SRBI - BOŠNJACI,5.0,1.1423263201351236e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI - BOŠNJACI,4.0,9.138610561080988e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOŠNJACI - HRVATI,4.0,9.138610561080988e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ALBANCI - ROMI,3.0,6.853957920810741e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,BOŠNJACI - SRBI,3.0,6.853957920810741e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,JUGOSLOVENI - CRNOGORCI,2.0,4.569305280540494e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,ALBANCI - JUGOSLOVENI,2.0,4.569305280540494e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,HRVATI - SLOVENCI,1.0,2.284652640270247e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,OSTALI,1371.0,0.00031322587698105086,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,NISU SE IZJASNILI,14585.0,0.0033321658758341554,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,culture,ethnicity,NEPOZNATO,35670.0,0.00814935596784397,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKI,1631991.0,0.3728532547047281,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SRPSKOHRVATSKI,1160962.0,0.2652394898553426,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SRPSKI,824871.0,0.1884543708032359,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HRVATSKI,588099.0,0.1343601933090292,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HRVATSKOSRPSKI,61165.0,0.013974077874212966,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,JUGOSLOVENSKI,11575.0,0.002644485431112811,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ROMSKI,10422.0,0.0023810649816896515,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,KRAJIŠKI,5571.0,0.0012727799858945545,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ALBANSKI,5448.0,0.0012446787584192306,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOŠNJAČKI,4375.0,0.0009995355301182331,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SRPSKOHRVATSKI I HRVATSKOSRPSKI,4117.0,0.0009405914919992607,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,UKRAJINSKI,2892.0,0.0006607215435661554,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,MUSLIMANSKI,2545.0,0.0005814440969487779,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOHERCEGOVAČKI,2471.0,0.0005645376674107781,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SLOVENAČKI,1843.0,0.00042106148160180653,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,MAKEDONSKI,1597.0,0.0003648590266511584,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,RUMUNSKI,1172.0,0.00026776128943967295,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,NJEMAČKI,952.0,0.0002174989313537275,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,MAĐARSKI,905.0,0.00020676106394445736,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,RUSINSKI,700.0,0.00015992568481891728,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ITALIJANSKI,600.0,0.00013707915841621482,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ISLAMSKI,451.0,0.00010303783407618814,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ČEŠKI,449.0,0.0001025809035481341,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HRVATSKOSRPSKI I SRPSKOHRVATSKI,427.0,9.755466773953955e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,TURSKI,395.0,9.024377929067475e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,RUSKI,386.0,8.818759191443153e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,POLJSKI,329.0,7.516507186489113e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SLOVAČKI,272.0,6.214255181535071e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,CRNOGORSKI,266.0,6.077176023118857e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,PRAVOSLAVNI,232.0,5.300394125426973e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOSRPSKOHRVATSKI,190.0,4.340840016513469e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BUGARSKI,179.0,4.089528226083742e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOHRVATSKI,148.0,3.3812859075999656e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,KATOLIČKI,130.0,2.970048432351321e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HRVATSKOBOSANSKI,120.0,2.7415831683242963e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HERCEGOVAČKOBOSANSKI,105.0,2.3988852722837594e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOMUSLIMANSKI,104.0,2.376038745881057e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOSRPSKI,89.0,2.0333408498405197e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,GRČKI,83.0,1.896261691424305e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HERCEGBOSANSKI - HRVATSKOSRPSKI,73.0,1.6677964273972803e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,JEVREJSKI,38.0,8.681680033026938e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SRPSKOHRVATSKI-HRVATSKOSRPSKI-BOSANSKI,36.0,8.22474950497289e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOROMSKI,26.0,5.940096864702642e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SANDŽAČKI,20.0,4.569305280540494e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOJUGOSLOVENSKI,19.0,4.340840016513469e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,DALMATINSKI,19.0,4.340840016513469e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOŠNJAČKOSRPSKOHRVATSKI,16.0,3.655444224432395e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,BOSANSKOHRVATSKOSRPSKI,15.0,3.4269789604053704e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,ROMSKI BOSANSKI,8.0,1.8277221122161976e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,HRVATSKOBOSANSKI-SRPSKI,4.0,9.138610561080988e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SRPSKOHERCEGOVAČKI,4.0,9.138610561080988e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,SLOVENSKOHRVATSKI,2.0,4.569305280540494e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,OSTALI,1881.0,0.00042974316163483346,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,NEPOZNATO,41743.0,0.009536825516280092,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,language,mother_tongue,NEODREĐENO,4501.0,0.001028322153385638,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,ISLAMSKA,1871882.0,0.42766001535743503,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PRAVOSLAVNA,1286828.0,0.29399549877736814,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,RIMOKATOLIČKA,593908.0,0.1356873480277622,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,KATOLIČKA,172085.0,0.03931544496009055,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,SRPSKA,30349.0,0.006933692297956173,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,GRKOKATOLIČKA,3139.0,0.0007171524637808306,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,HRVATSKA,2924.0,0.0006680324320150203,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PROTESTANTSKA,1823.0,0.00041649217632126604,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,ISLAMSKOKATOLIČKA,515.0,0.00011765961097391772,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PRIPADNICI PROORIJENTALNIH KULTOVA,429.0,9.80115982675936e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,JUDAISTIČKA,228.0,5.209008019816163e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,STAROKATOLIČKA,122.0,2.787276221129701e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,BOSANSKI KATOLICI,106.0,2.4217317986864618e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PRAVOSLAVCI SRBI,102.0,2.330345693075652e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,SLOBODNA KATOLIČKA,73.0,1.6677964273972803e-05,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PRAVOSLAVNOKATOLIČKA,42.0,9.595541089135038e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,KATOLIČKOPRAVOSLAVNA,26.0,5.940096864702642e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,PRAVOSLAVNOISLAMSKA,24.0,5.483166336648593e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,MAKEDONSKA,19.0,4.340840016513469e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,ISLAMSKA ZAJEDNICA,16.0,3.655444224432395e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,RUMUNSKA,15.0,3.4269789604053704e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,ZIDRA,9.0,2.0561873762432224e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,KATOLICI MUSLIMANI,7.0,1.599256848189173e-06,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,KATOLICI HRVATI,2.0,4.569305280540494e-07,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,OSTALE VJEROISPOVIJESTI,1072.0,0.00024491476303697046,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,VJERNICI KOJI NE PRIPADAJU NIJEDNOJ VJEROISPOVIJESTI,1092.0,0.00024948406831751095,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,ATEISTI,250913.0,0.057324904792812846,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,NEOPREDIJELJENI,95031.0,0.021711282505752185,bih/fzs_census1991_timeline
+BA,NUTS0,NUTS2024,1991,religion,religion,NEPOZNATO,64252.0,0.014679350144264391,bih/fzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,culture,ethnicity,no data,,,bih/fzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,language,mother_tongue,no data,,,bih/fzs_census1991_timeline
+AL,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+AT,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+BE,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+BG,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+CH,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+CY,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+CZ,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+DE,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+DK,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+EE,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+EL,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+ES,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+FI,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+FR,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+HR,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+HU,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+IE,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+IS,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+IT,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+LI,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+LT,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+LU,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+LV,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+ME,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+MK,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+MT,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+NL,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+NO,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+PL,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+PT,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+RO,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+RS,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+SE,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+SI,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+SK,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+TR,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+UA,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
+XK,NUTS0,NUTS2024,1991,religion,religion,no data,,,bih/fzs_census1991_timeline
