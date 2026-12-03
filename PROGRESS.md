@@ -555,7 +555,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Fase 0b · R1**: Eurostat (país de nacimiento, ciudadanía) sobre GISCO NUTS 2021 1:1M sin recodificar; solo quedan sin datos Mayotte y Svalbard/Jan Mayen (Eurostat no publica población); la web elige la geometría según el modo (`c4939ea`).
 - **Fase 0b · R2**: vista de no nativos en los modos de nacimiento/ciudadanía con interruptor «Include natives» (`9349207`). Pregunta nueva **Q31** (no bloquea, avisada por notify.ps1).
 - Commits: `702f49d`, `c4939ea`, `9349207` y este registro. pytest 143/143, tests web 48/48, `vite build` OK, validador verde (hook).
-- Problemas: **vista previa denegada** → R1 y R2 sin verificación visual (revisar con `npm --prefix web run dev`: modo país de nacimiento en Portugal/Turingia y la nueva leyenda). Un `cat > "$TMPDIR/patch_bp.py"` sin entrada se quedó colgado y dejó un fichero **vacío** en `C:\Users\VJ\AppData\Local\Temp\patch_bp.py` (fuera del proyecto); borrarlo se denegó por permisos, se puede eliminar a mano. Una edición de PROGRESS.md al principio usó `python` global en vez de `.venv` (solo texto, sin instalar nada). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
+- Problemas: **vista previa denegada** → R1 y R2 sin verificación visual (revisar con `npm --prefix web run dev`: modo país de nacimiento en Portugal/Turingia y la nueva leyenda). Un `cat > "$TMPDIR/patch_bp.py"` sin entrada se quedó colgado y dejó un fichero **vacío** en `%TEMP%\patch_bp.py` (fuera del proyecto); borrarlo se denegó por permisos, se puede eliminar a mano. Una edición de PROGRESS.md al principio usó `python` global en vez de `.venv` (solo texto, sin instalar nada). `.claude/launch.json` sigue sin versionar (no es de esta sesión).
 - Estado: quedan `[ ]` libres: R3 (fronteras 1:1M), R4 (mapamundi Mercator), R5, R6, R7, prueba de punta a punta (Fase 1), Reino Unido (Fase 5, falta integrar Escocia).
 
 ### 2026-11-22 00:35 → 01:25 — turno nocturno (tarea programada) · 1 tarea
@@ -1684,3 +1684,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Q131.1 respondida (sí, B): Moldavia y Georgia muestran en 2000 la cifra de 1989 de la república entera sobre sus tres piezas, con nota (24 de 35 países con dato en etnicidad). Decisiones abiertas, no bloqueantes: Q126–Q132. Pendientes de respuesta con efecto en datos: religión de EE. UU. 2000 vía ARDA (Q127.2), Groenlandia 2000 (Q128.1), traducciones propias de Grecia, Chequia, Bosnia y Bulgaria (Q129.4, Q130.1, Q132.2).
 - Sin dato en 2000: Polonia, Albania, Kosovo, San Marino, Andorra, Rusia, Armenia; y huecos parciales anotados en Q132.8.
 - Problemas: corte por límite de uso a las 16:00 (agentes reanudados); solapamiento Dinamarca BEF5/Eurostat en 2011–2021 (la fuente nueva se queda con 2000, 2001 y 2006).
+
+### 2026-12-03 — sesión interactiva · repositorio público sin datos personales
+- `scripts/config.json` (tema de avisos ntfy) y `.claude/` dejan de versionarse (siguen en disco); tema de avisos nuevo generado en local; plantilla en `scripts/config.example.json`. El tema antiguo sigue en el historial pero ya no se usa.
+- Commits futuros con el correo noreply de GitHub (configuración local del repositorio); el historial no se reescribe.
+- Rutas absolutas con el usuario de Windows quitadas de CLAUDE.md, HANDOVER.md, PROGRESS.md y `scripts/night-prompt.txt`.
+- README en inglés actualizado como portada (estado de prototipo, qué contiene, nota sobre las notas de trabajo en español).

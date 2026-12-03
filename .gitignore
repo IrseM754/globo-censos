@@ -1,5 +1,9 @@
 .venv/
 node_modules/
+# Machine-specific settings: phone-alert topic and local agent permissions.
+# Copy scripts/config.example.json to scripts/config.json and set your own topic.
+scripts/config.json
+.claude/
 logs/
 # All generated tile output (PMTiles and intermediate GeoJSON of build_tiles.py / e2e_smoke.py)
 tiles/

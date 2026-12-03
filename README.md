@@ -14,7 +14,32 @@ Each region is coloured by its largest category and hatched with the colour of t
 an activation threshold (10 % by default), with hatching that grows progressively with its share. Clicking a
 region opens a panel with the full breakdown exactly as published, the reference year and the source.
 
-> Status: work in progress. The data pipeline, the world map and the map-mode interface exist; vector tiles (PMTiles) and deployment are pending.
+> **Status: working prototype, in active development.** The data pipeline, the validator, the world map,
+> the five map modes, the geographic-level switch and a timeline starting in 2000 all run locally.
+> Public deployment (vector tiles on a file host) is prepared but not published yet; see
+> [`docs/deploy.md`](docs/deploy.md).
+
+![Europe, country-of-birth mode](docs/screenshots/2026-11-28-desktop-europe-birth.png)
+
+## What is in here
+
+- **A reproducible data pipeline** (Python, pandas/geopandas): one download script and one transform script
+  per official source, covering national statistical offices and Eurostat across Europe, the U.S. Census
+  Bureau and Statistics Canada, all normalised to a single long format.
+- **A validator and a test suite** that run before every data commit: shares must sum to 1, region codes
+  must exist in their boundary version, no region may be silently missing, every source needs its `SOURCE.md`.
+- **A web map** (Vite, TypeScript, MapLibre GL, PMTiles) with selectable map modes, per-country variants,
+  manual geographic levels, a year slider, and a detail panel with the full published breakdown, year and source.
+- **Provenance everywhere**: the year and the kind of source (census, register, official estimate) are shown
+  on every tooltip and panel, and differing reference years between countries are flagged rather than hidden.
+
+More screenshots are in [`docs/screenshots/`](docs/screenshots/README.md).
+
+### A note on the working notes
+
+`PROGRESS.md`, `QUESTIONS.md`, `HANDOVER.md` and `CLAUDE.md` are the project's day-to-day working log and
+decision record. They are written in Spanish and kept in the repository on purpose, as an honest trail of
+how each data and design decision was made. Code, comments, commit messages and the published site are in English.
 
 ## Core rule: no hand-typed numbers
 
@@ -36,6 +61,9 @@ tiles/                         generated PMTiles (not versioned)
 web/                           Vite + TypeScript + MapLibre GL (Mercator projection)
 scripts/                       Windows helper scripts
 ```
+
+`scripts/notify.ps1` and `scripts/night-shift.ps1` read a local, unversioned `scripts/config.json`;
+copy `scripts/config.example.json` and set your own notification topic.
 
 ### Common data format
 
@@ -81,7 +109,11 @@ All interface text lives in `web/src/i18n/en.json`.
 
 ## Sources and licences
 
-Each source has its own `SOURCE.md` with the exact URL, download date, licence and reference year:
+Each source has its own `SOURCE.md` under `data/raw/<country>/<source>/` with the exact URL, download date,
+licence and reference year. The site's "Sources & methodology" page (`web/sources.html`) is generated from
+them, and [`docs/data-freshness.md`](docs/data-freshness.md) lists the reference year in use per country and mode.
+Raw files of sources without a clear reuse licence are not redistributed; their download scripts regenerate them.
+A few examples:
 
 - U.S. Census Bureau, ACS 5-year Table-Based Summary File: [`data/raw/eeuu/acs5_2024`](data/raw/eeuu/acs5_2024/SOURCE.md)
 - ASARB, 2020 U.S. Religion Census (figures shown citing ASARB; raw workbooks not redistributed): [`data/raw/eeuu/asarb_usrc2020`](data/raw/eeuu/asarb_usrc2020/SOURCE.md)

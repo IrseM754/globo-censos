@@ -4,7 +4,7 @@ Texto para la sesión nueva. **Léelo entero antes de tocar nada.** No se versio
 
 ## 0. Qué leer primero
 1. `CLAUDE.md` (raíz del proyecto): objetivo, reglas obligatorias, arquitectura, formato común de datos, validador. **Manda sobre todo lo demás.**
-2. Memoria del usuario: `C:\Users\VJ\.claude\projects\C--Users-VJ-Documents-globo-censos\memory\MEMORY.md` y sus ficheros.
+2. Memoria del usuario: `MEMORY.md` en la carpeta de memoria de este proyecto bajo `%USERPROFILE%\.claude\projects\` y sus ficheros.
 3. `PROGRESS.md` (plan por fases con `[x]`/`[~]`/`[ ]` y registro de sesiones) y `QUESTIONS.md` (preguntas al usuario, Q1–Q88; las respuestas se aplican al empezar cada sesión).
 
 ## 1. El proyecto en una página
@@ -32,7 +32,7 @@ Texto para la sesión nueva. **Léelo entero antes de tocar nada.** No se versio
   - Nunca `--force`, nunca commit en `main`, nunca `--no-verify`.
   - Haz commit solo de tus propios ficheros. **Nunca** de `.claude/launch.json` ni de `pipeline/download_hagstova_register_timeline.py` (son de otra sesión).
   - Pie de commit: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
-- **No tocar nada fuera de la carpeta del proyecto** (sobre todo `C:\Users\VJ\Documents\VRVC.project`, `src\`, `VRVC_ST\`).
+- **No tocar nada fuera de la carpeta del proyecto** (sobre todo las carpetas hermanas `..\VRVC.project`, `..\src\`, `..\VRVC_ST\`).
 - **Sin pedir permiso**:
   - Las decisiones de diseño reversibles (colores, textos, paleta): decide, documenta y apunta una línea en PROGRESS.md.
   - Al acabar una tarea, sigue con la siguiente del plan.
