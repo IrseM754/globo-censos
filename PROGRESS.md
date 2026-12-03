@@ -1721,3 +1721,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada (`git commit --only`).
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 00:34 → 00:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 2026-12-03 23:08; Q126–Q133 siguen ABIERTAS). Siguen sin aparecer `data/raw/belgique/` para la nacionalidad actual (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (ficheros modificados entre las 00:12 y las 00:15, después del último commit): Finlandia, ciudadanía y país de nacimiento a nivel NUTS0 desde la fila «WHOLE COUNTRY» de StatFin (`pipeline/transform_statfi_finland.py`, `data/processed/suomi_statfi_vaerak*.parquet`, `config/categories.yaml`, `web/src/palette.json`, `web/src/generated/`). No se tocan, no se terminan ni se incluyen en el commit.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada (`git commit --only`).
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
