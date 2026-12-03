@@ -952,3 +952,50 @@ Añadido el censo 2001 (29-4-2001): Inglaterra y Gales (Nomis KS006 etnia, KS007
 2. **Escocia**: se consideran sin cambios los 18 concejos que conservan su código original S12000001–032; la serie de códigos es de hacia 2010, así que un cambio entre 2001 y entonces no se puede descartar con una fuente descargada. ¿Aceptado?
 3. **Nomis UV008**: tres categorías mal colgadas en su árbol («EU countries», «Non EU countries in Western Europe», «Other Central and Western Africa»); corregido en el código (PARENT_FIX) y comprobado que cada nodo suma exacto.
 4. Irlanda del Norte: solo 7 categorías de país de nacimiento (KS05); NISRA tiene tablas más detalladas sin revisar.
+
+## Q110 — Línea temporal: Alemania, registro de extranjeros (AZR) 2005/2010/2015/2020 (no bloquea) · ABIERTA · 2026-12-03
+Añadida la Fachserie 1 Reihe 2 de Destatis (ediciones Excel archivadas en la Statistische Bibliothek; GENESIS y regionalstatistik.de niegan datos a la cuenta de invitado): extranjeros por ciudadanía a 31-12 (guardado como año Y, como la fuente de 2025), país y los 9 Länder de una sola NUTS 2 (tabla 10, ~85 ciudadanías + resto); Regierungsbezirke y Kreise 2015 y 2020 (tabla 18, las 5 más frecuentes + resto). 2010 solo nacional (la edición 2010 es un PDF no legible por máquina).
+1. En NUTS 2 se mezcla detalle: ~85 categorías en los Länder de una sola unidad y top 5 en los Regierungsbezirke. ¿Aceptado, o top 5 para todos?
+2. Resto derivado «Übrige Staatsangehörigkeiten (nicht einzeln ausgewiesen)» = total publicado − ciudadanías listadas (en 2020 incluye las celdas secretas «.»). ¿Aceptado?
+3. «Mazedonien» (2015) se muestra como «North Macedonia» (etiqueta de Eurostat, anacrónica para 2015). ¿O «Macedonia»?
+4. Kreise cambiados después de la fecha: «no data» (Göttingen 2015, Wartburgkreis 2015 y 2020); las listas top 5 no se pueden sumar.
+
+## Q111 — Línea temporal: Suecia 2001 (no bloquea) · ABIERTA · 2026-12-03
+Añadido el país de nacimiento de 2001 (SCB FolkmRegFlandK) por municipio y län; el total nacional cuadra con SCB (8 909 128).
+1. Se usó el año 2001 de SCB (población a 31-12-2001), como el resto de la serie sueca (año = 31 de diciembre). ¿Mantener, o usar 31-12-2000? SCB publica ambos. Recomendación: mantener.
+2. Heby pasó de Västmanland a Uppsala län el 1-1-2007: en 2001 los län SE121 Uppsala y SE125 Västmanland quedan «no data» (Heby como municipio y SE12 sí tienen dato). Knivsta (2003) y Uppsala municipio, «no data». Recomendación: dejarlo así.
+3. «Foreign/Swedish background» no tiene 2001 (la tabla de SCB empieza en 2002). Recomendación: dejar el hueco, no sustituir por 2002.
+
+## Q112 — Línea temporal: Países Bajos 2016 y 2021, país de nacimiento y origen (no bloquea) · ABIERTA · 2026-12-03
+Añadido (Q108.4) el país de nacimiento 2016 y 2021 (CBS 70648ned) y la migratieachtergrond 2016 (37713) por municipio, COROP y provincia con la misma regla de territorio sin cambios: 307 municipios con dato en 2016 y 334 en 2021 (de 342).
+1. Origen 2021: 37713 acaba en 2020 y el herkomstland (85458NED) empieza en 2022 con otra definición. Se deja 2021 sin dato de origen. ¿O usar 2020 (37713) o 2022 (85458NED)? Recomendación: dejar el hueco, no mezclar definiciones.
+2. La nacionalidad 2016/2021 de la línea temporal (nederland/cbs_statline_timeline, 85644NED) solo llega a NUTS0/NUTS2; 84727NED publica municipios hasta 2022. ¿Sustituirla por la municipal de 84727NED? Recomendación: sí (siguiente tarea), quitando la otra para no duplicar.
+
+## Q113 — Línea temporal: Grecia, censo 2001 (no bloquea) · ABIERTA · 2026-12-03
+Añadida la ciudadanía del censo 2001 (ELSTAT SAM03, tablas Μ17 griegos/sin ciudadanía y Μ28 extranjeros por país; total 10 934 097, cuadra en Μ02, Μ17 y Μ28) en NUTS0, las 13 NUTS2 y 48 de 52 NUTS3 (EL301–EL304 «no data»: Atenas era una sola nomarquía). No hay país de nacimiento, etnia, idioma ni religión en 2001.
+1. La tabla nomos → NUTS3 está escrita en el script (comprobada contra las NUTS2 de Μ02 y los nombres); supone que Kallikratis (2011) conservó los límites de los antiguos nomoi. ¿Aceptado o NUTS3 «no data»? Recomendación: aceptar.
+2. Nombres ingleses traducidos por el agente (ELSTAT no tiene edición inglesa de estas tablas): revisar. Sensibles: «Π.Γ.Δ.Μ.» → «Former Yugoslav Republic of Macedonia», «Κατεχόμενα Παλαιστινιακά Εδάφη» → «Occupied Palestinian Territories», «Γιουγκοσλαβία» → «Yugoslavia».
+3. «Λαϊκή Δημοκρατία του Κογκό» (111 personas): por su posición parece el antiguo Zaire, pero dice «República Popular del Congo»; traducido literal con «(as published)». «Δομήνικος» (Dominica, 258) quizá sea la República Dominicana; se deja tal cual.
+4. Macedonia Central (EL52) sin el Monte Athos (como el polígono); el total nacional sí lo incluye.
+
+## Q114 — Línea temporal: Chipre, censo 2001 (no bloquea) · ABIERTA · 2026-12-03
+Añadidos ciudadanía por país (T26), religión (T29) y lengua que mejor habla (T30) del censo 2001 de CYSTAT (Volumen I, PDF bilingüe con capa de texto) por distrito; total 689 565, cuadra en todas las tablas y con el libro de comunidades. Ficheros crudos no versionados («quotations permitted», como Q36).
+1. **Grupo étnico 2001 (T28)** solo para ciudadanos chipriotas (624 755; CYSTAT avisa de que armenios, maronitas y latinos están infrarrepresentados). Leído y comprobado, pero **no publicado**: no hay modo para una base de solo ciudadanos. ¿Añadir variante «Cypriot citizens only»? Recomendación: no por ahora.
+2. **Lugar de nacimiento 2001 (T27)**: por distrito solo Chipre / extranjero / no declarado. No publicado (2011 y 2021 tienen país de nacimiento completo). ¿Mostrarlo? Recomendación: no.
+3. Etiquetas: «Moslems» → «Muslims», «Yungoslavian» → «Yugoslavian», «FYROM» → «Former Yugoslav Republic of Macedonia»; «Hindu» (lengua, seguramente hindi) se deja tal cual. ¿Aceptado?
+4. La religión por distrito de 2001 es la única de Chipre en la línea temporal (2011 no la publicó por distrito).
+
+## Q115 — Línea temporal: Rusia, censo 2002 (no bloquea) · ABIERTA · 2026-12-03
+Añadidas nacionalidad (tomo 4, tabla 3) y ciudadanía (tabla 15) del censo 2002 por sujeto federal (57 de los 60 europeos); total 145 166 731, cuadra con la tabla 1. perepis2002.ru ha caducado: copia del Internet Archive de la URL oficial, aceptada solo si el SHA-1 coincide con el de la CDX (igual en todas las capturas 2006–2026). Ficheros crudos no versionados.
+1. **Sin idioma en 2002**: el censo preguntó qué lenguas se hablan (varias respuestas), no la materna. Se deja el hueco.
+2. **«no data»**: Arcángel (solo publicado junto con Nenets, como en 2010) y Moscú y provincia de Moscú (ampliación de 2012, sin recálculo de 2002). ¿Restar Nenets de Arcángel (dos cifras publicadas)? Recomendación: no.
+3. Ciudadanía: «других стран мира (не перечисленных отдельно)» = total publicado del grupo − países listados (exacto). ¿Aceptado?
+4. Etiquetas inglesas nuevas (20, puestas por el agente): revisar sobre todo «Цыгане» → «Roma», «Цыгане среднеазиатские» → «Central Asian Roma», «Эскимосы» → «Eskimos (Yupik)». Se guardan las grafías de 2002 tal cual («Евреи горские», «Татары крымские», «Якуты»), sin fusionarlas con las de 2010.
+
+## Q116 — Línea temporal: Moldavia, censo 2004 (no bloquea) · ABIERTA · 2026-12-03
+Añadidas etnicidad (vol. 1, tabla 7) y religión (tabla 10) del censo 2004 por raion (35 unidades de la reforma de 2003; Transnistria y Bender «no data» como en 2014); total 3 383 332, cuadra. CC BY 4.0.
+1. Etnicidad: tabla 7 (10 grupos, con judíos, polacos y gitanos, pero «otros» y «no declarada» juntos) en vez de la 6 (8 grupos, «no declarada» aparte); difieren en ±1 en algunas celdas. ¿Aceptada la 7? Recomendación: sí.
+2. **Regla 3**: el agente normalizó los nombres (mayúscula inicial, ş/ţ con cedilla → ș/ț con coma) para que coincidan con 2014. Es tipografía, no agrupación, pero no es «tal como se publica». ¿Aceptado o volver a la grafía original («moldoveni», «ruşi»)? Recomendación: aceptar.
+3. Lengua materna, lengua hablada y ciudadanía de 2004 solo a nivel nacional: omitidas. ¿Mostrar a nivel país? Recomendación: no.
+4. Cinco pueblos de Căușeni y uno de Dubăsari (bajo control de Transnistria) no se censaron; las cifras del raion se publican sin ellos y se muestran con la nota.
+5. «Țigani» → «Roma», como el precedente «Romi/Țigani».

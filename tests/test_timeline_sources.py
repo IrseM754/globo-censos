@@ -1,6 +1,7 @@
 """Older years for the timeline (QUESTIONS.md Q84): Sweden (SCB) and Denmark (DST)."""
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -28,11 +29,19 @@ def _check(df, years, source_prefix):
 @pytest.mark.skipif(not (se.RAW / "FolkmRegFlandK_2011.json").is_file(), reason="run download_scb_sweden_timeline.py")
 def test_sweden():
     df, _ = se.transform()
-    d = _check(df, [2006, 2011, 2016, 2021], "sverige/")
-    lau = d[(d["level"] == "LAU") & (d["variable"] == "country_of_birth")]
-    assert lau.groupby("year")["region_id"].nunique().eq(290).all()      # Knivsta exists in every year kept
-    se_total = d[(d["region_id"] == "SE") & (d["variable"] == "country_of_birth")].groupby("year")["value"].sum()
-    assert se_total[2006] < se_total[2021]
+    d = _check(df, [2001, 2006, 2011, 2016, 2021], "sverige/")
+    assert sorted(d.loc[d["variable"] == "foreign_swedish_background", "year"].unique()) == [2006, 2011, 2016, 2021]
+    cob = d[d["variable"] == "country_of_birth"]
+    lau = cob[cob["level"] == "LAU"].groupby("year")["region_id"].unique()
+    assert all(len(lau[y]) == 290 for y in (2006, 2011, 2016, 2021))
+    assert len(lau[2001]) == 288 and not {"SE_0330", "SE_0380"} & set(lau[2001])    # Knivsta split from Uppsala 2003
+    n3 = set(cob.loc[(cob["level"] == "NUTS3") & (cob["year"] == 2001), "region_id"])
+    assert len(n3) == 19 and not {"SE121", "SE125"} & n3                           # Heby changed county in 2007
+    se_total = cob[cob["region_id"] == "SE"].groupby("year")["value"].sum()
+    j = json.loads((se.RAW / "BefolkningNy_total.json").read_text(encoding="utf-8"))   # SCB's published total
+    published = dict(zip(j["dimension"]["Tid"]["category"]["index"], j["value"]))
+    assert all(se_total[y] == published[str(y)] for y in se_total.index)
+    assert se_total[2001] < se_total[2006] < se_total[2021]
 
 
 @pytest.mark.skipif(not (dk.RAW / "dst_folk1b_timeline" / "FOLK1B_2011.csv").is_file(),

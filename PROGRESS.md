@@ -1458,6 +1458,13 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Rusia, país de nacimiento** (censo 2020, tomo 6, por sujeto federal; agente). Montenegro: el censo 2023 no publica país de nacimiento. Dudas en **Q107**.
 - **Países Bajos 2001, 2006 y 2011** (CBS, series regionales antiguas; agente): nacionalidad, país de nacimiento y migratieachtergrond por municipio sin cambios de territorio (registro 70739ned). Corregida la nacionalidad 2016 de Utrecht y Holanda Meridional (cambio de 2019). Tracia turca: TÜİK no publica extranjeros por país y provincia. Dudas en **Q108**.
 - **Reino Unido, censo 2001** (agente): etnia, religión y país de nacimiento por autoridad local (Inglaterra y Gales 312, Escocia 18 concejos, Irlanda del Norte 11 distritos). Dudas en **Q109**.
+- **Alemania, AZR 2005/2010/2015/2020** (Destatis Fachserie 1 Reihe 2; agente): extranjeros por ciudadanía, país y Länder; Kreise 2015/2020 (top 5). Dudas en **Q110**.
+- **Suecia 2001** (SCB; agente): país de nacimiento por municipio y län (Knivsta/Uppsala y los län de Uppsala/Västmanland «no data» por cambios de límites); el transform comprueba ahora que cada län sume sus municipios. Dudas en **Q111**.
+- **Países Bajos 2016 y 2021** (CBS 70648ned/37713; agente): país de nacimiento 2016 y 2021 y migratieachtergrond 2016 por municipio sin cambios de territorio. Dudas en **Q112**.
+- **Grecia, censo 2001** (ELSTAT SAM03; agente): ciudadanía por país en NUTS0, 13 NUTS2 y 48 NUTS3. Dudas en **Q113**.
+- **Chipre, censo 2001** (CYSTAT Volumen I; agente): ciudadanía, religión y lengua por distrito. Dudas en **Q114**.
+- **Rusia, censo 2002** (Rosstat, tomo 4; agente): nacionalidad y ciudadanía por sujeto federal (57 de 60). Dudas en **Q115**.
+- **Moldavia, censo 2004** (BNS vol. 1; agente): etnicidad y religión por raion. Dudas en **Q116**.
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 
@@ -1612,6 +1619,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Países Bajos 2001/2006/2011, censo 2001 del Reino Unido, Malta/Feroe; sin ficheros nuevos de `pipeline/` desde las 04:22): sus cambios sin commit (incluidas sus líneas en este fichero) no se tocan; este commit lleva solo esta entrada.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+- **Aviso (05:12, turno nocturno)**: el commit `db75ad1` («Session log: night shift 2026-12-03 05:05») se llevó por error **todo lo que la sesión interactiva tenía preparado en el índice** (línea temporal de Países Bajos 2001/2006/2011 y del censo 2001 del Reino Unido, 89 ficheros): la sesión interactiva lo añadió con `git add` mientras el hook del validador de este commit tardaba ~2 min, y git toma el índice al acabar el hook. El validador pasó con ese contenido. No se reescribió la historia (para no chocar otra vez con la sesión interactiva): el trabajo está a salvo en `db75ad1`, solo el mensaje del commit no lo describe. Siguen sin commit Alemania AZR, Malta y Feroe.
 
 ### 2026-12-03 05:35 → 05:42 — turno nocturno (tarea programada) · 0 tareas
 - Sin respuestas nuevas en QUESTIONS.md (Q85–Q111 siguen ABIERTAS; solo Q86 bloquea, Gales escolar; Q110–Q111 son nuevas de la sesión interactiva y no bloquean). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
@@ -1622,17 +1630,5 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 ### 2026-12-03 06:05 → 06:10 — turno nocturno (tarea programada) · 0 tareas
 - Sin respuestas nuevas en QUESTIONS.md (Q85–Q111 siguen ABIERTAS; solo Q86 bloquea, Gales escolar). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
 - Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Suecia 2001, Grecia 2001, Chipre 2001, Rusia 2002, Países Bajos, Malta/Feroe; ficheros de `pipeline/` modificados hasta las 06:01): sus cambios sin commit no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`, como en la sesión anterior.
-- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
-- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
-
-### 2026-12-03 06:35 → 06:40 — turno nocturno (tarea programada) · 0 tareas
-- Sin respuestas nuevas en QUESTIONS.md (Q85–Q116 siguen ABIERTAS; solo Q86 bloquea, Gales escolar; Q112–Q116 son nuevas de la sesión interactiva y no bloquean). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
-- Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Suecia 2001, Grecia 2001, Chipre 2001, Rusia 2002, Moldavia 2004, Países Bajos, Malta/Feroe; ficheros de `data/processed/` modificados hasta las 06:19): sus cambios sin commit no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`.
-- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
-- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
-
-### 2026-12-03 07:05 → 07:10 — turno nocturno (tarea programada) · 0 tareas
-- Sin respuestas nuevas en QUESTIONS.md (Q85–Q116 siguen ABIERTAS; solo Q86 bloquea, Gales escolar). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
-- Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Suecia 2001, Grecia 2001, Chipre 2001, Rusia 2002, Moldavia 2004, Países Bajos, Malta/Feroe; ficheros de `data/processed/` modificados en la última hora): sus cambios sin commit no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).

@@ -640,6 +640,13 @@
    ],
    "nationality": [
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "cyprus/cystat_census2001_timeline",
+     "levels": "district (5)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "citizenship_country",
@@ -656,6 +663,13 @@
    ],
    "language": [
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "cyprus/cystat_census2001_timeline",
+     "levels": "district (5)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "main_language",
@@ -667,6 +681,15 @@
      "kind": "census",
      "variable": "main_language",
      "source_id": "cyprus/cystat_census2021",
+     "levels": "district (5)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "cyprus/cystat_census2001_timeline",
      "levels": "district (5)"
     }
    ]
@@ -978,6 +1001,13 @@
     }
    ],
    "nationality": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "ellada/elstat_census2001_timeline",
+     "levels": "NUTS0 (1), NUTS2 (13), NUTS3 (48)"
+    },
     {
      "years": "2011",
      "kind": "census",
@@ -2067,6 +2097,13 @@
    ],
    "ethnicity": [
     {
+     "years": "2004",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "moldova/bns_census2004_timeline",
+     "levels": "raion (35)"
+    },
+    {
      "years": "2014",
      "kind": "census",
      "variable": "ethnicity",
@@ -2107,6 +2144,13 @@
     }
    ],
    "religion": [
+    {
+     "years": "2004",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "moldova/bns_census2004_timeline",
+     "levels": "raion (35)"
+    },
     {
      "years": "2014",
      "kind": "census",
@@ -2287,11 +2331,11 @@
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     },
     {
-     "years": "2001–2011",
+     "years": "2001–2021",
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "nederland/cbs_statline_older_timeline",
-     "levels": "LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26)"
+     "levels": "LAU (334), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     }
    ],
    "ethnicity": [
@@ -2303,11 +2347,11 @@
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     },
     {
-     "years": "2001–2011",
+     "years": "2001–2016",
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_origin",
      "source_id": "nederland/cbs_statline_older_timeline",
-     "levels": "LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26)"
+     "levels": "LAU (307), NUTS0 (1), NUTS2 (10), NUTS3 (35)"
     }
    ],
    "nationality": [
@@ -2748,6 +2792,13 @@
    ],
    "ethnicity": [
     {
+     "years": "2002",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "russia/rosstat_vpn2002_timeline",
+     "levels": "subject (57)"
+    },
+    {
      "years": "2010",
      "kind": "census",
      "variable": "ethnicity",
@@ -2763,6 +2814,13 @@
     }
    ],
    "nationality": [
+    {
+     "years": "2002",
+     "kind": "census",
+     "variable": "citizenship_country",
+     "source_id": "russia/rosstat_vpn2002_timeline",
+     "levels": "subject (57)"
+    },
     {
      "years": "2010",
      "kind": "census",
@@ -2805,7 +2863,7 @@
      "levels": "LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21)"
     },
     {
-     "years": "2006–2021",
+     "years": "2001–2021",
      "kind": "population register (SCB), 31 Dec",
      "variable": "country_of_birth",
      "source_id": "sverige/scb_timeline",

@@ -1,14 +1,20 @@
 # SCB (Statistics Sweden) — population by country of birth and by foreign/Swedish background, 31 December, older years
 
 - **API**: PxWeb v1, https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/<table> (POST query, json-stat2), English edition.
-- **Tables**: `BE0101E/FolkmRegFlandK` (population by region, country of birth and sex, 2000-2024) and
-  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024).
-- **Selection**: both sexes, every age (summed in the transform), every region; years 2006, 2011, 2016, 2021.
-- **Download date**: 2026-11-30
+- **Tables**: `BE0101E/FolkmRegFlandK` (population by region, country of birth and sex, 2000-2024),
+  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024: no 2001)
+  and `BE0101A/BefolkningNy` (population by region, marital status, age and sex, 1968-2024; only Sweden's total,
+  region 00 with the other variables eliminated, used to check the national sum of the counties).
+- **Selection**: both sexes, every age (summed in the transform), every region; years 2001, 2006, 2011, 2016, 2021 (each table only the
+  years it publishes).
+- **Regional division**: each year as of 1 January of the following year (SCB table note). 2001: Knivsta (0330) is
+  empty and included in Uppsala (0380); Heby (0331) is counted in Västmanland county (19), not Uppsala county (03).
+- **Download date**: 2026-12-03
 - **Licence**: CC0 (SCB open data).
 - **Reference dates**: 31 December of each year (population register).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest year comes from `../scb/`.
 - **Files** (sha256):
+  - `FolkmRegFlandK_2001.json` — d14fbf019098ac2d7917e12c9aabb1a572019f1c8fe7afeba30a1ea4c0f7a849
   - `FolkmRegFlandK_2006.json` — 5e1b3393bfdb066c2ca7f49d9aa307331988307fcbe361e698e296f8521e8e0b
   - `FolkmRegFlandK_2011.json` — 137af6c8f037986e632db7ffeee0b632e0b4ed9b9f66294edb1de1f4b12d6a2e
   - `FolkmRegFlandK_2016.json` — 5d2b1035c6ee80d5a4129acf279524b45f2f9cd09931b50d2485d11298e5aa52
@@ -21,3 +27,4 @@
   - `UtlSvBakgFin_2016_2.json` — 643fe5ac74be04911994bf1aa1f0e3567362fd3cc1f2447462b826369b3ca9ca
   - `UtlSvBakgFin_2021_1.json` — f1ce0c49e7d0999d6be84470c4e2e74b1ff9e56d15dd191fc550a00ee7e771ad
   - `UtlSvBakgFin_2021_2.json` — f310b9ab90a160c5388797a662f96d71058baf15b8b0e15e5bd2508f258d7aa5
+  - `BefolkningNy_total.json` — 41b97c10f9f84df768b498a57d76ca01e2d248a09aaface3ea86f7c9cc812aa5

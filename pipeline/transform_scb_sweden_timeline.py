@@ -11,9 +11,22 @@ Same variables, regions and rules as transform_scb_sweden.py (the newest year), 
                               (the table has no total row), same regions.
 Before 2025 SCB published exact counts (no Cell Key noise), so every total is the sum of its categories.
 Every other region of the NUTS 2024 and LAU 2024 catalogues gets an explicit 'no data' row in every year.
+
+Years: every year downloaded (config/timeline.yaml: 2001, 2006, 2011, 2016, 2021). UtlSvBakgFin starts in 2002, so
+foreign_swedish_background has no 2001. Each year is published in the regional division of 1 January of the following
+year (SCB table note), so a change in force on 1 January D affects the years up to D-2. Changes since 2000 (SCB's
+municipality and county codes; checked against the 2001 cube, whose county totals differ from the sums of their
+municipalities exactly where Heby sits):
+  - 1 January 2003: Knivsta (0330) split from Uppsala (0380). In 2001 Knivsta is empty and Uppsala includes it: both
+    municipalities are 'no data' (never split, their sum shown on neither).
+  - 1 January 2007: Heby (0331, whole municipality) moved from Västmanland county (19) to Uppsala county (03). In 2001
+    Heby is published under 0331 but counted in county 19: both counties (SE121, SE125) are 'no data'; Heby itself and
+    the NUTS 2 region Östra Mellansverige (SE12, which holds both counties) keep their figures.
+Every county kept must equal the sum of its municipalities (checked).
 """
 from __future__ import annotations
 
+import argparse
 import itertools
 import json
 import re
@@ -30,6 +43,18 @@ RAW = schema.RAW_DIR / "sverige" / "scb_timeline"
 OUT = schema.PROCESSED_DIR / "sverige_scb_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "sverige_scb_timeline.labels_en.json"
 LAYER = "culture"
+# (first year in the new division = 1 January D, municipalities 'no data' before it, counties 'no data' before it)
+BOUNDARY_CHANGES = [(2003, {"0330", "0380"}, set()), (2007, set(), {"03", "19"})]
+
+
+def gaps(year: int) -> tuple[set[str], set[str]]:
+    """SCB municipality and county codes whose territory in `year` (division of 1 January year+1) differs from 2024."""
+    munis, counties = set(), set()
+    for first, m, c in BOUNDARY_CHANGES:
+        if year + 1 < first:
+            munis |= m
+            counties |= c
+    return munis, counties
 
 
 def cube(path: Path) -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
@@ -41,21 +66,29 @@ def cube(path: Path) -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
     return df, {d: j["dimension"][d]["category"]["label"] for d in dims}
 
 
-def regions(wide: pd.DataFrame, lau: pd.DataFrame) -> list[tuple[str, str, dict]]:
-    """(level, boundary version, {region_id: leaves}) from a frame indexed by SCB region code."""
+def regions(wide: pd.DataFrame, lau: pd.DataFrame, year: int) -> list[tuple[str, str, dict]]:
+    """(level, boundary version, {region_id: leaves}) from a frame indexed by SCB region code; the regions of
+    gaps(year) are left out (-> 'no data')."""
     counties = [r for r in wide.index if len(r) == 2 and r != "00"]
     municipalities = [r for r in wide.index if len(r) == 4]
     county_nuts3 = lau.drop_duplicates("county").set_index("county")["nuts3"]
     if set(municipalities) != set(lau.index) or set(counties) != set(county_nuts3.index):
         raise ValueError("regions differ from LAU 2024 / counties")
+    gap_munis, gap_counties = gaps(year)
+    if len({county_nuts3[c][:4] for c in gap_counties}) > 1:
+        raise ValueError(f"{year}: territory moved between NUTS 2 regions {gap_counties}")
+    for c in counties:      # a county kept must hold exactly its 2024 municipalities
+        diff = wide.loc[c].sum() - wide.loc[[m for m in municipalities if m[:2] == c]].sum().sum()
+        if (diff != 0) != (c in gap_counties):
+            raise ValueError(f"{year}: county {c} differs from the sum of its municipalities by {diff}")
     n3 = wide.loc[counties].set_axis([county_nuts3[c] for c in counties])
     n2 = n3.groupby(n3.index.str[:4]).sum()
     return [("NUTS0", "NUTS2024", {"SE": n3.sum()}), ("NUTS2", "NUTS2024", dict(n2.iterrows())),
-            ("NUTS3", "NUTS2024", dict(n3.iterrows())),
-            ("LAU", "LAU2024", {lau.at[m, "lau_id"]: wide.loc[m] for m in municipalities})]
+            ("NUTS3", "NUTS2024", {county_nuts3[c]: wide.loc[c] for c in counties if c not in gap_counties}),
+            ("LAU", "LAU2024", {lau.at[m, "lau_id"]: wide.loc[m] for m in municipalities if m not in gap_munis})]
 
 
-def birth(path: Path, lau: pd.DataFrame):
+def birth(path: Path, lau: pd.DataFrame, year: int):
     df, labels = cube(path)
     lab = {k: v.strip() for k, v in labels["Fodelseregion"].items()}
     wide = df.pivot(index="Region", columns="Fodelseregion", values="value").fillna(0.0)
@@ -63,10 +96,10 @@ def birth(path: Path, lau: pd.DataFrame):
     gap = (wide["TOTfod"] - wide[cols].sum(axis=1)).abs().max()
     if gap > 0:
         raise ValueError(f"{path.name}: total differs from the sum of countries by {gap}")
-    return "country_of_birth", regions(wide[cols], lau), lab
+    return "country_of_birth", regions(wide[cols], lau, year), lab
 
 
-def background(paths: list[Path], lau: pd.DataFrame):
+def background(paths: list[Path], lau: pd.DataFrame, year: int):
     frames, lab = [], {}
     for p in paths:
         df, labels = cube(p)
@@ -76,7 +109,7 @@ def background(paths: list[Path], lau: pd.DataFrame):
     wide = df.groupby(["Region", "UtlBakgrund"])["value"].sum().unstack().fillna(0.0)
     if wide.loc["00"].sum() != wide.loc[[r for r in wide.index if len(r) == 2 and r != "00"]].sum().sum():
         raise ValueError("background: country total differs from the sum of counties")
-    return "foreign_swedish_background", regions(wide.drop(index="00"), lau), lab
+    return "foreign_swedish_background", regions(wide.drop(index="00"), lau, year), lab
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
@@ -90,8 +123,9 @@ def transform() -> tuple[pd.DataFrame, dict]:
     years = sorted({int(m.group(1)) for p in RAW.glob("*.json") if (m := re.search(r"_(\d{4})", p.name))})
     rows, labels = [], {}
     for year in years:
-        blocks = [birth(RAW / f"FolkmRegFlandK_{year}.json", lau),
-                  background(sorted(RAW.glob(f"UtlSvBakgFin_{year}_*.json")), lau)]
+        blocks = [birth(RAW / f"FolkmRegFlandK_{year}.json", lau, year)]
+        if bg := sorted(RAW.glob(f"UtlSvBakgFin_{year}_*.json")):     # the table starts in 2002
+            blocks.append(background(bg, lau, year))
         for variable, levels, lab in blocks:
             labels.setdefault(variable, {})
             for level, bv, series in levels:
@@ -113,11 +147,18 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--out-dir", type=Path, default=None, help="write here instead of data/processed")
+    args = ap.parse_args()
+    out, labels_out = OUT, LABELS_OUT
+    if args.out_dir:
+        args.out_dir.mkdir(parents=True, exist_ok=True)
+        out, labels_out = args.out_dir / OUT.name, args.out_dir / LABELS_OUT.name
     df, labels = transform()
-    df.to_parquet(OUT, index=False)
-    LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    df.to_parquet(out, index=False)
+    labels_out.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    print(OUT, len(df), "rows; years", sorted(df["year"].unique()), "; categories",
+    print(out, len(df), "rows; years", sorted(df["year"].unique()), "; categories",
           d.groupby(["variable", "year"])["category"].nunique().to_dict())
     return 0
 

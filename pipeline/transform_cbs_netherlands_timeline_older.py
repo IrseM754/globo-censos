@@ -1,20 +1,24 @@
-r"""Netherlands, CBS StatLine 1 January 2001, 2006, 2011 (download_cbs_netherlands_timeline_older.py) -> common format,
-for the timeline (QUESTIONS.md Q84).
+r"""Netherlands, CBS StatLine 1 January 2001-2021 (download_cbs_netherlands_timeline_older.py) -> common format, for
+the timeline (QUESTIONS.md Q84, Q108.4).
 
 Reads   data/raw/nederland/cbs_statline_older_timeline/*.json
 Writes  <out-dir>/nederland_cbs_statline_older_timeline.{csv|parquet} (parquet when the CSV would exceed 20 MB) and
         the .labels_en.json sidecar ({variable: {Dutch category: English label}}); <out-dir> = data/processed.
 
-Variables (layer culture), as published by CBS's discontinued regional series:
+Variables (layer culture), as published by CBS's discontinued regional series, and their years (SPECS "years"; only
+years of config/timeline.yaml that no other Netherlands source covers for the variable):
   citizenship_country  84727NED Nationaliteit (same variable as 85644NED in nederland/cbs_statline and
-                       nederland/cbs_statline_timeline; the older table lists fewer single nationalities)
-  country_of_birth     70648ned Geboorteland ("Nederland" = born in the Netherlands, as in 85458NED)
+                       nederland/cbs_statline_timeline; the older table lists fewer single nationalities).
+                       2001, 2006, 2011 (2016 and 2021: 85644NED, nederland/cbs_statline_timeline).
+  country_of_birth     70648ned Geboorteland ("Nederland" = born in the Netherlands, as in 85458NED).
+                       2001, 2006, 2011, 2016, 2021.
   country_of_origin    37713 Migratieachtergrond: CBS's migration background until 2022, the predecessor of
                        herkomstland (85458NED, nederland/cbs_statline): own country of birth for the first generation,
                        otherwise the mother's, or the father's if the mother was born in the Netherlands; "Nederlandse
                        achtergrond" = both parents born in the Netherlands. The rules differ only for persons born
                        abroad to two parents born in the Netherlands (Dutch background then, their country of birth
                        as herkomstland now). VARIABLE_ORIGIN below renames it in one place.
+                       2001, 2006, 2011, 2016 (37713 ends in 2020).
 
 Categories (rule 3): the leaves of each table's own hierarchy, names exactly as published (Dutch): the single
 countries / nationalities listed under each continent plus CBS's own "Overig <continent>" rows; Oceania (nationality
@@ -26,8 +30,8 @@ categories. English labels: CBS's English editions with the same codes (03743eng
 "Overig <continent>" rows, absent there, are labelled "Other " + the English continent label of the same table, and
 "Canada en overig Noord-Amerika" as "Canada and other North America".
 
-Geography: each year is published in that year's municipalities (504 in 2001, 458 in 2006, 418 in 2011; 342 in the
-LAU 2024 geometry). Boundary changes come from CBS's "Gebieden; overzicht vanaf 1830" (70739ned): every
+Geography: each year is published in that year's municipalities (504 in 2001, 458 in 2006, 418 in 2011, 390 in
+2016, 352 in 2021; 342 in the LAU 2024 geometry). Boundary changes come from CBS's "Gebieden; overzicht vanaf 1830" (70739ned): every
 municipality's notes list each merger (herindeling), border change (grenswijziging), abolition, creation and code
 or name change with its date and the municipalities involved. All changes dated after 1 January of the reference
 year and up to 1 January 2024 (the LAU 2024 geometry) link the municipalities involved, whatever the number of
@@ -61,7 +65,6 @@ SOURCE_ID = "nederland/cbs_statline_older_timeline"
 RAW = schema.RAW_DIR / "nederland" / "cbs_statline_older_timeline"
 STEM = "nederland_cbs_statline_older_timeline"
 LAYER = "culture"
-YEARS = [2001, 2006, 2011]
 GEOMETRY_DATE = date(2024, 1, 1)  # LAU 2024: the 342 municipalities of 1 January 2024
 MAX_CSV_BYTES = 20_000_000
 VARIABLE_ORIGIN = "country_of_origin"
@@ -75,15 +78,16 @@ IGNORE_EMPTY_CHANGES = False
 SPECS = {
     "citizenship_country": dict(
         table="84727NED", dim="Nationaliteit", col="Bevolking_1", total="T001059", leaf_groups={6, 7, 8, 9},
-        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"),
+        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"), years=[2001, 2006, 2011],
         continent={6: "NAT9269", 7: "NAT9270", 8: "NAT9271", 9: "NAT9272"}),
     "country_of_birth": dict(
         table="70648ned", dim="Geboorteland", col="MannenEnVrouwen_1", total="T001175", leaf_groups={4, 6, 7, 8, 9, 10},
-        extra=set(), english=("03742eng", "CountryOfBirth"),
+        extra=set(), english=("03742eng", "CountryOfBirth"), years=[2001, 2006, 2011, 2016, 2021],
         continent={6: "G007933", 7: "G008519", 8: "G008520", 9: "G008524", 10: "G008531"}),
     VARIABLE_ORIGIN: dict(
         table="37713", dim="Migratieachtergrond", col="MannenEnVrouwen_1", total="T001040",
         leaf_groups={5, 7, 8, 9, 10, 11}, extra={"1012600"}, english=("37325eng", "MigrationBackground"),
+        years=[2001, 2006, 2011, 2016],
         continent={7: "H007933", 8: "H008519", 9: "H008520", 10: "H008524", 11: "H008531"}),
 }
 
@@ -206,7 +210,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     for variable, spec in SPECS.items():
         leaves, nl, en = labels(spec)
         labels_en[variable] = {}
-        for year in YEARS:
+        for year in spec["years"]:
             data = counts(spec, year, leaves)
             old = {k for k in data if k.startswith("GM")}
             comps = groups(year, old, set(lau.index), links)

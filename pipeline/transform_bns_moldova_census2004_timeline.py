@@ -1,0 +1,220 @@
+"""Moldova 2004 Population Census (BNS) -> common format, older year for the timeline (QUESTIONS.md Q84), by
+first-level unit (32 raioane, Chisinau, Balti, ATU Gagauzia).
+
+Files: see data/raw/moldova/bns_census2004_timeline/SOURCE.md (two trilingual Excel workbooks of volume 1).
+
+Modes (rule 3: categories as published, gaps never estimated):
+  - culture/ethnicity   table 7 "Population by nationalities and localities, in territorial aspect" (counts:
+                        9 nationalities and "altele, nedeclarata" = others and not stated, published together).
+                        Same concept as the 2014 «etnia» (the 2004 tables call it «nationalitate»), same
+                        variable key as moldova/bns_census2014_timeline.
+  - religion/religion   table 10 "Population by religions, in territorial aspect" (counts: 10 groups, without
+                        religion, not stated).
+Mother tongue, language usually spoken, citizenship and place of birth are published for the whole country only
+(tables 8, 11 and the migration tables), so those modes are not produced for 2004 (no raion data).
+
+Table 7 also has a national-groups-only companion (table 6, 6 groups + "other" + "not stated" separately); table 7
+is used because it publishes more groups (Jews, Poles, tigani), as the panel shows the full published breakdown.
+
+`category` = the Romanian label as printed in the header, with two typographic normalisations so that identical
+concepts match the 2014 source exactly: the first letter is capitalised (the 2004 headers are lower case, e.g.
+"moldoveni" -> "Moldoveni") and the cedilla letters s/t of the 2004 Windows-1250-era files are written with the
+standard Romanian comma below (ş -> ș, ţ -> ț; "ruşi" -> "Ruși" as in 2014). Header words broken over lines with a
+hyphen are joined ("Penti-" + "costală" -> "Penticostală"). Every header cell is checked against the label.
+English display labels (BNS English line, lightly normalised; the 2014 labels where the name is identical) go to
+the labels_en.json sidecar.
+
+Geography: unit name as printed in each table (spellings differ: "Municipiu Chişinău", "Municipiul Balţi",
+"Raionul Hînceşti", "UTA Găgăuzia", a typo "Raionul ălăraşi" in table 10...) -> ISO 3166-2 code of
+data/boundaries/MDRAI2020 through a diacritic-folded match plus explicit spelling variants; all 35 enumerated units
+must be found exactly once. Bender and the Left Bank of the Dniester (not enumerated, footnote of table 7) get an
+explicit "no data" row in every mode, as in 2014. Every unit row must add up to its published total, and the units
+to the published national total. Shares are over the unit's census population. Zero cells are left out.
+
+Writes <out-dir>/moldova_bns_census2004_timeline.csv and moldova_bns_census2004_timeline.labels_en.json
+(default out-dir: data/processed).
+
+Usage:  .venv\\Scripts\\python.exe pipeline/transform_bns_moldova_census2004_timeline.py [--out-dir DIR]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import unicodedata
+from pathlib import Path
+
+import pandas as pd
+import xlrd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema  # noqa: E402
+from transform_boundaries_moldova_raions import (  # noqa: E402
+    BNS_NAMES, BOUNDARY_VERSION, LEVEL, NOT_ENUMERATED)
+
+RAW = schema.RAW_DIR / "moldova" / "bns_census2004_timeline"
+WB_NAT = RAW / "7_Populatia_pe_nation_localit_ro.xls"
+WB_REL = RAW / "10_Religia_Rne_ro.xls"
+NAME = "moldova_bns_census2004_timeline"
+SOURCE_ID = "moldova/bns_census2004_timeline"
+YEAR = 2004
+
+# Table 7, columns 2..11: (header as printed, starts with; English label)
+NATIONALITIES = [
+    ("moldoveni", "Moldovans"), ("ucraineni", "Ukrainians"), ("ruşi", "Russians"), ("găgăuzi", "Gagauz"),
+    ("bulgari", "Bulgarians"), ("români", "Romanians"), ("evrei", "Jews"), ("polo-nezi", "Poles"),
+    ("ţigani", "Roma"), ("altele, nedeclarată", "Others, not stated"),
+]
+# Table 10, columns 2..13: (Romanian label as printed, header lines joined; first header fragment; English label)
+RELIGIONS = [
+    ("Ortodoxă", "Ortodoxă", "Orthodox"), ("Baptistă", "Baptistă", "Baptist"),
+    ("Adventistă de ziua a şaptea", "Adventistă", "Seventh-day Adventist"),
+    ("Penticostală", "Penti-", "Pentecostal"), ("Creştină de rit vechi", "Creştină de", "Old Rite Christian"),
+    ("Creştină după Evanghelie", "Creştină", "Evangelical Christian"),
+    ("Romano-catolică", "Romano-", "Roman Catholic"),
+    ("Evanghelică sinodo prezbiterian", "Evanghe-", "Evangelical Synodal-Presbyterian"),
+    ("Alte religii", "Alte", "Other religions"), ("Atei", "Atei", "Atheists"),
+    ("Fără religie", "Fără", "Without religion"), ("Nedeclarată", "Nedec-", "Not stated"),
+]
+# Spelling variants of the 2004 tables that the diacritic fold does not resolve (old î orthography, typo).
+VARIANTS = {"hincesti": "MD-HI", "riscani": "MD-RI", "singerei": "MD-SI", "alarasi": "MD-CL",
+            "gagauzia": "MD-GA"}
+
+
+def fold(s: str) -> str:
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower()
+    for p in ("raionul ", "municipiul ", "municipiu ", "mun. ", "u.t.a. ", "uta "):
+        if s.startswith(p):
+            s = s[len(p):]
+    return s.strip()
+
+
+FOLDED = {fold(n): code for code, n in BNS_NAMES.items() if code not in NOT_ENUMERATED}
+
+
+def unit_code(cell) -> str | None:
+    name = fold(str(cell))
+    return FOLDED.get(name) or VARIANTS.get(name)
+
+
+def norm_label(s: str) -> str:
+    s = s.replace("ş", "ș").replace("ţ", "ț").replace("Ş", "Ș").replace("Ţ", "Ț")
+    return s[0].upper() + s[1:]
+
+
+def num(x) -> int:
+    if isinstance(x, float):
+        if x != int(x) or x < 0:
+            raise ValueError(f"not a count: {x!r}")
+        return int(x)
+    if isinstance(x, str) and x.strip() in ("-", ""):
+        return 0
+    raise ValueError(f"unexpected cell {x!r}")
+
+
+def unit_rows(sheet: xlrd.sheet.Sheet, first_col_total: str) -> tuple[dict[str, list], list]:
+    """({ISO code: row} for the 35 enumerated units, national total row)."""
+    units, total = {}, None
+    for r in range(sheet.nrows):
+        row = sheet.row_values(r)
+        if str(row[0]).strip().startswith(first_col_total):
+            if total is not None:
+                raise ValueError(f"{sheet.name}: two total rows")
+            total = row
+            continue
+        code = unit_code(row[0])
+        if code is None or not str(row[0]).strip().startswith(("Raion", "Munic", "U")):
+            continue
+        if code in units:
+            raise ValueError(f"{sheet.name}: unit {code} twice")
+        units[code] = row
+    expected = set(BNS_NAMES) - NOT_ENUMERATED
+    if set(units) != expected or total is None:
+        raise ValueError(f"units differ: {sorted(set(units) ^ expected)}")
+    return units, total
+
+
+def rows_for(code: str, layer: str, variable: str, items: list[tuple[str, int]], total: int) -> list[dict]:
+    return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+             "layer": layer, "variable": variable, "category": cat, "value": float(v), "share": v / total,
+             "source_id": SOURCE_ID} for cat, v in items if v > 0]
+
+
+def nodata(code: str, layer: str, variable: str) -> dict:
+    return {"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+            "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
+            "share": None, "source_id": SOURCE_ID}
+
+
+def have_raw() -> bool:
+    return WB_NAT.is_file() and WB_REL.is_file()
+
+
+def parse(sheet, first_col_total, cats, first_col, layer, variable, totals) -> list[dict]:
+    units, total = unit_rows(sheet, first_col_total)
+    out, sums = [], [0] * len(cats)
+    nat_total = num(total[1])
+    for code, row in units.items():
+        vals = [num(v) for v in row[first_col:first_col + len(cats)]]
+        t = num(row[1])
+        if sum(vals) != t:
+            raise ValueError(f"{variable}, {code}: groups add up to {sum(vals)}, published total {t}")
+        if code in totals and totals[code] != t:
+            raise ValueError(f"{variable}, {code}: total {t} differs from the other table ({totals[code]})")
+        totals[code] = t
+        sums = [a + b for a, b in zip(sums, vals)]
+        out += rows_for(code, layer, variable, list(zip(cats, vals)), t)
+    if sum(sums) != nat_total or [num(v) for v in total[first_col:first_col + len(cats)]] != sums:
+        raise ValueError(f"{variable}: units do not add up to the national row")
+    totals["MD"] = nat_total
+    return out
+
+
+def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
+    """Long-format rows and the English labels sidecar {variable: {category: English label}}."""
+    totals: dict[str, int] = {}
+    nat = xlrd.open_workbook(WB_NAT).sheet_by_index(0)
+    for i, (ro, _) in enumerate(NATIONALITIES):
+        if not str(nat.cell_value(6, 2 + i)).strip().startswith(ro):
+            raise ValueError(f"table 7 col {2 + i}: header {nat.cell_value(6, 2 + i)!r} is not {ro!r}")
+    eth_cats = [norm_label(ro.replace("polo-nezi", "polonezi")) for ro, _ in NATIONALITIES]
+    out = parse(nat, "Republica Moldova -total", eth_cats, 2, "culture", "ethnicity", totals)
+
+    rel = xlrd.open_workbook(WB_REL).sheet_by_index(0)
+    for i, (_, frag, _) in enumerate(RELIGIONS):
+        col = 2 + i
+        cells = [str(rel.cell_value(r, col)).strip() for r in (6, 7)]
+        if frag not in cells:
+            raise ValueError(f"table 10 col {col}: header {cells!r} lacks {frag!r}")
+    rel_cats = [norm_label(ro) for ro, _, _ in RELIGIONS]
+    out += parse(rel, "Republica Moldova", rel_cats, 2, "religion", "religion", totals)
+
+    for code in sorted(NOT_ENUMERATED):
+        out += [nodata(code, "culture", "ethnicity"), nodata(code, "religion", "religion")]
+
+    labels = {"ethnicity": {c: en for c, (_, en) in zip(eth_cats, NATIONALITIES)},
+              "religion": {c: en for c, (_, _, en) in zip(rel_cats, RELIGIONS)}}
+    print(f"Census population (both tables) {totals['MD']}")
+    return pd.DataFrame(out, columns=schema.COLUMNS), labels
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--out-dir", type=Path, default=schema.PROCESSED_DIR)
+    args = ap.parse_args()
+    if not have_raw():
+        print(f"Missing workbooks in {RAW}; run pipeline/download_bns_moldova_census2004_timeline.py first")
+        return 1
+    df, labels = transform()
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    out = args.out_dir / f"{NAME}.csv"
+    df.to_csv(out, index=False)
+    lab = args.out_dir / f"{NAME}.labels_en.json"
+    lab.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(f"Saved: {out} ({len(df)} rows, {df['region_id'].nunique()} regions)")
+    print(f"Saved: {lab}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

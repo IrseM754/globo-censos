@@ -268,6 +268,17 @@
    "unranked": []
   }
  },
+ "cyprus/cystat_census2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Cyprus"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "cyprus/cystat_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
@@ -364,6 +375,15 @@
   }
  },
  "deutschland/destatis_azr2025": {
+  "foreign_citizenship_country": {
+   "foreign_only": true,
+   "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "deutschland/destatis_azr_timeline": {
   "foreign_citizenship_country": {
    "foreign_only": true,
    "native": [],
@@ -590,6 +610,19 @@
     "Ireland"
    ],
    "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "ellada/elstat_census2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Ελληνική (1)"
+   ],
+   "neutral": [
+    "Χωρίς υπηκοότητα - Αδιευκρίνιστη υπηκοότητα"
+   ],
    "partly_native": [],
    "unranked": []
   }
@@ -1857,6 +1890,17 @@
     "Alta localitate din judetul de recenzare: Urban",
     "Alt judet: Rural",
     "Alt judet: Urban"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "russia/rosstat_vpn2002_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "граждане России"
    ],
    "neutral": [],
    "partly_native": [],

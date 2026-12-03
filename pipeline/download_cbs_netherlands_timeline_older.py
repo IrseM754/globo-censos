@@ -1,5 +1,6 @@
 r"""Download the Netherlands' population by nationality, country of birth and migration background on 1 January
-2001, 2006 and 2011 (CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84).
+2001, 2006 and 2011, plus country of birth on 1 January 2016 and 2021 and migration background on 1 January 2016
+(CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84, Q108.4).
 
 The current tables (85644NED nationality, 85458NED country of birth / origin) start in 2014 and 2022. Older years
 come from CBS's discontinued regional series, which publish every region of their own year (the Netherlands, the
@@ -7,7 +8,9 @@ come from CBS's discontinued regional series, which publish every region of thei
   84727NED  Bevolking; geslacht, leeftijd, nationaliteit, regio, 1 januari; 1995-2022
   70648ned  Bevolking op 1 januari; leeftijd, geboorteland en regio; 1996-2023
   37713     Bevolking; leeftijd, migratieachtergrond, geslacht, regio, 1 jan. 1996-2020
-Both sexes, all ages. For the municipal boundary changes since each year (mergers, border changes, name/code
+Both sexes, all ages. Years per table (TABLES): nationality only 2001-2011 (2016 and 2021 come from 85644NED in
+nederland/cbs_statline_timeline); country of birth 2001-2021; migration background 2001-2016 (37713 ends in 2020;
+its successor herkomstland starts in 2022). For the municipal boundary changes since each year (mergers, border changes, name/code
 changes, all with their date) the per-municipality notes of
   70739ned  Gebieden; overzicht vanaf 1830
 are downloaded (dimension RegioS: Title + Description). English labels: 03743eng (nationality), 37325eng
@@ -34,14 +37,16 @@ OUT = schema.RAW_DIR / "nederland" / "cbs_statline_older_timeline"
 API = "https://opendata.cbs.nl/ODataApi/odata"
 FEED = "https://opendata.cbs.nl/ODataFeed/odata"
 HEADERS = {"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"}
-YEARS = [2001, 2006, 2011]  # config/timeline.yaml years older than the existing timeline (2016, 2021)
 TOTAL_SEX, TOTAL_AGE = "T001038", "10000"
-# table -> (category dimension, extra fixed filter, value column)
+# table -> (category dimension, extra fixed filter, value column, reference years). Years of config/timeline.yaml
+# that no other Netherlands source covers for the variable and that the table publishes.
 TABLES = {
-    "84727NED": ("Nationaliteit", f"Geslacht eq '{TOTAL_SEX}' and Leeftijd eq '{TOTAL_AGE}'", "Bevolking_1"),
-    "70648ned": ("Geboorteland", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1"),
-    "37713": ("Migratieachtergrond", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1"),
+    "84727NED": ("Nationaliteit", f"Geslacht eq '{TOTAL_SEX}' and Leeftijd eq '{TOTAL_AGE}'", "Bevolking_1",
+                 [2001, 2006, 2011]),
+    "70648ned": ("Geboorteland", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2001, 2006, 2011, 2016, 2021]),
+    "37713": ("Migratieachtergrond", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2001, 2006, 2011, 2016]),
 }
+YEARS = sorted({y for *_x, years in TABLES.values() for y in years})
 ENGLISH = {"03743eng": "Nationality", "37325eng": "MigrationBackground", "03742eng": "CountryOfBirth"}
 
 SOURCE_MD = """# CBS StatLine — population by nationality, country of birth and migration background, 1 January {years}
@@ -52,14 +57,17 @@ SOURCE_MD = """# CBS StatLine — population by nationality, country of birth an
   - 84727NED — Bevolking; geslacht, leeftijd, nationaliteit, regio, 1 januari; 1995-2022
     (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/84727NED/table).
     Selection: Geslacht = {sex} (men and women), Leeftijd = {age} (all ages), column Bevolking_1.
+    Perioden = {p84727}.
   - 70648ned — Bevolking op 1 januari; leeftijd, geboorteland en regio; 1996-2023
     (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70648ned/table).
     Selection: Leeftijd = {age} (all ages), column MannenEnVrouwen_1 (men and women).
+    Perioden = {p70648}.
   - 37713 — Bevolking; leeftijd, migratieachtergrond, geslacht, regio, 1 jan. 1996-2020
     (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37713/table).
     Selection: Leeftijd = {age} (all ages), column MannenEnVrouwen_1 (men and women, all generations).
+    Perioden = {p37713}.
   - Observations are saved as served with `$select=RegioS,<category dimension>,Perioden,<value column>`.
-  - Perioden = {periods}; all regions (the Netherlands, parts of the country, provinces, COROP regions and the
+  - All regions (the Netherlands, parts of the country, provinces, COROP regions and the
     municipalities of each year).
   - 70739ned — Gebieden; overzicht vanaf 1830 (https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70739ned/table):
     dimension RegioS only (each municipality's dated notes on mergers, border changes and name/code changes).
@@ -107,12 +115,13 @@ def observations(table: str, dim: str, extra: str, col: str, period: str) -> lis
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
-    paths, periods = [], [f"{y}JJ00" for y in YEARS]
-    for table, (dim, extra, col) in TABLES.items():
+    paths = []
+    for table, (dim, extra, col, years) in TABLES.items():
         published = {p["Key"] for p in get(f"{API}/{table}/Perioden", {"$format": "json"})["value"]}
         for d in (dim, "RegioS", "CategoryGroups"):
             paths.append(save(f"{table}.{d}.json", get(f"{API}/{table}/{d}", {"$format": "json"})["value"]))
-        for y, period in zip(YEARS, periods):
+        for y in years:
+            period = f"{y}JJ00"
             if period not in published:
                 raise ValueError(f"{table}: {period} not published")
             rows = observations(table, dim, extra, col, period)
@@ -124,7 +133,7 @@ def main() -> int:
     files = "\n".join(f"  - `{p.name}` — {hashlib.sha256(p.read_bytes()).hexdigest()}" for p in paths)
     (OUT / "SOURCE.md").write_text(SOURCE_MD.format(
         years=", ".join(map(str, YEARS)), api=API, feed=FEED, sex=TOTAL_SEX, age=TOTAL_AGE,
-        periods=", ".join(periods), today=date.today().isoformat(), files=files), encoding="utf-8")
+        **{f"p{t[:5]}": ", ".join(f"{y}JJ00" for y in v[3]) for t, v in TABLES.items()}, today=date.today().isoformat(), files=files), encoding="utf-8")
     return 0
 
 

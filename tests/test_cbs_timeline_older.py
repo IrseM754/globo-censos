@@ -1,4 +1,4 @@
-"""Netherlands, CBS StatLine 1 January 2001, 2006, 2011 (timeline, QUESTIONS.md Q84): national totals, exact sums
+"""Netherlands, CBS StatLine 1 January 2001-2021 (timeline, QUESTIONS.md Q84, Q108.4): national totals, exact sums
 of municipalities for the provinces and 2024 municipalities, and the boundary-change groups."""
 from __future__ import annotations
 
@@ -15,8 +15,11 @@ import transform_cbs_netherlands_timeline_older as t  # noqa: E402
 pytestmark = pytest.mark.skipif(not (t.RAW / "70739ned.RegioS.json").is_file(),
                                 reason="CBS older timeline files not downloaded")
 
-# Published population of the Netherlands on 1 January (NL01, total of each table; all three tables agree).
-NATIONAL = {2001: 15_987_075, 2006: 16_334_210, 2011: 16_655_799}
+# Published population of the Netherlands on 1 January (NL01, total of each table; all tables of a year agree).
+NATIONAL = {2001: 15_987_075, 2006: 16_334_210, 2011: 16_655_799, 2016: 16_979_120, 2021: 17_475_415}
+# Years per variable: 2016/2021 nationality come from nederland/cbs_statline_timeline; 37713 ends in 2020.
+YEARS = {"citizenship_country": {2001, 2006, 2011}, "country_of_birth": {2001, 2006, 2011, 2016, 2021},
+         "country_of_origin": {2001, 2006, 2011, 2016}}
 
 
 @pytest.fixture(scope="module")
@@ -44,6 +47,28 @@ def test_provinces_equal_published_rows(result):
         published = {r["Bevolking_1"] for r in rows if r["RegioS"].startswith("PV") and r["Nationaliteit"] == "T001059"}
         for rid, gg in g.groupby("region_id"):
             assert round(gg["value"].sum()) in published, (year, rid)
+
+
+def test_years_per_variable(result):
+    df, _ = result
+    assert {v: set(g["year"]) for v, g in df.groupby("variable")} == YEARS
+
+
+def test_recent_provinces_equal_published_rows(result):
+    """Country of birth 2016 and 2021: NUTS 2 regions built from municipality groups equal published province rows,
+    except Utrecht (NL35) and Zuid-Holland (NL36) in 2016: Leerdam and Zederik were in Zuid-Holland until
+    they merged into Vijfheerenlanden, Utrecht, in 2019."""
+    df, _ = result
+    d = df[(df["level"] == "NUTS2") & (df["category"] != schema.NO_DATA_CATEGORY)
+           & (df["variable"] == "country_of_birth") & (df["year"] >= 2016)]
+    assert set(d["year"]) == {2016, 2021}
+    for year, g in d.groupby("year"):
+        rows = json.loads((t.RAW / f"70648ned.{year}.data.json").read_text(encoding="utf-8"))
+        published = {r["MannenEnVrouwen_1"] for r in rows
+                     if r["RegioS"].startswith("PV") and r["Geboorteland"] == "T001175"}
+        assert g["region_id"].nunique() >= 10, year
+        for rid, gg in g.groupby("region_id"):
+            assert (round(gg["value"].sum()) in published) != (year == 2016 and rid in ("NL35", "NL36")), (year, rid)
 
 
 def test_every_region_marked_each_year(result):

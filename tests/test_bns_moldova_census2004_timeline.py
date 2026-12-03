@@ -1,0 +1,33 @@
+"""Moldova 2004 census (BNS, timeline): nationality and religion by raion."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
+import schema  # noqa: E402
+import transform_bns_moldova_census2004_timeline as md04  # noqa: E402
+
+
+@pytest.mark.skipif(not md04.have_raw(), reason="run download_bns_moldova_census2004_timeline.py")
+def test_moldova_census2004():
+    df, labels = md04.transform()
+    nd = df["category"] == schema.NO_DATA_CATEGORY
+    d = df[~nd]
+    assert set(d["year"]) == {2004} and (df["source_id"] == "moldova/bns_census2004_timeline").all()
+    assert set(d["variable"]) == {"ethnicity", "religion"}
+    assert d.groupby("variable")["region_id"].nunique().eq(35).all()      # Bender and the Left Bank not enumerated
+    assert set(df.loc[nd, "region_id"]) == {"MD-BD", "MD-SN"}
+    sums = d.groupby(["region_id", "variable"])["share"].sum()
+    assert ((sums - 1).abs() < 1e-9).all()
+    tot = d.groupby("variable")["value"].sum()
+    assert tot.eq(3383332).all()                                          # BNS published census population
+    eth = d[d["variable"] == "ethnicity"].groupby("category")["value"].sum()
+    assert eth["Moldoveni"] == 2564850 and eth["Țigani"] == 12271 and eth["Ruși"] == 201219
+    rel = d[d["variable"] == "religion"].groupby("category")["value"].sum()
+    assert rel["Ortodoxă"] == 3158015 and rel["Nedeclarată"] == 75727
+    cu = d[(d["region_id"] == "MD-CL") & (d["variable"] == "religion")]   # "Raionul ălăraşi" typo in table 10
+    assert cu["value"].sum() == 75075
+    assert labels["ethnicity"]["Moldoveni"] == "Moldovans" and labels["religion"]["Ortodoxă"] == "Orthodox"

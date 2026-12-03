@@ -201,6 +201,8 @@ sources:
                "Ausländer ohne eigene Migrationserfahrung"]
   deutschland/destatis_azr2025:   # Central Register of Foreigners: foreign residents only (Q58.3)
     foreign_citizenship_country: {foreign_only: true}
+  deutschland/destatis_azr_timeline:   # AZR 31 Dec 2005/2010/2015/2020 for the timeline (Q84): foreign residents only
+    foreign_citizenship_country: {foreign_only: true}
   eslovenia/surs_foreigners:   # SURS 05E1018S/05E1014S, foreigners by groups of citizenship: foreign residents only (Q53/Q58.3)
     foreign_citizenship_country: {foreign_only: true}
   cesko/czso_cizinci:   # ČSÚ dataset 290038, foreigners registered by the Ministry of the Interior: foreign residents only (Q55/Q58.3)
@@ -317,6 +319,8 @@ sources:
     passports_held:
       native: ["United Kingdom only", "United Kingdom and Ireland only", "United Kingdom and other (not Ireland)"]
       neutral: ["No passport", "Ireland only", "Ireland and other (not United Kingdom)"]
+  ellada/elstat_census2001_timeline:   # 2001 census (timeline, Q84): Greek citizens
+    citizenship_country: {native: ["Ελληνική (1)"], neutral: ["Χωρίς υπηκοότητα - Αδιευκρίνιστη υπηκοότητα"]}
   ellada/elstat_census2011_timeline:   # 2011 census (timeline, Q84): Greek citizens (dual included) / born in any region of Greece
     citizenship_country: {native: ["Ελλάδα(1)"]}
     citizenship_group: {native: ["Ελλάδα(1)"]}
@@ -330,6 +334,8 @@ sources:
     country_of_birth: {native: ["Deutschland"], neutral: ["Ohne Angabe", "Ungeklärt"]}
     citizenship_group: {native: ["Deutschland"], neutral: ["Sonstige"]}
     country_of_birth_group: {native: ["Deutschland"], neutral: ["Sonstige"]}
+  russia/rosstat_vpn2002_timeline:   # 2002 census (timeline, Q84)
+    citizenship_country: {native: ["граждане России"]}
   russia/rosstat_vpn2010_timeline:   # 2010 census (timeline, Q84)
     citizenship_country: {native: ["граждане России"]}
   cesko/czso_census2001_timeline:   # 2001 census by kraj (timeline, Q84)
@@ -400,6 +406,8 @@ sources:
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}
+  cyprus/cystat_census2001_timeline:   # 2001 census (timeline, Q84)
+    citizenship_country: {native: ["Cyprus"]}
   cyprus/cystat_census2011_timeline:   # 2011 census (timeline, Q84)
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS*"]}   # includes those with Cypriot as second citizenship

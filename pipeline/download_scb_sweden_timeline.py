@@ -6,8 +6,11 @@ published in SCB's earlier tables, PxWeb API v1 (no key), English edition:
   BE0101E/FolkmRegFlandK  Population by region, country of birth and sex. Year 2000 - 2024 (counties, municipalities)
   BE0101Q/UtlSvBakgFin    Number of persons with foreign or Swedish background (detailed division) by region, age and
                           sex. Year 2002 - 2024 (country, counties, municipalities; one cell per age and sex)
-Years: those of config/timeline.yaml from 2006 on (Knivsta was split from Uppsala municipality on 1 January 2003, so
-the earlier figures of Uppsala cover another territory and are left out).
+  BE0101A/BefolkningNy    Population by region, marital status, age and sex. Year 1968 - 2024: only Sweden's total
+                          (region 00, other variables eliminated), to check the national sum of the counties in tests.
+Years: every year of config/timeline.yaml that a table publishes (2001 on; UtlSvBakgFin starts in 2002, so it has no
+2001). Knivsta was split from Uppsala municipality on 1 January 2003 and Heby moved from Västmanland to Uppsala county
+on 1 January 2007: the transform leaves the affected regions of the earlier years as 'no data'.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_scb_sweden_timeline.py
 Writes data/raw/sverige/scb_timeline/<table>_<year>[_<sex>].json (json-stat2) + SOURCE.md.
@@ -28,20 +31,28 @@ import schema  # noqa: E402
 
 OUT = schema.RAW_DIR / "sverige" / "scb_timeline"
 API = "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101"
-FIRST_YEAR = 2006
+FIRST_YEAR = 2001
+HEADERS = {"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"}
 # table -> (selection, split): None = every value; `split` = a variable queried one value at a time (SCB answers at
 # most 150 000 cells per query).
 TABLES = {
     "BE0101E/FolkmRegFlandK": ({"Region": None, "Fodelseregion": None, "Kon": ["1+2"]}, None),
     "BE0101Q/UtlSvBakgFin": ({"Region": None, "UtlBakgrund": None, "Alder": None, "Kon": None}, "Kon"),
 }
+# Sweden's published total population (every other variable eliminated), one file with every year
+TOTAL_TABLE = ("BE0101A/BefolkningNy", {"Region": ["00"], "ContentsCode": ["BE0101N1"]})
 
 SOURCE_MD = """# SCB (Statistics Sweden) — population by country of birth and by foreign/Swedish background, 31 December, older years
 
 - **API**: PxWeb v1, {api}/<table> (POST query, json-stat2), English edition.
-- **Tables**: `BE0101E/FolkmRegFlandK` (population by region, country of birth and sex, 2000-2024) and
-  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024).
-- **Selection**: both sexes, every age (summed in the transform), every region; years {years}.
+- **Tables**: `BE0101E/FolkmRegFlandK` (population by region, country of birth and sex, 2000-2024),
+  `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024: no 2001)
+  and `BE0101A/BefolkningNy` (population by region, marital status, age and sex, 1968-2024; only Sweden's total,
+  region 00 with the other variables eliminated, used to check the national sum of the counties).
+- **Selection**: both sexes, every age (summed in the transform), every region; years {years} (each table only the
+  years it publishes).
+- **Regional division**: each year as of 1 January of the following year (SCB table note). 2001: Knivsta (0330) is
+  empty and included in Uppsala (0380); Heby (0331) is counted in Västmanland county (19), not Uppsala county (03).
 - **Download date**: {today}
 - **Licence**: CC0 (SCB open data).
 - **Reference dates**: 31 December of each year (population register).
@@ -61,7 +72,7 @@ def main() -> int:
     files, wanted = [], years()
     for table, (sel, split) in TABLES.items():
         name = table.split("/")[1]
-        meta = requests.get(f"{API}/{table}", timeout=120).json()
+        meta = requests.get(f"{API}/{table}", headers=HEADERS, timeout=120).json()
         var = {v["code"]: v["values"] for v in meta["variables"]}
         for year in [y for y in wanted if str(y) in var["Tid"]]:
             for part in (var[split] if split else [None]):
@@ -71,12 +82,22 @@ def main() -> int:
                     query.append({"code": split, "selection": {"filter": "item", "values": [part]}})
                 query.append({"code": "Tid", "selection": {"filter": "item", "values": [str(year)]}})
                 r = requests.post(f"{API}/{table}", json={"query": query, "response": {"format": "json-stat2"}},
-                                  timeout=300)
+                                  headers=HEADERS, timeout=300)
                 r.raise_for_status()
                 path = OUT / (f"{name}_{year}" + (f"_{part}" if split else "") + ".json")
                 path.write_text(json.dumps(r.json(), ensure_ascii=False), encoding="utf-8")
                 files.append(f"  - `{path.name}` — {hashlib.sha256(path.read_bytes()).hexdigest()}")
                 print(path.name, len(r.json()["value"]), "cells")
+    table, sel = TOTAL_TABLE
+    query = [{"code": c, "selection": {"filter": "item", "values": v}} for c, v in sel.items()]
+    query.append({"code": "Tid", "selection": {"filter": "item", "values": [str(y) for y in wanted]}})
+    r = requests.post(f"{API}/{table}", json={"query": query, "response": {"format": "json-stat2"}},
+                      headers=HEADERS, timeout=300)
+    r.raise_for_status()
+    path = OUT / f"{table.split('/')[1]}_total.json"
+    path.write_text(json.dumps(r.json(), ensure_ascii=False), encoding="utf-8")
+    files.append(f"  - `{path.name}` — {hashlib.sha256(path.read_bytes()).hexdigest()}")
+    print(path.name, len(r.json()["value"]), "cells")
     (OUT / "SOURCE.md").write_text(SOURCE_MD.format(api=API, years=", ".join(map(str, wanted)),
                                                     today=date.today().isoformat(), files="\n".join(files)),
                                    encoding="utf-8")
