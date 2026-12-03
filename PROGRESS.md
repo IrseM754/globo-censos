@@ -1632,3 +1632,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Suecia 2001, Grecia 2001, Chipre 2001, Rusia 2002, Países Bajos, Malta/Feroe; ficheros de `pipeline/` modificados hasta las 06:01): sus cambios sin commit no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`, como en la sesión anterior.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-03 07:35 → 07:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q85–Q116 siguen ABIERTAS; solo Q86 bloquea, Gales escolar; Q112–Q116 son nuevas de la sesión interactiva y no bloquean). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- Sesión interactiva trabajando a la vez (commit `ad656e3` a las 07:29; quedan sin commit sus ficheros de línea temporal de Países Bajos, Malta y Feroe): no se tocan. Commit construido con índice temporal (`GIT_INDEX_FILE`) sobre `HEAD:PROGRESS.md`.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
