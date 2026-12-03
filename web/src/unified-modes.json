@@ -25,7 +25,7 @@
     "us": ["language__language_at_home"]
   },
   "religion": {
-    "europe": ["religion__religion"],
+    "europe": ["religion__religion", "religion__national_church_membership"],
     "uk": ["religion__religion"],
     "canada": ["religion__religion"],
     "us": ["religion__religious_adherents"]

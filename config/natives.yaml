@@ -385,6 +385,8 @@ sources:
   luxembourg/statec_communes:   # 2021 census by commune, broad groups (DF_B1625/DF_B1626)
     citizenship_group: {native: ["Luxembourgeoise"], neutral: ["Indéterminée"]}
     country_of_birth_group: {native: ["Luxembourg"], neutral: ["Indéterminé"]}
+  portugal/ine_foreign_residents:   # INE 0013219, foreign residents with a residence permit, 31 Dec 2023
+    residence_permit_citizenship_country: {foreign_only: true}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

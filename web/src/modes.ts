@@ -68,6 +68,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "language__main_language", kind: "language", label: "mode.eu.nat.main_language", variableLabel: "variable.eu.nat.main_language" },
   { key: "language__registered_language", kind: "language", label: "mode.eu.nat.registered_language", variableLabel: "variable.eu.nat.registered_language" },
   { key: "religion__religion", kind: "religion", label: "mode.eu.nat.religion", variableLabel: "variable.eu.nat.religion" },
+  { key: "religion__national_church_membership", kind: "religion", label: "mode.eu.nat.national_church_membership", variableLabel: "variable.eu.nat.national_church_membership" },
 ];
 
 /** Canada (Census 2021, Census Profile by census division). */

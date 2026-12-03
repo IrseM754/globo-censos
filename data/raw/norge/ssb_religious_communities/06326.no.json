@@ -1,0 +1,170 @@
+{
+"version": "2.0",
+"class": "dataset",
+"label": "06326: Medlemmer i trus- og livssynssamfunn som søker om offentleg stønad og er utanfor Den norske kyrkja, etter religion/livssyn, statistikkvariabel og år",
+"source": "Statistisk sentralbyrå",
+"updated": "2026-06-10T06:00:00Z",
+"role": {
+"time": [
+"Tid"
+],
+"metric": [
+"ContentsCode"
+]
+},
+"id": [
+"ReligionLivs",
+"ContentsCode",
+"Tid"
+],
+"size": [
+10,
+1,
+1
+],
+"dimension": {
+"ReligionLivs": {
+"label": "religion/livssyn",
+"category": {
+"index": {
+"999": 0,
+"800": 1,
+"200": 2,
+"300": 3,
+"400": 4,
+"500": 5,
+"600": 6,
+"700": 7,
+"900": 8,
+"901": 9
+},
+"label": {
+"999": "I alt",
+"800": "Baha'i",
+"200": "Buddhisme",
+"300": "Hinduisme",
+"400": "Islam",
+"500": "Jødedom",
+"600": "Kristendom",
+"700": "Sikhisme",
+"900": "Livssyn",
+"901": "Andre trus- og livssynssamfunn"
+},
+"note": {
+"500": [
+"Eitt samfunn er ikkje representert i statistikken for 2012"
+],
+"700": [
+"Eitt samfunn er ikkje representert i statistikken for 2010",
+"Eitt samfunn er ikkje representert i statistikken for 2012"
+]
+}
+},
+"extension": {
+"elimination": true,
+"eliminationValueCode": "999",
+"show": "value"
+}
+},
+"ContentsCode": {
+"label": "statistikkvariabel",
+"category": {
+"index": {
+"Medlemmer": 0
+},
+"label": {
+"Medlemmer": "Medlemmer i trus- og livssynssamfunn"
+},
+"unit": {
+"Medlemmer": {
+"base": "personer",
+"decimals": 0
+}
+}
+},
+"extension": {
+"elimination": false,
+"refperiod": {
+"Medlemmer": "1.1."
+},
+"show": "value",
+"measuringType": {
+"Medlemmer": "Stock"
+},
+"priceType": {
+"Medlemmer": "NotApplicable"
+},
+"adjustment": {
+"Medlemmer": "None"
+}
+}
+},
+"Tid": {
+"label": "år",
+"category": {
+"index": {
+"2026": 0
+},
+"label": {
+"2026": "2026"
+}
+},
+"extension": {
+"elimination": false,
+"show": "code"
+}
+}
+},
+"extension": {
+"px": {
+"infofile": "None",
+"tableid": "06326",
+"decimals": 0,
+"official-statistics": true,
+"aggregallowed": true,
+"copyright": false,
+"language": "no",
+"contents": "06326: Medlemmer i trus- og livssynssamfunn som søker om offentleg stønad og er utanfor Den norske kyrkja,",
+"descriptiondefault": false,
+"heading": [
+"ContentsCode",
+"Tid"
+],
+"stub": [
+"ReligionLivs"
+],
+"matrix": "Medlemmer",
+"subject-code": "kf",
+"subject-area": "Kultur og fritid"
+},
+"discontinued": null,
+"contact": [
+{
+"name": "Andrea Ihler Evensen",
+"organization": "Statistisk sentralbyrå",
+"phone": "93 06 06 87",
+"mail": "aie@ssb.no",
+"raw": "Andrea Ihler Evensen, Statistisk sentralbyrå# +47 93 06 06 87#aie@ssb.no"
+},
+{
+"name": "Emmie Stolpe Foss",
+"organization": "Statistisk sentralbyrå",
+"phone": "40 81 14 30",
+"mail": "emm@ssb.no",
+"raw": "Emmie Stolpe Foss, Statistisk sentralbyrå# +47 40 81 14 30#emm@ssb.no"
+}
+]
+},
+"value": [
+800697,
+1030,
+22802,
+14903,
+201899,
+770,
+391292,
+4518,
+159275,
+4208
+]
+}

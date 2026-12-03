@@ -12,7 +12,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Ethnicity | 32 | 1999 | 2026 |
 | Nationality | 49 | 2000 | 2026 |
 | Language | 34 | 2000 | 2025 |
-| Religion | 33 | 2000 | 2026 |
+| Religion | 35 | 2000 | 2026 |
 
 ## What the map shows today
 
@@ -155,6 +155,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DK | Nationality | **main** | `citizenship_country` | 2026 | population register (Statistics Denmark), 1 Oct | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b` |
 | DK | Nationality | **main** | `citizenship_country` | 2011–2021 | population register (Statistics Denmark), 1 Jan | LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11) | `danmark/dst_folk1b_timeline` |
 | DK | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
+| DK | Religion | **main** | `national_church_membership` | 2026 | church register (Statistics Denmark), 1 Jan | LAU (99), NUTS2 (5), NUTS3 (11) | `danmark/dst_church` |
+| DK | Religion | **main** | `national_church_membership` | 2026 | church register (Statistics Denmark), 1 Oct | NUTS0 (1) | `danmark/dst_church_quarterly` |
 | EE | Country of birth | **main** | `country_of_birth` | 2000–2011 | census | NUTS0 (1), NUTS2 (1) | `estonia/stat_census_timeline` |
 | EE | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
 | EE | Country of birth | **main** | `country_of_birth` | 2021 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register_timeline` |
@@ -407,6 +409,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NO | Nationality | **main** | `citizenship_country` | 2001–2021 | population register (SSB), 1 Jan | LAU (355), NUTS0 (1), NUTS2 (6), NUTS3 (15) | `norge/ssb_timeline` |
 | NO | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21ctz_r3` |
 | NO | Nationality | *variant* | `citizenship_country` | 2011–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
+| NO | Religion | **main** | `national_church_membership` | 2025 | church register (SSB) | LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15) | `norge/ssb_church_members` |
 | PL | Country of birth | **main** | `country_of_birth` | 2002 | census | NUTS0 (1), NUTS2 (15) | `polska/gus_census2002_timeline` |
 | PL | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (17), NUTS3 (73) | `europa/eurostat_cens_21cob_r3` |
 | PL | Ethnicity | **main** | `ethnicity` | 2002 | census | NUTS0 (1), NUTS2 (15) | `polska/gus_census2002_timeline` |
@@ -429,6 +432,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PT | Nationality | **main** | `citizenship_country` | 2025 | official population estimate (INE), 31 Dec | NUTS0 (1) | `portugal/ine_estimativas` |
 | PT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (25) | `europa/eurostat_cens_21ctz_r3` |
 | PT | Nationality | *variant* | `citizenship_country` | 2016–2021 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
+| PT | Nationality | *variant* | `residence_permit_citizenship_country` | 2023 | residence permits (INE/AIMA), 31 Dec , foreign residents only | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_foreign_residents` |
 | PT | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `portugal/ine_census2001_timeline` |
 | PT | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2011_timeline` |
 | PT | Religion | **main** | `religion` | 2021 | census | LAU (3092), NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2021_religion` |
@@ -577,7 +581,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CH | Ethnicity |
 | CY | Ethnicity, Religion |
 | DE | Ethnicity |
-| DK | Language, Religion |
+| DK | Language |
 | EL | Ethnicity, Language, Religion |
 | ES | Ethnicity, Language, Religion |
 | FO | Ethnicity |
@@ -596,7 +600,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ME | Country of birth |
 | MT | Ethnicity, Language, Religion |
 | NL | Language, Religion |
-| NO | Ethnicity, Language, Religion |
+| NO | Ethnicity, Language |
 | PT | Ethnicity, Language |
 | RU | Country of birth, Religion |
 | SE | Language, Religion |

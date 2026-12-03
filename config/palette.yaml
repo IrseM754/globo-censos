@@ -821,6 +821,15 @@ modes:
       - *religion_rules
     default: rel_other
 
+  religion__national_church_membership:   # Denmark (Folkekirken, DST KM6/KM1), Norway (Church of Norway, SSB 12026)
+    lightness_spread: 0
+    hue_spread: 0
+    sources: [danmark/dst_church, danmark/dst_church_quarterly, norge/ssb_church_members]
+    rules:
+      - ["Member of National Church|Members of the Church of Norway", rel_lutheran]
+      - ["Not member of National Church|Not a member of the Church of Norway.*", "#857b6c"]   # not members: every other religion and none, like Zensus 2022 "Other, none, not stated"
+    default: rel_other
+
   culture__place_of_birth:   # Armenia, Bosnia and Herzegovina, Kosovo, Romania, North Macedonia, Serbia, Turkey (Thrace), Ukraine (place, not country)
     sources: [ellada/elstat_census2011, armenia/armstat_census2011, kosovo/kas_census2011, srbija/rzs_census2011, armenia/armstat_census2022, bih/bhas_census2013, kosovo/kas_census2024, romania/ins_census2021, severna_makedonija/makstat_census2021, srbija/rzs_census2022, turkey/tuik_adnks_t4, ukraine/ukrstat_census2001]
     residual: ["Birthplace unknown", "Unknown", "place of birth not stated", "Not available"]   # TurkStat ADNKS; BHAS 2013; Ukrstat 2001; KAS 2011
@@ -1032,7 +1041,7 @@ modes:
     default: world_other
 
   culture__residence_permit_citizenship_country:   # Poland, UdSC valid residence permits (foreign residents only, Q67)
-    sources: [polska/udsc_statuses]
+    sources: [portugal/ine_foreign_residents, polska/udsc_statuses]
     residual: ["Unknown"]
     rules:
       - ["Stateless", status_other]

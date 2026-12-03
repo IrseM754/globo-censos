@@ -846,6 +846,22 @@
      "source_id": "danmark/dst_folk1b_timeline",
      "levels": "LAU (99), NUTS0 (1), NUTS2 (5), NUTS3 (11)"
     }
+   ],
+   "religion": [
+    {
+     "years": "2026",
+     "kind": "church register (Statistics Denmark), 1 Jan",
+     "variable": "national_church_membership",
+     "source_id": "danmark/dst_church",
+     "levels": "LAU (99), NUTS2 (5), NUTS3 (11)"
+    },
+    {
+     "years": "2026",
+     "kind": "church register (Statistics Denmark), 1 Oct",
+     "variable": "national_church_membership",
+     "source_id": "danmark/dst_church_quarterly",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "EE": {
@@ -2335,6 +2351,15 @@
      "variable": "citizenship_country",
      "source_id": "norge/ssb_timeline",
      "levels": "LAU (355), NUTS0 (1), NUTS2 (6), NUTS3 (15)"
+    }
+   ],
+   "religion": [
+    {
+     "years": "2025",
+     "kind": "church register (SSB)",
+     "variable": "national_church_membership",
+     "source_id": "norge/ssb_church_members",
+     "levels": "LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15)"
     }
    ]
   },

@@ -1,0 +1,9572 @@
+{
+"id": "KM1",
+"text": "Befolkningen den 1. i kvartalet",
+"description": "Befolkningen den 1. i kvartalet efter sogn, folkekirkemedlemskab og tid",
+"unit": "Antal",
+"suppressedDataValue": "0",
+"updated": "2026-11-10T08:00:00",
+"active": true,
+"contacts": [
+{
+"name": "Dorthe Larsen",
+"phone": "+4523498326",
+"mail": "dla@dst.dk"
+}
+],
+"documentation": {
+"id": "3a8b2144-7b20-4820-aa15-e036969c0169",
+"url": "https://www.dst.dk/statistikdokumentation/3a8b2144-7b20-4820-aa15-e036969c0169"
+},
+"footnote": null,
+"variables": [
+{
+"id": "SOGN",
+"text": "sogn",
+"elimination": true,
+"time": false,
+"map": "denmark_parish_23_4c",
+"values": [
+{
+"id": "7001",
+"text": "7001 Vor Frue (Københavns Kommune)"
+},
+{
+"id": "7002",
+"text": "7002 Helligånds (Københavns Kommune)"
+},
+{
+"id": "7003",
+"text": "7003 Trinitatis (Københavns Kommune)"
+},
+{
+"id": "7004",
+"text": "7004 Sankt Andreas (Københavns Kommune)"
+},
+{
+"id": "7007",
+"text": "7007 Sankt Johannes (Københavns Kommune)"
+},
+{
+"id": "7008",
+"text": "7008 Simeons (Københavns Kommune)"
+},
+{
+"id": "7011",
+"text": "7011 Bethlehem (Københavns Kommune)"
+},
+{
+"id": "7015",
+"text": "7015 Maria (Københavns Kommune)"
+},
+{
+"id": "7016",
+"text": "7016 Elias (Københavns Kommune)"
+},
+{
+"id": "7017",
+"text": "7017 Apostelkirkens (Københavns Kommune)"
+},
+{
+"id": "7018",
+"text": "7018 Gethsemane (Københavns Kommune)"
+},
+{
+"id": "7019",
+"text": "7019 Sankt Matthæus (Københavns Kommune)"
+},
+{
+"id": "7020",
+"text": "7020 Absalons (Københavns Kommune)"
+},
+{
+"id": "7021",
+"text": "7021 Kristkirkens (Københavns Kommune)"
+},
+{
+"id": "7022",
+"text": "7022 Enghave (Københavns Kommune)"
+},
+{
+"id": "7024",
+"text": "7024 Valby (Københavns Kommune)"
+},
+{
+"id": "7025",
+"text": "7025 Johannes Døbers (Københavns Kommune)"
+},
+{
+"id": "7026",
+"text": "7026 Timotheus (Københavns Kommune)"
+},
+{
+"id": "7027",
+"text": "7027 Vigerslev (Københavns Kommune)"
+},
+{
+"id": "7028",
+"text": "7028 Aalholm (Københavns Kommune)"
+},
+{
+"id": "7030",
+"text": "7030 Margrethe (Københavns Kommune)"
+},
+{
+"id": "7036",
+"text": "7036 Holmens (Københavns Kommune)"
+},
+{
+"id": "7037",
+"text": "7037 Garnisons (Københavns Kommune)"
+},
+{
+"id": "7038",
+"text": "7038 Frederiks (Københavns Kommune)"
+},
+{
+"id": "7039",
+"text": "7039 Sankt Pauls (Københavns Kommune)"
+},
+{
+"id": "7040",
+"text": "7040 Østervold (Københavns Kommune)"
+},
+{
+"id": "7041",
+"text": "7041 Kastels (Københavns Kommune)"
+},
+{
+"id": "7042",
+"text": "7042 Frihavns (Københavns Kommune)"
+},
+{
+"id": "7043",
+"text": "7043 Rosenvænget (Københavns Kommune)"
+},
+{
+"id": "7044",
+"text": "7044 Sankt Jakobs (Københavns Kommune)"
+},
+{
+"id": "7045",
+"text": "7045 Davids (Københavns Kommune)"
+},
+{
+"id": "7046",
+"text": "7046 Hans Egedes (Københavns Kommune)"
+},
+{
+"id": "7050",
+"text": "7050 Anna (Københavns Kommune)"
+},
+{
+"id": "7051",
+"text": "7051 Sankt Stefans (Københavns Kommune)"
+},
+{
+"id": "7052",
+"text": "7052 Samuels (Københavns Kommune)"
+},
+{
+"id": "7053",
+"text": "7053 Kingo-Samuel (Københavns Kommune)"
+},
+{
+"id": "7054",
+"text": "7054 Aldersro (Københavns Kommune)"
+},
+{
+"id": "7055",
+"text": "7055 Kildevælds (Københavns Kommune)"
+},
+{
+"id": "7056",
+"text": "7056 Sions (Københavns Kommune)"
+},
+{
+"id": "7057",
+"text": "7057 Hyltebjerg (Københavns Kommune)"
+},
+{
+"id": "7058",
+"text": "7058 Vanløse (Københavns Kommune)"
+},
+{
+"id": "7059",
+"text": "7059 Advents (Københavns Kommune)"
+},
+{
+"id": "7060",
+"text": "7060 Grøndals (Københavns Kommune)"
+},
+{
+"id": "7061",
+"text": "7061 Ansgarkirkens (Københavns Kommune)"
+},
+{
+"id": "7062",
+"text": "7062 Kapernaums (Københavns Kommune)"
+},
+{
+"id": "7063",
+"text": "7063 Tagensbo (Københavns Kommune)"
+},
+{
+"id": "7064",
+"text": "7064 Bispebjerg (Københavns Kommune)"
+},
+{
+"id": "7065",
+"text": "7065 Emdrup (Københavns Kommune)"
+},
+{
+"id": "7066",
+"text": "7066 Lundehus (Københavns Kommune)"
+},
+{
+"id": "7067",
+"text": "7067 Husum (Københavns Kommune)"
+},
+{
+"id": "7068",
+"text": "7068 Brønshøj (Københavns Kommune)"
+},
+{
+"id": "7069",
+"text": "7069 Utterslev (Københavns Kommune)"
+},
+{
+"id": "7070",
+"text": "7070 Husumvold (Københavns Kommune)"
+},
+{
+"id": "7071",
+"text": "7071 Bellahøj (Københavns Kommune)"
+},
+{
+"id": "7080",
+"text": "7080 Islands Brygges (Københavns Kommune)"
+},
+{
+"id": "7081",
+"text": "7081 Christians (Københavns Kommune)"
+},
+{
+"id": "7082",
+"text": "7082 Vor Frelsers (Københavns Kommune)"
+},
+{
+"id": "7083",
+"text": "7083 Nathanaels (Københavns Kommune)"
+},
+{
+"id": "7084",
+"text": "7084 Sundby (Københavns Kommune)"
+},
+{
+"id": "7085",
+"text": "7085 Allehelgens (Københavns Kommune)"
+},
+{
+"id": "7086",
+"text": "7086 Filips (Københavns Kommune)"
+},
+{
+"id": "7087",
+"text": "7087 Sundkirkens (Københavns Kommune)"
+},
+{
+"id": "7088",
+"text": "7088 Højdevangs (Københavns Kommune)"
+},
+{
+"id": "7089",
+"text": "7089 Simon Peters (Københavns Kommune)"
+},
+{
+"id": "7090",
+"text": "7090 Solvang (Københavns Kommune)"
+},
+{
+"id": "7101",
+"text": "7101 Frederiksberg (Frederiksberg Kommune)"
+},
+{
+"id": "7102",
+"text": "7102 Sankt Lukas (Frederiksberg Kommune)"
+},
+{
+"id": "7103",
+"text": "7103 Solbjerg (Frederiksberg Kommune)"
+},
+{
+"id": "7104",
+"text": "7104 Lindevang (Frederiksberg Kommune)"
+},
+{
+"id": "7105",
+"text": "7105 Flintholm (Frederiksberg Kommune)"
+},
+{
+"id": "7106",
+"text": "7106 Sankt Thomas (Frederiksberg Kommune)"
+},
+{
+"id": "7107",
+"text": "7107 Mariendals (Frederiksberg Kommune)"
+},
+{
+"id": "7108",
+"text": "7108 Godthaabs (Frederiksberg Kommune)"
+},
+{
+"id": "7109",
+"text": "7109 Sankt Markus (Frederiksberg Kommune)"
+},
+{
+"id": "7110",
+"text": "7110 Helleruplund (Gentofte Kommune)"
+},
+{
+"id": "7111",
+"text": "7111 Gentofte (Gentofte Kommune)"
+},
+{
+"id": "7112",
+"text": "7112 Jægersborg (Gentofte Kommune)"
+},
+{
+"id": "7113",
+"text": "7113 Vangede (Gentofte Kommune)"
+},
+{
+"id": "7114",
+"text": "7114 Dyssegård (Gentofte Kommune)"
+},
+{
+"id": "7115",
+"text": "7115 Ordrup (Gentofte Kommune)"
+},
+{
+"id": "7116",
+"text": "7116 Skovshoved (Gentofte Kommune)"
+},
+{
+"id": "7117",
+"text": "7117 Hellerup (Gentofte Kommune)"
+},
+{
+"id": "7118",
+"text": "7118 Maglegårds (Gentofte Kommune)"
+},
+{
+"id": "7119",
+"text": "7119 Kongens Lyngby (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7120",
+"text": "7120 Christians (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7121",
+"text": "7121 Virum (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7122",
+"text": "7122 Sorgenfri (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7123",
+"text": "7123 Lundtofte (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7124",
+"text": "7124 Taarbæk (Lyngby-Taarbæk Kommune)"
+},
+{
+"id": "7125",
+"text": "7125 Søllerød (Rudersdal Kommune)"
+},
+{
+"id": "7126",
+"text": "7126 Vedbæk (Rudersdal Kommune)"
+},
+{
+"id": "7127",
+"text": "7127 Ny Holte (Rudersdal Kommune)"
+},
+{
+"id": "7128",
+"text": "7128 Gammel Holte (Rudersdal Kommune)"
+},
+{
+"id": "7129",
+"text": "7129 Nærum (Rudersdal Kommune)"
+},
+{
+"id": "7130",
+"text": "7130 Gladsaxe (Gladsaxe Kommune)"
+},
+{
+"id": "7131",
+"text": "7131 Søborggård (Gladsaxe Kommune)"
+},
+{
+"id": "7132",
+"text": "7132 Bagsværd (Gladsaxe Kommune)"
+},
+{
+"id": "7133",
+"text": "7133 Stengård (Gladsaxe Kommune)"
+},
+{
+"id": "7134",
+"text": "7134 Mørkhøj (Gladsaxe Kommune)"
+},
+{
+"id": "7135",
+"text": "7135 Herlev (Herlev Kommune)"
+},
+{
+"id": "7136",
+"text": "7136 Præstebro (Herlev Kommune)"
+},
+{
+"id": "7137",
+"text": "7137 Rødovre (Rødovre Kommune)"
+},
+{
+"id": "7138",
+"text": "7138 Grøndalslund (Rødovre Kommune)"
+},
+{
+"id": "7139",
+"text": "7139 Islev (Rødovre Kommune)"
+},
+{
+"id": "7140",
+"text": "7140 Hendriksholm (Rødovre Kommune)"
+},
+{
+"id": "7141",
+"text": "7141 Hvidovre (Hvidovre Kommune)"
+},
+{
+"id": "7142",
+"text": "7142 Strandmarks (Hvidovre Kommune)"
+},
+{
+"id": "7143",
+"text": "7143 Risbjerg (Hvidovre Kommune)"
+},
+{
+"id": "7144",
+"text": "7144 Brøndbyvester (Brøndby Kommune)"
+},
+{
+"id": "7145",
+"text": "7145 Brøndbyøster (Brøndby Kommune)"
+},
+{
+"id": "7146",
+"text": "7146 Avedøre (Hvidovre Kommune)"
+},
+{
+"id": "7147",
+"text": "7147 Glostrup (Glostrup Kommune)"
+},
+{
+"id": "7148",
+"text": "7148 Herstedøster (Albertslund Kommune)"
+},
+{
+"id": "7149",
+"text": "7149 Vallensbæk (Vallensbæk Kommune)"
+},
+{
+"id": "7150",
+"text": "7150 Torslunde (Ishøj Kommune)"
+},
+{
+"id": "7151",
+"text": "7151 Ishøj (Ishøj Kommune)"
+},
+{
+"id": "7152",
+"text": "7152 Høje Tåstrup (Høje-Taastrup Kommune)"
+},
+{
+"id": "7153",
+"text": "7153 Tåstrup Nykirke (Høje-Taastrup Kommune)"
+},
+{
+"id": "7154",
+"text": "7154 Værløse (Furesø Kommune)"
+},
+{
+"id": "7155",
+"text": "7155 Herstedvester (Albertslund Kommune)"
+},
+{
+"id": "7156",
+"text": "7156 Roskilde Domsogn (Roskilde Kommune)"
+},
+{
+"id": "7157",
+"text": "7157 Roskilde Søndre (Roskilde Kommune)"
+},
+{
+"id": "7158",
+"text": "7158 Vor Frue (Roskilde Kommune)"
+},
+{
+"id": "7159",
+"text": "7159 Sankt Jørgensbjerg (Roskilde Kommune)"
+},
+{
+"id": "7160",
+"text": "7160 Himmelev (Roskilde Kommune)"
+},
+{
+"id": "7161",
+"text": "7161 Hvedstrup (Roskilde Kommune)"
+},
+{
+"id": "7162",
+"text": "7162 Fløng (Høje-Taastrup Kommune)"
+},
+{
+"id": "7163",
+"text": "7163 Herslev (Lejre Kommune)"
+},
+{
+"id": "7164",
+"text": "7164 Gevninge (Lejre Kommune)"
+},
+{
+"id": "7165",
+"text": "7165 Kornerup (Lejre Kommune)"
+},
+{
+"id": "7166",
+"text": "7166 Svogerslev (Roskilde Kommune)"
+},
+{
+"id": "7167",
+"text": "7167 Ågerup (Roskilde Kommune)"
+},
+{
+"id": "7168",
+"text": "7168 Kirkerup (Roskilde Kommune)"
+},
+{
+"id": "7169",
+"text": "7169 Jyllinge (Roskilde Kommune)"
+},
+{
+"id": "7170",
+"text": "7170 Gundsømagle (Roskilde Kommune)"
+},
+{
+"id": "7171",
+"text": "7171 Osted (Lejre Kommune)"
+},
+{
+"id": "7172",
+"text": "7172 Allerslev (Lejre Kommune)"
+},
+{
+"id": "7173",
+"text": "7173 Kirke Hvalsø (Lejre Kommune)"
+},
+{
+"id": "7174",
+"text": "7174 Særløse (Lejre Kommune)"
+},
+{
+"id": "7175",
+"text": "7175 Kirke Saaby (Lejre Kommune)"
+},
+{
+"id": "7176",
+"text": "7176 Kisserup (Lejre Kommune)"
+},
+{
+"id": "7177",
+"text": "7177 Rye (Lejre Kommune)"
+},
+{
+"id": "7178",
+"text": "7178 Kirke Sonnerup (Lejre Kommune)"
+},
+{
+"id": "7179",
+"text": "7179 Kirke Hyllinge (Lejre Kommune)"
+},
+{
+"id": "7180",
+"text": "7180 Lyndby (Lejre Kommune)"
+},
+{
+"id": "7181",
+"text": "7181 Sæby (Lejre Kommune)"
+},
+{
+"id": "7182",
+"text": "7182 Gershøj (Lejre Kommune)"
+},
+{
+"id": "7183",
+"text": "7183 Frydendal (Holbæk Kommune)"
+},
+{
+"id": "7184",
+"text": "7184 Sengeløse (Høje-Taastrup Kommune)"
+},
+{
+"id": "7185",
+"text": "7185 Ledøje (Egedal Kommune)"
+},
+{
+"id": "7186",
+"text": "7186 Smørum (Egedal Kommune)"
+},
+{
+"id": "7187",
+"text": "7187 Ballerup (Ballerup Kommune)"
+},
+{
+"id": "7188",
+"text": "7188 Måløv (Ballerup Kommune)"
+},
+{
+"id": "7189",
+"text": "7189 Skovlunde (Ballerup Kommune)"
+},
+{
+"id": "7190",
+"text": "7190 Tårnby (Tårnby Kommune)"
+},
+{
+"id": "7191",
+"text": "7191 Kastrup (Tårnby Kommune)"
+},
+{
+"id": "7192",
+"text": "7192 Store Magleby (Dragør Kommune)"
+},
+{
+"id": "7193",
+"text": "7193 Dragør (Dragør Kommune)"
+},
+{
+"id": "7194",
+"text": "7194 Greve (Greve Kommune)"
+},
+{
+"id": "7195",
+"text": "7195 Hundige-Kildebrønde (Greve Kommune)"
+},
+{
+"id": "7196",
+"text": "7196 Reerslev (Høje-Taastrup Kommune)"
+},
+{
+"id": "7197",
+"text": "7197 Vindinge (Roskilde Kommune)"
+},
+{
+"id": "7198",
+"text": "7198 Snoldelev (Roskilde Kommune)"
+},
+{
+"id": "7199",
+"text": "7199 Tune (Greve Kommune)"
+},
+{
+"id": "7200",
+"text": "7200 Karlslunde (Greve Kommune)"
+},
+{
+"id": "7201",
+"text": "7201 Karlstrup (Solrød Kommune)"
+},
+{
+"id": "7202",
+"text": "7202 Havdrup (Solrød Kommune)"
+},
+{
+"id": "7203",
+"text": "7203 Solrød (Solrød Kommune)"
+},
+{
+"id": "7204",
+"text": "7204 Jersie (Solrød Kommune)"
+},
+{
+"id": "7205",
+"text": "7205 Kirke Skensved (Solrød Kommune)"
+},
+{
+"id": "7206",
+"text": "7206 Køge (Køge Kommune)"
+},
+{
+"id": "7207",
+"text": "7207 Ølsemagle (Køge Kommune)"
+},
+{
+"id": "7208",
+"text": "7208 Rorup (Lejre Kommune)"
+},
+{
+"id": "7209",
+"text": "7209 Glim (Lejre Kommune)"
+},
+{
+"id": "7210",
+"text": "7210 Gadstrup (Roskilde Kommune)"
+},
+{
+"id": "7211",
+"text": "7211 Syv (Roskilde Kommune)"
+},
+{
+"id": "7212",
+"text": "7212 Ørsted (Roskilde Kommune)"
+},
+{
+"id": "7213",
+"text": "7213 Dåstrup (Roskilde Kommune)"
+},
+{
+"id": "7214",
+"text": "7214 Borup (Køge Kommune, Ringsted Kommune)"
+},
+{
+"id": "7215",
+"text": "7215 Kimmerslev (Køge Kommune)"
+},
+{
+"id": "7216",
+"text": "7216 Ejby (Køge Kommune)"
+},
+{
+"id": "7217",
+"text": "7217 Nørre Dalby (Køge Kommune)"
+},
+{
+"id": "7218",
+"text": "7218 Højelse (Køge Kommune)"
+},
+{
+"id": "7219",
+"text": "7219 Ubby (Kalundborg Kommune)"
+},
+{
+"id": "7220",
+"text": "7220 Svallerup (Kalundborg Kommune)"
+},
+{
+"id": "7221",
+"text": "7221 Store Fuglede (Kalundborg Kommune)"
+},
+{
+"id": "7222",
+"text": "7222 Lille Fuglede (Kalundborg Kommune)"
+},
+{
+"id": "7223",
+"text": "7223 Sæby (Kalundborg Kommune)"
+},
+{
+"id": "7224",
+"text": "7224 Hallenslev (Kalundborg Kommune)"
+},
+{
+"id": "7225",
+"text": "7225 Buerup (Kalundborg Kommune)"
+},
+{
+"id": "7226",
+"text": "7226 Reerslev (Kalundborg Kommune)"
+},
+{
+"id": "7227",
+"text": "7227 Ruds Vedby (Sorø Kommune)"
+},
+{
+"id": "7228",
+"text": "7228 Tersløse (Sorø Kommune)"
+},
+{
+"id": "7229",
+"text": "7229 Skellebjerg (Sorø Kommune)"
+},
+{
+"id": "7230",
+"text": "7230 Niløse (Sorø Kommune)"
+},
+{
+"id": "7231",
+"text": "7231 Ørslev (Kalundborg Kommune)"
+},
+{
+"id": "7232",
+"text": "7232 Solbjerg (Kalundborg Kommune)"
+},
+{
+"id": "7233",
+"text": "7233 Havrebjerg (Slagelse Kommune)"
+},
+{
+"id": "7234",
+"text": "7234 Gierslev (Kalundborg Kommune)"
+},
+{
+"id": "7235",
+"text": "7235 Finderup (Kalundborg Kommune, Sorø Kommune)"
+},
+{
+"id": "7236",
+"text": "7236 Gørlev (Kalundborg Kommune)"
+},
+{
+"id": "7237",
+"text": "7237 Bakkendrup (Kalundborg Kommune)"
+},
+{
+"id": "7238",
+"text": "7238 Kirke Helsinge (Kalundborg Kommune)"
+},
+{
+"id": "7239",
+"text": "7239 Drøsselbjerg (Kalundborg Kommune)"
+},
+{
+"id": "7240",
+"text": "7240 Tranebjerg (Samsø Kommune)"
+},
+{
+"id": "7241",
+"text": "7241 Besser (Samsø Kommune)"
+},
+{
+"id": "7242",
+"text": "7242 Onsbjerg (Samsø Kommune)"
+},
+{
+"id": "7243",
+"text": "7243 Kolby (Samsø Kommune)"
+},
+{
+"id": "7244",
+"text": "7244 Nordby (Samsø Kommune)"
+},
+{
+"id": "7245",
+"text": "7245 Stenlille (Sorø Kommune)"
+},
+{
+"id": "7246",
+"text": "7246 Orø (Holbæk Kommune)"
+},
+{
+"id": "7247",
+"text": "7247 Føllenslev (Kalundborg Kommune)"
+},
+{
+"id": "7248",
+"text": "7248 Særslev (Kalundborg Kommune)"
+},
+{
+"id": "7249",
+"text": "7249 Bregninge (Kalundborg Kommune)"
+},
+{
+"id": "7250",
+"text": "7250 Bjergsted (Kalundborg Kommune)"
+},
+{
+"id": "7251",
+"text": "7251 Viskinge (Kalundborg Kommune)"
+},
+{
+"id": "7252",
+"text": "7252 Aunsø (Kalundborg Kommune)"
+},
+{
+"id": "7253",
+"text": "7253 Værslev (Kalundborg Kommune)"
+},
+{
+"id": "7254",
+"text": "7254 Jorløse (Kalundborg Kommune)"
+},
+{
+"id": "7255",
+"text": "7255 Vallekilde (Odsherred Kommune)"
+},
+{
+"id": "7256",
+"text": "7256 Hørve (Odsherred Kommune)"
+},
+{
+"id": "7257",
+"text": "7257 Sejerø (Kalundborg Kommune)"
+},
+{
+"id": "7258",
+"text": "7258 Nykøbing Sj (Odsherred Kommune)"
+},
+{
+"id": "7259",
+"text": "7259 Rørvig (Odsherred Kommune)"
+},
+{
+"id": "7260",
+"text": "7260 Odden (Odsherred Kommune)"
+},
+{
+"id": "7261",
+"text": "7261 Højby (Odsherred Kommune)"
+},
+{
+"id": "7262",
+"text": "7262 Vig (Odsherred Kommune)"
+},
+{
+"id": "7263",
+"text": "7263 Nørre Asmindrup (Odsherred Kommune)"
+},
+{
+"id": "7264",
+"text": "7264 Egebjerg (Odsherred Kommune)"
+},
+{
+"id": "7265",
+"text": "7265 Grevinge (Odsherred Kommune)"
+},
+{
+"id": "7266",
+"text": "7266 Asnæs (Odsherred Kommune)"
+},
+{
+"id": "7267",
+"text": "7267 Fårevejle (Odsherred Kommune)"
+},
+{
+"id": "7268",
+"text": "7268 Vor Frue (Kalundborg Kommune)"
+},
+{
+"id": "7269",
+"text": "7269 Raklev (Kalundborg Kommune)"
+},
+{
+"id": "7270",
+"text": "7270 Røsnæs (Kalundborg Kommune)"
+},
+{
+"id": "7271",
+"text": "7271 Tømmerup (Kalundborg Kommune)"
+},
+{
+"id": "7272",
+"text": "7272 Årby (Kalundborg Kommune)"
+},
+{
+"id": "7273",
+"text": "7273 Rørby (Kalundborg Kommune)"
+},
+{
+"id": "7274",
+"text": "7274 Sankt Nikolai (Holbæk Kommune)"
+},
+{
+"id": "7275",
+"text": "7275 Tveje Merløse (Holbæk Kommune)"
+},
+{
+"id": "7276",
+"text": "7276 Butterup (Holbæk Kommune)"
+},
+{
+"id": "7277",
+"text": "7277 Tuse (Holbæk Kommune)"
+},
+{
+"id": "7278",
+"text": "7278 Nørre Jernløse (Holbæk Kommune)"
+},
+{
+"id": "7279",
+"text": "7279 Kvanløse (Holbæk Kommune)"
+},
+{
+"id": "7280",
+"text": "7280 Sønder Jernløse (Holbæk Kommune)"
+},
+{
+"id": "7281",
+"text": "7281 Søstrup (Holbæk Kommune)"
+},
+{
+"id": "7282",
+"text": "7282 Sønder Asmindrup (Holbæk Kommune)"
+},
+{
+"id": "7283",
+"text": "7283 Grandløse (Holbæk Kommune)"
+},
+{
+"id": "7284",
+"text": "7284 Tølløse (Holbæk Kommune)"
+},
+{
+"id": "7285",
+"text": "7285 Ågerup (Holbæk Kommune)"
+},
+{
+"id": "7286",
+"text": "7286 Soderup (Holbæk Kommune)"
+},
+{
+"id": "7287",
+"text": "7287 Kirke Eskilstrup (Holbæk Kommune)"
+},
+{
+"id": "7288",
+"text": "7288 Store Tåstrup (Holbæk Kommune)"
+},
+{
+"id": "7289",
+"text": "7289 Ugerløse (Holbæk Kommune)"
+},
+{
+"id": "7290",
+"text": "7290 Undløse (Holbæk Kommune)"
+},
+{
+"id": "7291",
+"text": "7291 Søndersted (Holbæk Kommune)"
+},
+{
+"id": "7292",
+"text": "7292 Udby (Holbæk Kommune)"
+},
+{
+"id": "7293",
+"text": "7293 Hørby (Holbæk Kommune)"
+},
+{
+"id": "7294",
+"text": "7294 Hagested (Holbæk Kommune)"
+},
+{
+"id": "7295",
+"text": "7295 Gislinge (Holbæk Kommune)"
+},
+{
+"id": "7296",
+"text": "7296 Kundby (Holbæk Kommune)"
+},
+{
+"id": "7297",
+"text": "7297 Hjembæk (Holbæk Kommune)"
+},
+{
+"id": "7298",
+"text": "7298 Svinninge (Holbæk Kommune)"
+},
+{
+"id": "7299",
+"text": "7299 Jyderup (Holbæk Kommune)"
+},
+{
+"id": "7300",
+"text": "7300 Holmstrup (Holbæk Kommune)"
+},
+{
+"id": "7301",
+"text": "7301 Stigs Bjergby (Holbæk Kommune)"
+},
+{
+"id": "7302",
+"text": "7302 Mørkøv (Holbæk Kommune)"
+},
+{
+"id": "7303",
+"text": "7303 Skamstrup (Holbæk Kommune)"
+},
+{
+"id": "7304",
+"text": "7304 Karrebæk (Næstved Kommune)"
+},
+{
+"id": "7305",
+"text": "7305 Fodby (Næstved Kommune)"
+},
+{
+"id": "7306",
+"text": "7306 Herlufsholm (Næstved Kommune)"
+},
+{
+"id": "7307",
+"text": "7307 Gunderslev (Næstved Kommune)"
+},
+{
+"id": "7308",
+"text": "7308 Skælskør (Slagelse Kommune)"
+},
+{
+"id": "7309",
+"text": "7309 Eggeslevmagle (Slagelse Kommune)"
+},
+{
+"id": "7310",
+"text": "7310 Høve (Slagelse Kommune)"
+},
+{
+"id": "7311",
+"text": "7311 Flakkebjerg (Slagelse Kommune)"
+},
+{
+"id": "7312",
+"text": "7312 Skørpinge (Slagelse Kommune)"
+},
+{
+"id": "7313",
+"text": "7313 Fårdrup (Slagelse Kommune)"
+},
+{
+"id": "7314",
+"text": "7314 Sørbymagle (Slagelse Kommune)"
+},
+{
+"id": "7315",
+"text": "7315 Kirkerup (Slagelse Kommune)"
+},
+{
+"id": "7316",
+"text": "7316 Gimlinge (Slagelse Kommune)"
+},
+{
+"id": "7317",
+"text": "7317 Hårslev (Næstved Kommune)"
+},
+{
+"id": "7318",
+"text": "7318 Ting Jellinge (Næstved Kommune)"
+},
+{
+"id": "7319",
+"text": "7319 Hyllested (Slagelse Kommune)"
+},
+{
+"id": "7320",
+"text": "7320 Venslev (Slagelse Kommune)"
+},
+{
+"id": "7321",
+"text": "7321 Holsteinborg (Slagelse Kommune)"
+},
+{
+"id": "7322",
+"text": "7322 Ørslev (Slagelse Kommune)"
+},
+{
+"id": "7323",
+"text": "7323 Sønder Bjerge (Slagelse Kommune)"
+},
+{
+"id": "7324",
+"text": "7324 Tjæreby (Slagelse Kommune)"
+},
+{
+"id": "7325",
+"text": "7325 Magleby (Slagelse Kommune)"
+},
+{
+"id": "7326",
+"text": "7326 Agersø (Slagelse Kommune)"
+},
+{
+"id": "7327",
+"text": "7327 Omø (Slagelse Kommune)"
+},
+{
+"id": "7328",
+"text": "7328 Tystrup (Næstved Kommune)"
+},
+{
+"id": "7329",
+"text": "7329 Haldagerlille (Næstved Kommune)"
+},
+{
+"id": "7330",
+"text": "7330 Krummerup (Næstved Kommune)"
+},
+{
+"id": "7331",
+"text": "7331 Fuglebjerg (Næstved Kommune)"
+},
+{
+"id": "7332",
+"text": "7332 Førslev (Næstved Kommune)"
+},
+{
+"id": "7333",
+"text": "7333 Vallensved (Næstved Kommune)"
+},
+{
+"id": "7334",
+"text": "7334 Marvede (Næstved Kommune)"
+},
+{
+"id": "7335",
+"text": "7335 Hyllinge (Næstved Kommune)"
+},
+{
+"id": "7336",
+"text": "7336 Kvislemark (Næstved Kommune)"
+},
+{
+"id": "7337",
+"text": "7337 Fyrendal (Næstved Kommune)"
+},
+{
+"id": "7338",
+"text": "7338 Munke Bjergby (Sorø Kommune)"
+},
+{
+"id": "7339",
+"text": "7339 Bromme (Sorø Kommune)"
+},
+{
+"id": "7340",
+"text": "7340 Gyrstinge (Ringsted Kommune)"
+},
+{
+"id": "7341",
+"text": "7341 Kirke Flinterup (Sorø Kommune)"
+},
+{
+"id": "7342",
+"text": "7342 Stenmagle (Sorø Kommune)"
+},
+{
+"id": "7343",
+"text": "7343 Bringstrup (Ringsted Kommune)"
+},
+{
+"id": "7344",
+"text": "7344 Sigersted (Ringsted Kommune)"
+},
+{
+"id": "7345",
+"text": "7345 Sankt Mikkels (Slagelse Kommune)"
+},
+{
+"id": "7346",
+"text": "7346 Hejninge (Slagelse Kommune)"
+},
+{
+"id": "7347",
+"text": "7347 Sankt Peders (Slagelse Kommune)"
+},
+{
+"id": "7348",
+"text": "7348 Sankt Povls (Slagelse Kommune)"
+},
+{
+"id": "7349",
+"text": "7349 Tårnborg (Slagelse Kommune)"
+},
+{
+"id": "7350",
+"text": "7350 Sønderup (Slagelse Kommune)"
+},
+{
+"id": "7351",
+"text": "7351 Nordrupvester (Slagelse Kommune)"
+},
+{
+"id": "7352",
+"text": "7352 Gudum (Slagelse Kommune)"
+},
+{
+"id": "7353",
+"text": "7353 Sorterup (Slagelse Kommune)"
+},
+{
+"id": "7354",
+"text": "7354 Ottestrup (Slagelse Kommune)"
+},
+{
+"id": "7355",
+"text": "7355 Slots Bjergby (Slagelse Kommune)"
+},
+{
+"id": "7356",
+"text": "7356 Sludstrup (Slagelse Kommune)"
+},
+{
+"id": "7357",
+"text": "7357 Lundforlund (Slagelse Kommune)"
+},
+{
+"id": "7358",
+"text": "7358 Gerlev (Slagelse Kommune)"
+},
+{
+"id": "7359",
+"text": "7359 Kirke Stillinge (Slagelse Kommune)"
+},
+{
+"id": "7360",
+"text": "7360 Vemmelev (Slagelse Kommune)"
+},
+{
+"id": "7361",
+"text": "7361 Hemmeshøj (Slagelse Kommune)"
+},
+{
+"id": "7362",
+"text": "7362 Boeslunde (Slagelse Kommune)"
+},
+{
+"id": "7363",
+"text": "7363 Ringsted (Ringsted Kommune)"
+},
+{
+"id": "7364",
+"text": "7364 Benløse (Ringsted Kommune)"
+},
+{
+"id": "7365",
+"text": "7365 Haraldsted (Ringsted Kommune)"
+},
+{
+"id": "7366",
+"text": "7366 Allindemagle (Ringsted Kommune)"
+},
+{
+"id": "7367",
+"text": "7367 Jystrup (Ringsted Kommune)"
+},
+{
+"id": "7368",
+"text": "7368 Valsølille (Ringsted Kommune)"
+},
+{
+"id": "7369",
+"text": "7369 Vigersted (Ringsted Kommune)"
+},
+{
+"id": "7370",
+"text": "7370 Kværkeby (Ringsted Kommune)"
+},
+{
+"id": "7371",
+"text": "7371 Nordrupøster (Ringsted Kommune)"
+},
+{
+"id": "7372",
+"text": "7372 Farendløse (Ringsted Kommune)"
+},
+{
+"id": "7373",
+"text": "7373 Vetterslev (Ringsted Kommune)"
+},
+{
+"id": "7374",
+"text": "7374 Høm (Ringsted Kommune)"
+},
+{
+"id": "7375",
+"text": "7375 Øde Førslev (Faxe Kommune)"
+},
+{
+"id": "7376",
+"text": "7376 Sneslev (Ringsted Kommune)"
+},
+{
+"id": "7377",
+"text": "7377 Terslev (Faxe Kommune)"
+},
+{
+"id": "7378",
+"text": "7378 Ørslev (Ringsted Kommune)"
+},
+{
+"id": "7379",
+"text": "7379 Haslev (Faxe Kommune)"
+},
+{
+"id": "7380",
+"text": "7380 Freerslev (Faxe Kommune)"
+},
+{
+"id": "7381",
+"text": "7381 Teestrup (Faxe Kommune)"
+},
+{
+"id": "7382",
+"text": "7382 Bråby (Faxe Kommune)"
+},
+{
+"id": "7383",
+"text": "7383 Sorø (Sorø Kommune)"
+},
+{
+"id": "7384",
+"text": "7384 Pedersborg (Sorø Kommune)"
+},
+{
+"id": "7385",
+"text": "7385 Kindertofte (Slagelse Kommune)"
+},
+{
+"id": "7386",
+"text": "7386 Lynge (Sorø Kommune)"
+},
+{
+"id": "7387",
+"text": "7387 Vester Broby (Sorø Kommune)"
+},
+{
+"id": "7388",
+"text": "7388 Alsted (Sorø Kommune)"
+},
+{
+"id": "7389",
+"text": "7389 Fjenneslev (Sorø Kommune)"
+},
+{
+"id": "7390",
+"text": "7390 Slaglille (Sorø Kommune)"
+},
+{
+"id": "7391",
+"text": "7391 Bjernede (Sorø Kommune)"
+},
+{
+"id": "7392",
+"text": "7392 Blistrup (Gribskov Kommune)"
+},
+{
+"id": "7393",
+"text": "7393 Vejby (Gribskov Kommune)"
+},
+{
+"id": "7394",
+"text": "7394 Tibirke (Gribskov Kommune)"
+},
+{
+"id": "7395",
+"text": "7395 Ramløse (Gribskov Kommune)"
+},
+{
+"id": "7396",
+"text": "7396 Annisse (Gribskov Kommune)"
+},
+{
+"id": "7397",
+"text": "7397 Frederiksværk (Halsnæs Kommune)"
+},
+{
+"id": "7398",
+"text": "7398 Vinderød (Halsnæs Kommune)"
+},
+{
+"id": "7399",
+"text": "7399 Kregme (Halsnæs Kommune)"
+},
+{
+"id": "7400",
+"text": "7400 Ølsted (Halsnæs Kommune)"
+},
+{
+"id": "7401",
+"text": "7401 Tjæreby (Hillerød Kommune)"
+},
+{
+"id": "7402",
+"text": "7402 Alsønderup (Hillerød Kommune)"
+},
+{
+"id": "7403",
+"text": "7403 Skævinge (Hillerød Kommune)"
+},
+{
+"id": "7404",
+"text": "7404 Lille Lyngby (Hillerød Kommune)"
+},
+{
+"id": "7405",
+"text": "7405 Strø (Hillerød Kommune)"
+},
+{
+"id": "7406",
+"text": "7406 Gørløse (Hillerød Kommune)"
+},
+{
+"id": "7407",
+"text": "7407 Melby (Halsnæs Kommune)"
+},
+{
+"id": "7408",
+"text": "7408 Torup (Halsnæs Kommune)"
+},
+{
+"id": "7409",
+"text": "7409 Ølstykke (Egedal Kommune)"
+},
+{
+"id": "7410",
+"text": "7410 Stenløse (Egedal Kommune)"
+},
+{
+"id": "7411",
+"text": "7411 Veksø (Egedal Kommune)"
+},
+{
+"id": "7412",
+"text": "7412 Slagslunde (Egedal Kommune)"
+},
+{
+"id": "7413",
+"text": "7413 Ganløse (Egedal Kommune)"
+},
+{
+"id": "7414",
+"text": "7414 Farum (Furesø Kommune)"
+},
+{
+"id": "7415",
+"text": "7415 Hillerød (Hillerød Kommune)"
+},
+{
+"id": "7416",
+"text": "7416 Nørre Herlev (Hillerød Kommune)"
+},
+{
+"id": "7417",
+"text": "7417 Præstevang (Hillerød Kommune)"
+},
+{
+"id": "7418",
+"text": "7418 Frederikssund (Frederikssund Kommune)"
+},
+{
+"id": "7419",
+"text": "7419 Oppe Sundby (Frederikssund Kommune)"
+},
+{
+"id": "7420",
+"text": "7420 Snostrup (Frederikssund Kommune)"
+},
+{
+"id": "7421",
+"text": "7421 Slangerup (Frederikssund Kommune)"
+},
+{
+"id": "7422",
+"text": "7422 Uvelse (Hillerød Kommune, Frederikssund Kommune)"
+},
+{
+"id": "7423",
+"text": "7423 Græse (Frederikssund Kommune)"
+},
+{
+"id": "7424",
+"text": "7424 Sigerslevvester (Frederikssund Kommune)"
+},
+{
+"id": "7425",
+"text": "7425 Lynge (Allerød Kommune)"
+},
+{
+"id": "7426",
+"text": "7426 Uggeløse (Allerød Kommune)"
+},
+{
+"id": "7427",
+"text": "7427 Jørlunde (Egedal Kommune, Frederikssund Kommune)"
+},
+{
+"id": "7428",
+"text": "7428 Esbønderup (Gribskov Kommune)"
+},
+{
+"id": "7429",
+"text": "7429 Nødebo (Hillerød Kommune)"
+},
+{
+"id": "7430",
+"text": "7430 Søborg (Gribskov Kommune)"
+},
+{
+"id": "7431",
+"text": "7431 Gilleleje (Gribskov Kommune)"
+},
+{
+"id": "7432",
+"text": "7432 Græsted (Gribskov Kommune)"
+},
+{
+"id": "7433",
+"text": "7433 Mårum (Gribskov Kommune)"
+},
+{
+"id": "7434",
+"text": "7434 Helsinge (Gribskov Kommune)"
+},
+{
+"id": "7435",
+"text": "7435 Valby (Gribskov Kommune)"
+},
+{
+"id": "7436",
+"text": "7436 Frederiksborg Slotssogn (Hillerød Kommune)"
+},
+{
+"id": "7437",
+"text": "7437 Sankt Olai (Helsingør Kommune)"
+},
+{
+"id": "7438",
+"text": "7438 Sankt Mariæ (Helsingør Kommune)"
+},
+{
+"id": "7439",
+"text": "7439 Vestervang (Helsingør Kommune)"
+},
+{
+"id": "7440",
+"text": "7440 Tikøb (Helsingør Kommune)"
+},
+{
+"id": "7441",
+"text": "7441 Hornbæk (Helsingør Kommune)"
+},
+{
+"id": "7442",
+"text": "7442 Hellebæk (Helsingør Kommune)"
+},
+{
+"id": "7443",
+"text": "7443 Egebæksvang (Helsingør Kommune)"
+},
+{
+"id": "7444",
+"text": "7444 Asminderød (Fredensborg Kommune)"
+},
+{
+"id": "7445",
+"text": "7445 Grønholt (Fredensborg Kommune)"
+},
+{
+"id": "7446",
+"text": "7446 Humlebæk (Fredensborg Kommune)"
+},
+{
+"id": "7447",
+"text": "7447 Birkerød (Rudersdal Kommune)"
+},
+{
+"id": "7448",
+"text": "7448 Bistrup (Rudersdal Kommune)"
+},
+{
+"id": "7449",
+"text": "7449 Blovstrød (Allerød Kommune, Fredensborg Kommune, Hørsholm Kommune)"
+},
+{
+"id": "7450",
+"text": "7450 Lillerød (Allerød Kommune)"
+},
+{
+"id": "7451",
+"text": "7451 Hørsholm (Hørsholm Kommune)"
+},
+{
+"id": "7452",
+"text": "7452 Karlebo (Fredensborg Kommune)"
+},
+{
+"id": "7453",
+"text": "7453 Gerlev (Frederikssund Kommune)"
+},
+{
+"id": "7454",
+"text": "7454 Draaby (Frederikssund Kommune)"
+},
+{
+"id": "7455",
+"text": "7455 Skibby (Frederikssund Kommune)"
+},
+{
+"id": "7456",
+"text": "7456 Ferslev (Frederikssund Kommune)"
+},
+{
+"id": "7457",
+"text": "7457 Vellerup (Frederikssund Kommune)"
+},
+{
+"id": "7458",
+"text": "7458 Skuldelev (Frederikssund Kommune)"
+},
+{
+"id": "7459",
+"text": "7459 Selsø (Frederikssund Kommune)"
+},
+{
+"id": "7460",
+"text": "7460 Kyndby (Frederikssund Kommune)"
+},
+{
+"id": "7461",
+"text": "7461 Krogstrup (Frederikssund Kommune)"
+},
+{
+"id": "7462",
+"text": "7462 Næsby (Næstved Kommune)"
+},
+{
+"id": "7463",
+"text": "7463 Tyvelse (Næstved Kommune)"
+},
+{
+"id": "7464",
+"text": "7464 Sandby (Næstved Kommune)"
+},
+{
+"id": "7465",
+"text": "7465 Vrangstrup (Næstved Kommune)"
+},
+{
+"id": "7466",
+"text": "7466 Præstø (Vordingborg Kommune)"
+},
+{
+"id": "7467",
+"text": "7467 Ullerød (Hillerød Kommune)"
+},
+{
+"id": "7468",
+"text": "7468 Skibinge (Vordingborg Kommune)"
+},
+{
+"id": "7469",
+"text": "7469 Vordingborg (Vordingborg Kommune)"
+},
+{
+"id": "7470",
+"text": "7470 Kastrup (Vordingborg Kommune)"
+},
+{
+"id": "7471",
+"text": "7471 Jungshoved (Vordingborg Kommune)"
+},
+{
+"id": "7472",
+"text": "7472 Everdrup (Næstved Kommune)"
+},
+{
+"id": "7473",
+"text": "7473 Snesere (Næstved Kommune)"
+},
+{
+"id": "7474",
+"text": "7474 Bårse (Vordingborg Kommune)"
+},
+{
+"id": "7475",
+"text": "7475 Beldringe (Vordingborg Kommune)"
+},
+{
+"id": "7476",
+"text": "7476 Allerslev (Vordingborg Kommune)"
+},
+{
+"id": "7477",
+"text": "7477 Udby (Vordingborg Kommune)"
+},
+{
+"id": "7478",
+"text": "7478 Ørslev (Vordingborg Kommune)"
+},
+{
+"id": "7479",
+"text": "7479 Øster Egesborg (Vordingborg Kommune)"
+},
+{
+"id": "7480",
+"text": "7480 Mern (Vordingborg Kommune)"
+},
+{
+"id": "7481",
+"text": "7481 Kalvehave (Vordingborg Kommune)"
+},
+{
+"id": "7483",
+"text": "7483 Stege (Vordingborg Kommune)"
+},
+{
+"id": "7485",
+"text": "7485 Nyord (Vordingborg Kommune)"
+},
+{
+"id": "7486",
+"text": "7486 Keldby (Vordingborg Kommune)"
+},
+{
+"id": "7487",
+"text": "7487 Elmelunde (Vordingborg Kommune)"
+},
+{
+"id": "7488",
+"text": "7488 Borre (Vordingborg Kommune)"
+},
+{
+"id": "7489",
+"text": "7489 Magleby (Vordingborg Kommune)"
+},
+{
+"id": "7490",
+"text": "7490 Damsholte (Vordingborg Kommune)"
+},
+{
+"id": "7491",
+"text": "7491 Fanefjord (Vordingborg Kommune)"
+},
+{
+"id": "7492",
+"text": "7492 Lellinge (Køge Kommune)"
+},
+{
+"id": "7493",
+"text": "7493 Lille Heddinge (Stevns Kommune)"
+},
+{
+"id": "7494",
+"text": "7494 Havnelev (Stevns Kommune)"
+},
+{
+"id": "7495",
+"text": "7495 Magleby Stevns (Stevns Kommune)"
+},
+{
+"id": "7496",
+"text": "7496 Holtug (Stevns Kommune)"
+},
+{
+"id": "7497",
+"text": "7497 Strøby (Stevns Kommune)"
+},
+{
+"id": "7498",
+"text": "7498 Varpelev (Stevns Kommune)"
+},
+{
+"id": "7499",
+"text": "7499 Toksværd (Næstved Kommune)"
+},
+{
+"id": "7500",
+"text": "7500 Rønnebæk (Næstved Kommune)"
+},
+{
+"id": "7501",
+"text": "7501 Holme Olstrup (Næstved Kommune)"
+},
+{
+"id": "7502",
+"text": "7502 Næstelsø (Næstved Kommune)"
+},
+{
+"id": "7503",
+"text": "7503 Mogenstrup (Næstved Kommune)"
+},
+{
+"id": "7504",
+"text": "7504 Vejlø (Næstved Kommune)"
+},
+{
+"id": "7505",
+"text": "7505 Vester Egesborg (Næstved Kommune)"
+},
+{
+"id": "7506",
+"text": "7506 Hammer (Næstved Kommune)"
+},
+{
+"id": "7507",
+"text": "7507 Lundby (Vordingborg Kommune)"
+},
+{
+"id": "7508",
+"text": "7508 Køng (Vordingborg Kommune)"
+},
+{
+"id": "7509",
+"text": "7509 Sværdborg (Vordingborg Kommune)"
+},
+{
+"id": "7510",
+"text": "7510 Sankt Peders (Næstved Kommune)"
+},
+{
+"id": "7511",
+"text": "7511 Sankt Mortens (Næstved Kommune)"
+},
+{
+"id": "7512",
+"text": "7512 Vester Egede (Faxe Kommune)"
+},
+{
+"id": "7513",
+"text": "7513 Aversi (Næstved Kommune)"
+},
+{
+"id": "7514",
+"text": "7514 Tybjerg (Næstved Kommune)"
+},
+{
+"id": "7515",
+"text": "7515 Herlufmagle (Næstved Kommune)"
+},
+{
+"id": "7516",
+"text": "7516 Fensmark (Næstved Kommune)"
+},
+{
+"id": "7517",
+"text": "7517 Rislev (Næstved Kommune)"
+},
+{
+"id": "7518",
+"text": "7518 Skelby (Næstved Kommune)"
+},
+{
+"id": "7519",
+"text": "7519 Glumsø (Næstved Kommune)"
+},
+{
+"id": "7520",
+"text": "7520 Bavelse (Næstved Kommune)"
+},
+{
+"id": "7521",
+"text": "7521 Bogø (Vordingborg Kommune)"
+},
+{
+"id": "7522",
+"text": "7522 Faxe (Faxe Kommune)"
+},
+{
+"id": "7523",
+"text": "7523 Hylleholt (Faxe Kommune)"
+},
+{
+"id": "7524",
+"text": "7524 Spjellerup (Faxe Kommune)"
+},
+{
+"id": "7525",
+"text": "7525 Smerup (Faxe Kommune)"
+},
+{
+"id": "7526",
+"text": "7526 Hellested (Stevns Kommune)"
+},
+{
+"id": "7527",
+"text": "7527 Vemmetofte (Faxe Kommune)"
+},
+{
+"id": "7528",
+"text": "7528 Karise (Faxe Kommune)"
+},
+{
+"id": "7529",
+"text": "7529 Alslev (Faxe Kommune)"
+},
+{
+"id": "7530",
+"text": "7530 Sønder Dalby (Faxe Kommune)"
+},
+{
+"id": "7531",
+"text": "7531 Tureby (Faxe Kommune)"
+},
+{
+"id": "7532",
+"text": "7532 Ulse (Faxe Kommune)"
+},
+{
+"id": "7533",
+"text": "7533 Øster Egede (Faxe Kommune)"
+},
+{
+"id": "7534",
+"text": "7534 Kongsted (Faxe Kommune)"
+},
+{
+"id": "7535",
+"text": "7535 Roholte (Faxe Kommune)"
+},
+{
+"id": "7536",
+"text": "7536 Lidemark (Køge Kommune)"
+},
+{
+"id": "7537",
+"text": "7537 Bjæverskov (Køge Kommune)"
+},
+{
+"id": "7538",
+"text": "7538 Vollerslev (Køge Kommune)"
+},
+{
+"id": "7539",
+"text": "7539 Gørslev (Køge Kommune)"
+},
+{
+"id": "7540",
+"text": "7540 Herfølge (Køge Kommune)"
+},
+{
+"id": "7541",
+"text": "7541 Sædder (Køge Kommune, Faxe Kommune)"
+},
+{
+"id": "7542",
+"text": "7542 Valløby (Stevns Kommune)"
+},
+{
+"id": "7543",
+"text": "7543 Tårnby (Stevns Kommune)"
+},
+{
+"id": "7544",
+"text": "7544 Hårlev (Faxe Kommune, Stevns Kommune)"
+},
+{
+"id": "7545",
+"text": "7545 Himlingøje (Stevns Kommune)"
+},
+{
+"id": "7546",
+"text": "7546 Endeslev (Stevns Kommune)"
+},
+{
+"id": "7547",
+"text": "7547 Vråby (Stevns Kommune)"
+},
+{
+"id": "7548",
+"text": "7548 Store Heddinge (Stevns Kommune)"
+},
+{
+"id": "7549",
+"text": "7549 Højerup (Stevns Kommune)"
+},
+{
+"id": "7550",
+"text": "7550 Lyderslev (Stevns Kommune)"
+},
+{
+"id": "7551",
+"text": "7551 Frøslev (Stevns Kommune)"
+},
+{
+"id": "7552",
+"text": "7552 Rønne (Bornholm Kommune)"
+},
+{
+"id": "7553",
+"text": "7553 Knudsker (Bornholm Kommune)"
+},
+{
+"id": "7554",
+"text": "7554 Vestermarie (Bornholm Kommune)"
+},
+{
+"id": "7555",
+"text": "7555 Nylarsker (Bornholm Kommune)"
+},
+{
+"id": "7556",
+"text": "7556 Nyker (Bornholm Kommune)"
+},
+{
+"id": "7557",
+"text": "7557 Hasle (Bornholm Kommune)"
+},
+{
+"id": "7558",
+"text": "7558 Rutsker (Bornholm Kommune)"
+},
+{
+"id": "7559",
+"text": "7559 Olsker (Bornholm Kommune)"
+},
+{
+"id": "7560",
+"text": "7560 Allinge-Sandvig (Bornholm Kommune)"
+},
+{
+"id": "7561",
+"text": "7561 Klemensker (Bornholm Kommune)"
+},
+{
+"id": "7562",
+"text": "7562 Rø (Bornholm Kommune)"
+},
+{
+"id": "7563",
+"text": "7563 Ibsker (Bornholm Kommune)"
+},
+{
+"id": "7564",
+"text": "7564 Svaneke (Bornholm Kommune)"
+},
+{
+"id": "7565",
+"text": "7565 Østerlarsker (Bornholm Kommune)"
+},
+{
+"id": "7566",
+"text": "7566 Gudhjem (Bornholm Kommune)"
+},
+{
+"id": "7567",
+"text": "7567 Østermarie (Bornholm Kommune)"
+},
+{
+"id": "7568",
+"text": "7568 Christiansø (Christiansø Kommune)"
+},
+{
+"id": "7569",
+"text": "7569 Aaker (Bornholm Kommune)"
+},
+{
+"id": "7570",
+"text": "7570 Bodilsker (Bornholm Kommune)"
+},
+{
+"id": "7571",
+"text": "7571 Nexø (Bornholm Kommune)"
+},
+{
+"id": "7572",
+"text": "7572 Poulsker (Bornholm Kommune)"
+},
+{
+"id": "7573",
+"text": "7573 Pedersker (Bornholm Kommune)"
+},
+{
+"id": "7575",
+"text": "7575 Ønslev (Guldborgsund Kommune)"
+},
+{
+"id": "7576",
+"text": "7576 Eskilstrup (Guldborgsund Kommune)"
+},
+{
+"id": "7577",
+"text": "7577 Tingsted (Guldborgsund Kommune)"
+},
+{
+"id": "7578",
+"text": "7578 Nykøbing F (Guldborgsund Kommune)"
+},
+{
+"id": "7579",
+"text": "7579 Idestrup (Guldborgsund Kommune)"
+},
+{
+"id": "7580",
+"text": "7580 Væggerløse (Guldborgsund Kommune)"
+},
+{
+"id": "7581",
+"text": "7581 Skelby (Guldborgsund Kommune)"
+},
+{
+"id": "7582",
+"text": "7582 Gedesby (Guldborgsund Kommune)"
+},
+{
+"id": "7583",
+"text": "7583 Sønder Kirkeby (Guldborgsund Kommune)"
+},
+{
+"id": "7584",
+"text": "7584 Sønder Alslev (Guldborgsund Kommune)"
+},
+{
+"id": "7585",
+"text": "7585 Karleby (Guldborgsund Kommune)"
+},
+{
+"id": "7586",
+"text": "7586 Horreby (Guldborgsund Kommune)"
+},
+{
+"id": "7587",
+"text": "7587 Nørre Ørslev (Guldborgsund Kommune)"
+},
+{
+"id": "7588",
+"text": "7588 Systofte (Guldborgsund Kommune)"
+},
+{
+"id": "7589",
+"text": "7589 Horbelev (Guldborgsund Kommune)"
+},
+{
+"id": "7590",
+"text": "7590 Falkerslev (Guldborgsund Kommune)"
+},
+{
+"id": "7591",
+"text": "7591 Aastrup (Guldborgsund Kommune)"
+},
+{
+"id": "7592",
+"text": "7592 Tårs (Guldborgsund Kommune)"
+},
+{
+"id": "7593",
+"text": "7593 Vigsnæs (Guldborgsund Kommune)"
+},
+{
+"id": "7594",
+"text": "7594 Majbølle (Guldborgsund Kommune)"
+},
+{
+"id": "7595",
+"text": "7595 Radsted (Guldborgsund Kommune)"
+},
+{
+"id": "7596",
+"text": "7596 Toreby (Guldborgsund Kommune)"
+},
+{
+"id": "7597",
+"text": "7597 Slemminge (Guldborgsund Kommune)"
+},
+{
+"id": "7598",
+"text": "7598 Fjelde (Guldborgsund Kommune)"
+},
+{
+"id": "7599",
+"text": "7599 Døllefjelde (Guldborgsund Kommune)"
+},
+{
+"id": "7600",
+"text": "7600 Musse (Guldborgsund Kommune)"
+},
+{
+"id": "7601",
+"text": "7601 Herritslev (Guldborgsund Kommune)"
+},
+{
+"id": "7602",
+"text": "7602 Øster Ulslev (Guldborgsund Kommune)"
+},
+{
+"id": "7603",
+"text": "7603 Vester Ulslev (Guldborgsund Kommune)"
+},
+{
+"id": "7604",
+"text": "7604 Godsted (Guldborgsund Kommune)"
+},
+{
+"id": "7605",
+"text": "7605 Kettinge (Guldborgsund Kommune)"
+},
+{
+"id": "7606",
+"text": "7606 Bregninge (Guldborgsund Kommune)"
+},
+{
+"id": "7607",
+"text": "7607 Stubbekøbing (Guldborgsund Kommune)"
+},
+{
+"id": "7608",
+"text": "7608 Maglebrænde (Guldborgsund Kommune)"
+},
+{
+"id": "7609",
+"text": "7609 Torkilstrup (Guldborgsund Kommune)"
+},
+{
+"id": "7610",
+"text": "7610 Lillebrænde (Guldborgsund Kommune)"
+},
+{
+"id": "7611",
+"text": "7611 Gundslev (Guldborgsund Kommune)"
+},
+{
+"id": "7612",
+"text": "7612 Nørre Vedby (Guldborgsund Kommune)"
+},
+{
+"id": "7613",
+"text": "7613 Nørre Alslev (Guldborgsund Kommune)"
+},
+{
+"id": "7614",
+"text": "7614 Nørre Kirkeby (Guldborgsund Kommune)"
+},
+{
+"id": "7615",
+"text": "7615 Vålse (Guldborgsund Kommune)"
+},
+{
+"id": "7616",
+"text": "7616 Kippinge (Guldborgsund Kommune)"
+},
+{
+"id": "7617",
+"text": "7617 Stadager (Guldborgsund Kommune)"
+},
+{
+"id": "7618",
+"text": "7618 Brarup (Guldborgsund Kommune)"
+},
+{
+"id": "7619",
+"text": "7619 Købelev (Lolland Kommune)"
+},
+{
+"id": "7620",
+"text": "7620 Vindeby (Lolland Kommune)"
+},
+{
+"id": "7621",
+"text": "7621 Utterslev (Lolland Kommune)"
+},
+{
+"id": "7622",
+"text": "7622 Horslunde (Lolland Kommune)"
+},
+{
+"id": "7623",
+"text": "7623 Nordlunde (Lolland Kommune)"
+},
+{
+"id": "7624",
+"text": "7624 Herredskirke (Lolland Kommune)"
+},
+{
+"id": "7625",
+"text": "7625 Løjtofte (Lolland Kommune)"
+},
+{
+"id": "7626",
+"text": "7626 Halsted (Lolland Kommune)"
+},
+{
+"id": "7627",
+"text": "7627 Avnede (Lolland Kommune)"
+},
+{
+"id": "7628",
+"text": "7628 Vestenskov (Lolland Kommune)"
+},
+{
+"id": "7629",
+"text": "7629 Kappel (Lolland Kommune)"
+},
+{
+"id": "7630",
+"text": "7630 Dannemare (Lolland Kommune)"
+},
+{
+"id": "7631",
+"text": "7631 Tillitse (Lolland Kommune)"
+},
+{
+"id": "7632",
+"text": "7632 Gloslunde (Lolland Kommune)"
+},
+{
+"id": "7633",
+"text": "7633 Græshave (Lolland Kommune)"
+},
+{
+"id": "7634",
+"text": "7634 Landet (Lolland Kommune)"
+},
+{
+"id": "7635",
+"text": "7635 Ryde (Lolland Kommune)"
+},
+{
+"id": "7636",
+"text": "7636 Søllested (Lolland Kommune)"
+},
+{
+"id": "7637",
+"text": "7637 Skovlænge (Lolland Kommune)"
+},
+{
+"id": "7638",
+"text": "7638 Gurreby (Lolland Kommune)"
+},
+{
+"id": "7639",
+"text": "7639 Stokkemarke (Lolland Kommune)"
+},
+{
+"id": "7640",
+"text": "7640 Vesterborg (Lolland Kommune)"
+},
+{
+"id": "7641",
+"text": "7641 Birket (Lolland Kommune)"
+},
+{
+"id": "7642",
+"text": "7642 Sakskøbing (Guldborgsund Kommune)"
+},
+{
+"id": "7643",
+"text": "7643 Nysted (Guldborgsund Kommune)"
+},
+{
+"id": "7644",
+"text": "7644 Våbensted (Guldborgsund Kommune)"
+},
+{
+"id": "7645",
+"text": "7645 Engestofte (Guldborgsund Kommune)"
+},
+{
+"id": "7646",
+"text": "7646 Hunseby (Lolland Kommune)"
+},
+{
+"id": "7647",
+"text": "7647 Vantore (Guldborgsund Kommune)"
+},
+{
+"id": "7648",
+"text": "7648 Maribo Domsogn (Lolland Kommune)"
+},
+{
+"id": "7649",
+"text": "7649 Hillested (Lolland Kommune)"
+},
+{
+"id": "7650",
+"text": "7650 Skørringe (Lolland Kommune)"
+},
+{
+"id": "7651",
+"text": "7651 Rødby (Lolland Kommune)"
+},
+{
+"id": "7652",
+"text": "7652 Ringsebølle (Lolland Kommune)"
+},
+{
+"id": "7653",
+"text": "7653 Tågerup (Lolland Kommune)"
+},
+{
+"id": "7654",
+"text": "7654 Torslunde (Lolland Kommune)"
+},
+{
+"id": "7655",
+"text": "7655 Errindlev (Lolland Kommune)"
+},
+{
+"id": "7656",
+"text": "7656 Olstrup (Lolland Kommune)"
+},
+{
+"id": "7657",
+"text": "7657 Fuglse (Lolland Kommune)"
+},
+{
+"id": "7658",
+"text": "7658 Krønge (Lolland Kommune)"
+},
+{
+"id": "7659",
+"text": "7659 Holeby (Lolland Kommune)"
+},
+{
+"id": "7660",
+"text": "7660 Bursø (Lolland Kommune)"
+},
+{
+"id": "7661",
+"text": "7661 Nebbelunde (Lolland Kommune)"
+},
+{
+"id": "7662",
+"text": "7662 Sædinge (Lolland Kommune)"
+},
+{
+"id": "7663",
+"text": "7663 Tirsted (Lolland Kommune)"
+},
+{
+"id": "7664",
+"text": "7664 Vejleby (Lolland Kommune)"
+},
+{
+"id": "7665",
+"text": "7665 Østofte (Lolland Kommune)"
+},
+{
+"id": "7666",
+"text": "7666 Bandholm (Lolland Kommune)"
+},
+{
+"id": "7667",
+"text": "7667 Fejø (Lolland Kommune)"
+},
+{
+"id": "7668",
+"text": "7668 Femø (Lolland Kommune)"
+},
+{
+"id": "7669",
+"text": "7669 Askø (Lolland Kommune)"
+},
+{
+"id": "7670",
+"text": "7670 Sankt Nikolai (Lolland Kommune)"
+},
+{
+"id": "7671",
+"text": "7671 Branderslev (Lolland Kommune)"
+},
+{
+"id": "7672",
+"text": "7672 Stormarks (Lolland Kommune)"
+},
+{
+"id": "7673",
+"text": "7673 Arninge (Lolland Kommune)"
+},
+{
+"id": "7674",
+"text": "7674 Sandby (Lolland Kommune)"
+},
+{
+"id": "7675",
+"text": "7675 Vor Frue (Svendborg Kommune)"
+},
+{
+"id": "7676",
+"text": "7676 Sankt Nikolaj (Svendborg Kommune)"
+},
+{
+"id": "7677",
+"text": "7677 Sankt Jørgens (Svendborg Kommune)"
+},
+{
+"id": "7678",
+"text": "7678 Sørup (Svendborg Kommune)"
+},
+{
+"id": "7679",
+"text": "7679 Skårup (Svendborg Kommune)"
+},
+{
+"id": "7680",
+"text": "7680 Tved (Svendborg Kommune)"
+},
+{
+"id": "7681",
+"text": "7681 Egense (Svendborg Kommune)"
+},
+{
+"id": "7682",
+"text": "7682 Øster Skerninge (Svendborg Kommune)"
+},
+{
+"id": "7683",
+"text": "7683 Hundstrup (Svendborg Kommune)"
+},
+{
+"id": "7684",
+"text": "7684 Ollerup (Svendborg Kommune)"
+},
+{
+"id": "7685",
+"text": "7685 Kirkeby (Svendborg Kommune)"
+},
+{
+"id": "7686",
+"text": "7686 Stenstrup (Svendborg Kommune)"
+},
+{
+"id": "7687",
+"text": "7687 Lunde (Svendborg Kommune)"
+},
+{
+"id": "7688",
+"text": "7688 Kværndrup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7689",
+"text": "7689 Thurø (Svendborg Kommune)"
+},
+{
+"id": "7690",
+"text": "7690 Bregninge (Svendborg Kommune)"
+},
+{
+"id": "7691",
+"text": "7691 Landet (Svendborg Kommune)"
+},
+{
+"id": "7692",
+"text": "7692 Bjerreby (Svendborg Kommune)"
+},
+{
+"id": "7693",
+"text": "7693 Drejø (Svendborg Kommune)"
+},
+{
+"id": "7694",
+"text": "7694 Strynø (Langeland Kommune)"
+},
+{
+"id": "7695",
+"text": "7695 Fåborg (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7696",
+"text": "7696 Diernæs (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7697",
+"text": "7697 Vester Åby (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7698",
+"text": "7698 Åstrup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7699",
+"text": "7699 Vester Skerninge (Svendborg Kommune)"
+},
+{
+"id": "7700",
+"text": "7700 Ulbølle (Svendborg Kommune)"
+},
+{
+"id": "7701",
+"text": "7701 Heden (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7702",
+"text": "7702 Bøstrup (Langeland Kommune)"
+},
+{
+"id": "7703",
+"text": "7703 Snøde (Langeland Kommune)"
+},
+{
+"id": "7704",
+"text": "7704 Stoense (Langeland Kommune)"
+},
+{
+"id": "7705",
+"text": "7705 Hou (Langeland Kommune)"
+},
+{
+"id": "7706",
+"text": "7706 Longelse (Langeland Kommune)"
+},
+{
+"id": "7707",
+"text": "7707 Fuglsbølle (Langeland Kommune)"
+},
+{
+"id": "7708",
+"text": "7708 Lindelse (Langeland Kommune)"
+},
+{
+"id": "7709",
+"text": "7709 Humble (Langeland Kommune)"
+},
+{
+"id": "7710",
+"text": "7710 Tryggelev (Langeland Kommune)"
+},
+{
+"id": "7711",
+"text": "7711 Fodslette (Langeland Kommune)"
+},
+{
+"id": "7712",
+"text": "7712 Magleby (Langeland Kommune)"
+},
+{
+"id": "7713",
+"text": "7713 Ærøskøbing (Ærø Kommune)"
+},
+{
+"id": "7714",
+"text": "7714 Marstal (Ærø Kommune)"
+},
+{
+"id": "7715",
+"text": "7715 Rise (Ærø Kommune)"
+},
+{
+"id": "7716",
+"text": "7716 Tranderup (Ærø Kommune)"
+},
+{
+"id": "7717",
+"text": "7717 Bregninge (Ærø Kommune)"
+},
+{
+"id": "7718",
+"text": "7718 Søby (Ærø Kommune)"
+},
+{
+"id": "7719",
+"text": "7719 Oure (Svendborg Kommune)"
+},
+{
+"id": "7720",
+"text": "7720 Vejstrup (Svendborg Kommune)"
+},
+{
+"id": "7721",
+"text": "7721 Gudme (Svendborg Kommune)"
+},
+{
+"id": "7722",
+"text": "7722 Brudager (Svendborg Kommune)"
+},
+{
+"id": "7723",
+"text": "7723 Gudbjerg (Svendborg Kommune)"
+},
+{
+"id": "7724",
+"text": "7724 Nyborg (Nyborg Kommune)"
+},
+{
+"id": "7725",
+"text": "7725 Aunslev (Nyborg Kommune)"
+},
+{
+"id": "7726",
+"text": "7726 Bovense (Nyborg Kommune)"
+},
+{
+"id": "7727",
+"text": "7727 Flødstrup (Nyborg Kommune)"
+},
+{
+"id": "7728",
+"text": "7728 Ullerslev (Nyborg Kommune)"
+},
+{
+"id": "7729",
+"text": "7729 Skellerup (Nyborg Kommune)"
+},
+{
+"id": "7730",
+"text": "7730 Ellinge (Nyborg Kommune)"
+},
+{
+"id": "7731",
+"text": "7731 Kullerup (Nyborg Kommune)"
+},
+{
+"id": "7732",
+"text": "7732 Refsvindinge (Nyborg Kommune)"
+},
+{
+"id": "7733",
+"text": "7733 Vindinge (Nyborg Kommune)"
+},
+{
+"id": "7734",
+"text": "7734 Frørup (Nyborg Kommune)"
+},
+{
+"id": "7735",
+"text": "7735 Ørbæk (Nyborg Kommune)"
+},
+{
+"id": "7736",
+"text": "7736 Herrested (Nyborg Kommune)"
+},
+{
+"id": "7737",
+"text": "7737 Søllinge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7738",
+"text": "7738 Hellerup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7739",
+"text": "7739 Sønder Højrup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7740",
+"text": "7740 Årslev (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7741",
+"text": "7741 Rudkøbing (Langeland Kommune)"
+},
+{
+"id": "7742",
+"text": "7742 Simmerbølle (Langeland Kommune)"
+},
+{
+"id": "7743",
+"text": "7743 Skrøbelev (Langeland Kommune)"
+},
+{
+"id": "7744",
+"text": "7744 Tranekær (Langeland Kommune)"
+},
+{
+"id": "7745",
+"text": "7745 Tullebølle (Langeland Kommune)"
+},
+{
+"id": "7746",
+"text": "7746 Brahetrolleborg (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7747",
+"text": "7747 Krarup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7748",
+"text": "7748 Herringe (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7749",
+"text": "7749 Gestelev (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7750",
+"text": "7750 Espe (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7751",
+"text": "7751 Vantinge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7752",
+"text": "7752 Allested (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7753",
+"text": "7753 Vejle (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7754",
+"text": "7754 Nørre Broby (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7755",
+"text": "7755 Sønder Broby (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7756",
+"text": "7756 Hillerslev (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7757",
+"text": "7757 Øster Hæsinge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7758",
+"text": "7758 Vester Hæsinge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7759",
+"text": "7759 Sandholts Lyndelse (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7760",
+"text": "7760 Jordløse (Assens Kommune)"
+},
+{
+"id": "7761",
+"text": "7761 Håstrup (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7762",
+"text": "7762 Svanninge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7763",
+"text": "7763 Horne (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7764",
+"text": "7764 Lyø (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7765",
+"text": "7765 Avernakø (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7766",
+"text": "7766 Ringe (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7767",
+"text": "7767 Ryslinge (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7768",
+"text": "7768 Gislev (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7769",
+"text": "7769 Ellested (Nyborg Kommune)"
+},
+{
+"id": "7770",
+"text": "7770 Langå (Nyborg Kommune)"
+},
+{
+"id": "7771",
+"text": "7771 Øksendrup (Nyborg Kommune)"
+},
+{
+"id": "7772",
+"text": "7772 Hesselager (Svendborg Kommune)"
+},
+{
+"id": "7773",
+"text": "7773 Svindinge (Nyborg Kommune)"
+},
+{
+"id": "7774",
+"text": "7774 Sankt Knuds (Odense Kommune)"
+},
+{
+"id": "7775",
+"text": "7775 Ansgars (Odense Kommune)"
+},
+{
+"id": "7776",
+"text": "7776 Bolbro (Odense Kommune)"
+},
+{
+"id": "7777",
+"text": "7777 Thomas Kingos (Odense Kommune)"
+},
+{
+"id": "7778",
+"text": "7778 Munkebjerg (Odense Kommune)"
+},
+{
+"id": "7779",
+"text": "7779 Vor Frue (Odense Kommune)"
+},
+{
+"id": "7780",
+"text": "7780 Korsløkke (Odense Kommune)"
+},
+{
+"id": "7781",
+"text": "7781 Sankt Hans (Odense Kommune)"
+},
+{
+"id": "7782",
+"text": "7782 Fredens (Odense Kommune)"
+},
+{
+"id": "7783",
+"text": "7783 Hans Tausens (Odense Kommune)"
+},
+{
+"id": "7784",
+"text": "7784 Paarup (Odense Kommune)"
+},
+{
+"id": "7785",
+"text": "7785 Korup (Odense Kommune)"
+},
+{
+"id": "7786",
+"text": "7786 Ubberud (Odense Kommune)"
+},
+{
+"id": "7787",
+"text": "7787 Dalum (Odense Kommune)"
+},
+{
+"id": "7788",
+"text": "7788 Sanderum (Odense Kommune)"
+},
+{
+"id": "7789",
+"text": "7789 Brændekilde (Odense Kommune)"
+},
+{
+"id": "7790",
+"text": "7790 Bellinge (Odense Kommune)"
+},
+{
+"id": "7791",
+"text": "7791 Stenløse (Odense Kommune)"
+},
+{
+"id": "7792",
+"text": "7792 Fangel (Odense Kommune)"
+},
+{
+"id": "7793",
+"text": "7793 Verninge (Assens Kommune)"
+},
+{
+"id": "7794",
+"text": "7794 Tommerup (Assens Kommune)"
+},
+{
+"id": "7795",
+"text": "7795 Brylle (Assens Kommune)"
+},
+{
+"id": "7796",
+"text": "7796 Vissenbjerg (Assens Kommune)"
+},
+{
+"id": "7797",
+"text": "7797 Kerteminde (Kerteminde Kommune)"
+},
+{
+"id": "7798",
+"text": "7798 Munkebo (Kerteminde Kommune)"
+},
+{
+"id": "7799",
+"text": "7799 Drigstrup (Kerteminde Kommune)"
+},
+{
+"id": "7800",
+"text": "7800 Kølstrup (Kerteminde Kommune)"
+},
+{
+"id": "7801",
+"text": "7801 Assens (Assens Kommune)"
+},
+{
+"id": "7802",
+"text": "7802 Bågø (Assens Kommune)"
+},
+{
+"id": "7803",
+"text": "7803 Kærum (Assens Kommune)"
+},
+{
+"id": "7804",
+"text": "7804 Gamtofte (Assens Kommune)"
+},
+{
+"id": "7805",
+"text": "7805 Søby (Assens Kommune)"
+},
+{
+"id": "7806",
+"text": "7806 Turup (Assens Kommune)"
+},
+{
+"id": "7807",
+"text": "7807 Barløse (Assens Kommune)"
+},
+{
+"id": "7808",
+"text": "7808 Sandager (Assens Kommune)"
+},
+{
+"id": "7809",
+"text": "7809 Holevad (Assens Kommune)"
+},
+{
+"id": "7810",
+"text": "7810 Tanderup (Middelfart Kommune)"
+},
+{
+"id": "7811",
+"text": "7811 Kerte (Assens Kommune)"
+},
+{
+"id": "7812",
+"text": "7812 Skydebjerg (Assens Kommune)"
+},
+{
+"id": "7813",
+"text": "7813 Ørsted (Assens Kommune)"
+},
+{
+"id": "7814",
+"text": "7814 Orte (Assens Kommune)"
+},
+{
+"id": "7815",
+"text": "7815 Søllested (Assens Kommune)"
+},
+{
+"id": "7816",
+"text": "7816 Vedtofte (Assens Kommune)"
+},
+{
+"id": "7817",
+"text": "7817 Glamsbjerg (Assens Kommune)"
+},
+{
+"id": "7818",
+"text": "7818 Flemløse (Assens Kommune)"
+},
+{
+"id": "7819",
+"text": "7819 Hårby (Assens Kommune)"
+},
+{
+"id": "7820",
+"text": "7820 Dreslette (Assens Kommune)"
+},
+{
+"id": "7821",
+"text": "7821 Sønderby (Assens Kommune)"
+},
+{
+"id": "7822",
+"text": "7822 Helnæs (Assens Kommune)"
+},
+{
+"id": "7823",
+"text": "7823 Middelfart (Middelfart Kommune)"
+},
+{
+"id": "7824",
+"text": "7824 Kauslunde (Middelfart Kommune)"
+},
+{
+"id": "7825",
+"text": "7825 Vejlby (Middelfart Kommune)"
+},
+{
+"id": "7826",
+"text": "7826 Strib (Middelfart Kommune)"
+},
+{
+"id": "7827",
+"text": "7827 Asperup (Middelfart Kommune)"
+},
+{
+"id": "7828",
+"text": "7828 Roerslev (Middelfart Kommune)"
+},
+{
+"id": "7829",
+"text": "7829 Brenderup (Middelfart Kommune)"
+},
+{
+"id": "7830",
+"text": "7830 Fjelsted (Middelfart Kommune)"
+},
+{
+"id": "7831",
+"text": "7831 Harndrup (Middelfart Kommune)"
+},
+{
+"id": "7832",
+"text": "7832 Gelsted (Middelfart Kommune)"
+},
+{
+"id": "7833",
+"text": "7833 Rørup (Assens Kommune)"
+},
+{
+"id": "7834",
+"text": "7834 Balslev (Middelfart Kommune)"
+},
+{
+"id": "7835",
+"text": "7835 Ejby (Middelfart Kommune)"
+},
+{
+"id": "7836",
+"text": "7836 Nørre Aaby (Middelfart Kommune)"
+},
+{
+"id": "7837",
+"text": "7837 Indslev (Middelfart Kommune)"
+},
+{
+"id": "7838",
+"text": "7838 Gamborg (Middelfart Kommune)"
+},
+{
+"id": "7839",
+"text": "7839 Udby (Middelfart Kommune)"
+},
+{
+"id": "7840",
+"text": "7840 Føns (Middelfart Kommune)"
+},
+{
+"id": "7841",
+"text": "7841 Ørslev (Middelfart Kommune)"
+},
+{
+"id": "7842",
+"text": "7842 Husby (Middelfart Kommune)"
+},
+{
+"id": "7843",
+"text": "7843 Lunde (Nordfyns Kommune)"
+},
+{
+"id": "7844",
+"text": "7844 Lumby (Odense Kommune)"
+},
+{
+"id": "7845",
+"text": "7845 Allesø (Odense Kommune)"
+},
+{
+"id": "7846",
+"text": "7846 Næsbyhoved-Broby (Odense Kommune)"
+},
+{
+"id": "7847",
+"text": "7847 Næsby (Odense Kommune)"
+},
+{
+"id": "7848",
+"text": "7848 Krogsbølle (Nordfyns Kommune)"
+},
+{
+"id": "7849",
+"text": "7849 Nørre Næraa (Nordfyns Kommune)"
+},
+{
+"id": "7850",
+"text": "7850 Bederslev (Nordfyns Kommune)"
+},
+{
+"id": "7851",
+"text": "7851 Klinte (Nordfyns Kommune)"
+},
+{
+"id": "7852",
+"text": "7852 Grindløse (Nordfyns Kommune)"
+},
+{
+"id": "7853",
+"text": "7853 Uggerslev (Nordfyns Kommune)"
+},
+{
+"id": "7854",
+"text": "7854 Nørre Højrup (Nordfyns Kommune)"
+},
+{
+"id": "7855",
+"text": "7855 Skamby (Nordfyns Kommune)"
+},
+{
+"id": "7856",
+"text": "7856 Bogense (Nordfyns Kommune)"
+},
+{
+"id": "7857",
+"text": "7857 Skovby (Nordfyns Kommune)"
+},
+{
+"id": "7858",
+"text": "7858 Ore (Nordfyns Kommune)"
+},
+{
+"id": "7859",
+"text": "7859 Guldbjerg (Nordfyns Kommune)"
+},
+{
+"id": "7860",
+"text": "7860 Nørre Sandager (Nordfyns Kommune)"
+},
+{
+"id": "7861",
+"text": "7861 Ejlby (Nordfyns Kommune)"
+},
+{
+"id": "7862",
+"text": "7862 Melby (Nordfyns Kommune)"
+},
+{
+"id": "7863",
+"text": "7863 Særslev (Nordfyns Kommune)"
+},
+{
+"id": "7864",
+"text": "7864 Hårslev (Nordfyns Kommune)"
+},
+{
+"id": "7865",
+"text": "7865 Vigerslev (Nordfyns Kommune)"
+},
+{
+"id": "7866",
+"text": "7866 Veflinge (Nordfyns Kommune)"
+},
+{
+"id": "7867",
+"text": "7867 Søndersø (Nordfyns Kommune)"
+},
+{
+"id": "7868",
+"text": "7868 Agedrup (Odense Kommune)"
+},
+{
+"id": "7869",
+"text": "7869 Marslev (Kerteminde Kommune)"
+},
+{
+"id": "7870",
+"text": "7870 Birkende (Kerteminde Kommune)"
+},
+{
+"id": "7871",
+"text": "7871 Rynkeby (Kerteminde Kommune)"
+},
+{
+"id": "7872",
+"text": "7872 Revninge (Kerteminde Kommune)"
+},
+{
+"id": "7873",
+"text": "7873 Mesinge (Kerteminde Kommune)"
+},
+{
+"id": "7874",
+"text": "7874 Viby (Kerteminde Kommune)"
+},
+{
+"id": "7875",
+"text": "7875 Dalby (Kerteminde Kommune)"
+},
+{
+"id": "7876",
+"text": "7876 Stubberup (Kerteminde Kommune)"
+},
+{
+"id": "7877",
+"text": "7877 Seden (Odense Kommune)"
+},
+{
+"id": "7878",
+"text": "7878 Åsum (Odense Kommune)"
+},
+{
+"id": "7879",
+"text": "7879 Fraugde (Odense Kommune)"
+},
+{
+"id": "7880",
+"text": "7880 Allerup (Odense Kommune)"
+},
+{
+"id": "7881",
+"text": "7881 Davinde (Odense Kommune)"
+},
+{
+"id": "7882",
+"text": "7882 Rønninge (Kerteminde Kommune)"
+},
+{
+"id": "7883",
+"text": "7883 Rolfsted (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7884",
+"text": "7884 Sønder Nærå (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7885",
+"text": "7885 Nørre Lyndelse (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7886",
+"text": "7886 Højby (Odense Kommune)"
+},
+{
+"id": "7887",
+"text": "7887 Nørre Søby (Faaborg-Midtfyn Kommune)"
+},
+{
+"id": "7888",
+"text": "7888 Norup (Nordfyns Kommune)"
+},
+{
+"id": "7889",
+"text": "7889 Østrup (Nordfyns Kommune)"
+},
+{
+"id": "7890",
+"text": "7890 Skeby (Nordfyns Kommune)"
+},
+{
+"id": "7891",
+"text": "7891 Otterup (Nordfyns Kommune)"
+},
+{
+"id": "7892",
+"text": "7892 Hjadstrup (Nordfyns Kommune)"
+},
+{
+"id": "7893",
+"text": "7893 Sankt Nikolaj (Vejle Kommune)"
+},
+{
+"id": "7894",
+"text": "7894 Vor Frelsers (Vejle Kommune)"
+},
+{
+"id": "7895",
+"text": "7895 Sankt Johannes (Vejle Kommune)"
+},
+{
+"id": "7896",
+"text": "7896 Hornstrup (Vejle Kommune)"
+},
+{
+"id": "7897",
+"text": "7897 Øster Snede (Hedensted Kommune)"
+},
+{
+"id": "7898",
+"text": "7898 Grejs (Vejle Kommune, Hedensted Kommune)"
+},
+{
+"id": "7899",
+"text": "7899 Sindbjerg (Vejle Kommune, Hedensted Kommune)"
+},
+{
+"id": "7900",
+"text": "7900 Uldum (Hedensted Kommune)"
+},
+{
+"id": "7901",
+"text": "7901 Langskov (Hedensted Kommune)"
+},
+{
+"id": "7902",
+"text": "7902 Hvejsel (Vejle Kommune)"
+},
+{
+"id": "7903",
+"text": "7903 Bredsten (Vejle Kommune)"
+},
+{
+"id": "7904",
+"text": "7904 Skibet (Vejle Kommune)"
+},
+{
+"id": "7905",
+"text": "7905 Jelling (Vejle Kommune)"
+},
+{
+"id": "7906",
+"text": "7906 Hover (Vejle Kommune)"
+},
+{
+"id": "7907",
+"text": "7907 Kollerup (Vejle Kommune)"
+},
+{
+"id": "7908",
+"text": "7908 Vindelev (Vejle Kommune)"
+},
+{
+"id": "7909",
+"text": "7909 Trinitatis (Fredericia Kommune)"
+},
+{
+"id": "7910",
+"text": "7910 Vejlby (Fredericia Kommune)"
+},
+{
+"id": "7911",
+"text": "7911 Sankt Michaelis (Fredericia Kommune)"
+},
+{
+"id": "7912",
+"text": "7912 Christians (Fredericia Kommune)"
+},
+{
+"id": "7913",
+"text": "7913 Erritsø (Fredericia Kommune)"
+},
+{
+"id": "7914",
+"text": "7914 Bredstrup (Fredericia Kommune)"
+},
+{
+"id": "7915",
+"text": "7915 Taulov (Fredericia Kommune)"
+},
+{
+"id": "7916",
+"text": "7916 Gauerslund (Vejle Kommune)"
+},
+{
+"id": "7917",
+"text": "7917 Vinding (Vejle Kommune)"
+},
+{
+"id": "7918",
+"text": "7918 Skærup (Vejle Kommune)"
+},
+{
+"id": "7919",
+"text": "7919 Mølholm (Vejle Kommune)"
+},
+{
+"id": "7920",
+"text": "7920 Smidstrup (Vejle Kommune)"
+},
+{
+"id": "7921",
+"text": "7921 Pjedsted (Fredericia Kommune)"
+},
+{
+"id": "7922",
+"text": "7922 Gårslev (Vejle Kommune)"
+},
+{
+"id": "7923",
+"text": "7923 Højen (Vejle Kommune)"
+},
+{
+"id": "7924",
+"text": "7924 Jerlev (Vejle Kommune)"
+},
+{
+"id": "7925",
+"text": "7925 Egtved (Vejle Kommune)"
+},
+{
+"id": "7926",
+"text": "7926 Ødsted (Vejle Kommune)"
+},
+{
+"id": "7927",
+"text": "7927 Sankt Nicolai (Kolding Kommune)"
+},
+{
+"id": "7928",
+"text": "7928 Kristkirkens (Kolding Kommune)"
+},
+{
+"id": "7929",
+"text": "7929 Brændkjær (Kolding Kommune)"
+},
+{
+"id": "7930",
+"text": "7930 Eltang (Kolding Kommune)"
+},
+{
+"id": "7931",
+"text": "7931 Sønder Vilstrup (Kolding Kommune)"
+},
+{
+"id": "7932",
+"text": "7932 Nørre Bjert (Kolding Kommune)"
+},
+{
+"id": "7933",
+"text": "7933 Harte (Kolding Kommune)"
+},
+{
+"id": "7934",
+"text": "7934 Bramdrup (Kolding Kommune)"
+},
+{
+"id": "7935",
+"text": "7935 Herslev (Fredericia Kommune)"
+},
+{
+"id": "7936",
+"text": "7936 Almind (Kolding Kommune)"
+},
+{
+"id": "7937",
+"text": "7937 Viuf (Kolding Kommune)"
+},
+{
+"id": "7938",
+"text": "7938 Øster Starup (Vejle Kommune)"
+},
+{
+"id": "7939",
+"text": "7939 Vester Nebel (Kolding Kommune)"
+},
+{
+"id": "7940",
+"text": "7940 Vonsild (Kolding Kommune)"
+},
+{
+"id": "7941",
+"text": "7941 Dalby (Kolding Kommune)"
+},
+{
+"id": "7942",
+"text": "7942 Sønder Bjert (Kolding Kommune)"
+},
+{
+"id": "7943",
+"text": "7943 Sønder Stenderup (Kolding Kommune)"
+},
+{
+"id": "7944",
+"text": "7944 Hejls (Kolding Kommune)"
+},
+{
+"id": "7945",
+"text": "7945 Vejstrup (Kolding Kommune)"
+},
+{
+"id": "7946",
+"text": "7946 Ødis (Kolding Kommune)"
+},
+{
+"id": "7947",
+"text": "7947 Taps (Kolding Kommune)"
+},
+{
+"id": "7948",
+"text": "7948 Nebsager (Hedensted Kommune)"
+},
+{
+"id": "7949",
+"text": "7949 Bjerre (Hedensted Kommune)"
+},
+{
+"id": "7950",
+"text": "7950 Urlev (Hedensted Kommune)"
+},
+{
+"id": "7951",
+"text": "7951 Stenderup (Hedensted Kommune)"
+},
+{
+"id": "7952",
+"text": "7952 Ørum (Hedensted Kommune)"
+},
+{
+"id": "7953",
+"text": "7953 Daugård (Hedensted Kommune)"
+},
+{
+"id": "7954",
+"text": "7954 Stouby (Hedensted Kommune)"
+},
+{
+"id": "7955",
+"text": "7955 Hornum (Hedensted Kommune)"
+},
+{
+"id": "7956",
+"text": "7956 Barrit (Hedensted Kommune)"
+},
+{
+"id": "7957",
+"text": "7957 Vrigsted (Hedensted Kommune)"
+},
+{
+"id": "7958",
+"text": "7958 As (Hedensted Kommune)"
+},
+{
+"id": "7959",
+"text": "7959 Klakring (Hedensted Kommune)"
+},
+{
+"id": "7960",
+"text": "7960 Rårup (Hedensted Kommune)"
+},
+{
+"id": "7961",
+"text": "7961 Skjold (Hedensted Kommune)"
+},
+{
+"id": "7962",
+"text": "7962 Glud (Hedensted Kommune)"
+},
+{
+"id": "7963",
+"text": "7963 Hjarnø (Hedensted Kommune)"
+},
+{
+"id": "7964",
+"text": "7964 Hatting (Horsens Kommune, Hedensted Kommune)"
+},
+{
+"id": "7965",
+"text": "7965 Ølsted (Hedensted Kommune)"
+},
+{
+"id": "7966",
+"text": "7966 Torsted (Horsens Kommune)"
+},
+{
+"id": "7967",
+"text": "7967 Tyrsted (Horsens Kommune)"
+},
+{
+"id": "7968",
+"text": "7968 Uth (Horsens Kommune)"
+},
+{
+"id": "7969",
+"text": "7969 Løsning (Hedensted Kommune)"
+},
+{
+"id": "7970",
+"text": "7970 Korning (Hedensted Kommune)"
+},
+{
+"id": "7971",
+"text": "7971 Hedensted (Hedensted Kommune)"
+},
+{
+"id": "7972",
+"text": "7972 Store Dalby (Hedensted Kommune)"
+},
+{
+"id": "7973",
+"text": "7973 Engum (Vejle Kommune)"
+},
+{
+"id": "7974",
+"text": "7974 Brande (Ikast-Brande Kommune)"
+},
+{
+"id": "7975",
+"text": "7975 Givskud (Vejle Kommune)"
+},
+{
+"id": "7976",
+"text": "7976 Øster Nykirke (Vejle Kommune)"
+},
+{
+"id": "7977",
+"text": "7977 Thyregod (Vejle Kommune)"
+},
+{
+"id": "7978",
+"text": "7978 Vester (Vejle Kommune)"
+},
+{
+"id": "7979",
+"text": "7979 Sønder Omme (Billund Kommune)"
+},
+{
+"id": "7980",
+"text": "7980 Blåhøj (Ikast-Brande Kommune)"
+},
+{
+"id": "7981",
+"text": "7981 Filskov (Billund Kommune)"
+},
+{
+"id": "7982",
+"text": "7982 Ringive (Vejle Kommune)"
+},
+{
+"id": "7983",
+"text": "7983 Give (Vejle Kommune)"
+},
+{
+"id": "7984",
+"text": "7984 Gadbjerg (Vejle Kommune)"
+},
+{
+"id": "7985",
+"text": "7985 Lindeballe (Vejle Kommune)"
+},
+{
+"id": "7986",
+"text": "7986 Nørup (Vejle Kommune)"
+},
+{
+"id": "7987",
+"text": "7987 Randbøl (Vejle Kommune)"
+},
+{
+"id": "7988",
+"text": "7988 Gammel Rye (Skanderborg Kommune)"
+},
+{
+"id": "7989",
+"text": "7989 Sønder Vissing (Horsens Kommune)"
+},
+{
+"id": "7990",
+"text": "7990 Voerladegård (Horsens Kommune, Skanderborg Kommune)"
+},
+{
+"id": "7991",
+"text": "7991 Grædstrup (Horsens Kommune)"
+},
+{
+"id": "7992",
+"text": "7992 Vinding (Silkeborg Kommune)"
+},
+{
+"id": "7993",
+"text": "7993 Bryrup (Silkeborg Kommune)"
+},
+{
+"id": "7994",
+"text": "7994 Brædstrup (Horsens Kommune)"
+},
+{
+"id": "7995",
+"text": "7995 Føvling (Horsens Kommune)"
+},
+{
+"id": "7996",
+"text": "7996 Tønning (Horsens Kommune)"
+},
+{
+"id": "7997",
+"text": "7997 Træden (Horsens Kommune)"
+},
+{
+"id": "7998",
+"text": "7998 Them (Silkeborg Kommune)"
+},
+{
+"id": "7999",
+"text": "7999 Nørre Snede (Ikast-Brande Kommune)"
+},
+{
+"id": "8000",
+"text": "8000 Ejstrup (Ikast-Brande Kommune)"
+},
+{
+"id": "8001",
+"text": "8001 Aale (Hedensted Kommune)"
+},
+{
+"id": "8002",
+"text": "8002 Linnerup (Hedensted Kommune)"
+},
+{
+"id": "8003",
+"text": "8003 Tørring (Hedensted Kommune)"
+},
+{
+"id": "8004",
+"text": "8004 Hammer (Hedensted Kommune)"
+},
+{
+"id": "8005",
+"text": "8005 Klovborg (Ikast-Brande Kommune, Hedensted Kommune)"
+},
+{
+"id": "8006",
+"text": "8006 Tyrsting (Horsens Kommune)"
+},
+{
+"id": "8007",
+"text": "8007 Vrads (Silkeborg Kommune)"
+},
+{
+"id": "8008",
+"text": "8008 Skanderborg Slotssogn (Skanderborg Kommune)"
+},
+{
+"id": "8009",
+"text": "8009 Skanderup (Skanderborg Kommune)"
+},
+{
+"id": "8010",
+"text": "8010 Stilling (Skanderborg Kommune)"
+},
+{
+"id": "8011",
+"text": "8011 Blegind (Skanderborg Kommune)"
+},
+{
+"id": "8012",
+"text": "8012 Hørning (Skanderborg Kommune)"
+},
+{
+"id": "8013",
+"text": "8013 Adslev (Skanderborg Kommune)"
+},
+{
+"id": "8014",
+"text": "8014 Dover (Skanderborg Kommune)"
+},
+{
+"id": "8015",
+"text": "8015 Veng (Skanderborg Kommune)"
+},
+{
+"id": "8016",
+"text": "8016 Mesing (Skanderborg Kommune)"
+},
+{
+"id": "8017",
+"text": "8017 Silkeborg (Silkeborg Kommune)"
+},
+{
+"id": "8018",
+"text": "8018 Mariehøj (Silkeborg Kommune)"
+},
+{
+"id": "8019",
+"text": "8019 Alderslyst (Silkeborg Kommune)"
+},
+{
+"id": "8020",
+"text": "8020 Linå (Silkeborg Kommune)"
+},
+{
+"id": "8021",
+"text": "8021 Voel (Silkeborg Kommune)"
+},
+{
+"id": "8022",
+"text": "8022 Hammel (Favrskov Kommune)"
+},
+{
+"id": "8023",
+"text": "8023 Voldby (Favrskov Kommune)"
+},
+{
+"id": "8024",
+"text": "8024 Søby (Favrskov Kommune)"
+},
+{
+"id": "8025",
+"text": "8025 Skorup (Favrskov Kommune, Silkeborg Kommune)"
+},
+{
+"id": "8026",
+"text": "8026 Tvilum (Silkeborg Kommune)"
+},
+{
+"id": "8027",
+"text": "8027 Gjern (Silkeborg Kommune)"
+},
+{
+"id": "8028",
+"text": "8028 Skannerup (Silkeborg Kommune)"
+},
+{
+"id": "8029",
+"text": "8029 Røgen (Favrskov Kommune)"
+},
+{
+"id": "8030",
+"text": "8030 Sporup (Favrskov Kommune)"
+},
+{
+"id": "8031",
+"text": "8031 Dallerup (Silkeborg Kommune)"
+},
+{
+"id": "8032",
+"text": "8032 Låsby (Skanderborg Kommune)"
+},
+{
+"id": "8033",
+"text": "8033 Alling (Skanderborg Kommune)"
+},
+{
+"id": "8034",
+"text": "8034 Tulstrup (Skanderborg Kommune)"
+},
+{
+"id": "8035",
+"text": "8035 Fruering (Skanderborg Kommune)"
+},
+{
+"id": "8036",
+"text": "8036 Vitved (Skanderborg Kommune, Aarhus Kommune)"
+},
+{
+"id": "8037",
+"text": "8037 Østbirk (Horsens Kommune)"
+},
+{
+"id": "8038",
+"text": "8038 Yding (Horsens Kommune)"
+},
+{
+"id": "8039",
+"text": "8039 Ovsted (Skanderborg Kommune)"
+},
+{
+"id": "8040",
+"text": "8040 Tåning (Skanderborg Kommune)"
+},
+{
+"id": "8041",
+"text": "8041 Hylke (Skanderborg Kommune)"
+},
+{
+"id": "8042",
+"text": "8042 Kattrup (Horsens Kommune)"
+},
+{
+"id": "8043",
+"text": "8043 Tolstrup (Horsens Kommune)"
+},
+{
+"id": "8044",
+"text": "8044 Ørridslev (Horsens Kommune)"
+},
+{
+"id": "8045",
+"text": "8045 Vedslet (Horsens Kommune)"
+},
+{
+"id": "8046",
+"text": "8046 Lundum (Horsens Kommune)"
+},
+{
+"id": "8047",
+"text": "8047 Hansted (Horsens Kommune)"
+},
+{
+"id": "8048",
+"text": "8048 Vær (Horsens Kommune)"
+},
+{
+"id": "8049",
+"text": "8049 Nebel (Horsens Kommune)"
+},
+{
+"id": "8050",
+"text": "8050 Gangsted (Horsens Kommune)"
+},
+{
+"id": "8051",
+"text": "8051 Søvind (Horsens Kommune)"
+},
+{
+"id": "8052",
+"text": "8052 Klostersogn (Horsens Kommune)"
+},
+{
+"id": "8053",
+"text": "8053 Vor Frelsers (Horsens Kommune)"
+},
+{
+"id": "8054",
+"text": "8054 Tamdrup (Horsens Kommune)"
+},
+{
+"id": "8055",
+"text": "8055 Nim (Horsens Kommune)"
+},
+{
+"id": "8056",
+"text": "8056 Underup (Horsens Kommune)"
+},
+{
+"id": "8057",
+"text": "8057 Hvirring (Hedensted Kommune)"
+},
+{
+"id": "8058",
+"text": "8058 Hornborg (Hedensted Kommune)"
+},
+{
+"id": "8059",
+"text": "8059 Endelave (Horsens Kommune)"
+},
+{
+"id": "8060",
+"text": "8060 Lyngå (Favrskov Kommune)"
+},
+{
+"id": "8061",
+"text": "8061 Vitten (Favrskov Kommune)"
+},
+{
+"id": "8062",
+"text": "8062 Haldum (Favrskov Kommune)"
+},
+{
+"id": "8063",
+"text": "8063 Over og Neder Hadsten (Favrskov Kommune)"
+},
+{
+"id": "8064",
+"text": "8064 Lading (Favrskov Kommune)"
+},
+{
+"id": "8065",
+"text": "8065 Fårup (Aarhus Kommune)"
+},
+{
+"id": "8066",
+"text": "8066 Sabro (Aarhus Kommune)"
+},
+{
+"id": "8067",
+"text": "8067 Grundfør (Favrskov Kommune)"
+},
+{
+"id": "8068",
+"text": "8068 Spørring (Aarhus Kommune)"
+},
+{
+"id": "8069",
+"text": "8069 Søften (Favrskov Kommune)"
+},
+{
+"id": "8070",
+"text": "8070 Foldby (Favrskov Kommune)"
+},
+{
+"id": "8071",
+"text": "8071 Trige (Aarhus Kommune)"
+},
+{
+"id": "8072",
+"text": "8072 Ølsted (Aarhus Kommune)"
+},
+{
+"id": "8073",
+"text": "8073 Elsted (Aarhus Kommune)"
+},
+{
+"id": "8074",
+"text": "8074 Elev (Aarhus Kommune)"
+},
+{
+"id": "8075",
+"text": "8075 Sjelle (Skanderborg Kommune)"
+},
+{
+"id": "8076",
+"text": "8076 Skjørring (Skanderborg Kommune)"
+},
+{
+"id": "8077",
+"text": "8077 Skivholme (Skanderborg Kommune)"
+},
+{
+"id": "8078",
+"text": "8078 Skovby (Skanderborg Kommune)"
+},
+{
+"id": "8079",
+"text": "8079 Borum (Aarhus Kommune)"
+},
+{
+"id": "8080",
+"text": "8080 Lyngby (Aarhus Kommune)"
+},
+{
+"id": "8081",
+"text": "8081 Harlev (Aarhus Kommune)"
+},
+{
+"id": "8082",
+"text": "8082 Framlev (Aarhus Kommune)"
+},
+{
+"id": "8083",
+"text": "8083 Storring (Skanderborg Kommune)"
+},
+{
+"id": "8084",
+"text": "8084 Stjær (Skanderborg Kommune)"
+},
+{
+"id": "8085",
+"text": "8085 Galten (Skanderborg Kommune)"
+},
+{
+"id": "8086",
+"text": "8086 Tunø (Odder Kommune)"
+},
+{
+"id": "8087",
+"text": "8087 Odder (Odder Kommune)"
+},
+{
+"id": "8088",
+"text": "8088 Torrild (Odder Kommune)"
+},
+{
+"id": "8089",
+"text": "8089 Saksild (Odder Kommune)"
+},
+{
+"id": "8090",
+"text": "8090 Nølev (Odder Kommune)"
+},
+{
+"id": "8091",
+"text": "8091 Randlev (Odder Kommune)"
+},
+{
+"id": "8092",
+"text": "8092 Bjerager (Odder Kommune)"
+},
+{
+"id": "8093",
+"text": "8093 Hundslund (Odder Kommune)"
+},
+{
+"id": "8094",
+"text": "8094 Ørting (Odder Kommune)"
+},
+{
+"id": "8095",
+"text": "8095 Falling (Odder Kommune)"
+},
+{
+"id": "8096",
+"text": "8096 Gosmer (Odder Kommune)"
+},
+{
+"id": "8097",
+"text": "8097 Halling (Odder Kommune)"
+},
+{
+"id": "8098",
+"text": "8098 Gylling (Odder Kommune)"
+},
+{
+"id": "8099",
+"text": "8099 Alrø (Odder Kommune)"
+},
+{
+"id": "8100",
+"text": "8100 Viby (Aarhus Kommune)"
+},
+{
+"id": "8101",
+"text": "8101 Fredens (Aarhus Kommune)"
+},
+{
+"id": "8102",
+"text": "8102 Holme (Aarhus Kommune)"
+},
+{
+"id": "8103",
+"text": "8103 Tranbjerg (Aarhus Kommune)"
+},
+{
+"id": "8104",
+"text": "8104 Skåde (Aarhus Kommune)"
+},
+{
+"id": "8105",
+"text": "8105 Mårslet (Aarhus Kommune)"
+},
+{
+"id": "8106",
+"text": "8106 Tiset (Aarhus Kommune)"
+},
+{
+"id": "8107",
+"text": "8107 Ormslev (Aarhus Kommune)"
+},
+{
+"id": "8108",
+"text": "8108 Kolt (Aarhus Kommune)"
+},
+{
+"id": "8109",
+"text": "8109 Beder (Aarhus Kommune)"
+},
+{
+"id": "8110",
+"text": "8110 Malling (Aarhus Kommune)"
+},
+{
+"id": "8111",
+"text": "8111 Astrup (Odder Kommune, Aarhus Kommune)"
+},
+{
+"id": "8112",
+"text": "8112 Tulstrup (Aarhus Kommune)"
+},
+{
+"id": "8113",
+"text": "8113 Hvilsted (Odder Kommune, Aarhus Kommune)"
+},
+{
+"id": "8114",
+"text": "8114 Aarhus Domsogn (Aarhus Kommune)"
+},
+{
+"id": "8115",
+"text": "8115 Vor Frue (Aarhus Kommune)"
+},
+{
+"id": "8116",
+"text": "8116 Sankt Markus (Aarhus Kommune)"
+},
+{
+"id": "8117",
+"text": "8117 Møllevang (Aarhus Kommune)"
+},
+{
+"id": "8118",
+"text": "8118 Sankt Pauls (Aarhus Kommune)"
+},
+{
+"id": "8119",
+"text": "8119 Langenæs (Aarhus Kommune)"
+},
+{
+"id": "8120",
+"text": "8120 Sankt Johannes (Aarhus Kommune)"
+},
+{
+"id": "8121",
+"text": "8121 Christians (Aarhus Kommune)"
+},
+{
+"id": "8122",
+"text": "8122 Åby (Aarhus Kommune)"
+},
+{
+"id": "8123",
+"text": "8123 Vejlby (Aarhus Kommune)"
+},
+{
+"id": "8124",
+"text": "8124 Risskov (Aarhus Kommune)"
+},
+{
+"id": "8125",
+"text": "8125 Hasle (Aarhus Kommune)"
+},
+{
+"id": "8126",
+"text": "8126 Skejby (Aarhus Kommune)"
+},
+{
+"id": "8127",
+"text": "8127 Lisbjerg (Aarhus Kommune)"
+},
+{
+"id": "8128",
+"text": "8128 Brabrand (Aarhus Kommune)"
+},
+{
+"id": "8129",
+"text": "8129 Sønder Årslev (Aarhus Kommune)"
+},
+{
+"id": "8130",
+"text": "8130 Tilst (Aarhus Kommune)"
+},
+{
+"id": "8131",
+"text": "8131 Kasted (Aarhus Kommune)"
+},
+{
+"id": "8132",
+"text": "8132 Sankt Lukas (Aarhus Kommune)"
+},
+{
+"id": "8133",
+"text": "8133 Støvring (Randers Kommune)"
+},
+{
+"id": "8134",
+"text": "8134 Mellerup (Randers Kommune)"
+},
+{
+"id": "8135",
+"text": "8135 Haslund (Randers Kommune)"
+},
+{
+"id": "8136",
+"text": "8136 Ølst (Randers Kommune)"
+},
+{
+"id": "8137",
+"text": "8137 Værum (Randers Kommune)"
+},
+{
+"id": "8138",
+"text": "8138 Ørum (Randers Kommune)"
+},
+{
+"id": "8139",
+"text": "8139 Laurbjerg (Favrskov Kommune)"
+},
+{
+"id": "8140",
+"text": "8140 Lerbjerg (Favrskov Kommune)"
+},
+{
+"id": "8141",
+"text": "8141 Nørre Galten (Favrskov Kommune)"
+},
+{
+"id": "8142",
+"text": "8142 Vissing (Favrskov Kommune)"
+},
+{
+"id": "8143",
+"text": "8143 Voldum (Favrskov Kommune)"
+},
+{
+"id": "8144",
+"text": "8144 Rud (Favrskov Kommune)"
+},
+{
+"id": "8145",
+"text": "8145 Årslev (Randers Kommune)"
+},
+{
+"id": "8146",
+"text": "8146 Vorup (Randers Kommune)"
+},
+{
+"id": "8147",
+"text": "8147 Ødum (Favrskov Kommune)"
+},
+{
+"id": "8148",
+"text": "8148 Hadbjerg (Favrskov Kommune)"
+},
+{
+"id": "8149",
+"text": "8149 Vester Tørslev (Mariagerfjord Kommune)"
+},
+{
+"id": "8150",
+"text": "8150 Svenstrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8151",
+"text": "8151 Asferg (Randers Kommune)"
+},
+{
+"id": "8152",
+"text": "8152 Fårup (Randers Kommune)"
+},
+{
+"id": "8153",
+"text": "8153 Kousted (Randers Kommune)"
+},
+{
+"id": "8154",
+"text": "8154 Råsted (Randers Kommune)"
+},
+{
+"id": "8155",
+"text": "8155 Spentrup (Randers Kommune)"
+},
+{
+"id": "8156",
+"text": "8156 Gassum (Randers Kommune)"
+},
+{
+"id": "8157",
+"text": "8157 Hald (Randers Kommune)"
+},
+{
+"id": "8158",
+"text": "8158 Kærby (Randers Kommune)"
+},
+{
+"id": "8159",
+"text": "8159 Fjellerup (Norddjurs Kommune)"
+},
+{
+"id": "8160",
+"text": "8160 Glesborg (Norddjurs Kommune)"
+},
+{
+"id": "8161",
+"text": "8161 Ørum (Norddjurs Kommune)"
+},
+{
+"id": "8162",
+"text": "8162 Ginnerup (Norddjurs Kommune)"
+},
+{
+"id": "8163",
+"text": "8163 Nimtofte (Syddjurs Kommune)"
+},
+{
+"id": "8164",
+"text": "8164 Tøstrup (Syddjurs Kommune)"
+},
+{
+"id": "8165",
+"text": "8165 Anholt (Norddjurs Kommune)"
+},
+{
+"id": "8166",
+"text": "8166 Ålsø (Norddjurs Kommune)"
+},
+{
+"id": "8167",
+"text": "8167 Hoed (Norddjurs Kommune)"
+},
+{
+"id": "8168",
+"text": "8168 Vejlby (Norddjurs Kommune)"
+},
+{
+"id": "8169",
+"text": "8169 Homå (Norddjurs Kommune)"
+},
+{
+"id": "8170",
+"text": "8170 Lyngby (Norddjurs Kommune)"
+},
+{
+"id": "8171",
+"text": "8171 Albøge (Norddjurs Kommune)"
+},
+{
+"id": "8172",
+"text": "8172 Hyllested (Syddjurs Kommune)"
+},
+{
+"id": "8173",
+"text": "8173 Rosmus (Syddjurs Kommune)"
+},
+{
+"id": "8174",
+"text": "8174 Tirstrup (Syddjurs Kommune)"
+},
+{
+"id": "8175",
+"text": "8175 Fuglslev (Syddjurs Kommune)"
+},
+{
+"id": "8176",
+"text": "8176 Feldballe (Syddjurs Kommune)"
+},
+{
+"id": "8177",
+"text": "8177 Nødager (Syddjurs Kommune)"
+},
+{
+"id": "8178",
+"text": "8178 Kolind (Syddjurs Kommune)"
+},
+{
+"id": "8179",
+"text": "8179 Ebdrup (Syddjurs Kommune)"
+},
+{
+"id": "8180",
+"text": "8180 Skarresø (Syddjurs Kommune)"
+},
+{
+"id": "8181",
+"text": "8181 Sankt Mortens (Randers Kommune)"
+},
+{
+"id": "8182",
+"text": "8182 Sankt Peders (Randers Kommune)"
+},
+{
+"id": "8183",
+"text": "8183 Sankt Clemens (Randers Kommune)"
+},
+{
+"id": "8184",
+"text": "8184 Dronningborg (Randers Kommune)"
+},
+{
+"id": "8185",
+"text": "8185 Glenstrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8186",
+"text": "8186 Skjellerup (Mariagerfjord Kommune)"
+},
+{
+"id": "8187",
+"text": "8187 Tvede (Randers Kommune)"
+},
+{
+"id": "8188",
+"text": "8188 Linde (Randers Kommune)"
+},
+{
+"id": "8189",
+"text": "8189 Udbyneder (Randers Kommune)"
+},
+{
+"id": "8190",
+"text": "8190 Kastbjerg (Randers Kommune, Mariagerfjord Kommune)"
+},
+{
+"id": "8191",
+"text": "8191 Dalbyneder (Randers Kommune)"
+},
+{
+"id": "8192",
+"text": "8192 Dalbyover (Randers Kommune)"
+},
+{
+"id": "8193",
+"text": "8193 Råby (Randers Kommune)"
+},
+{
+"id": "8194",
+"text": "8194 Sødring (Randers Kommune)"
+},
+{
+"id": "8195",
+"text": "8195 Øster Tørslev (Randers Kommune)"
+},
+{
+"id": "8196",
+"text": "8196 Gjerlev (Randers Kommune)"
+},
+{
+"id": "8197",
+"text": "8197 Enslev (Randers Kommune)"
+},
+{
+"id": "8198",
+"text": "8198 Hobro (Mariagerfjord Kommune)"
+},
+{
+"id": "8199",
+"text": "8199 Mariager (Mariagerfjord Kommune)"
+},
+{
+"id": "8200",
+"text": "8200 Falslev (Mariagerfjord Kommune)"
+},
+{
+"id": "8201",
+"text": "8201 Vindblæs (Mariagerfjord Kommune)"
+},
+{
+"id": "8202",
+"text": "8202 Hem (Mariagerfjord Kommune)"
+},
+{
+"id": "8203",
+"text": "8203 Sem (Mariagerfjord Kommune)"
+},
+{
+"id": "8204",
+"text": "8204 Sønder Onsild (Mariagerfjord Kommune)"
+},
+{
+"id": "8205",
+"text": "8205 Nørre Onsild (Mariagerfjord Kommune)"
+},
+{
+"id": "8206",
+"text": "8206 Hvornum (Mariagerfjord Kommune)"
+},
+{
+"id": "8207",
+"text": "8207 Snæbum (Mariagerfjord Kommune)"
+},
+{
+"id": "8208",
+"text": "8208 Borup (Randers Kommune)"
+},
+{
+"id": "8209",
+"text": "8209 Gimming (Randers Kommune)"
+},
+{
+"id": "8210",
+"text": "8210 Lem (Randers Kommune)"
+},
+{
+"id": "8211",
+"text": "8211 Harridslev (Randers Kommune)"
+},
+{
+"id": "8212",
+"text": "8212 Albæk (Randers Kommune)"
+},
+{
+"id": "8213",
+"text": "8213 Kristrup (Randers Kommune)"
+},
+{
+"id": "8214",
+"text": "8214 Virring (Randers Kommune)"
+},
+{
+"id": "8215",
+"text": "8215 Essenbæk (Randers Kommune)"
+},
+{
+"id": "8216",
+"text": "8216 Hørning (Randers Kommune)"
+},
+{
+"id": "8217",
+"text": "8217 Fausing (Norddjurs Kommune, Randers Kommune)"
+},
+{
+"id": "8218",
+"text": "8218 Auning (Norddjurs Kommune)"
+},
+{
+"id": "8219",
+"text": "8219 Marie Magdalene (Syddjurs Kommune)"
+},
+{
+"id": "8220",
+"text": "8220 Koed (Syddjurs Kommune)"
+},
+{
+"id": "8221",
+"text": "8221 Øster Alling (Norddjurs Kommune)"
+},
+{
+"id": "8222",
+"text": "8222 Vester Alling (Norddjurs Kommune)"
+},
+{
+"id": "8223",
+"text": "8223 Hvilsager (Syddjurs Kommune)"
+},
+{
+"id": "8224",
+"text": "8224 Lime (Syddjurs Kommune)"
+},
+{
+"id": "8225",
+"text": "8225 Mygind (Syddjurs Kommune)"
+},
+{
+"id": "8226",
+"text": "8226 Krogsbæk (Syddjurs Kommune)"
+},
+{
+"id": "8227",
+"text": "8227 Skørring (Syddjurs Kommune)"
+},
+{
+"id": "8228",
+"text": "8228 Søby (Syddjurs Kommune)"
+},
+{
+"id": "8229",
+"text": "8229 Skader (Syddjurs Kommune)"
+},
+{
+"id": "8230",
+"text": "8230 Halling (Syddjurs Kommune)"
+},
+{
+"id": "8231",
+"text": "8231 Grenaa (Norddjurs Kommune)"
+},
+{
+"id": "8232",
+"text": "8232 Hammelev (Norddjurs Kommune)"
+},
+{
+"id": "8233",
+"text": "8233 Enslev (Norddjurs Kommune)"
+},
+{
+"id": "8234",
+"text": "8234 Karlby (Norddjurs Kommune)"
+},
+{
+"id": "8235",
+"text": "8235 Voldby (Norddjurs Kommune)"
+},
+{
+"id": "8236",
+"text": "8236 Veggerslev (Norddjurs Kommune)"
+},
+{
+"id": "8237",
+"text": "8237 Villersø (Norddjurs Kommune)"
+},
+{
+"id": "8238",
+"text": "8238 Gjerrild (Norddjurs Kommune)"
+},
+{
+"id": "8239",
+"text": "8239 Hemmed (Norddjurs Kommune)"
+},
+{
+"id": "8240",
+"text": "8240 Rimsø (Norddjurs Kommune)"
+},
+{
+"id": "8241",
+"text": "8241 Kastbjerg (Norddjurs Kommune)"
+},
+{
+"id": "8242",
+"text": "8242 Thorsager (Syddjurs Kommune)"
+},
+{
+"id": "8243",
+"text": "8243 Bregnet (Syddjurs Kommune)"
+},
+{
+"id": "8244",
+"text": "8244 Mørke (Syddjurs Kommune)"
+},
+{
+"id": "8245",
+"text": "8245 Hornslet (Syddjurs Kommune)"
+},
+{
+"id": "8246",
+"text": "8246 Skødstrup (Aarhus Kommune)"
+},
+{
+"id": "8247",
+"text": "8247 Todbjerg (Aarhus Kommune)"
+},
+{
+"id": "8248",
+"text": "8248 Mejlby (Aarhus Kommune)"
+},
+{
+"id": "8249",
+"text": "8249 Hjortshøj (Aarhus Kommune)"
+},
+{
+"id": "8250",
+"text": "8250 Egå (Aarhus Kommune)"
+},
+{
+"id": "8251",
+"text": "8251 Ebeltoft (Syddjurs Kommune)"
+},
+{
+"id": "8252",
+"text": "8252 Dråby (Syddjurs Kommune)"
+},
+{
+"id": "8253",
+"text": "8253 Tved (Syddjurs Kommune)"
+},
+{
+"id": "8254",
+"text": "8254 Agri (Syddjurs Kommune)"
+},
+{
+"id": "8255",
+"text": "8255 Egens (Syddjurs Kommune)"
+},
+{
+"id": "8256",
+"text": "8256 Knebel (Syddjurs Kommune)"
+},
+{
+"id": "8257",
+"text": "8257 Rolsø (Syddjurs Kommune)"
+},
+{
+"id": "8258",
+"text": "8258 Vistoft (Syddjurs Kommune)"
+},
+{
+"id": "8259",
+"text": "8259 Helgenæs (Syddjurs Kommune)"
+},
+{
+"id": "8260",
+"text": "8260 Holbæk (Norddjurs Kommune)"
+},
+{
+"id": "8261",
+"text": "8261 Udby (Norddjurs Kommune)"
+},
+{
+"id": "8262",
+"text": "8262 Voer (Norddjurs Kommune)"
+},
+{
+"id": "8263",
+"text": "8263 Estruplund (Norddjurs Kommune)"
+},
+{
+"id": "8264",
+"text": "8264 Ørsted (Norddjurs Kommune)"
+},
+{
+"id": "8265",
+"text": "8265 Vivild (Norddjurs Kommune)"
+},
+{
+"id": "8266",
+"text": "8266 Vejlby (Norddjurs Kommune)"
+},
+{
+"id": "8267",
+"text": "8267 Gjesing (Norddjurs Kommune)"
+},
+{
+"id": "8268",
+"text": "8268 Nørager (Norddjurs Kommune)"
+},
+{
+"id": "8269",
+"text": "8269 Aars (Vesthimmerlands Kommune)"
+},
+{
+"id": "8270",
+"text": "8270 Havbro (Vesthimmerlands Kommune)"
+},
+{
+"id": "8271",
+"text": "8271 Vester Hornum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8272",
+"text": "8272 Flejsborg (Vesthimmerlands Kommune)"
+},
+{
+"id": "8273",
+"text": "8273 Ulstrup (Vesthimmerlands Kommune)"
+},
+{
+"id": "8274",
+"text": "8274 Gundersted (Vesthimmerlands Kommune)"
+},
+{
+"id": "8275",
+"text": "8275 Blære (Vesthimmerlands Kommune)"
+},
+{
+"id": "8276",
+"text": "8276 Ejdrup (Aalborg Kommune)"
+},
+{
+"id": "8277",
+"text": "8277 Skivum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8278",
+"text": "8278 Giver (Vesthimmerlands Kommune)"
+},
+{
+"id": "8279",
+"text": "8279 Brorstrup (Rebild Kommune)"
+},
+{
+"id": "8280",
+"text": "8280 Ravnkilde (Rebild Kommune)"
+},
+{
+"id": "8281",
+"text": "8281 Strandby (Vesthimmerlands Kommune)"
+},
+{
+"id": "8282",
+"text": "8282 Farsø (Vesthimmerlands Kommune)"
+},
+{
+"id": "8283",
+"text": "8283 Ullits (Vesthimmerlands Kommune)"
+},
+{
+"id": "8284",
+"text": "8284 Fovlum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8285",
+"text": "8285 Louns (Vesthimmerlands Kommune)"
+},
+{
+"id": "8286",
+"text": "8286 Alstrup (Vesthimmerlands Kommune)"
+},
+{
+"id": "8287",
+"text": "8287 Gislum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8288",
+"text": "8288 Vognsild (Vesthimmerlands Kommune)"
+},
+{
+"id": "8289",
+"text": "8289 Kongens Tisted (Rebild Kommune)"
+},
+{
+"id": "8290",
+"text": "8290 Binderup (Rebild Kommune)"
+},
+{
+"id": "8291",
+"text": "8291 Durup (Rebild Kommune)"
+},
+{
+"id": "8292",
+"text": "8292 Rørbæk (Rebild Kommune)"
+},
+{
+"id": "8293",
+"text": "8293 Grynderup (Rebild Kommune)"
+},
+{
+"id": "8294",
+"text": "8294 Skibsted (Rebild Kommune)"
+},
+{
+"id": "8295",
+"text": "8295 Lyngby (Rebild Kommune)"
+},
+{
+"id": "8296",
+"text": "8296 Store Brøndum (Rebild Kommune)"
+},
+{
+"id": "8297",
+"text": "8297 Siem (Rebild Kommune)"
+},
+{
+"id": "8298",
+"text": "8298 Torup (Rebild Kommune)"
+},
+{
+"id": "8299",
+"text": "8299 Gerding (Rebild Kommune)"
+},
+{
+"id": "8300",
+"text": "8300 Blenstrup (Rebild Kommune)"
+},
+{
+"id": "8301",
+"text": "8301 Skørping (Rebild Kommune)"
+},
+{
+"id": "8302",
+"text": "8302 Fræer (Rebild Kommune)"
+},
+{
+"id": "8303",
+"text": "8303 Als (Mariagerfjord Kommune)"
+},
+{
+"id": "8304",
+"text": "8304 Skelund (Mariagerfjord Kommune)"
+},
+{
+"id": "8305",
+"text": "8305 Visborg (Mariagerfjord Kommune)"
+},
+{
+"id": "8306",
+"text": "8306 Hadsund (Mariagerfjord Kommune)"
+},
+{
+"id": "8307",
+"text": "8307 Vive (Mariagerfjord Kommune)"
+},
+{
+"id": "8308",
+"text": "8308 Rostrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8309",
+"text": "8309 Oue (Mariagerfjord Kommune)"
+},
+{
+"id": "8310",
+"text": "8310 Valsgaard (Mariagerfjord Kommune)"
+},
+{
+"id": "8311",
+"text": "8311 Astrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8312",
+"text": "8312 Storarden (Mariagerfjord Kommune)"
+},
+{
+"id": "8313",
+"text": "8313 Rold (Mariagerfjord Kommune)"
+},
+{
+"id": "8314",
+"text": "8314 Vebbestrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8315",
+"text": "8315 Øls (Mariagerfjord Kommune)"
+},
+{
+"id": "8316",
+"text": "8316 Hørby (Mariagerfjord Kommune)"
+},
+{
+"id": "8317",
+"text": "8317 Døstrup (Mariagerfjord Kommune)"
+},
+{
+"id": "8318",
+"text": "8318 Gunderup (Aalborg Kommune)"
+},
+{
+"id": "8319",
+"text": "8319 Nøvling (Aalborg Kommune)"
+},
+{
+"id": "8320",
+"text": "8320 Romdrup (Aalborg Kommune)"
+},
+{
+"id": "8321",
+"text": "8321 Klarup (Aalborg Kommune)"
+},
+{
+"id": "8322",
+"text": "8322 Gudum (Aalborg Kommune)"
+},
+{
+"id": "8323",
+"text": "8323 Lillevorde (Aalborg Kommune)"
+},
+{
+"id": "8324",
+"text": "8324 Mou (Aalborg Kommune)"
+},
+{
+"id": "8325",
+"text": "8325 Storvorde (Aalborg Kommune)"
+},
+{
+"id": "8326",
+"text": "8326 Sejlflod (Aalborg Kommune)"
+},
+{
+"id": "8327",
+"text": "8327 Nibe (Aalborg Kommune)"
+},
+{
+"id": "8328",
+"text": "8328 Vokslev (Aalborg Kommune)"
+},
+{
+"id": "8329",
+"text": "8329 Sønderholm (Aalborg Kommune)"
+},
+{
+"id": "8330",
+"text": "8330 Frejlev (Aalborg Kommune)"
+},
+{
+"id": "8331",
+"text": "8331 Nørholm (Aalborg Kommune)"
+},
+{
+"id": "8332",
+"text": "8332 Ellidshøj (Aalborg Kommune)"
+},
+{
+"id": "8333",
+"text": "8333 Svenstrup (Aalborg Kommune)"
+},
+{
+"id": "8334",
+"text": "8334 Øster Hornum (Rebild Kommune)"
+},
+{
+"id": "8335",
+"text": "8335 Støvring (Rebild Kommune)"
+},
+{
+"id": "8336",
+"text": "8336 Gravlev (Rebild Kommune)"
+},
+{
+"id": "8337",
+"text": "8337 Aarestrup (Rebild Kommune)"
+},
+{
+"id": "8338",
+"text": "8338 Haverslev (Rebild Kommune)"
+},
+{
+"id": "8339",
+"text": "8339 Sønderup (Rebild Kommune)"
+},
+{
+"id": "8340",
+"text": "8340 Suldrup (Rebild Kommune)"
+},
+{
+"id": "8341",
+"text": "8341 Veggerby (Rebild Kommune)"
+},
+{
+"id": "8342",
+"text": "8342 Bislev (Aalborg Kommune)"
+},
+{
+"id": "8343",
+"text": "8343 Sønder Kongerslev (Aalborg Kommune)"
+},
+{
+"id": "8344",
+"text": "8344 Nørre Kongerslev (Aalborg Kommune)"
+},
+{
+"id": "8345",
+"text": "8345 Komdrup (Aalborg Kommune)"
+},
+{
+"id": "8346",
+"text": "8346 Bælum (Rebild Kommune)"
+},
+{
+"id": "8347",
+"text": "8347 Solbjerg (Rebild Kommune)"
+},
+{
+"id": "8348",
+"text": "8348 Løgstør (Vesthimmerlands Kommune)"
+},
+{
+"id": "8349",
+"text": "8349 Løgsted (Vesthimmerlands Kommune)"
+},
+{
+"id": "8350",
+"text": "8350 Ranum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8351",
+"text": "8351 Malle (Vesthimmerlands Kommune)"
+},
+{
+"id": "8352",
+"text": "8352 Overlade (Vesthimmerlands Kommune)"
+},
+{
+"id": "8353",
+"text": "8353 Hyllebjerg (Vesthimmerlands Kommune)"
+},
+{
+"id": "8354",
+"text": "8354 Vilsted (Vesthimmerlands Kommune)"
+},
+{
+"id": "8355",
+"text": "8355 Vindblæs (Vesthimmerlands Kommune)"
+},
+{
+"id": "8356",
+"text": "8356 Sebber (Aalborg Kommune)"
+},
+{
+"id": "8357",
+"text": "8357 Store Ajstrup (Aalborg Kommune)"
+},
+{
+"id": "8358",
+"text": "8358 Næsborg (Vesthimmerlands Kommune)"
+},
+{
+"id": "8359",
+"text": "8359 Kornum (Vesthimmerlands Kommune)"
+},
+{
+"id": "8360",
+"text": "8360 Salling (Vesthimmerlands Kommune)"
+},
+{
+"id": "8361",
+"text": "8361 Oudrup (Vesthimmerlands Kommune)"
+},
+{
+"id": "8362",
+"text": "8362 Farstrup (Aalborg Kommune)"
+},
+{
+"id": "8363",
+"text": "8363 Lundby (Aalborg Kommune)"
+},
+{
+"id": "8364",
+"text": "8364 Budolfi (Aalborg Kommune)"
+},
+{
+"id": "8365",
+"text": "8365 Ansgars (Aalborg Kommune)"
+},
+{
+"id": "8366",
+"text": "8366 Vor Frelsers (Aalborg Kommune)"
+},
+{
+"id": "8367",
+"text": "8367 Vesterkær (Aalborg Kommune)"
+},
+{
+"id": "8368",
+"text": "8368 Vor Frue (Aalborg Kommune)"
+},
+{
+"id": "8369",
+"text": "8369 Sankt Markus (Aalborg Kommune)"
+},
+{
+"id": "8370",
+"text": "8370 Sønder Tranders (Aalborg Kommune)"
+},
+{
+"id": "8371",
+"text": "8371 Nørre Tranders (Aalborg Kommune)"
+},
+{
+"id": "8372",
+"text": "8372 Vejgaard (Aalborg Kommune)"
+},
+{
+"id": "8373",
+"text": "8373 Hans Egedes (Aalborg Kommune)"
+},
+{
+"id": "8374",
+"text": "8374 Hasseris (Aalborg Kommune)"
+},
+{
+"id": "8375",
+"text": "8375 Nørresundby (Aalborg Kommune)"
+},
+{
+"id": "8376",
+"text": "8376 Hvorup (Aalborg Kommune)"
+},
+{
+"id": "8377",
+"text": "8377 Lindholm (Aalborg Kommune)"
+},
+{
+"id": "8378",
+"text": "8378 Vadum (Aalborg Kommune)"
+},
+{
+"id": "8379",
+"text": "8379 Aaby (Jammerbugt Kommune)"
+},
+{
+"id": "8380",
+"text": "8380 Biersted (Jammerbugt Kommune)"
+},
+{
+"id": "8381",
+"text": "8381 Sulsted (Aalborg Kommune)"
+},
+{
+"id": "8382",
+"text": "8382 Ajstrup (Aalborg Kommune)"
+},
+{
+"id": "8383",
+"text": "8383 Horsens (Aalborg Kommune)"
+},
+{
+"id": "8384",
+"text": "8384 Hammer (Aalborg Kommune)"
+},
+{
+"id": "8385",
+"text": "8385 Vester Hassing (Aalborg Kommune)"
+},
+{
+"id": "8386",
+"text": "8386 Ulsted (Aalborg Kommune)"
+},
+{
+"id": "8387",
+"text": "8387 Hals (Aalborg Kommune)"
+},
+{
+"id": "8388",
+"text": "8388 Ferslev (Aalborg Kommune)"
+},
+{
+"id": "8389",
+"text": "8389 Dall (Aalborg Kommune)"
+},
+{
+"id": "8390",
+"text": "8390 Volsted (Aalborg Kommune)"
+},
+{
+"id": "8391",
+"text": "8391 Lerup (Jammerbugt Kommune)"
+},
+{
+"id": "8392",
+"text": "8392 Tranum (Jammerbugt Kommune)"
+},
+{
+"id": "8393",
+"text": "8393 Brovst (Jammerbugt Kommune)"
+},
+{
+"id": "8394",
+"text": "8394 Øland (Jammerbugt Kommune)"
+},
+{
+"id": "8395",
+"text": "8395 Torslev (Jammerbugt Kommune)"
+},
+{
+"id": "8396",
+"text": "8396 Øster Svenstrup (Jammerbugt Kommune)"
+},
+{
+"id": "8397",
+"text": "8397 Haverslev (Jammerbugt Kommune)"
+},
+{
+"id": "8398",
+"text": "8398 Skræm (Jammerbugt Kommune)"
+},
+{
+"id": "8399",
+"text": "8399 Aggersborg (Vesthimmerlands Kommune)"
+},
+{
+"id": "8400",
+"text": "8400 Bejstrup (Jammerbugt Kommune)"
+},
+{
+"id": "8401",
+"text": "8401 Vedsted (Jammerbugt Kommune)"
+},
+{
+"id": "8402",
+"text": "8402 Brønderslev (Brønderslev Kommune)"
+},
+{
+"id": "8403",
+"text": "8403 Serritslev (Brønderslev Kommune)"
+},
+{
+"id": "8404",
+"text": "8404 Vrejlev (Hjørring Kommune)"
+},
+{
+"id": "8405",
+"text": "8405 Hæstrup (Hjørring Kommune)"
+},
+{
+"id": "8406",
+"text": "8406 Børglum (Hjørring Kommune)"
+},
+{
+"id": "8407",
+"text": "8407 Løkken-Furreby (Hjørring Kommune)"
+},
+{
+"id": "8408",
+"text": "8408 Vejby (Hjørring Kommune)"
+},
+{
+"id": "8409",
+"text": "8409 Sejlstrup (Hjørring Kommune)"
+},
+{
+"id": "8410",
+"text": "8410 Vrensted (Hjørring Kommune)"
+},
+{
+"id": "8411",
+"text": "8411 Tise (Brønderslev Kommune)"
+},
+{
+"id": "8412",
+"text": "8412 Tolstrup (Brønderslev Kommune)"
+},
+{
+"id": "8413",
+"text": "8413 Stenum (Brønderslev Kommune)"
+},
+{
+"id": "8414",
+"text": "8414 Vrå (Hjørring Kommune)"
+},
+{
+"id": "8415",
+"text": "8415 Em (Hjørring Kommune)"
+},
+{
+"id": "8416",
+"text": "8416 Jerslev (Brønderslev Kommune)"
+},
+{
+"id": "8417",
+"text": "8417 Hellum (Brønderslev Kommune)"
+},
+{
+"id": "8418",
+"text": "8418 Øster Brønderslev (Brønderslev Kommune)"
+},
+{
+"id": "8419",
+"text": "8419 Hallund (Brønderslev Kommune)"
+},
+{
+"id": "8420",
+"text": "8420 Ingstrup (Jammerbugt Kommune)"
+},
+{
+"id": "8421",
+"text": "8421 Vester Hjermitslev (Jammerbugt Kommune)"
+},
+{
+"id": "8422",
+"text": "8422 Saltum (Jammerbugt Kommune)"
+},
+{
+"id": "8423",
+"text": "8423 Alstrup (Jammerbugt Kommune)"
+},
+{
+"id": "8424",
+"text": "8424 Jetsmark (Jammerbugt Kommune)"
+},
+{
+"id": "8425",
+"text": "8425 Hune (Jammerbugt Kommune)"
+},
+{
+"id": "8426",
+"text": "8426 Gjøl (Jammerbugt Kommune)"
+},
+{
+"id": "8427",
+"text": "8427 Hjallerup (Brønderslev Kommune)"
+},
+{
+"id": "8428",
+"text": "8428 Mosbjerg (Hjørring Kommune)"
+},
+{
+"id": "8429",
+"text": "8429 Bindslev (Hjørring Kommune)"
+},
+{
+"id": "8430",
+"text": "8430 Elling (Frederikshavn Kommune)"
+},
+{
+"id": "8431",
+"text": "8431 Tolne (Hjørring Kommune)"
+},
+{
+"id": "8432",
+"text": "8432 Hørmested (Hjørring Kommune)"
+},
+{
+"id": "8433",
+"text": "8433 Åsted (Frederikshavn Kommune)"
+},
+{
+"id": "8434",
+"text": "8434 Skærum (Frederikshavn Kommune)"
+},
+{
+"id": "8435",
+"text": "8435 Flade (Frederikshavn Kommune)"
+},
+{
+"id": "8436",
+"text": "8436 Gærum (Frederikshavn Kommune)"
+},
+{
+"id": "8437",
+"text": "8437 Byrum (Læsø Kommune)"
+},
+{
+"id": "8438",
+"text": "8438 Hals (Læsø Kommune)"
+},
+{
+"id": "8439",
+"text": "8439 Vesterø (Læsø Kommune)"
+},
+{
+"id": "8440",
+"text": "8440 Sæby (Frederikshavn Kommune)"
+},
+{
+"id": "8441",
+"text": "8441 Understed (Frederikshavn Kommune)"
+},
+{
+"id": "8442",
+"text": "8442 Karup (Frederikshavn Kommune)"
+},
+{
+"id": "8443",
+"text": "8443 Volstrup (Frederikshavn Kommune)"
+},
+{
+"id": "8444",
+"text": "8444 Hørby (Frederikshavn Kommune)"
+},
+{
+"id": "8445",
+"text": "8445 Torslev (Frederikshavn Kommune)"
+},
+{
+"id": "8446",
+"text": "8446 Skæve (Frederikshavn Kommune)"
+},
+{
+"id": "8447",
+"text": "8447 Albæk-Lyngså (Frederikshavn Kommune)"
+},
+{
+"id": "8448",
+"text": "8448 Voer (Brønderslev Kommune)"
+},
+{
+"id": "8449",
+"text": "8449 Hellevad (Brønderslev Kommune)"
+},
+{
+"id": "8450",
+"text": "8450 Ørum (Brønderslev Kommune)"
+},
+{
+"id": "8451",
+"text": "8451 Dronninglund (Brønderslev Kommune)"
+},
+{
+"id": "8452",
+"text": "8452 Aså (Brønderslev Kommune)"
+},
+{
+"id": "8454",
+"text": "8454 Sankt Catharinæ (Hjørring Kommune)"
+},
+{
+"id": "8455",
+"text": "8455 Sankt Hans (Hjørring Kommune)"
+},
+{
+"id": "8456",
+"text": "8456 Sankt Olai (Hjørring Kommune)"
+},
+{
+"id": "8457",
+"text": "8457 Ugilt (Hjørring Kommune)"
+},
+{
+"id": "8458",
+"text": "8458 Tårs (Hjørring Kommune)"
+},
+{
+"id": "8459",
+"text": "8459 Sindal (Hjørring Kommune)"
+},
+{
+"id": "8460",
+"text": "8460 Astrup (Hjørring Kommune)"
+},
+{
+"id": "8461",
+"text": "8461 Bjergby (Hjørring Kommune)"
+},
+{
+"id": "8462",
+"text": "8462 Mygdal (Hjørring Kommune)"
+},
+{
+"id": "8463",
+"text": "8463 Horne (Hjørring Kommune)"
+},
+{
+"id": "8464",
+"text": "8464 Asdal (Hjørring Kommune)"
+},
+{
+"id": "8465",
+"text": "8465 Hirtshals (Hjørring Kommune)"
+},
+{
+"id": "8466",
+"text": "8466 Tornby (Hjørring Kommune)"
+},
+{
+"id": "8467",
+"text": "8467 Vidstrup (Hjørring Kommune)"
+},
+{
+"id": "8468",
+"text": "8468 Skallerup (Hjørring Kommune)"
+},
+{
+"id": "8469",
+"text": "8469 Vennebjerg (Hjørring Kommune)"
+},
+{
+"id": "8470",
+"text": "8470 Rubjerg (Hjørring Kommune)"
+},
+{
+"id": "8471",
+"text": "8471 Lyngby (Hjørring Kommune)"
+},
+{
+"id": "8472",
+"text": "8472 Jelstrup (Hjørring Kommune)"
+},
+{
+"id": "8473",
+"text": "8473 Mårup (Hjørring Kommune)"
+},
+{
+"id": "8474",
+"text": "8474 Harritslev (Hjørring Kommune)"
+},
+{
+"id": "8475",
+"text": "8475 Rakkeby (Hjørring Kommune)"
+},
+{
+"id": "8476",
+"text": "8476 Frederikshavn (Frederikshavn Kommune)"
+},
+{
+"id": "8478",
+"text": "8478 Abildgård (Frederikshavn Kommune)"
+},
+{
+"id": "8479",
+"text": "8479 Bangsbostrand (Frederikshavn Kommune)"
+},
+{
+"id": "8480",
+"text": "8480 Skagen (Frederikshavn Kommune)"
+},
+{
+"id": "8481",
+"text": "8481 Råbjerg (Frederikshavn Kommune)"
+},
+{
+"id": "8482",
+"text": "8482 Tversted (Hjørring Kommune)"
+},
+{
+"id": "8483",
+"text": "8483 Uggerby (Hjørring Kommune)"
+},
+{
+"id": "8484",
+"text": "8484 Sahl (Viborg Kommune)"
+},
+{
+"id": "8485",
+"text": "8485 Gullev (Viborg Kommune)"
+},
+{
+"id": "8486",
+"text": "8486 Hvorslev (Favrskov Kommune)"
+},
+{
+"id": "8487",
+"text": "8487 Gerning (Favrskov Kommune)"
+},
+{
+"id": "8488",
+"text": "8488 Vellev (Favrskov Kommune)"
+},
+{
+"id": "8489",
+"text": "8489 Vejerslev (Favrskov Kommune)"
+},
+{
+"id": "8490",
+"text": "8490 Aidt (Favrskov Kommune)"
+},
+{
+"id": "8491",
+"text": "8491 Thorsø (Favrskov Kommune)"
+},
+{
+"id": "8492",
+"text": "8492 Houlbjerg (Favrskov Kommune)"
+},
+{
+"id": "8493",
+"text": "8493 Granslev (Favrskov Kommune)"
+},
+{
+"id": "8494",
+"text": "8494 Haurum (Favrskov Kommune)"
+},
+{
+"id": "8495",
+"text": "8495 Sall (Favrskov Kommune)"
+},
+{
+"id": "8496",
+"text": "8496 Balle (Silkeborg Kommune)"
+},
+{
+"id": "8497",
+"text": "8497 Tårup (Viborg Kommune)"
+},
+{
+"id": "8498",
+"text": "8498 Kvols (Viborg Kommune)"
+},
+{
+"id": "8499",
+"text": "8499 Kobberup (Skive Kommune, Viborg Kommune)"
+},
+{
+"id": "8500",
+"text": "8500 Stoholm (Viborg Kommune)"
+},
+{
+"id": "8501",
+"text": "8501 Sparkær (Viborg Kommune)"
+},
+{
+"id": "8502",
+"text": "8502 Gammelstrup (Viborg Kommune)"
+},
+{
+"id": "8503",
+"text": "8503 Daugbjerg (Viborg Kommune)"
+},
+{
+"id": "8504",
+"text": "8504 Mønsted (Viborg Kommune)"
+},
+{
+"id": "8505",
+"text": "8505 Smollerup (Viborg Kommune)"
+},
+{
+"id": "8506",
+"text": "8506 Vridsted (Viborg Kommune)"
+},
+{
+"id": "8507",
+"text": "8507 Fly (Viborg Kommune)"
+},
+{
+"id": "8508",
+"text": "8508 Vroue (Viborg Kommune)"
+},
+{
+"id": "8509",
+"text": "8509 Resen (Viborg Kommune)"
+},
+{
+"id": "8510",
+"text": "8510 Nørbæk (Randers Kommune)"
+},
+{
+"id": "8511",
+"text": "8511 Sønderbæk (Randers Kommune)"
+},
+{
+"id": "8512",
+"text": "8512 Læsten (Randers Kommune)"
+},
+{
+"id": "8513",
+"text": "8513 Øster Bjerregrav (Randers Kommune)"
+},
+{
+"id": "8514",
+"text": "8514 Ålum (Randers Kommune)"
+},
+{
+"id": "8515",
+"text": "8515 Tånum (Randers Kommune)"
+},
+{
+"id": "8516",
+"text": "8516 Hornbæk (Randers Kommune)"
+},
+{
+"id": "8517",
+"text": "8517 Vesterbølle (Vesthimmerlands Kommune)"
+},
+{
+"id": "8518",
+"text": "8518 Østerbølle (Vesthimmerlands Kommune)"
+},
+{
+"id": "8519",
+"text": "8519 Gedsted (Vesthimmerlands Kommune)"
+},
+{
+"id": "8520",
+"text": "8520 Fjelsø (Vesthimmerlands Kommune)"
+},
+{
+"id": "8521",
+"text": "8521 Simested (Viborg Kommune, Vesthimmerlands Kommune, Mariagerfjord Kommune)"
+},
+{
+"id": "8522",
+"text": "8522 Testrup (Vesthimmerlands Kommune)"
+},
+{
+"id": "8523",
+"text": "8523 Hvam (Viborg Kommune, Vesthimmerlands Kommune)"
+},
+{
+"id": "8524",
+"text": "8524 Hvilsom (Viborg Kommune, Mariagerfjord Kommune)"
+},
+{
+"id": "8525",
+"text": "8525 Hersom (Viborg Kommune)"
+},
+{
+"id": "8526",
+"text": "8526 Vester Bjerregrav (Viborg Kommune)"
+},
+{
+"id": "8527",
+"text": "8527 Klejtrup (Viborg Kommune)"
+},
+{
+"id": "8528",
+"text": "8528 Vester Tostrup (Viborg Kommune)"
+},
+{
+"id": "8529",
+"text": "8529 Roum (Viborg Kommune)"
+},
+{
+"id": "8530",
+"text": "8530 Låstrup (Viborg Kommune)"
+},
+{
+"id": "8531",
+"text": "8531 Skals (Viborg Kommune)"
+},
+{
+"id": "8532",
+"text": "8532 Ulbjerg (Viborg Kommune)"
+},
+{
+"id": "8533",
+"text": "8533 Lynderup (Viborg Kommune)"
+},
+{
+"id": "8534",
+"text": "8534 Dollerup (Viborg Kommune)"
+},
+{
+"id": "8535",
+"text": "8535 Finderup (Viborg Kommune)"
+},
+{
+"id": "8536",
+"text": "8536 Ravnstrup (Viborg Kommune)"
+},
+{
+"id": "8537",
+"text": "8537 Skjød (Favrskov Kommune)"
+},
+{
+"id": "8538",
+"text": "8538 Durup (Skive Kommune)"
+},
+{
+"id": "8539",
+"text": "8539 Tøndering (Skive Kommune)"
+},
+{
+"id": "8540",
+"text": "8540 Roslev (Skive Kommune)"
+},
+{
+"id": "8541",
+"text": "8541 Rybjerg (Skive Kommune)"
+},
+{
+"id": "8542",
+"text": "8542 Hjerk (Skive Kommune)"
+},
+{
+"id": "8543",
+"text": "8543 Harre (Skive Kommune)"
+},
+{
+"id": "8544",
+"text": "8544 Nautrup (Skive Kommune)"
+},
+{
+"id": "8545",
+"text": "8545 Vile (Skive Kommune)"
+},
+{
+"id": "8546",
+"text": "8546 Glyngøre (Skive Kommune)"
+},
+{
+"id": "8547",
+"text": "8547 Sæby (Skive Kommune)"
+},
+{
+"id": "8548",
+"text": "8548 Fur (Skive Kommune)"
+},
+{
+"id": "8549",
+"text": "8549 Rødding (Skive Kommune)"
+},
+{
+"id": "8550",
+"text": "8550 Lihme (Skive Kommune)"
+},
+{
+"id": "8551",
+"text": "8551 Balling (Skive Kommune)"
+},
+{
+"id": "8552",
+"text": "8552 Volling (Skive Kommune)"
+},
+{
+"id": "8553",
+"text": "8553 Krejbjerg (Skive Kommune)"
+},
+{
+"id": "8554",
+"text": "8554 Håsum (Skive Kommune)"
+},
+{
+"id": "8555",
+"text": "8555 Ramsing (Skive Kommune)"
+},
+{
+"id": "8556",
+"text": "8556 Lem (Skive Kommune)"
+},
+{
+"id": "8557",
+"text": "8557 Vejby (Skive Kommune)"
+},
+{
+"id": "8558",
+"text": "8558 Højslev (Skive Kommune)"
+},
+{
+"id": "8559",
+"text": "8559 Dommerby (Skive Kommune)"
+},
+{
+"id": "8560",
+"text": "8560 Lundø (Skive Kommune)"
+},
+{
+"id": "8561",
+"text": "8561 Ørslevkloster (Skive Kommune)"
+},
+{
+"id": "8562",
+"text": "8562 Ørum (Skive Kommune)"
+},
+{
+"id": "8563",
+"text": "8563 Vorde (Viborg Kommune)"
+},
+{
+"id": "8564",
+"text": "8564 Fiskbæk (Viborg Kommune)"
+},
+{
+"id": "8565",
+"text": "8565 Romlund (Viborg Kommune)"
+},
+{
+"id": "8566",
+"text": "8566 Rødding (Viborg Kommune)"
+},
+{
+"id": "8567",
+"text": "8567 Løvel (Viborg Kommune)"
+},
+{
+"id": "8568",
+"text": "8568 Pederstrup (Viborg Kommune)"
+},
+{
+"id": "8569",
+"text": "8569 Vammen (Viborg Kommune)"
+},
+{
+"id": "8570",
+"text": "8570 Lindum (Viborg Kommune)"
+},
+{
+"id": "8571",
+"text": "8571 Bigum (Viborg Kommune)"
+},
+{
+"id": "8572",
+"text": "8572 Skive (Skive Kommune)"
+},
+{
+"id": "8573",
+"text": "8573 Resen (Skive Kommune)"
+},
+{
+"id": "8574",
+"text": "8574 Hem (Skive Kommune)"
+},
+{
+"id": "8575",
+"text": "8575 Hindborg (Skive Kommune)"
+},
+{
+"id": "8576",
+"text": "8576 Dølby (Skive Kommune)"
+},
+{
+"id": "8577",
+"text": "8577 Oddense (Skive Kommune)"
+},
+{
+"id": "8578",
+"text": "8578 Otting (Skive Kommune)"
+},
+{
+"id": "8579",
+"text": "8579 Brøndum (Skive Kommune)"
+},
+{
+"id": "8580",
+"text": "8580 Hvidbjerg (Skive Kommune)"
+},
+{
+"id": "8581",
+"text": "8581 Selde (Skive Kommune)"
+},
+{
+"id": "8582",
+"text": "8582 Åsted (Skive Kommune)"
+},
+{
+"id": "8583",
+"text": "8583 Junget (Skive Kommune)"
+},
+{
+"id": "8584",
+"text": "8584 Thorum (Skive Kommune)"
+},
+{
+"id": "8585",
+"text": "8585 Grinderslev (Skive Kommune)"
+},
+{
+"id": "8586",
+"text": "8586 Grønning (Skive Kommune)"
+},
+{
+"id": "8587",
+"text": "8587 Thise (Skive Kommune)"
+},
+{
+"id": "8588",
+"text": "8588 Jebjerg (Skive Kommune)"
+},
+{
+"id": "8589",
+"text": "8589 Lyby (Skive Kommune)"
+},
+{
+"id": "8590",
+"text": "8590 Vium (Silkeborg Kommune)"
+},
+{
+"id": "8591",
+"text": "8591 Lysgård (Viborg Kommune)"
+},
+{
+"id": "8592",
+"text": "8592 Sjørslev (Silkeborg Kommune)"
+},
+{
+"id": "8593",
+"text": "8593 Almind (Viborg Kommune)"
+},
+{
+"id": "8594",
+"text": "8594 Højbjerg (Viborg Kommune)"
+},
+{
+"id": "8595",
+"text": "8595 Elsborg (Viborg Kommune)"
+},
+{
+"id": "8596",
+"text": "8596 Grønbæk (Silkeborg Kommune)"
+},
+{
+"id": "8597",
+"text": "8597 Levring (Silkeborg Kommune)"
+},
+{
+"id": "8598",
+"text": "8598 Hørup (Silkeborg Kommune)"
+},
+{
+"id": "8599",
+"text": "8599 Hinge (Silkeborg Kommune)"
+},
+{
+"id": "8600",
+"text": "8600 Vinderslev (Silkeborg Kommune)"
+},
+{
+"id": "8601",
+"text": "8601 Thorning (Silkeborg Kommune)"
+},
+{
+"id": "8602",
+"text": "8602 Frederiks (Viborg Kommune)"
+},
+{
+"id": "8603",
+"text": "8603 Karup (Viborg Kommune)"
+},
+{
+"id": "8604",
+"text": "8604 Serup (Silkeborg Kommune)"
+},
+{
+"id": "8605",
+"text": "8605 Lemming (Silkeborg Kommune)"
+},
+{
+"id": "8606",
+"text": "8606 Gødvad (Silkeborg Kommune)"
+},
+{
+"id": "8607",
+"text": "8607 Svostrup (Silkeborg Kommune)"
+},
+{
+"id": "8608",
+"text": "8608 Sejling (Silkeborg Kommune)"
+},
+{
+"id": "8609",
+"text": "8609 Sinding (Silkeborg Kommune)"
+},
+{
+"id": "8610",
+"text": "8610 Kragelund (Silkeborg Kommune)"
+},
+{
+"id": "8611",
+"text": "8611 Funder (Silkeborg Kommune)"
+},
+{
+"id": "8612",
+"text": "8612 Engesvang (Ikast-Brande Kommune)"
+},
+{
+"id": "8613",
+"text": "8613 Viborg Domsogn (Viborg Kommune)"
+},
+{
+"id": "8614",
+"text": "8614 Søndre (Viborg Kommune)"
+},
+{
+"id": "8615",
+"text": "8615 Asmild (Viborg Kommune)"
+},
+{
+"id": "8616",
+"text": "8616 Tapdrup (Viborg Kommune)"
+},
+{
+"id": "8617",
+"text": "8617 Vinkel (Viborg Kommune)"
+},
+{
+"id": "8618",
+"text": "8618 Sønder Rind (Viborg Kommune)"
+},
+{
+"id": "8619",
+"text": "8619 Vindum (Viborg Kommune)"
+},
+{
+"id": "8621",
+"text": "8621 Mammen (Viborg Kommune)"
+},
+{
+"id": "8622",
+"text": "8622 Bjerringbro (Viborg Kommune)"
+},
+{
+"id": "8624",
+"text": "8624 Lee (Viborg Kommune)"
+},
+{
+"id": "8625",
+"text": "8625 Hjorthede (Viborg Kommune)"
+},
+{
+"id": "8626",
+"text": "8626 Vester Velling (Favrskov Kommune)"
+},
+{
+"id": "8627",
+"text": "8627 Skjern (Viborg Kommune)"
+},
+{
+"id": "8628",
+"text": "8628 Øster Velling (Randers Kommune)"
+},
+{
+"id": "8629",
+"text": "8629 Helstrup (Randers Kommune)"
+},
+{
+"id": "8630",
+"text": "8630 Grensten (Randers Kommune)"
+},
+{
+"id": "8631",
+"text": "8631 Langå (Randers Kommune)"
+},
+{
+"id": "8632",
+"text": "8632 Torup (Randers Kommune)"
+},
+{
+"id": "8633",
+"text": "8633 Sønder Vinge (Favrskov Kommune)"
+},
+{
+"id": "8634",
+"text": "8634 Tjele (Viborg Kommune)"
+},
+{
+"id": "8635",
+"text": "8635 Nørre Vinge (Viborg Kommune)"
+},
+{
+"id": "8636",
+"text": "8636 Ørum (Viborg Kommune)"
+},
+{
+"id": "8637",
+"text": "8637 Viskum (Viborg Kommune)"
+},
+{
+"id": "8638",
+"text": "8638 Vejrum (Viborg Kommune)"
+},
+{
+"id": "8639",
+"text": "8639 Vorning (Viborg Kommune)"
+},
+{
+"id": "8640",
+"text": "8640 Kvorning (Viborg Kommune)"
+},
+{
+"id": "8641",
+"text": "8641 Hammershøj (Viborg Kommune)"
+},
+{
+"id": "8642",
+"text": "8642 Hillerslev (Thisted Kommune)"
+},
+{
+"id": "8643",
+"text": "8643 Kåstrup (Thisted Kommune)"
+},
+{
+"id": "8644",
+"text": "8644 Sennels (Thisted Kommune)"
+},
+{
+"id": "8645",
+"text": "8645 Hunstrup (Thisted Kommune)"
+},
+{
+"id": "8646",
+"text": "8646 Østerild (Thisted Kommune)"
+},
+{
+"id": "8647",
+"text": "8647 Hjardemål (Thisted Kommune)"
+},
+{
+"id": "8648",
+"text": "8648 Vestervig (Thisted Kommune)"
+},
+{
+"id": "8649",
+"text": "8649 Agger (Thisted Kommune)"
+},
+{
+"id": "8650",
+"text": "8650 Hurup (Thisted Kommune)"
+},
+{
+"id": "8651",
+"text": "8651 Boddum (Thisted Kommune)"
+},
+{
+"id": "8652",
+"text": "8652 Ydby (Thisted Kommune)"
+},
+{
+"id": "8653",
+"text": "8653 Helligsø (Thisted Kommune)"
+},
+{
+"id": "8654",
+"text": "8654 Gettrup (Thisted Kommune)"
+},
+{
+"id": "8655",
+"text": "8655 Hvidbjerg (Struer Kommune)"
+},
+{
+"id": "8656",
+"text": "8656 Lyngs (Struer Kommune)"
+},
+{
+"id": "8657",
+"text": "8657 Søndbjerg (Struer Kommune)"
+},
+{
+"id": "8658",
+"text": "8658 Odby (Struer Kommune)"
+},
+{
+"id": "8659",
+"text": "8659 Jegindø (Struer Kommune)"
+},
+{
+"id": "8660",
+"text": "8660 Snedsted (Thisted Kommune)"
+},
+{
+"id": "8661",
+"text": "8661 Nørhå (Thisted Kommune)"
+},
+{
+"id": "8662",
+"text": "8662 Sønderhå (Thisted Kommune)"
+},
+{
+"id": "8663",
+"text": "8663 Hørsted (Thisted Kommune)"
+},
+{
+"id": "8664",
+"text": "8664 Harring (Thisted Kommune)"
+},
+{
+"id": "8665",
+"text": "8665 Stagstrup (Thisted Kommune)"
+},
+{
+"id": "8666",
+"text": "8666 Skyum (Thisted Kommune)"
+},
+{
+"id": "8667",
+"text": "8667 Hørdum (Thisted Kommune)"
+},
+{
+"id": "8668",
+"text": "8668 Sejerslev (Morsø Kommune)"
+},
+{
+"id": "8669",
+"text": "8669 Ejerslev (Morsø Kommune)"
+},
+{
+"id": "8670",
+"text": "8670 Jørsby (Morsø Kommune)"
+},
+{
+"id": "8671",
+"text": "8671 Flade (Morsø Kommune)"
+},
+{
+"id": "8672",
+"text": "8672 Bjergby (Morsø Kommune)"
+},
+{
+"id": "8673",
+"text": "8673 Alsted (Morsø Kommune)"
+},
+{
+"id": "8674",
+"text": "8674 Sønder Dråby (Morsø Kommune)"
+},
+{
+"id": "8675",
+"text": "8675 Solbjerg (Morsø Kommune)"
+},
+{
+"id": "8676",
+"text": "8676 Sundby (Morsø Kommune)"
+},
+{
+"id": "8677",
+"text": "8677 Dragstrup (Morsø Kommune)"
+},
+{
+"id": "8678",
+"text": "8678 Skallerup (Morsø Kommune)"
+},
+{
+"id": "8679",
+"text": "8679 Galtrup (Morsø Kommune)"
+},
+{
+"id": "8680",
+"text": "8680 Øster Jølby (Morsø Kommune)"
+},
+{
+"id": "8681",
+"text": "8681 Tødsø (Morsø Kommune)"
+},
+{
+"id": "8682",
+"text": "8682 Erslev (Morsø Kommune)"
+},
+{
+"id": "8683",
+"text": "8683 Hassing (Thisted Kommune)"
+},
+{
+"id": "8684",
+"text": "8684 Villerslev (Thisted Kommune)"
+},
+{
+"id": "8685",
+"text": "8685 Visby (Thisted Kommune)"
+},
+{
+"id": "8686",
+"text": "8686 Heltborg (Thisted Kommune)"
+},
+{
+"id": "8687",
+"text": "8687 Bedsted (Thisted Kommune)"
+},
+{
+"id": "8688",
+"text": "8688 Grurup (Thisted Kommune)"
+},
+{
+"id": "8689",
+"text": "8689 Hvidbjerg Vesten Å (Thisted Kommune)"
+},
+{
+"id": "8690",
+"text": "8690 Ørum (Thisted Kommune)"
+},
+{
+"id": "8691",
+"text": "8691 Lodbjerg (Thisted Kommune)"
+},
+{
+"id": "8692",
+"text": "8692 Nykøbing M (Morsø Kommune)"
+},
+{
+"id": "8693",
+"text": "8693 Lødderup (Morsø Kommune)"
+},
+{
+"id": "8694",
+"text": "8694 Elsø (Morsø Kommune)"
+},
+{
+"id": "8695",
+"text": "8695 Frøslev (Morsø Kommune)"
+},
+{
+"id": "8696",
+"text": "8696 Mollerup (Morsø Kommune)"
+},
+{
+"id": "8697",
+"text": "8697 Tæbring (Morsø Kommune)"
+},
+{
+"id": "8698",
+"text": "8698 Ovtrup (Morsø Kommune)"
+},
+{
+"id": "8699",
+"text": "8699 Rakkeby (Morsø Kommune)"
+},
+{
+"id": "8700",
+"text": "8700 Karby (Morsø Kommune)"
+},
+{
+"id": "8701",
+"text": "8701 Redsted (Morsø Kommune)"
+},
+{
+"id": "8702",
+"text": "8702 Hvidbjerg (Morsø Kommune)"
+},
+{
+"id": "8703",
+"text": "8703 Vejerslev (Morsø Kommune)"
+},
+{
+"id": "8704",
+"text": "8704 Blidstrup (Morsø Kommune)"
+},
+{
+"id": "8705",
+"text": "8705 Ljørslev (Morsø Kommune)"
+},
+{
+"id": "8706",
+"text": "8706 Ørding (Morsø Kommune)"
+},
+{
+"id": "8707",
+"text": "8707 Øster Assels (Morsø Kommune)"
+},
+{
+"id": "8708",
+"text": "8708 Vester Assels (Morsø Kommune)"
+},
+{
+"id": "8709",
+"text": "8709 Kollerup (Jammerbugt Kommune)"
+},
+{
+"id": "8710",
+"text": "8710 Hjortdal (Jammerbugt Kommune)"
+},
+{
+"id": "8711",
+"text": "8711 Klim (Jammerbugt Kommune)"
+},
+{
+"id": "8712",
+"text": "8712 Vester Torup (Jammerbugt Kommune)"
+},
+{
+"id": "8713",
+"text": "8713 Vust (Jammerbugt Kommune)"
+},
+{
+"id": "8714",
+"text": "8714 Tømmerby (Thisted Kommune)"
+},
+{
+"id": "8715",
+"text": "8715 Lild (Thisted Kommune)"
+},
+{
+"id": "8716",
+"text": "8716 Kettrup (Jammerbugt Kommune)"
+},
+{
+"id": "8717",
+"text": "8717 Gøttrup (Jammerbugt Kommune)"
+},
+{
+"id": "8718",
+"text": "8718 Øsløs (Thisted Kommune)"
+},
+{
+"id": "8719",
+"text": "8719 Vesløs (Thisted Kommune)"
+},
+{
+"id": "8720",
+"text": "8720 Arup (Thisted Kommune)"
+},
+{
+"id": "8721",
+"text": "8721 Thisted (Thisted Kommune)"
+},
+{
+"id": "8722",
+"text": "8722 Tilsted (Thisted Kommune)"
+},
+{
+"id": "8723",
+"text": "8723 Skinnerup (Thisted Kommune)"
+},
+{
+"id": "8724",
+"text": "8724 Sjørring (Thisted Kommune)"
+},
+{
+"id": "8725",
+"text": "8725 Thorsted (Thisted Kommune)"
+},
+{
+"id": "8726",
+"text": "8726 Skjoldborg (Thisted Kommune)"
+},
+{
+"id": "8727",
+"text": "8727 Kallerup (Thisted Kommune)"
+},
+{
+"id": "8728",
+"text": "8728 Hundborg (Thisted Kommune)"
+},
+{
+"id": "8729",
+"text": "8729 Jannerup (Thisted Kommune)"
+},
+{
+"id": "8730",
+"text": "8730 Vang (Thisted Kommune)"
+},
+{
+"id": "8731",
+"text": "8731 Ræhr (Thisted Kommune)"
+},
+{
+"id": "8732",
+"text": "8732 Hansted (Thisted Kommune)"
+},
+{
+"id": "8733",
+"text": "8733 Vigsø (Thisted Kommune)"
+},
+{
+"id": "8734",
+"text": "8734 Nors (Thisted Kommune)"
+},
+{
+"id": "8735",
+"text": "8735 Tved (Thisted Kommune)"
+},
+{
+"id": "8736",
+"text": "8736 Vester Vandet (Thisted Kommune)"
+},
+{
+"id": "8737",
+"text": "8737 Øster Vandet (Thisted Kommune)"
+},
+{
+"id": "8738",
+"text": "8738 Skovlund (Varde Kommune)"
+},
+{
+"id": "8739",
+"text": "8739 Husby (Holstebro Kommune, Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8740",
+"text": "8740 Sønder Nissum (Holstebro Kommune)"
+},
+{
+"id": "8741",
+"text": "8741 Staby (Holstebro Kommune)"
+},
+{
+"id": "8742",
+"text": "8742 Ulfborg (Holstebro Kommune)"
+},
+{
+"id": "8743",
+"text": "8743 Idom (Holstebro Kommune)"
+},
+{
+"id": "8744",
+"text": "8744 Råsted (Holstebro Kommune)"
+},
+{
+"id": "8745",
+"text": "8745 Nørre Felding (Holstebro Kommune)"
+},
+{
+"id": "8746",
+"text": "8746 Tvis (Holstebro Kommune)"
+},
+{
+"id": "8747",
+"text": "8747 Vinding (Herning Kommune)"
+},
+{
+"id": "8748",
+"text": "8748 Vind (Herning Kommune)"
+},
+{
+"id": "8749",
+"text": "8749 Ringkøbing (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8750",
+"text": "8750 Rindum (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8751",
+"text": "8751 Velling (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8752",
+"text": "8752 Hee (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8753",
+"text": "8753 No (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8754",
+"text": "8754 Nørre Omme (Herning Kommune, Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8755",
+"text": "8755 Brejning (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8756",
+"text": "8756 Torsted (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8757",
+"text": "8757 Hover (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8758",
+"text": "8758 Stadil (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8759",
+"text": "8759 Tim (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8760",
+"text": "8760 Madum (Holstebro Kommune)"
+},
+{
+"id": "8761",
+"text": "8761 Vedersø (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8762",
+"text": "8762 Holmsland Klit (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8763",
+"text": "8763 Ny (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8764",
+"text": "8764 Gammel (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8765",
+"text": "8765 Skjern (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8766",
+"text": "8766 Vorgod (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8767",
+"text": "8767 Nørre Vium (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8768",
+"text": "8768 Herborg (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8769",
+"text": "8769 Videbæk (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8770",
+"text": "8770 Sønder Lem (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8771",
+"text": "8771 Ølstrup (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8772",
+"text": "8772 Dejbjerg (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8773",
+"text": "8773 Hanning (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8774",
+"text": "8774 Stauning (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8775",
+"text": "8775 Bølling (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8776",
+"text": "8776 Sædding (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8777",
+"text": "8777 Sønder Borris (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8778",
+"text": "8778 Faster (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8779",
+"text": "8779 Sønder Bork (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8780",
+"text": "8780 Nørre Bork (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8781",
+"text": "8781 Hemmet (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8782",
+"text": "8782 Sønder Vium (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8783",
+"text": "8783 Lønborg (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8784",
+"text": "8784 Egvad (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8785",
+"text": "8785 Ådum (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8786",
+"text": "8786 Hoven (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8787",
+"text": "8787 Strellev (Varde Kommune)"
+},
+{
+"id": "8788",
+"text": "8788 Lyne (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "8789",
+"text": "8789 Herning (Herning Kommune)"
+},
+{
+"id": "8790",
+"text": "8790 Sankt Johannes (Herning Kommune)"
+},
+{
+"id": "8791",
+"text": "8791 Fredens (Herning Kommune)"
+},
+{
+"id": "8792",
+"text": "8792 Aulum (Herning Kommune)"
+},
+{
+"id": "8793",
+"text": "8793 Hodsager (Herning Kommune)"
+},
+{
+"id": "8794",
+"text": "8794 Vildbjerg (Herning Kommune)"
+},
+{
+"id": "8795",
+"text": "8795 Nøvling (Herning Kommune)"
+},
+{
+"id": "8796",
+"text": "8796 Timring (Herning Kommune)"
+},
+{
+"id": "8797",
+"text": "8797 Ørre (Herning Kommune)"
+},
+{
+"id": "8798",
+"text": "8798 Sinding (Herning Kommune)"
+},
+{
+"id": "8799",
+"text": "8799 Gjellerup (Herning Kommune)"
+},
+{
+"id": "8800",
+"text": "8800 Sunds (Herning Kommune)"
+},
+{
+"id": "8801",
+"text": "8801 Ilskov (Herning Kommune, Ikast-Brande Kommune)"
+},
+{
+"id": "8802",
+"text": "8802 Ikast (Ikast-Brande Kommune)"
+},
+{
+"id": "8803",
+"text": "8803 Rind (Herning Kommune)"
+},
+{
+"id": "8804",
+"text": "8804 Snejbjerg (Herning Kommune)"
+},
+{
+"id": "8805",
+"text": "8805 Tjørring (Herning Kommune)"
+},
+{
+"id": "8806",
+"text": "8806 Studsgård (Herning Kommune)"
+},
+{
+"id": "8807",
+"text": "8807 Haunstrup (Herning Kommune)"
+},
+{
+"id": "8808",
+"text": "8808 Sønder Felding (Herning Kommune)"
+},
+{
+"id": "8809",
+"text": "8809 Assing (Herning Kommune)"
+},
+{
+"id": "8810",
+"text": "8810 Skarrild (Herning Kommune)"
+},
+{
+"id": "8811",
+"text": "8811 Arnborg (Herning Kommune)"
+},
+{
+"id": "8812",
+"text": "8812 Bording (Ikast-Brande Kommune)"
+},
+{
+"id": "8813",
+"text": "8813 Holstebro (Holstebro Kommune)"
+},
+{
+"id": "8814",
+"text": "8814 Måbjerg (Holstebro Kommune)"
+},
+{
+"id": "8815",
+"text": "8815 Nørrelands (Holstebro Kommune)"
+},
+{
+"id": "8816",
+"text": "8816 Struer (Struer Kommune)"
+},
+{
+"id": "8817",
+"text": "8817 Gimsing (Struer Kommune)"
+},
+{
+"id": "8818",
+"text": "8818 Vejrum (Struer Kommune)"
+},
+{
+"id": "8819",
+"text": "8819 Mejrup (Holstebro Kommune)"
+},
+{
+"id": "8820",
+"text": "8820 Hjerm (Struer Kommune)"
+},
+{
+"id": "8821",
+"text": "8821 Borbjerg (Holstebro Kommune)"
+},
+{
+"id": "8822",
+"text": "8822 Ølby (Struer Kommune)"
+},
+{
+"id": "8823",
+"text": "8823 Asp (Struer Kommune)"
+},
+{
+"id": "8824",
+"text": "8824 Fousing (Struer Kommune)"
+},
+{
+"id": "8825",
+"text": "8825 Naur (Holstebro Kommune)"
+},
+{
+"id": "8826",
+"text": "8826 Sir (Holstebro Kommune)"
+},
+{
+"id": "8827",
+"text": "8827 Gørding (Holstebro Kommune)"
+},
+{
+"id": "8828",
+"text": "8828 Vemb (Holstebro Kommune)"
+},
+{
+"id": "8829",
+"text": "8829 Bur (Holstebro Kommune)"
+},
+{
+"id": "8830",
+"text": "8830 Estvad (Skive Kommune)"
+},
+{
+"id": "8831",
+"text": "8831 Rønbjerg (Skive Kommune)"
+},
+{
+"id": "8832",
+"text": "8832 Sahl (Holstebro Kommune)"
+},
+{
+"id": "8833",
+"text": "8833 Ejsing (Holstebro Kommune)"
+},
+{
+"id": "8834",
+"text": "8834 Ryde (Holstebro Kommune)"
+},
+{
+"id": "8835",
+"text": "8835 Handbjerg (Holstebro Kommune)"
+},
+{
+"id": "8836",
+"text": "8836 Sevel (Holstebro Kommune)"
+},
+{
+"id": "8837",
+"text": "8837 Haderup (Herning Kommune)"
+},
+{
+"id": "8838",
+"text": "8838 Grove (Herning Kommune)"
+},
+{
+"id": "8839",
+"text": "8839 Simmelkær (Herning Kommune)"
+},
+{
+"id": "8840",
+"text": "8840 Lemvig (Lemvig Kommune)"
+},
+{
+"id": "8841",
+"text": "8841 Nørlem (Lemvig Kommune)"
+},
+{
+"id": "8842",
+"text": "8842 Nørre Nissum (Lemvig Kommune)"
+},
+{
+"id": "8843",
+"text": "8843 Tørring (Lemvig Kommune)"
+},
+{
+"id": "8844",
+"text": "8844 Heldum (Lemvig Kommune)"
+},
+{
+"id": "8845",
+"text": "8845 Lomborg (Lemvig Kommune)"
+},
+{
+"id": "8846",
+"text": "8846 Rom (Lemvig Kommune)"
+},
+{
+"id": "8847",
+"text": "8847 Bøvling (Lemvig Kommune)"
+},
+{
+"id": "8848",
+"text": "8848 Flynder (Lemvig Kommune)"
+},
+{
+"id": "8849",
+"text": "8849 Møborg (Lemvig Kommune)"
+},
+{
+"id": "8850",
+"text": "8850 Nees (Lemvig Kommune)"
+},
+{
+"id": "8851",
+"text": "8851 Gudum (Lemvig Kommune)"
+},
+{
+"id": "8852",
+"text": "8852 Fabjerg (Lemvig Kommune)"
+},
+{
+"id": "8853",
+"text": "8853 Resen (Struer Kommune)"
+},
+{
+"id": "8854",
+"text": "8854 Humlum (Struer Kommune)"
+},
+{
+"id": "8855",
+"text": "8855 Venø (Struer Kommune)"
+},
+{
+"id": "8856",
+"text": "8856 Harboøre (Lemvig Kommune)"
+},
+{
+"id": "8857",
+"text": "8857 Engbjerg (Lemvig Kommune)"
+},
+{
+"id": "8858",
+"text": "8858 Thyborøn (Lemvig Kommune)"
+},
+{
+"id": "8859",
+"text": "8859 Hygum (Lemvig Kommune)"
+},
+{
+"id": "8860",
+"text": "8860 Hove (Lemvig Kommune)"
+},
+{
+"id": "8861",
+"text": "8861 Vandborg (Lemvig Kommune)"
+},
+{
+"id": "8862",
+"text": "8862 Ferring (Lemvig Kommune)"
+},
+{
+"id": "8863",
+"text": "8863 Dybe (Lemvig Kommune)"
+},
+{
+"id": "8864",
+"text": "8864 Ramme (Lemvig Kommune)"
+},
+{
+"id": "8865",
+"text": "8865 Fjaltring (Lemvig Kommune)"
+},
+{
+"id": "8866",
+"text": "8866 Trans (Lemvig Kommune)"
+},
+{
+"id": "8867",
+"text": "8867 Thorstrup (Varde Kommune)"
+},
+{
+"id": "8868",
+"text": "8868 Horne (Varde Kommune)"
+},
+{
+"id": "8869",
+"text": "8869 Hodde (Varde Kommune)"
+},
+{
+"id": "8870",
+"text": "8870 Tistrup (Varde Kommune)"
+},
+{
+"id": "8871",
+"text": "8871 Ølgod (Varde Kommune)"
+},
+{
+"id": "8872",
+"text": "8872 Ansager (Varde Kommune)"
+},
+{
+"id": "8873",
+"text": "8873 Varde (Varde Kommune)"
+},
+{
+"id": "8874",
+"text": "8874 Janderup (Varde Kommune)"
+},
+{
+"id": "8875",
+"text": "8875 Billum (Varde Kommune)"
+},
+{
+"id": "8876",
+"text": "8876 Lunde (Varde Kommune)"
+},
+{
+"id": "8877",
+"text": "8877 Ovtrup (Varde Kommune)"
+},
+{
+"id": "8878",
+"text": "8878 Kvong (Varde Kommune)"
+},
+{
+"id": "8879",
+"text": "8879 Nørre Nebel (Varde Kommune)"
+},
+{
+"id": "8880",
+"text": "8880 Lydum (Varde Kommune)"
+},
+{
+"id": "8881",
+"text": "8881 Henne (Varde Kommune)"
+},
+{
+"id": "8882",
+"text": "8882 Lønne (Varde Kommune)"
+},
+{
+"id": "8883",
+"text": "8883 Ål (Varde Kommune)"
+},
+{
+"id": "8884",
+"text": "8884 Ho (Varde Kommune)"
+},
+{
+"id": "8885",
+"text": "8885 Oksby (Varde Kommune)"
+},
+{
+"id": "8886",
+"text": "8886 Ribe Domsogn (Esbjerg Kommune)"
+},
+{
+"id": "8887",
+"text": "8887 Seem (Esbjerg Kommune)"
+},
+{
+"id": "8888",
+"text": "8888 Sankt Katharine (Esbjerg Kommune)"
+},
+{
+"id": "8889",
+"text": "8889 Obbekær (Esbjerg Kommune)"
+},
+{
+"id": "8890",
+"text": "8890 Hjortlund (Esbjerg Kommune)"
+},
+{
+"id": "8891",
+"text": "8891 Kalvslund (Esbjerg Kommune)"
+},
+{
+"id": "8892",
+"text": "8892 Vester Vedsted (Esbjerg Kommune)"
+},
+{
+"id": "8893",
+"text": "8893 Farup (Esbjerg Kommune)"
+},
+{
+"id": "8894",
+"text": "8894 Mandø (Esbjerg Kommune)"
+},
+{
+"id": "8895",
+"text": "8895 Gørding (Esbjerg Kommune, Vejen Kommune)"
+},
+{
+"id": "8896",
+"text": "8896 Vejrup (Esbjerg Kommune)"
+},
+{
+"id": "8897",
+"text": "8897 Åstrup (Vejen Kommune)"
+},
+{
+"id": "8898",
+"text": "8898 Vester Starup (Varde Kommune)"
+},
+{
+"id": "8899",
+"text": "8899 Darum (Esbjerg Kommune)"
+},
+{
+"id": "8900",
+"text": "8900 Bramming (Esbjerg Kommune)"
+},
+{
+"id": "8901",
+"text": "8901 Vilslev (Esbjerg Kommune)"
+},
+{
+"id": "8902",
+"text": "8902 Hunderup (Esbjerg Kommune)"
+},
+{
+"id": "8903",
+"text": "8903 Jernved (Esbjerg Kommune)"
+},
+{
+"id": "8904",
+"text": "8904 Aalestrup (Vesthimmerlands Kommune)"
+},
+{
+"id": "8905",
+"text": "8905 Vor Frelsers (Esbjerg Kommune)"
+},
+{
+"id": "8906",
+"text": "8906 Zions (Esbjerg Kommune)"
+},
+{
+"id": "8907",
+"text": "8907 Treenigheds (Esbjerg Kommune)"
+},
+{
+"id": "8908",
+"text": "8908 Jerne (Esbjerg Kommune)"
+},
+{
+"id": "8909",
+"text": "8909 Skads (Esbjerg Kommune)"
+},
+{
+"id": "8910",
+"text": "8910 Øse (Varde Kommune)"
+},
+{
+"id": "8911",
+"text": "8911 Næsbjerg (Varde Kommune)"
+},
+{
+"id": "8912",
+"text": "8912 Grimstrup (Esbjerg Kommune, Varde Kommune)"
+},
+{
+"id": "8913",
+"text": "8913 Vester Nykirke (Esbjerg Kommune)"
+},
+{
+"id": "8914",
+"text": "8914 Fåborg (Varde Kommune)"
+},
+{
+"id": "8915",
+"text": "8915 Årre (Varde Kommune)"
+},
+{
+"id": "8916",
+"text": "8916 Sneum (Esbjerg Kommune)"
+},
+{
+"id": "8917",
+"text": "8917 Tjæreborg (Esbjerg Kommune)"
+},
+{
+"id": "8918",
+"text": "8918 Bryndum (Esbjerg Kommune)"
+},
+{
+"id": "8919",
+"text": "8919 Vester Nebel (Esbjerg Kommune)"
+},
+{
+"id": "8920",
+"text": "8920 Alslev (Varde Kommune)"
+},
+{
+"id": "8921",
+"text": "8921 Hostrup (Esbjerg Kommune)"
+},
+{
+"id": "8922",
+"text": "8922 Guldager (Esbjerg Kommune)"
+},
+{
+"id": "8923",
+"text": "8923 Nordby (Fanø Kommune)"
+},
+{
+"id": "8924",
+"text": "8924 Sønderho (Fanø Kommune)"
+},
+{
+"id": "8925",
+"text": "8925 Lindknud (Vejen Kommune)"
+},
+{
+"id": "8926",
+"text": "8926 Brørup (Vejen Kommune)"
+},
+{
+"id": "8927",
+"text": "8927 Holsted (Vejen Kommune)"
+},
+{
+"id": "8928",
+"text": "8928 Føvling (Vejen Kommune)"
+},
+{
+"id": "8929",
+"text": "8929 Malt (Vejen Kommune)"
+},
+{
+"id": "8930",
+"text": "8930 Folding (Vejen Kommune)"
+},
+{
+"id": "8931",
+"text": "8931 Vejen (Vejen Kommune)"
+},
+{
+"id": "8932",
+"text": "8932 Læborg (Vejen Kommune)"
+},
+{
+"id": "8933",
+"text": "8933 Veerst (Vejen Kommune)"
+},
+{
+"id": "8934",
+"text": "8934 Bække (Vejen Kommune)"
+},
+{
+"id": "8935",
+"text": "8935 Lejrskov (Kolding Kommune)"
+},
+{
+"id": "8936",
+"text": "8936 Jordrup (Kolding Kommune)"
+},
+{
+"id": "8937",
+"text": "8937 Andst (Vejen Kommune)"
+},
+{
+"id": "8938",
+"text": "8938 Gesten (Vejen Kommune)"
+},
+{
+"id": "8939",
+"text": "8939 Skanderup (Kolding Kommune)"
+},
+{
+"id": "8940",
+"text": "8940 Seest (Kolding Kommune)"
+},
+{
+"id": "8941",
+"text": "8941 Hjarup (Kolding Kommune)"
+},
+{
+"id": "8942",
+"text": "8942 Grindsted (Billund Kommune)"
+},
+{
+"id": "8943",
+"text": "8943 Grene (Billund Kommune)"
+},
+{
+"id": "8944",
+"text": "8944 Vorbasse (Billund Kommune)"
+},
+{
+"id": "8945",
+"text": "8945 Hejnsvig (Billund Kommune)"
+},
+{
+"id": "8946",
+"text": "8946 Gram (Haderslev Kommune)"
+},
+{
+"id": "8947",
+"text": "8947 Lintrup (Vejen Kommune)"
+},
+{
+"id": "8948",
+"text": "8948 Hjerting (Vejen Kommune)"
+},
+{
+"id": "8949",
+"text": "8949 Rødding (Vejen Kommune)"
+},
+{
+"id": "8950",
+"text": "8950 Skrave (Vejen Kommune)"
+},
+{
+"id": "8951",
+"text": "8951 Sønder Hygum (Vejen Kommune)"
+},
+{
+"id": "8952",
+"text": "8952 Fole (Haderslev Kommune)"
+},
+{
+"id": "8953",
+"text": "8953 Øster Lindet (Vejen Kommune)"
+},
+{
+"id": "8954",
+"text": "8954 Nustrup (Haderslev Kommune)"
+},
+{
+"id": "8955",
+"text": "8955 Skrydstrup (Haderslev Kommune)"
+},
+{
+"id": "8956",
+"text": "8956 Agerskov (Tønder Kommune)"
+},
+{
+"id": "8957",
+"text": "8957 Bevtoft (Haderslev Kommune, Tønder Kommune)"
+},
+{
+"id": "8958",
+"text": "8958 Tirslund (Tønder Kommune)"
+},
+{
+"id": "8959",
+"text": "8959 Branderup (Tønder Kommune)"
+},
+{
+"id": "8960",
+"text": "8960 Toftlund (Tønder Kommune)"
+},
+{
+"id": "8961",
+"text": "8961 Haderslev Vor Frue Domsogn (Haderslev Kommune)"
+},
+{
+"id": "8962",
+"text": "8962 Gammel Haderslev (Haderslev Kommune)"
+},
+{
+"id": "8963",
+"text": "8963 Åstrup (Haderslev Kommune)"
+},
+{
+"id": "8964",
+"text": "8964 Halk (Haderslev Kommune)"
+},
+{
+"id": "8965",
+"text": "8965 Hoptrup (Haderslev Kommune)"
+},
+{
+"id": "8966",
+"text": "8966 Moltrup (Haderslev Kommune)"
+},
+{
+"id": "8967",
+"text": "8967 Bjerning (Haderslev Kommune)"
+},
+{
+"id": "8968",
+"text": "8968 Øsby (Haderslev Kommune)"
+},
+{
+"id": "8969",
+"text": "8969 Sønder Starup (Haderslev Kommune)"
+},
+{
+"id": "8970",
+"text": "8970 Grarup (Haderslev Kommune)"
+},
+{
+"id": "8971",
+"text": "8971 Vilstrup (Haderslev Kommune)"
+},
+{
+"id": "8972",
+"text": "8972 Vonsbæk (Haderslev Kommune)"
+},
+{
+"id": "8973",
+"text": "8973 Hammelev (Haderslev Kommune)"
+},
+{
+"id": "8974",
+"text": "8974 Maugstrup (Haderslev Kommune)"
+},
+{
+"id": "8975",
+"text": "8975 Vojens (Haderslev Kommune)"
+},
+{
+"id": "8976",
+"text": "8976 Jegerup (Haderslev Kommune)"
+},
+{
+"id": "8977",
+"text": "8977 Jels (Vejen Kommune)"
+},
+{
+"id": "8978",
+"text": "8978 Oksenvad (Haderslev Kommune)"
+},
+{
+"id": "8979",
+"text": "8979 Sommersted (Haderslev Kommune)"
+},
+{
+"id": "8980",
+"text": "8980 Vedsted (Haderslev Kommune)"
+},
+{
+"id": "8981",
+"text": "8981 Aller (Haderslev Kommune, Kolding Kommune)"
+},
+{
+"id": "8982",
+"text": "8982 Fjelstrup (Haderslev Kommune)"
+},
+{
+"id": "8983",
+"text": "8983 Stepping (Kolding Kommune)"
+},
+{
+"id": "8984",
+"text": "8984 Frørup (Kolding Kommune)"
+},
+{
+"id": "8985",
+"text": "8985 Tyrstrup (Kolding Kommune)"
+},
+{
+"id": "8986",
+"text": "8986 Hjerndrup (Haderslev Kommune)"
+},
+{
+"id": "8987",
+"text": "8987 Skodborg (Vejen Kommune)"
+},
+{
+"id": "8988",
+"text": "8988 Sankt Marie (Sønderborg Kommune)"
+},
+{
+"id": "8989",
+"text": "8989 Christians (Sønderborg Kommune)"
+},
+{
+"id": "8990",
+"text": "8990 Augustenborg (Sønderborg Kommune)"
+},
+{
+"id": "8991",
+"text": "8991 Ketting (Sønderborg Kommune)"
+},
+{
+"id": "8992",
+"text": "8992 Ulkebøl (Sønderborg Kommune)"
+},
+{
+"id": "8993",
+"text": "8993 Notmark (Sønderborg Kommune)"
+},
+{
+"id": "8994",
+"text": "8994 Asserballe (Sønderborg Kommune)"
+},
+{
+"id": "8995",
+"text": "8995 Tandslet (Sønderborg Kommune)"
+},
+{
+"id": "8996",
+"text": "8996 Hørup (Sønderborg Kommune)"
+},
+{
+"id": "8997",
+"text": "8997 Lysabild (Sønderborg Kommune)"
+},
+{
+"id": "8998",
+"text": "8998 Kegnæs (Sønderborg Kommune)"
+},
+{
+"id": "8999",
+"text": "8999 Nordborg (Sønderborg Kommune)"
+},
+{
+"id": "9000",
+"text": "9000 Svenstrup (Sønderborg Kommune)"
+},
+{
+"id": "9001",
+"text": "9001 Havnbjerg (Sønderborg Kommune)"
+},
+{
+"id": "9002",
+"text": "9002 Oksbøl (Sønderborg Kommune)"
+},
+{
+"id": "9003",
+"text": "9003 Egen (Sønderborg Kommune)"
+},
+{
+"id": "9004",
+"text": "9004 Broager (Sønderborg Kommune)"
+},
+{
+"id": "9005",
+"text": "9005 Egernsund (Sønderborg Kommune)"
+},
+{
+"id": "9006",
+"text": "9006 Dybbøl (Sønderborg Kommune)"
+},
+{
+"id": "9007",
+"text": "9007 Nybøl (Sønderborg Kommune)"
+},
+{
+"id": "9008",
+"text": "9008 Sottrup (Sønderborg Kommune)"
+},
+{
+"id": "9009",
+"text": "9009 Ullerup (Sønderborg Kommune)"
+},
+{
+"id": "9010",
+"text": "9010 Aabenraa (Aabenraa Kommune)"
+},
+{
+"id": "9011",
+"text": "9011 Hjordkær (Aabenraa Kommune)"
+},
+{
+"id": "9012",
+"text": "9012 Løjt (Aabenraa Kommune)"
+},
+{
+"id": "9013",
+"text": "9013 Bjolderup (Aabenraa Kommune)"
+},
+{
+"id": "9014",
+"text": "9014 Rise (Aabenraa Kommune)"
+},
+{
+"id": "9015",
+"text": "9015 Øster Løgum (Aabenraa Kommune)"
+},
+{
+"id": "9016",
+"text": "9016 Bedsted (Tønder Kommune)"
+},
+{
+"id": "9017",
+"text": "9017 Hellevad (Aabenraa Kommune)"
+},
+{
+"id": "9018",
+"text": "9018 Egvad (Aabenraa Kommune)"
+},
+{
+"id": "9019",
+"text": "9019 Gråsten (Sønderborg Kommune)"
+},
+{
+"id": "9021",
+"text": "9021 Varnæs (Aabenraa Kommune)"
+},
+{
+"id": "9022",
+"text": "9022 Ensted (Aabenraa Kommune)"
+},
+{
+"id": "9023",
+"text": "9023 Felsted (Sønderborg Kommune, Aabenraa Kommune)"
+},
+{
+"id": "9024",
+"text": "9024 Holbøl (Aabenraa Kommune)"
+},
+{
+"id": "9025",
+"text": "9025 Rinkenæs (Sønderborg Kommune)"
+},
+{
+"id": "9026",
+"text": "9026 Uge (Aabenraa Kommune)"
+},
+{
+"id": "9027",
+"text": "9027 Kliplev (Aabenraa Kommune)"
+},
+{
+"id": "9028",
+"text": "9028 Kværs (Sønderborg Kommune, Aabenraa Kommune)"
+},
+{
+"id": "9029",
+"text": "9029 Bov (Aabenraa Kommune)"
+},
+{
+"id": "9030",
+"text": "9030 Hviding (Esbjerg Kommune)"
+},
+{
+"id": "9031",
+"text": "9031 Rejsby (Tønder Kommune)"
+},
+{
+"id": "9032",
+"text": "9032 Brøns (Tønder Kommune)"
+},
+{
+"id": "9033",
+"text": "9033 Vodder (Tønder Kommune)"
+},
+{
+"id": "9034",
+"text": "9034 Roager (Esbjerg Kommune)"
+},
+{
+"id": "9035",
+"text": "9035 Spandet (Esbjerg Kommune)"
+},
+{
+"id": "9036",
+"text": "9036 Arrild (Tønder Kommune)"
+},
+{
+"id": "9037",
+"text": "9037 Højrup (Haderslev Kommune, Tønder Kommune)"
+},
+{
+"id": "9038",
+"text": "9038 Skærbæk (Tønder Kommune)"
+},
+{
+"id": "9039",
+"text": "9039 Tønder (Tønder Kommune)"
+},
+{
+"id": "9040",
+"text": "9040 Ubjerg (Tønder Kommune)"
+},
+{
+"id": "9041",
+"text": "9041 Abild (Tønder Kommune)"
+},
+{
+"id": "9042",
+"text": "9042 Visby (Tønder Kommune)"
+},
+{
+"id": "9043",
+"text": "9043 Daler (Tønder Kommune)"
+},
+{
+"id": "9044",
+"text": "9044 Møgeltønder (Tønder Kommune)"
+},
+{
+"id": "9045",
+"text": "9045 Løgumkloster (Tønder Kommune)"
+},
+{
+"id": "9046",
+"text": "9046 Nørre Løgum (Tønder Kommune)"
+},
+{
+"id": "9047",
+"text": "9047 Brede (Tønder Kommune)"
+},
+{
+"id": "9048",
+"text": "9048 Døstrup (Tønder Kommune)"
+},
+{
+"id": "9049",
+"text": "9049 Mjolden (Tønder Kommune)"
+},
+{
+"id": "9050",
+"text": "9050 Randerup (Tønder Kommune)"
+},
+{
+"id": "9051",
+"text": "9051 Højer (Tønder Kommune)"
+},
+{
+"id": "9052",
+"text": "9052 Emmerlev (Tønder Kommune)"
+},
+{
+"id": "9053",
+"text": "9053 Hjerpsted (Tønder Kommune)"
+},
+{
+"id": "9054",
+"text": "9054 Ballum (Tønder Kommune)"
+},
+{
+"id": "9055",
+"text": "9055 Sønder Skast (Tønder Kommune)"
+},
+{
+"id": "9056",
+"text": "9056 Burkal (Tønder Kommune, Aabenraa Kommune)"
+},
+{
+"id": "9057",
+"text": "9057 Bylderup (Aabenraa Kommune)"
+},
+{
+"id": "9058",
+"text": "9058 Højst (Tønder Kommune)"
+},
+{
+"id": "9059",
+"text": "9059 Hostrup (Tønder Kommune)"
+},
+{
+"id": "9060",
+"text": "9060 Ravsted (Aabenraa Kommune)"
+},
+{
+"id": "9061",
+"text": "9061 Tinglev (Aabenraa Kommune)"
+},
+{
+"id": "9062",
+"text": "9062 Rømø (Tønder Kommune)"
+},
+{
+"id": "9063",
+"text": "9063 Lendum (Hjørring Kommune)"
+},
+{
+"id": "9064",
+"text": "9064 Øster Hassing (Aalborg Kommune)"
+},
+{
+"id": "9065",
+"text": "9065 Stenild (Rebild Kommune, Mariagerfjord Kommune)"
+},
+{
+"id": "9066",
+"text": "9066 Nyvangs (Kalundborg Kommune)"
+},
+{
+"id": "9067",
+"text": "9067 Vamdrup (Kolding Kommune)"
+},
+{
+"id": "9068",
+"text": "9068 Søborgmagle (Gladsaxe Kommune)"
+},
+{
+"id": "9070",
+"text": "9070 Halskov (Slagelse Kommune)"
+},
+{
+"id": "9071",
+"text": "9071 Haralds (Gladsaxe Kommune)"
+},
+{
+"id": "9072",
+"text": "9072 Buddinge (Gladsaxe Kommune)"
+},
+{
+"id": "9073",
+"text": "9073 Grundtvigs (Esbjerg Kommune)"
+},
+{
+"id": "9074",
+"text": "9074 Lindehøj (Herlev Kommune)"
+},
+{
+"id": "9075",
+"text": "9075 Årup (Assens Kommune)"
+},
+{
+"id": "9076",
+"text": "9076 Skalborg (Aalborg Kommune)"
+},
+{
+"id": "9077",
+"text": "9077 Sønderbro (Horsens Kommune)"
+},
+{
+"id": "9078",
+"text": "9078 Sankt Andreas (Randers Kommune)"
+},
+{
+"id": "9079",
+"text": "9079 Vestervang (Viborg Kommune)"
+},
+{
+"id": "9080",
+"text": "9080 Rungsted (Hørsholm Kommune)"
+},
+{
+"id": "9081",
+"text": "9081 Korsvejens (Tårnby Kommune)"
+},
+{
+"id": "9082",
+"text": "9082 Rødbyhavn (Lolland Kommune)"
+},
+{
+"id": "9083",
+"text": "9083 Hedehusene (Høje-Taastrup Kommune)"
+},
+{
+"id": "9084",
+"text": "9084 Brøndby Strand (Brøndby Kommune)"
+},
+{
+"id": "9085",
+"text": "9085 Egeris (Skive Kommune)"
+},
+{
+"id": "9086",
+"text": "9086 Hadsten (Favrskov Kommune)"
+},
+{
+"id": "9087",
+"text": "9087 Hannerup (Fredericia Kommune)"
+},
+{
+"id": "9088",
+"text": "9088 Ellevang (Aarhus Kommune)"
+},
+{
+"id": "9089",
+"text": "9089 Pederstrup (Ballerup Kommune)"
+},
+{
+"id": "9090",
+"text": "9090 Helligånds (Aarhus Kommune)"
+},
+{
+"id": "9091",
+"text": "9091 Hedeager (Herning Kommune)"
+},
+{
+"id": "9092",
+"text": "9092 Nørremarks (Vejle Kommune)"
+},
+{
+"id": "9093",
+"text": "9093 Vollsmose (Odense Kommune)"
+},
+{
+"id": "9094",
+"text": "9094 Rønnevang (Høje-Taastrup Kommune)"
+},
+{
+"id": "9095",
+"text": "9095 Svingelbjerg (Vesthimmerlands Kommune)"
+},
+{
+"id": "9096",
+"text": "9096 Ravnsbjerg (Aarhus Kommune)"
+},
+{
+"id": "9097",
+"text": "9097 Gellerup (Aarhus Kommune)"
+},
+{
+"id": "9098",
+"text": "9098 Sthens (Helsingør Kommune)"
+},
+{
+"id": "9099",
+"text": "9099 Kvaglund (Esbjerg Kommune)"
+},
+{
+"id": "9100",
+"text": "9100 Bredballe (Vejle Kommune)"
+},
+{
+"id": "9101",
+"text": "9101 Bistrup (Hjørring Kommune)"
+},
+{
+"id": "9102",
+"text": "9102 Ulstrupbro (Favrskov Kommune)"
+},
+{
+"id": "9103",
+"text": "9103 Mørdrup (Helsingør Kommune)"
+},
+{
+"id": "9104",
+"text": "9104 Ry (Skanderborg Kommune)"
+},
+{
+"id": "9105",
+"text": "9105 Karlslunde Strandsogn (Greve Kommune)"
+},
+{
+"id": "9106",
+"text": "9106 Sædden (Esbjerg Kommune)"
+},
+{
+"id": "9107",
+"text": "9107 Godthåb (Aalborg Kommune)"
+},
+{
+"id": "9108",
+"text": "9108 Mosede (Greve Kommune)"
+},
+{
+"id": "9109",
+"text": "9109 Stensby (Vordingborg Kommune)"
+},
+{
+"id": "9110",
+"text": "9110 Margrethe (Aalborg Kommune)"
+},
+{
+"id": "9111",
+"text": "9111 Sankt Jørgens (Næstved Kommune)"
+},
+{
+"id": "9112",
+"text": "9112 Juelsminde (Hedensted Kommune)"
+},
+{
+"id": "9113",
+"text": "9113 Islebjerg (Frederikssund Kommune)"
+},
+{
+"id": "9114",
+"text": "9114 Stenderup (Billund Kommune)"
+},
+{
+"id": "9115",
+"text": "9115 Nygårds (Brøndby Kommune)"
+},
+{
+"id": "9116",
+"text": "9116 Simon Peters (Kolding Kommune)"
+},
+{
+"id": "9117",
+"text": "9117 Boholte (Køge Kommune)"
+},
+{
+"id": "9118",
+"text": "9118 Broholm (Assens Kommune)"
+},
+{
+"id": "9119",
+"text": "9119 Kølkær (Herning Kommune)"
+},
+{
+"id": "9120",
+"text": "9120 Kollund (Herning Kommune)"
+},
+{
+"id": "9121",
+"text": "9121 Gjesing (Esbjerg Kommune)"
+},
+{
+"id": "9122",
+"text": "9122 Tarm (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9123",
+"text": "9123 Isenvad (Ikast-Brande Kommune)"
+},
+{
+"id": "9124",
+"text": "9124 Troldhede (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9125",
+"text": "9125 Ilderhede (Herning Kommune)"
+},
+{
+"id": "9126",
+"text": "9126 Søndermark (Viborg Kommune)"
+},
+{
+"id": "9127",
+"text": "9127 Klitmøller (Thisted Kommune)"
+},
+{
+"id": "9128",
+"text": "9128 Frederiksberg Slotssogn (Frederiksberg Kommune)"
+},
+{
+"id": "9129",
+"text": "9129 Vorupør (Thisted Kommune)"
+},
+{
+"id": "9130",
+"text": "9130 Mejdal (Holstebro Kommune)"
+},
+{
+"id": "9131",
+"text": "9131 Hjallese (Odense Kommune)"
+},
+{
+"id": "9132",
+"text": "9132 Virklund (Silkeborg Kommune)"
+},
+{
+"id": "9133",
+"text": "9133 Tingbjerg (Københavns Kommune)"
+},
+{
+"id": "9134",
+"text": "9134 Opstandelseskirkens (Albertslund Kommune)"
+},
+{
+"id": "9135",
+"text": "9135 Skjoldhøj (Aarhus Kommune)"
+},
+{
+"id": "9136",
+"text": "9136 Vodskov (Aalborg Kommune)"
+},
+{
+"id": "9137",
+"text": "9137 Askov (Vejen Kommune)"
+},
+{
+"id": "9138",
+"text": "9138 Hjerting (Esbjerg Kommune)"
+},
+{
+"id": "9139",
+"text": "9139 Fredens (Svendborg Kommune)"
+},
+{
+"id": "9140",
+"text": "9140 Skelgårds (Tårnby Kommune)"
+},
+{
+"id": "9141",
+"text": "9141 Gullestrup (Herning Kommune)"
+},
+{
+"id": "9142",
+"text": "9142 Dyrup (Odense Kommune)"
+},
+{
+"id": "9143",
+"text": "9143 Sejs-Svejbæk (Silkeborg Kommune)"
+},
+{
+"id": "9144",
+"text": "9144 Nørrevang (Slagelse Kommune)"
+},
+{
+"id": "9145",
+"text": "9145 Kokkedal (Hørsholm Kommune)"
+},
+{
+"id": "9146",
+"text": "9146 Lystrup (Aarhus Kommune)"
+},
+{
+"id": "9147",
+"text": "9147 Skelager (Aarhus Kommune)"
+},
+{
+"id": "9148",
+"text": "9148 Tornbjerg (Odense Kommune)"
+},
+{
+"id": "9149",
+"text": "9149 Houlkær (Viborg Kommune)"
+},
+{
+"id": "9150",
+"text": "9150 Langeslund (Jammerbugt Kommune)"
+},
+{
+"id": "9151",
+"text": "9151 Enghøj (Randers Kommune)"
+},
+{
+"id": "9152",
+"text": "9152 Fonnesbæk (Ikast-Brande Kommune)"
+},
+{
+"id": "9153",
+"text": "9153 Agerbæk (Varde Kommune)"
+},
+{
+"id": "9154",
+"text": "9154 Grønnevang (Hillerød Kommune)"
+},
+{
+"id": "9155",
+"text": "9155 Engholm (Allerød Kommune)"
+},
+{
+"id": "9156",
+"text": "9156 Agersted (Brønderslev Kommune, Frederikshavn Kommune)"
+},
+{
+"id": "9157",
+"text": "9157 Gistrup (Aalborg Kommune)"
+},
+{
+"id": "9158",
+"text": "9158 Skæring (Aarhus Kommune)"
+},
+{
+"id": "9159",
+"text": "9159 Stenvad (Norddjurs Kommune)"
+},
+{
+"id": "9160",
+"text": "9160 Antvorskov (Slagelse Kommune)"
+},
+{
+"id": "9161",
+"text": "9161 Blågårdens (Københavns Kommune)"
+},
+{
+"id": "9162",
+"text": "9162 Holsted (Næstved Kommune)"
+},
+{
+"id": "9163",
+"text": "9163 Lyng (Fredericia Kommune)"
+},
+{
+"id": "9164",
+"text": "9164 Fredens-Nazaret (Københavns Kommune)"
+},
+{
+"id": "9165",
+"text": "9165 Sydhavn (Københavns Kommune)"
+},
+{
+"id": "9166",
+"text": "9166 Skanderborg (Skanderborg Kommune)"
+},
+{
+"id": "9167",
+"text": "9167 Ørnhøj (Herning Kommune)"
+},
+{
+"id": "9168",
+"text": "9168 Iglsø (Viborg Kommune)"
+},
+{
+"id": "9169",
+"text": "9169 Simeon-Sankt Johannes (Københavns Kommune)"
+},
+{
+"id": "9170",
+"text": "9170 Ørre-Sinding (Herning Kommune)"
+},
+{
+"id": "9171",
+"text": "9171 Ebeltoft-Dråby-Handrup (Syddjurs Kommune)"
+},
+{
+"id": "9172",
+"text": "9172 Hvide Sande (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9173",
+"text": "9173 Falslev-Vindblæs (Mariagerfjord Kommune)"
+},
+{
+"id": "9174",
+"text": "9174 Vor Frue (Københavns Kommune)"
+},
+{
+"id": "9175",
+"text": "9175 Davids (Københavns Kommune)"
+},
+{
+"id": "9176",
+"text": "9176 Hjembæk-Svinninge (Holbæk Kommune)"
+},
+{
+"id": "9177",
+"text": "9177 Butterup-Tuse (Holbæk Kommune)"
+},
+{
+"id": "9178",
+"text": "9178 Tønder (Tønder Kommune)"
+},
+{
+"id": "9179",
+"text": "9179 Skamstrup-Frydendal (Holbæk Kommune)"
+},
+{
+"id": "9180",
+"text": "9180 Kollerup-Fjerritslev (Jammerbugt Kommune)"
+},
+{
+"id": "9181",
+"text": "9181 Frederiksberg (Frederiksberg Kommune)"
+},
+{
+"id": "9182",
+"text": "9182 Bellahøj-Utterslev (Københavns Kommune)"
+},
+{
+"id": "9183",
+"text": "9183 Samsø (Samsø Kommune)"
+},
+{
+"id": "9184",
+"text": "9184 Arden (Mariagerfjord Kommune)"
+},
+{
+"id": "9185",
+"text": "9185 Vesterbro (Københavns Kommune)"
+},
+{
+"id": "9186",
+"text": "9186 Frederiksværk-Vinderød (Halsnæs Kommune)"
+},
+{
+"id": "9187",
+"text": "9187 Romdrup-Klarup (Aalborg Kommune)"
+},
+{
+"id": "9188",
+"text": "9188 Hvejsel (Vejle Kommune)"
+},
+{
+"id": "9189",
+"text": "9189 Stigs Bjergby-Mørkøv (Holbæk Kommune)"
+},
+{
+"id": "9190",
+"text": "9190 Valby Søndre (Københavns Kommune)"
+},
+{
+"id": "9191",
+"text": "9191 Vive-Hadsund (Mariagerfjord Kommune)"
+},
+{
+"id": "9192",
+"text": "9192 Tuse Næs (Holbæk Kommune)"
+},
+{
+"id": "9193",
+"text": "9193 Nimtofte-Tøstrup (Syddjurs Kommune)"
+},
+{
+"id": "9194",
+"text": "9194 Utterslev-Herredskirke-Løjtofte (Lolland Kommune)"
+},
+{
+"id": "9195",
+"text": "9195 Søllested-Skovlænge-Gurreby (Lolland Kommune)"
+},
+{
+"id": "9196",
+"text": "9196 Blåvandshuk (Varde Kommune)"
+},
+{
+"id": "9197",
+"text": "9197 Øster Hassing-Gåser (Aalborg Kommune)"
+},
+{
+"id": "9198",
+"text": "9198 Bedsted-Grurup (Thisted Kommune)"
+},
+{
+"id": "9199",
+"text": "9199 Estvad-Rønbjerg (Skive Kommune)"
+},
+{
+"id": "9201",
+"text": "9201 Feldborg (Herning Kommune)"
+},
+{
+"id": "9202",
+"text": "9202 Vinderup (Holstebro Kommune)"
+},
+{
+"id": "9203",
+"text": "9203 Trandum (Holstebro Kommune)"
+},
+{
+"id": "9204",
+"text": "9204 Herrup (Holstebro Kommune)"
+},
+{
+"id": "9205",
+"text": "9205 Tiphede (Herning Kommune)"
+},
+{
+"id": "9206",
+"text": "9206 Ellebæk (Holstebro Kommune)"
+},
+{
+"id": "9207",
+"text": "9207 Hogager (Holstebro Kommune)"
+},
+{
+"id": "9208",
+"text": "9208 Hjerm Østre (Struer Kommune)"
+},
+{
+"id": "9209",
+"text": "9209 Fasterholt (Herning Kommune)"
+},
+{
+"id": "9210",
+"text": "9210 Karstoft (Herning Kommune)"
+},
+{
+"id": "9211",
+"text": "9211 Faurholt (Ikast-Brande Kommune)"
+},
+{
+"id": "9212",
+"text": "9212 Christianshede (Ikast-Brande Kommune)"
+},
+{
+"id": "9213",
+"text": "9213 Grathe (Silkeborg Kommune)"
+},
+{
+"id": "9214",
+"text": "9214 Bjerring (Viborg Kommune)"
+},
+{
+"id": "9215",
+"text": "9215 Hjermind (Viborg Kommune)"
+},
+{
+"id": "9216",
+"text": "9216 Øster Hurup (Mariagerfjord Kommune)"
+},
+{
+"id": "9217",
+"text": "9217 Terndrup (Rebild Kommune)"
+},
+{
+"id": "9219",
+"text": "9219 Arden (Mariagerfjord Kommune)"
+},
+{
+"id": "9220",
+"text": "9220 Mylund (Brønderslev Kommune)"
+},
+{
+"id": "9221",
+"text": "9221 Øster Hjermitslev (Brønderslev Kommune)"
+},
+{
+"id": "9223",
+"text": "9223 Melholt (Brønderslev Kommune)"
+},
+{
+"id": "9224",
+"text": "9224 Dorf (Brønderslev Kommune)"
+},
+{
+"id": "9225",
+"text": "9225 Hou (Aalborg Kommune)"
+},
+{
+"id": "9226",
+"text": "9226 Østervrå (Frederikshavn Kommune)"
+},
+{
+"id": "9227",
+"text": "9227 Gåser (Aalborg Kommune)"
+},
+{
+"id": "9228",
+"text": "9228 Hulsig (Frederikshavn Kommune)"
+},
+{
+"id": "9229",
+"text": "9229 Sørig (Hjørring Kommune)"
+},
+{
+"id": "9230",
+"text": "9230 Jerup (Frederikshavn Kommune)"
+},
+{
+"id": "9231",
+"text": "9231 Kvissel (Frederikshavn Kommune)"
+},
+{
+"id": "9232",
+"text": "9232 Gudumholm (Aalborg Kommune)"
+},
+{
+"id": "9233",
+"text": "9233 Fjerritslev (Jammerbugt Kommune)"
+},
+{
+"id": "9234",
+"text": "9234 Koldmose (Jammerbugt Kommune)"
+},
+{
+"id": "9235",
+"text": "9235 Stenbjerg (Thisted Kommune)"
+},
+{
+"id": "9236",
+"text": "9236 Agerø (Morsø Kommune)"
+},
+{
+"id": "9237",
+"text": "9237 Rørdal (Aalborg Kommune)"
+},
+{
+"id": "9238",
+"text": "9238 Sørup (Rebild Kommune)"
+},
+{
+"id": "9239",
+"text": "9239 Hareskov (Furesø Kommune)"
+},
+{
+"id": "9240",
+"text": "9240 Gurre (Helsingør Kommune)"
+},
+{
+"id": "9241",
+"text": "9241 Gadevang (Hillerød Kommune)"
+},
+{
+"id": "9242",
+"text": "9242 Skoven (Frederikssund Kommune)"
+},
+{
+"id": "9243",
+"text": "9243 Villingerød (Gribskov Kommune)"
+},
+{
+"id": "9244",
+"text": "9244 Reersø (Kalundborg Kommune)"
+},
+{
+"id": "9245",
+"text": "9245 Alleshave (Kalundborg Kommune)"
+},
+{
+"id": "9246",
+"text": "9246 Lumsås (Odsherred Kommune)"
+},
+{
+"id": "9247",
+"text": "9247 Svinø (Vordingborg Kommune)"
+},
+{
+"id": "9248",
+"text": "9248 Langø (Lolland Kommune)"
+},
+{
+"id": "9249",
+"text": "9249 Gedser (Guldborgsund Kommune)"
+},
+{
+"id": "9250",
+"text": "9250 Nøbbet (Lolland Kommune)"
+},
+{
+"id": "9251",
+"text": "9251 Padesø (Middelfart Kommune, Assens Kommune, Nordfyns Kommune)"
+},
+{
+"id": "9252",
+"text": "9252 Stige (Odense Kommune)"
+},
+{
+"id": "9253",
+"text": "9253 Ravnebjerg (Odense Kommune)"
+},
+{
+"id": "9254",
+"text": "9254 Bagenkop (Langeland Kommune)"
+},
+{
+"id": "9255",
+"text": "9255 Røjleskov (Middelfart Kommune)"
+},
+{
+"id": "9256",
+"text": "9256 Tårup (Nyborg Kommune)"
+},
+{
+"id": "9257",
+"text": "9257 Hjulby (Nyborg Kommune)"
+},
+{
+"id": "9258",
+"text": "9258 Lundeborg (Svendborg Kommune)"
+},
+{
+"id": "9259",
+"text": "9259 Adsbøl (Sønderborg Kommune)"
+},
+{
+"id": "9260",
+"text": "9260 Genner (Aabenraa Kommune)"
+},
+{
+"id": "9261",
+"text": "9261 Ildved (Vejle Kommune)"
+},
+{
+"id": "9262",
+"text": "9262 Klejs (Hedensted Kommune)"
+},
+{
+"id": "9264",
+"text": "9264 Stenderup (Vejen Kommune)"
+},
+{
+"id": "9265",
+"text": "9265 Urup (Billund Kommune)"
+},
+{
+"id": "9266",
+"text": "9266 Nollund (Billund Kommune)"
+},
+{
+"id": "9267",
+"text": "9267 Vesterhede (Billund Kommune)"
+},
+{
+"id": "9268",
+"text": "9268 Sankt Peders (Vejen Kommune)"
+},
+{
+"id": "9269",
+"text": "9269 Hovborg (Vejen Kommune)"
+},
+{
+"id": "9270",
+"text": "9270 Skjoldbjerg (Billund Kommune)"
+},
+{
+"id": "9271",
+"text": "9271 Mosevrå (Varde Kommune)"
+},
+{
+"id": "9273",
+"text": "9273 Rousthøje (Varde Kommune)"
+},
+{
+"id": "9275",
+"text": "9275 Væggerskilde (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9276",
+"text": "9276 Finderup (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9277",
+"text": "9277 Fjelstervang (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9278",
+"text": "9278 Haurvig (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9279",
+"text": "9279 Lyngvig (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9280",
+"text": "9280 Lem (Ringkøbing-Skjern Kommune)"
+},
+{
+"id": "9281",
+"text": "9281 Skærlund (Ikast-Brande Kommune)"
+},
+{
+"id": "9282",
+"text": "9282 Uhre (Ikast-Brande Kommune)"
+},
+{
+"id": "9283",
+"text": "9283 Farre (Vejle Kommune)"
+},
+{
+"id": "9284",
+"text": "9284 Vorslunde (Vejle Kommune)"
+},
+{
+"id": "9285",
+"text": "9285 Langelund (Vejle Kommune)"
+},
+{
+"id": "9286",
+"text": "9286 Vonge (Vejle Kommune)"
+},
+{
+"id": "9287",
+"text": "9287 Emmerske (Tønder Kommune)"
+},
+{
+"id": "9288",
+"text": "9288 Gludsted (Ikast-Brande Kommune)"
+},
+{
+"id": "9289",
+"text": "9289 Hampen (Ikast-Brande Kommune)"
+},
+{
+"id": "9291",
+"text": "9291 Aal (Varde Kommune)"
+},
+{
+"id": "9292",
+"text": "9292 Vipperød (Holbæk Kommune)"
+},
+{
+"id": "9293",
+"text": "9293 Kerteminde-Drigstrup (Kerteminde Kommune)"
+},
+{
+"id": "9295",
+"text": "9295 Utterslev-Herredskirke-Løjtofte (Lolland Kommune)"
+},
+{
+"id": "9310",
+"text": "9310 Høsterkøb (Rudersdal Kommune)"
+},
+{
+"id": "9311",
+"text": "9311 Birkerød (Rudersdal Kommune)"
+},
+{
+"id": "9312",
+"text": "9312 Viskinge-Avnsø (Kalundborg Kommune)"
+},
+{
+"id": "9313",
+"text": "9313 Fanø (Fanø Kommune)"
+},
+{
+"id": "9314",
+"text": "9314 Lomborg-Rom (Lemvig Kommune)"
+},
+{
+"id": "9315",
+"text": "9315 Bregninge-Bjergsted-Alleshave (Kalundborg Kommune)"
+},
+{
+"id": "9316",
+"text": "9316 Hadsten (Favrskov Kommune)"
+},
+{
+"id": "9317",
+"text": "9317 Idom-Råsted (Holstebro Kommune)"
+},
+{
+"id": "9318",
+"text": "9318 Nordvestfalster (Guldborgsund Kommune)"
+},
+{
+"id": "9319",
+"text": "9319 Nysted-Vantore (Guldborgsund Kommune)"
+},
+{
+"id": "9320",
+"text": "9320 Helligsø-Gettrup (Thisted Kommune)"
+},
+{
+"id": "9321",
+"text": "9321 Købelev-Vindeby (Lolland Kommune)"
+},
+{
+"id": "9322",
+"text": "9322 Haraldsted-Allindemagle (Ringsted Kommune)"
+},
+{
+"id": "9323",
+"text": "9323 Føllenslev-Særslev (Kalundborg Kommune)"
+},
+{
+"id": "9324",
+"text": "9324 Fuglebjerg-Tystrup-Haldagerlille (Næstved Kommune)"
+},
+{
+"id": "9325",
+"text": "9325 Undløse-Søndersted (Holbæk Kommune)"
+},
+{
+"id": "9326",
+"text": "9326 Brøndum-Hvidbjerg (Skive Kommune)"
+},
+{
+"id": "9327",
+"text": "9327 Lyngby-Albøge (Norddjurs Kommune)"
+},
+{
+"id": "9328",
+"text": "9328 Øster Assels-Blidstrup (Morsø Kommune)"
+},
+{
+"id": "9329",
+"text": "9329 Jebjerg-Lyby (Skive Kommune)"
+},
+{
+"id": "9330",
+"text": "9330 Krumsø (Guldborgsund Kommune)"
+},
+{
+"id": "9331",
+"text": "9331 Errindlev-Olstrup-Tågerup (Lolland Kommune)"
+},
+{
+"id": "9332",
+"text": "9332 Slemminge-Fjelde (Guldborgsund Kommune)"
+},
+{
+"id": "9333",
+"text": "9333 Timring-Tiphede (Herning Kommune)"
+},
+{
+"id": "9334",
+"text": "9334 Asminderød-Grønholt (Fredensborg Kommune)"
+},
+{
+"id": "9335",
+"text": "9335 Hjerm (Struer Kommune)"
+},
+{
+"id": "9336",
+"text": "9336 Kettinge-Bregninge (Guldborgsund Kommune)"
+},
+{
+"id": "9337",
+"text": "9337 Skejby-Lisbjerg (Aarhus Kommune)"
+},
+{
+"id": "9338",
+"text": "9338 Kolind-Ebdrup-Skarresø (Syddjurs Kommune)"
+},
+{
+"id": "9339",
+"text": "9339 Rødby Sogn (Lolland Kommune)"
+},
+{
+"id": "9340",
+"text": "9340 Radsted-Tårs Sogn (Guldborgsund Kommune)"
+},
+{
+"id": "9341",
+"text": "9341 Våbensted-Engestofte Sogn (Guldborgsund Kommune)"
+},
+{
+"id": "9342",
+"text": "9342 Lemvig Sogn (Lemvig Kommune)"
+},
+{
+"id": "9343",
+"text": "9343 Horslunde Sogn (Lolland Kommune)"
+},
+{
+"id": "9344",
+"text": "9344 Glumsø-Bavelse-Næsby Sogn (Næstved Kommune)"
+},
+{
+"id": "9345",
+"text": "9345 Islands Brygge Sogn (Københavns Kommune)"
+},
+{
+"id": "9346",
+"text": "9346 Sankt Petri Tyske Menighed (Københavns Kommune)"
+},
+{
+"id": "9347",
+"text": "9347 Hvidbjerg-Lyngs Sogn (Struer Kommune)"
+},
+{
+"id": "9348",
+"text": "9348 Gjern-Skannerup Sogn (Silkeborg Kommune)"
+},
+{
+"id": "9349",
+"text": "9349 Sankt Nicolai Sogn (Vejle Kommune)"
+},
+{
+"id": "9350",
+"text": "9350 Vejle Søndre Sogn (Vejle Kommune)"
+},
+{
+"id": "9351",
+"text": "9351 Gørlev-Bakkendrup Sogn (Kalundborg Kommune)"
+},
+{
+"id": "9352",
+"text": "9352 Ørestad Sogn (Københavns Kommune)"
+},
+{
+"id": "9353",
+"text": "9353 Tersløse-Skellebjerg-Niløse Sogn (Sorø Kommune)"
+},
+{
+"id": "9354",
+"text": "9354 Fursund Sogn (Skive Kommune)"
+},
+{
+"id": "9355",
+"text": "9355 Højbjerg-Elsborg Sogn (Viborg Kommune)"
+},
+{
+"id": "9356",
+"text": "9356 Durup-Tøndering-Nautrup Sogn (Skive Kommune)"
+},
+{
+"id": "9357",
+"text": "9357 Torkilstrup-Lillebrænde Sogn (Guldborgsund Kommune)"
+},
+{
+"id": "9358",
+"text": "9358 Gråsten-Adsbøl Sogn (Sønderborg Kommune)"
+},
+{
+"id": "9359",
+"text": "9359 Søndbjerg-Odby Sogn (Struer Kommune)"
+},
+{
+"id": "9360",
+"text": "9360 Skellerup-Ellinge (Nyborg Kommune)"
+},
+{
+"id": "9361",
+"text": "9361 Fuglse-Krønge-Torslunde (Lolland Kommune)"
+},
+{
+"id": "9362",
+"text": "9362 Hjerk-Harre (Skive Kommune)"
+},
+{
+"id": "9363",
+"text": "9363 Holsted-Sankt Peders (Vejen Kommune)"
+},
+{
+"id": "0000",
+"text": "0000 Uden placerbar adresse"
+},
+{
+"id": "9999",
+"text": "9999 Uden fast bopæl"
+}
+]
+},
+{
+"id": "FKMED",
+"text": "folkekirkemedlemskab",
+"elimination": true,
+"time": false,
+"values": [
+{
+"id": "F",
+"text": "Medlem af Folkekirken"
+},
+{
+"id": "U",
+"text": "Ikke medlem af Folkekirken"
+}
+]
+},
+{
+"id": "Tid",
+"text": "tid",
+"elimination": false,
+"time": true,
+"values": [
+{
+"id": "2007K1",
+"text": "2007K1"
+},
+{
+"id": "2007K2",
+"text": "2007K2"
+},
+{
+"id": "2007K3",
+"text": "2007K3"
+},
+{
+"id": "2007K4",
+"text": "2007K4"
+},
+{
+"id": "2008K1",
+"text": "2008K1"
+},
+{
+"id": "2008K2",
+"text": "2008K2"
+},
+{
+"id": "2008K3",
+"text": "2008K3"
+},
+{
+"id": "2008K4",
+"text": "2008K4"
+},
+{
+"id": "2009K1",
+"text": "2009K1"
+},
+{
+"id": "2009K2",
+"text": "2009K2"
+},
+{
+"id": "2009K3",
+"text": "2009K3"
+},
+{
+"id": "2009K4",
+"text": "2009K4"
+},
+{
+"id": "2010K1",
+"text": "2010K1"
+},
+{
+"id": "2010K2",
+"text": "2010K2"
+},
+{
+"id": "2010K3",
+"text": "2010K3"
+},
+{
+"id": "2010K4",
+"text": "2010K4"
+},
+{
+"id": "2011K1",
+"text": "2011K1"
+},
+{
+"id": "2011K2",
+"text": "2011K2"
+},
+{
+"id": "2011K3",
+"text": "2011K3"
+},
+{
+"id": "2011K4",
+"text": "2011K4"
+},
+{
+"id": "2012K1",
+"text": "2012K1"
+},
+{
+"id": "2012K2",
+"text": "2012K2"
+},
+{
+"id": "2012K3",
+"text": "2012K3"
+},
+{
+"id": "2012K4",
+"text": "2012K4"
+},
+{
+"id": "2013K1",
+"text": "2013K1"
+},
+{
+"id": "2013K2",
+"text": "2013K2"
+},
+{
+"id": "2013K3",
+"text": "2013K3"
+},
+{
+"id": "2013K4",
+"text": "2013K4"
+},
+{
+"id": "2014K1",
+"text": "2014K1"
+},
+{
+"id": "2014K2",
+"text": "2014K2"
+},
+{
+"id": "2014K3",
+"text": "2014K3"
+},
+{
+"id": "2014K4",
+"text": "2014K4"
+},
+{
+"id": "2015K1",
+"text": "2015K1"
+},
+{
+"id": "2015K2",
+"text": "2015K2"
+},
+{
+"id": "2015K3",
+"text": "2015K3"
+},
+{
+"id": "2015K4",
+"text": "2015K4"
+},
+{
+"id": "2016K1",
+"text": "2016K1"
+},
+{
+"id": "2016K2",
+"text": "2016K2"
+},
+{
+"id": "2016K3",
+"text": "2016K3"
+},
+{
+"id": "2016K4",
+"text": "2016K4"
+},
+{
+"id": "2017K1",
+"text": "2017K1"
+},
+{
+"id": "2017K2",
+"text": "2017K2"
+},
+{
+"id": "2017K3",
+"text": "2017K3"
+},
+{
+"id": "2017K4",
+"text": "2017K4"
+},
+{
+"id": "2018K1",
+"text": "2018K1"
+},
+{
+"id": "2018K2",
+"text": "2018K2"
+},
+{
+"id": "2018K3",
+"text": "2018K3"
+},
+{
+"id": "2018K4",
+"text": "2018K4"
+},
+{
+"id": "2019K1",
+"text": "2019K1"
+},
+{
+"id": "2019K2",
+"text": "2019K2"
+},
+{
+"id": "2019K3",
+"text": "2019K3"
+},
+{
+"id": "2019K4",
+"text": "2019K4"
+},
+{
+"id": "2020K1",
+"text": "2020K1"
+},
+{
+"id": "2020K2",
+"text": "2020K2"
+},
+{
+"id": "2020K3",
+"text": "2020K3"
+},
+{
+"id": "2020K4",
+"text": "2020K4"
+},
+{
+"id": "2021K1",
+"text": "2021K1"
+},
+{
+"id": "2021K2",
+"text": "2021K2"
+},
+{
+"id": "2021K3",
+"text": "2021K3"
+},
+{
+"id": "2021K4",
+"text": "2021K4"
+},
+{
+"id": "2022K1",
+"text": "2022K1"
+},
+{
+"id": "2022K2",
+"text": "2022K2"
+},
+{
+"id": "2022K3",
+"text": "2022K3"
+},
+{
+"id": "2022K4",
+"text": "2022K4"
+},
+{
+"id": "2023K1",
+"text": "2023K1"
+},
+{
+"id": "2023K2",
+"text": "2023K2"
+},
+{
+"id": "2023K3",
+"text": "2023K3"
+},
+{
+"id": "2023K4",
+"text": "2023K4"
+},
+{
+"id": "2024K1",
+"text": "2024K1"
+},
+{
+"id": "2024K2",
+"text": "2024K2"
+},
+{
+"id": "2024K3",
+"text": "2024K3"
+},
+{
+"id": "2024K4",
+"text": "2024K4"
+},
+{
+"id": "2025K1",
+"text": "2025K1"
+},
+{
+"id": "2025K2",
+"text": "2025K2"
+},
+{
+"id": "2025K3",
+"text": "2025K3"
+},
+{
+"id": "2025K4",
+"text": "2025K4"
+},
+{
+"id": "2026K1",
+"text": "2026K1"
+},
+{
+"id": "2026K2",
+"text": "2026K2"
+},
+{
+"id": "2026K3",
+"text": "2026K3"
+},
+{
+"id": "2026K4",
+"text": "2026K4"
+}
+]
+}
+]
+}

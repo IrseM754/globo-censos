@@ -1,0 +1,170 @@
+{
+"version": "2.0",
+"class": "dataset",
+"label": "06326: Members of congregations in religious and philosophical communities outside the Church of Norway, by religion/philosophy, contents and year",
+"source": "Statistics Norway",
+"updated": "2026-06-10T06:00:00Z",
+"role": {
+"time": [
+"Tid"
+],
+"metric": [
+"ContentsCode"
+]
+},
+"id": [
+"ReligionLivs",
+"ContentsCode",
+"Tid"
+],
+"size": [
+10,
+1,
+1
+],
+"dimension": {
+"ReligionLivs": {
+"label": "religion/philosophy",
+"category": {
+"index": {
+"999": 0,
+"800": 1,
+"200": 2,
+"300": 3,
+"400": 4,
+"500": 5,
+"600": 6,
+"700": 7,
+"900": 8,
+"901": 9
+},
+"label": {
+"999": "All",
+"800": "Baha'ism",
+"200": "Buddism",
+"300": "Hinduism",
+"400": "Islam",
+"500": "Judaism",
+"600": "Christianity",
+"700": "Sikhism",
+"900": "Philosophy",
+"901": "Other religious and philosophical communities"
+},
+"note": {
+"500": [
+"One congregation is not represented in the statistic in 2012"
+],
+"700": [
+"One congregation is not represented in the statistic for 2010",
+"One congregation is not represented in the statistic in 2012"
+]
+}
+},
+"extension": {
+"elimination": true,
+"eliminationValueCode": "999",
+"show": "value"
+}
+},
+"ContentsCode": {
+"label": "contents",
+"category": {
+"index": {
+"Medlemmer": 0
+},
+"label": {
+"Medlemmer": "Members in religious and philosophical communities"
+},
+"unit": {
+"Medlemmer": {
+"base": "persons",
+"decimals": 0
+}
+}
+},
+"extension": {
+"elimination": false,
+"refperiod": {
+"Medlemmer": "1.1."
+},
+"show": "value",
+"measuringType": {
+"Medlemmer": "Stock"
+},
+"priceType": {
+"Medlemmer": "NotApplicable"
+},
+"adjustment": {
+"Medlemmer": "None"
+}
+}
+},
+"Tid": {
+"label": "year",
+"category": {
+"index": {
+"2026": 0
+},
+"label": {
+"2026": "2026"
+}
+},
+"extension": {
+"elimination": false,
+"show": "code"
+}
+}
+},
+"extension": {
+"px": {
+"infofile": "None",
+"tableid": "06326",
+"decimals": 0,
+"official-statistics": true,
+"aggregallowed": true,
+"copyright": false,
+"language": "en",
+"contents": "06326: Members of congregations in religious and philosophical communities outside the Church of Norway,",
+"descriptiondefault": false,
+"heading": [
+"ContentsCode",
+"Tid"
+],
+"stub": [
+"ReligionLivs"
+],
+"matrix": "Medlemmer",
+"subject-code": "kf",
+"subject-area": "Culture and recreation"
+},
+"discontinued": null,
+"contact": [
+{
+"name": "Andrea Ihler Evensen",
+"organization": "Statistics Norway",
+"phone": "93 06 06 87",
+"mail": "aie@ssb.no",
+"raw": "Andrea Ihler Evensen, Statistics Norway# +47 93 06 06 87#aie@ssb.no"
+},
+{
+"name": "Emmie Stolpe Foss",
+"organization": "Statistics Norway",
+"phone": "40 81 14 30",
+"mail": "emm@ssb.no",
+"raw": "Emmie Stolpe Foss, Statistics Norway# +47 40 81 14 30#emm@ssb.no"
+}
+]
+},
+"value": [
+800697,
+1030,
+22802,
+14903,
+201899,
+770,
+391292,
+4518,
+159275,
+4208
+]
+}

@@ -1431,6 +1431,18 @@
    "Ukranian": "Ukrainian"
   }
  },
+ "danmark/dst_church": {
+  "national_church_membership": {
+   "Ikke medlem af Folkekirken": "Not member of National Church",
+   "Medlem af Folkekirken": "Member of National Church"
+  }
+ },
+ "danmark/dst_church_quarterly": {
+  "national_church_membership": {
+   "Ikke medlem af Folkekirken": "Not member of National Church",
+   "Medlem af Folkekirken": "Member of National Church"
+  }
+ },
  "deutschland/destatis_azr2025": {
   "foreign_citizenship_country": {
    "Albanien": "Albania",
@@ -6105,6 +6117,11 @@
    "Zweeds": "Swedish"
   }
  },
+ "norge/ssb_church_members": {
+  "national_church_membership": {
+   "Medlemmer og tilhørige i Dnk": "Members of the Church of Norway"
+  }
+ },
  "osterreich/statistik_austria_bevstand": {
   "citizenship_country": {
    "Afrika": "Africa",
@@ -8131,6 +8148,18 @@
   "country_of_birth_group": {
    "Desconhecido": "Unknown",
    "Estrangeiro": "Foreign"
+  }
+ },
+ "portugal/ine_foreign_residents": {
+  "residence_permit_citizenship_country": {
+   "Brasil": "Brazil",
+   "Guiné Bissau": "Guinea-Bissau",
+   "Moldávia (República da)": "Moldova",
+   "Outros países": "Other countries",
+   "Reino Unido da Grã-Bretanha e Irlanda do Norte": "United Kingdom",
+   "Roménia": "Romania",
+   "São Tomé e Príncipe": "São Tomé and Príncipe",
+   "Ucrânia": "Ukraine"
   }
  },
  "romania/ins_census2002_timeline": {
