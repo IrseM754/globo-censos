@@ -1,0 +1,40 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,ქართველი,3224564.0,0.8682644533744915,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,აზერბაიჯანელი,233024.0,0.0627453683608505,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,სომეხი,168102.0,0.04526410117496777,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,რუსი,26453.0,0.007122885321896363,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,ოსი,14385.0,0.003873386963878546,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,იეზიდი,12174.0,0.0032780405212552953,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,უკრაინელი,6034.0,0.0016247491790089084,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,ქისტი,5697.0,0.0015340066411690008,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,ბერძენი,5544.0,0.001492808990458301,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,ასირიელი,2377.0,0.0006400445473159057,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,სხვა,14346.0,0.0038628856019326816,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,უარი პასუხზე,591.0,0.00015913602333348772,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,culture,ethnicity,არ არის მითითებული,513.0,0.00013813329944175836,georgia/geostat_census2014_timeline
+GE12,NUTS0,GEADM2024,2014,culture,ethnicity,no data,,,georgia/geostat_census2014_timeline
+GE48,NUTS0,GEADM2024,2014,culture,ethnicity,no data,,,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,ქართული,3254852.0,0.8764199726210645,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,აფხაზური,272.0,7.324026793013309e-05,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,ოსური,5698.0,0.0015342759068599204,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,აზერბაიჯანული,231436.0,0.062317774443670156,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,რუსული,45920.0,0.012364680527028351,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,სომხური,144812.0,0.03899290323345012,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,სხვა,30742.0,0.008277765870250557,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,language,mother_tongue,არ არის მითითებული,72.0,1.9387129746211702e-05,georgia/geostat_census2014_timeline
+GE12,NUTS0,GEADM2024,2014,language,mother_tongue,no data,,,georgia/geostat_census2014_timeline
+GE48,NUTS0,GEADM2024,2014,language,mother_tongue,no data,,,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,მართლმადიდებელი,3097573.0,0.8340701340189197,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,მუსლიმური,398677.0,0.10735003785875614,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,სომხური-სამოციქულო,109041.0,0.02936100020356486,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,კათოლიკური,19195.0,0.005168554937201856,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,იეჰოვას მოწმე,12395.0,0.003337548238948528,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,იეზიდური,8591.0,0.002313261550690343,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,პროტესტანტული,2520.0,0.0006785495411174095,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,იუდეური,1417.0,0.00038154948403308305,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,სხვა,1429.0,0.00038478067232411835,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,არცერთი,19080.0,0.005137589382746101,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,უარი პასუხზე,9635.0,0.002594374932010413,georgia/geostat_census2014_timeline
+GE,NUTS0,GEADM2024,2014,religion,religion,არ არის მითითებული,34251.0,0.009222619179687457,georgia/geostat_census2014_timeline
+GE12,NUTS0,GEADM2024,2014,religion,religion,no data,,,georgia/geostat_census2014_timeline
+GE48,NUTS0,GEADM2024,2014,religion,religion,no data,,,georgia/geostat_census2014_timeline

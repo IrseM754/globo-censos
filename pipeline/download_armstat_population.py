@@ -161,6 +161,8 @@ def parse(year: int, data: list[tuple[str, object]], units: dict[str, str]) -> p
     # each published figure is rounded to 0.1 thousand: the sum may differ by up to 0.05 per unit
     if abs(sum(r["population"] for r in rows) - total * 1000) > 50 * (len(rows) + 1):
         raise SystemExit(f"units add up to {sum(r['population'] for r in rows)}, national {total * 1000:.0f}")
+    # Armenia as a whole (AMADM2024, the "Countries" level): the published national figure, not the sum of the marzes
+    rows.append({"region_id": "AM", "level": "NUTS0", "boundary_version": "AMADM2024", "population": round(total * 1000)})
     df = pd.DataFrame(rows)
     df["year"] = year
     df["source_id"] = SOURCE_ID
@@ -185,7 +187,7 @@ def main(argv: list[str]) -> int:
     df = parse(year, data, catalog())
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
-    print(f"{OUT.relative_to(schema.ROOT)}: {len(df)} units, 1/{month}/{year}, total {df['population'].sum()}")
+    print(f"{OUT.relative_to(schema.ROOT)}: {len(df)} units, 1/{month}/{year}, total {df.loc[df['level'] != 'NUTS0', 'population'].sum()}")
     return 0
 
 

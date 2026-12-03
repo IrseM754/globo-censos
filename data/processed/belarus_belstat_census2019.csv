@@ -1,4 +1,40 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,белорусы,7990719.0,0.8488622551189012,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,русские,706992.0,0.07510448352282469,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,поляки,287693.0,0.030561921744704332,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,украинцы,159656.0,0.01696042023293064,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,евреи,13705.0,0.0014558961723475123,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,армяне,9392.0,0.000997721769477405,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,татары,8445.0,0.0008971209905490508,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,цыгане,6848.0,0.000727470046569556,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,азербайджанцы,6001.0,0.0006374923699567619,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,литовцы,5287.0,0.0005616434194236627,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,туркмены,5231.0,0.0005556944821269491,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,немцы,3058.0,0.000324854468809828,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,грузины,2730.0,0.00029001069321479085,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,молдаване,2407.0,0.0002556980727355317,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,китайцы,1788.0,0.00018994106940221466,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,латыши,1534.0,0.000162958389520692,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,узбеки,1441.0,0.0001530789043672211,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,казахи,1068.0,0.00011345473273018191,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,арабы,1037.0,0.00011016157101235828,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,таджики,1013.0,0.00010761202645662385,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,чуваши,664.0,7.053739937531909e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,вьетнамцы,482.0,5.12033531609997e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,болгары,466.0,4.9503656790510084e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,мордва,426.0,4.5254415864286045e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,греки,422.0,4.482949177166364e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,корейцы,400.0,4.2492409262240416e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,афганцы,368.0,3.9093016521261186e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,башкиры,339.0,3.6012316849748756e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,турки,327.0,3.473754457188154e-05,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,culture,ethnicity,Not published (other nationalities or not stated),193507.0,0.02055644659777089,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,mother_tongue,белорусский,5094928.0,0.5412394143441202,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,mother_tongue,русский,3983765.0,0.42319943196147297,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,mother_tongue,Not published (other languages or not stated),334753.0,0.03556115369440691,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,language_at_home,белорусский,2447764.0,0.26002847416344665,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,language_at_home,русский,6718557.0,0.7137191842392254,belarus/belstat_census2019
+BY,NUTS0,BYADM2019,2019,language,language_at_home,Not published (other languages or not stated),247125.0,0.026252341597327908,belarus/belstat_census2019
 BY-BR,oblast,BYOBL2005,2019,culture,ethnicity,белорусы,1171835.0,0.8692396420186705,belarus/belstat_census2019
 BY-BR,oblast,BYOBL2005,2019,culture,ethnicity,русские,97936.0,0.07264662139357547,belarus/belstat_census2019
 BY-BR,oblast,BYOBL2005,2019,culture,ethnicity,поляки,14893.0,0.01104727712398423,belarus/belstat_census2019

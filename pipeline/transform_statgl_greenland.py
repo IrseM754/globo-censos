@@ -15,6 +15,8 @@ Labels are already English (Statistics Greenland's English edition), so `categor
 
 Geography: Statistics Greenland municipality label -> GLMUN2018 unit (STATGL_NAMES of
 transform_boundaries_greenland_municipalities.py); "Outside municipalities" (National Park and Pituffik) -> GL-UO.
+The published "Total" unit (Greenland as a whole; checked to equal the sum of the six units) -> "GL" at level NUTS0
+on the whole-country polygon GLADM2026, drawn at the Countries level.
 Year = the reference year of the extract (population on 1 January).
 
 Writes data/processed/greenland_statgl_register.csv.
@@ -30,7 +32,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_greenland_municipalities import (  # noqa: E402
-    BOUNDARY_VERSION, LEVEL, STATGL_NAMES)
+    BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, STATGL_NAMES)
 
 RAW = schema.RAW_DIR / "greenland" / "statgl_bexst8g"
 OUT = schema.PROCESSED_DIR / "greenland_statgl_register.csv"
@@ -82,13 +84,16 @@ def transform(ds: dict, source_id: str = SOURCE_ID) -> tuple[pd.DataFrame, float
     if set(names.values()) != set(rid):
         raise ValueError(f"units {sorted(names.values())} != {sorted(rid)}")
     rows, sums = [], 0.0
-    for u, name in names.items():
+    targets = [(units[0][0], COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, "Greenland")] + [
+        (u, rid[name], LEVEL, BOUNDARY_VERSION, name) for u, name in names.items()]
+    for u, code, level, version, name in targets:
         total = val[u, places[0][0]]
         items = [(pname, val[u, p]) for p, pname in places[1:] if val[u, p] > 0]
         if total <= 0 or sum(v for _, v in items) != total:
             raise ValueError(f"{name}: categories add up to {sum(v for _, v in items)}, total {total}")
-        sums += total
-        rows += [{"region_id": rid[name], "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": year,
+        if code != COUNTRY_ID:
+            sums += total
+        rows += [{"region_id": code, "level": level, "boundary_version": version, "year": year,
                   "layer": LAYER, "variable": VARIABLE, "category": pname, "value": v, "share": v / total,
                   "source_id": source_id} for pname, v in items]
     country = val[units[0][0], places[0][0]]

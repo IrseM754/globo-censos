@@ -5,6 +5,7 @@ Usage:  .venv\\Scripts\\python.exe pipeline/transform_boundaries_greenland_munic
 Reads   data/raw/greenland/geoboundaries_adm1/geoBoundaries-GRL-ADM1.geojson   (6 units, Wikipedia via geoBoundaries)
 Writes  data/boundaries/GLMUN2018.geojson       (region_id, level, boundary_version, name, name_en, country)
         data/boundaries/GLMUN2018.regions.csv   (catalog for validate.py)
+        data/boundaries/GLADM2026.geojson + .regions.csv   (country level, see below)
 
 region_id = ISO 3166-2 code (geoBoundaries `shapeISO`: GL-KU, GL-SM, ...; GL-UO = the National Park, outside the
 municipalities); level = kommune (the only level, drawn with the first-level regions of the countries outside NUTS); boundary_version GLMUN2018 (the five municipalities in force since
@@ -13,6 +14,10 @@ tables). name = the unit's label in the Statistics Greenland tables (BEXST8G: "K
 "Outside municipalities"); name_en = the geoBoundaries `shapeName` (English, as published there), shown on the map.
 Statistics Greenland's "Outside municipalities" also includes Pituffik, an enclave inside Avannaata that is not a
 separate polygon here; its few residents are drawn on the National Park (QUESTIONS.md Q37).
+
+Country level (GLADM2026, level NUTS0; as Moldova's MDADM2024 and Armenia's AMADM2024): the whole of Greenland as one
+unit "GL" = the union of the six units, for the "Total" line that Statistics Greenland publishes in the same tables
+(drawn at the Countries level). name = the official Greenlandic name, name_en = "Greenland".
 
 Coordinates are snapped to a 5-decimal grid with shapely.set_precision; the result must be a valid coverage
 (no gaps or overlaps; checked) for the shared-border simplification of build_dev_geojson.py.
@@ -35,6 +40,8 @@ RAW_GEO = schema.RAW_DIR / "greenland" / "geoboundaries_adm1" / "geoBoundaries-G
 BOUNDARY_VERSION = "GLMUN2018"
 LEVEL = "kommune"
 GRID = 1e-5
+COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID = "GLADM2026", "NUTS0", "GL"
+COUNTRY_NAME, COUNTRY_NAME_EN = "Kalaallit Nunaat", "Greenland"
 # ISO 3166-2 -> label of the unit in the Statistics Greenland tables (BEXST8G, district dimension).
 STATGL_NAMES = {
     "GL-KU": "Kommune Kujalleq",
@@ -79,7 +86,26 @@ def main() -> int:
         w.writerow(["boundary_version", "level", "region_id", "name", "name_en", "country"])
         w.writerows(catalog)
     print(f"Saved: {cat_path}")
+    write_country(g)
     return 0
+
+
+def write_country(g) -> None:
+    """GLADM2026: the whole country as one unit "GL" (union of the five municipalities and the area outside them, snapped to the same grid)."""
+    geom = shapely.set_precision(shapely.union_all(g.geometry.values), GRID)
+    feature = {"type": "Feature", "geometry": mapping(geom),
+               "properties": {"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION,
+                              "name": COUNTRY_NAME, "name_en": COUNTRY_NAME_EN, "country": COUNTRY_ID}}
+    geo_path = schema.BOUNDARIES_DIR / f"{COUNTRY_VERSION}.geojson"
+    geo_path.write_text(json.dumps({"type": "FeatureCollection", "features": [feature]},
+                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Saved: {geo_path} (1 feature, {geo_path.stat().st_size / 1e6:.2f} MB)")
+    cat_path = schema.BOUNDARIES_DIR / f"{COUNTRY_VERSION}.regions.csv"
+    with cat_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["boundary_version", "level", "region_id", "name", "name_en", "country"])
+        w.writerow((COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID, COUNTRY_NAME, COUNTRY_NAME_EN, COUNTRY_ID))
+    print(f"Saved: {cat_path}")
 
 
 if __name__ == "__main__":

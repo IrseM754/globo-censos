@@ -114,7 +114,9 @@ def parse(ds: dict) -> pd.DataFrame:
     if sum(by_label.values()) != total:
         raise SystemExit(f"municipalities add up to {sum(by_label.values())}, Greenland total {total}")
     df = pd.DataFrame([{"region_id": names[n], "level": LEVEL, "boundary_version": BOUNDARY_VERSION,
-                        "population": v} for n, v in by_label.items()])
+                        "population": v} for n, v in by_label.items()]
+                      # Greenland as a whole (GLADM2026, the "Countries" level): the published total, not a sum
+                      + [{"region_id": "GL", "level": "NUTS0", "boundary_version": "GLADM2026", "population": total}])
     df["year"] = year
     df["source_id"] = SOURCE_ID
     return df[POP_COLUMNS].sort_values("region_id").reset_index(drop=True)
@@ -133,7 +135,7 @@ def main(argv: list[str]) -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
     print(f"{OUT.relative_to(schema.ROOT)}: {len(df)} municipalities, 1 Jan {df['year'].iloc[0]}, "
-          f"total {df['population'].sum()}")
+          f"total {df.loc[df['level'] != 'NUTS0', 'population'].sum()}")
     return 0
 
 

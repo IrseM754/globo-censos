@@ -31,15 +31,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AL | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
 | AL | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AM | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2011_timeline` |
-| AM | Country of birth | **main** | `place_of_birth` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
+| AM | Country of birth | **main** | `place_of_birth` | 2022 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2022` |
 | AM | Country of birth | *variant* | `country_of_birth_group` | 2024 | survey (ILCS) | NUTS0 (1) | `armenia/armstat_ilcs2024` |
 | AM | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
-| AM | Ethnicity | **main** | `ethnicity` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
+| AM | Ethnicity | **main** | `ethnicity` | 2022 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2022` |
 | AM | Nationality | **main** | `citizenship_country` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
-| AM | Nationality | **main** | `citizenship_country` | 2022 | census | marz (10) | `armenia/armstat_census2022` |
+| AM | Nationality | **main** | `citizenship_country` | 2022 | census | NUTS0 (1), marz (10) | `armenia/armstat_census2022` |
 | AM | Language | **main** | `mother_tongue` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
 | AM | Religion | **main** | `religion` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
-| AM | Religion | **main** | `religion` | 2022 | census | marz (11) | `armenia/armstat_census2022` |
+| AM | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2022` |
 | AT | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
 | AT | Country of birth | **main** | `country_of_birth` | 2011–2021 | register-based census or annual register-based statistics (Statistik Austria), 31 Oct | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_bevstand_timeline` |
 | AT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
@@ -75,12 +75,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BG | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2001_timeline` |
 | BG | Religion | **main** | `religion` | 2011 | census , persons who answered the voluntary question | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2011_timeline` |
 | BG | Religion | **main** | `religion` | 2021 | census | LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2021` |
-| BY | Ethnicity | **main** | `ethnicity` | 1999–2009 | census | oblast (7) | `belarus/belstat_census2009_timeline` |
-| BY | Ethnicity | **main** | `ethnicity` | 2019 | census | oblast (7) | `belarus/belstat_census2019` |
-| BY | Language | **main** | `mother_tongue` | 2009 | census | oblast (7) | `belarus/belstat_census2009_timeline` |
-| BY | Language | **main** | `mother_tongue` | 2019 | census | oblast (7) | `belarus/belstat_census2019` |
-| BY | Language | *variant* | `language_at_home` | 2009 | census | oblast (7) | `belarus/belstat_census2009_timeline` |
-| BY | Language | *variant* | `language_at_home` | 2019 | census | oblast (7) | `belarus/belstat_census2019` |
+| BY | Ethnicity | **main** | `ethnicity` | 1999–2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
+| BY | Ethnicity | **main** | `ethnicity` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
+| BY | Language | **main** | `mother_tongue` | 2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
+| BY | Language | **main** | `mother_tongue` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
+| BY | Language | *variant* | `language_at_home` | 2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
+| BY | Language | *variant* | `language_at_home` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
 | CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
 | CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
 | CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
@@ -232,21 +232,21 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2008–2018 | census (INSEE RP ), 1 Jan | NUTS0 (1), NUTS2 (6), NUTS3 (51) | `france/insee_rp_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
 | GE | Ethnicity | **main** | `ethnicity` | 2002 | census | municipality (56), region (7) | `georgia/geostat_census2002_timeline` |
-| GE | Ethnicity | **main** | `ethnicity` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
-| GE | Ethnicity | **main** | `ethnicity` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Ethnicity | **main** | `ethnicity` | 2014 | census | NUTS0 (1), region (11) | `georgia/geostat_census2014_timeline` |
+| GE | Ethnicity | **main** | `ethnicity` | 2024 | census | NUTS0 (1), municipality (63), region (11) | `georgia/geostat_census2024` |
 | GE | Nationality | **main** | `citizenship_country` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
-| GE | Language | **main** | `mother_tongue` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
-| GE | Language | **main** | `mother_tongue` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Language | **main** | `mother_tongue` | 2014 | census | NUTS0 (1), region (11) | `georgia/geostat_census2014_timeline` |
+| GE | Language | **main** | `mother_tongue` | 2024 | census | NUTS0 (1), municipality (63), region (11) | `georgia/geostat_census2024` |
 | GE | Religion | **main** | `religion` | 2002 | census | region (7) | `georgia/geostat_census2002_timeline` |
-| GE | Religion | **main** | `religion` | 2014 | census | region (11) | `georgia/geostat_census2014_timeline` |
-| GE | Religion | **main** | `religion` | 2024 | census | municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Religion | **main** | `religion` | 2014 | census | NUTS0 (1), region (11) | `georgia/geostat_census2014_timeline` |
+| GE | Religion | **main** | `religion` | 2024 | census | NUTS0 (1), municipality (63), region (11) | `georgia/geostat_census2024` |
 | GG | Country of birth | **main** | `country_of_birth` | 2023 | population register, 31 Mar | island (1) | `guernsey/ecensus` |
 | GI | Country of birth | **main** | `country_of_birth` | 2022 | census | country (1) | `gibraltar/census2022` |
 | GI | Nationality | **main** | `citizenship_country` | 2022 | census | country (1) | `gibraltar/census2022` |
 | GI | Language | **main** | `main_language` | 2022 | census | country (1) | `gibraltar/census2022` |
 | GI | Religion | **main** | `religion` | 2022 | census | country (1) | `gibraltar/census2022` |
-| GL | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | kommune (6) | `greenland/statgl_bexst8g` |
-| GL | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register, 1 Jan | kommune (6) | `greenland/statgl_bexst8g_timeline` |
+| GL | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), kommune (6) | `greenland/statgl_bexst8g` |
+| GL | Country of birth | **main** | `country_of_birth` | 2006–2021 | population register, 1 Jan | NUTS0 (1), kommune (6) | `greenland/statgl_bexst8g_timeline` |
 | HR | Country of birth | **main** | `country_of_birth` | 2001 | census | NUTS0 (1), NUTS3 (21) | `hrvatska/dzs_census2001_timeline` |
 | HR | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (4), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
 | HR | Country of birth | *variant* | `country_of_birth_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
@@ -365,17 +365,17 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LV | Language | **main** | `language_at_home` | 2011 | census | NUTS0 (1), NUTS2 (1) | `latvija/csp_census2011` |
 | MC | Nationality | **main** | `citizenship_country` | 2025 | register-based census | country (1) | `monaco/imsee_census2025` |
 | MD | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
-| MD | Ethnicity | **main** | `ethnicity` | 2004 | census | raion (35) | `moldova/bns_census2004_timeline` |
-| MD | Ethnicity | **main** | `ethnicity` | 2014 | census | raion (35) | `moldova/bns_census2014_timeline` |
-| MD | Ethnicity | **main** | `ethnicity` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
+| MD | Ethnicity | **main** | `ethnicity` | 2004 | census | NUTS0 (1), raion (35) | `moldova/bns_census2004_timeline` |
+| MD | Ethnicity | **main** | `ethnicity` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
+| MD | Ethnicity | **main** | `ethnicity` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |
 | MD | Nationality | **main** | `citizenship_country` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
-| MD | Language | **main** | `mother_tongue` | 2014 | census | raion (35) | `moldova/bns_census2014_timeline` |
-| MD | Language | **main** | `mother_tongue` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
-| MD | Language | *variant* | `language_usually_spoken` | 2014 | census | raion (35) | `moldova/bns_census2014_timeline` |
-| MD | Language | *variant* | `language_usually_spoken` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
-| MD | Religion | **main** | `religion` | 2004 | census | raion (35) | `moldova/bns_census2004_timeline` |
-| MD | Religion | **main** | `religion` | 2014 | census | raion (35) | `moldova/bns_census2014_timeline` |
-| MD | Religion | **main** | `religion` | 2024 | census | raion (35) | `moldova/bns_rpl2024` |
+| MD | Language | **main** | `mother_tongue` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
+| MD | Language | **main** | `mother_tongue` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |
+| MD | Language | *variant* | `language_usually_spoken` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
+| MD | Language | *variant* | `language_usually_spoken` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |
+| MD | Religion | **main** | `religion` | 2004 | census | NUTS0 (1), raion (35) | `moldova/bns_census2004_timeline` |
+| MD | Religion | **main** | `religion` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
+| MD | Religion | **main** | `religion` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |
 | ME | Ethnicity | **main** | `ethnicity` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |

@@ -1,0 +1,51 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MD,NUTS0,MDADM2024,2014,religion,religion,Ortodoxă,2528152.0,0.9013659079556803,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Creștină de rit vechi,2535.0,0.0009038074358929563,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Catolică,2745.0,0.0009786790578012487,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Evanghelică de Confesiune Augustană (Luterană),2291.0,0.0008168137418661787,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Creștină Evanghelic Baptistă,25380.0,0.009048770304916463,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Creștină după Evanghelie,4812.0,0.0017156297362985824,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Adventistă de Ziua a șaptea,9063.0,0.0032312452826421556,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Penticostală (Biserica lui Dumnezeu Apostolică),10049.0,0.003582785374078232,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Martorii lui Iehova,17341.0,0.006182613311960457,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Iudaism,584.0,0.00020821441521163178,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Islam,2009.0,0.0007162718495893291,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Alte grupări religioase,856.0,0.0003051909921595151,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Agnostic,427.0,0.0001522389645468609,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Ateu,5515.0,0.001966271403924913,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,religion,religion,Populația care nu a declarat religia,193042.0,0.0688255601734312,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Moldoveni,2068058.0,0.7373278888591384,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Români,192800.0,0.06873927954247021,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Ucraineni,181035.0,0.06454468605794136,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Ruși,111726.0,0.03983384204440885,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Găgăuzi,126010.0,0.04492653846030431,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Bulgari,51867.0,0.018492221016749494,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Romi,9323.0,0.003323943481195279,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Alte etnii,13900.0,0.004955788307263153,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,ethnicity,Populația care nu a declarat etnia,50082.0,0.01785581223052901,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Moldovenească,1544726.0,0.5507435286852793,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Română,639339.0,0.22794451371059837,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Ucraineană,107252.0,0.03823871996622933,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Rusă,263523.0,0.09395425914351856,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Găgăuză,114532.0,0.040834269525716796,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Bulgară,41756.0,0.014887330687631671,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Romani,7574.0,0.0027003698301590736,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Alte limbi,4613.0,0.001644679961252153,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,mother_tongue,Populația care nu a declarat limba maternă,81486.0,0.02905232848961477,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Moldovenească,1486570.0,0.5300090808581429,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Română,652394.0,0.23259903287256387,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Ucraineană,73802.0,0.02631274019083707,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Rusă,394133.0,0.14052084265514736,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Găgăuză,74167.0,0.026442874200344336,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Bulgară,26577.0,0.009475538549793728,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Romani,5764.0,0.0020550477556161737,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Alte limbi,6970.0,0.0024850247842895094,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Populația care nu a declarat limba vorbită de obicei,84424.0,0.03009981813326507,moldova/bns_census2014_timeline
+MD-BD,NUTS0,MDADM2024,2014,religion,religion,no data,,,moldova/bns_census2014_timeline
+MD-BD,NUTS0,MDADM2024,2014,culture,ethnicity,no data,,,moldova/bns_census2014_timeline
+MD-BD,NUTS0,MDADM2024,2014,language,mother_tongue,no data,,,moldova/bns_census2014_timeline
+MD-BD,NUTS0,MDADM2024,2014,language,language_usually_spoken,no data,,,moldova/bns_census2014_timeline
+MD-SN,NUTS0,MDADM2024,2014,religion,religion,no data,,,moldova/bns_census2014_timeline
+MD-SN,NUTS0,MDADM2024,2014,culture,ethnicity,no data,,,moldova/bns_census2014_timeline
+MD-SN,NUTS0,MDADM2024,2014,language,mother_tongue,no data,,,moldova/bns_census2014_timeline
+MD-SN,NUTS0,MDADM2024,2014,language,language_usually_spoken,no data,,,moldova/bns_census2014_timeline

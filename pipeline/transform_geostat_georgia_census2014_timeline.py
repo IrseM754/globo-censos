@@ -20,11 +20,15 @@ goes to the labels_en.json sidecar for build_categories.py (both editions must h
 normalised in EN_FIXES (demonym spelling, capitalisation, apostrophe; QUESTIONS.md Q34).
 
 Geography: Geostat region label (en) -> COD-AB P-code of data/boundaries/GEADM2019
-(transform_boundaries_georgia_regions.CENSUS_NAMES). The GEORGIA row is only used as a check (the 11 regions add up
-to it). Abkhazia and the Provisional Administration (Tskhinvali region), not enumerated by the 2014 census, get an
-explicit "no data" row in every mode. Year 2014 (census day 5 November 2014).
+(transform_boundaries_georgia_regions.CENSUS_NAMES). Abkhazia and the Provisional Administration (Tskhinvali region),
+not enumerated by the 2014 census, get an explicit "no data" row in every mode. The published GEORGIA row (the
+enumerated territory, without suppressed cells; the 11 regions are checked to add up to it) -> "GE" at level NUTS0
+on GEADM2024 (drawn at the Countries level), with Abkhazia and the Tskhinvali region as "no data" there too; these
+rows go to georgia_geostat_census2014_timeline_country.csv (their "no data" rows would repeat the keys of the region
+level). Year 2014 (census day 5 November 2014).
 
-Writes data/processed/georgia_geostat_census2014_timeline.csv and georgia_geostat_census2014_timeline.labels_en.json.
+Writes data/processed/georgia_geostat_census2014_timeline.csv, georgia_geostat_census2014_timeline_country.csv and
+georgia_geostat_census2014_timeline.labels_en.json.
 """
 from __future__ import annotations
 
@@ -37,10 +41,11 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_georgia_regions import (  # noqa: E402
-    BOUNDARY_VERSION, CENSUS_NAMES, LEVEL, NOT_ENUMERATED)
+    BOUNDARY_VERSION, CENSUS_NAMES, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, NOT_ENUMERATED)
 
 RAW = schema.RAW_DIR / "georgia" / "geostat_census2014_timeline"
 OUT = schema.PROCESSED_DIR / "georgia_geostat_census2014_timeline.csv"
+OUT_COUNTRY = schema.PROCESSED_DIR / "georgia_geostat_census2014_timeline_country.csv"
 LABELS = OUT.with_name("georgia_geostat_census2014_timeline.labels_en.json")
 SOURCE_ID = "georgia/geostat_census2014_timeline"
 YEAR = 2014
@@ -90,8 +95,9 @@ def cube(ds: dict, fixed_dim: str) -> tuple[list[tuple[str, str]], list[tuple[st
     return labels(ds, "Regions"), labels(ds, ids[2]), cells
 
 
-def row(rid: str, layer: str, variable: str, category: str, value, share) -> dict:
-    return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR, "layer": layer,
+def row(rid: str, layer: str, variable: str, category: str, value, share,
+        level: str = LEVEL, version: str = BOUNDARY_VERSION) -> dict:
+    return {"region_id": rid, "level": level, "boundary_version": version, "year": YEAR, "layer": layer,
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
 
 
@@ -146,6 +152,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             if name == COUNTRY_LABEL:
                 if hidden:
                     raise ValueError(f"table {tid}: suppressed cells in the country row")
+                out += [row(COUNTRY_ID, layer, variable, cat, v, v / total, COUNTRY_LEVEL, COUNTRY_VERSION)
+                        for cat, v in items]
                 continue
             sums = (sums or 0) + total
             out += [row(pcode[name], layer, variable, cat, v, v / total) for cat, v in items]
@@ -153,6 +161,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
         if sums != country_total:
             raise ValueError(f"table {tid}: regions add up to {sums}, Georgia {country_total}")
         out += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None) for code in sorted(NOT_ENUMERATED)]
+        out += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None, COUNTRY_LEVEL, COUNTRY_VERSION)
+                for code in sorted(NOT_ENUMERATED)]
         print(f"table {tid} ({variable}): Georgia {country_total:.0f}, {len(cats_ka) - 1} categories")
 
     return pd.DataFrame(out, columns=schema.COLUMNS), sidecar
@@ -164,9 +174,12 @@ def main() -> int:
         return 1
     df, sidecar = transform()
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(OUT, index=False)
+    country = df["level"] == COUNTRY_LEVEL
+    df[~country].to_csv(OUT, index=False)
+    df[country].to_csv(OUT_COUNTRY, index=False)
+    print(f"Saved: {OUT_COUNTRY} ({int(country.sum())} rows)")
     LABELS.write_text(json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions)")
+    print(f"Saved: {OUT} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {LABELS}")
     return 0
 

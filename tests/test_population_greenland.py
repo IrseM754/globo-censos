@@ -25,8 +25,8 @@ def _ds(sermersooq: int = 20) -> dict:
 def test_parse_municipalities():
     df = gl.parse(_ds())
     got = dict(zip(df["region_id"], df["population"]))
-    assert got == {"GL-KU": 10, "GL-SM": 20, "GL-QE": 10, "GL-QT": 10, "GL-AV": 19, "GL-UO": 1}
-    assert set(df["year"]) == {2026} and set(df["boundary_version"]) == {"GLMUN2018"}
+    assert got == {"GL-KU": 10, "GL-SM": 20, "GL-QE": 10, "GL-QT": 10, "GL-AV": 19, "GL-UO": 1, "GL": 70}   # GL = published Greenland total
+    assert set(df["year"]) == {2026} and set(df["boundary_version"]) == {"GLMUN2018", "GLADM2026"}
 
 
 def test_municipalities_must_add_up_to_the_total():

@@ -12,8 +12,8 @@ data/raw/belarus/belstat_census2009_timeline/SOURCE.md (RAR archives, one PDF in
                                                                                   language_at_home («язык, на
                                                                                   котором обычно разговаривают
                                                                                   дома»), 2009
-Citizenship is published for the Republic only (Volume III, table 6.1) and there is no country-level geometry
-for Belarus, so it is not part of this source.
+Citizenship is published for the Republic only (Volume III, table 6.1); it is not part of this source (the 2019
+census, the newest source, has no citizenship mode either).
 
 Text is extracted with xpdf `pdftotext -table` (as in transform_belstat_belarus.py). Both PDFs use fonts whose
 Cyrillic glyphs come out shifted into U+023A-U+0279 (the windows-1251 code plus 0x17A) and, in the bulletin,
@@ -38,7 +38,8 @@ Partitions (rule 3: categories as published, gaps never estimated), as for the 2
 as the bulletin's column headings («белорусский», «русский»).
 
 Geography: 6 oblasts + Minsk city -> data/boundaries/BYOBL2005 (ISO 3166-2 codes), the layer of the 2019 census;
-the Republic line is only used as a check (no country-level geometry for Belarus). Years 2009 (census of
+the Republic line / page of the same tables (published, checked to equal the sum of the regions) -> the whole
+country "BY" at level NUTS0 on data/boundaries/BYADM2019, as for the 2019 census. Years 2009 (census of
 14 October 2009) and 1999 (ethnicity only; set INCLUDE_1999 = False to leave it out). Volume III gives no note on
 boundary changes of the oblasts or Minsk city between 1999 and 2009; the units are matched by name.
 
@@ -76,6 +77,7 @@ LANGUAGE_PAGE = 25
 OUT = schema.PROCESSED_DIR / "belarus_belstat_census2009_timeline.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "belarus_belstat_census2009_timeline.labels_en.json"
 BOUNDARY_VERSION = "BYOBL2005"
+COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION = "BY", "NUTS0", "BYADM2019"   # the Republic line (2019 transform)
 LEVEL = "oblast"
 YEAR = 2009
 YEAR_1999 = 1999
@@ -274,7 +276,8 @@ def rows_for(code: str, year: int, variable: str, layer: str, items: list[tuple[
     if listed > total:
         raise ValueError(f"{code} {year} {variable}: listed {listed} > total {total}")
     items = items + [(residual, total - listed)]
-    return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": year,
+    level, version = (COUNTRY_LEVEL, COUNTRY_VERSION) if code == COUNTRY_ID else (LEVEL, BOUNDARY_VERSION)
+    return [{"region_id": code, "level": level, "boundary_version": version, "year": year,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
              "share": v / total, "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
@@ -317,7 +320,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     language = parse_language(lang_text, region_totals)
 
     rows: list[dict] = []
-    for i, (code, _) in enumerate(REGIONS):
+    for i, (code, _) in enumerate([(COUNTRY_ID, REPUBLIC), *REGIONS], start=-1):
         rows += rows_for(code, YEAR, "ethnicity", "culture",
                          [(nat, vals[i + 1]) for nat, vals in nationalities.items()], totals[i + 1],
                          RESIDUAL_NATIONALITY)
@@ -331,7 +334,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
         v2009 = {label: {REPUBLIC: vals[0], **{name: vals[i + 1] for i, (_, name) in enumerate(REGIONS)}}
                  for label, vals in [(TOTAL, totals), *nationalities.items()]}
         y1999 = parse_1999(dyn_pages, v2009)
-        for code, name in REGIONS:
+        for code, name in [(COUNTRY_ID, REPUBLIC), *REGIONS]:
             rows += rows_for(code, YEAR_1999, "ethnicity", "culture",
                              [(nat, y1999[nat][name]) for nat in nationalities], y1999[TOTAL][name],
                              RESIDUAL_NATIONALITY)

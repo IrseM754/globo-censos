@@ -30,9 +30,12 @@ data/boundaries/MDRAI2020 through a diacritic-folded match plus explicit spellin
 must be found exactly once. Bender and the Left Bank of the Dniester (not enumerated, footnote of table 7) get an
 explicit "no data" row in every mode, as in 2014. Every unit row must add up to its published total, and the units
 to the published national total. Shares are over the unit's census population. Zero cells are left out.
+The published national row ("Republica Moldova", the enumerated territory) -> the whole country "MD" at level NUTS0
+on MDADM2024 (drawn at the Countries level), with Bender and the Left Bank as "no data" there too; these rows are
+written to a separate <name>_country.csv (their "no data" rows would repeat the keys of the raion level).
 
-Writes <out-dir>/moldova_bns_census2004_timeline.csv and moldova_bns_census2004_timeline.labels_en.json
-(default out-dir: data/processed).
+Writes <out-dir>/moldova_bns_census2004_timeline.csv, moldova_bns_census2004_timeline_country.csv and
+moldova_bns_census2004_timeline.labels_en.json (default out-dir: data/processed).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/transform_bns_moldova_census2004_timeline.py [--out-dir DIR]
 """
@@ -50,7 +53,7 @@ import xlrd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_moldova_raions import (  # noqa: E402
-    BNS_NAMES, BOUNDARY_VERSION, LEVEL, NOT_ENUMERATED)
+    BNS_NAMES, BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, NOT_ENUMERATED)
 
 RAW = schema.RAW_DIR / "moldova" / "bns_census2004_timeline"
 WB_NAT = RAW / "7_Populatia_pe_nation_localit_ro.xls"
@@ -134,14 +137,15 @@ def unit_rows(sheet: xlrd.sheet.Sheet, first_col_total: str) -> tuple[dict[str, 
     return units, total
 
 
-def rows_for(code: str, layer: str, variable: str, items: list[tuple[str, int]], total: int) -> list[dict]:
-    return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+def rows_for(code: str, layer: str, variable: str, items: list[tuple[str, int]], total: int,
+             level: str = LEVEL, version: str = BOUNDARY_VERSION) -> list[dict]:
+    return [{"region_id": code, "level": level, "boundary_version": version, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v), "share": v / total,
              "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
 
-def nodata(code: str, layer: str, variable: str) -> dict:
-    return {"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+def nodata(code: str, layer: str, variable: str, level: str = LEVEL, version: str = BOUNDARY_VERSION) -> dict:
+    return {"region_id": code, "level": level, "boundary_version": version, "year": YEAR,
             "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
             "share": None, "source_id": SOURCE_ID}
 
@@ -167,6 +171,8 @@ def parse(sheet, first_col_total, cats, first_col, layer, variable, totals) -> l
     if sum(sums) != nat_total or [num(v) for v in total[first_col:first_col + len(cats)]] != sums:
         raise ValueError(f"{variable}: units do not add up to the national row")
     totals["MD"] = nat_total
+    published = [num(v) for v in total[first_col:first_col + len(cats)]]   # the national row as printed
+    out += rows_for(COUNTRY_ID, layer, variable, list(zip(cats, published)), nat_total, COUNTRY_LEVEL, COUNTRY_VERSION)
     return out
 
 
@@ -191,6 +197,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
 
     for code in sorted(NOT_ENUMERATED):
         out += [nodata(code, "culture", "ethnicity"), nodata(code, "religion", "religion")]
+        out += [nodata(code, "culture", "ethnicity", COUNTRY_LEVEL, COUNTRY_VERSION),
+                nodata(code, "religion", "religion", COUNTRY_LEVEL, COUNTRY_VERSION)]
 
     labels = {"ethnicity": {c: en for c, (_, en) in zip(eth_cats, NATIONALITIES)},
               "religion": {c: en for c, (_, _, en) in zip(rel_cats, RELIGIONS)}}
@@ -208,10 +216,13 @@ def main() -> int:
     df, labels = transform()
     args.out_dir.mkdir(parents=True, exist_ok=True)
     out = args.out_dir / f"{NAME}.csv"
-    df.to_csv(out, index=False)
+    country = df["level"] == COUNTRY_LEVEL
+    df[~country].to_csv(out, index=False)
+    df[country].to_csv(args.out_dir / f"{NAME}_country.csv", index=False)
+    print(f"Saved: {args.out_dir / f'{NAME}_country.csv'} ({int(country.sum())} rows)")
     lab = args.out_dir / f"{NAME}.labels_en.json"
     lab.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(f"Saved: {out} ({len(df)} rows, {df['region_id'].nunique()} regions)")
+    print(f"Saved: {out} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {lab}")
     return 0
 

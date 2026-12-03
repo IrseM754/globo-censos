@@ -7,6 +7,11 @@ Writes  data/processed/greenland_statgl_register_timeline.csv
 Same categories, checks and geography as transform_statgl_greenland.py (place of birth by municipality, GLMUN2018),
 one block per year at 1 January. A year where a unit's places of birth do not add up exactly to its published total
 is left out whole (1 Jan 2001: Kommuneqarfik Sermersooq, 19 752 vs 19 753), never estimated.
+
+No year for the first position of the timeline (2000, QUESTIONS.md Q125): checked on 2026-12-03, every year of
+BEXST8G from 1990 to 2004 has places of birth adding up to one person less than the published total (1 Jan 2000:
+56 123 vs 56 124), so under the rule above none of them is used and the download script does not fetch them; the
+first year that adds up is 2005.
 """
 from __future__ import annotations
 

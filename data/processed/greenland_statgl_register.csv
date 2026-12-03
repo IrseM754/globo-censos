@@ -1,4 +1,13 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Greenland,49721.0,0.876295382446246,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Faroe Islands,206.0,0.0036305956996827635,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Denmark,3904.0,0.06880507578427916,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Nordics,322.0,0.0056750088121254845,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Rest of Europe,377.0,0.006644342615438844,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Africa,54.0,0.0009517095523440254,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,America,149.0,0.0026260133944307367,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Asia,2001.0,0.03526612618963694,greenland/statgl_bexst8g
+GL,NUTS0,GLADM2026,2026,culture,country_of_birth,Oceania,6.0,0.00010574550581600282,greenland/statgl_bexst8g
 GL-KU,kommune,GLMUN2018,2026,culture,country_of_birth,Greenland,5617.0,0.9224831663655773,greenland/statgl_bexst8g
 GL-KU,kommune,GLMUN2018,2026,culture,country_of_birth,Faroe Islands,20.0,0.003284611594678929,greenland/statgl_bexst8g
 GL-KU,kommune,GLMUN2018,2026,culture,country_of_birth,Denmark,256.0,0.042043028411890296,greenland/statgl_bexst8g

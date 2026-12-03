@@ -61,6 +61,13 @@ def test_units():
 def test_processed():
     df = schema.coerce(schema.read_table(PROCESSED))
     cat = pd.read_csv(CATALOG, dtype=str)
+    # The national tables -> "AM" on the whole-country polygon AMADM2024 (Countries level), as published.
+    am = df[df["region_id"] == tb.COUNTRY_ID]
+    assert set(am["level"]) == {"NUTS0"} and set(am["boundary_version"]) == {tb.COUNTRY_VERSION}
+    assert am.groupby("variable")["value"].sum().eq(2932731).all() and am["variable"].nunique() == 4
+    assert am.set_index(["variable", "category"]).loc[("ethnicity", "Եզդի"), "value"] == 31079
+    assert not am["category"].isin([ta.BIRTH_RA, ta.BIRTH_ABROAD]).any()
+    df = df[df["region_id"] != tb.COUNTRY_ID]
     assert set(df["region_id"]) == set(cat["region_id"])
     assert set(zip(df["layer"], df["variable"])) == {("culture", "ethnicity"), ("religion", "religion"),
                                                      ("culture", "place_of_birth"), ("culture", "citizenship_country")}

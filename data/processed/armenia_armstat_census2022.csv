@@ -528,3 +528,69 @@ AM11,marz,AMADM2023,2022,culture,citizenship_country,Ռուսաստան,716.0,0.
 AM11,marz,AMADM2023,2022,culture,citizenship_country,Վրաստան,113.0,0.0009831216286758308,armenia/armstat_census2022
 AM11,marz,AMADM2023,2022,culture,citizenship_country,Այլ,82.0,0.0007134156951452932,armenia/armstat_census2022
 AM11,marz,AMADM2023,2022,culture,citizenship_country,Քաղաքացիություն չունեցողներ,13.0,0.0001131024882547416,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Հայ,2875697.0,0.9805525975617948,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Եզդի,31079.0,0.010597289693463192,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Ռուս,14076.0,0.004799621922365195,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Ասորի,2755.0,0.0009393974421793202,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Ուկրաինացի,1005.0,0.0003426840034084272,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Քուրդ,1663.0,0.000567048256386283,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Հնդիկ,593.0,0.00020220061096636548,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Պարսիկ,434.0,0.00014798493281518147,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Հույն,364.0,0.00012411639526434577,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Վրացի,222.0,7.569736194693614e-05,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Այլ,4298.0,0.0014655282056213134,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,ethnicity,Հրաժարվել են պատասխանել,545.0,0.00018583361378864957,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Հայ առաքելական,2793042.0,0.9523689694008758,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Կաթոլիկ,17884.0,0.006098070365130658,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Ուղղափառ,6316.0,0.0021536240453011203,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Նեստորական,524.0,0.00017867305252339884,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Ավետարանական,15836.0,0.005399745152214779,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Եհովայի վկա,5282.0,0.0018010516477644897,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Մոլոկան,2000.0,0.0006819582157381635,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Շարֆադինական,14349.0,0.004892709218813454,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Հեթանոսական,2132.0,0.0007269674579768824,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Մահմեդական,515.0,0.0001756042405525771,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Հուդայական,118.0,4.023553472855165e-05,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Կրիշնյա գիտակցության կամ Հարե կրիշնյա,204.0,6.955973800529268e-05,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Այլ,7675.0,0.0026170146528952023,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Չունեն կրոնական դավանանք,17501.0,0.0059674753668168,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,religion,religion,Հրաժարվել են պատասխանել,49353.0,0.016828341910662792,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,ք. Երևան,952571.0,0.3248068097619591,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Արագածոտն,144661.0,0.049326378723449235,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Արարատ,221367.0,0.07548152217165502,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Արմավիր,242073.0,0.08254183557919223,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Գեղարքունիք,234073.0,0.07981400271623958,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Լոռի,227312.0,0.0775086429679367,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Կոտայք,219332.0,0.07478762968714144,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Շիրակ,253135.0,0.08631374647044,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Սյունիք,131574.0,0.04486398513876656,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Վայոց ձոր,53255.0,0.01815884238956795,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Տավուշ,123711.0,0.04218286641359197,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ծննդավայրը` ԼՂՀ,22309.0,0.0076069029174513445,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Վրաստան,26422.0,0.009009349988116878,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ադրբեջան,39077.0,0.013324440598200107,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ռուսաստան,21413.0,0.0073013856368006474,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ուկրաինա,2253.0,0.0007682259300290412,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Իրան,5470.0,0.0018651557200438772,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Լիբանան,1331.0,0.0004538431925737478,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Սիրիա,3684.0,0.0012561670333896971,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Հունաստան,448.0,0.00015275864032534862,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Գերմանիա,473.0,0.00016128311802207567,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ղազախստան,777.0,0.00026494076681427654,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Թուրքիա,271.0,9.240533823252115e-05,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Թուրքմենիա,416.0,0.000141847308873538,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Ուզբեկստան,731.0,0.00024925572785229876,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Հնդկաստան,583.0,0.00019879081988767467,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,ԱՄՆ,499.0,0.0001701485748266718,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,place_of_birth,Այլ,3510.0,0.0011968366686204769,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Հայաստան,2890119.0,0.9854701982554827,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Ռուսաստան,23677.0,0.008073362337016249,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Վրաստան,7451.0,0.002540635332732528,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Ուկրաինա,1401.0,0.00047771173012458353,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Իրան,2333.0,0.0007955042586585677,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Սիրիա,2149.0,0.0007327641028106567,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Լիբանան,844.0,0.000287786367041505,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Հնդկաստան,554.0,0.0001889024257594713,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,ԱՄՆ,499.0,0.0001701485748266718,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Այլ,3019.0,0.0010294159266567577,armenia/armstat_census2022
+AM,NUTS0,AMADM2024,2022,culture,citizenship_country,Քաղաքացիություն չունեցողներ,685.0,0.000233570688890321,armenia/armstat_census2022

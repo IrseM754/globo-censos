@@ -62,3 +62,19 @@ def test_processed():
     # every mode adds up to the same population of the region, and to Georgia's 3 929 581 (14 Nov 2024)
     assert (totals.nunique(axis=1) == 1).all()
     assert totals["religion"].sum() == 3929581
+
+
+COUNTRY = schema.PROCESSED_DIR / "georgia_geostat_census2024_country.csv"
+
+
+@pytest.mark.skipif(not COUNTRY.is_file(), reason="run pipeline/transform_geostat_georgia_census2024.py")
+def test_country_rows():
+    """The published "Georgia" row -> "GE" on GEADM2024 (Countries level); Abkhazia and Tskhinvali "no data"."""
+    df = schema.coerce(schema.read_table(COUNTRY))
+    assert set(df["level"]) == {"NUTS0"} and set(df["boundary_version"]) == {tb.COUNTRY_VERSION}
+    assert set(df["region_id"]) == {"GE"} | tb.NOT_ENUMERATED
+    nd = df[df["category"] == schema.NO_DATA_CATEGORY]
+    assert set(nd["region_id"]) == tb.NOT_ENUMERATED and len(nd) == 6
+    ge = df[df["region_id"] == "GE"]
+    assert ge.groupby("variable")["value"].sum().eq(3929581).all()
+    assert set(ge["variable"]) == {"ethnicity", "mother_tongue", "religion"}

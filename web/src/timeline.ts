@@ -68,15 +68,23 @@ export function coverageByYear(groups: Iterable<number>[], min: number, max: num
   return out;
 }
 
-/** Slider bounds from every reference year in the current mode, or null when there are none. */
-export function sliderRange(years: Iterable<number>): { min: number; max: number } | null {
+export const START_YEAR: number = config.start_year;
+
+/**
+ * Slider bounds from every reference year in the current mode, or null when there are none. The slider starts at
+ * `start` (user decision 2026-12-03) whenever the mode reaches it: figures older than that (the last census or register
+ * before it) are what a country shows at the first position, with their own year; a mode whose first figures are
+ * later still starts there, empty, so every mode has the same first year.
+ */
+export function sliderRange(years: Iterable<number>, start: number = START_YEAR): { min: number; max: number } | null {
   let min = Infinity;
   let max = -Infinity;
   for (const y of years) {
     if (y < min) min = y;
     if (y > max) max = y;
   }
-  return Number.isFinite(min) ? { min, max } : null;
+  if (!Number.isFinite(min)) return null;
+  return { min: max >= start ? start : min, max };
 }
 
 /** Distinct reference years a region has in a mode, newest first, from its payloads per key. */

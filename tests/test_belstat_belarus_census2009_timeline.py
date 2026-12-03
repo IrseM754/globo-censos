@@ -14,6 +14,12 @@ import transform_belstat_belarus_census2009_timeline as by  # noqa: E402
 @pytest.mark.skipif(not by.have_raw(), reason="run download_belstat_belarus_census2009_timeline.py")
 def test_belarus_2009():
     df, labels = by.transform()
+    rep = df[df["region_id"] == by.COUNTRY_ID]                       # the Republic line / page, as published
+    assert set(rep["boundary_version"]) == {"BYADM2019"} and set(rep["level"]) == {"NUTS0"}
+    rt = rep.groupby(["variable", "year"])["value"].sum()
+    assert rt[("ethnicity", 2009)] == 9503807 and rt[("ethnicity", 1999)] == 10045237
+    assert rt[("language_at_home", 2009)] == 9503807
+    df = df[df["region_id"] != by.COUNTRY_ID]
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert d["source_id"].eq("belarus/belstat_census2009_timeline").all()
     sums = d.groupby(["region_id", "variable", "year"])["share"].sum()

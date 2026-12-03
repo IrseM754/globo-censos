@@ -1,4 +1,13 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Greenland,50549.0,0.8883675155093935,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Faroe Islands,216.0,0.0037960668529551326,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Denmark,5511.0,0.09685242790109137,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Nordics,220.0,0.0038663643872691167,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Rest of Europe,182.0,0.003198537811286269,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Africa,17.0,0.0002987645208344317,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,America,63.0,0.001107186165445247,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Asia,140.0,0.0024604137009894378,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2006,culture,country_of_birth,Oceania,3.0,5.272315073548795e-05,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2006,culture,country_of_birth,Greenland,7227.0,0.922517232575951,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2006,culture,country_of_birth,Faroe Islands,27.0,0.0034465151901965792,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2006,culture,country_of_birth,Denmark,536.0,0.06841970896093949,greenland/statgl_bexst8g_timeline
@@ -47,6 +56,15 @@ GL-UO,kommune,GLMUN2018,2006,culture,country_of_birth,Nordics,2.0,0.008928571428
 GL-UO,kommune,GLMUN2018,2006,culture,country_of_birth,Rest of Europe,1.0,0.004464285714285714,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2006,culture,country_of_birth,America,2.0,0.008928571428571428,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2006,culture,country_of_birth,Asia,1.0,0.004464285714285714,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Greenland,50470.0,0.8914598604610086,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Faroe Islands,269.0,0.004751390974123465,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Denmark,4945.0,0.0873443433718979,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Nordics,282.0,0.004981012099266979,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Rest of Europe,252.0,0.004451117195089641,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Africa,33.0,0.000582884394595072,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,America,65.0,0.001148105625717566,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Asia,293.0,0.005175306897465336,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2011,culture,country_of_birth,Oceania,6.0,0.00010597898083546764,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2011,culture,country_of_birth,Greenland,6931.0,0.9314608251579088,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2011,culture,country_of_birth,Faroe Islands,36.0,0.004838059400618196,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2011,culture,country_of_birth,Denmark,403.0,0.054159387179142586,greenland/statgl_bexst8g_timeline
@@ -96,6 +114,15 @@ GL-UO,kommune,GLMUN2018,2011,culture,country_of_birth,Nordics,8.0,0.044198895027
 GL-UO,kommune,GLMUN2018,2011,culture,country_of_birth,Rest of Europe,3.0,0.016574585635359115,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2011,culture,country_of_birth,America,1.0,0.0055248618784530384,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2011,culture,country_of_birth,Asia,1.0,0.0055248618784530384,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Greenland,50085.0,0.8968252547137715,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Faroe Islands,302.0,0.005407631564811001,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Denmark,4356.0,0.07799881819972425,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Nordics,374.0,0.006696868229269254,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Rest of Europe,230.0,0.00411839490035275,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Africa,30.0,0.0005371819435242717,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,America,80.0,0.001432485182731391,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Asia,379.0,0.006786398553189965,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2016,culture,country_of_birth,Oceania,11.0,0.00019696671262556627,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2016,culture,country_of_birth,Greenland,6389.0,0.9380414036118044,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2016,culture,country_of_birth,Faroe Islands,27.0,0.0039641755982968725,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2016,culture,country_of_birth,Denmark,334.0,0.04903832036411687,greenland/statgl_bexst8g_timeline
@@ -144,6 +171,15 @@ GL-UO,kommune,GLMUN2018,2016,culture,country_of_birth,Nordics,14.0,0.11570247933
 GL-UO,kommune,GLMUN2018,2016,culture,country_of_birth,Rest of Europe,1.0,0.008264462809917356,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2016,culture,country_of_birth,America,5.0,0.04132231404958678,greenland/statgl_bexst8g_timeline
 GL-UO,kommune,GLMUN2018,2016,culture,country_of_birth,Asia,2.0,0.01652892561983471,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Greenland,50365.0,0.8926640789776856,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Faroe Islands,263.0,0.004661384945321778,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Denmark,4325.0,0.07665585508941707,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Nordics,296.0,0.005246273550628312,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Rest of Europe,291.0,0.005157654064975807,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Africa,30.0,0.0005317169139150317,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,America,104.0,0.0018432853015721096,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Asia,736.0,0.013044788288048776,greenland/statgl_bexst8g_timeline
+GL,NUTS0,GLADM2026,2021,culture,country_of_birth,Oceania,11.0,0.0001949628684355116,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2021,culture,country_of_birth,Greenland,6053.0,0.9378679888441277,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2021,culture,country_of_birth,Faroe Islands,19.0,0.002943910753021382,greenland/statgl_bexst8g_timeline
 GL-KU,kommune,GLMUN2018,2021,culture,country_of_birth,Denmark,300.0,0.04648280136349551,greenland/statgl_bexst8g_timeline

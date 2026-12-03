@@ -28,9 +28,14 @@ Geography: the workbooks list regions followed by their self-governed units (cit
     (transform_boundaries_georgia_municipalities), level municipality; each unit must belong to the region it is
     listed under, every unit of the geometry must appear once, and the units of each region must add up exactly to
     the region in every category.
+  - Country: the published "Georgia" row (the enumerated territory; checked to be the sum of the regions) -> "GE" at
+    level NUTS0 on GEADM2024 (drawn at the Countries level), with Abkhazia and the Tskhinvali region as "no data"
+    there too. These rows go to georgia_geostat_census2024_country.csv (their "no data" rows would repeat the keys of
+    the region level).
 Year 2024.
 
-Writes data/processed/georgia_geostat_census2024.csv and georgia_geostat_census2024.labels_en.json.
+Writes data/processed/georgia_geostat_census2024.csv, georgia_geostat_census2024_country.csv and
+georgia_geostat_census2024.labels_en.json.
 """
 from __future__ import annotations
 
@@ -44,11 +49,12 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_georgia_regions import (  # noqa: E402
-    BOUNDARY_VERSION, CENSUS_NAMES, LEVEL, NOT_ENUMERATED)
+    BOUNDARY_VERSION, CENSUS_NAMES, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, NOT_ENUMERATED)
 import transform_boundaries_georgia_municipalities as tbm  # noqa: E402
 
 RAW = schema.RAW_DIR / "georgia" / "geostat_census2024"
 OUT = schema.PROCESSED_DIR / "georgia_geostat_census2024.csv"
+OUT_COUNTRY = schema.PROCESSED_DIR / "georgia_geostat_census2024_country.csv"
 LABELS = OUT.with_name("georgia_geostat_census2024.labels_en.json")
 SOURCE_ID = "georgia/geostat_census2024"
 YEAR = 2024
@@ -154,6 +160,7 @@ def main() -> int:
         return 1
     units = municipal_units()
     out: list[dict] = []
+    country_rows: list[dict] = []
     sidecar: dict[str, dict[str, str]] = {}
     for stem, (layer, variable, ncat) in TABLES.items():
         cats_en, rows_en = read(stem, "en", ncat)
@@ -175,6 +182,10 @@ def main() -> int:
             out += [row(REGION_LABELS[name], layer, variable, cat, float(v), v / total)
                     for cat, v in zip(cats_ka, vals[1:]) if v > 0]
         out += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None) for code in sorted(NOT_ENUMERATED)]
+        country_rows += [row(COUNTRY_ID, layer, variable, cat, float(v), v / country[0], COUNTRY_LEVEL, COUNTRY_VERSION)
+                         for cat, v in zip(cats_ka, country[1:]) if v > 0]
+        country_rows += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None, COUNTRY_LEVEL, COUNTRY_VERSION)
+                         for code in sorted(NOT_ENUMERATED)]
         munis = split_municipalities(stem, rows_en, units)
         for code, vals in munis.items():
             out += [row(code, layer, variable, cat, float(v), v / vals[0], tbm.LEVEL, tbm.BOUNDARY_VERSION)
@@ -184,6 +195,8 @@ def main() -> int:
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
+    pd.DataFrame(country_rows, columns=schema.COLUMNS).to_csv(OUT_COUNTRY, index=False)
+    print(f"Saved: {OUT_COUNTRY} ({len(country_rows)} rows)")
     LABELS.write_text(json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions)")
     print(f"Saved: {LABELS}")

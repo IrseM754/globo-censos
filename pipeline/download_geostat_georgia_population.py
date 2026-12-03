@@ -17,8 +17,8 @@ Geography (as in transform_geostat_georgia_census2024.py):
     rows (cities included in their municipality since 2017) are skipped; Abkhazia and the Tskhinvali region stay
     without a population;
   - every GEMUN2019 unit must appear once under its own region, the units of each region must add up exactly to the
-    region and the regions to "Georgia" (checks only; the published figure is written). There is no country polygon
-    for Georgia, so the national figure is only used for the check.
+    region and the regions to "Georgia" (checks only; the published figure is written). The national figure is also
+    written for Georgia as a whole (GEADM2024, the "Countries" level).
 
 Licence: Geostat terms of use — free reuse for any purpose, citing Geostat: the workbook is versioned.
 
@@ -173,7 +173,10 @@ def parse(year: int, data: list[tuple[str, object]], units: dict[str, tuple[str,
         raise SystemExit(f"regions add up to {sum(region_pop.values())}, Georgia {total}")
     regions = [{"region_id": c, "level": "region", "boundary_version": "GEADM2019", "population": p}
                for c, p in region_pop.items()]
-    df = pd.DataFrame(regions + rows)
+    # Georgia as a whole (GEADM2024, the enumerated territory drawn at the "Countries" level): the published figure,
+    # which (like the regions) leaves out the occupied territories
+    country = [{"region_id": "GE", "level": "NUTS0", "boundary_version": "GEADM2024", "population": total}]
+    df = pd.DataFrame(regions + rows + country)
     df["year"] = year
     df["source_id"] = SOURCE_ID
     return df[POP_COLUMNS]

@@ -1,5 +1,6 @@
 {
-  "_comment": "Timeline (QUESTIONS.md Q84). Design values, easy to change: figures more than stale_years older than the chosen year are faded on the map (fade_amount of the way towards fade_to) and their year shown in red in the tooltip and panel.",
+  "_comment": "Timeline (QUESTIONS.md Q84). Design values, easy to change: figures more than stale_years older than the chosen year are faded on the map (fade_amount of the way towards fade_to) and their year shown in red in the tooltip and panel. start_year (user decision 2026-12-03): the slider always starts there; older figures (a 1991 or 1999 census) are not a slider position of their own, they are what a country shows at start_year, with their real year.",
+  "start_year": 2000,
   "stale_years": 10,
   "fade_to": "#b4b4b4",
   "fade_amount": 0.6

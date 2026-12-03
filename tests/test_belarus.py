@@ -39,6 +39,15 @@ def test_catalog_has_the_six_oblasts_and_minsk_city():
 
 def test_processed_file_partitions_each_total():
     df = schema.coerce(schema.read_table(PROCESSED))
+    # The Republic line of the same tables -> "BY" on the whole-country polygon (Countries level).
+    rep = df[df["region_id"] == tb.COUNTRY_ID]
+    assert set(rep["level"]) == {"NUTS0"} and set(rep["boundary_version"]) == {"BYADM2019"}
+    assert set(rep["variable"]) == {"ethnicity", "mother_tongue", "language_at_home"}
+    assert rep.groupby("variable")["value"].sum().eq(9_413_446).all()
+    obl = df[df["region_id"] != tb.COUNTRY_ID]
+    r = rep.set_index(["variable", "category"])["value"]
+    assert r.equals(obl.groupby(["variable", "category"])["value"].sum().reindex(r.index))
+    df = obl
     assert set(df["region_id"]) == {code for code, _ in tb.REGIONS}
     assert set(df["variable"]) == {"ethnicity", "mother_tongue", "language_at_home"}
     sums = df.groupby(["region_id", "variable"])["share"].sum()

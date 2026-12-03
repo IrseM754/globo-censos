@@ -25,8 +25,10 @@ Partitions (rule 3: categories as published, gaps never estimated):
     total is "Not published (other languages or not stated)".
 `category` = the Russian label as printed (nationalities in the plural, «белорусы»; languages «белорусский»).
 
-Geography: 6 oblasts + Minsk city -> data/boundaries/BYOBL2005 (ISO 3166-2 codes); the Republic line is only
-used as a check (there is no country-level geometry for Belarus). Year 2019 (census day 4 October 2019).
+Geography: 6 oblasts + Minsk city -> data/boundaries/BYOBL2005 (ISO 3166-2 codes); the Republic line of the same
+tables (published by Belstat, never a sum computed here; it is checked to equal the sum of the regions) -> the whole
+country "BY" at level NUTS0 on data/boundaries/BYADM2019 (transform_boundaries_belarus_oblasts.py), drawn at the
+Countries level. Year 2019 (census day 4 October 2019).
 
 Writes data/processed/belarus_belstat_census2019.csv.
 """
@@ -53,6 +55,7 @@ LANGUAGE_PAGE = 44
 OUT = schema.PROCESSED_DIR / "belarus_belstat_census2019.csv"
 BOUNDARY_VERSION = "BYOBL2005"
 LEVEL = "oblast"
+COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION = "BY", "NUTS0", "BYADM2019"   # the Republic line
 YEAR = 2019
 # Column order of both tables (after the Republic column) and the row labels of the language table.
 REGIONS = [
@@ -165,7 +168,8 @@ def rows_for(code: str, variable: str, layer: str, items: list[tuple[str, int]],
     if listed > total:
         raise ValueError(f"{code} {variable}: listed {listed} > total {total}")
     items = items + [(residual, total - listed)]
-    return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+    level, version = (COUNTRY_LEVEL, COUNTRY_VERSION) if code == COUNTRY_ID else (LEVEL, BOUNDARY_VERSION)
+    return [{"region_id": code, "level": level, "boundary_version": version, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
              "share": v / total, "source_id": SOURCE_ID} for cat, v in items]
 
@@ -180,7 +184,7 @@ def main() -> int:
     language = parse_language(pdftotext(LANGUAGE_PDF, LANGUAGE_PAGE), region_totals)
 
     rows = []
-    for i, (code, _) in enumerate(REGIONS):
+    for i, (code, _) in enumerate([(COUNTRY_ID, "Республика"), *REGIONS], start=-1):
         total = totals[i + 1]
         rows += rows_for(code, "ethnicity", "culture",
                          [(nat, vals[i + 1]) for nat, vals in nationalities.items()], total, RESIDUAL_NATIONALITY)
@@ -192,7 +196,8 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
     resid = df[df["category"].str.startswith("Not published")]
-    print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions); Republic total {totals[0]}")
+    print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} units incl. the Republic); "
+          f"Republic total {totals[0]}")
     print(resid.groupby("variable")["share"].agg(["min", "max"]).round(4).to_string())
     return 0
 

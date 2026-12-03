@@ -55,3 +55,19 @@ def test_checks():
         pi.build(2026, COMUNI, PROVS, REGIONS, LAU, {**NUTS3, "IT_015200": "ITC4D"})
     with pytest.raises(SystemExit):   # a NUTS 3 across two provinces
         pi.build(2026, COMUNI, PROVS, REGIONS, LAU, {**NUTS3, "IT_058001": "ITC4C"})
+
+
+def test_former_units_get_their_older_population(tmp_path):
+    """LAU 2024 units merged since (015100, 015200) get their own total from the older POSAS file, never a share."""
+    import zipfile
+    older = (CSV.replace("2026 (stima)", "2021").replace('"058091";"Roma";0;1;2;3\n"058091";"Roma";1;2;2;4\n'
+                                                          '"058091";"Roma";999;3;4;7\n',
+             '"015100";"A";0;1;1;2\n"015100";"A";999;1;1;2\n"015200";"B";0;2;2;4\n"015200";"B";999;2;2;4\n'))
+    with zipfile.ZipFile(tmp_path / "POSAS_2021_it_Comuni.zip", "w") as z:
+        z.writestr("POSAS_2021_it_Comuni.csv", older.encode("utf-8"))
+    df = pi.former_rows(pi.build(2026, COMUNI, PROVS, REGIONS, LAU), LAU, tmp_path)
+    lau = df[df["level"] == "LAU"].set_index("region_id")
+    assert lau.loc["IT_015100", ["population", "year"]].tolist() == [2, 2021]
+    assert lau.loc["IT_015200", ["population", "year"]].tolist() == [4, 2021]
+    assert lau.loc["IT_058091", "year"] == 2026
+    assert pi.former_rows(df.iloc[:0], set(), tmp_path / "none").empty   # no older file: unchanged

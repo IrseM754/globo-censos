@@ -27,8 +27,12 @@ Geography: unit name as printed by the BNS -> ISO 3166-2 code of data/boundaries
 (transform_boundaries_moldova_raions.BNS_NAMES, 2014 spelling; the 2024 tables write "î" for "â" in three raioane
 and "UTA Găgăuzia"). Bender and the Left Bank of the Dniester (not enumerated) get an explicit "no data" row in
 every mode. Year 2024.
+The "Total" row of each sheet (published by the BNS for the enumerated territory; checked to add up like every unit)
+-> the whole country "MD" at level NUTS0 on MDADM2024 (the union of the enumerated units, drawn at the Countries
+level), with Bender and the Left Bank as "no data" there too. These rows go to a separate file, because the
+"no data" rows of Bender and the Left Bank would otherwise repeat the (region, mode, year) keys of the raion level.
 
-Writes data/processed/moldova_bns_rpl2024.csv and moldova_bns_rpl2024.labels_en.json.
+Writes data/processed/moldova_bns_rpl2024.csv, moldova_bns_rpl2024_country.csv and moldova_bns_rpl2024.labels_en.json.
 """
 from __future__ import annotations
 
@@ -43,11 +47,12 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_moldova_raions import (  # noqa: E402
-    BNS_NAMES, BOUNDARY_VERSION, LEVEL, NOT_ENUMERATED)
+    BNS_NAMES, BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, NOT_ENUMERATED)
 
 RAW = schema.RAW_DIR / "moldova" / "bns_rpl2024"
 WORKBOOK = RAW / "Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx"
 OUT = schema.PROCESSED_DIR / "moldova_bns_rpl2024.csv"
+OUT_COUNTRY = schema.PROCESSED_DIR / "moldova_bns_rpl2024_country.csv"
 LABELS = OUT.with_name("moldova_bns_rpl2024.labels_en.json")
 SOURCE_ID = "moldova/bns_rpl2024"
 YEAR = 2024
@@ -126,14 +131,15 @@ def unit_rows(ws, first_row: int) -> dict[str, list]:
     return out
 
 
-def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int) -> list[dict]:
-    return [{"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int,
+          level: str = LEVEL, version: str = BOUNDARY_VERSION) -> list[dict]:
+    return [{"region_id": rid, "level": level, "boundary_version": version, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
              "share": v / total, "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
 
-def nodata(rid: str, layer: str, variable: str) -> dict:
-    return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+def nodata(rid: str, layer: str, variable: str, level: str = LEVEL, version: str = BOUNDARY_VERSION) -> dict:
+    return {"region_id": rid, "level": level, "boundary_version": version, "year": YEAR,
             "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
             "share": None, "source_id": SOURCE_ID}
 
@@ -145,6 +151,7 @@ def main() -> int:
     iso = {name: code for code, name in BNS_NAMES.items()}
     book = openpyxl.load_workbook(WORKBOOK, data_only=True)
     out: list[dict] = []
+    country: list[dict] = []
     labels: dict[str, dict[str, str]] = {}
     totals: dict[str, int] = {}
     for sh, layer, variable, hrow, first, cats, analytic in SHEETS:
@@ -163,16 +170,21 @@ def main() -> int:
                 raise ValueError(f"sheet {sh}, {name}: analytical column is not the sum of its parts")
             if name == "Total":
                 totals[variable] = total
+                country += frame(COUNTRY_ID, layer, variable, list(zip([ro for _, ro, _ in cats], vals)), total,
+                                 COUNTRY_LEVEL, COUNTRY_VERSION)
             else:
                 out += frame(iso[name], layer, variable, list(zip([ro for _, ro, _ in cats], vals)), total)
         labels[variable] = {ro: en for _, ro, en in cats}
 
     for code in sorted(NOT_ENUMERATED):
         out += [nodata(code, layer, var) for _, layer, var, *_ in SHEETS]
+        country += [nodata(code, layer, var, COUNTRY_LEVEL, COUNTRY_VERSION) for _, layer, var, *_ in SHEETS]
 
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)
+    pd.DataFrame(country, columns=schema.COLUMNS).to_csv(OUT_COUNTRY, index=False)
+    print(f"Saved: {OUT_COUNTRY} ({len(country)} rows)")
     LABELS.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions); totals {totals}")
     print(f"Saved: {LABELS}")

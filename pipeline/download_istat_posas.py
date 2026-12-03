@@ -15,6 +15,9 @@ Writes:
   data/raw/italia/istat_posas/POSAS_<year>_it_Comuni.zip
   data/raw/italia/istat_posas/POSAS_<year>_it_Province.zip
   data/raw/italia/istat_posas/POSAS_<year>_it_Regioni.zip   (+ SOURCE.md)
+  data/raw/italia/istat_posas/former_units/POSAS_<y>_it_Comuni.zip   municipalities at 1 January of the newest year of
+      the foreign-residents timeline (istat_rcs_timeline): population of the LAU 2024 units merged since, whose
+      newest figures on the map are from that year (they have no row in the newest POSAS file)
 
 Usage:
   .venv\Scripts\python.exe pipeline/download_istat_posas.py
@@ -39,6 +42,22 @@ DATA = "https://demo.istat.it/data/posas/"
 RAW = schema.RAW_DIR / "italia" / "istat_posas"
 UA = {"User-Agent": "Mozilla/5.0 (globo-censos data pipeline)"}
 KINDS = {"Comuni": "Codice comune", "Province": "Codice provincia", "Regioni": "Codice regione"}
+FORMER = RAW / "former_units"
+TIMELINE = schema.RAW_DIR / "italia" / "istat_rcs_timeline"
+
+
+def fetch(name: str, year: int, code_col: str) -> tuple[bytes, str]:
+    """Download one POSAS zip and check it holds one CSV of that reference date with the expected code column."""
+    r = requests.get(DATA + name, timeout=600, headers=UA)
+    r.raise_for_status()
+    with zipfile.ZipFile(io.BytesIO(r.content)) as z:
+        members = z.namelist()
+        head = z.read(members[0])[:400].decode("utf-8-sig", "replace")
+    if len(members) != 1 or f"1° gennaio {year}" not in head or f'"{code_col}"' not in head:
+        raise RuntimeError(f"{name}: unexpected content {members} / {head[:120]!r}")
+    sha = hashlib.sha256(r.content).hexdigest()
+    print(f"{name}: {len(r.content)} bytes")
+    return r.content, f"  - `{name}` ({len(r.content)} bytes, SHA-256 {sha}; contains `{members[0]}`)"
 
 SOURCE_MD = """# ISTAT — Popolazione residente per età e sesso al 1° gennaio (demo.istat.it, POSAS)
 
@@ -55,6 +74,10 @@ SOURCE_MD = """# ISTAT — Popolazione residente per età e sesso al 1° gennaio
   provinces (3 digits) and regions (2 digits). Used only for the total population (F2 field).
 - **Files**:
 {files}
+- **Former municipalities**: `former_units/` holds the municipal file at 1 January {older_year} (newest year of the
+  foreign-residents timeline, `../istat_rcs_timeline/`), used only for the LAU 2024 municipalities merged since,
+  whose newest figures on the map are from that year:
+{older_files}
 - **Reproduce**: `pipeline/download_istat_posas.py`; then `pipeline/population_istat_italy.py`.
 """
 
@@ -70,23 +93,23 @@ def main() -> int:
     lines = []
     for kind, code_col in KINDS.items():
         name = f"POSAS_{year}_it_{kind}.zip"
-        r = requests.get(DATA + name, timeout=600, headers=UA)
-        r.raise_for_status()
-        with zipfile.ZipFile(io.BytesIO(r.content)) as z:  # sanity check: one CSV with the expected header
-            members = z.namelist()
-            head = z.read(members[0])[:400].decode("utf-8-sig", "replace")
-        if len(members) != 1 or f"1° gennaio {year}" not in head or f'"{code_col}"' not in head:
-            raise RuntimeError(f"{name}: unexpected content {members} / {head[:120]!r}")
-        (RAW / name).write_bytes(r.content)
-        sha = hashlib.sha256(r.content).hexdigest()
-        lines.append(f"  - `{name}` ({len(r.content)} bytes, SHA-256 {sha}; contains `{members[0]}`)")
-        print(f"{name}: {len(r.content)} bytes")
+        content, line = fetch(name, year, code_col)
+        (RAW / name).write_bytes(content)
+        lines.append(line)
+    older_year = max(int(d.name) for d in TIMELINE.iterdir() if d.is_dir() and d.name.isdigit())
+    FORMER.mkdir(exist_ok=True)
+    name = f"POSAS_{older_year}_it_Comuni.zip"
+    content, older_line = fetch(name, older_year, KINDS["Comuni"])
+    (FORMER / name).write_bytes(content)
+    for old in FORMER.glob("POSAS_*_it_Comuni.zip"):
+        if old.name != name:
+            old.unlink()
     for old in RAW.glob("POSAS_*_it_*.zip"):  # keep only the newest year
         if not old.name.startswith(f"POSAS_{year}_"):
             old.unlink()
     (RAW / "SOURCE.md").write_text(SOURCE_MD.format(
         page=PAGE, data=DATA, downloaded=dt.date.today().isoformat(), year=year, prev_year=year - 1,
-        files="\n".join(lines)), encoding="utf-8")
+        files="\n".join(lines), older_year=older_year, older_files=older_line), encoding="utf-8")
     print(f"wrote {RAW / 'SOURCE.md'} (reference year {year})")
     return 0
 

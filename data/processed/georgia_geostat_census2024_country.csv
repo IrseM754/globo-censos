@@ -1,0 +1,38 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,ქართველი,3304075.0,0.8408211969673103,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,აფხაზი,907.0,0.00023081341242234222,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,ოსი,12611.0,0.0032092480088844076,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,აზერბაიჯანელი,268832.0,0.06841238289782041,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,რუსი,42545.0,0.010826854058995094,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,სომეხი,169296.0,0.043082455864887376,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,უკრაინელი,14443.0,0.0036754554747694475,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,ბელორუსი,4558.0,0.001159920103441054,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,ინდოელი,23996.0,0.006106503466909067,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,არაბი,12533.0,0.003189398564376202,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,სხვა,59957.0,0.01525786082536535,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,უარი პასუხზე,935.0,0.00023793885404067253,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,culture,ethnicity,არ არის მითითებული,14893.0,0.0037899715007783273,georgia/geostat_census2024
+GE12,NUTS0,GEADM2024,2024,culture,ethnicity,no data,,,georgia/geostat_census2024
+GE48,NUTS0,GEADM2024,2024,culture,ethnicity,no data,,,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,ქართული,3343987.0,0.8509780050341245,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,აფხაზური,370.0,9.415762138507897e-05,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,ოსური,3839.0,0.0009769489418846437,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,აზერბაიჯანული,265534.0,0.06757310766720422,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,რუსული,54460.0,0.013858983947652434,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,სომხური,139438.0,0.0354841902991693,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,სხვა,73373.0,0.018671965280776755,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,language,mother_tongue,არ არის მითითებული,48580.0,0.01236264120780307,georgia/geostat_census2024
+GE12,NUTS0,GEADM2024,2024,language,mother_tongue,no data,,,georgia/geostat_census2024
+GE48,NUTS0,GEADM2024,2024,language,mother_tongue,no data,,,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,მართლმადიდებლური,3223206.0,0.8202416491732833,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,კათოლიკური,19593.0,0.0049860277724266275,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,სომხური-სამოციქულო,101736.0,0.02588978316008755,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,იუდეური,1013.0,0.0002577882985488784,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,იეჰოვას მოწმეები,10787.0,0.0027450763834617484,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,მუსლიმური,437458.0,0.11132433712398344,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,სხვა,10493.0,0.0026702592464692802,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,არცერთი,19214.0,0.004889579830521371,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,უარი პასუხზე,8912.0,0.0022679262750914158,georgia/geostat_census2024
+GE,NUTS0,GEADM2024,2024,religion,religion,არ არის მითითებული,97169.0,0.02472757273612632,georgia/geostat_census2024
+GE12,NUTS0,GEADM2024,2024,religion,religion,no data,,,georgia/geostat_census2024
+GE48,NUTS0,GEADM2024,2024,religion,religion,no data,,,georgia/geostat_census2024

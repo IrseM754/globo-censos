@@ -56,6 +56,20 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "danmark/dst_church": {
+    "hash:https://api.statbank.dk/v1/tableinfo/KM6?lang=en&format=JSON": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:f4c70615a3966208",
+      "since": "2026-12-03T11:53:26Z"
+    }
+  },
+  "danmark/dst_church_quarterly": {
+    "hash:https://api.statbank.dk/v1/tableinfo/KM1?lang=en&format=JSON": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:3d4b2f72f93544fb",
+      "since": "2026-12-03T11:53:26Z"
+    }
+  },
   "eeuu/acs5_2024": {
     "http:https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b03002.dat": {
       "checked": "2026-11-20T01:41:51Z",
@@ -289,6 +303,18 @@
       "since": "2026-11-20T04:49:17Z"
     }
   },
+  "luxembourg/statec_communes": {
+    "hash:https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_GROUP7_10@DF_B1625/1.0": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:6f6b9ddac4e4572a",
+      "since": "2026-12-03T11:53:26Z"
+    },
+    "hash:https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_GROUP7_10@DF_B1626/1.0": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:3a3b74bd547cdb93",
+      "since": "2026-12-03T11:53:26Z"
+    }
+  },
   "magyarorszag/ksh_census2022": {
     "json:https://nepszamlalas2022.ksh.hu/api/version": {
       "checked": "2026-11-20T01:41:51Z",
@@ -296,11 +322,32 @@
       "since": "2026-11-20T01:41:51Z"
     }
   },
+  "norge/ssb_church_members": {
+    "hash:https://data.ssb.no/api/v0/en/table/12026": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:4f16dccdfe581f04",
+      "since": "2026-12-03T11:53:26Z"
+    }
+  },
+  "norge/ssb_religious_communities": {
+    "hash:https://data.ssb.no/api/v0/en/table/06326": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "sha256:417c4000e3cd4187",
+      "since": "2026-12-03T11:53:26Z"
+    }
+  },
   "polska/gus_census2021": {
     "links:https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/tablice-z-ostatecznymi-danymi-w-zakresie-przynaleznosci-narodowo-etnicznej-jezyka-uzywanego-w-domu-oraz-przynaleznosci-do-wyznania-religijnego,10,1.html#\\.xlsx$": {
       "checked": "2026-11-20T01:41:51Z",
       "fingerprint": "5 links sha256:35b0ad1388415291",
       "since": "2026-11-20T01:41:51Z"
+    }
+  },
+  "portugal/ine_foreign_residents": {
+    "json:https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0013219&lang=EN": {
+      "checked": "2026-12-03T11:53:26Z",
+      "fingerprint": "2023 | 2024-09-20",
+      "since": "2026-12-03T11:53:26Z"
     }
   },
   "severna_makedonija/makstat_census2021": {

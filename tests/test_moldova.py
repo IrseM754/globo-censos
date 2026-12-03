@@ -57,3 +57,24 @@ def test_processed():
     assert totals["ethnicity"] == totals["mother_tongue"] == totals["religion"] == 2409207
     assert totals["language_usually_spoken"] == 2332314
     assert "Moldovenească sau Română" not in set(data["category"])
+
+
+COUNTRY = schema.PROCESSED_DIR / "moldova_bns_rpl2024_country.csv"
+
+
+@pytest.mark.skipif(not COUNTRY.is_file(), reason="run pipeline/transform_bns_moldova_rpl2024.py")
+def test_country_rows():
+    """The published "Total" rows -> "MD" on MDADM2024 (Countries level); Bender and the Left Bank "no data"."""
+    df = schema.coerce(schema.read_table(COUNTRY))
+    cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{tb.COUNTRY_VERSION}.regions.csv", dtype=str)
+    assert set(df["level"]) == {"NUTS0"} and set(df["boundary_version"]) == {tb.COUNTRY_VERSION}
+    assert set(df["region_id"]) == set(cat["region_id"]) == {"MD"} | tb.NOT_ENUMERATED
+    nd = df[df["category"] == schema.NO_DATA_CATEGORY]
+    assert set(nd["region_id"]) == tb.NOT_ENUMERATED and len(nd) == 8
+    md = df[df["region_id"] == "MD"]
+    totals = md.groupby("variable")["value"].sum()
+    assert totals["ethnicity"] == totals["religion"] == 2409207 and totals["language_usually_spoken"] == 2332314
+    raions = schema.coerce(schema.read_table(PROCESSED))
+    raions = raions[raions["category"] != schema.NO_DATA_CATEGORY]
+    m = md.set_index(["variable", "category"])["value"]
+    assert m.equals(raions.groupby(["variable", "category"])["value"].sum().reindex(m.index))

@@ -110,13 +110,15 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "marz"
    ],
    "years": [
     "2022"
    ],
    "boundary_versions": [
-    "AMADM2023"
+    "AMADM2023",
+    "AMADM2024"
    ]
   },
   {
@@ -227,6 +229,7 @@
     "language/mother_tongue"
    ],
    "levels": [
+    "NUTS0",
     "oblast"
    ],
    "years": [
@@ -234,6 +237,7 @@
     "2009"
    ],
    "boundary_versions": [
+    "BYADM2019",
     "BYOBL2005"
    ]
   },
@@ -250,12 +254,14 @@
     "language/mother_tongue"
    ],
    "levels": [
+    "NUTS0",
     "oblast"
    ],
    "years": [
     "2019"
    ],
    "boundary_versions": [
+    "BYADM2019",
     "BYOBL2005"
    ]
   },
@@ -1749,13 +1755,15 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "region"
    ],
    "years": [
     "2014"
    ],
    "boundary_versions": [
-    "GEADM2019"
+    "GEADM2019",
+    "GEADM2024"
    ]
   },
   {
@@ -1771,6 +1779,7 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "municipality",
     "region"
    ],
@@ -1779,6 +1788,7 @@
    ],
    "boundary_versions": [
     "GEADM2019",
+    "GEADM2024",
     "GEMUN2019"
    ]
   },
@@ -1839,12 +1849,14 @@
     "culture/country_of_birth"
    ],
    "levels": [
+    "NUTS0",
     "kommune"
    ],
    "years": [
     "2026"
    ],
    "boundary_versions": [
+    "GLADM2026",
     "GLMUN2018"
    ]
   },
@@ -1859,6 +1871,7 @@
     "culture/country_of_birth"
    ],
    "levels": [
+    "NUTS0",
     "kommune"
    ],
    "years": [
@@ -1868,6 +1881,7 @@
     "2021"
    ],
    "boundary_versions": [
+    "GLADM2026",
     "GLMUN2018"
    ]
   },
@@ -2633,12 +2647,14 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "raion"
    ],
    "years": [
     "2004"
    ],
    "boundary_versions": [
+    "MDADM2024",
     "MDRAI2020"
    ]
   },
@@ -2656,12 +2672,14 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "raion"
    ],
    "years": [
     "2014"
    ],
    "boundary_versions": [
+    "MDADM2024",
     "MDRAI2020"
    ]
   },
@@ -2679,12 +2697,14 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "raion"
    ],
    "years": [
     "2024"
    ],
    "boundary_versions": [
+    "MDADM2024",
     "MDRAI2020"
    ]
   },
@@ -4552,7 +4572,7 @@
   {
    "source_id": "italia/istat_posas",
    "title": "ISTAT — Popolazione residente per età e sesso al 1° gennaio (demo.istat.it, POSAS)",
-   "downloaded": "2026-11-28",
+   "downloaded": "2026-12-03",
    "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it.",
    "reference": "1 January 2026. Resident population; the page states that the population by age and sex at 1 January 2026 is an estimate consistent with the census results and the provisional demographic balance of 2025, and that its territorial distribution follows that balance.",
    "raw_versioned": true

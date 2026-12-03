@@ -102,7 +102,7 @@
      "kind": "census",
      "variable": "place_of_birth",
      "source_id": "armenia/armstat_census2022",
-     "levels": "marz (11)"
+     "levels": "NUTS0 (1), marz (11)"
     }
    ],
    "ethnicity": [
@@ -118,7 +118,7 @@
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "armenia/armstat_census2022",
-     "levels": "marz (11)"
+     "levels": "NUTS0 (1), marz (11)"
     }
    ],
    "nationality": [
@@ -134,7 +134,7 @@
      "kind": "census",
      "variable": "citizenship_country",
      "source_id": "armenia/armstat_census2022",
-     "levels": "marz (10)"
+     "levels": "NUTS0 (1), marz (10)"
     }
    ],
    "language": [
@@ -159,7 +159,7 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "armenia/armstat_census2022",
-     "levels": "marz (11)"
+     "levels": "NUTS0 (1), marz (11)"
     }
    ]
   },
@@ -432,14 +432,14 @@
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "belarus/belstat_census2009_timeline",
-     "levels": "oblast (7)"
+     "levels": "NUTS0 (1), oblast (7)"
     },
     {
      "years": "2019",
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "belarus/belstat_census2019",
-     "levels": "oblast (7)"
+     "levels": "NUTS0 (1), oblast (7)"
     }
    ],
    "language": [
@@ -448,14 +448,14 @@
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "belarus/belstat_census2009_timeline",
-     "levels": "oblast (7)"
+     "levels": "NUTS0 (1), oblast (7)"
     },
     {
      "years": "2019",
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "belarus/belstat_census2019",
-     "levels": "oblast (7)"
+     "levels": "NUTS0 (1), oblast (7)"
     }
    ]
   },
@@ -1270,14 +1270,14 @@
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "georgia/geostat_census2014_timeline",
-     "levels": "region (11)"
+     "levels": "NUTS0 (1), region (11)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "georgia/geostat_census2024",
-     "levels": "municipality (63), region (11)"
+     "levels": "NUTS0 (1), municipality (63), region (11)"
     }
    ],
    "nationality": [
@@ -1295,14 +1295,14 @@
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "georgia/geostat_census2014_timeline",
-     "levels": "region (11)"
+     "levels": "NUTS0 (1), region (11)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "georgia/geostat_census2024",
-     "levels": "municipality (63), region (11)"
+     "levels": "NUTS0 (1), municipality (63), region (11)"
     }
    ],
    "religion": [
@@ -1318,14 +1318,14 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "georgia/geostat_census2014_timeline",
-     "levels": "region (11)"
+     "levels": "NUTS0 (1), region (11)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "religion",
      "source_id": "georgia/geostat_census2024",
-     "levels": "municipality (63), region (11)"
+     "levels": "NUTS0 (1), municipality (63), region (11)"
     }
    ]
   },
@@ -1385,14 +1385,14 @@
      "kind": "population register, 1 Jan",
      "variable": "country_of_birth",
      "source_id": "greenland/statgl_bexst8g",
-     "levels": "kommune (6)"
+     "levels": "NUTS0 (1), kommune (6)"
     },
     {
      "years": "2006–2021",
      "kind": "population register, 1 Jan",
      "variable": "country_of_birth",
      "source_id": "greenland/statgl_bexst8g_timeline",
-     "levels": "kommune (6)"
+     "levels": "NUTS0 (1), kommune (6)"
     }
    ]
   },
@@ -2101,21 +2101,21 @@
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "moldova/bns_census2004_timeline",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     },
     {
      "years": "2014",
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "moldova/bns_census2014_timeline",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "ethnicity",
      "source_id": "moldova/bns_rpl2024",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     }
    ],
    "nationality": [
@@ -2133,14 +2133,14 @@
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "moldova/bns_census2014_timeline",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "moldova/bns_rpl2024",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     }
    ],
    "religion": [
@@ -2149,21 +2149,21 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "moldova/bns_census2004_timeline",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     },
     {
      "years": "2014",
      "kind": "census",
      "variable": "religion",
      "source_id": "moldova/bns_census2014_timeline",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     },
     {
      "years": "2024",
      "kind": "census",
      "variable": "religion",
      "source_id": "moldova/bns_rpl2024",
-     "levels": "raion (35)"
+     "levels": "NUTS0 (1), raion (35)"
     }
    ]
   },

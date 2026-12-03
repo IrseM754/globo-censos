@@ -37,6 +37,9 @@ subtotal) and every marz keeps its own printed label, with Armstat's English lab
 
 Geography: archive marz_<nid>.7z -> COD-AB P-code (download_armstat_armenia.MARZ_PAGES ->
 transform_boundaries_armenia_marzes.UNITS); the 11 units must add up to the national total of the same table.
+The national tables (national_hy.7z 5.1 and 5.5, national6_hy.7z birthplace and citizenship; the same parsers) ->
+the Republic of Armenia "AM" at level NUTS0 on AMADM2024 (drawn at the Countries level), with the categories as the
+national tables publish them (some groups listed only in a marz table are inside "Other" nationally).
 Year 2022.
 
 Writes data/processed/armenia_armstat_census2022.csv and armenia_armstat_census2022.labels_en.json.
@@ -57,7 +60,8 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from download_armstat_armenia import MARZ_PAGES, OUT_DIR as RAW, seven_zip  # noqa: E402
-from transform_boundaries_armenia_marzes import BOUNDARY_VERSION, LEVEL, UNITS  # noqa: E402
+from transform_boundaries_armenia_marzes import (  # noqa: E402
+    BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, UNITS)
 
 OUT = schema.PROCESSED_DIR / "armenia_armstat_census2022.csv"
 LABELS = OUT.with_name("armenia_armstat_census2022.labels_en.json")
@@ -256,8 +260,45 @@ def english_labels(hy: Path, en: Path) -> dict[str, dict[str, str]]:
 
 
 def row(rid: str, layer: str, variable: str, category: str, value, share) -> dict:
-    return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR, "layer": layer,
+    level, version = (COUNTRY_LEVEL, COUNTRY_VERSION) if rid == COUNTRY_ID else (LEVEL, BOUNDARY_VERSION)
+    return {"region_id": rid, "level": level, "boundary_version": version, "year": YEAR, "layer": layer,
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
+
+
+def national_rows(tmp: Path, en: dict, en6: dict, sidecar: dict[str, dict[str, str]]) -> list[dict]:
+    """Rows of the Republic of Armenia ("AM") from the national tables, as published there; adds their English labels
+    (Armstat's English edition of the same tables) to the sidecar."""
+    out: list[dict] = []
+    hy, hy6 = tmp / "national_hy", tmp / "national6_hy"
+    for (layer, variable), (_, total, items) in ((("culture", "ethnicity"), ethnicity(table_rows(hy, "5.1"))),
+                                                 (("religion", "religion"), religion(table_rows(hy, "5.5")))):
+        for cat, _ in items:
+            eng = en[variable].get(cat)
+            if eng is None:
+                raise ValueError(f"Armenia, {variable}: no English label for {cat!r}")
+            sidecar[variable].setdefault(cat, EN_FIXES.get(eng, eng))
+        out += [row(COUNTRY_ID, layer, variable, cat, v, v / total) for cat, v in items if v > 0]
+    _, total6, items6 = birthplace(table_by_title(hy6, "ըստ ծննդավայրի"))
+    pob = en6["place_of_birth"]
+    for role, cat, _ in items6:
+        eng = (pob["@karabakh"] if role == "karabakh" else cat if cat == NOT_PUBLISHED_ABROAD
+               else pob.get(compact(cat)))
+        if eng is None:
+            raise ValueError(f"Armenia, place_of_birth: no English label for {cat!r}")
+        sidecar["place_of_birth"].setdefault(cat, EN6_FIXES.get(eng, eng))
+    out += [row(COUNTRY_ID, "culture", "place_of_birth", cat, v, v / total6) for _, cat, v in items6 if v > 0]
+    _, total_c, items_c = citizenship(table_by_title(hy6, "ըստ քաղաքացիության երկրի"))
+    if total_c != total6:
+        raise ValueError(f"Armenia: citizenship total {total_c}, birthplace total {total6}")
+    for cat, _ in items_c:
+        eng = cat if cat == NOT_PUBLISHED_CITIZENSHIP else en6["citizenship_country"].get(compact(cat))
+        if eng is None:
+            raise ValueError(f"Armenia, citizenship_country: no English label for {cat!r}")
+        sidecar["citizenship_country"].setdefault(cat, EN6_FIXES.get(eng, eng))
+    out += [row(COUNTRY_ID, "culture", "citizenship_country", cat, v, v / total_c) for cat, v in items_c if v > 0]
+    print(f"Armenia (national tables): {total6:.0f}; categories "
+          f"{ {v: sum(1 for r in out if r['variable'] == v) for v in sidecar} }")
+    return out
 
 
 def main() -> int:
@@ -326,6 +367,7 @@ def main() -> int:
             if s != nat[variable]:
                 raise ValueError(f"{variable}: the 11 units add up to {s}, Armenia {nat[variable]}")
             print(f"{variable}: Armenia {s:.0f}, {len(sidecar[variable])} categories")
+        out += national_rows(Path(tmp), en, en6, sidecar)
 
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,51 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Moldoveni,1848670.0,0.7673354759470647,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Români,193197.0,0.08019111682806833,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Ucraineni,123586.0,0.051297377103752394,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Ruși,81630.0,0.033882518189595166,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Găgăuzi,97205.0,0.04034730099987257,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Bulgari,38236.0,0.015870782377769947,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Romi/Țigani,9356.0,0.0038834355038815677,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Alte etnii,13879.0,0.005760816733472882,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,culture,ethnicity,Nu au declarat etnia,3448.0,0.0014311763165224076,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Moldovenească,1159857.0,0.4814268761463834,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Română,765838.0,0.3178797006649906,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Ucraineană,71878.0,0.029834713247969144,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Rusă,280050.0,0.11624156828367177,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Găgăuză,87407.0,0.03628040263871058,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Bulgară,28839.0,0.0119703288260411,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Romani (Țigănească),7640.0,0.003171167940322272,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Altă limbă,6116.0,0.0025385946496087716,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,mother_tongue,Nu au declarat limba maternă,1582.0,0.0006566476023023343,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Moldovenească,1049220.0,0.4498622398184807,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Română,784829.0,0.33650228914288555,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Ucraineană,47977.0,0.020570557823689262,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Rusă,370599.0,0.15889755839050831,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Găgăuză,50546.0,0.021672039013614804,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Bulgară,17586.0,0.007540151111728523,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Romani (Țigănească),5898.0,0.002528819018365452,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Altă limbă,4589.0,0.001967573834397941,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,language,language_usually_spoken,Nu au declarat limba vorbită de obicei,1070.0,0.0004587718463294393,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Ortodoxă,2271105.0,0.9426774038096353,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Baptistă,26226.0,0.010885739581530354,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Martorii lui Iehova,16505.0,0.006850801944374227,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Penticostală,12606.0,0.005232427101531749,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Adventistă,6982.0,0.0028980490260903276,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Creștină după Evanghelie,6364.0,0.002641533085367924,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Staroveri (Ortodoxă Rusă de rit vechi),4053.0,0.0016822962908542105,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Islam,3138.0,0.0013025032718234672,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Catolică,2586.0,0.0010733822373918058,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Alte religii,4720.0,0.0019591508741258015,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Liber cugetător,440.0,0.0001826327086049476,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Agnostic,2117.0,0.0008787123729924411,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Ateu,14211.0,0.005898621413602069,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Fără religie,20051.0,0.00832265554599501,moldova/bns_rpl2024
+MD,NUTS0,MDADM2024,2024,religion,religion,Nu au declarat religia,18103.0,0.007514090736080378,moldova/bns_rpl2024
+MD-BD,NUTS0,MDADM2024,2024,culture,ethnicity,no data,,,moldova/bns_rpl2024
+MD-BD,NUTS0,MDADM2024,2024,language,mother_tongue,no data,,,moldova/bns_rpl2024
+MD-BD,NUTS0,MDADM2024,2024,language,language_usually_spoken,no data,,,moldova/bns_rpl2024
+MD-BD,NUTS0,MDADM2024,2024,religion,religion,no data,,,moldova/bns_rpl2024
+MD-SN,NUTS0,MDADM2024,2024,culture,ethnicity,no data,,,moldova/bns_rpl2024
+MD-SN,NUTS0,MDADM2024,2024,language,mother_tongue,no data,,,moldova/bns_rpl2024
+MD-SN,NUTS0,MDADM2024,2024,language,language_usually_spoken,no data,,,moldova/bns_rpl2024
+MD-SN,NUTS0,MDADM2024,2024,religion,religion,no data,,,moldova/bns_rpl2024

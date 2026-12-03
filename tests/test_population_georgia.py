@@ -23,7 +23,7 @@ def test_parse_regions_units_and_spellings():
     df = ge.parse(2026, _data(), UNITS)
     got = {(r.boundary_version, r.region_id): r.population for r in df.itertuples()}
     assert got == {("GEADM2019", "GE11"): 1600, ("GEADM2019", "GE15"): 400, ("GEADM2019", "GE26"): 500,
-                   ("GEMUN2019", "GE1511"): 300, ("GEMUN2019", "GE1523"): 100, ("GEMUN2019", "GE2636"): 500}
+                   ("GEMUN2019", "GE1511"): 300, ("GEMUN2019", "GE1523"): 100, ("GEMUN2019", "GE2636"): 500, ("GEADM2024", "GE"): 2500}   # GE = published national figure
     assert set(df["year"]) == {2026}
 
 

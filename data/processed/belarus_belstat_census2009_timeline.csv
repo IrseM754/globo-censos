@@ -1,4 +1,31 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Белорусы,7957252.0,0.8372699487689512,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Русские,785084.0,0.08260731725717915,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Поляки,294549.0,0.030992737962797435,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Украинцы,158723.0,0.016700991507929402,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Евреи,12926.0,0.0013600865421614728,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Армяне,8512.0,0.0008956410836204902,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Татары,7316.0,0.0007697967772283254,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Цыгане,7079.0,0.0007448594021322192,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Азербайджанцы,5567.0,0.0005857652622785795,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Литовцы,5087.0,0.0005352591861345669,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Молдоване,3465.0,0.000364590737164591,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Туркмены,2685.0,0.0002825183634305705,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Немцы,2474.0,0.0002603167341255983,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Грузины,2400.0,0.000252530380720063,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Китайцы,1642.0,0.00017277286880930978,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Узбеки,1593.0,0.00016761704020294184,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Латыши,1549.0,0.00016298731655640735,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Казахи,1355.0,0.00014257444411486892,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Арабы,1330.0,0.0001399439193157016,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Чуваши,1277.0,0.00013436720674146686,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,culture,ethnicity,Not published (other nationalities or not stated),241942.0,0.02545737723840562,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,mother_tongue,белорусский,5058402.0,0.5322500762063034,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,mother_tongue,русский,3948074.0,0.4154202626379092,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,mother_tongue,Not published (other languages or not stated),497331.0,0.05232966115578736,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,language_at_home,белорусский,2227175.0,0.2343455627834193,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,language_at_home,русский,6672964.0,0.7021358914380311,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,2009,language,language_at_home,Not published (other languages or not stated),603668.0,0.06351854577854958,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,2009,culture,ethnicity,Белорусы,1233377.0,0.8802435381111737,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,2009,culture,ethnicity,Русские,89685.0,0.06400690276817275,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,2009,culture,ethnicity,Поляки,17539.0,0.01251733364164556,belarus/belstat_census2009_timeline
@@ -188,6 +215,27 @@ BY-MA,oblast,BYOBL2005,2009,language,mother_tongue,Not published (other language
 BY-MA,oblast,BYOBL2005,2009,language,language_at_home,белорусский,215543.0,0.19605975764389552,belarus/belstat_census2009_timeline
 BY-MA,oblast,BYOBL2005,2009,language,language_at_home,русский,840815.0,0.7648125205798937,belarus/belstat_census2009_timeline
 BY-MA,oblast,BYOBL2005,2009,language,language_at_home,Not published (other languages or not stated),43016.0,0.03912772177621082,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Белорусы,8159073.0,0.8122330015707941,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Русские,1141731.0,0.11365894104837945,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Поляки,395712.0,0.03939299789542049,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Украинцы,237014.0,0.023594664814777393,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Евреи,27798.0,0.002767281648008902,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Армяне,10191.0,0.001014510658135791,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Татары,10089.0,0.001004356592084388,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Цыгане,9927.0,0.0009882295460027473,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Азербайджанцы,6362.0,0.0006333349825394861,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Литовцы,6387.0,0.0006358237242187516,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Молдоване,4267.0,0.0004247784298170367,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Туркмены,921.0,9.168524346414126e-05,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Немцы,4805.0,0.0004783361507548304,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Грузины,3031.0,0.00030173504119415,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Китайцы,75.0,7.46622503779652e-06,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Узбеки,1571.0,0.00015639252712504445,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Латыши,2239.0,0.00022289170479501878,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Казахи,1239.0,0.0001233420376243985,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Арабы,490.0,4.877933691360393e-05,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Чуваши,2242.0,0.00022319035379653063,belarus/belstat_census2009_timeline
+BY,NUTS0,BYADM2019,1999,culture,ethnicity,Not published (other nationalities or not stated),20073.0,0.0019982604691158607,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,1999,culture,ethnicity,Белорусы,1262598.0,0.8501799548177053,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,1999,culture,ethnicity,Русские,128740.0,0.08668805699298698,belarus/belstat_census2009_timeline
 BY-BR,oblast,BYOBL2005,1999,culture,ethnicity,Поляки,27136.0,0.018272231742750465,belarus/belstat_census2009_timeline

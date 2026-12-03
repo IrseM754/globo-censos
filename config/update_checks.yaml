@@ -79,10 +79,25 @@ sources:
     - kind: hash   # table 05185 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/05185
       note: new SSB foreign-born-by-country-of-birth year (re-run download_ssb_norway_foreign_born.py)
+  norge/ssb_church_members:   # Church of Norway members (12026)
+    - kind: hash   # table 12026 metadata: its year list grows with each yearly release
+      url: https://data.ssb.no/api/v0/en/table/12026
+      note: new SSB year of Church of Norway members (12026)
+  norge/ssb_religious_communities:   # members of communities outside the Church of Norway (06326)
+    - kind: hash   # table 06326 metadata: its year list grows with each yearly release
+      url: https://data.ssb.no/api/v0/en/table/06326
+      note: new SSB year of members of religious and philosophical communities (06326)
   norge/ssb_population:   # total population by municipality, 1 January (F2 total population)
     - kind: hash   # table 07459 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/07459
       note: new SSB population year (each spring)
+  luxembourg/statec_communes:   # census 2021 by commune (DF_B1625 / DF_B1626): final, a change means a correction
+    - kind: hash
+      url: https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_GROUP7_10@DF_B1625/1.0
+      note: STATEC revised the census 2021 commune table DF_B1625
+    - kind: hash
+      url: https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_GROUP7_10@DF_B1626/1.0
+      note: STATEC revised the census 2021 commune table DF_B1626
   luxembourg/statec_lustat:   # newest reference date of the total population series of DF_B1113 (1 January)
     - {kind: text, url: "https://lustat.statec.lu/rest/data/LU1,DF_B1113,1.2/L01.A?lastNObservations=1", pattern: 'TIME_PERIOD" value="[0-9-]+"'}
   island/hagstofa:
@@ -101,6 +116,14 @@ sources:
     - kind: hash   # StatBank table info: its period list grows with each quarterly release
       url: https://api.statbank.dk/v1/tableinfo/FOLK1C?lang=en&format=JSON
       note: new Statistics Denmark quarter of population by country of origin (FOLK1C)
+  danmark/dst_church:   # National Church membership by municipality, 1 January (KM6)
+    - kind: hash   # StatBank table info: its year list grows with each 1 January release
+      url: https://api.statbank.dk/v1/tableinfo/KM6?lang=en&format=JSON
+      note: new Statistics Denmark year of National Church membership by municipality (KM6)
+  danmark/dst_church_quarterly:   # National Church membership by parish, quarterly (KM1)
+    - kind: hash   # StatBank table info: its period list grows with each quarterly release
+      url: https://api.statbank.dk/v1/tableinfo/KM1?lang=en&format=JSON
+      note: new Statistics Denmark quarter of National Church membership (KM1)
   danmark/dst_bef5:
     - kind: hash   # StatBank table info: its year list grows with each 1 January release
       url: https://api.statbank.dk/v1/tableinfo/BEF5?lang=en&format=JSON
@@ -472,6 +495,9 @@ sources:
   russia/rosstat_vpn2020:
     - kind: manual
       reason: rosstat.gov.ru resets the connection or presents a certificate of a Russian CA that this machine does not trust (2026-11-23); the final 2020 census workbooks (files dated 31 Dec 2022) are fetched from the Internet Archive copy of the official URL, verified by its SHA-1 digest (pipeline/download_rosstat_vpn2020.py). Check the Volume 4 and 5 pages for a new edition (a new digest in the Archive CDX index).
+  russia/rosstat_vpn2020_birthplace:
+    - kind: manual
+      reason: same as russia/rosstat_vpn2020 (rosstat.gov.ru unreachable from here; Volume 6 table 1 is fetched from the Internet Archive copy of the official URL, verified by its digest). The 2020 census is final; check the Volume 6 page for a new edition.
   russia/geoboundaries_adm1:
     - kind: json   # geoBoundaries API record of the current gbOpen release
       url: https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/
@@ -630,6 +656,8 @@ sources:
     - {kind: http, url: "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"}
   srbija/rzs_population:   # the database page shows the table's last update and its newest period
     - {kind: text, url: "https://data.stat.gov.rs/Home/Result/18010403?languageCode=en-US", pattern: 'Last updated on:\s*[0-9/]+', note: new SORS population estimates (table 18010403)}
+  portugal/ine_foreign_residents:   # INE indicator 0013219 (foreign residents with a residence permit)
+    - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0013219&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE year of foreign residents by nationality (0013219)}
   portugal/ine_census2021_religion:
     - kind: hash   # indicator metadata: its last-update date changes if INE revises the 2021 census religion table
       url: https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0012311&lang=EN

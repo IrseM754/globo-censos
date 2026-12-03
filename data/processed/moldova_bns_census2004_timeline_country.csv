@@ -1,0 +1,27 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Moldoveni,2564850.0,0.7580840425946966,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Ucraineni,282406.0,0.08346978658907846,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Ruși,201219.0,0.059473619496992904,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Găgăuzi,147500.0,0.043596076294020215,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Bulgari,65662.0,0.019407495333003087,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Români,73276.0,0.021657939569631357,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Evrei,3608.0,0.0010664043611445758,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Polonezi,2383.0,0.0007043352529400011,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,Țigani,12271.0,0.0036268979810435394,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,culture,ethnicity,"Altele, nedeclarată",30157.0,0.008913402527449273,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Ortodoxă,3158015.0,0.9334038161197304,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Baptistă,32754.0,0.00968098903684297,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Adventistă de ziua a șaptea,13503.0,0.003991036055580712,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Penticostală,9179.0,0.0027130059952732988,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Creștină de rit vechi,5094.0,0.0015056163568931457,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Creștină după Evanghelie,5075.0,0.0015000005911332379,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Romano-catolică,4645.0,0.0013729069449879587,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Evanghelică sinodo prezbiterian,3596.0,0.0010628575617172658,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Alte religii,29813.0,0.008811727610533048,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Atei,12724.0,0.0037607896594244964,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Fără religie,33207.0,0.009814880715223927,moldova/bns_census2004_timeline
+MD,NUTS0,MDADM2024,2004,religion,religion,Nedeclarată,75727.0,0.02238237335265945,moldova/bns_census2004_timeline
+MD-BD,NUTS0,MDADM2024,2004,culture,ethnicity,no data,,,moldova/bns_census2004_timeline
+MD-BD,NUTS0,MDADM2024,2004,religion,religion,no data,,,moldova/bns_census2004_timeline
+MD-SN,NUTS0,MDADM2024,2004,culture,ethnicity,no data,,,moldova/bns_census2004_timeline
+MD-SN,NUTS0,MDADM2024,2004,religion,religion,no data,,,moldova/bns_census2004_timeline

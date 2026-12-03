@@ -13,6 +13,9 @@ Geography:
 - LAU 2024: ISTAT municipality code xxxxxx -> IT_xxxxxx. Municipalities created by a merger after LAU 2024 (on
   2026-11-28: 4 new municipalities, each from 2 LAU 2024 units) have no LAU polygon; they and their former LAU units
   get no LAU population (a total is never split between units). Every other code must match one to one.
+  Those former LAU units still carry the foreign-residents timeline (newest year 2021): they get the population
+  ISTAT published for them at 1 January of that year (`former_units/`, see former_rows), never a share of the
+  merged municipality.
 - NUTS 3 (NUTS 2024) = sum of its municipalities through the GISCO LAU 2024 -> NUTS 2024 table; a merged
   municipality counts in the NUTS 3 of its former LAU units (which must all lie in one NUTS 3 of the same
   province). NUTS 2 = sum of its NUTS 3 regions; NUTS 0 IT = the published regions added up.
@@ -147,6 +150,24 @@ def build(year: int, comuni: dict[str, int], provs: dict[str, int], regions: dic
             .reset_index(drop=True))
 
 
+def former_rows(out: pd.DataFrame, lau_ids: set[str], folder: Path = RAW / "former_units") -> pd.DataFrame:
+    """LAU 2024 units without a newest population (merged since) -> their own published total at 1 January of the
+    older POSAS file (the newest year of their figures on the map). Units absent from that file stay without one."""
+    files = sorted(folder.glob("POSAS_*_it_Comuni.zip")) if folder.is_dir() else []
+    if not files:
+        return out
+    if len(files) != 1:
+        raise SystemExit(f"expected one POSAS file in {folder}, found {[f.name for f in files]}")
+    year, text = read_zip(files[0])
+    totals = read_totals(text, *KINDS["Comuni"])
+    have = set(out.loc[out["boundary_version"] == "LAU2024", "region_id"])
+    rows = [{"region_id": i, "level": "LAU", "boundary_version": "LAU2024", "year": year,
+             "population": totals[i[3:]], "source_id": SOURCE_ID}
+            for i in sorted(lau_ids - have) if i[3:] in totals]
+    return (pd.concat([out, pd.DataFrame(rows, columns=POP_COLUMNS)], ignore_index=True)
+            .sort_values(["boundary_version", "region_id"]).reset_index(drop=True))
+
+
 def main() -> int:
     totals, years = {}, set()
     for kind, (code_col, width) in KINDS.items():
@@ -162,9 +183,12 @@ def main() -> int:
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     links = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str, keep_default_na=False)
     links = links[links["lau_id"].str.startswith("IT_")]
-    out = build(year, totals["Comuni"], totals["Province"], totals["Regioni"],
-                set(lau.loc[lau["region_id"].str.startswith("IT_"), "region_id"]),
+    lau_ids = set(lau.loc[lau["region_id"].str.startswith("IT_"), "region_id"])
+    out = build(year, totals["Comuni"], totals["Province"], totals["Regioni"], lau_ids,
                 dict(zip(links["lau_id"], links["nuts3"])))
+    n = len(out)
+    out = former_rows(out, lau_ids)
+    print(f"former LAU 2024 units with an older population: {len(out) - n}")
     n24 = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     bad = set(out.loc[out["boundary_version"] == "NUTS2024", "region_id"]) - set(n24["region_id"])
     if bad:

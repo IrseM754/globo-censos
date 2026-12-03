@@ -24,8 +24,13 @@ build_categories.py. Every header cell is checked to start with the Romanian lab
 Geography: unit name as printed by the BNS -> ISO 3166-2 code of data/boundaries/MDRAI2020
 (transform_boundaries_moldova_raions.BNS_NAMES). Bender and the Left Bank of the Dniester (not enumerated by the
 2014 census) get an explicit "no data" row in every mode. Year 2014 (census day 12 May 2014).
+The published "Total" row of every sheet (the enumerated territory; same arithmetic checks as the units) -> the whole
+country "MD" at level NUTS0 on MDADM2024 (drawn at the Countries level), with Bender and the Left Bank as "no data"
+there too; these rows go to moldova_bns_census2014_timeline_country.csv (their "no data" rows would repeat the keys
+of the raion level).
 
-Writes data/processed/moldova_bns_census2014_timeline.csv and moldova_bns_census2014_timeline.labels_en.json.
+Writes data/processed/moldova_bns_census2014_timeline.csv, moldova_bns_census2014_timeline_country.csv and
+moldova_bns_census2014_timeline.labels_en.json.
 """
 from __future__ import annotations
 
@@ -39,12 +44,13 @@ import xlrd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 from transform_boundaries_moldova_raions import (  # noqa: E402
-    BNS_NAMES, BOUNDARY_VERSION, LEVEL, NOT_ENUMERATED)
+    BNS_NAMES, BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL, COUNTRY_VERSION, LEVEL, NOT_ENUMERATED)
 
 RAW = schema.RAW_DIR / "moldova" / "bns_census2014_timeline"
 WB_MAIN = RAW / "Caracteristici_populatie_RPL_2014_rom_rus_eng.xls"
 WB_COMMUNES = RAW / "Caracteristici_populatie_Comune_RPL_2014_rom_rus_eng.xls"
 OUT = schema.PROCESSED_DIR / "moldova_bns_census2014_timeline.csv"
+OUT_COUNTRY = schema.PROCESSED_DIR / "moldova_bns_census2014_timeline_country.csv"
 LABELS = OUT.with_name("moldova_bns_census2014_timeline.labels_en.json")
 SOURCE_ID = "moldova/bns_census2014_timeline"
 YEAR = 2014
@@ -109,13 +115,16 @@ def unit_rows(sheet: xlrd.sheet.Sheet) -> dict[str, list]:
 
 
 def frame(rid: str, layer: str, variable: str, items: list[tuple[str, float]], total: float) -> list[dict]:
-    return [{"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+    """Rows of a unit; rid "Total" = the national row -> the whole country (MDADM2024)."""
+    level, version = (COUNTRY_LEVEL, COUNTRY_VERSION) if rid == "Total" else (LEVEL, BOUNDARY_VERSION)
+    rid = COUNTRY_ID if rid == "Total" else rid
+    return [{"region_id": rid, "level": level, "boundary_version": version, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
              "share": v / total, "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
 
-def nodata(rid: str, layer: str, variable: str) -> dict:
-    return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+def nodata(rid: str, layer: str, variable: str, level: str = LEVEL, version: str = BOUNDARY_VERSION) -> dict:
+    return {"region_id": rid, "level": level, "boundary_version": version, "year": YEAR,
             "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
             "share": None, "source_id": SOURCE_ID}
 
@@ -140,9 +149,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
         vals = [num(v) for v in row[3:18]]
         if sum(vals[:-1]) != num(row[2]) or num(row[2]) + vals[-1] != enumerated[name]:
             raise ValueError(f"religion, {name}: groups do not add up to the published totals")
-        if name != "Total":
-            cats = [ro for ro, _ in RELIGIONS] + [RELIGION_RESIDUAL[0]]
-            out += frame(iso[name], "religion", "religion", list(zip(cats, vals)), enumerated[name])
+        cats = [ro for ro, _ in RELIGIONS] + [RELIGION_RESIDUAL[0]]
+        out += frame(iso.get(name, name), "religion", "religion", list(zip(cats, vals)), enumerated[name])
     labels["religion"] = dict(RELIGIONS + [RELIGION_RESIDUAL])
 
     book = xlrd.open_workbook(WB_MAIN)
@@ -159,14 +167,14 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             not_declared = enumerated[name] - declared
             if not_declared < 0:
                 raise ValueError(f"sheet {sh}, {name}: declared population above the enumerated population")
-            if name != "Total":
-                items = list(zip([ro for ro, _ in cats], counts)) + [(residual[0], not_declared)]
-                out += frame(iso[name], layer, variable, items, enumerated[name])
+            items = list(zip([ro for ro, _ in cats], counts)) + [(residual[0], not_declared)]
+            out += frame(iso.get(name, name), layer, variable, items, enumerated[name])
         labels[variable] = dict(cats + [residual])
 
     modes = [("religion", "religion")] + [(layer, var) for _, layer, var, _, _ in PERCENT_SHEETS]
     for code in sorted(NOT_ENUMERATED):
         out += [nodata(code, layer, var) for layer, var in modes]
+        out += [nodata(code, layer, var, COUNTRY_LEVEL, COUNTRY_VERSION) for layer, var in modes]
 
     print(f"Enumerated population {enumerated['Total']:.0f}")
     return pd.DataFrame(out, columns=schema.COLUMNS), labels
@@ -178,9 +186,12 @@ def main() -> int:
         return 1
     df, labels = transform()
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(OUT, index=False)
+    country = df["level"] == COUNTRY_LEVEL
+    df[~country].to_csv(OUT, index=False)
+    df[country].to_csv(OUT_COUNTRY, index=False)
+    print(f"Saved: {OUT_COUNTRY} ({int(country.sum())} rows)")
     LABELS.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(f"Saved: {OUT} ({len(df)} rows, {df['region_id'].nunique()} regions)")
+    print(f"Saved: {OUT} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {LABELS}")
     return 0
 

@@ -27,7 +27,7 @@ def test_newest_release_is_the_latest_quarter():
 
 def test_parse_marzes_in_persons_without_towns():
     df = am.parse(2026, _data(), UNITS)
-    assert dict(zip(df["region_id"], df["population"])) == {"AM01": 1151400, "AM02": 136900, "AM05": 217700}
+    assert dict(zip(df["region_id"], df["population"])) == {"AM01": 1151400, "AM02": 136900, "AM05": 217700, "AM": 1506000}  # AM = national figure
 
 
 def test_units_must_add_up_to_the_national_figure():

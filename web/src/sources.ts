@@ -154,6 +154,7 @@ main.append(
   freshnessTable(),
   gapsSection(),
   section("categories-h", "about.categories.heading", t("about.categories.body")),
+  section("dual-h", "about.dual.heading", t("about.dual.body")),
   section("updates-h", "about.updates.heading", t("about.updates.body")),
   sourceList("sources-h", "about.sources.heading", "about.sources.help", sources.data_sources),
   sourceList("reference-h", "about.reference.heading", "about.reference.help", sources.reference_sources),

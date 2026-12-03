@@ -14,6 +14,12 @@ import transform_bns_moldova_census2004_timeline as md04  # noqa: E402
 @pytest.mark.skipif(not md04.have_raw(), reason="run download_bns_moldova_census2004_timeline.py")
 def test_moldova_census2004():
     df, labels = md04.transform()
+    country = df[df["level"] == "NUTS0"]                                  # the published national rows
+    assert set(country["boundary_version"]) == {"MDADM2024"} and set(country["region_id"]) == {"MD", "MD-BD", "MD-SN"}
+    md = country[country["region_id"] == "MD"]
+    assert md.groupby("variable")["value"].sum().eq(3383332).all()
+    assert md.set_index(["variable", "category"]).loc[("ethnicity", "Moldoveni"), "value"] == 2564850
+    df = df[df["level"] != "NUTS0"]
     nd = df["category"] == schema.NO_DATA_CATEGORY
     d = df[~nd]
     assert set(d["year"]) == {2004} and (df["source_id"] == "moldova/bns_census2004_timeline").all()

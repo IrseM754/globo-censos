@@ -28,7 +28,12 @@ test("coverage counts countries with valid figures and the recent ones among the
   assert.deepEqual(at(2001), { year: 2001, covered: 1, recent: 1 });
   assert.deepEqual(at(2012), { year: 2012, covered: 2, recent: 1 });   // 2001 is 11 years old
   assert.deepEqual(at(2025), { year: 2025, covered: 3, recent: 2 });
-  assert.deepEqual(sliderRange([2021, 2001, 2025]), { min: 2001, max: 2025 });
+  // The slider always starts at the start year (2000): older figures show there with their own year, and a mode
+  // whose first figures are later still starts there.
+  assert.deepEqual(sliderRange([2021, 2001, 2025]), { min: 2000, max: 2025 });
+  assert.deepEqual(sliderRange([1991, 1999, 2011]), { min: 2000, max: 2011 });
+  assert.deepEqual(sliderRange([1989, 1999]), { min: 1989, max: 1999 });   // nothing reaches the start year
+  assert.deepEqual(sliderRange([2021, 2001, 2025], 1980), { min: 1980, max: 2025 });
   assert.equal(sliderRange([]), null);
 });
 
