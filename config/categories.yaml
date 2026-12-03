@@ -41756,6 +41756,388 @@ nederland/cbs_statline:
   - en: South Africa
     original: Zuid-Afrika
     status: ok
+nederland/cbs_statline_older_timeline:
+  citizenship_country:
+  - en: American
+    original: Amerikaans
+    status: ok
+  - en: Belgian
+    original: Belgisch
+    status: ok
+  - en: Brazilian
+    original: Braziliaans
+    status: ok
+  - en: British
+    original: Brits
+    status: ok
+  - en: Bulgarian
+    original: Bulgaars
+    status: ok
+  - en: German
+    original: Burger van Bondsrepubliek Duitsland
+    status: ok
+  - en: Chinese
+    original: Chinees
+    status: ok
+  - en: Eritrean
+    original: Eritrees
+    status: ok
+  - en: French
+    original: Frans
+    status: ok
+  - en: Greek
+    original: Grieks
+    status: ok
+  - en: Hungarian
+    original: Hongaars
+    status: ok
+  - en: Irish
+    original: Iers
+    status: ok
+  - en: Indian
+    original: Indiaas
+    status: ok
+  - en: Indonesian
+    original: Indonesisch
+    status: ok
+  - en: Iraqi
+    original: Iraaks
+    status: ok
+  - en: Italian
+    original: Italiaans
+    status: ok
+  - en: Japanese
+    original: Japans
+    status: ok
+  - en: Moroccan
+    original: Marokkaans
+    status: ok
+  - en: Dutch
+    original: Nederlands
+    status: ok
+  - en: Oceania
+    original: Oceanië
+    status: ok
+  - en: Other Africa
+    original: Overig Afrika
+    status: ok
+  - en: Other America
+    original: Overig Amerika
+    status: ok
+  - en: Other Asia
+    original: Overig Azië
+    status: ok
+  - en: Other Europe (excluding Dutch nationals)
+    original: Overige Europa ( exclusief Nederlands)
+    status: ok
+  - en: Polish
+    original: Pools
+    status: ok
+  - en: Portuguese
+    original: Portugees
+    status: ok
+  - en: Romanian
+    original: Roemeens
+    status: ok
+  - en: Russian
+    original: Russisch
+    status: ok
+  - en: Spanish
+    original: Spaans
+    status: ok
+  - en: Stateless / unknown
+    original: Staatloos / onbekend
+    status: ok
+  - en: Surinamese
+    original: Surinaams
+    status: ok
+  - en: Syrian
+    original: Syrisch
+    status: ok
+  - en: Thai
+    original: Thais
+    status: ok
+  - en: Turkish
+    original: Turks
+    status: ok
+  country_of_birth:
+  - en: (former) Yugoslavia
+    original: (voormalig) Joegoslavië
+    status: ok
+  - en: (former) Netherlands Antilles and Aruba
+    original: (voormalige) Nederlandse Antillen, Aruba
+    status: ok
+  - en: (former) Soviet Union
+    original: (voormalige) Sovjet-Unie
+    status: ok
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Canada and other North America
+    original: Canada en overig Noord-Amerika
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Dominican Republic
+    original: Dominicaanse Republiek
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Philippines
+    original: Filippijnen
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: Hong Kong
+    original: Hongkong
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran (Islamic Republic of)
+    original: Iran
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Cape Verde
+    original: Kaapverdië
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: The Netherlands
+    original: Nederland
+    status: ok
+  - en: Austria
+    original: Oostenrijk
+    status: ok
+  - en: Other Africa
+    original: Overig Afrika
+    status: ok
+  - en: Other America
+    original: Overig Amerika
+    status: ok
+  - en: Other Asia
+    original: Overig Azië
+    status: ok
+  - en: Other Europe
+    original: Overig Europa
+    status: ok
+  - en: Other Oceania
+    original: Overig Oceanië
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Surinam
+    original: Suriname
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten van Amerika
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
+  country_of_origin:
+  - en: (former) Yugoslavia
+    original: (voormalig) Joegoslavië
+    status: ok
+  - en: (former) Netherlands Antilles, Aruba
+    original: (voormalige) Nederlandse Antillen, Aruba
+    status: ok
+  - en: (former) Soviet Union
+    original: (voormalige) Sovjet-Unie
+    status: ok
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Canada and other North America
+    original: Canada en overig Noord-Amerika
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Dominican Republic
+    original: Dominicaanse Republiek
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Philippines
+    original: Filippijnen
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: Hong-Kong
+    original: Hongkong
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Cape Verde
+    original: Kaapverdië
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: Dutch background
+    original: Nederlandse achtergrond
+    status: ok
+  - en: Austria
+    original: Oostenrijk
+    status: ok
+  - en: Other Africa
+    original: Overig Afrika
+    status: ok
+  - en: Other America
+    original: Overig Amerika
+    status: ok
+  - en: Other Asia
+    original: Overig Azië
+    status: ok
+  - en: Other Europe (excluding Dutch background)
+    original: Overig Europa
+    status: ok
+  - en: Other Oceania
+    original: Overig Oceanië
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Surinam
+    original: Suriname
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten van Amerika
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
 nederland/cbs_statline_timeline:
   citizenship_country:
   - en: Afghan
@@ -63218,6 +63600,88 @@ uk/dfe_spc:
   - en: Language unclassified
     original: Language unclassified
     status: ok
+uk/nisra_census2001_timeline:
+  country_of_birth:
+  - en: Elsewhere
+    original: Elsewhere
+    status: ok
+  - en: England
+    original: England
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: Other EU countries
+    original: Other EU countries
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  - en: Scotland
+    original: Scotland
+    status: ok
+  - en: Wales
+    original: Wales
+    status: ok
+  ethnicity:
+  - en: Bangladeshi
+    original: Bangladeshi
+    status: ok
+  - en: Black African
+    original: Black African
+    status: ok
+  - en: Black Caribbean
+    original: Black Caribbean
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Irish Traveller
+    original: Irish Traveller
+    status: ok
+  - en: Mixed
+    original: Mixed
+    status: ok
+  - en: Other Asian
+    original: Other Asian
+    status: ok
+  - en: Other Black
+    original: Other Black
+    status: ok
+  - en: Other ethnic group
+    original: Other ethnic group
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: White
+    original: White
+    status: ok
+  religion:
+  - en: Catholic
+    original: Catholic
+    status: ok
+  - en: Church of Ireland
+    original: Church of Ireland
+    status: ok
+  - en: Methodist Church in Ireland
+    original: Methodist Church in Ireland
+    status: ok
+  - en: No religion or religion not stated
+    original: No religion or religion not stated
+    status: ok
+  - en: Other Christian (including Christian related)
+    original: Other Christian (including Christian related)
+    status: ok
+  - en: Other religions and philosophies
+    original: Other religions and philosophies
+    status: ok
+  - en: Presbyterian Church in Ireland
+    original: Presbyterian Church in Ireland
+    status: ok
 uk/nisra_census2011_timeline:
   country_of_birth:
   - en: England
@@ -63614,6 +64078,289 @@ uk/nomis_aps_nm17:
     status: ok
   - en: Not published (rest of the population counted)
     original: Not published (rest of the population counted)
+    status: ok
+uk/nrs_census2001_timeline:
+  country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Baltic States
+    original: Baltic States
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Channel Islands and Isle of Man
+    original: Channel Islands and Isle of Man
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czech Republic
+    original: Czech Republic
+    status: ok
+  - en: Democratic Republic of Congo
+    original: Democratic Republic of Congo
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: England
+    original: England
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: Former Yugoslavia
+    original: Former Yugoslavia
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland part not specified
+    original: Ireland part not specified
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Kenya
+    original: Kenya
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Malaysia
+    original: Malaysia
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: New Zealand
+    original: New Zealand
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Non EU Countries in Western Europe
+    original: Non EU Countries in Western Europe
+    status: ok
+  - en: North Africa
+    original: North Africa
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Other Caribbean & West Indies
+    original: Other Caribbean & West Indies
+    status: ok
+  - en: Other Central and Western Africa
+    original: Other Central and Western Africa
+    status: ok
+  - en: Other Eastern Europe
+    original: Other Eastern Europe
+    status: ok
+  - en: Other European countries in former USSR
+    original: Other European countries in former USSR
+    status: ok
+  - en: Other Far East
+    original: Other Far East
+    status: ok
+  - en: Other Middle East
+    original: Other Middle East
+    status: ok
+  - en: Other North America
+    original: Other North America
+    status: ok
+  - en: Other Oceania
+    original: Other Oceania
+    status: ok
+  - en: Other South Asia
+    original: Other South Asia
+    status: ok
+  - en: Other South and Eastern Africa
+    original: Other South and Eastern Africa
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Scotland
+    original: Scotland
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapore
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: UK part not specified
+    original: UK part not specified
+    status: ok
+  - en: United States of America
+    original: United States of America
+    status: ok
+  - en: Wales
+    original: Wales
+    status: ok
+  - en: Western and Central Asia (Asian countries in former USSR)
+    original: Western and Central Asia (Asian countries in former USSR)
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  ethnicity:
+  - en: African
+    original: African
+    status: ok
+  - en: Any Mixed Background
+    original: Any Mixed Background
+    status: ok
+  - en: Bangladeshi
+    original: Bangladeshi
+    status: ok
+  - en: Black Scottish or Other Black
+    original: Black Scottish or Other Black
+    status: ok
+  - en: Caribbean
+    original: Caribbean
+    status: ok
+  - en: Chinese
+    original: Chinese
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Other Ethnic Group
+    original: Other Ethnic Group
+    status: ok
+  - en: Other South Asian
+    original: Other South Asian
+    status: ok
+  - en: Other White
+    original: Other White
+    status: ok
+  - en: Other White British
+    original: Other White British
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: White Irish
+    original: White Irish
+    status: ok
+  - en: White Scottish
+    original: White Scottish
+    status: ok
+  religion:
+  - en: Another Religion
+    original: Another Religion
+    status: ok
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Church of Scotland
+    original: Church of Scotland
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: None
+    original: None
+    status: ok
+  - en: Not Answered
+    original: Not Answered
+    status: ok
+  - en: Other Christian
+    original: Other Christian
+    status: ok
+  - en: Roman Catholic
+    original: Roman Catholic
+    status: ok
+  - en: Sikh
+    original: Sikh
     status: ok
 uk/nrs_census2011_timeline:
   country_of_birth:
@@ -64117,6 +64864,286 @@ uk/nrs_census2022:
     status: ok
   - en: Roman Catholic
     original: Roman Catholic
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
+uk/ons_census2001_timeline:
+  country_of_birth:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albania
+    status: ok
+  - en: Asian countries in former USSR
+    original: Asian countries in former USSR
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Baltic States
+    original: Baltic States
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Channel Islands
+    original: Channel Islands
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czech Republic
+    original: Czech Republic
+    status: ok
+  - en: Democratic Republic of Congo
+    original: Democratic Republic of Congo
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: England
+    original: England
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: Former Yugoslavia
+    original: Former Yugoslavia
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hong Kong
+    original: Hong Kong
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Jamaica
+    original: Jamaica
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Kenya
+    original: Kenya
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Malaysia
+    original: Malaysia
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: New Zealand
+    original: New Zealand
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: Non EU countries in Western Europe
+    original: Non EU countries in Western Europe
+    status: ok
+  - en: North Africa
+    original: North Africa
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Other Caribbean and West Indies
+    original: Other Caribbean and West Indies
+    status: ok
+  - en: Other Central and Western Africa
+    original: Other Central and Western Africa
+    status: ok
+  - en: Other Eastern Europe
+    original: Other Eastern Europe
+    status: ok
+  - en: Other European Countries in former USSR
+    original: Other European Countries in former USSR
+    status: ok
+  - en: Other Far East
+    original: Other Far East
+    status: ok
+  - en: Other Middle East
+    original: Other Middle East
+    status: ok
+  - en: Other North America
+    original: Other North America
+    status: ok
+  - en: Other Oceania
+    original: Other Oceania
+    status: ok
+  - en: Other South Asia
+    original: Other South Asia
+    status: ok
+  - en: Other South and Eastern Africa
+    original: Other South and Eastern Africa
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Scotland
+    original: Scotland
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Singapore
+    original: Singapore
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: South America
+    original: South America
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: United Kingdom part not specified
+    original: United Kingdom part not specified
+    status: ok
+  - en: United States of America
+    original: United States of America
+    status: ok
+  - en: Wales
+    original: Wales
+    status: ok
+  - en: Zimbabwe
+    original: Zimbabwe
+    status: ok
+  ethnicity:
+  - en: 'Asian/Asian British: Bangladeshi'
+    original: 'Asian/Asian British: Bangladeshi'
+    status: ok
+  - en: 'Asian/Asian British: Indian'
+    original: 'Asian/Asian British: Indian'
+    status: ok
+  - en: 'Asian/Asian British: Other'
+    original: 'Asian/Asian British: Other'
+    status: ok
+  - en: 'Asian/Asian British: Pakistani'
+    original: 'Asian/Asian British: Pakistani'
+    status: ok
+  - en: 'Black/Black British: Black African'
+    original: 'Black/Black British: Black African'
+    status: ok
+  - en: 'Black/Black British: Black Caribbean'
+    original: 'Black/Black British: Black Caribbean'
+    status: ok
+  - en: 'Black/Black British: Other'
+    original: 'Black/Black British: Other'
+    status: ok
+  - en: 'Chinese/Other: Chinese'
+    original: 'Chinese/Other: Chinese'
+    status: ok
+  - en: 'Chinese/Other: Other'
+    original: 'Chinese/Other: Other'
+    status: ok
+  - en: 'Mixed: Other'
+    original: 'Mixed: Other'
+    status: ok
+  - en: 'Mixed: White and Asian'
+    original: 'Mixed: White and Asian'
+    status: ok
+  - en: 'Mixed: White and Black African'
+    original: 'Mixed: White and Black African'
+    status: ok
+  - en: 'Mixed: White and Black Caribbean'
+    original: 'Mixed: White and Black Caribbean'
+    status: ok
+  - en: 'White: British'
+    original: 'White: British'
+    status: ok
+  - en: 'White: Irish'
+    original: 'White: Irish'
+    status: ok
+  - en: 'White: Other'
+    original: 'White: Other'
+    status: ok
+  religion:
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Christian
+    original: Christian
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Jewish
+    original: Jewish
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: No religion
+    original: No religion
+    status: ok
+  - en: Other religion
+    original: Other religion
+    status: ok
+  - en: Religion not stated
+    original: Religion not stated
     status: ok
   - en: Sikh
     original: Sikh

@@ -1,0 +1,1395 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,White,127164.0,0.9906747376539603,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,35.0,0.0002726684896502832,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,279.0,0.0021735573889265433,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,168.0,0.0013088087503213594,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,96.0,0.0007478907144693481,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,10.0,7.790528275722377e-05,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,8.0,6.232422620577901e-05,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,18.0,0.00014022950896300278,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,38.0,0.0002960400744774503,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,19.0,0.00014802003723872516,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,443.0,0.003451204026145013,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,83.0,0.0006466138468849572,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,White,174193.0,0.9929657350350858,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,240.0,0.0013680904307774744,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,263.0,0.0014991990970603156,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,118.0,0.0006726444617989249,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,127.0,0.0007239478529530802,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,12.0,6.840452153887372e-05,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,7.0,3.9902637564343e-05,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,16.0,9.120602871849829e-05,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,21.0,0.00011970791269302901,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,27.0,0.00015391017346246588,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,309.0,0.0017614164296259982,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,94.0,0.0005358354187211774,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,White,324475.0,0.9873956612104668,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,300.0,0.0009129168606614996,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,837.0,0.002547038041245584,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,461.0,0.0014028489092165043,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,187.0,0.0005690515098123347,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,68.0,0.0002069278217499399,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,82.0,0.00024953060858080986,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,67.0,0.0002038847655477349,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,168.0,0.0005112334419704398,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,85.0,0.0002586597771874249,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,1383.0,0.004208546727649513,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,504.0,0.0015337003259113192,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,White,130643.0,0.9929996047551002,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,81.0,0.000615669940105196,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,240.0,0.0018242072299413214,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,113.0,0.0008588975707640387,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,16.0,0.00012161381532942143,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,4.0,3.0403453832355356e-05,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,9.0,6.840777112279955e-05,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,19.0,0.00014441640570368795,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,27.0,0.00020522331336839865,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,90.0,0.0006840777112279955,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,239.0,0.0018166063664832326,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,83.0,0.0006308716670213737,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,White,142174.0,0.9920454386870787,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,224.0,0.001563001521135409,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,319.0,0.0022258816305455154,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,246.0,0.0017165105991040653,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,29.0,0.00020235287550413776,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,10.0,6.977685362211648e-05,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,7.0,4.884379753548153e-05,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,31.0,0.00021630824622856105,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,37.0,0.00025817435840183096,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,26.0,0.00018141981941750284,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,153.0,0.001067585860418382,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,58.0,0.00040470575100827553,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,White,104836.0,0.993903999848311,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,201.0,0.0019055925824097689,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,143.0,0.0013557200959432682,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,76.0,0.0007205225684733454,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,20.0,0.00018961120222982773,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,5.0,4.740280055745693e-05,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,7.0,6.63639207804397e-05,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,7.0,6.63639207804397e-05,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,24.0,0.0002275334426757933,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,23.0,0.0002180528825643019,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,90.0,0.0008532504100342248,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,47.0,0.0004455863252400952,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,White,122934.0,0.9889945455423083,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,27.0,0.00021721291692812665,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,271.0,0.0021801740921304565,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,151.0,0.0012147833502276714,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,41.0,0.0003298418368167849,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,29.0,0.00023330276262650642,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,29.0,0.00023330276262650642,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,20.0,0.0001608984569837975,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,70.0,0.0005631445994432914,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,22.0,0.00017698830268217728,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,584.0,0.004698234943926888,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,124.0,0.0009975704332995446,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,White,126309.0,0.993768735100432,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,84.0,0.00066089173177237,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,218.0,0.0017151713991235317,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,71.0,0.0005586108685218842,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,45.0,0.0003540491420209125,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,14.0,0.00011014862196206166,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,12.0,9.441310453891e-05,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,9.0,7.08098284041825e-05,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,30.0,0.000236032761347275,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,17.0,0.00013375189809678917,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,198.0,0.001557816224892015,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,94.0,0.0007395693188881283,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,White,118254.0,0.9937310924369748,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,200.0,0.0016806722689075631,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,164.0,0.0013781512605042017,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,79.0,0.0006638655462184874,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,18.0,0.00015126050420168066,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,5.0,4.201680672268908e-05,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,5.0,4.201680672268908e-05,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,6.0,5.042016806722689e-05,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,15.0,0.00012605042016806722,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,21.0,0.00017647058823529413,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,193.0,0.0016218487394957983,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,40.0,0.0003361344537815126,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,White,151941.0,0.9938579277864992,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,283.0,0.0018511250654107798,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,219.0,0.0014324960753532181,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,33.0,0.00021585557299843013,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,30.0,0.00019623233908948196,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,5.0,3.270538984824699e-05,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,25.0,0.00016352694924123495,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,27.0,0.00017660910518053376,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,42.0,0.0002747252747252747,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,193.0,0.0012624280481423338,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,82.0,0.0005363683935112507,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,White,148065.0,0.9922531011050724,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Irish Traveller,35.0,0.00023455143713016263,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Mixed,366.0,0.002452737885418272,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Indian,51.0,0.0003417749512468084,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Pakistani,57.0,0.0003819837690405506,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Bangladeshi,90.0,0.0006031322669061325,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Other Asian,27.0,0.00018093968007183974,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Black Caribbean,37.0,0.0002479543763947434,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Black African,37.0,0.0002479543763947434,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Other Black,15.0,0.00010052204448435542,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Chinese,360.0,0.00241252906762453,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,ethnicity,Other ethnic group,81.0,0.0005428190402155192,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,White,1670988.0,0.9915271586045415,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Irish Traveller,1710.0,0.0010146760127623694,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Mixed,3319.0,0.0019694208692153823,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Indian,1567.0,0.0009298229894728847,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Pakistani,666.0,0.00039518960497060703,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Bangladeshi,252.0,0.00014953120188077024,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Other Asian,194.0,0.00011511529033678344,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Black Caribbean,255.0,0.00015131133523649368,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Black African,494.0,0.0002931286259091289,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Other Black,387.0,0.0002296372028883257,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Chinese,4145.0,0.0024595509198245737,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,ethnicity,Other ethnic group,1290.0,0.0007654573429610857,uk/nisra_census2001_timeline
+E06000001,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000002,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000003,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000004,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000005,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000006,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000007,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000009,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000012,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000013,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000014,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000015,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000016,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000017,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000018,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000019,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000020,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000021,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000022,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000023,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000024,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000025,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000026,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000027,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000030,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000031,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000032,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000033,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000034,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000035,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000036,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000037,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000038,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000039,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000040,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000041,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000042,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000043,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000044,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000045,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000046,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000047,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000049,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000050,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000051,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000052,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000053,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000054,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000055,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000056,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000057,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000058,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000059,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000060,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000061,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000062,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000063,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000064,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000065,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E06000066,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000009,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000012,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000032,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000033,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000034,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000035,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000036,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000037,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000038,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000039,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000040,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000041,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000042,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000043,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000044,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000045,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000046,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000047,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000061,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000062,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000063,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000064,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000065,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000066,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000067,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000068,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000069,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000070,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000071,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000072,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000073,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000074,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000075,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000076,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000077,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000078,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000079,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000080,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000081,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000082,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000083,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000084,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000085,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000086,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000087,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000088,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000089,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000090,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000091,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000092,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000093,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000094,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000095,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000096,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000098,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000099,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000102,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000103,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000105,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000106,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000107,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000108,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000109,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000110,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000111,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000112,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000113,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000114,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000115,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000116,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000117,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000118,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000119,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000120,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000121,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000122,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000123,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000124,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000125,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000126,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000127,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000128,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000129,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000130,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000131,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000132,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000133,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000134,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000135,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000136,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000137,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000138,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000139,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000140,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000141,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000142,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000143,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000144,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000145,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000146,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000147,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000148,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000149,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000170,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000171,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000172,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000173,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000174,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000175,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000176,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000177,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000178,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000179,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000180,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000181,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000192,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000193,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000194,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000195,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000196,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000197,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000198,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000199,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000200,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000202,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000203,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000207,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000208,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000209,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000210,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000211,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000212,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000213,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000214,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000215,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000216,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000217,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000218,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000219,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000220,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000221,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000222,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000223,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000224,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000225,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000226,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000227,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000228,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000229,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000234,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000235,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000236,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000237,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000238,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000239,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000240,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000241,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000242,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000243,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000244,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E07000245,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000001,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000002,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000003,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000004,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000005,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000006,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000007,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000009,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000012,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000013,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000014,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000015,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000016,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000017,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000018,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000019,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000021,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000022,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000023,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000024,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000025,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000026,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000027,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000028,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000029,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000030,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000031,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000032,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000033,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000034,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000035,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000036,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E08000037,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000001,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000002,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000003,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000004,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000005,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000006,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000007,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000009,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000012,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000013,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000014,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000015,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000016,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000017,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000018,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000019,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000020,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000021,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000022,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000023,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000024,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000025,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000026,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000027,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000028,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000029,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000030,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000031,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000032,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E09000033,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000005,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000006,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000013,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000014,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000017,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000018,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000019,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000020,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000021,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000023,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000026,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000027,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000028,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000029,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000030,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000033,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000034,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000035,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000036,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000038,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000039,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000040,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000041,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000042,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000045,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000047,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000048,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000049,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S12000050,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000001,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000002,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000003,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000004,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000005,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000006,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000008,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000009,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000010,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000011,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000012,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000013,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000014,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000015,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000016,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000018,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000019,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000020,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000021,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000022,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000023,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+W06000024,local_authority,UKLAD2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLC,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLD,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLE,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLF,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLG,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLH,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLI,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLJ,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLK,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLL,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+TLM,ITL1,UKITL2021,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,116611.0,0.9084612927602621,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,England,5922.0,0.04613550844882792,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1483.0,0.011553353432896285,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,350.0,0.0027266848965028317,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,1518.0,0.011826021922546568,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,726.0,0.005655923528174445,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1751.0,0.013641215010789881,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,162598.0,0.9268698660981491,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,England,5379.0,0.030662326779800145,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1244.0,0.007091268732863242,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,220.0,0.0012540828948793515,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,3558.0,0.020281940636276058,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,916.0,0.005221545144134027,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1512.0,0.008618969713898089,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,301208.0,0.9165928725537632,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,England,9568.0,0.029115961742697427,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,2599.0,0.007908903069530791,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,462.0,0.0014058919654187092,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,6119.0,0.018620460901292386,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,3046.0,0.009269149191916426,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,5615.0,0.017086760575381065,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,119926.0,0.9115411510747621,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,England,4876.0,0.03706181022164118,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1877.0,0.01426682071083275,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,394.0,0.0029947402024870025,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,2338.0,0.017770818765011704,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,687.0,0.005221793195707032,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1466.0,0.011142865829558238,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,126925.0,0.8856427145987134,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,England,5110.0,0.03565597220090152,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1518.0,0.01059212637983728,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,161.0,0.001123407343316075,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,7681.0,0.053595601267147665,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,791.0,0.0055193491215094126,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1128.0,0.007870829088574737,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,93574.0,0.8871339318726951,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,England,4375.0,0.04147745048777482,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,675.0,0.006399378075256686,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,155.0,0.001469486817281165,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,5311.0,0.05035125475213076,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,492.0,0.0046644355748537624,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,897.0,0.008504062420007775,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,111649.0,0.8982075911892005,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,England,6152.0,0.04949236536821612,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1447.0,0.011641003362777751,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,320.0,0.00257437531174076,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,1945.0,0.01564737494167431,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,879.0,0.007071487184437901,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1910.0,0.015365802641952664,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,118114.0,0.929292452459068,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,England,4255.0,0.03347731331775517,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1427.0,0.011227291681418713,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,188.0,0.0014791386377762566,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,1167.0,0.009181674416408998,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,609.0,0.004791465055349682,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1341.0,0.010550664432223193,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,112093.0,0.9419579831932773,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,England,2780.0,0.023361344537815125,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,649.0,0.005453781512605042,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,96.0,0.0008067226890756303,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,2008.0,0.01687394957983193,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,447.0,0.0037563025210084035,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,927.0,0.007789915966386555,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,138564.0,0.9063519992674041,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,England,5741.0,0.03755208299265442,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,1036.0,0.006776512450860473,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,265.0,0.0017333743238204878,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,5041.0,0.03297335836369464,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,804.0,0.0052589922881195175,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,1430.0,0.009353680313446406,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Northern Ireland,133006.0,0.8913356699124118,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,England,7451.0,0.04993265023019548,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Scotland,2817.0,0.018878039954161947,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Wales,397.0,0.0026604834440192736,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Republic of Ireland,2365.0,0.015848975680366705,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Other EU countries,958.0,0.006420007907734166,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,Elsewhere,2227.0,0.014924172871110634,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Northern Ireland,1534268.0,0.9104005478063714,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,England,61609.0,0.03655741197092212,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Scotland,16772.0,0.009952132214064597,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Wales,3008.0,0.0017848803780053843,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Republic of Ireland,39051.0,0.023171995891452215,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Other EU countries,10355.0,0.0061444269661721255,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,culture,country_of_birth,Elsewhere,20204.0,0.011988604773012229,uk/nisra_census2001_timeline
+E06000001,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000002,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000003,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000004,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000005,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000006,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000007,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000009,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000012,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000013,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000014,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000015,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000016,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000017,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000018,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000019,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000020,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000021,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000022,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000023,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000024,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000025,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000026,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000027,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000030,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000031,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000032,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000033,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000034,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000035,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000036,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000037,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000038,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000039,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000040,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000041,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000042,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000043,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000044,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000045,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000046,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000047,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000049,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000050,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000051,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000052,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000053,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000054,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000055,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000056,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000057,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000058,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000059,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000060,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000061,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000062,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000063,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000064,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000065,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E06000066,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000009,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000012,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000032,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000033,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000034,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000035,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000036,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000037,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000038,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000039,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000040,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000041,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000042,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000043,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000044,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000045,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000046,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000047,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000061,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000062,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000063,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000064,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000065,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000066,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000067,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000068,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000069,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000070,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000071,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000072,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000073,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000074,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000075,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000076,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000077,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000078,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000079,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000080,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000081,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000082,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000083,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000084,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000085,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000086,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000087,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000088,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000089,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000090,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000091,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000092,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000093,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000094,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000095,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000096,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000098,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000099,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000102,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000103,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000105,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000106,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000107,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000108,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000109,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000110,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000111,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000112,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000113,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000114,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000115,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000116,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000117,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000118,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000119,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000120,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000121,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000122,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000123,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000124,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000125,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000126,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000127,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000128,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000129,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000130,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000131,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000132,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000133,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000134,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000135,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000136,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000137,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000138,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000139,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000140,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000141,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000142,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000143,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000144,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000145,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000146,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000147,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000148,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000149,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000170,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000171,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000172,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000173,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000174,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000175,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000176,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000177,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000178,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000179,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000180,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000181,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000192,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000193,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000194,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000195,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000196,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000197,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000198,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000199,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000200,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000202,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000203,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000207,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000208,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000209,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000210,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000211,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000212,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000213,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000214,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000215,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000216,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000217,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000218,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000219,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000220,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000221,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000222,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000223,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000224,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000225,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000226,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000227,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000228,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000229,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000234,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000235,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000236,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000237,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000238,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000239,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000240,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000241,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000242,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000243,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000244,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E07000245,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000001,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000002,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000003,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000004,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000005,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000006,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000007,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000009,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000012,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000013,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000014,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000015,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000016,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000017,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000018,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000019,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000021,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000022,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000023,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000024,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000025,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000026,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000027,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000028,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000029,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000030,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000031,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000032,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000033,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000034,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000035,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000036,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E08000037,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000001,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000002,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000003,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000004,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000005,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000006,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000007,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000009,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000012,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000013,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000014,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000015,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000016,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000017,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000018,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000019,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000020,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000021,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000022,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000023,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000024,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000025,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000026,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000027,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000028,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000029,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000030,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000031,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000032,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E09000033,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000005,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000006,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000013,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000014,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000017,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000018,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000019,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000020,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000021,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000023,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000026,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000027,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000028,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000029,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000030,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000033,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000034,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000035,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000036,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000038,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000039,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000040,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000041,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000042,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000045,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000047,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000048,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000049,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S12000050,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000001,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000002,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000003,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000004,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000005,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000006,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000008,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000009,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000010,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000011,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000012,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000013,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000014,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000015,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000016,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000018,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000019,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000020,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000021,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000022,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000023,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+W06000024,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLC,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLD,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLE,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLF,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLG,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLH,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLI,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLJ,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLK,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLL,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+TLM,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Catholic,30690.0,0.23909131278191975,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,37885.0,0.29514416372574226,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,19411.0,0.15122194436004704,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,7281.0,0.05672283637553462,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),9838.0,0.07664321717655674,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,438.0,0.003412251384766401,uk/nisra_census2001_timeline
+N09000001,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,22818.0,0.1777642741954332,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Catholic,69048.0,0.3935996169346794,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,30275.0,0.1725789074657835,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,36389.0,0.20743101118983964,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,6324.0,0.03604918285098645,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),13909.0,0.07928654084034954,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,409.0,0.0023314541091166126,uk/nisra_census2001_timeline
+N09000002,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,19073.0,0.10872328660924487,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Catholic,139377.0,0.42413204429472606,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,54128.0,0.16471454611295216,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,45800.0,0.13937197406098895,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,15816.0,0.048128976894074256,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),17183.0,0.05228883472248849,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,1768.0,0.005380123365498438,uk/nisra_census2001_timeline
+N09000003,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,54545.0,0.16598350054927163,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Catholic,47792.0,0.3632604663889818,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,35978.0,0.27346386549512025,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,22608.0,0.17184032106047248,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,1317.0,0.010010337174303,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),7148.0,0.05433097199841902,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,260.0,0.001976224499103098,uk/nisra_census2001_timeline
+N09000004,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,16461.0,0.12511781338360037,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Catholic,98613.0,0.6880904866237771,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,17212.0,0.12009992045438687,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,12546.0,0.08754204055430732,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,1362.0,0.009503607463332264,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),2510.0,0.017513990259151235,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,340.0,0.00237241302315196,uk/nisra_census2001_timeline
+N09000005,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,10731.0,0.07487754162189318,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Catholic,63154.0,0.5987352932811271,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,6935.0,0.06574768437319277,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,19443.0,0.18433053024772703,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,3397.0,0.03220546269873624,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),3605.0,0.03417741920192645,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,223.0,0.0021141649048625794,uk/nisra_census2001_timeline
+N09000006,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,8722.0,0.08268944529242787,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Catholic,20720.0,0.16669080143521423,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,31830.0,0.2560698942897138,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,29480.0,0.23716432559411754,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,6901.0,0.055518012582259336,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),12376.0,0.09956396518157391,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,491.0,0.003950057118952229,uk/nisra_census2001_timeline
+N09000007,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,22504.0,0.181042943798169,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Catholic,20404.0,0.1605337487509933,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,49463.0,0.38916294915067545,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,18564.0,0.14605707272169377,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,6089.0,0.047906782794785246,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),11199.0,0.08811102981093775,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,270.0,0.002124294852125475,uk/nisra_census2001_timeline
+N09000008,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,21112.0,0.16610412191878898,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Catholic,69628.0,0.585109243697479,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,16241.0,0.13647899159663865,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,17159.0,0.14419327731092438,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,1402.0,0.011781512605042017,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),6163.0,0.05178991596638655,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,149.0,0.0012521008403361344,uk/nisra_census2001_timeline
+N09000009,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,8258.0,0.06939495798319328,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Catholic,103801.0,0.6789659931580772,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,17693.0,0.11573053551455054,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,9729.0,0.0636377313073567,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,900.0,0.0058869316658054305,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),5147.0,0.033666708093222836,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,172.0,0.0011250580516872601,uk/nisra_census2001_timeline
+N09000010,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,15439.0,0.10098704220930005,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Catholic,15235.0,0.10209688984794366,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Presbyterian Church in Ireland,51102.0,0.34245850114930204,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Church of Ireland,26659.0,0.17865447892722874,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Methodist Church in Ireland,8384.0,0.05618512139712239,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Other Christian (including Christian related),13143.0,0.08807741537719221,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,Other religions and philosophies,508.0,0.0034043465732035037,uk/nisra_census2001_timeline
+N09000011,local_authority,UKLAD2023,2001,religion,religion,No religion or religion not stated,34190.0,0.22912324672800746,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Catholic,678462.0,0.40258427893028226,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Presbyterian Church in Ireland,348742.0,0.20693575558056973,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Church of Ireland,257788.0,0.152965672501746,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Methodist Church in Ireland,59173.0,0.03511194368607467,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Other Christian (including Christian related),102221.0,0.06065567058513577,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,Other religions and philosophies,5028.0,0.002983503504192511,uk/nisra_census2001_timeline
+TLN,ITL1,UKITL2021,2001,religion,religion,No religion or religion not stated,233853.0,0.13876317521199905,uk/nisra_census2001_timeline
+E06000001,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000002,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000003,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000004,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000005,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000006,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000007,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000009,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000012,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000013,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000014,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000015,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000016,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000017,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000018,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000019,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000020,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000021,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000022,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000023,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000024,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000025,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000026,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000027,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000030,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000031,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000032,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000033,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000034,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000035,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000036,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000037,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000038,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000039,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000040,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000041,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000042,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000043,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000044,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000045,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000046,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000047,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000049,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000050,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000051,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000052,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000053,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000054,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000055,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000056,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000057,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000058,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000059,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000060,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000061,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000062,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000063,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000064,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000065,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E06000066,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000009,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000012,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000032,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000033,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000034,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000035,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000036,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000037,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000038,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000039,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000040,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000041,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000042,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000043,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000044,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000045,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000046,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000047,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000061,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000062,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000063,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000064,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000065,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000066,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000067,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000068,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000069,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000070,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000071,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000072,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000073,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000074,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000075,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000076,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000077,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000078,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000079,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000080,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000081,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000082,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000083,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000084,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000085,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000086,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000087,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000088,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000089,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000090,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000091,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000092,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000093,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000094,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000095,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000096,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000098,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000099,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000102,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000103,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000105,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000106,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000107,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000108,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000109,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000110,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000111,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000112,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000113,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000114,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000115,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000116,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000117,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000118,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000119,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000120,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000121,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000122,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000123,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000124,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000125,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000126,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000127,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000128,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000129,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000130,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000131,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000132,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000133,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000134,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000135,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000136,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000137,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000138,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000139,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000140,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000141,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000142,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000143,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000144,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000145,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000146,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000147,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000148,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000149,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000170,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000171,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000172,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000173,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000174,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000175,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000176,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000177,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000178,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000179,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000180,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000181,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000192,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000193,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000194,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000195,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000196,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000197,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000198,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000199,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000200,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000202,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000203,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000207,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000208,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000209,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000210,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000211,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000212,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000213,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000214,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000215,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000216,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000217,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000218,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000219,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000220,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000221,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000222,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000223,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000224,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000225,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000226,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000227,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000228,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000229,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000234,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000235,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000236,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000237,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000238,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000239,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000240,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000241,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000242,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000243,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000244,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E07000245,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000001,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000002,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000003,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000004,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000005,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000006,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000007,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000009,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000012,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000013,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000014,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000015,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000016,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000017,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000018,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000019,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000021,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000022,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000023,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000024,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000025,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000026,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000027,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000028,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000029,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000030,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000031,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000032,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000033,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000034,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000035,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000036,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E08000037,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000001,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000002,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000003,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000004,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000005,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000006,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000007,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000009,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000012,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000013,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000014,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000015,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000016,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000017,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000018,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000019,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000020,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000021,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000022,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000023,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000024,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000025,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000026,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000027,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000028,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000029,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000030,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000031,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000032,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E09000033,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000005,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000006,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000013,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000014,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000017,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000018,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000019,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000020,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000021,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000023,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000026,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000027,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000028,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000029,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000030,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000033,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000034,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000035,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000036,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000038,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000039,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000040,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000041,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000042,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000045,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000047,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000048,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000049,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S12000050,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000001,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000002,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000003,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000004,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000005,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000006,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000008,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000009,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000010,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000011,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000012,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000013,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000014,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000015,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000016,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000018,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000019,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000020,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000021,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000022,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000023,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+W06000024,local_authority,UKLAD2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLC,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLD,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLE,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLF,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLG,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLH,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLI,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLJ,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLK,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLL,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+TLM,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline

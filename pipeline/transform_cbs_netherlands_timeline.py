@@ -8,7 +8,9 @@ Writes  data/processed/nederland_cbs_statline_timeline.parquet and the .labels_e
 Nationality (citizenship_country) on 1 January, same categories, residuals and checks as transform_cbs_netherlands.py,
 for the Netherlands (NUTS 0) and the 12 provinces (NUTS 2 regions of NUTS 2024, one each). Municipalities are left
 out of older years: CBS publishes each year in that year's municipalities, which are merged and have their borders
-corrected almost every year, with no machine-readable list of the changes. The provinces did not change.
+corrected almost every year, with no machine-readable list of the changes. Provinces whose territory changed after
+1 January of a year are left out of that year ('no data'): on 1 January 2019 Leerdam and Zederik (Vijfheerenlanden)
+moved from Zuid-Holland to Utrecht (CBS 70739ned), so both provinces are 'no data' for 2016.
 Each province code (PVxx) is matched to its NUTS 2 region with the newest year of the base source: the published
 province row must equal exactly, in every category, the sum of the province's municipalities by the Eurostat LAU 2024
 - NUTS 2024 correspondence (checked; a province with no exact match stops the transform). The provinces must also
@@ -31,6 +33,8 @@ RAW = schema.RAW_DIR / "nederland" / "cbs_statline_timeline"
 OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "nederland_cbs_statline_timeline.labels_en.json"
 VARIABLE = "citizenship_country"
+# province border changes: {date (1 January of that year): provinces whose territory changed} (CBS 70739ned)
+PROVINCE_CHANGES = {2019: {"PV26", "PV28"}}   # Utrecht, Zuid-Holland: Vijfheerenlanden (Leerdam, Zederik)
 
 
 def values(rows: list[dict]) -> dict[str, dict[str, float]]:
@@ -80,7 +84,9 @@ def transform() -> tuple[pd.DataFrame, dict]:
         provs = frame.loc[list(pv2)]
         if (provs.sum() - frame.loc["NL01"]).abs().max() > 0.5:
             raise ValueError(f"{year}: provinces do not add up to the Netherlands")
-        levels = [("NUTS0", {"NL": frame.loc["NL01"]}), ("NUTS2", {pv2[p]: provs.loc[p] for p in pv2})]
+        changed = set().union(*[pvs for y, pvs in PROVINCE_CHANGES.items() if y > year])
+        levels = [("NUTS0", {"NL": frame.loc["NL01"]}),
+                  ("NUTS2", {pv2[p]: provs.loc[p] for p in pv2 if p.strip() not in changed})]
         for level, series in levels:
             for rid, s in series.items():
                 s = s[s > 0]

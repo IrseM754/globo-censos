@@ -43,7 +43,7 @@ test("every configured key is a mode of its area, and every area mode is in its 
       for (const k of keys) assert.ok(own.has(k), `${a.id}: ${k} is not a mode of the area`);
     }
   }
-  assert.equal(allKindKeys("religion", ["europe", "us"]).length, 2);
+  assert.equal(allKindKeys("religion", ["europe", "us"]).length, 3);   // religion, national church membership (Europe), religious adherents (US)
 });
 
 test("a feature without boundary version (whole Faroe Islands) is drawn in either version, only where it has a payload", () => {

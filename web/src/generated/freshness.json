@@ -2285,6 +2285,13 @@
      "variable": "country_of_birth",
      "source_id": "nederland/cbs_statline",
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "population register (CBS), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "nederland/cbs_statline_older_timeline",
+     "levels": "LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26)"
     }
    ],
    "ethnicity": [
@@ -2294,6 +2301,13 @@
      "variable": "country_of_origin",
      "source_id": "nederland/cbs_statline",
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "population register (CBS), 1 Jan",
+     "variable": "country_of_origin",
+     "source_id": "nederland/cbs_statline_older_timeline",
+     "levels": "LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26)"
     }
    ],
    "nationality": [
@@ -2303,6 +2317,13 @@
      "variable": "citizenship_country",
      "source_id": "nederland/cbs_statline",
      "levels": "LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    },
+    {
+     "years": "2001–2011",
+     "kind": "population register (CBS), 1 Jan",
+     "variable": "citizenship_country",
+     "source_id": "nederland/cbs_statline_older_timeline",
+     "levels": "LAU (269), NUTS0 (1), NUTS2 (5), NUTS3 (26)"
     },
     {
      "years": "2016–2021",
@@ -2978,6 +2999,13 @@
   "UK": {
    "birthplace": [
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/nisra_census2001_timeline",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
@@ -2992,6 +3020,13 @@
      "levels": "ITL1 (1), local_authority (11)"
     },
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/nrs_census2001_timeline",
+     "levels": "ITL1 (1), local_authority (18)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
@@ -3004,6 +3039,13 @@
      "variable": "country_of_birth",
      "source_id": "uk/nrs_census2022",
      "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "country_of_birth",
+     "source_id": "uk/ons_census2001_timeline",
+     "levels": "ITL1 (10), local_authority (312)"
     },
     {
      "years": "2021",
@@ -3098,6 +3140,13 @@
    ],
    "religion": [
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/nisra_census2001_timeline",
+     "levels": "ITL1 (1), local_authority (11)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "religion",
@@ -3112,6 +3161,13 @@
      "levels": "ITL1 (1), local_authority (11)"
     },
     {
+     "years": "2001",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/nrs_census2001_timeline",
+     "levels": "ITL1 (1), local_authority (18)"
+    },
+    {
      "years": "2011",
      "kind": "census",
      "variable": "religion",
@@ -3124,6 +3180,13 @@
      "variable": "religion",
      "source_id": "uk/nrs_census2022",
      "levels": "ITL1 (1), local_authority (32)"
+    },
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "uk/ons_census2001_timeline",
+     "levels": "ITL1 (10), local_authority (312)"
     },
     {
      "years": "2021",

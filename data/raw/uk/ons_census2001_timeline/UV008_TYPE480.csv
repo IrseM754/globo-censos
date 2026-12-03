@@ -1,0 +1,821 @@
+"DATE","GEOGRAPHY_CODE","GEOGRAPHY_NAME","C_COB","C_COB_NAME","MEASURES","OBS_VALUE","RECORD_OFFSET","RECORD_COUNT"
+"2001","E12000001","North East","0","All categories: Country of birth","20100",2515442,0,820
+"2001","E12000001","North East","1","Europe","20100",2469639,1,820
+"2001","E12000001","North East","2","United Kingdom","20100",2441831,2,820
+"2001","E12000001","North East","3","England","20100",2374051,3,820
+"2001","E12000001","North East","4","Scotland","20100",48321,4,820
+"2001","E12000001","North East","5","Northern Ireland","20100",7598,5,820
+"2001","E12000001","North East","6","Wales","20100",11739,6,820
+"2001","E12000001","North East","7","United Kingdom part not specified","20100",122,7,820
+"2001","E12000001","North East","8","Republic of Ireland","20100",5717,8,820
+"2001","E12000001","North East","9","Channel Islands","20100",555,9,820
+"2001","E12000001","North East","10","Other Western Europe","20100",17859,10,820
+"2001","E12000001","North East","11","EU countries","20100",16107,11,820
+"2001","E12000001","North East","12","Austria","20100",338,12,820
+"2001","E12000001","North East","13","Belgium","20100",464,13,820
+"2001","E12000001","North East","14","Denmark","20100",301,14,820
+"2001","E12000001","North East","15","Finland","20100",136,15,820
+"2001","E12000001","North East","16","France","20100",1271,16,820
+"2001","E12000001","North East","17","Germany","20100",8950,17,820
+"2001","E12000001","North East","18","Greece","20100",1333,18,820
+"2001","E12000001","North East","19","Italy","20100",1281,19,820
+"2001","E12000001","North East","20","Luxembourg","20100",22,20,820
+"2001","E12000001","North East","21","Netherlands","20100",770,21,820
+"2001","E12000001","North East","22","Portugal","20100",238,22,820
+"2001","E12000001","North East","23","Spain","20100",742,23,820
+"2001","E12000001","North East","24","Sweden","20100",261,24,820
+"2001","E12000001","North East","25","Non EU countries in Western Europe","20100",1752,25,820
+"2001","E12000001","North East","26","Eastern Europe","20100",3677,26,820
+"2001","E12000001","North East","27","Albania","20100",110,27,820
+"2001","E12000001","North East","28","Czech Republic","20100",307,28,820
+"2001","E12000001","North East","29","Romania","20100",140,29,820
+"2001","E12000001","North East","30","Poland","20100",735,30,820
+"2001","E12000001","North East","31","Turkey","20100",514,31,820
+"2001","E12000001","North East","32","Former Yugoslavia","20100",700,32,820
+"2001","E12000001","North East","33","Baltic States","20100",242,33,820
+"2001","E12000001","North East","34","Other European Countries in former USSR","20100",492,34,820
+"2001","E12000001","North East","35","Other Eastern Europe","20100",437,35,820
+"2001","E12000001","North East","36","Africa","20100",8318,36,820
+"2001","E12000001","North East","37","North Africa","20100",1545,37,820
+"2001","E12000001","North East","38","Central and Western Africa","20100",1227,38,820
+"2001","E12000001","North East","39","Democratic Republic of Congo","20100",93,39,820
+"2001","E12000001","North East","40","Nigeria","20100",573,40,820
+"2001","E12000001","North East","41","Sierra Leone","20100",100,41,820
+"2001","E12000001","North East","42","Other Central and Western Africa","20100",461,42,820
+"2001","E12000001","North East","43","South and Eastern Africa","20100",5546,43,820
+"2001","E12000001","North East","44","Kenya","20100",685,44,820
+"2001","E12000001","North East","45","Somalia","20100",91,45,820
+"2001","E12000001","North East","46","South Africa","20100",2642,46,820
+"2001","E12000001","North East","47","Zimbabwe","20100",574,47,820
+"2001","E12000001","North East","48","Other  South and Eastern Africa","20100",1554,48,820
+"2001","E12000001","North East","49","Asia","20100",29631,49,820
+"2001","E12000001","North East","50","Middle East","20100",5101,50,820
+"2001","E12000001","North East","51","Cyprus","20100",910,51,820
+"2001","E12000001","North East","52","Iran","20100",1491,52,820
+"2001","E12000001","North East","53","Iraq","20100",775,53,820
+"2001","E12000001","North East","54","Other Middle East","20100",1925,54,820
+"2001","E12000001","North East","55","Far East","20100",8511,55,820
+"2001","E12000001","North East","56","China","20100",1320,56,820
+"2001","E12000001","North East","57","Hong Kong","20100",2671,57,820
+"2001","E12000001","North East","58","Japan","20100",683,58,820
+"2001","E12000001","North East","59","Malaysia","20100",1034,59,820
+"2001","E12000001","North East","60","Singapore","20100",914,60,820
+"2001","E12000001","North East","61","Other Far East","20100",1889,61,820
+"2001","E12000001","North East","62","Asian countries in former USSR","20100",98,62,820
+"2001","E12000001","North East","63","South Asia","20100",15921,63,820
+"2001","E12000001","North East","64","Afghanistan","20100",271,64,820
+"2001","E12000001","North East","65","Bangladesh","20100",3415,65,820
+"2001","E12000001","North East","66","India","20100",6189,66,820
+"2001","E12000001","North East","67","Pakistan","20100",5498,67,820
+"2001","E12000001","North East","68","Sri Lanka","20100",498,68,820
+"2001","E12000001","North East","69","Other South Asia","20100",50,69,820
+"2001","E12000001","North East","70","North America","20100",4267,70,820
+"2001","E12000001","North East","71","Canada","20100",1557,71,820
+"2001","E12000001","North East","72","United States of America","20100",1858,72,820
+"2001","E12000001","North East","73","Jamaica","20100",256,73,820
+"2001","E12000001","North East","74","Other Caribbean and West Indies","20100",467,74,820
+"2001","E12000001","North East","75","Other North America","20100",129,75,820
+"2001","E12000001","North East","76","South America","20100",646,76,820
+"2001","E12000001","North East","77","Oceania","20100",2436,77,820
+"2001","E12000001","North East","78","Australia","20100",1740,78,820
+"2001","E12000001","North East","79","New Zealand","20100",592,79,820
+"2001","E12000001","North East","80","Other Oceania","20100",104,80,820
+"2001","E12000001","North East","81","Other","20100",505,81,820
+"2001","E12000002","North West","0","All categories: Country of birth","20100",6729764,82,820
+"2001","E12000002","North West","1","Europe","20100",6514371,83,820
+"2001","E12000002","North West","2","United Kingdom","20100",6388171,84,820
+"2001","E12000002","North West","3","England","20100",6169753,85,820
+"2001","E12000002","North West","4","Scotland","20100",109163,86,820
+"2001","E12000002","North West","5","Northern Ireland","20100",34879,87,820
+"2001","E12000002","North West","6","Wales","20100",73850,88,820
+"2001","E12000002","North West","7","United Kingdom part not specified","20100",526,89,820
+"2001","E12000002","North West","8","Republic of Ireland","20100",56887,90,820
+"2001","E12000002","North West","9","Channel Islands","20100",4557,91,820
+"2001","E12000002","North West","10","Other Western Europe","20100",50382,92,820
+"2001","E12000002","North West","11","EU countries","20100",45847,93,820
+"2001","E12000002","North West","12","Austria","20100",1688,94,820
+"2001","E12000002","North West","13","Belgium","20100",1325,95,820
+"2001","E12000002","North West","14","Denmark","20100",988,96,820
+"2001","E12000002","North West","15","Finland","20100",528,97,820
+"2001","E12000002","North West","16","France","20100",4291,98,820
+"2001","E12000002","North West","17","Germany","20100",19931,99,820
+"2001","E12000002","North West","18","Greece","20100",2576,100,820
+"2001","E12000002","North West","19","Italy","20100",6325,101,820
+"2001","E12000002","North West","20","Luxembourg","20100",68,102,820
+"2001","E12000002","North West","21","Netherlands","20100",2688,103,820
+"2001","E12000002","North West","22","Portugal","20100",1039,104,820
+"2001","E12000002","North West","23","Spain","20100",3473,105,820
+"2001","E12000002","North West","24","Sweden","20100",927,106,820
+"2001","E12000002","North West","25","Non EU countries in Western Europe","20100",4535,107,820
+"2001","E12000002","North West","26","Eastern Europe","20100",14374,108,820
+"2001","E12000002","North West","27","Albania","20100",139,109,820
+"2001","E12000002","North West","28","Czech Republic","20100",744,110,820
+"2001","E12000002","North West","29","Romania","20100",484,111,820
+"2001","E12000002","North West","30","Poland","20100",4864,112,820
+"2001","E12000002","North West","31","Turkey","20100",1452,113,820
+"2001","E12000002","North West","32","Former Yugoslavia","20100",1967,114,820
+"2001","E12000002","North West","33","Baltic States","20100",635,115,820
+"2001","E12000002","North West","34","Other European Countries in former USSR","20100",2646,116,820
+"2001","E12000002","North West","35","Other Eastern Europe","20100",1443,117,820
+"2001","E12000002","North West","36","Africa","20100",38015,118,820
+"2001","E12000002","North West","37","North Africa","20100",5142,119,820
+"2001","E12000002","North West","38","Central and Western Africa","20100",6515,120,820
+"2001","E12000002","North West","39","Democratic Republic of Congo","20100",367,121,820
+"2001","E12000002","North West","40","Nigeria","20100",3011,122,820
+"2001","E12000002","North West","41","Sierra Leone","20100",567,123,820
+"2001","E12000002","North West","42","Other Central and Western Africa","20100",2570,124,820
+"2001","E12000002","North West","43","South and Eastern Africa","20100",26358,125,820
+"2001","E12000002","North West","44","Kenya","20100",5481,126,820
+"2001","E12000002","North West","45","Somalia","20100",2101,127,820
+"2001","E12000002","North West","46","South Africa","20100",7740,128,820
+"2001","E12000002","North West","47","Zimbabwe","20100",2136,129,820
+"2001","E12000002","North West","48","Other  South and Eastern Africa","20100",8900,130,820
+"2001","E12000002","North West","49","Asia","20100",140163,131,820
+"2001","E12000002","North West","50","Middle East","20100",14280,132,820
+"2001","E12000002","North West","51","Cyprus","20100",3001,133,820
+"2001","E12000002","North West","52","Iran","20100",3426,134,820
+"2001","E12000002","North West","53","Iraq","20100",2438,135,820
+"2001","E12000002","North West","54","Other Middle East","20100",5415,136,820
+"2001","E12000002","North West","55","Far East","20100",28854,137,820
+"2001","E12000002","North West","56","China","20100",6439,138,820
+"2001","E12000002","North West","57","Hong Kong","20100",9052,139,820
+"2001","E12000002","North West","58","Japan","20100",1127,140,820
+"2001","E12000002","North West","59","Malaysia","20100",2838,141,820
+"2001","E12000002","North West","60","Singapore","20100",2290,142,820
+"2001","E12000002","North West","61","Other Far East","20100",7108,143,820
+"2001","E12000002","North West","62","Asian countries in former USSR","20100",168,144,820
+"2001","E12000002","North West","63","South Asia","20100",96861,145,820
+"2001","E12000002","North West","64","Afghanistan","20100",479,146,820
+"2001","E12000002","North West","65","Bangladesh","20100",13746,147,820
+"2001","E12000002","North West","66","India","20100",34600,148,820
+"2001","E12000002","North West","67","Pakistan","20100",46529,149,820
+"2001","E12000002","North West","68","Sri Lanka","20100",1304,150,820
+"2001","E12000002","North West","69","Other South Asia","20100",203,151,820
+"2001","E12000002","North West","70","North America","20100",23523,152,820
+"2001","E12000002","North West","71","Canada","20100",5259,153,820
+"2001","E12000002","North West","72","United States of America","20100",7037,154,820
+"2001","E12000002","North West","73","Jamaica","20100",6661,155,820
+"2001","E12000002","North West","74","Other Caribbean and West Indies","20100",3992,156,820
+"2001","E12000002","North West","75","Other North America","20100",574,157,820
+"2001","E12000002","North West","76","South America","20100",2731,158,820
+"2001","E12000002","North West","77","Oceania","20100",8285,159,820
+"2001","E12000002","North West","78","Australia","20100",5880,160,820
+"2001","E12000002","North West","79","New Zealand","20100",2116,161,820
+"2001","E12000002","North West","80","Other Oceania","20100",289,162,820
+"2001","E12000002","North West","81","Other","20100",2676,163,820
+"2001","E12000003","Yorkshire and The Humber","0","All categories: Country of birth","20100",4964833,164,820
+"2001","E12000003","Yorkshire and The Humber","1","Europe","20100",4786008,165,820
+"2001","E12000003","Yorkshire and The Humber","2","United Kingdom","20100",4704476,166,820
+"2001","E12000003","Yorkshire and The Humber","3","England","20100",4578050,167,820
+"2001","E12000003","Yorkshire and The Humber","4","Scotland","20100",76026,168,820
+"2001","E12000003","Yorkshire and The Humber","5","Northern Ireland","20100",17106,169,820
+"2001","E12000003","Yorkshire and The Humber","6","Wales","20100",32811,170,820
+"2001","E12000003","Yorkshire and The Humber","7","United Kingdom part not specified","20100",483,171,820
+"2001","E12000003","Yorkshire and The Humber","8","Republic of Ireland","20100",22910,172,820
+"2001","E12000003","Yorkshire and The Humber","9","Channel Islands","20100",2004,173,820
+"2001","E12000003","Yorkshire and The Humber","10","Other Western Europe","20100",42823,174,820
+"2001","E12000003","Yorkshire and The Humber","11","EU countries","20100",39207,175,820
+"2001","E12000003","Yorkshire and The Humber","12","Austria","20100",1306,176,820
+"2001","E12000003","Yorkshire and The Humber","13","Belgium","20100",980,177,820
+"2001","E12000003","Yorkshire and The Humber","14","Denmark","20100",845,178,820
+"2001","E12000003","Yorkshire and The Humber","15","Finland","20100",422,179,820
+"2001","E12000003","Yorkshire and The Humber","16","France","20100",3264,180,820
+"2001","E12000003","Yorkshire and The Humber","17","Germany","20100",20499,181,820
+"2001","E12000003","Yorkshire and The Humber","18","Greece","20100",2046,182,820
+"2001","E12000003","Yorkshire and The Humber","19","Italy","20100",4528,183,820
+"2001","E12000003","Yorkshire and The Humber","20","Luxembourg","20100",55,184,820
+"2001","E12000003","Yorkshire and The Humber","21","Netherlands","20100",1917,185,820
+"2001","E12000003","Yorkshire and The Humber","22","Portugal","20100",564,186,820
+"2001","E12000003","Yorkshire and The Humber","23","Spain","20100",2121,187,820
+"2001","E12000003","Yorkshire and The Humber","24","Sweden","20100",660,188,820
+"2001","E12000003","Yorkshire and The Humber","25","Non EU countries in Western Europe","20100",3616,189,820
+"2001","E12000003","Yorkshire and The Humber","26","Eastern Europe","20100",13795,190,820
+"2001","E12000003","Yorkshire and The Humber","27","Albania","20100",249,191,820
+"2001","E12000003","Yorkshire and The Humber","28","Czech Republic","20100",454,192,820
+"2001","E12000003","Yorkshire and The Humber","29","Romania","20100",384,193,820
+"2001","E12000003","Yorkshire and The Humber","30","Poland","20100",4395,194,820
+"2001","E12000003","Yorkshire and The Humber","31","Turkey","20100",1187,195,820
+"2001","E12000003","Yorkshire and The Humber","32","Former Yugoslavia","20100",2797,196,820
+"2001","E12000003","Yorkshire and The Humber","33","Baltic States","20100",956,197,820
+"2001","E12000003","Yorkshire and The Humber","34","Other European Countries in former USSR","20100",2192,198,820
+"2001","E12000003","Yorkshire and The Humber","35","Other Eastern Europe","20100",1181,199,820
+"2001","E12000003","Yorkshire and The Humber","36","Africa","20100",23878,200,820
+"2001","E12000003","Yorkshire and The Humber","37","North Africa","20100",3295,201,820
+"2001","E12000003","Yorkshire and The Humber","38","Central and Western Africa","20100",3359,202,820
+"2001","E12000003","Yorkshire and The Humber","39","Democratic Republic of Congo","20100",87,203,820
+"2001","E12000003","Yorkshire and The Humber","40","Nigeria","20100",1401,204,820
+"2001","E12000003","Yorkshire and The Humber","41","Sierra Leone","20100",232,205,820
+"2001","E12000003","Yorkshire and The Humber","42","Other Central and Western Africa","20100",1639,206,820
+"2001","E12000003","Yorkshire and The Humber","43","South and Eastern Africa","20100",17224,207,820
+"2001","E12000003","Yorkshire and The Humber","44","Kenya","20100",3328,208,820
+"2001","E12000003","Yorkshire and The Humber","45","Somalia","20100",1482,209,820
+"2001","E12000003","Yorkshire and The Humber","46","South Africa","20100",5203,210,820
+"2001","E12000003","Yorkshire and The Humber","47","Zimbabwe","20100",2004,211,820
+"2001","E12000003","Yorkshire and The Humber","48","Other  South and Eastern Africa","20100",5207,212,820
+"2001","E12000003","Yorkshire and The Humber","49","Asia","20100",123753,213,820
+"2001","E12000003","Yorkshire and The Humber","50","Middle East","20100",11169,214,820
+"2001","E12000003","Yorkshire and The Humber","51","Cyprus","20100",2454,215,820
+"2001","E12000003","Yorkshire and The Humber","52","Iran","20100",2098,216,820
+"2001","E12000003","Yorkshire and The Humber","53","Iraq","20100",1946,217,820
+"2001","E12000003","Yorkshire and The Humber","54","Other Middle East","20100",4671,218,820
+"2001","E12000003","Yorkshire and The Humber","55","Far East","20100",18615,219,820
+"2001","E12000003","Yorkshire and The Humber","56","China","20100",3178,220,820
+"2001","E12000003","Yorkshire and The Humber","57","Hong Kong","20100",4987,221,820
+"2001","E12000003","Yorkshire and The Humber","58","Japan","20100",930,222,820
+"2001","E12000003","Yorkshire and The Humber","59","Malaysia","20100",2620,223,820
+"2001","E12000003","Yorkshire and The Humber","60","Singapore","20100",2246,224,820
+"2001","E12000003","Yorkshire and The Humber","61","Other Far East","20100",4654,225,820
+"2001","E12000003","Yorkshire and The Humber","62","Asian countries in former USSR","20100",153,226,820
+"2001","E12000003","Yorkshire and The Humber","63","South Asia","20100",93816,227,820
+"2001","E12000003","Yorkshire and The Humber","64","Afghanistan","20100",381,228,820
+"2001","E12000003","Yorkshire and The Humber","65","Bangladesh","20100",6388,229,820
+"2001","E12000003","Yorkshire and The Humber","66","India","20100",25569,230,820
+"2001","E12000003","Yorkshire and The Humber","67","Pakistan","20100",60026,231,820
+"2001","E12000003","Yorkshire and The Humber","68","Sri Lanka","20100",843,232,820
+"2001","E12000003","Yorkshire and The Humber","69","Other South Asia","20100",609,233,820
+"2001","E12000003","Yorkshire and The Humber","70","North America","20100",21440,234,820
+"2001","E12000003","Yorkshire and The Humber","71","Canada","20100",3302,235,820
+"2001","E12000003","Yorkshire and The Humber","72","United States of America","20100",7035,236,820
+"2001","E12000003","Yorkshire and The Humber","73","Jamaica","20100",6052,237,820
+"2001","E12000003","Yorkshire and The Humber","74","Other Caribbean and West Indies","20100",4541,238,820
+"2001","E12000003","Yorkshire and The Humber","75","Other North America","20100",510,239,820
+"2001","E12000003","Yorkshire and The Humber","76","South America","20100",1807,240,820
+"2001","E12000003","Yorkshire and The Humber","77","Oceania","20100",5919,241,820
+"2001","E12000003","Yorkshire and The Humber","78","Australia","20100",4047,242,820
+"2001","E12000003","Yorkshire and The Humber","79","New Zealand","20100",1613,243,820
+"2001","E12000003","Yorkshire and The Humber","80","Other Oceania","20100",259,244,820
+"2001","E12000003","Yorkshire and The Humber","81","Other","20100",2028,245,820
+"2001","E12000004","East Midlands","0","All categories: Country of birth","20100",4172174,246,820
+"2001","E12000004","East Midlands","1","Europe","20100",4003121,247,820
+"2001","E12000004","East Midlands","2","United Kingdom","20100",3920300,248,820
+"2001","E12000004","East Midlands","3","England","20100",3790155,249,820
+"2001","E12000004","East Midlands","4","Scotland","20100",73756,250,820
+"2001","E12000004","East Midlands","5","Northern Ireland","20100",16349,251,820
+"2001","E12000004","East Midlands","6","Wales","20100",39604,252,820
+"2001","E12000004","East Midlands","7","United Kingdom part not specified","20100",436,253,820
+"2001","E12000004","East Midlands","8","Republic of Ireland","20100",25717,254,820
+"2001","E12000004","East Midlands","9","Channel Islands","20100",1714,255,820
+"2001","E12000004","East Midlands","10","Other Western Europe","20100",41374,256,820
+"2001","E12000004","East Midlands","11","EU countries","20100",37941,257,820
+"2001","E12000004","East Midlands","12","Austria","20100",951,258,820
+"2001","E12000004","East Midlands","13","Belgium","20100",972,259,820
+"2001","E12000004","East Midlands","14","Denmark","20100",711,260,820
+"2001","E12000004","East Midlands","15","Finland","20100",374,261,820
+"2001","E12000004","East Midlands","16","France","20100",3152,262,820
+"2001","E12000004","East Midlands","17","Germany","20100",19221,263,820
+"2001","E12000004","East Midlands","18","Greece","20100",1257,264,820
+"2001","E12000004","East Midlands","19","Italy","20100",5591,265,820
+"2001","E12000004","East Midlands","20","Luxembourg","20100",40,266,820
+"2001","E12000004","East Midlands","21","Netherlands","20100",2072,267,820
+"2001","E12000004","East Midlands","22","Portugal","20100",1126,268,820
+"2001","E12000004","East Midlands","23","Spain","20100",1853,269,820
+"2001","E12000004","East Midlands","24","Sweden","20100",621,270,820
+"2001","E12000004","East Midlands","25","Non EU countries in Western Europe","20100",3433,271,820
+"2001","E12000004","East Midlands","26","Eastern Europe","20100",14016,272,820
+"2001","E12000004","East Midlands","27","Albania","20100",117,273,820
+"2001","E12000004","East Midlands","28","Czech Republic","20100",454,274,820
+"2001","E12000004","East Midlands","29","Romania","20100",375,275,820
+"2001","E12000004","East Midlands","30","Poland","20100",4881,276,820
+"2001","E12000004","East Midlands","31","Turkey","20100",1404,277,820
+"2001","E12000004","East Midlands","32","Former Yugoslavia","20100",2732,278,820
+"2001","E12000004","East Midlands","33","Baltic States","20100",1071,279,820
+"2001","E12000004","East Midlands","34","Other European Countries in former USSR","20100",1869,280,820
+"2001","E12000004","East Midlands","35","Other Eastern Europe","20100",1113,281,820
+"2001","E12000004","East Midlands","36","Africa","20100",48275,282,820
+"2001","E12000004","East Midlands","37","North Africa","20100",2564,283,820
+"2001","E12000004","East Midlands","38","Central and Western Africa","20100",4354,284,820
+"2001","E12000004","East Midlands","39","Democratic Republic of Congo","20100",131,285,820
+"2001","E12000004","East Midlands","40","Nigeria","20100",1384,286,820
+"2001","E12000004","East Midlands","41","Sierra Leone","20100",196,287,820
+"2001","E12000004","East Midlands","42","Other Central and Western Africa","20100",2643,288,820
+"2001","E12000004","East Midlands","43","South and Eastern Africa","20100",41357,289,820
+"2001","E12000004","East Midlands","44","Kenya","20100",12564,290,820
+"2001","E12000004","East Midlands","45","Somalia","20100",1474,291,820
+"2001","E12000004","East Midlands","46","South Africa","20100",6287,292,820
+"2001","E12000004","East Midlands","47","Zimbabwe","20100",2808,293,820
+"2001","E12000004","East Midlands","48","Other  South and Eastern Africa","20100",18224,294,820
+"2001","E12000004","East Midlands","49","Asia","20100",88663,295,820
+"2001","E12000004","East Midlands","50","Middle East","20100",7379,296,820
+"2001","E12000004","East Midlands","51","Cyprus","20100",3063,297,820
+"2001","E12000004","East Midlands","52","Iran","20100",1170,298,820
+"2001","E12000004","East Midlands","53","Iraq","20100",601,299,820
+"2001","E12000004","East Midlands","54","Other Middle East","20100",2545,300,820
+"2001","E12000004","East Midlands","55","Far East","20100",18838,301,820
+"2001","E12000004","East Midlands","56","China","20100",2915,302,820
+"2001","E12000004","East Midlands","57","Hong Kong","20100",5251,303,820
+"2001","E12000004","East Midlands","58","Japan","20100",960,304,820
+"2001","E12000004","East Midlands","59","Malaysia","20100",2452,305,820
+"2001","E12000004","East Midlands","60","Singapore","20100",2499,306,820
+"2001","E12000004","East Midlands","61","Other Far East","20100",4761,307,820
+"2001","E12000004","East Midlands","62","Asian countries in former USSR","20100",64,308,820
+"2001","E12000004","East Midlands","63","South Asia","20100",62382,309,820
+"2001","E12000004","East Midlands","64","Afghanistan","20100",143,310,820
+"2001","E12000004","East Midlands","65","Bangladesh","20100",3800,311,820
+"2001","E12000004","East Midlands","66","India","20100",45167,312,820
+"2001","E12000004","East Midlands","67","Pakistan","20100",11951,313,820
+"2001","E12000004","East Midlands","68","Sri Lanka","20100",1230,314,820
+"2001","E12000004","East Midlands","69","Other South Asia","20100",91,315,820
+"2001","E12000004","East Midlands","70","North America","20100",22143,316,820
+"2001","E12000004","East Midlands","71","Canada","20100",3255,317,820
+"2001","E12000004","East Midlands","72","United States of America","20100",5546,318,820
+"2001","E12000004","East Midlands","73","Jamaica","20100",8031,319,820
+"2001","E12000004","East Midlands","74","Other Caribbean and West Indies","20100",4815,320,820
+"2001","E12000004","East Midlands","75","Other North America","20100",496,321,820
+"2001","E12000004","East Midlands","76","South America","20100",1979,322,820
+"2001","E12000004","East Midlands","77","Oceania","20100",5949,323,820
+"2001","E12000004","East Midlands","78","Australia","20100",3753,324,820
+"2001","E12000004","East Midlands","79","New Zealand","20100",1715,325,820
+"2001","E12000004","East Midlands","80","Other Oceania","20100",481,326,820
+"2001","E12000004","East Midlands","81","Other","20100",2044,327,820
+"2001","E12000005","West Midlands","0","All categories: Country of birth","20100",5267308,328,820
+"2001","E12000005","West Midlands","1","Europe","20100",4980087,329,820
+"2001","E12000005","West Midlands","2","United Kingdom","20100",4868609,330,820
+"2001","E12000005","West Midlands","3","England","20100",4693489,331,820
+"2001","E12000005","West Midlands","4","Scotland","20100",60041,332,820
+"2001","E12000005","West Midlands","5","Northern Ireland","20100",21957,333,820
+"2001","E12000005","West Midlands","6","Wales","20100",92539,334,820
+"2001","E12000005","West Midlands","7","United Kingdom part not specified","20100",583,335,820
+"2001","E12000005","West Midlands","8","Republic of Ireland","20100",54350,336,820
+"2001","E12000005","West Midlands","9","Channel Islands","20100",1773,337,820
+"2001","E12000005","West Midlands","10","Other Western Europe","20100",41931,338,820
+"2001","E12000005","West Midlands","11","EU countries","20100",38548,339,820
+"2001","E12000005","West Midlands","12","Austria","20100",1050,340,820
+"2001","E12000005","West Midlands","13","Belgium","20100",1057,341,820
+"2001","E12000005","West Midlands","14","Denmark","20100",744,342,820
+"2001","E12000005","West Midlands","15","Finland","20100",397,343,820
+"2001","E12000005","West Midlands","16","France","20100",4349,344,820
+"2001","E12000005","West Midlands","17","Germany","20100",16930,345,820
+"2001","E12000005","West Midlands","18","Greece","20100",2329,346,820
+"2001","E12000005","West Midlands","19","Italy","20100",5531,347,820
+"2001","E12000005","West Midlands","20","Luxembourg","20100",31,348,820
+"2001","E12000005","West Midlands","21","Netherlands","20100",2114,349,820
+"2001","E12000005","West Midlands","22","Portugal","20100",972,350,820
+"2001","E12000005","West Midlands","23","Spain","20100",2197,351,820
+"2001","E12000005","West Midlands","24","Sweden","20100",847,352,820
+"2001","E12000005","West Midlands","25","Non EU countries in Western Europe","20100",3383,353,820
+"2001","E12000005","West Midlands","26","Eastern Europe","20100",13424,354,820
+"2001","E12000005","West Midlands","27","Albania","20100",199,355,820
+"2001","E12000005","West Midlands","28","Czech Republic","20100",513,356,820
+"2001","E12000005","West Midlands","29","Romania","20100",343,357,820
+"2001","E12000005","West Midlands","30","Poland","20100",4565,358,820
+"2001","E12000005","West Midlands","31","Turkey","20100",1112,359,820
+"2001","E12000005","West Midlands","32","Former Yugoslavia","20100",2946,360,820
+"2001","E12000005","West Midlands","33","Baltic States","20100",848,361,820
+"2001","E12000005","West Midlands","34","Other European Countries in former USSR","20100",1648,362,820
+"2001","E12000005","West Midlands","35","Other Eastern Europe","20100",1250,363,820
+"2001","E12000005","West Midlands","36","Africa","20100",37252,364,820
+"2001","E12000005","West Midlands","37","North Africa","20100",3026,365,820
+"2001","E12000005","West Midlands","38","Central and Western Africa","20100",4997,366,820
+"2001","E12000005","West Midlands","39","Democratic Republic of Congo","20100",200,367,820
+"2001","E12000005","West Midlands","40","Nigeria","20100",1778,368,820
+"2001","E12000005","West Midlands","41","Sierra Leone","20100",276,369,820
+"2001","E12000005","West Midlands","42","Other Central and Western Africa","20100",2743,370,820
+"2001","E12000005","West Midlands","43","South and Eastern Africa","20100",29229,371,820
+"2001","E12000005","West Midlands","44","Kenya","20100",9560,372,820
+"2001","E12000005","West Midlands","45","Somalia","20100",1027,373,820
+"2001","E12000005","West Midlands","46","South Africa","20100",6122,374,820
+"2001","E12000005","West Midlands","47","Zimbabwe","20100",2655,375,820
+"2001","E12000005","West Midlands","48","Other  South and Eastern Africa","20100",9865,376,820
+"2001","E12000005","West Midlands","49","Asia","20100",194266,377,820
+"2001","E12000005","West Midlands","50","Middle East","20100",12432,378,820
+"2001","E12000005","West Midlands","51","Cyprus","20100",3223,379,820
+"2001","E12000005","West Midlands","52","Iran","20100",1888,380,820
+"2001","E12000005","West Midlands","53","Iraq","20100",2149,381,820
+"2001","E12000005","West Midlands","54","Other Middle East","20100",5172,382,820
+"2001","E12000005","West Midlands","55","Far East","20100",24153,383,820
+"2001","E12000005","West Midlands","56","China","20100",3866,384,820
+"2001","E12000005","West Midlands","57","Hong Kong","20100",6369,385,820
+"2001","E12000005","West Midlands","58","Japan","20100",1687,386,820
+"2001","E12000005","West Midlands","59","Malaysia","20100",2951,387,820
+"2001","E12000005","West Midlands","60","Singapore","20100",2102,388,820
+"2001","E12000005","West Midlands","61","Other Far East","20100",7178,389,820
+"2001","E12000005","West Midlands","62","Asian countries in former USSR","20100",176,390,820
+"2001","E12000005","West Midlands","63","South Asia","20100",157505,391,820
+"2001","E12000005","West Midlands","64","Afghanistan","20100",1077,392,820
+"2001","E12000005","West Midlands","65","Bangladesh","20100",16056,393,820
+"2001","E12000005","West Midlands","66","India","20100",75159,394,820
+"2001","E12000005","West Midlands","67","Pakistan","20100",63600,395,820
+"2001","E12000005","West Midlands","68","Sri Lanka","20100",1333,396,820
+"2001","E12000005","West Midlands","69","Other South Asia","20100",280,397,820
+"2001","E12000005","West Midlands","70","North America","20100",44009,398,820
+"2001","E12000005","West Midlands","71","Canada","20100",3606,399,820
+"2001","E12000005","West Midlands","72","United States of America","20100",4999,400,820
+"2001","E12000005","West Midlands","73","Jamaica","20100",26851,401,820
+"2001","E12000005","West Midlands","74","Other Caribbean and West Indies","20100",8021,402,820
+"2001","E12000005","West Midlands","75","Other North America","20100",532,403,820
+"2001","E12000005","West Midlands","76","South America","20100",2114,404,820
+"2001","E12000005","West Midlands","77","Oceania","20100",6058,405,820
+"2001","E12000005","West Midlands","78","Australia","20100",4004,406,820
+"2001","E12000005","West Midlands","79","New Zealand","20100",1620,407,820
+"2001","E12000005","West Midlands","80","Other Oceania","20100",434,408,820
+"2001","E12000005","West Midlands","81","Other","20100",3522,409,820
+"2001","E12000006","East","0","All categories: Country of birth","20100",5388140,410,820
+"2001","E12000006","East","1","Europe","20100",5157429,411,820
+"2001","E12000006","East","2","United Kingdom","20100",5010654,412,820
+"2001","E12000006","East","3","England","20100",4845731,413,820
+"2001","E12000006","East","4","Scotland","20100",88023,414,820
+"2001","E12000006","East","5","Northern Ireland","20100",21811,415,820
+"2001","E12000006","East","6","Wales","20100",54555,416,820
+"2001","E12000006","East","7","United Kingdom part not specified","20100",534,417,820
+"2001","E12000006","East","8","Republic of Ireland","20100",46795,418,820
+"2001","E12000006","East","9","Channel Islands","20100",2648,419,820
+"2001","E12000006","East","10","Other Western Europe","20100",79478,420,820
+"2001","E12000006","East","11","EU countries","20100",72360,421,820
+"2001","E12000006","East","12","Austria","20100",1791,422,820
+"2001","E12000006","East","13","Belgium","20100",2085,423,820
+"2001","E12000006","East","14","Denmark","20100",1947,424,820
+"2001","E12000006","East","15","Finland","20100",1118,425,820
+"2001","E12000006","East","16","France","20100",7401,426,820
+"2001","E12000006","East","17","Germany","20100",27563,427,820
+"2001","E12000006","East","18","Greece","20100",2882,428,820
+"2001","E12000006","East","19","Italy","20100",14100,429,820
+"2001","E12000006","East","20","Luxembourg","20100",113,430,820
+"2001","E12000006","East","21","Netherlands","20100",4440,431,820
+"2001","E12000006","East","22","Portugal","20100",2642,432,820
+"2001","E12000006","East","23","Spain","20100",4442,433,820
+"2001","E12000006","East","24","Sweden","20100",1836,434,820
+"2001","E12000006","East","25","Non EU countries in Western Europe","20100",7118,435,820
+"2001","E12000006","East","26","Eastern Europe","20100",17854,436,820
+"2001","E12000006","East","27","Albania","20100",197,437,820
+"2001","E12000006","East","28","Czech Republic","20100",1369,438,820
+"2001","E12000006","East","29","Romania","20100",683,439,820
+"2001","E12000006","East","30","Poland","20100",4142,440,820
+"2001","E12000006","East","31","Turkey","20100",2473,441,820
+"2001","E12000006","East","32","Former Yugoslavia","20100",3610,442,820
+"2001","E12000006","East","33","Baltic States","20100",919,443,820
+"2001","E12000006","East","34","Other European Countries in former USSR","20100",2284,444,820
+"2001","E12000006","East","35","Other Eastern Europe","20100",2177,445,820
+"2001","E12000006","East","36","Africa","20100",52221,446,820
+"2001","E12000006","East","37","North Africa","20100",4748,447,820
+"2001","E12000006","East","38","Central and Western Africa","20100",6840,448,820
+"2001","E12000006","East","39","Democratic Republic of Congo","20100",230,449,820
+"2001","E12000006","East","40","Nigeria","20100",3112,450,820
+"2001","E12000006","East","41","Sierra Leone","20100",421,451,820
+"2001","E12000006","East","42","Other Central and Western Africa","20100",3077,452,820
+"2001","E12000006","East","43","South and Eastern Africa","20100",40633,453,820
+"2001","E12000006","East","44","Kenya","20100",8676,454,820
+"2001","E12000006","East","45","Somalia","20100",455,455,820
+"2001","E12000006","East","46","South Africa","20100",13380,456,820
+"2001","E12000006","East","47","Zimbabwe","20100",5586,457,820
+"2001","E12000006","East","48","Other  South and Eastern Africa","20100",12536,458,820
+"2001","E12000006","East","49","Asia","20100",105697,459,820
+"2001","E12000006","East","50","Middle East","20100",13538,460,820
+"2001","E12000006","East","51","Cyprus","20100",5632,461,820
+"2001","E12000006","East","52","Iran","20100",2434,462,820
+"2001","E12000006","East","53","Iraq","20100",1289,463,820
+"2001","E12000006","East","54","Other Middle East","20100",4183,464,820
+"2001","E12000006","East","55","Far East","20100",33260,465,820
+"2001","E12000006","East","56","China","20100",4676,466,820
+"2001","E12000006","East","57","Hong Kong","20100",8179,467,820
+"2001","E12000006","East","58","Japan","20100",2312,468,820
+"2001","E12000006","East","59","Malaysia","20100",4712,469,820
+"2001","E12000006","East","60","Singapore","20100",3726,470,820
+"2001","E12000006","East","61","Other Far East","20100",9655,471,820
+"2001","E12000006","East","62","Asian countries in former USSR","20100",227,472,820
+"2001","E12000006","East","63","South Asia","20100",58672,473,820
+"2001","E12000006","East","64","Afghanistan","20100",415,474,820
+"2001","E12000006","East","65","Bangladesh","20100",10443,475,820
+"2001","E12000006","East","66","India","20100",25793,476,820
+"2001","E12000006","East","67","Pakistan","20100",17960,477,820
+"2001","E12000006","East","68","Sri Lanka","20100",3614,478,820
+"2001","E12000006","East","69","Other South Asia","20100",447,479,820
+"2001","E12000006","East","70","North America","20100",51789,480,820
+"2001","E12000006","East","71","Canada","20100",6145,481,820
+"2001","E12000006","East","72","United States of America","20100",30916,482,820
+"2001","E12000006","East","73","Jamaica","20100",6131,483,820
+"2001","E12000006","East","74","Other Caribbean and West Indies","20100",7639,484,820
+"2001","E12000006","East","75","Other North America","20100",958,485,820
+"2001","E12000006","East","76","South America","20100",4860,486,820
+"2001","E12000006","East","77","Oceania","20100",13598,487,820
+"2001","E12000006","East","78","Australia","20100",8729,488,820
+"2001","E12000006","East","79","New Zealand","20100",4440,489,820
+"2001","E12000006","East","80","Other Oceania","20100",429,490,820
+"2001","E12000006","East","81","Other","20100",2546,491,820
+"2001","E12000007","London","0","All categories: Country of birth","20100",7172091,492,820
+"2001","E12000007","London","1","Europe","20100",5741636,493,820
+"2001","E12000007","London","2","United Kingdom","20100",5231701,494,820
+"2001","E12000007","London","3","England","20100",5010969,495,820
+"2001","E12000007","London","4","Scotland","20100",108682,496,820
+"2001","E12000007","London","5","Northern Ireland","20100",37574,497,820
+"2001","E12000007","London","6","Wales","20100",71962,498,820
+"2001","E12000007","London","7","United Kingdom part not specified","20100",2514,499,820
+"2001","E12000007","London","8","Republic of Ireland","20100",157556,500,820
+"2001","E12000007","London","9","Channel Islands","20100",3503,501,820
+"2001","E12000007","London","10","Other Western Europe","20100",230441,502,820
+"2001","E12000007","London","11","EU countries","20100",213475,503,820
+"2001","E12000007","London","12","Austria","20100",5740,504,820
+"2001","E12000007","London","13","Belgium","20100",6117,505,820
+"2001","E12000007","London","14","Denmark","20100",5770,506,820
+"2001","E12000007","London","15","Finland","20100",4074,507,820
+"2001","E12000007","London","16","France","20100",38130,508,820
+"2001","E12000007","London","17","Germany","20100",39818,509,820
+"2001","E12000007","London","18","Greece","20100",12380,510,820
+"2001","E12000007","London","19","Italy","20100",38694,511,820
+"2001","E12000007","London","20","Luxembourg","20100",378,512,820
+"2001","E12000007","London","21","Netherlands","20100",8671,513,820
+"2001","E12000007","London","22","Portugal","20100",21741,514,820
+"2001","E12000007","London","23","Spain","20100",22480,515,820
+"2001","E12000007","London","24","Sweden","20100",9482,516,820
+"2001","E12000007","London","25","Non EU countries in Western Europe","20100",16966,517,820
+"2001","E12000007","London","26","Eastern Europe","20100",118435,518,820
+"2001","E12000007","London","27","Albania","20100",815,519,820
+"2001","E12000007","London","28","Czech Republic","20100",4250,520,820
+"2001","E12000007","London","29","Romania","20100",3049,521,820
+"2001","E12000007","London","30","Poland","20100",22224,522,820
+"2001","E12000007","London","31","Turkey","20100",39128,523,820
+"2001","E12000007","London","32","Former Yugoslavia","20100",25237,524,820
+"2001","E12000007","London","33","Baltic States","20100",3679,525,820
+"2001","E12000007","London","34","Other European Countries in former USSR","20100",10361,526,820
+"2001","E12000007","London","35","Other Eastern Europe","20100",9692,527,820
+"2001","E12000007","London","36","Africa","20100",454536,528,820
+"2001","E12000007","London","37","North Africa","20100",32641,529,820
+"2001","E12000007","London","38","Central and Western Africa","20100",154514,530,820
+"2001","E12000007","London","39","Democratic Republic of Congo","20100",6876,531,820
+"2001","E12000007","London","40","Nigeria","20100",68907,532,820
+"2001","E12000007","London","41","Sierra Leone","20100",14008,533,820
+"2001","E12000007","London","42","Other Central and Western Africa","20100",64723,534,820
+"2001","E12000007","London","43","South and Eastern Africa","20100",267381,535,820
+"2001","E12000007","London","44","Kenya","20100",66311,536,820
+"2001","E12000007","London","45","Somalia","20100",33831,537,820
+"2001","E12000007","London","46","South Africa","20100",45507,538,820
+"2001","E12000007","London","47","Zimbabwe","20100",17026,539,820
+"2001","E12000007","London","48","Other  South and Eastern Africa","20100",104706,540,820
+"2001","E12000007","London","49","Asia","20100",634917,541,820
+"2001","E12000007","London","50","Middle East","20100",113474,542,820
+"2001","E12000007","London","51","Cyprus","20100",45888,543,820
+"2001","E12000007","London","52","Iran","20100",20398,544,820
+"2001","E12000007","London","53","Iraq","20100",17294,545,820
+"2001","E12000007","London","54","Other Middle East","20100",29894,546,820
+"2001","E12000007","London","55","Far East","20100",133556,547,820
+"2001","E12000007","London","56","China","20100",13776,548,820
+"2001","E12000007","London","57","Hong Kong","20100",23328,549,820
+"2001","E12000007","London","58","Japan","20100",19185,550,820
+"2001","E12000007","London","59","Malaysia","20100",16122,551,820
+"2001","E12000007","London","60","Singapore","20100",9307,552,820
+"2001","E12000007","London","61","Other Far East","20100",51838,553,820
+"2001","E12000007","London","62","Asian countries in former USSR","20100",1674,554,820
+"2001","E12000007","London","63","South Asia","20100",386213,555,820
+"2001","E12000007","London","64","Afghanistan","20100",10832,556,820
+"2001","E12000007","London","65","Bangladesh","20100",84565,557,820
+"2001","E12000007","London","66","India","20100",172661,558,820
+"2001","E12000007","London","67","Pakistan","20100",66658,559,820
+"2001","E12000007","London","68","Sri Lanka","20100",49932,560,820
+"2001","E12000007","London","69","Other South Asia","20100",1565,561,820
+"2001","E12000007","London","70","North America","20100",205012,562,820
+"2001","E12000007","London","71","Canada","20100",15282,563,820
+"2001","E12000007","London","72","United States of America","20100",44622,564,820
+"2001","E12000007","London","73","Jamaica","20100",80319,565,820
+"2001","E12000007","London","74","Other Caribbean and West Indies","20100",62180,566,820
+"2001","E12000007","London","75","Other North America","20100",2609,567,820
+"2001","E12000007","London","76","South America","20100",44179,568,820
+"2001","E12000007","London","77","Oceania","20100",70632,569,820
+"2001","E12000007","London","78","Australia","20100",41488,570,820
+"2001","E12000007","London","79","New Zealand","20100",27494,571,820
+"2001","E12000007","London","80","Other Oceania","20100",1650,572,820
+"2001","E12000007","London","81","Other","20100",21179,573,820
+"2001","E12000008","South East","0","All categories: Country of birth","20100",8000645,574,820
+"2001","E12000008","South East","1","Europe","20100",7603219,575,820
+"2001","E12000008","South East","2","United Kingdom","20100",7349275,576,820
+"2001","E12000008","South East","3","England","20100",7041745,577,820
+"2001","E12000008","South East","4","Scotland","20100",152771,578,820
+"2001","E12000008","South East","5","Northern Ireland","20100",37545,579,820
+"2001","E12000008","South East","6","Wales","20100",116368,580,820
+"2001","E12000008","South East","7","United Kingdom part not specified","20100",846,581,820
+"2001","E12000008","South East","8","Republic of Ireland","20100",64384,582,820
+"2001","E12000008","South East","9","Channel Islands","20100",6340,583,820
+"2001","E12000008","South East","10","Other Western Europe","20100",153767,584,820
+"2001","E12000008","South East","11","EU countries","20100",136409,585,820
+"2001","E12000008","South East","12","Austria","20100",3673,586,820
+"2001","E12000008","South East","13","Belgium","20100",5032,587,820
+"2001","E12000008","South East","14","Denmark","20100",4253,588,820
+"2001","E12000008","South East","15","Finland","20100",2615,589,820
+"2001","E12000008","South East","16","France","20100",19108,590,820
+"2001","E12000008","South East","17","Germany","20100",50289,591,820
+"2001","E12000008","South East","18","Greece","20100",5447,592,820
+"2001","E12000008","South East","19","Italy","20100",16418,593,820
+"2001","E12000008","South East","20","Luxembourg","20100",291,594,820
+"2001","E12000008","South East","21","Netherlands","20100",9462,595,820
+"2001","E12000008","South East","22","Portugal","20100",5236,596,820
+"2001","E12000008","South East","23","Spain","20100",9785,597,820
+"2001","E12000008","South East","24","Sweden","20100",4800,598,820
+"2001","E12000008","South East","25","Non EU countries in Western Europe","20100",17358,599,820
+"2001","E12000008","South East","26","Eastern Europe","20100",29453,600,820
+"2001","E12000008","South East","27","Albania","20100",320,601,820
+"2001","E12000008","South East","28","Czech Republic","20100",2796,602,820
+"2001","E12000008","South East","29","Romania","20100",1219,603,820
+"2001","E12000008","South East","30","Poland","20100",7099,604,820
+"2001","E12000008","South East","31","Turkey","20100",3718,605,820
+"2001","E12000008","South East","32","Former Yugoslavia","20100",4852,606,820
+"2001","E12000008","South East","33","Baltic States","20100",1197,607,820
+"2001","E12000008","South East","34","Other European Countries in former USSR","20100",4110,608,820
+"2001","E12000008","South East","35","Other Eastern Europe","20100",4142,609,820
+"2001","E12000008","South East","36","Africa","20100",101624,610,820
+"2001","E12000008","South East","37","North Africa","20100",10353,611,820
+"2001","E12000008","South East","38","Central and Western Africa","20100",11421,612,820
+"2001","E12000008","South East","39","Democratic Republic of Congo","20100",301,613,820
+"2001","E12000008","South East","40","Nigeria","20100",4737,614,820
+"2001","E12000008","South East","41","Sierra Leone","20100",855,615,820
+"2001","E12000008","South East","42","Other Central and Western Africa","20100",5528,616,820
+"2001","E12000008","South East","43","South and Eastern Africa","20100",79850,617,820
+"2001","E12000008","South East","44","Kenya","20100",15092,618,820
+"2001","E12000008","South East","45","Somalia","20100",1359,619,820
+"2001","E12000008","South East","46","South Africa","20100",31054,620,820
+"2001","E12000008","South East","47","Zimbabwe","20100",10066,621,820
+"2001","E12000008","South East","48","Other  South and Eastern Africa","20100",22279,622,820
+"2001","E12000008","South East","49","Asia","20100",189033,623,820
+"2001","E12000008","South East","50","Middle East","20100",23810,624,820
+"2001","E12000008","South East","51","Cyprus","20100",6738,625,820
+"2001","E12000008","South East","52","Iran","20100",5326,626,820
+"2001","E12000008","South East","53","Iraq","20100",2669,627,820
+"2001","E12000008","South East","54","Other Middle East","20100",9077,628,820
+"2001","E12000008","South East","55","Far East","20100",67059,629,820
+"2001","E12000008","South East","56","China","20100",7825,630,820
+"2001","E12000008","South East","57","Hong Kong","20100",17244,631,820
+"2001","E12000008","South East","58","Japan","20100",6595,632,820
+"2001","E12000008","South East","59","Malaysia","20100",8740,633,820
+"2001","E12000008","South East","60","Singapore","20100",8630,634,820
+"2001","E12000008","South East","61","Other Far East","20100",18025,635,820
+"2001","E12000008","South East","62","Asian countries in former USSR","20100",536,636,820
+"2001","E12000008","South East","63","South Asia","20100",97628,637,820
+"2001","E12000008","South East","64","Afghanistan","20100",756,638,820
+"2001","E12000008","South East","65","Bangladesh","20100",8817,639,820
+"2001","E12000008","South East","66","India","20100",51232,640,820
+"2001","E12000008","South East","67","Pakistan","20100",28431,641,820
+"2001","E12000008","South East","68","Sri Lanka","20100",6137,642,820
+"2001","E12000008","South East","69","Other South Asia","20100",2255,643,820
+"2001","E12000008","South East","70","North America","20100",61931,644,820
+"2001","E12000008","South East","71","Canada","20100",13987,645,820
+"2001","E12000008","South East","72","United States of America","20100",28919,646,820
+"2001","E12000008","South East","73","Jamaica","20100",5651,647,820
+"2001","E12000008","South East","74","Other Caribbean and West Indies","20100",11689,648,820
+"2001","E12000008","South East","75","Other North America","20100",1685,649,820
+"2001","E12000008","South East","76","South America","20100",10834,650,820
+"2001","E12000008","South East","77","Oceania","20100",29745,651,820
+"2001","E12000008","South East","78","Australia","20100",18723,652,820
+"2001","E12000008","South East","79","New Zealand","20100",9971,653,820
+"2001","E12000008","South East","80","Other Oceania","20100",1051,654,820
+"2001","E12000008","South East","81","Other","20100",4259,655,820
+"2001","E12000009","South West","0","All categories: Country of birth","20100",4928434,656,820
+"2001","E12000009","South West","1","Europe","20100",4789567,657,820
+"2001","E12000009","South West","2","United Kingdom","20100",4679800,658,820
+"2001","E12000009","South West","3","England","20100",4464653,659,820
+"2001","E12000009","South West","4","Scotland","20100",77794,660,820
+"2001","E12000009","South West","5","Northern Ireland","20100",20305,661,820
+"2001","E12000009","South West","6","Wales","20100",116283,662,820
+"2001","E12000009","South West","7","United Kingdom part not specified","20100",765,663,820
+"2001","E12000009","South West","8","Republic of Ireland","20100",25971,664,820
+"2001","E12000009","South West","9","Channel Islands","20100",4456,665,820
+"2001","E12000009","South West","10","Other Western Europe","20100",68468,666,820
+"2001","E12000009","South West","11","EU countries","20100",60167,667,820
+"2001","E12000009","South West","12","Austria","20100",1539,668,820
+"2001","E12000009","South West","13","Belgium","20100",1763,669,820
+"2001","E12000009","South West","14","Denmark","20100",1373,670,820
+"2001","E12000009","South West","15","Finland","20100",712,671,820
+"2001","E12000009","South West","16","France","20100",6596,672,820
+"2001","E12000009","South West","17","Germany","20100",30217,673,820
+"2001","E12000009","South West","18","Greece","20100",1521,674,820
+"2001","E12000009","South West","19","Italy","20100",6289,675,820
+"2001","E12000009","South West","20","Luxembourg","20100",80,676,820
+"2001","E12000009","South West","21","Netherlands","20100",3503,677,820
+"2001","E12000009","South West","22","Portugal","20100",1786,678,820
+"2001","E12000009","South West","23","Spain","20100",3338,679,820
+"2001","E12000009","South West","24","Sweden","20100",1450,680,820
+"2001","E12000009","South West","25","Non EU countries in Western Europe","20100",8301,681,820
+"2001","E12000009","South West","26","Eastern Europe","20100",10872,682,820
+"2001","E12000009","South West","27","Albania","20100",68,683,820
+"2001","E12000009","South West","28","Czech Republic","20100",732,684,820
+"2001","E12000009","South West","29","Romania","20100",400,685,820
+"2001","E12000009","South West","30","Poland","20100",3774,686,820
+"2001","E12000009","South West","31","Turkey","20100",1414,687,820
+"2001","E12000009","South West","32","Former Yugoslavia","20100",1156,688,820
+"2001","E12000009","South West","33","Baltic States","20100",523,689,820
+"2001","E12000009","South West","34","Other European Countries in former USSR","20100",1648,690,820
+"2001","E12000009","South West","35","Other Eastern Europe","20100",1157,691,820
+"2001","E12000009","South West","36","Africa","20100",34099,692,820
+"2001","E12000009","South West","37","North Africa","20100",3853,693,820
+"2001","E12000009","South West","38","Central and Western Africa","20100",3130,694,820
+"2001","E12000009","South West","39","Democratic Republic of Congo","20100",114,695,820
+"2001","E12000009","South West","40","Nigeria","20100",1467,696,820
+"2001","E12000009","South West","41","Sierra Leone","20100",188,697,820
+"2001","E12000009","South West","42","Other Central and Western Africa","20100",1361,698,820
+"2001","E12000009","South West","43","South and Eastern Africa","20100",27116,699,820
+"2001","E12000009","South West","44","Kenya","20100",4422,700,820
+"2001","E12000009","South West","45","Somalia","20100",728,701,820
+"2001","E12000009","South West","46","South Africa","20100",11367,702,820
+"2001","E12000009","South West","47","Zimbabwe","20100",3524,703,820
+"2001","E12000009","South West","48","Other  South and Eastern Africa","20100",7075,704,820
+"2001","E12000009","South West","49","Asia","20100",60875,705,820
+"2001","E12000009","South West","50","Middle East","20100",10115,706,820
+"2001","E12000009","South West","51","Cyprus","20100",3848,707,820
+"2001","E12000009","South West","52","Iran","20100",1956,708,820
+"2001","E12000009","South West","53","Iraq","20100",766,709,820
+"2001","E12000009","South West","54","Other Middle East","20100",3545,710,820
+"2001","E12000009","South West","55","Far East","20100",27758,711,820
+"2001","E12000009","South West","56","China","20100",3206,712,820
+"2001","E12000009","South West","57","Hong Kong","20100",7689,713,820
+"2001","E12000009","South West","58","Japan","20100",1843,714,820
+"2001","E12000009","South West","59","Malaysia","20100",3590,715,820
+"2001","E12000009","South West","60","Singapore","20100",4613,716,820
+"2001","E12000009","South West","61","Other Far East","20100",6817,717,820
+"2001","E12000009","South West","62","Asian countries in former USSR","20100",107,718,820
+"2001","E12000009","South West","63","South Asia","20100",22895,719,820
+"2001","E12000009","South West","64","Afghanistan","20100",127,720,820
+"2001","E12000009","South West","65","Bangladesh","20100",2827,721,820
+"2001","E12000009","South West","66","India","20100",14123,722,820
+"2001","E12000009","South West","67","Pakistan","20100",4053,723,820
+"2001","E12000009","South West","68","Sri Lanka","20100",1439,724,820
+"2001","E12000009","South West","69","Other South Asia","20100",326,725,820
+"2001","E12000009","South West","70","North America","20100",26144,726,820
+"2001","E12000009","South West","71","Canada","20100",6963,727,820
+"2001","E12000009","South West","72","United States of America","20100",10266,728,820
+"2001","E12000009","South West","73","Jamaica","20100",5282,729,820
+"2001","E12000009","South West","74","Other Caribbean and West Indies","20100",2936,730,820
+"2001","E12000009","South West","75","Other North America","20100",697,731,820
+"2001","E12000009","South West","76","South America","20100",3717,732,820
+"2001","E12000009","South West","77","Oceania","20100",12450,733,820
+"2001","E12000009","South West","78","Australia","20100",8073,734,820
+"2001","E12000009","South West","79","New Zealand","20100",3905,735,820
+"2001","E12000009","South West","80","Other Oceania","20100",472,736,820
+"2001","E12000009","South West","81","Other","20100",1582,737,820
+"2001","W92000004","Wales","0","All categories: Country of birth","20100",2903085,738,820
+"2001","W92000004","Wales","1","Europe","20100",2853273,739,820
+"2001","W92000004","Wales","2","United Kingdom","20100",2811594,740,820
+"2001","W92000004","Wales","3","England","20100",589828,741,820
+"2001","W92000004","Wales","4","Scotland","20100",24389,742,820
+"2001","W92000004","Wales","5","Northern Ireland","20100",7851,743,820
+"2001","W92000004","Wales","6","Wales","20100",2188754,744,820
+"2001","W92000004","Wales","7","United Kingdom part not specified","20100",772,745,820
+"2001","W92000004","Wales","8","Republic of Ireland","20100",12740,746,820
+"2001","W92000004","Wales","9","Channel Islands","20100",1285,747,820
+"2001","W92000004","Wales","10","Other Western Europe","20100",23620,748,820
+"2001","W92000004","Wales","11","EU countries","20100",21615,749,820
+"2001","W92000004","Wales","12","Austria","20100",496,750,820
+"2001","W92000004","Wales","13","Belgium","20100",623,751,820
+"2001","W92000004","Wales","14","Denmark","20100",318,752,820
+"2001","W92000004","Wales","15","Finland","20100",258,753,820
+"2001","W92000004","Wales","16","France","20100",1897,754,820
+"2001","W92000004","Wales","17","Germany","20100",10136,755,820
+"2001","W92000004","Wales","18","Greece","20100",1453,756,820
+"2001","W92000004","Wales","19","Italy","20100",3263,757,820
+"2001","W92000004","Wales","20","Luxembourg","20100",32,758,820
+"2001","W92000004","Wales","21","Netherlands","20100",1148,759,820
+"2001","W92000004","Wales","22","Portugal","20100",523,760,820
+"2001","W92000004","Wales","23","Spain","20100",1132,761,820
+"2001","W92000004","Wales","24","Sweden","20100",336,762,820
+"2001","W92000004","Wales","25","Non EU countries in Western Europe","20100",2005,763,820
+"2001","W92000004","Wales","26","Eastern Europe","20100",4034,764,820
+"2001","W92000004","Wales","27","Albania","20100",24,765,820
+"2001","W92000004","Wales","28","Czech Republic","20100",219,766,820
+"2001","W92000004","Wales","29","Romania","20100",126,767,820
+"2001","W92000004","Wales","30","Poland","20100",1428,768,820
+"2001","W92000004","Wales","31","Turkey","20100",491,769,820
+"2001","W92000004","Wales","32","Former Yugoslavia","20100",463,770,820
+"2001","W92000004","Wales","33","Baltic States","20100",243,771,820
+"2001","W92000004","Wales","34","Other European Countries in former USSR","20100",549,772,820
+"2001","W92000004","Wales","35","Other Eastern Europe","20100",491,773,820
+"2001","W92000004","Wales","36","Africa","20100",10722,774,820
+"2001","W92000004","Wales","37","North Africa","20100",1548,775,820
+"2001","W92000004","Wales","38","Central and Western Africa","20100",1204,776,820
+"2001","W92000004","Wales","39","Democratic Republic of Congo","20100",44,777,820
+"2001","W92000004","Wales","40","Nigeria","20100",588,778,820
+"2001","W92000004","Wales","41","Sierra Leone","20100",77,779,820
+"2001","W92000004","Wales","42","Other Central and Western Africa","20100",495,780,820
+"2001","W92000004","Wales","43","South and Eastern Africa","20100",7970,781,820
+"2001","W92000004","Wales","44","Kenya","20100",1203,782,820
+"2001","W92000004","Wales","45","Somalia","20100",825,783,820
+"2001","W92000004","Wales","46","South Africa","20100",2999,784,820
+"2001","W92000004","Wales","47","Zimbabwe","20100",778,785,820
+"2001","W92000004","Wales","48","Other  South and Eastern Africa","20100",2165,786,820
+"2001","W92000004","Wales","49","Asia","20100",27304,787,820
+"2001","W92000004","Wales","50","Middle East","20100",4427,788,820
+"2001","W92000004","Wales","51","Cyprus","20100",1006,789,820
+"2001","W92000004","Wales","52","Iran","20100",580,790,820
+"2001","W92000004","Wales","53","Iraq","20100",888,791,820
+"2001","W92000004","Wales","54","Other Middle East","20100",1953,792,820
+"2001","W92000004","Wales","55","Far East","20100",10063,793,820
+"2001","W92000004","Wales","56","China","20100",1258,794,820
+"2001","W92000004","Wales","57","Hong Kong","20100",2861,795,820
+"2001","W92000004","Wales","58","Japan","20100",955,796,820
+"2001","W92000004","Wales","59","Malaysia","20100",1355,797,820
+"2001","W92000004","Wales","60","Singapore","20100",1085,798,820
+"2001","W92000004","Wales","61","Other Far East","20100",2549,799,820
+"2001","W92000004","Wales","62","Asian countries in former USSR","20100",45,800,820
+"2001","W92000004","Wales","63","South Asia","20100",12769,801,820
+"2001","W92000004","Wales","64","Afghanistan","20100",27,802,820
+"2001","W92000004","Wales","65","Bangladesh","20100",2983,803,820
+"2001","W92000004","Wales","66","India","20100",5448,804,820
+"2001","W92000004","Wales","67","Pakistan","20100",3492,805,820
+"2001","W92000004","Wales","68","Sri Lanka","20100",598,806,820
+"2001","W92000004","Wales","69","Other South Asia","20100",221,807,820
+"2001","W92000004","Wales","70","North America","20100",6737,808,820
+"2001","W92000004","Wales","71","Canada","20100",2144,809,820
+"2001","W92000004","Wales","72","United States of America","20100",2718,810,820
+"2001","W92000004","Wales","73","Jamaica","20100",700,811,820
+"2001","W92000004","Wales","74","Other Caribbean and West Indies","20100",962,812,820
+"2001","W92000004","Wales","75","Other North America","20100",213,813,820
+"2001","W92000004","Wales","76","South America","20100",919,814,820
+"2001","W92000004","Wales","77","Oceania","20100",3415,815,820
+"2001","W92000004","Wales","78","Australia","20100",2335,816,820
+"2001","W92000004","Wales","79","New Zealand","20100",959,817,820
+"2001","W92000004","Wales","80","Other Oceania","20100",121,818,820
+"2001","W92000004","Wales","81","Other","20100",715,819,820

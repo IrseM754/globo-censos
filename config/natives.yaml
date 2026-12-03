@@ -387,6 +387,16 @@ sources:
     country_of_birth_group: {native: ["Luxembourg"], neutral: ["Indéterminé"]}
   portugal/ine_foreign_residents:   # INE 0013219, foreign residents with a residence permit, 31 Dec 2023
     residence_permit_citizenship_country: {foreign_only: true}
+  nederland/cbs_statline_older_timeline:   # 2001/2006/2011 registers for the timeline (Q84), municipalities unchanged since
+    citizenship_country: {native: ["Nederlands"], neutral: ["Staatloos / onbekend"]}
+    country_of_birth: {native: ["Nederland"]}
+    country_of_origin: {native: ["Nederlandse achtergrond"]}   # migratieachtergrond (definition until 2022)
+  uk/ons_census2001_timeline:   # 2001 census for the timeline (Q84), England and Wales
+    country_of_birth: {native: ["England", "Scotland", "Northern Ireland", "Wales", "United Kingdom part not specified"]}
+  uk/nrs_census2001_timeline:   # 2001 census for the timeline (Q84), Scotland
+    country_of_birth: {native: ["England", "Scotland", "Northern Ireland", "Wales", "UK part not specified"]}
+  uk/nisra_census2001_timeline:   # 2001 census for the timeline (Q84), Northern Ireland (11 districts of 2015 as published)
+    country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

@@ -1456,6 +1456,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Portugal, extranjeros con título de residencia 2023** (INE 0013219, AIMA; agente): por nacionalidad en NUTS 2 y NUTS 3, modo de titulares de permiso. Reino Unido: país de nacimiento/nacionalidad sin nada más nuevo que la APS ya integrada (Q104). Dudas en **Q105**.
 - **Religión en Dinamarca y Noruega** (agente): afiliación a la Iglesia nacional por municipio (DST KM6/KM1, SSB 12026), variante nueva «Membership of the national church» del modo Religión. Islandia ya tenía MAN10001. Dudas en **Q106**.
 - **Rusia, país de nacimiento** (censo 2020, tomo 6, por sujeto federal; agente). Montenegro: el censo 2023 no publica país de nacimiento. Dudas en **Q107**.
+- **Países Bajos 2001, 2006 y 2011** (CBS, series regionales antiguas; agente): nacionalidad, país de nacimiento y migratieachtergrond por municipio sin cambios de territorio (registro 70739ned). Corregida la nacionalidad 2016 de Utrecht y Holanda Meridional (cambio de 2019). Tracia turca: TÜİK no publica extranjeros por país y provincia. Dudas en **Q108**.
+- **Reino Unido, censo 2001** (agente): etnia, religión y país de nacimiento por autoridad local (Inglaterra y Gales 312, Escocia 18 concejos, Irlanda del Norte 11 distritos). Dudas en **Q109**.
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 
@@ -1602,5 +1604,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 ### 2026-12-03 04:35 → 04:40 — turno nocturno (tarea programada) · 0 tareas
 - Sin respuestas nuevas en QUESTIONS.md (Q85–Q109 siguen ABIERTAS; solo Q86 bloquea, Gales escolar). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
 - Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Países Bajos 2001/2006/2011, censo 2001 del Reino Unido, Malta/Feroe; ficheros de `pipeline/` modificados hasta las 04:22): sus cambios sin commit (incluidas sus líneas en este fichero) no se tocan; este commit lleva solo esta entrada.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-03 05:05 → 05:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q85–Q109 siguen ABIERTAS; solo Q86 bloquea, Gales escolar). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- Sesión interactiva trabajando a la vez (línea temporal: Alemania AZR, Países Bajos 2001/2006/2011, censo 2001 del Reino Unido, Malta/Feroe; sin ficheros nuevos de `pipeline/` desde las 04:22): sus cambios sin commit (incluidas sus líneas en este fichero) no se tocan; este commit lleva solo esta entrada.
 - Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).

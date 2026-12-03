@@ -1,0 +1,34 @@
+{
+ "country_of_birth": {
+  "Elsewhere": "Elsewhere",
+  "England": "England",
+  "Northern Ireland": "Northern Ireland",
+  "Other EU countries": "Other EU countries",
+  "Republic of Ireland": "Republic of Ireland",
+  "Scotland": "Scotland",
+  "Wales": "Wales"
+ },
+ "ethnicity": {
+  "Bangladeshi": "Bangladeshi",
+  "Black African": "Black African",
+  "Black Caribbean": "Black Caribbean",
+  "Chinese": "Chinese",
+  "Indian": "Indian",
+  "Irish Traveller": "Irish Traveller",
+  "Mixed": "Mixed",
+  "Other Asian": "Other Asian",
+  "Other Black": "Other Black",
+  "Other ethnic group": "Other ethnic group",
+  "Pakistani": "Pakistani",
+  "White": "White"
+ },
+ "religion": {
+  "Catholic": "Catholic",
+  "Church of Ireland": "Church of Ireland",
+  "Methodist Church in Ireland": "Methodist Church in Ireland",
+  "No religion or religion not stated": "No religion or religion not stated",
+  "Other Christian (including Christian related)": "Other Christian (including Christian related)",
+  "Other religions and philosophies": "Other religions and philosophies",
+  "Presbyterian Church in Ireland": "Presbyterian Church in Ireland"
+ }
+}

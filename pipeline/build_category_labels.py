@@ -3,7 +3,9 @@ r"""config/categories.yaml -> web/src/generated/category_labels.json (display na
 The processed data keep every category exactly as the census publishes it (rule 3); the
 web shows the English name from config/categories.yaml. This writes, per source and
 variable, only the categories whose English name differs from the original and whose
-status is "ok" (anything else is shown as published):
+status is "ok" (anything else is shown as published), plus hierarchical names ("White: Other")
+even when unchanged: the web shortens paths to their last part and needs every sibling to keep
+the parent in front of a repeated last part ("Asian: Other" next to "White: Other"):
 
   {"<source_id>": {"<variable>": {"<original>": "<English>"}}}
 
@@ -29,7 +31,7 @@ def build(categories: dict) -> dict[str, dict[str, dict[str, str]]]:
             labels = {
                 str(e["original"]): str(e["en"])
                 for e in entries or []
-                if e.get("status") == "ok" and e.get("en") and str(e["en"]) != str(e["original"])
+                if e.get("status") == "ok" and e.get("en") and (str(e["en"]) != str(e["original"]) or ": " in str(e["en"]))
             }
             if labels:
                 out.setdefault(source, {})[variable] = dict(sorted(labels.items()))
