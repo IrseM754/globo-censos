@@ -637,6 +637,26 @@
    "unranked": []
   }
  },
+ "espana/ine_censo2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "España"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "España"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "espana/ine_censo_anual": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1622,6 +1642,27 @@
   "residence_permit_citizenship_country": {
    "foreign_only": true,
    "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "portugal/ine_census2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Portuguesa",
+    "Portuguesa e outra"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Portuguesa"
+   ],
    "neutral": [],
    "partly_native": [],
    "unranked": []

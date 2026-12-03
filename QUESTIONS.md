@@ -892,3 +892,9 @@ Es una agregación de datos, así que la decides tú. **Recomendación**: A si c
 3. **Departamentos de ultramar**: sin cifras antiguas por departamento en estas tablas → «no data» (están en el total de Francia). ¿Buscar los ficheros DOM o los ficheros de detalle?
 4. **Municipios**: 2008 y 2013 pierden unos 900 municipios fusionados en la ola de «communes nouvelles» de 2015–2019 → «no data» (nunca se reparten cifras).
 5. **Más años**: existen también 2006–2017, 2019 y 2021. ¿Añadir 2021 por departamento y municipio, o 2011 y 2016?
+
+## Q101 — Línea temporal: España y Portugal 2001 (no bloquea) · ABIERTA · 2026-12-02
+1. **España 2001, municipios**: el generador de tablas del INE solo da continente de nacionalidad o nacimiento por municipio («Europa» incluye España). Sin nivel municipal para 2001. Baleares y Canarias, como comunidades enteras (sus NUTS 3 son islas).
+2. **España, descarga**: www.ine.es no envía su certificado intermedio; el script lo baja de la dirección del propio certificado (FNMT «AC Componentes Informáticos», emitido por AC RAIZ FNMT-RCM) con su SHA-256 fijado, y verifica la cadena hasta la raíz. Etiquetas inglesas: 22 errores de la edición inglesa del INE corregidos («Green Cape» → Cape Verde…); nombres históricos tal cual (Yugoslavia, Zaire, Macedonia, Swaziland).
+3. **Portugal 2001**: las tablas acaban en las NUTS de 2002; solo se muestran las regiones con los mismos municipios que hoy (Norte, Algarve, Azores, Madeira; en religión también Gran Lisboa, Península de Setúbal y varias NUTS 3). No se usa la tabla municipal 6.06.1 (grupos que no suman el total).
+4. **Traducciones**: «Holanda» → Netherlands, «Macau» → Macao, «Timor Leste» → Timor-Leste. En `config/categories.yaml` hay erratas heredadas de la edición inglesa del INE de Portugal («United Kindom», «Bulgarie», «Católica» sin traducir en `portugal/ine_estimativas`): ¿corregirlas?

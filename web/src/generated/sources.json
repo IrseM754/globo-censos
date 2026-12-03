@@ -1070,6 +1070,28 @@
    ]
   },
   {
+   "source_id": "espana/ine_censo2001_timeline",
+   "title": "INE (Spain) — Censos de Población y Viviendas 2001: nationality and country of birth (timeline)",
+   "reference": "1 November 2001 (census day).",
+   "downloaded": "2026-12-02",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "espana/ine_censo_anual",
    "title": "INE (Spain) — Censo de Población anual (annual Population Census), municipalities, 2026",
    "downloaded": "2026-11-27",
@@ -1486,7 +1508,7 @@
    "title": "INSEE — Recensement de la population 2008, 2013 and 2018: nationality and immigration (timeline)",
    "downloaded": "2026-12-02",
    "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2008, 2013, 2018, exploitation principale.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship",
     "culture/citizenship_country",
@@ -2680,6 +2702,32 @@
    ]
   },
   {
+   "source_id": "portugal/ine_census2001_timeline",
+   "title": "Statistics Portugal (INE) — Censos 2001, definitive results: nationality, place of birth, religion (timeline)",
+   "reference": "12 March 2001 (census moment, 0h).",
+   "downloaded": "2026-12-02",
+   "licence": "INE's terms of use (cite \"Fonte: INE\"), as ../ine_census2021_religion/SOURCE.md.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "portugal/ine_census2011_timeline",
    "title": "Statistics Portugal (INE) — Census 2011 by municipality: religion, nationality, place of birth (timeline)",
    "downloaded": "2026-12-01",
@@ -3733,13 +3781,6 @@
    "raw_versioned": true
   },
   {
-   "source_id": "espana/ine_censo2001_timeline",
-   "title": "INE (Spain) — Censos de Población y Viviendas 2001: nationality and country of birth (timeline)",
-   "reference": "1 November 2001 (census day).",
-   "downloaded": "2026-12-02",
-   "raw_versioned": false
-  },
-  {
    "source_id": "estonia/ehak_counties",
    "title": "Estonian counties (EHAK maakonnad) — official boundaries",
    "downloaded": "2026-11-18",
@@ -4034,14 +4075,6 @@
    "licence": "GUS copyright notice (https://stat.gov.pl/copyright): no objection to copying files and pages, including into own works, on condition that the source is given. Source to cite: Statistics Poland (GUS), Local Data Bank. Raw files versioned.",
    "url": "https://bdl.stat.gov.pl/",
    "raw_versioned": true
-  },
-  {
-   "source_id": "portugal/ine_census2001_timeline",
-   "title": "Statistics Portugal (INE) — Censos 2001, definitive results: nationality, place of birth, religion (timeline)",
-   "reference": "12 March 2001 (census moment, 0h).",
-   "downloaded": "2026-12-02",
-   "licence": "INE's terms of use (cite \"Fonte: INE\"), as ../ine_census2021_religion/SOURCE.md.",
-   "raw_versioned": false
   },
   {
    "source_id": "romania/ins_pop105a",
