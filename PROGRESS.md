@@ -1697,3 +1697,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - `pipeline/prune_site_for_prototype.py` + `config/prototype_site.yaml`: quita los GeoJSON por nivel que la web no pide y deja en "no data" las fuentes con permiso pendiente (ASARB, SSO Macedonia del Norte, BHAS, CSP Letonia, INSTAT, KAS, NSI Bulgaria, INS Rumanía, IMSEE). No toca `data/processed` ni `web/public/dev`.
 - Comprobado en el navegador sobre la URL pública: el mapa carga sin errores de consola y las teselas responden con 206.
 - Pendiente de decisión del usuario: volver a incluir esas fuentes cuando haya permiso; reconstruir capas ocultándolas para que Eurostat rellene donde pueda.
+
+### 2026-12-03 23:04 → 23:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las RESPONDIDAS Q119.1/.4 y Q122–Q125 ya estaban aplicadas; Q126–Q132 siguen ABIERTAS y no bloquean). Siguen sin aparecer `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75). Sin sesión interactiva a la vez (ningún fichero modificado en la última hora).
+- Ficheros sin commit de sesiones anteriores, revisados y **dejados como están**: Malta (`data/raw/malta/nso_census_timeline/`, `download_`/`transform_nso_malta_census_timeline.py`: Q102.6, los PDF se bajaron esquivando un 403 y no se usan hasta que el usuario los descargue) y Feroe (`download_hagstova_register_timeline.py`: coherente, pero no se puede ejecutar ni probar, ver siguiente punto).
+- **Feroe, línea temporal y dato de 2000 (hueco de Q128.3)**: se intentó terminar. `statbank.hagstova.fo` responde **403** (nginx) a la API y a la página PxWeb con el cliente del pipeline (3 intentos, curl y `requests`; `hagstova.fo` da 200). No se esquiva el bloqueo → **BLOQUEADA, pregunta nueva Q133** (esperar y reintentar / descarga manual / escribir a Hagstova), avisada con `notify.ps1`. Mientras dure el 403 tampoco se pueden refrescar el registro de octubre de 2026 ni la población mensual de Feroe.
+- Comprobación rápida de Andorra: `www.ideandorra.ad` (WFS GetCapabilities) sigue en 503.
+- Commit: solo esta entrada y Q133 (`git commit --only`).
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
