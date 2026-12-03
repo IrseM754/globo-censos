@@ -880,6 +880,33 @@
    ]
   },
   {
+   "source_id": "eire/cso_census_timeline",
+   "title": "CSO — Census of Population 2002 and 2006, tables by county (PxStat)",
+   "downloaded": "2026-12-03",
+   "licence": "CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source to cite: Central Statistics Office, Census of Population 2002 / 2006. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2002",
+    "2006"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eire/cso_pea25",
    "title": "CSO — Population and Migration Estimates: estimated population by citizenship, April 2026 (Central Statistics Office, Ireland)",
    "downloaded": "2026-11-26",
@@ -1074,7 +1101,7 @@
    "title": "INE (Spain) — Censos de Población y Viviendas 2001: nationality and country of birth (timeline)",
    "reference": "1 November 2001 (census day).",
    "downloaded": "2026-12-02",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth"
@@ -1858,6 +1885,30 @@
    ]
   },
   {
+   "source_id": "italia/istat_census2001_timeline",
+   "title": "ISTAT — 14° Censimento generale della popolazione e delle abitazioni 2001, variabili censuarie per sezione",
+   "reference": "census of 21 October 2001; geography of the 2001 census (municipalities and provinces of 2001).",
+   "downloaded": "2026-12-03",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, 14° Censimento generale della popolazione e delle abitazioni 2001, and SITUAS. The census archive (~74 MB) is not versioned (size); regenerate with pipeline/download_istat_census2001_timeline.py. The SITUAS list is versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/foreign_citizenship_country"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "italia/istat_rcs",
    "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)",
    "downloaded": "2026-11-28",
@@ -2246,6 +2297,54 @@
    ]
   },
   {
+   "source_id": "luxembourg/statec_census_timeline",
+   "title": "STATEC Luxembourg — population by citizenship and by country of birth at the censuses 2001 and 2011",
+   "downloaded": "2026-12-03",
+   "licence": "Creative Commons CC0 1.0 (STATEC portal legal notice, https://statistiques.public.lu/en/support/notice.html: published \"without restriction, under the terms of the Universal Transfer in the Public Domain Creative Commons CC0 1.0\"; STATEC asks reusers to cite it as the source). Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2001",
+    "2011"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "luxembourg/statec_communes",
+   "title": "STATEC Luxembourg — 2021 census: population by commune and citizenship / country of birth",
+   "reference": "census of 8 November 2021 (population of usual residence; STATEC, https://statistiques.public.lu/en/recensement/histoire-et-apercu.html, and the grand-ducal regulation of 30 July 2021 prescribing the census \"au 8 novembre 2021\").",
+   "downloaded": "2026-12-03",
+   "licence": "Creative Commons CC0 1.0 (STATEC portal legal notice, https://statistiques.public.lu/en/support/notice.html: published \"without restriction, under the terms of the Universal Transfer in the Public Domain Creative Commons CC0 1.0\"; STATEC asks reusers to cite it as the source). Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_group",
+    "culture/country_of_birth_group"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "luxembourg/statec_lustat",
    "title": "STATEC Luxembourg — population by nationalities in detail on 1 January 2026",
    "downloaded": "2026-11-26",
@@ -2601,6 +2700,29 @@
     "2011",
     "2016",
     "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "osterreich/statistik_austria_vz2001_timeline",
+   "title": "Statistik Austria — Volkszählung 2001 (census of 15 May 2001), tables of the historical censuses page",
+   "downloaded": "2026-12-03",
+   "licence": "Statistik Austria, CC BY 4.0 (as ../statistik_austria_bevstand/SOURCE.md). Source to cite: STATISTIK AUSTRIA, Volkszählung 2001. Raw files versioned.",
+   "reference": "census day 15 May 2001 (resident population, Hauptwohnsitz).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "language/language_usually_spoken",
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2001"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -3353,6 +3475,32 @@
    ]
   },
   {
+   "source_id": "switzerland/bfs_vz2000_timeline",
+   "title": "FSO — Federal Population Census 2000 (Eidgenössische Volkszählung 2000) by commune (Federal Statistical Office, Switzerland)",
+   "downloaded": "2026-12-03",
+   "licence": "FSO terms of use; the FSO's published data tables carry the code OPEN-BY (\"Open use. Must provide the source\"), but the PxWeb tables themselves state no terms. Source to cite: Federal Statistical Office (FSO), Federal Population Census 2000. Raw files are not versioned (regenerate with pipeline/download_bfs_switzerland_vz2000_timeline.py).",
+   "reference": "census day 5 December 2000 (resident population at economic residence).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "language/main_language",
+    "religion/religion"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "turkey/tuik_adnks_t4",
    "title": "TurkStat — Population by province of residence and place of birth status (ADNKS, DF_ADNKS_T4)",
    "downloaded": "2026-11-24",
@@ -4025,6 +4173,13 @@
    "licence": "not verified (the terms of www.ksh.hu could not be found from scripts). Shown citing the source: Központi Statisztikai Hivatal, Magyarország helységnévtára. Raw files not versioned (CLAUDE.md): regenerate with pipeline/download_ksh_population.py.",
    "reference": "1 January 2026.",
    "url": "https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2026.xlsx",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "malta/nso_census_timeline",
+   "title": "NSO Malta — Census of Population and Housing 2005 (Volume 1: Population) and 2011 (Final Report)",
+   "downloaded": "2026-12-03",
+   "licence": "no reuse licence stated in the reports or on the publication pages. Figures are shown citing the source (National Statistics Office, Malta). Raw files not versioned: regenerate with pipeline/download_nso_malta_census_timeline.py.",
    "raw_versioned": false
   },
   {

@@ -597,7 +597,7 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
-    sources: [france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
+    sources: [switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
     residual: ["Citizenship unknown", "No response", "Country unknown"]
     rules:
       - *insee_rules
@@ -706,7 +706,7 @@ modes:
 
   # ----- Phase 5 national censuses (rule sets above) -----
   culture__ethnicity:   # national censuses / registers (Europe), ONS, NISRA, CSO
-    sources: [slovensko/susr_census, belarus/belstat_census2009, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, uk/nrs_census2011, uk/nisra_census2011, russia/rosstat_vpn2010, cesko/czso_census2001, polska/gus_census2002, romania/ins_census2002, srbija/rzs_census2002, hrvatska/dzs_census2001, balgariya/nsi_census2001, georgia/geostat_census2014, moldova/bns_census2014, severna_makedonija/makstat_census2002, armenia/armstat_census2011, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, romania/ins_census2011, polska/gus_census2011, balgariya/nsi_census2011, cesko/czso_census2011, hrvatska/dzs_census2011, albania/instat_census2023, armenia/armstat_census2022, balgariya/nsi_census2021, belarus/belstat_census2019, bih/bhas_census2013, jersey/statsjersey_census2021_report, cesko/czso_census2021, crna_gora/monstat_census2023, eire/cso_saps2022, eslovenia/surs_census2002, estonia/stat_census2021, estonia/stat_register, georgia/geostat_census2024, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, lietuva/lsd_census2021, lietuva/lsd_register, magyarorszag/ksh_census2022, moldova/bns_rpl2024, polska/gus_census2021, romania/ins_census2021, severna_makedonija/makstat_census2021, slovensko/susr_census2021, srbija/rzs_census2022, uk/nisra_census2021, uk/nrs_census2022, uk/ons_census2021_ew, ukraine/ukrstat_census2001, isle_of_man/census2021, russia/rosstat_vpn2020]
+    sources: [eire/cso_census, slovensko/susr_census, belarus/belstat_census2009, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, uk/nrs_census2011, uk/nisra_census2011, russia/rosstat_vpn2010, cesko/czso_census2001, polska/gus_census2002, romania/ins_census2002, srbija/rzs_census2002, hrvatska/dzs_census2001, balgariya/nsi_census2001, georgia/geostat_census2014, moldova/bns_census2014, severna_makedonija/makstat_census2002, armenia/armstat_census2011, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, romania/ins_census2011, polska/gus_census2011, balgariya/nsi_census2011, cesko/czso_census2011, hrvatska/dzs_census2011, albania/instat_census2023, armenia/armstat_census2022, balgariya/nsi_census2021, belarus/belstat_census2019, bih/bhas_census2013, jersey/statsjersey_census2021_report, cesko/czso_census2021, crna_gora/monstat_census2023, eire/cso_saps2022, eslovenia/surs_census2002, estonia/stat_census2021, estonia/stat_register, georgia/geostat_census2024, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, lietuva/lsd_census2021, lietuva/lsd_register, magyarorszag/ksh_census2022, moldova/bns_rpl2024, polska/gus_census2021, romania/ins_census2021, severna_makedonija/makstat_census2021, slovensko/susr_census2021, srbija/rzs_census2022, uk/nisra_census2021, uk/nrs_census2022, uk/ons_census2021_ew, ukraine/ukrstat_census2001, isle_of_man/census2021, russia/rosstat_vpn2020]
     match: search
     residual: *ethno_residual
     rules:
@@ -765,7 +765,7 @@ modes:
     default: eth_other
 
   language__language_usually_spoken:   # Montenegro, Moldova
-    sources: [moldova/bns_census2014, crna_gora/monstat_census2023, moldova/bns_rpl2024]
+    sources: [osterreich/statistik_austria_vz2001, moldova/bns_census2014, crna_gora/monstat_census2023, moldova/bns_rpl2024]
     match: search
     residual: *ethno_residual
     rules:
@@ -774,7 +774,7 @@ modes:
     default: eth_other
 
   language__main_language:   # ONS, NISRA, Swiss Structural Survey, CYSTAT (language spoken best), Census of Gibraltar 2022
-    sources: [uk/nisra_census2011, cyprus/cystat_census2011, cyprus/cystat_census2021, gibraltar/census2022, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022, liechtenstein/statistik_census2020]
+    sources: [switzerland/bfs_vz2000, uk/nisra_census2011, cyprus/cystat_census2011, cyprus/cystat_census2021, gibraltar/census2022, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022, liechtenstein/statistik_census2020]
     match: search
     residual: *ethno_residual
     rules: *ethno_rules
@@ -800,7 +800,7 @@ modes:
   religion__religion:   # national censuses (Europe), Canada, ONS, NISRA, CSO, Swiss survey
     lightness_spread: 0   # one colour per religion everywhere (EU4 religion map)
     hue_spread: 0
-    sources: [portugal/ine_census2001, canada/census, slovensko/susr_census, estonia/stat_census, lietuva/lsd_census, uk/nrs_census2011, uk/nisra_census2011, deutschland/zensus2011, cesko/czso_census2001, srbija/rzs_census2002, hrvatska/dzs_census2001, balgariya/nsi_census2001, georgia/geostat_census2014, moldova/bns_census2014, severna_makedonija/makstat_census2002, armenia/armstat_census2011, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, romania/ins_census2011, polska/gus_census2011, balgariya/nsi_census2011, cesko/czso_census2011, portugal/ine_census2011, hrvatska/dzs_census2011, albania/instat_census2023, armenia/armstat_census2022, balgariya/nsi_census2021, bih/bhas_census2013, canada/census2021_profile, cesko/czso_census2021, crna_gora/monstat_census2023, eire/cso_saps2022, eslovenia/surs_census2002, estonia/stat_census2021, faroe/hagstova_census2011, georgia/geostat_census2024, gibraltar/census2022, hrvatska/dzs_census2021, kosovo/kas_census2024, lietuva/lsd_census2021, magyarorszag/ksh_census2022, moldova/bns_rpl2024, polska/gus_census2021, romania/ins_census2021, severna_makedonija/makstat_census2021, slovensko/susr_census2021, srbija/rzs_census2022, suomi/statfi_vaerak, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/nrs_census2022, uk/ons_census2021_ew, isle_of_man/census2021, deutschland/destatis_zensus2022_religion, island/hagstofa_religion, portugal/ine_census2021_religion, liechtenstein/statistik_census2020]
+    sources: [eire/cso_census, osterreich/statistik_austria_vz2001, switzerland/bfs_vz2000, portugal/ine_census2001, canada/census, slovensko/susr_census, estonia/stat_census, lietuva/lsd_census, uk/nrs_census2011, uk/nisra_census2011, deutschland/zensus2011, cesko/czso_census2001, srbija/rzs_census2002, hrvatska/dzs_census2001, balgariya/nsi_census2001, georgia/geostat_census2014, moldova/bns_census2014, severna_makedonija/makstat_census2002, armenia/armstat_census2011, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, romania/ins_census2011, polska/gus_census2011, balgariya/nsi_census2011, cesko/czso_census2011, portugal/ine_census2011, hrvatska/dzs_census2011, albania/instat_census2023, armenia/armstat_census2022, balgariya/nsi_census2021, bih/bhas_census2013, canada/census2021_profile, cesko/czso_census2021, crna_gora/monstat_census2023, eire/cso_saps2022, eslovenia/surs_census2002, estonia/stat_census2021, faroe/hagstova_census2011, georgia/geostat_census2024, gibraltar/census2022, hrvatska/dzs_census2021, kosovo/kas_census2024, lietuva/lsd_census2021, magyarorszag/ksh_census2022, moldova/bns_rpl2024, polska/gus_census2021, romania/ins_census2021, severna_makedonija/makstat_census2021, slovensko/susr_census2021, srbija/rzs_census2022, suomi/statfi_vaerak, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/nrs_census2022, uk/ons_census2021_ew, isle_of_man/census2021, deutschland/destatis_zensus2022_religion, island/hagstofa_religion, portugal/ine_census2021_religion, liechtenstein/statistik_census2020]
     match: search
     residual: *religion_residual
     rules:
@@ -985,7 +985,7 @@ modes:
     default: world_other
 
   culture__country_of_birth__national:   # Hungary (Eurostat migr_pop3ctb), Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
-    sources: [espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, deutschland/zensus2011, polska/gus_census2002, hrvatska/dzs_census2001, cyprus/cystat_census2011, albania/instat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration, georgia/geostat_census2024_migration]
+    sources: [eire/cso_census, luxembourg/statec_census, espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, deutschland/zensus2011, polska/gus_census2002, hrvatska/dzs_census2001, cyprus/cystat_census2011, albania/instat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration, georgia/geostat_census2024_migration]
     residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown", "Not declared"]
     rules:
       - *insee_rules
@@ -1046,10 +1046,12 @@ modes:
     default: world_other
 
   culture__citizenship_group:   # broad groups only: Eurostat 1 Jan 2025 for Croatia, Greece and Cyprus (Q68)
-    sources: [ellada/elstat_census2011, deutschland/zensus2011, europa/eurostat_migr_pop_groups]
-    residual: ["Unknown"]
+    sources: [luxembourg/statec_communes, ellada/elstat_census2011, deutschland/zensus2011, europa/eurostat_migr_pop_groups]
+    residual: ["Unknown", "Not stated"]
     rules:
       - ["Reporting country", home]
+      - ["Foreign \\(EU-27\\)", europe]   # STATEC census 2021 by commune
+      - ["Foreign \\(non EU-27\\)", status_foreign]
       - ["EU27 countries .from 2020. except reporting country", europe]
       - ["Non-EU27 countries .from 2020. nor reporting country", status_foreign]
       - ["Stateless", status_other]
@@ -1059,10 +1061,12 @@ modes:
       - ["Rest of the world|Other countries / stateless.*|Other", status_foreign]
 
   culture__country_of_birth_group:   # broad groups only: Eurostat 1 Jan 2025 (Croatia, Greece, Cyprus, Q68), INE 31 Dec 2025 (Portugal, Q66), Armstat ILCS 2024 (Armenia, Q70)
-    sources: [deutschland/zensus2011, europa/eurostat_migr_pop_groups, portugal/ine_estimativas, armenia/armstat_ilcs2024]
-    residual: ["Unknown"]
+    sources: [luxembourg/statec_communes, deutschland/zensus2011, europa/eurostat_migr_pop_groups, portugal/ine_estimativas, armenia/armstat_ilcs2024]
+    residual: ["Unknown", "Not stated"]
     rules:
       - ["Reporting country|Portugal", home]
+      - ["Other EU-27 Member State", europe]   # STATEC census 2021 by commune
+      - ["Foreign \\(non EU-27\\)", status_foreign]
       # Armstat ILCS 2024 (DESIGN DECISION): Yerevan and the marzes in the home tones; Karabakh with the neutral colour
       # of Nagorno-Karabakh in the census birthplace table (Q76); countries as Eurostat places them
       - ["Yerevan|RA Regions .Marzes.", home]
@@ -1077,18 +1081,20 @@ modes:
       - ["Rest of the world|Other", status_foreign]
 
   culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038), Slovenia (SURS 05E1018S/05E1014S, 3 groups)
-    sources: [deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners]
+    sources: [italia/istat_census2001, deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners]
     residual: ["Unclear and not stated", "Not stated", "Other citizenships .not among the 5 most frequent."]
     rules:
       - ["British Overseas Territories", americas]
       - ["Sudan .with and without South Sudan.", africa]
+      - ["Europe", europe]   # Istat 2001: continent of citizenship
+      - ["Americas", americas]
       - ["European Union|Former Yugoslavia", europe]   # Slovenia: SURS groups of citizenship ("Other countries" -> status_foreign)
       # German names that the shared lists below treat as "home" of other national sources
       - ["Andorra|Estland|Finnland|Irland|Lettland|Schweiz|Zypern", europe]
       - *birthplace_national_rules
       - *eurostat_rules
   culture__citizenship_country__national:   # Hungary (Eurostat migr_pop1ctz), Ireland (PEA25), Portugal, Luxembourg (STATEC), Lithuania, Slovenia, Ireland, Finland, Switzerland, Cyprus, Andorra, San Marino, Faroe Islands, Monaco, Gibraltar, Isle of Man, Albania, Montenegro
-    sources: [espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, slovensko/susr_census, estonia/stat_census, lietuva/lsd_census, ellada/elstat_census2011, deutschland/zensus2011, russia/rosstat_vpn2010, cyprus/cystat_census2011, armenia/armstat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, ukraine/ukrstat_census2001, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023, liechtenstein/statistik_bevoelkerungsstand, faroe/hagstova_register, moldova/bns_rpl2024_migration, georgia/geostat_census2024_migration, armenia/armstat_census2022, russia/rosstat_vpn2020]
+    sources: [eire/cso_census, osterreich/statistik_austria_vz2001, luxembourg/statec_census, espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, slovensko/susr_census, estonia/stat_census, lietuva/lsd_census, ellada/elstat_census2011, deutschland/zensus2011, russia/rosstat_vpn2010, cyprus/cystat_census2011, armenia/armstat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop1ctz, albania/instat_census2023, crna_gora/monstat_census2023, ukraine/ukrstat_census2001, andorra/estadistica_poblacio, monaco/imsee_census2025, gibraltar/census2022, faroe/hagstova_census2011, san_marino/statistica_cittadinanza, cyprus/cystat_census2021, eire/cso_saps2022, eslovenia/surs_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, norge/ssb, island/hagstofa, danmark/dst_folk1b, osterreich/statistik_austria_bevstand, portugal/ine_estimativas, eire/cso_pea25, estonia/stat_register, luxembourg/statec_lustat, france/insee_rp2023, liechtenstein/statistik_bevoelkerungsstand, faroe/hagstova_register, moldova/bns_rpl2024_migration, georgia/geostat_census2024_migration, armenia/armstat_census2022, russia/rosstat_vpn2020]
     residual: ["citizenship not stated .total minus the published rows.", "Stateless persons and foreigners with no indication of nationality", "Unknown, unclear, stateless", "Not stated", "No indication", "Data not available", "No response", "Citizenship of foreign country – no response", "unknown citizenship", "Unknown", "Citizenship unknown", "Unknown citizenship", "Citizenship not stated", "Foreign citizens, country not stated"]
     rules:
       - *insee_rules

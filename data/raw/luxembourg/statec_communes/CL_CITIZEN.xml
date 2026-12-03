@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.8.1-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF19357</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-03T00:21:42.7762601+00:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Codelists>
+      <structure:Codelist id="CL_CITIZEN" agencyID="LU1" version="2.0" isFinal="true">
+        <common:Name xml:lang="en">Citizenship</common:Name>
+        <common:Name xml:lang="fr">Nationalité</common:Name>
+        <common:Description xml:lang="en">Montée de version on a ajouté au féminin les nationalités et CL plate c'est à dire faire des HCL pour mettre une hiérarchie en place</common:Description>
+        <structure:Code id="_T">
+          <common:Name xml:lang="en">Total</common:Name>
+          <common:Name xml:lang="fr">Total</common:Name>
+        </structure:Code>
+        <structure:Code id="NAT">
+          <common:Name xml:lang="en">Luxembourgish</common:Name>
+          <common:Name xml:lang="fr">Luxembourgeoise</common:Name>
+        </structure:Code>
+        <structure:Code id="AL">
+          <common:Name xml:lang="en">Albanian</common:Name>
+          <common:Name xml:lang="fr">Albanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="AF">
+          <common:Name xml:lang="en">Afghan</common:Name>
+          <common:Name xml:lang="fr">Afghane</common:Name>
+        </structure:Code>
+        <structure:Code id="AM">
+          <common:Name xml:lang="en">Armenian</common:Name>
+          <common:Name xml:lang="fr">Arménienne</common:Name>
+        </structure:Code>
+        <structure:Code id="EUR_NEU">
+          <common:Name xml:lang="en">Europe (non-EU27)</common:Name>
+          <common:Name xml:lang="fr">Europe (non UE-27)</common:Name>
+        </structure:Code>
+        <structure:Code id="AFR">
+          <common:Name xml:lang="en">Africa</common:Name>
+          <common:Name xml:lang="fr">Afrique</common:Name>
+        </structure:Code>
+        <structure:Code id="DZ">
+          <common:Name xml:lang="en">Algerian</common:Name>
+          <common:Name xml:lang="fr">Algérienne</common:Name>
+        </structure:Code>
+        <structure:Code id="AG">
+          <common:Name xml:lang="en">Antiguan and Barbudan</common:Name>
+          <common:Name xml:lang="fr">Antiguaise et Barbudienne</common:Name>
+        </structure:Code>
+        <structure:Code id="AD">
+          <common:Name xml:lang="en">Andorran</common:Name>
+          <common:Name xml:lang="fr">Andorrane</common:Name>
+        </structure:Code>
+        <structure:Code id="AZ">
+          <common:Name xml:lang="en">Azerbaijani</common:Name>
+          <common:Name xml:lang="fr">Azerbaïdjanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="AME_N">
+          <common:Name xml:lang="en">North America</common:Name>
+          <common:Name xml:lang="fr">Amérique du Nord</common:Name>
+        </structure:Code>
+        <structure:Code id="AME_X_N">
+          <common:Name xml:lang="en">Caribbean, Central and South America</common:Name>
+          <common:Name xml:lang="fr">Caraïbes, Amérique du Sud ou Centrale</common:Name>
+        </structure:Code>
+        <structure:Code id="AO">
+          <common:Name xml:lang="en">Angolan</common:Name>
+          <common:Name xml:lang="fr">Angolaise</common:Name>
+        </structure:Code>
+        <structure:Code id="AR">
+          <common:Name xml:lang="en">Argentine</common:Name>
+          <common:Name xml:lang="fr">Argentine</common:Name>
+        </structure:Code>
+        <structure:Code id="ASI">
+          <common:Name xml:lang="en">Asia</common:Name>
+          <common:Name xml:lang="fr">Asie</common:Name>
+        </structure:Code>
+        <structure:Code id="BH">
+          <common:Name xml:lang="en">Bahraini</common:Name>
+          <common:Name xml:lang="fr">Bahreïnie</common:Name>
+        </structure:Code>
+        <structure:Code id="AT">
+          <common:Name xml:lang="en">Austrian</common:Name>
+          <common:Name xml:lang="fr">Autrichienne</common:Name>
+        </structure:Code>
+        <structure:Code id="AU">
+          <common:Name xml:lang="en">Australian</common:Name>
+          <common:Name xml:lang="fr">Australienne</common:Name>
+        </structure:Code>
+        <structure:Code id="AW">
+          <common:Name xml:lang="en">Aruban</common:Name>
+          <common:Name xml:lang="fr">Arubaise</common:Name>
+        </structure:Code>
+        <structure:Code id="BD">
+          <common:Name xml:lang="en">Bangladeshi</common:Name>
+          <common:Name xml:lang="fr">Bangladaise</common:Name>
+        </structure:Code>
+        <structure:Code id="BY">
+          <common:Name xml:lang="en">Belarusian</common:Name>
+          <common:Name xml:lang="fr">Biélorusse</common:Name>
+        </structure:Code>
+        <structure:Code id="BB">
+          <common:Name xml:lang="en">Barbadian</common:Name>
+          <common:Name xml:lang="fr">Barbadienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BT">
+          <common:Name xml:lang="en">Bhutanese</common:Name>
+          <common:Name xml:lang="fr">Bhoutanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="BE">
+          <common:Name xml:lang="en">Belgian</common:Name>
+          <common:Name xml:lang="fr">Belge</common:Name>
+        </structure:Code>
+        <structure:Code id="BJ">
+          <common:Name xml:lang="en">Beninese</common:Name>
+          <common:Name xml:lang="fr">Béninoise</common:Name>
+        </structure:Code>
+        <structure:Code id="BG">
+          <common:Name xml:lang="en">Bulgarian</common:Name>
+          <common:Name xml:lang="fr">Bulgare</common:Name>
+        </structure:Code>
+        <structure:Code id="BN">
+          <common:Name xml:lang="en">Bruneian</common:Name>
+          <common:Name xml:lang="fr">Brunéienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BW">
+          <common:Name xml:lang="en">Botswanan</common:Name>
+          <common:Name xml:lang="fr">Botswanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="BF">
+          <common:Name xml:lang="en">Burkinabé</common:Name>
+          <common:Name xml:lang="fr">Burkinabée</common:Name>
+        </structure:Code>
+        <structure:Code id="KH">
+          <common:Name xml:lang="en">Cambodian</common:Name>
+          <common:Name xml:lang="fr">Cambodgienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BO">
+          <common:Name xml:lang="en">Bolivian</common:Name>
+          <common:Name xml:lang="fr">Bolivienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BR">
+          <common:Name xml:lang="en">Brazilian</common:Name>
+          <common:Name xml:lang="fr">Brésilienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BS">
+          <common:Name xml:lang="en">Bahamian</common:Name>
+          <common:Name xml:lang="fr">Bahamasienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CN">
+          <common:Name xml:lang="en">Chinese</common:Name>
+          <common:Name xml:lang="fr">Chinoise</common:Name>
+        </structure:Code>
+        <structure:Code id="BI">
+          <common:Name xml:lang="en">Burundian</common:Name>
+          <common:Name xml:lang="fr">Burundaise</common:Name>
+        </structure:Code>
+        <structure:Code id="BA">
+          <common:Name xml:lang="en">Bosnian</common:Name>
+          <common:Name xml:lang="fr">Bosnienne</common:Name>
+        </structure:Code>
+        <structure:Code id="BZ">
+          <common:Name xml:lang="en">Belizean</common:Name>
+          <common:Name xml:lang="fr">Belizéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="CA">
+          <common:Name xml:lang="en">Canadian</common:Name>
+          <common:Name xml:lang="fr">Canadienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CV">
+          <common:Name xml:lang="en">Cape Verdean</common:Name>
+          <common:Name xml:lang="fr">Cap-Verdienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CM">
+          <common:Name xml:lang="en">Cameroonian</common:Name>
+          <common:Name xml:lang="fr">Camerounaise</common:Name>
+        </structure:Code>
+        <structure:Code id="CF">
+          <common:Name xml:lang="en">Central African</common:Name>
+          <common:Name xml:lang="fr">Centrafricaine</common:Name>
+        </structure:Code>
+        <structure:Code id="VA">
+          <common:Name xml:lang="en">Vatican</common:Name>
+          <common:Name xml:lang="fr">Vatican</common:Name>
+        </structure:Code>
+        <structure:Code id="TD">
+          <common:Name xml:lang="en">Chadian</common:Name>
+          <common:Name xml:lang="fr">Tchadienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CL">
+          <common:Name xml:lang="en">Chilean</common:Name>
+          <common:Name xml:lang="fr">Chilienne</common:Name>
+        </structure:Code>
+        <structure:Code id="KM">
+          <common:Name xml:lang="en">Comorian</common:Name>
+          <common:Name xml:lang="fr">Comorienne</common:Name>
+        </structure:Code>
+        <structure:Code id="GE">
+          <common:Name xml:lang="en">Georgian</common:Name>
+          <common:Name xml:lang="fr">Géorgienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CO">
+          <common:Name xml:lang="en">Colombian</common:Name>
+          <common:Name xml:lang="fr">Colombienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CR">
+          <common:Name xml:lang="en">Costa Rican</common:Name>
+          <common:Name xml:lang="fr">Costaricienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CU">
+          <common:Name xml:lang="en">Cuban</common:Name>
+          <common:Name xml:lang="fr">Cubaine</common:Name>
+        </structure:Code>
+        <structure:Code id="CG">
+          <common:Name xml:lang="en">Congolese</common:Name>
+          <common:Name xml:lang="fr">Congolaise</common:Name>
+        </structure:Code>
+        <structure:Code id="CW">
+          <common:Name xml:lang="en">Curaçao</common:Name>
+          <common:Name xml:lang="fr">Curacienne</common:Name>
+        </structure:Code>
+        <structure:Code id="HR">
+          <common:Name xml:lang="en">Croatian</common:Name>
+          <common:Name xml:lang="fr">Croate</common:Name>
+        </structure:Code>
+        <structure:Code id="CY">
+          <common:Name xml:lang="en">Cypriot</common:Name>
+          <common:Name xml:lang="fr">Chypriote</common:Name>
+        </structure:Code>
+        <structure:Code id="CZ">
+          <common:Name xml:lang="en">Czech</common:Name>
+          <common:Name xml:lang="fr">Tchèque</common:Name>
+        </structure:Code>
+        <structure:Code id="CI">
+          <common:Name xml:lang="en">Ivorian</common:Name>
+          <common:Name xml:lang="fr">Ivoirienne</common:Name>
+        </structure:Code>
+        <structure:Code id="DK">
+          <common:Name xml:lang="en">Danish</common:Name>
+          <common:Name xml:lang="fr">Danoise</common:Name>
+        </structure:Code>
+        <structure:Code id="DM">
+          <common:Name xml:lang="en">Dominican (from Dominica)</common:Name>
+          <common:Name xml:lang="fr">Dominiquaise</common:Name>
+        </structure:Code>
+        <structure:Code id="DO">
+          <common:Name xml:lang="en">Dominican (from the Dominican Republic)</common:Name>
+          <common:Name xml:lang="fr">Dominicaine</common:Name>
+        </structure:Code>
+        <structure:Code id="CD">
+          <common:Name xml:lang="en">Congolese</common:Name>
+          <common:Name xml:lang="fr">Congolaise (République démocratique)</common:Name>
+        </structure:Code>
+        <structure:Code id="EC">
+          <common:Name xml:lang="en">Ecuadorian</common:Name>
+          <common:Name xml:lang="fr">Équatorienne</common:Name>
+        </structure:Code>
+        <structure:Code id="EE">
+          <common:Name xml:lang="en">Estonian</common:Name>
+          <common:Name xml:lang="fr">Estonienne</common:Name>
+        </structure:Code>
+        <structure:Code id="DJ">
+          <common:Name xml:lang="en">Djiboutian</common:Name>
+          <common:Name xml:lang="fr">Djiboutienne</common:Name>
+        </structure:Code>
+        <structure:Code id="EG">
+          <common:Name xml:lang="en">Egypt</common:Name>
+          <common:Name xml:lang="fr">Égyptienne</common:Name>
+        </structure:Code>
+        <structure:Code id="FI">
+          <common:Name xml:lang="en">Finnish</common:Name>
+          <common:Name xml:lang="fr">Finlandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="GQ">
+          <common:Name xml:lang="en">Equatoguinean</common:Name>
+          <common:Name xml:lang="fr">Guinéenne équatoriale</common:Name>
+        </structure:Code>
+        <structure:Code id="FR">
+          <common:Name xml:lang="en">French</common:Name>
+          <common:Name xml:lang="fr">Française</common:Name>
+        </structure:Code>
+        <structure:Code id="ER">
+          <common:Name xml:lang="en">Eritrean</common:Name>
+          <common:Name xml:lang="fr">Érythréenne</common:Name>
+        </structure:Code>
+        <structure:Code id="EU_FOR">
+          <common:Name xml:lang="en">Foreign (EU-27)</common:Name>
+          <common:Name xml:lang="fr">Étrangère (UE-27)</common:Name>
+        </structure:Code>
+        <structure:Code id="IS">
+          <common:Name xml:lang="en">Icelandic</common:Name>
+          <common:Name xml:lang="fr">Islandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="DE">
+          <common:Name xml:lang="en">German</common:Name>
+          <common:Name xml:lang="fr">Allemande</common:Name>
+        </structure:Code>
+        <structure:Code id="FM">
+          <common:Name xml:lang="en">Micronesian</common:Name>
+          <common:Name xml:lang="fr">Micronésienne</common:Name>
+        </structure:Code>
+        <structure:Code id="FJ">
+          <common:Name xml:lang="en">Fijian</common:Name>
+          <common:Name xml:lang="fr">Fidjienne</common:Name>
+        </structure:Code>
+        <structure:Code id="EL">
+          <common:Name xml:lang="en">Greek</common:Name>
+          <common:Name xml:lang="fr">Grecque</common:Name>
+        </structure:Code>
+        <structure:Code id="SZ">
+          <common:Name xml:lang="en">Swazi</common:Name>
+          <common:Name xml:lang="fr">Swazie</common:Name>
+        </structure:Code>
+        <structure:Code id="GD">
+          <common:Name xml:lang="en">Grenadian</common:Name>
+          <common:Name xml:lang="fr">Grenadienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IN">
+          <common:Name xml:lang="en">Indian</common:Name>
+          <common:Name xml:lang="fr">Indienne</common:Name>
+        </structure:Code>
+        <structure:Code id="ET">
+          <common:Name xml:lang="en">Ethiopian</common:Name>
+          <common:Name xml:lang="fr">Éthiopienne</common:Name>
+        </structure:Code>
+        <structure:Code id="GA">
+          <common:Name xml:lang="en">Gabonese</common:Name>
+          <common:Name xml:lang="fr">Gabonaise</common:Name>
+        </structure:Code>
+        <structure:Code id="GM">
+          <common:Name xml:lang="en">Gambian</common:Name>
+          <common:Name xml:lang="fr">Gambienne</common:Name>
+        </structure:Code>
+        <structure:Code id="GH">
+          <common:Name xml:lang="en">Ghanaian</common:Name>
+          <common:Name xml:lang="fr">Ghanéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="GT">
+          <common:Name xml:lang="en">Guatemalan</common:Name>
+          <common:Name xml:lang="fr">Guatémaltèque</common:Name>
+        </structure:Code>
+        <structure:Code id="GN">
+          <common:Name xml:lang="en">Guinean</common:Name>
+          <common:Name xml:lang="fr">Guinéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="GY">
+          <common:Name xml:lang="en">Guyanese</common:Name>
+          <common:Name xml:lang="fr">Guyanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="HN">
+          <common:Name xml:lang="en">Honduran</common:Name>
+          <common:Name xml:lang="fr">Hondurienne</common:Name>
+        </structure:Code>
+        <structure:Code id="HU">
+          <common:Name xml:lang="en">Hungarian</common:Name>
+          <common:Name xml:lang="fr">Hongroise</common:Name>
+        </structure:Code>
+        <structure:Code id="HT">
+          <common:Name xml:lang="en">Haitian</common:Name>
+          <common:Name xml:lang="fr">Haïtienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IE">
+          <common:Name xml:lang="en">Irish</common:Name>
+          <common:Name xml:lang="fr">Irlandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="ID">
+          <common:Name xml:lang="en">Indonesian</common:Name>
+          <common:Name xml:lang="fr">Indonésienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IT">
+          <common:Name xml:lang="en">Italian</common:Name>
+          <common:Name xml:lang="fr">Italienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IR">
+          <common:Name xml:lang="en">Iranian</common:Name>
+          <common:Name xml:lang="fr">Iranienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IQ">
+          <common:Name xml:lang="en">Iraqi</common:Name>
+          <common:Name xml:lang="fr">Irakienne</common:Name>
+        </structure:Code>
+        <structure:Code id="IL">
+          <common:Name xml:lang="en">Israeli</common:Name>
+          <common:Name xml:lang="fr">Israélienne</common:Name>
+        </structure:Code>
+        <structure:Code id="JP">
+          <common:Name xml:lang="en">Japanese</common:Name>
+          <common:Name xml:lang="fr">Japonaise</common:Name>
+        </structure:Code>
+        <structure:Code id="XK">
+          <common:Name xml:lang="en">Kosovar</common:Name>
+          <common:Name xml:lang="fr">Kosovare</common:Name>
+        </structure:Code>
+        <structure:Code id="LV">
+          <common:Name xml:lang="en">Latvian</common:Name>
+          <common:Name xml:lang="fr">Lettonne</common:Name>
+        </structure:Code>
+        <structure:Code id="JM">
+          <common:Name xml:lang="en">Jamaica</common:Name>
+          <common:Name xml:lang="fr">Jamaïcaine</common:Name>
+        </structure:Code>
+        <structure:Code id="JO">
+          <common:Name xml:lang="en">Jordanian</common:Name>
+          <common:Name xml:lang="fr">Jordanienne</common:Name>
+        </structure:Code>
+        <structure:Code id="KZ">
+          <common:Name xml:lang="en">Kazakh</common:Name>
+          <common:Name xml:lang="fr">Kazakhe</common:Name>
+        </structure:Code>
+        <structure:Code id="GW">
+          <common:Name xml:lang="en">Bissau-Guinean</common:Name>
+          <common:Name xml:lang="fr">Bissau-Guinéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="KW">
+          <common:Name xml:lang="en">Kuwaiti</common:Name>
+          <common:Name xml:lang="fr">Koweïtienne</common:Name>
+        </structure:Code>
+        <structure:Code id="KG">
+          <common:Name xml:lang="en">Kyrgyz</common:Name>
+          <common:Name xml:lang="fr">Kirghize</common:Name>
+        </structure:Code>
+        <structure:Code id="KI">
+          <common:Name xml:lang="en">I-Kiribati</common:Name>
+          <common:Name xml:lang="fr">Kiribatienne</common:Name>
+        </structure:Code>
+        <structure:Code id="KE">
+          <common:Name xml:lang="en">Kenyan</common:Name>
+          <common:Name xml:lang="fr">Kényane</common:Name>
+        </structure:Code>
+        <structure:Code id="KN">
+          <common:Name xml:lang="en">Kittitian and Nevisian</common:Name>
+          <common:Name xml:lang="fr">Kittitienne et Névicienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LA">
+          <common:Name xml:lang="en">Lao</common:Name>
+          <common:Name xml:lang="fr">Laotienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LB">
+          <common:Name xml:lang="en">Lebanese</common:Name>
+          <common:Name xml:lang="fr">Libanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="MY">
+          <common:Name xml:lang="en">Malaysian</common:Name>
+          <common:Name xml:lang="fr">Malaisienne</common:Name>
+        </structure:Code>
+        <structure:Code id="MV">
+          <common:Name xml:lang="en">Maldivian</common:Name>
+          <common:Name xml:lang="fr">Maldivienne</common:Name>
+        </structure:Code>
+        <structure:Code id="MN">
+          <common:Name xml:lang="en">Mongolian</common:Name>
+          <common:Name xml:lang="fr">Mongole</common:Name>
+        </structure:Code>
+        <structure:Code id="MM">
+          <common:Name xml:lang="en">Burmese</common:Name>
+          <common:Name xml:lang="fr">Birmane</common:Name>
+        </structure:Code>
+        <structure:Code id="LC">
+          <common:Name xml:lang="en">Saint Lucia</common:Name>
+          <common:Name xml:lang="fr">Saint-Lucienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LI">
+          <common:Name xml:lang="en">Liechtensteiner</common:Name>
+          <common:Name xml:lang="fr">Liechtensteinoise</common:Name>
+        </structure:Code>
+        <structure:Code id="NP">
+          <common:Name xml:lang="en">Nepali</common:Name>
+          <common:Name xml:lang="fr">Népalaise</common:Name>
+        </structure:Code>
+        <structure:Code id="LS">
+          <common:Name xml:lang="en">Basotho</common:Name>
+          <common:Name xml:lang="fr">Lésothienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LR">
+          <common:Name xml:lang="en">Liberian</common:Name>
+          <common:Name xml:lang="fr">Libérienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LT">
+          <common:Name xml:lang="en">Lithuanian</common:Name>
+          <common:Name xml:lang="fr">Lituanienne</common:Name>
+        </structure:Code>
+        <structure:Code id="LU">
+          <common:Name xml:lang="en">Luxembourgish</common:Name>
+          <common:Name xml:lang="fr">Luxembourgeoise</common:Name>
+        </structure:Code>
+        <structure:Code id="MT">
+          <common:Name xml:lang="en">Maltese</common:Name>
+          <common:Name xml:lang="fr">Maltaise</common:Name>
+        </structure:Code>
+        <structure:Code id="LY">
+          <common:Name xml:lang="en">Libyan</common:Name>
+          <common:Name xml:lang="fr">Libyenne</common:Name>
+        </structure:Code>
+        <structure:Code id="MG">
+          <common:Name xml:lang="en">Malagasy</common:Name>
+          <common:Name xml:lang="fr">Malgache</common:Name>
+        </structure:Code>
+        <structure:Code id="MD">
+          <common:Name xml:lang="en">Moldovan</common:Name>
+          <common:Name xml:lang="fr">Moldave</common:Name>
+        </structure:Code>
+        <structure:Code id="MC">
+          <common:Name xml:lang="en">Monegasque</common:Name>
+          <common:Name xml:lang="fr">Monégasque</common:Name>
+        </structure:Code>
+        <structure:Code id="ME">
+          <common:Name xml:lang="en">Montenegrin</common:Name>
+          <common:Name xml:lang="fr">Monténégrine</common:Name>
+        </structure:Code>
+        <structure:Code id="MW">
+          <common:Name xml:lang="en">Malawian</common:Name>
+          <common:Name xml:lang="fr">Malawite</common:Name>
+        </structure:Code>
+        <structure:Code id="MH">
+          <common:Name xml:lang="en">Marshallese</common:Name>
+          <common:Name xml:lang="fr">Marshallaise</common:Name>
+        </structure:Code>
+        <structure:Code id="MK">
+          <common:Name xml:lang="en">Macedonian</common:Name>
+          <common:Name xml:lang="fr">Macédonienne</common:Name>
+        </structure:Code>
+        <structure:Code id="ML">
+          <common:Name xml:lang="en">Malian</common:Name>
+          <common:Name xml:lang="fr">Malienne</common:Name>
+        </structure:Code>
+        <structure:Code id="KP">
+          <common:Name xml:lang="en">North Korean</common:Name>
+          <common:Name xml:lang="fr">Nord-Coréenne</common:Name>
+        </structure:Code>
+        <structure:Code id="OM">
+          <common:Name xml:lang="en">Omani</common:Name>
+          <common:Name xml:lang="fr">Omanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="MR">
+          <common:Name xml:lang="en">Mauritanian</common:Name>
+          <common:Name xml:lang="fr">Mauritanienne</common:Name>
+        </structure:Code>
+        <structure:Code id="NL">
+          <common:Name xml:lang="en">Dutch</common:Name>
+          <common:Name xml:lang="fr">Néerlandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="MU">
+          <common:Name xml:lang="en">Mauritian</common:Name>
+          <common:Name xml:lang="fr">Mauricienne</common:Name>
+        </structure:Code>
+        <structure:Code id="MA">
+          <common:Name xml:lang="en">Moroccan</common:Name>
+          <common:Name xml:lang="fr">Marocaine</common:Name>
+        </structure:Code>
+        <structure:Code id="MX">
+          <common:Name xml:lang="en">Mexican</common:Name>
+          <common:Name xml:lang="fr">Mexicaine</common:Name>
+        </structure:Code>
+        <structure:Code id="PK">
+          <common:Name xml:lang="en">Pakistani</common:Name>
+          <common:Name xml:lang="fr">Pakistanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="MZ">
+          <common:Name xml:lang="en">Mozambican</common:Name>
+          <common:Name xml:lang="fr">Mozambicaine</common:Name>
+        </structure:Code>
+        <structure:Code id="NA">
+          <common:Name xml:lang="en">Namibian</common:Name>
+          <common:Name xml:lang="fr">Namibienne</common:Name>
+        </structure:Code>
+        <structure:Code id="NE">
+          <common:Name xml:lang="en">Nigerien</common:Name>
+          <common:Name xml:lang="fr">Nigérienne</common:Name>
+        </structure:Code>
+        <structure:Code id="NEU">
+          <common:Name xml:lang="en">Foreign (non EU-27)</common:Name>
+          <common:Name xml:lang="fr">Étrangère (non UE-27)</common:Name>
+        </structure:Code>
+        <structure:Code id="NG">
+          <common:Name xml:lang="en">Nigerian</common:Name>
+          <common:Name xml:lang="fr">Nigériane</common:Name>
+        </structure:Code>
+        <structure:Code id="NI">
+          <common:Name xml:lang="en">Nicaraguan</common:Name>
+          <common:Name xml:lang="fr">Nicaraguayenne</common:Name>
+        </structure:Code>
+        <structure:Code id="PL">
+          <common:Name xml:lang="en">Polish</common:Name>
+          <common:Name xml:lang="fr">Polonaise</common:Name>
+        </structure:Code>
+        <structure:Code id="NO">
+          <common:Name xml:lang="en">Norwegian</common:Name>
+          <common:Name xml:lang="fr">Norvégienne</common:Name>
+        </structure:Code>
+        <structure:Code id="PS">
+          <common:Name xml:lang="en">Palestinian</common:Name>
+          <common:Name xml:lang="fr">Palestinienne</common:Name>
+        </structure:Code>
+        <structure:Code id="NR">
+          <common:Name xml:lang="en">Nauruan</common:Name>
+          <common:Name xml:lang="fr">Nauruane</common:Name>
+        </structure:Code>
+        <structure:Code id="NZ">
+          <common:Name xml:lang="en">New Zealander</common:Name>
+          <common:Name xml:lang="fr">Néo-Zélandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="OCE">
+          <common:Name xml:lang="en">Oceania</common:Name>
+          <common:Name xml:lang="fr">Océanie</common:Name>
+        </structure:Code>
+        <structure:Code id="OCE_OTH">
+          <common:Name xml:lang="en">Other Oceanian countries (aggregate changing according to the context)</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays d'Océanie (agrégat variable en fonction du contexte)</common:Name>
+        </structure:Code>
+        <structure:Code id="PH">
+          <common:Name xml:lang="en">Filipino</common:Name>
+          <common:Name xml:lang="fr">Philippine</common:Name>
+        </structure:Code>
+        <structure:Code id="PA">
+          <common:Name xml:lang="en">Panamanian</common:Name>
+          <common:Name xml:lang="fr">Panaméenne</common:Name>
+        </structure:Code>
+        <structure:Code id="PE">
+          <common:Name xml:lang="en">Peruvian</common:Name>
+          <common:Name xml:lang="fr">Péruvienne</common:Name>
+        </structure:Code>
+        <structure:Code id="PW">
+          <common:Name xml:lang="en">Palauan</common:Name>
+          <common:Name xml:lang="fr">Paluane</common:Name>
+        </structure:Code>
+        <structure:Code id="QA">
+          <common:Name xml:lang="en">Qatari</common:Name>
+          <common:Name xml:lang="fr">Qatarie</common:Name>
+        </structure:Code>
+        <structure:Code id="SA">
+          <common:Name xml:lang="en">Saudi</common:Name>
+          <common:Name xml:lang="fr">Saoudienne</common:Name>
+        </structure:Code>
+        <structure:Code id="PT">
+          <common:Name xml:lang="en">Portuguese</common:Name>
+          <common:Name xml:lang="fr">Portugaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SG">
+          <common:Name xml:lang="en">Singaporean</common:Name>
+          <common:Name xml:lang="fr">Singapourienne</common:Name>
+        </structure:Code>
+        <structure:Code id="RO">
+          <common:Name xml:lang="en">Romanian</common:Name>
+          <common:Name xml:lang="fr">Roumaine</common:Name>
+        </structure:Code>
+        <structure:Code id="PG">
+          <common:Name xml:lang="en">Papua New Guinean</common:Name>
+          <common:Name xml:lang="fr">Papou-Néo-Guinéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="PY">
+          <common:Name xml:lang="en">Paraguayan</common:Name>
+          <common:Name xml:lang="fr">Paraguayenne</common:Name>
+        </structure:Code>
+        <structure:Code id="KR">
+          <common:Name xml:lang="en">South Korean</common:Name>
+          <common:Name xml:lang="fr">Sud-Coréenne</common:Name>
+        </structure:Code>
+        <structure:Code id="SK">
+          <common:Name xml:lang="en">Slovak</common:Name>
+          <common:Name xml:lang="fr">Slovaque</common:Name>
+        </structure:Code>
+        <structure:Code id="RU">
+          <common:Name xml:lang="en">Russian</common:Name>
+          <common:Name xml:lang="fr">Russe</common:Name>
+        </structure:Code>
+        <structure:Code id="LK">
+          <common:Name xml:lang="en">Sri Lankan</common:Name>
+          <common:Name xml:lang="fr">Sri-Lankaise</common:Name>
+        </structure:Code>
+        <structure:Code id="WS">
+          <common:Name xml:lang="en">Samoan</common:Name>
+          <common:Name xml:lang="fr">Samoane</common:Name>
+        </structure:Code>
+        <structure:Code id="RW">
+          <common:Name xml:lang="en">Rwandan</common:Name>
+          <common:Name xml:lang="fr">Rwandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="ST">
+          <common:Name xml:lang="en">São Toméan</common:Name>
+          <common:Name xml:lang="fr">Santoméenne</common:Name>
+        </structure:Code>
+        <structure:Code id="SI">
+          <common:Name xml:lang="en">Slovenian</common:Name>
+          <common:Name xml:lang="fr">Slovène</common:Name>
+        </structure:Code>
+        <structure:Code id="SY">
+          <common:Name xml:lang="en">Syrian</common:Name>
+          <common:Name xml:lang="fr">Syrienne</common:Name>
+        </structure:Code>
+        <structure:Code id="ES">
+          <common:Name xml:lang="en">Spanish</common:Name>
+          <common:Name xml:lang="fr">Espagnole</common:Name>
+        </structure:Code>
+        <structure:Code id="SE">
+          <common:Name xml:lang="en">Swedish</common:Name>
+          <common:Name xml:lang="fr">Suédoise</common:Name>
+        </structure:Code>
+        <structure:Code id="SN">
+          <common:Name xml:lang="en">Senegalese</common:Name>
+          <common:Name xml:lang="fr">Sénégalaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SM">
+          <common:Name xml:lang="en">Sammarinese</common:Name>
+          <common:Name xml:lang="fr">Saint-Marinaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SC">
+          <common:Name xml:lang="en">Seychellois</common:Name>
+          <common:Name xml:lang="fr">Seychelloise</common:Name>
+        </structure:Code>
+        <structure:Code id="SL">
+          <common:Name xml:lang="en">Sierra Leonean</common:Name>
+          <common:Name xml:lang="fr">Sierra-Léonaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SR">
+          <common:Name xml:lang="en">Surinamese</common:Name>
+          <common:Name xml:lang="fr">Surinamaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SO">
+          <common:Name xml:lang="en">Somali</common:Name>
+          <common:Name xml:lang="fr">Somalienne</common:Name>
+        </structure:Code>
+        <structure:Code id="ZA">
+          <common:Name xml:lang="en">South African</common:Name>
+          <common:Name xml:lang="fr">Sud-Africaine</common:Name>
+        </structure:Code>
+        <structure:Code id="SV">
+          <common:Name xml:lang="en">Salvadoran</common:Name>
+          <common:Name xml:lang="fr">Salvadorienne</common:Name>
+        </structure:Code>
+        <structure:Code id="SX">
+          <common:Name xml:lang="en">Sint Maartener</common:Name>
+          <common:Name xml:lang="fr">Saint-Martinoise</common:Name>
+        </structure:Code>
+        <structure:Code id="TW">
+          <common:Name xml:lang="en">Taiwanese</common:Name>
+          <common:Name xml:lang="fr">Taïwanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SS">
+          <common:Name xml:lang="en">South Sudanese</common:Name>
+          <common:Name xml:lang="fr">Sud-Soudanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SD">
+          <common:Name xml:lang="en">Sudanese</common:Name>
+          <common:Name xml:lang="fr">Soudanaise</common:Name>
+        </structure:Code>
+        <structure:Code id="TZ">
+          <common:Name xml:lang="en">Tanzanian</common:Name>
+          <common:Name xml:lang="fr">Tanzanienne</common:Name>
+        </structure:Code>
+        <structure:Code id="TJ">
+          <common:Name xml:lang="en">Tajik</common:Name>
+          <common:Name xml:lang="fr">Tadjike</common:Name>
+        </structure:Code>
+        <structure:Code id="TH">
+          <common:Name xml:lang="en">Thai</common:Name>
+          <common:Name xml:lang="fr">Thaïlandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="TL">
+          <common:Name xml:lang="en">Timorese</common:Name>
+          <common:Name xml:lang="fr">Timoraise</common:Name>
+        </structure:Code>
+        <structure:Code id="TM">
+          <common:Name xml:lang="en">Turkmen</common:Name>
+          <common:Name xml:lang="fr">Turkmène</common:Name>
+        </structure:Code>
+        <structure:Code id="TG">
+          <common:Name xml:lang="en">Togolese</common:Name>
+          <common:Name xml:lang="fr">Togolaise</common:Name>
+        </structure:Code>
+        <structure:Code id="SB">
+          <common:Name xml:lang="en">Solomon Islander</common:Name>
+          <common:Name xml:lang="fr">Salomonaise</common:Name>
+        </structure:Code>
+        <structure:Code id="RS">
+          <common:Name xml:lang="en">Serbian</common:Name>
+          <common:Name xml:lang="fr">Serbe</common:Name>
+        </structure:Code>
+        <structure:Code id="TT">
+          <common:Name xml:lang="en">Trinidadian and Tobagonian</common:Name>
+          <common:Name xml:lang="fr">Trinidadienne et Tobagonienne</common:Name>
+        </structure:Code>
+        <structure:Code id="TO">
+          <common:Name xml:lang="en">Tongan</common:Name>
+          <common:Name xml:lang="fr">Tongienne</common:Name>
+        </structure:Code>
+        <structure:Code id="AE">
+          <common:Name xml:lang="en">Emirati</common:Name>
+          <common:Name xml:lang="fr">Émiratie</common:Name>
+        </structure:Code>
+        <structure:Code id="TN">
+          <common:Name xml:lang="en">Tunisian</common:Name>
+          <common:Name xml:lang="fr">Tunisienne</common:Name>
+        </structure:Code>
+        <structure:Code id="CH">
+          <common:Name xml:lang="en">Swiss</common:Name>
+          <common:Name xml:lang="fr">Suisse</common:Name>
+        </structure:Code>
+        <structure:Code id="UG">
+          <common:Name xml:lang="en">Ugandan</common:Name>
+          <common:Name xml:lang="fr">Ougandaise</common:Name>
+        </structure:Code>
+        <structure:Code id="TR">
+          <common:Name xml:lang="en">Turkish</common:Name>
+          <common:Name xml:lang="fr">Turque</common:Name>
+        </structure:Code>
+        <structure:Code id="US">
+          <common:Name xml:lang="en">American</common:Name>
+          <common:Name xml:lang="fr">Américaine</common:Name>
+        </structure:Code>
+        <structure:Code id="UY">
+          <common:Name xml:lang="en">Uruguayan</common:Name>
+          <common:Name xml:lang="fr">Uruguayenne</common:Name>
+        </structure:Code>
+        <structure:Code id="UZ">
+          <common:Name xml:lang="en">Uzbek</common:Name>
+          <common:Name xml:lang="fr">Ouzbèke</common:Name>
+        </structure:Code>
+        <structure:Code id="UA">
+          <common:Name xml:lang="en">Ukrainian</common:Name>
+          <common:Name xml:lang="fr">Ukrainienne</common:Name>
+        </structure:Code>
+        <structure:Code id="VC">
+          <common:Name xml:lang="en">Saint Vincentian</common:Name>
+          <common:Name xml:lang="fr">Saint-Vincentaise</common:Name>
+        </structure:Code>
+        <structure:Code id="VE">
+          <common:Name xml:lang="en">Venezuelan</common:Name>
+          <common:Name xml:lang="fr">Vénézuélienne</common:Name>
+        </structure:Code>
+        <structure:Code id="VN">
+          <common:Name xml:lang="en">Vietnamese</common:Name>
+          <common:Name xml:lang="fr">Vietnamienne</common:Name>
+        </structure:Code>
+        <structure:Code id="TV">
+          <common:Name xml:lang="en">Tuvaluan</common:Name>
+          <common:Name xml:lang="fr">Tuvaluane</common:Name>
+        </structure:Code>
+        <structure:Code id="VU">
+          <common:Name xml:lang="en">Ni-Vanuatu</common:Name>
+          <common:Name xml:lang="fr">Vanuatuane</common:Name>
+        </structure:Code>
+        <structure:Code id="UK">
+          <common:Name xml:lang="en">British</common:Name>
+          <common:Name xml:lang="fr">Britannique</common:Name>
+        </structure:Code>
+        <structure:Code id="YE">
+          <common:Name xml:lang="en">Yemeni</common:Name>
+          <common:Name xml:lang="fr">Yéménite</common:Name>
+        </structure:Code>
+        <structure:Code id="EH">
+          <common:Name xml:lang="en">Sahrawi</common:Name>
+          <common:Name xml:lang="fr">Sahraouie</common:Name>
+        </structure:Code>
+        <structure:Code id="ZM">
+          <common:Name xml:lang="en">Zambian</common:Name>
+          <common:Name xml:lang="fr">Zambienne</common:Name>
+        </structure:Code>
+        <structure:Code id="ZW">
+          <common:Name xml:lang="en">Zimbabwean</common:Name>
+          <common:Name xml:lang="fr">Zimbabwéenne</common:Name>
+        </structure:Code>
+        <structure:Code id="AFR_OTH">
+          <common:Name xml:lang="en">Other African countries (aggregate changing according to the context)</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays d'Afrique (agrégat variable en fonction du contexte)</common:Name>
+        </structure:Code>
+        <structure:Code id="AME_N_OTH">
+          <common:Name xml:lang="en">Other country in North America</common:Name>
+          <common:Name xml:lang="fr">Autre pays d'Amérique du Nord</common:Name>
+        </structure:Code>
+        <structure:Code id="AME_X_N_OTH">
+          <common:Name xml:lang="en">Other Caribbean, Central and South American countries</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays des Caraïbes, Amérique centrale et du Sud</common:Name>
+        </structure:Code>
+        <structure:Code id="ASI_OTH">
+          <common:Name xml:lang="en">Other Asian countries (aggregate changing according to the context)</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays d'Asie (agrégat variable en fonction du contexte)</common:Name>
+        </structure:Code>
+        <structure:Code id="EU_OTH">
+          <common:Name xml:lang="en">Other EU countries</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays UE</common:Name>
+        </structure:Code>
+        <structure:Code id="EUR_OTH">
+          <common:Name xml:lang="en">Other European countries (aggregate changing according to the context)</common:Name>
+          <common:Name xml:lang="fr">Autre(s) pays européen(s) (agrégat variable en fonction du contexte)</common:Name>
+        </structure:Code>
+        <structure:Code id="ASI_OCE_OTH">
+          <common:Name xml:lang="en">Other Asian and Oceanian countries (aggregate changing according to the context)</common:Name>
+          <common:Name xml:lang="fr">Autres pays d'Asie et d'Océanie (agrégat changeant selon le contexte)</common:Name>
+        </structure:Code>
+        <structure:Code id="_OTH">
+          <common:Name xml:lang="en">Others</common:Name>
+          <common:Name xml:lang="fr">Autre(s)</common:Name>
+        </structure:Code>
+        <structure:Code id="FOR">
+          <common:Name xml:lang="en">Foreign</common:Name>
+          <common:Name xml:lang="fr">Etrangère</common:Name>
+        </structure:Code>
+        <structure:Code id="STLS">
+          <common:Name xml:lang="en">Stateless</common:Name>
+          <common:Name xml:lang="fr">Apatrides</common:Name>
+        </structure:Code>
+        <structure:Code id="FOR_STLS">
+          <common:Name xml:lang="en">Foreign country and stateless</common:Name>
+          <common:Name xml:lang="fr">Pays étranger et apatrides</common:Name>
+        </structure:Code>
+        <structure:Code id="RNC">
+          <common:Name xml:lang="en">Recognised non-citizens</common:Name>
+          <common:Name xml:lang="fr">Non-citoyens reconnus</common:Name>
+        </structure:Code>
+        <structure:Code id="UNK">
+          <common:Name xml:lang="en">Not stated</common:Name>
+          <common:Name xml:lang="fr">Indéterminée</common:Name>
+        </structure:Code>
+        <structure:Code id="_U">
+          <common:Name xml:lang="en">Unknown</common:Name>
+          <common:Name xml:lang="fr">Inconnue(s)</common:Name>
+        </structure:Code>
+        <structure:Code id="_Z">
+          <common:Name xml:lang="en">Not applicable</common:Name>
+          <common:Name xml:lang="fr">Non applicable</common:Name>
+        </structure:Code>
+      </structure:Codelist>
+    </structure:Codelists>
+  </message:Structures>
+</message:Structure>

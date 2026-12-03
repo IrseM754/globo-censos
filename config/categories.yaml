@@ -18420,6 +18420,248 @@ eeuu/census_decennial_timeline:
   - en: 'Not Hispanic or Latino: White alone'
     original: 'Not Hispanic or Latino: White alone'
     status: ok
+eire/cso_census_timeline:
+  citizenship_country:
+  - en: ''
+    original: African (1)
+    status: needs_review
+  - en: ''
+    original: American (US)
+    status: needs_review
+  - en: ''
+    original: Asian (1)
+    status: needs_review
+  - en: ''
+    original: EU15 excluding Irish and UK
+    status: needs_review
+  - en: ''
+    original: Irish
+    status: needs_review
+  - en: ''
+    original: Irish-American
+    status: needs_review
+  - en: ''
+    original: Irish-English
+    status: needs_review
+  - en: ''
+    original: Irish-European
+    status: needs_review
+  - en: ''
+    original: Irish-Other
+    status: needs_review
+  - en: ''
+    original: Multi nationality
+    status: needs_review
+  - en: ''
+    original: No nationality
+    status: needs_review
+  - en: ''
+    original: Not stated
+    status: needs_review
+  - en: ''
+    original: Other European (9)
+    status: needs_review
+  - en: ''
+    original: Other nationalities (14)
+    status: needs_review
+  - en: ''
+    original: UK (1)
+    status: needs_review
+  country_of_birth:
+  - en: ''
+    original: Australia
+    status: needs_review
+  - en: ''
+    original: Austria
+    status: needs_review
+  - en: ''
+    original: Belgium
+    status: needs_review
+  - en: ''
+    original: Bosnia and Herzegovina
+    status: needs_review
+  - en: ''
+    original: Brazil
+    status: needs_review
+  - en: ''
+    original: Canada
+    status: needs_review
+  - en: ''
+    original: China
+    status: needs_review
+  - en: ''
+    original: Congo
+    status: needs_review
+  - en: ''
+    original: Denmark
+    status: needs_review
+  - en: ''
+    original: England and Wales
+    status: needs_review
+  - en: ''
+    original: Finland
+    status: needs_review
+  - en: ''
+    original: France
+    status: needs_review
+  - en: ''
+    original: Germany
+    status: needs_review
+  - en: ''
+    original: Greece
+    status: needs_review
+  - en: ''
+    original: Hong Kong
+    status: needs_review
+  - en: ''
+    original: India
+    status: needs_review
+  - en: ''
+    original: Ireland
+    status: needs_review
+  - en: ''
+    original: Italy
+    status: needs_review
+  - en: ''
+    original: Latvia
+    status: needs_review
+  - en: ''
+    original: Lithuania
+    status: needs_review
+  - en: ''
+    original: Luxembourg
+    status: needs_review
+  - en: ''
+    original: Malaysia
+    status: needs_review
+  - en: ''
+    original: Moldova, Republic of
+    status: needs_review
+  - en: ''
+    original: Netherlands
+    status: needs_review
+  - en: ''
+    original: New Zealand
+    status: needs_review
+  - en: ''
+    original: Nigeria
+    status: needs_review
+  - en: ''
+    original: Northern Ireland
+    status: needs_review
+  - en: ''
+    original: Other Africa (2)
+    status: needs_review
+  - en: ''
+    original: Other America (4)
+    status: needs_review
+  - en: ''
+    original: Other Asian countries (2)
+    status: needs_review
+  - en: ''
+    original: Other Europe (15)
+    status: needs_review
+  - en: ''
+    original: Other countries (13)
+    status: needs_review
+  - en: ''
+    original: Pakistan
+    status: needs_review
+  - en: ''
+    original: Philippines
+    status: needs_review
+  - en: ''
+    original: Poland
+    status: needs_review
+  - en: ''
+    original: Portugal
+    status: needs_review
+  - en: ''
+    original: Romania
+    status: needs_review
+  - en: ''
+    original: Russian Federation
+    status: needs_review
+  - en: ''
+    original: Scotland
+    status: needs_review
+  - en: ''
+    original: South Africa
+    status: needs_review
+  - en: ''
+    original: Spain
+    status: needs_review
+  - en: ''
+    original: Sweden
+    status: needs_review
+  - en: ''
+    original: Ukraine
+    status: needs_review
+  - en: ''
+    original: United States
+    status: needs_review
+  - en: ''
+    original: Zimbabwe
+    status: needs_review
+  ethnicity:
+  - en: ''
+    original: Any other White background
+    status: needs_review
+  - en: ''
+    original: Asian or Asian Irish - Chinese
+    status: needs_review
+  - en: ''
+    original: Asian or Asian Irish - any other Asian background
+    status: needs_review
+  - en: ''
+    original: Black or Black Irish - African
+    status: needs_review
+  - en: ''
+    original: Black or Black Irish - any other Black background
+    status: needs_review
+  - en: ''
+    original: Not stated
+    status: needs_review
+  - en: ''
+    original: Other including mixed background
+    status: needs_review
+  - en: ''
+    original: White Irish
+    status: needs_review
+  - en: ''
+    original: White Irish Traveller
+    status: needs_review
+  religion:
+  - en: ''
+    original: Church of Ireland (incl. Protestant)
+    status: needs_review
+  - en: ''
+    original: Methodist, Wesleyan
+    status: needs_review
+  - en: ''
+    original: Muslim (Islamic)
+    status: needs_review
+  - en: ''
+    original: No religion
+    status: needs_review
+  - en: ''
+    original: Not stated
+    status: needs_review
+  - en: ''
+    original: Orthodox (Greek, Coptic, Russian)
+    status: needs_review
+  - en: ''
+    original: Other Christian religion, n.e.s.
+    status: needs_review
+  - en: ''
+    original: Other stated religions (1)
+    status: needs_review
+  - en: ''
+    original: Presbyterian
+    status: needs_review
+  - en: ''
+    original: Roman Catholic
+    status: needs_review
 eire/cso_pea25:
   citizenship_country:
   - en: All countries excluding Ireland,United Kingdom and EU272020
@@ -34608,6 +34850,26 @@ isle_of_man/census2021:
   - en: No Religion
     original: No Religion
     status: ok
+italia/istat_census2001_timeline:
+  foreign_citizenship_country:
+  - en: Stateless
+    original: Apolidi residenti in Italia
+    status: ok
+  - en: Asia
+    original: Stranieri in Italia - Asia
+    status: ok
+  - en: Oceania
+    original: Stranieri in Italia - Oceania
+    status: ok
+  - en: Africa
+    original: Stranieri residenti in Italia - Africa
+    status: ok
+  - en: Americas
+    original: Stranieri residenti in Italia - America
+    status: ok
+  - en: Europe
+    original: Stranieri residenti in Italia - Europa
+    status: ok
 italia/istat_rcs:
   citizenship_country:
   - en: Afghanistan
@@ -39376,6 +39638,90 @@ lietuva/lsd_register_timeline:
     status: ok
   - en: Jews
     original: Žydai
+    status: ok
+luxembourg/statec_census_timeline:
+  citizenship_country:
+  - en: Belgian
+    original: Belgian
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Luxembourgish
+    original: Luxembourgish
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Other foreign citizenship (not listed separately)
+    original: Other foreign citizenship (not listed separately)
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+  - en: Stateless
+    original: Stateless
+    status: ok
+  country_of_birth:
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Other foreign country of birth (not listed separately)
+    original: Other foreign country of birth (not listed separately)
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+luxembourg/statec_communes:
+  citizenship_group:
+  - en: Stateless
+    original: Apatrides
+    status: ok
+  - en: Not stated
+    original: Indéterminée
+    status: ok
+  - en: Luxembourgish
+    original: Luxembourgeoise
+    status: ok
+  - en: Foreign (EU-27)
+    original: Étrangère (UE-27)
+    status: ok
+  - en: Foreign (non EU-27)
+    original: Étrangère (non UE-27)
+    status: ok
+  country_of_birth_group:
+  - en: Other
+    original: Autre
+    status: ok
+  - en: Other EU-27 Member State
+    original: Autres pays de l'UE-27
+    status: ok
+  - en: Foreign (non EU-27)
+    original: Etranger (non UE-27)
+    status: ok
+  - en: Not stated
+    original: Indéterminé
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
     status: ok
 luxembourg/statec_lustat:
   citizenship_country:
@@ -44793,6 +45139,232 @@ osterreich/statistik_austria_bevstand_timeline:
     status: ok
   - en: Austria
     original: Österreich
+    status: ok
+osterreich/statistik_austria_vz2001_timeline:
+  citizenship_country:
+  - en: Africa
+    original: Afrika
+    status: ok
+  - en: America (not listed separately)
+    original: Amerika (sonstige)
+    status: ok
+  - en: Asia
+    original: Asien
+    status: ok
+  - en: Bulgaria
+    original: Bulgarien
+    status: ok
+  - en: Germany
+    original: Deutschland
+    status: ok
+  - en: Former Yugoslavia (including Slovenia)
+    original: Ehem. Jugoslawien (einschl. Slowenien)
+    status: ok
+  - en: Former Soviet Union
+    original: Ehem. Sowjetunion
+    status: ok
+  - en: Former Czechoslovakia
+    original: Ehem. Tschechoslowakei
+    status: ok
+  - en: France
+    original: Frankreich
+    status: ok
+  - en: Italy
+    original: Italien
+    status: ok
+  - en: Netherlands
+    original: Niederlande
+    status: ok
+  - en: Oceania
+    original: Ozeanien
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Romania
+    original: Rumänien
+    status: ok
+  - en: Switzerland
+    original: Schweiz
+    status: ok
+  - en: Other European countries
+    original: Sonstige europäische Staaten
+    status: ok
+  - en: Stateless, unclear, unknown
+    original: Staatenlos, ungeklärt, unbekannt
+    status: ok
+  - en: Türkiye
+    original: Türkei
+    status: ok
+  - en: Hungary
+    original: Ungarn
+    status: ok
+  - en: United States
+    original: Vereinigte Staaten
+    status: ok
+  - en: United Kingdom
+    original: Vereinigtes Königreich
+    status: ok
+  - en: Austria
+    original: Österreich
+    status: ok
+  language_usually_spoken:
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Other languages, unknown
+    original: Andere Sprachen, unbekannt
+    status: ok
+  - en: Arabic
+    original: Arabisch
+    status: ok
+  - en: German only
+    original: Ausschließlich Deutsch
+    status: ok
+  - en: Bosnian
+    original: Bosnisch
+    status: ok
+  - en: Bulgarian
+    original: Bulgarisch
+    status: ok
+  - en: Burgenland Croatian
+    original: Burgenland-Kroatisch
+    status: ok
+  - en: Chinese
+    original: Chinesisch
+    status: ok
+  - en: Danish
+    original: Dänisch
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: Finnish
+    original: Finnisch
+    status: ok
+  - en: French
+    original: Französisch
+    status: ok
+  - en: Greek
+    original: Griechisch
+    status: ok
+  - en: Hebrew
+    original: Hebräisch
+    status: ok
+  - en: Dutch/Flemish
+    original: Holländisch/Flämisch
+    status: ok
+  - en: Indian languages
+    original: Indisch
+    status: ok
+  - en: Indonesian
+    original: Indonesisch
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Japanese
+    original: Japanisch
+    status: ok
+  - en: Korean
+    original: Koreanisch
+    status: ok
+  - en: Croatian
+    original: Kroatisch
+    status: ok
+  - en: Kurdish
+    original: Kurdisch
+    status: ok
+  - en: Macedonian
+    original: Mazedonisch
+    status: ok
+  - en: Norwegian
+    original: Norwegisch
+    status: ok
+  - en: Persian
+    original: Persisch
+    status: ok
+  - en: Philippine languages
+    original: Philippinisch
+    status: ok
+  - en: Polish
+    original: Polnisch
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romani
+    original: Romanes
+    status: ok
+  - en: Romanian
+    original: Rumänisch
+    status: ok
+  - en: Russian, Ukrainian, Belarusian
+    original: Russisch, Ukrainisch, Weißrussisch
+    status: ok
+  - en: Swedish
+    original: Schwedisch
+    status: ok
+  - en: Serbian
+    original: Serbisch
+    status: ok
+  - en: Slovak
+    original: Slowakisch
+    status: ok
+  - en: Slovenian
+    original: Slowenisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Thai
+    original: Thailändisch
+    status: ok
+  - en: Czech
+    original: Tschechisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  - en: Hungarian
+    original: Ungarisch
+    status: ok
+  - en: Vietnamese
+    original: Vietnamesisch
+    status: ok
+  - en: Other Asian languages
+    original: andere asiatische Sprachen
+    status: ok
+  - en: Other African languages
+    original: sonstige afrikanische Sprachen
+    status: ok
+  - en: Other European languages
+    original: sonstige europäische Sprachen
+    status: ok
+  religion:
+  - en: Old Catholic
+    original: Altkatholisch
+    status: ok
+  - en: Protestant (Lutheran and Reformed)
+    original: Evangelisch
+    status: ok
+  - en: Islamic
+    original: Islamisch
+    status: ok
+  - en: Jewish
+    original: Israelitisch
+    status: ok
+  - en: Not stated
+    original: Ohne Angabe
+    status: ok
+  - en: No religious affiliation
+    original: Ohne Bekenntnis
+    status: ok
+  - en: Roman Catholic
+    original: Römisch-katholisch
+    status: ok
+  - en: Other
+    original: Sonstiges
     status: ok
 polska/gus_census2002_timeline:
   citizenship:
@@ -62185,6 +62757,178 @@ switzerland/bfs_structural_survey_timeline:
     status: ok
   - en: Roman Catholic
     original: Römisch-katholisch
+    status: ok
+switzerland/bfs_vz2000_timeline:
+  citizenship:
+  - en: Foreign
+    original: Ausländer
+    status: ok
+  - en: Swiss
+    original: Schweizer
+    status: ok
+  main_language:
+  - en: African languages
+    original: Afrikanische Sprachen
+    status: ok
+  - en: Albanian
+    original: Albanisch
+    status: ok
+  - en: Other European languages
+    original: Andere europäische Sprachen
+    status: ok
+  - en: Arabic
+    original: Arabisch
+    status: ok
+  - en: Bulgarian
+    original: Bulgarisch
+    status: ok
+  - en: German
+    original: Deutsch
+    status: ok
+  - en: Danish
+    original: Dänisch
+    status: ok
+  - en: English
+    original: Englisch
+    status: ok
+  - en: Finnish
+    original: Finnisch
+    status: ok
+  - en: French
+    original: Französisch
+    status: ok
+  - en: Greek
+    original: Griechisch
+    status: ok
+  - en: Indo-Aryan and Dravidian languages
+    original: Indoarische und drawidische Sprachen
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Macedonian
+    original: Mazedonisch
+    status: ok
+  - en: Dutch
+    original: Niederländisch
+    status: ok
+  - en: Norwegian
+    original: Norwegisch
+    status: ok
+  - en: East Asian languages
+    original: Ostasiatische Sprachen
+    status: ok
+  - en: Polish
+    original: Polnisch
+    status: ok
+  - en: Portuguese
+    original: Portugiesisch
+    status: ok
+  - en: Romanian
+    original: Rumänisch
+    status: ok
+  - en: Russian
+    original: Russisch
+    status: ok
+  - en: Romansh
+    original: Rätoromanisch
+    status: ok
+  - en: Swedish
+    original: Schwedisch
+    status: ok
+  - en: Serbian and Croatian
+    original: Serbisch und Kroatisch
+    status: ok
+  - en: Slovak
+    original: Slowakisch
+    status: ok
+  - en: Slovenian
+    original: Slowenisch
+    status: ok
+  - en: Spanish
+    original: Spanisch
+    status: ok
+  - en: Czech
+    original: Tschechisch
+    status: ok
+  - en: Turkish
+    original: Türkisch
+    status: ok
+  - en: Other Slavic languages
+    original: Uebrige slawische Sprachen
+    status: ok
+  - en: Hungarian
+    original: Ungarisch
+    status: ok
+  - en: West Asian languages
+    original: Westasiatische Sprachen
+    status: ok
+  - en: Other languages
+    original: Übrige Sprachangaben
+    status: ok
+  - en: Other Northern European languages
+    original: Übrige nordeuropäische Sprachen
+    status: ok
+  - en: Other Eastern European languages
+    original: Übrige osteuropäische Sprachen
+    status: ok
+  - en: Other Western European languages
+    original: Übrige westeuropäische Sprachen
+    status: ok
+  religion:
+  - en: Other Christian communities
+    original: Andere christliche Gemeinschaften
+    status: ok
+  - en: Buddhist associations
+    original: Buddhistische Vereinigungen
+    status: ok
+  - en: Christian Catholic Church (Old Catholic)
+    original: Christkatholische Kirche
+    status: ok
+  - en: Christian Orthodox churches
+    original: Christlich-orthodoxe Kirchen
+    status: ok
+  - en: Evangelical Methodist Church
+    original: Evangelisch-methodistische Kirche
+    status: ok
+  - en: Swiss Reformed Church (Protestant)
+    original: Evangelisch-reformierte Kirche
+    status: ok
+  - en: Hindu associations
+    original: Hinduistische Vereinigungen
+    status: ok
+  - en: Islamic communities
+    original: Islamische Gemeinschaften
+    status: ok
+  - en: Jewish community
+    original: Jüdische Glaubensgemeinschaft
+    status: ok
+  - en: No religious affiliation
+    original: Keine Zugehörigkeit
+    status: ok
+  - en: New Apostolic churches
+    original: Neuapostolische Kirchen
+    status: ok
+  - en: Neo-Pietist and Evangelical congregations
+    original: Neupietistisch-evangelikale Gemeinden
+    status: ok
+  - en: Not stated
+    original: Ohne Angabe
+    status: ok
+  - en: Pentecostal congregations
+    original: Pfingstgemeinden
+    status: ok
+  - en: Roman Catholic Church
+    original: Römisch-katholische Kirche
+    status: ok
+  - en: Jehovah's Witnesses
+    original: Zeugen Jehovas
+    status: ok
+  - en: Other churches and religious communities
+    original: Übrige Kirchen und Religionsgemeinschaften
+    status: ok
+  - en: Other Protestant churches and communities
+    original: Übrige protestantische Kirchen und Gemeinschaften
     status: ok
 turkey/tuik_adnks_t4:
   place_of_birth:

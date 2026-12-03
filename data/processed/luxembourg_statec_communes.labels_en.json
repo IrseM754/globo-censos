@@ -1,0 +1,16 @@
+{
+ "citizenship_group": {
+  "Apatrides": "Stateless",
+  "Indéterminée": "Not stated",
+  "Luxembourgeoise": "Luxembourgish",
+  "Étrangère (UE-27)": "Foreign (EU-27)",
+  "Étrangère (non UE-27)": "Foreign (non EU-27)"
+ },
+ "country_of_birth_group": {
+  "Autre": "Other",
+  "Autres pays de l'UE-27": "Other EU-27 Member State",
+  "Etranger (non UE-27)": "Foreign (non EU-27)",
+  "Indéterminé": "Not stated",
+  "Luxembourg": "Luxembourg"
+ }
+}

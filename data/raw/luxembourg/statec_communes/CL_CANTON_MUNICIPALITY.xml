@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.8.1-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF19356</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-03T00:21:42.6171007+00:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Codelists>
+      <structure:Codelist id="CL_CANTON_MUNICIPALITY" agencyID="LU1" version="2.0" isFinal="true">
+        <common:Name xml:lang="en">Canton and municipalities</common:Name>
+        <common:Name xml:lang="fr">Canton et municipalités</common:Name>
+        <common:Description xml:lang="fr">Mise à jour des codes et ajout des nouvelles communes Bous-Waldbredimus et</common:Description>
+        <structure:Code id="_T">
+          <common:Name xml:lang="en">Total</common:Name>
+          <common:Name xml:lang="fr">Total</common:Name>
+        </structure:Code>
+        <structure:Code id="_Z">
+          <common:Name xml:lang="en">Not applicable</common:Name>
+          <common:Name xml:lang="fr">Non applicable</common:Name>
+        </structure:Code>
+        <structure:Code id="_U">
+          <common:Name xml:lang="en">Unknown</common:Name>
+          <common:Name xml:lang="fr">Inconnue</common:Name>
+        </structure:Code>
+        <structure:Code id="LU00001">
+          <common:Name xml:lang="en">Canton Capellen</common:Name>
+          <common:Name xml:lang="fr">Canton Capellen</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00002">
+          <common:Name xml:lang="en">Canton Esch</common:Name>
+          <common:Name xml:lang="fr">Canton Esch</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00003">
+          <common:Name xml:lang="en">Canton Luxembourg</common:Name>
+          <common:Name xml:lang="fr">Canton Luxembourg</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00004">
+          <common:Name xml:lang="en">Canton Mersch</common:Name>
+          <common:Name xml:lang="fr">Canton Mersch</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00005">
+          <common:Name xml:lang="en">Canton Clervaux</common:Name>
+          <common:Name xml:lang="fr">Canton Clervaux</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00006">
+          <common:Name xml:lang="en">Canton Diekirch</common:Name>
+          <common:Name xml:lang="fr">Canton Diekirch</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00007">
+          <common:Name xml:lang="en">Canton Redange</common:Name>
+          <common:Name xml:lang="fr">Canton Redange</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00008">
+          <common:Name xml:lang="en">Canton Wiltz</common:Name>
+          <common:Name xml:lang="fr">Canton Wiltz</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00009">
+          <common:Name xml:lang="en">Canton Vianden</common:Name>
+          <common:Name xml:lang="fr">Canton Vianden</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00010">
+          <common:Name xml:lang="en">Canton Echternach</common:Name>
+          <common:Name xml:lang="fr">Canton Echternach</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00011">
+          <common:Name xml:lang="en">Canton Grevenmacher</common:Name>
+          <common:Name xml:lang="fr">Canton Grevenmacher</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU00012">
+          <common:Name xml:lang="en">Canton Remich</common:Name>
+          <common:Name xml:lang="fr">Canton Remich</common:Name>
+          <structure:Parent>
+            <Ref id="_T" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000101">
+          <common:Name xml:lang="en">Dippach</common:Name>
+          <common:Name xml:lang="fr">Dippach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000102">
+          <common:Name xml:lang="en">Garnich</common:Name>
+          <common:Name xml:lang="fr">Garnich</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000103">
+          <common:Name xml:lang="en">Habscht</common:Name>
+          <common:Name xml:lang="fr">Habscht</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000103a">
+          <common:Name xml:lang="en">Hobscheid</common:Name>
+          <common:Name xml:lang="fr">Hobscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000103" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000103b">
+          <common:Name xml:lang="en">Septfontaines</common:Name>
+          <common:Name xml:lang="fr">Septfontaines</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000103" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000104">
+          <common:Name xml:lang="en">Käerjeng</common:Name>
+          <common:Name xml:lang="fr">Käerjeng</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000104a">
+          <common:Name xml:lang="en">Bascharage</common:Name>
+          <common:Name xml:lang="fr">Bascharage</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000104" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000104b">
+          <common:Name xml:lang="en">Clemency</common:Name>
+          <common:Name xml:lang="fr">Clemency</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000104" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000105">
+          <common:Name xml:lang="en">Kehlen</common:Name>
+          <common:Name xml:lang="fr">Kehlen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000106">
+          <common:Name xml:lang="en">Koerich</common:Name>
+          <common:Name xml:lang="fr">Koerich</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000107">
+          <common:Name xml:lang="en">Kopstal</common:Name>
+          <common:Name xml:lang="fr">Kopstal</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000108">
+          <common:Name xml:lang="en">Mamer</common:Name>
+          <common:Name xml:lang="fr">Mamer</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000110">
+          <common:Name xml:lang="en">Steinfort</common:Name>
+          <common:Name xml:lang="fr">Steinfort</common:Name>
+          <structure:Parent>
+            <Ref id="LU00001" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000201">
+          <common:Name xml:lang="en">Bettembourg</common:Name>
+          <common:Name xml:lang="fr">Bettembourg</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000202">
+          <common:Name xml:lang="en">Differdange</common:Name>
+          <common:Name xml:lang="fr">Differdange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000203">
+          <common:Name xml:lang="en">Dudelange</common:Name>
+          <common:Name xml:lang="fr">Dudelange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000204">
+          <common:Name xml:lang="en">Esch-sur-Alzette</common:Name>
+          <common:Name xml:lang="fr">Esch-sur-Alzette</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000205">
+          <common:Name xml:lang="en">Frisange</common:Name>
+          <common:Name xml:lang="fr">Frisange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000206">
+          <common:Name xml:lang="en">Kayl</common:Name>
+          <common:Name xml:lang="fr">Kayl</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000207">
+          <common:Name xml:lang="en">Leudelange</common:Name>
+          <common:Name xml:lang="fr">Leudelange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000208">
+          <common:Name xml:lang="en">Mondercange</common:Name>
+          <common:Name xml:lang="fr">Mondercange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000209">
+          <common:Name xml:lang="en">Pétange</common:Name>
+          <common:Name xml:lang="fr">Pétange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000210">
+          <common:Name xml:lang="en">Reckange-sur-Mess</common:Name>
+          <common:Name xml:lang="fr">Reckange-sur-Mess</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000211">
+          <common:Name xml:lang="en">Roeser</common:Name>
+          <common:Name xml:lang="fr">Roeser</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000212">
+          <common:Name xml:lang="en">Rumelange</common:Name>
+          <common:Name xml:lang="fr">Rumelange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000213">
+          <common:Name xml:lang="en">Sanem</common:Name>
+          <common:Name xml:lang="fr">Sanem</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000214">
+          <common:Name xml:lang="en">Schifflange</common:Name>
+          <common:Name xml:lang="fr">Schifflange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00002" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000301">
+          <common:Name xml:lang="en">Bertrange</common:Name>
+          <common:Name xml:lang="fr">Bertrange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000302">
+          <common:Name xml:lang="en">Contern</common:Name>
+          <common:Name xml:lang="fr">Contern</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000303">
+          <common:Name xml:lang="en">Hesperange</common:Name>
+          <common:Name xml:lang="fr">Hesperange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000304">
+          <common:Name xml:lang="en">Luxembourg</common:Name>
+          <common:Name xml:lang="fr">Luxembourg</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000305">
+          <common:Name xml:lang="en">Niederanven</common:Name>
+          <common:Name xml:lang="fr">Niederanven</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000306">
+          <common:Name xml:lang="en">Sandweiler</common:Name>
+          <common:Name xml:lang="fr">Sandweiler</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000307">
+          <common:Name xml:lang="en">Schuttrange</common:Name>
+          <common:Name xml:lang="fr">Schuttrange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000308">
+          <common:Name xml:lang="en">Steinsel</common:Name>
+          <common:Name xml:lang="fr">Steinsel</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000309">
+          <common:Name xml:lang="en">Strassen</common:Name>
+          <common:Name xml:lang="fr">Strassen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000310">
+          <common:Name xml:lang="en">Walferdange</common:Name>
+          <common:Name xml:lang="fr">Walferdange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000311">
+          <common:Name xml:lang="en">Weiler-la-Tour</common:Name>
+          <common:Name xml:lang="fr">Weiler-la-Tour</common:Name>
+          <structure:Parent>
+            <Ref id="LU00003" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000401">
+          <common:Name xml:lang="en">Colmar-Berg</common:Name>
+          <common:Name xml:lang="fr">Colmar-Berg</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000402">
+          <common:Name xml:lang="en">Bissen</common:Name>
+          <common:Name xml:lang="fr">Bissen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000403">
+          <common:Name xml:lang="en">Helperknapp</common:Name>
+          <common:Name xml:lang="fr">Helperknapp</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000403a">
+          <common:Name xml:lang="en">Boevange-sur-Attert</common:Name>
+          <common:Name xml:lang="fr">Boevange-sur-Attert</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000403" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000403b">
+          <common:Name xml:lang="en">Tuntange</common:Name>
+          <common:Name xml:lang="fr">Tuntange</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000403" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000404">
+          <common:Name xml:lang="en">Fischbach</common:Name>
+          <common:Name xml:lang="fr">Fischbach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000405">
+          <common:Name xml:lang="en">Heffingen</common:Name>
+          <common:Name xml:lang="fr">Heffingen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000406">
+          <common:Name xml:lang="en">Larochette</common:Name>
+          <common:Name xml:lang="fr">Larochette</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000407">
+          <common:Name xml:lang="en">Lintgen</common:Name>
+          <common:Name xml:lang="fr">Lintgen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000408">
+          <common:Name xml:lang="en">Lorentzweiler</common:Name>
+          <common:Name xml:lang="fr">Lorentzweiler</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000409">
+          <common:Name xml:lang="en">Mersch</common:Name>
+          <common:Name xml:lang="fr">Mersch</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000410">
+          <common:Name xml:lang="en">Nommern</common:Name>
+          <common:Name xml:lang="fr">Nommern</common:Name>
+          <structure:Parent>
+            <Ref id="LU00004" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000501">
+          <common:Name xml:lang="en">Clervaux</common:Name>
+          <common:Name xml:lang="fr">Clervaux</common:Name>
+          <structure:Parent>
+            <Ref id="LU00005" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000501a">
+          <common:Name xml:lang="en">Munshausen</common:Name>
+          <common:Name xml:lang="fr">Munshausen</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000501" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000501b">
+          <common:Name xml:lang="en">Heinerscheid</common:Name>
+          <common:Name xml:lang="fr">Heinerscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000501" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000502">
+          <common:Name xml:lang="en">Wincrange</common:Name>
+          <common:Name xml:lang="fr">Wincrange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00005" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000503">
+          <common:Name xml:lang="en">Parc Hosingen</common:Name>
+          <common:Name xml:lang="fr">Parc Hosingen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00005" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000503a">
+          <common:Name xml:lang="en">Consthum</common:Name>
+          <common:Name xml:lang="fr">Consthum</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000503" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000503b">
+          <common:Name xml:lang="en">Hoscheid</common:Name>
+          <common:Name xml:lang="fr">Hoscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000503" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000503c">
+          <common:Name xml:lang="en">Hosingen</common:Name>
+          <common:Name xml:lang="fr">Hosingen</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000503" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000504">
+          <common:Name xml:lang="en">Troisvierges</common:Name>
+          <common:Name xml:lang="fr">Troisvierges</common:Name>
+          <structure:Parent>
+            <Ref id="LU00005" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000505">
+          <common:Name xml:lang="en">Weiswampach</common:Name>
+          <common:Name xml:lang="fr">Weiswampach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00005" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000601">
+          <common:Name xml:lang="en">Bettendorf</common:Name>
+          <common:Name xml:lang="fr">Bettendorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000602">
+          <common:Name xml:lang="en">Bourscheid</common:Name>
+          <common:Name xml:lang="fr">Bourscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000603">
+          <common:Name xml:lang="en">Diekirch</common:Name>
+          <common:Name xml:lang="fr">Diekirch</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000604">
+          <common:Name xml:lang="en">Erpeldange-sur-Sûre</common:Name>
+          <common:Name xml:lang="fr">Erpeldange-sur-Sûre</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000605">
+          <common:Name xml:lang="en">Ettelbruck</common:Name>
+          <common:Name xml:lang="fr">Ettelbruck</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000606">
+          <common:Name xml:lang="en">Feulen</common:Name>
+          <common:Name xml:lang="fr">Feulen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000607">
+          <common:Name xml:lang="en">Mertzig</common:Name>
+          <common:Name xml:lang="fr">Mertzig</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000608">
+          <common:Name xml:lang="en">Reisdorf</common:Name>
+          <common:Name xml:lang="fr">Reisdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000609">
+          <common:Name xml:lang="en">Schieren</common:Name>
+          <common:Name xml:lang="fr">Schieren</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000610">
+          <common:Name xml:lang="en">Vallée de l'Ernz</common:Name>
+          <common:Name xml:lang="fr">Vallée de l'Ernz</common:Name>
+          <structure:Parent>
+            <Ref id="LU00006" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000610a">
+          <common:Name xml:lang="en">Ermsdorf</common:Name>
+          <common:Name xml:lang="fr">Ermsdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000610" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000610b">
+          <common:Name xml:lang="en">Medernach</common:Name>
+          <common:Name xml:lang="fr">Medernach</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000610" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000701">
+          <common:Name xml:lang="en">Beckerich</common:Name>
+          <common:Name xml:lang="fr">Beckerich</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000702">
+          <common:Name xml:lang="en">Preizerdaul</common:Name>
+          <common:Name xml:lang="fr">Preizerdaul</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000703">
+          <common:Name xml:lang="en">Ell</common:Name>
+          <common:Name xml:lang="fr">Ell</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000704">
+          <common:Name xml:lang="en">Rambrouch</common:Name>
+          <common:Name xml:lang="fr">Rambrouch</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000706">
+          <common:Name xml:lang="en">Redange-sur-Attert</common:Name>
+          <common:Name xml:lang="fr">Redange-sur-Attert</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000707">
+          <common:Name xml:lang="en">Saeul</common:Name>
+          <common:Name xml:lang="fr">Saeul</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000708">
+          <common:Name xml:lang="en">Useldange</common:Name>
+          <common:Name xml:lang="fr">Useldange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000709">
+          <common:Name xml:lang="en">Vichten</common:Name>
+          <common:Name xml:lang="fr">Vichten</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000711">
+          <common:Name xml:lang="en">Groussbus-Wal</common:Name>
+          <common:Name xml:lang="fr">Groussbus-Wal</common:Name>
+          <structure:Parent>
+            <Ref id="LU00007" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000705">
+          <common:Name xml:lang="en">Grosbous</common:Name>
+          <common:Name xml:lang="fr">Grosbous</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000711" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000710">
+          <common:Name xml:lang="en">Wahl</common:Name>
+          <common:Name xml:lang="fr">Wahl</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000711" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000801">
+          <common:Name xml:lang="en">Boulaide</common:Name>
+          <common:Name xml:lang="fr">Boulaide</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000802">
+          <common:Name xml:lang="en">Esch-sur-Sûre</common:Name>
+          <common:Name xml:lang="fr">Esch-sur-Sûre</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000802a">
+          <common:Name xml:lang="en">Heiderscheid</common:Name>
+          <common:Name xml:lang="fr">Heiderscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000802" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000802b">
+          <common:Name xml:lang="en">Neunhausen</common:Name>
+          <common:Name xml:lang="fr">Neunhausen</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000802" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000804">
+          <common:Name xml:lang="en">Goesdorf</common:Name>
+          <common:Name xml:lang="fr">Goesdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000805">
+          <common:Name xml:lang="en">Kiischpelt</common:Name>
+          <common:Name xml:lang="fr">Kiischpelt</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000806">
+          <common:Name xml:lang="en">Lac de la Haute-Sûre</common:Name>
+          <common:Name xml:lang="fr">Lac de la Haute-Sûre</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000807">
+          <common:Name xml:lang="en">Wiltz</common:Name>
+          <common:Name xml:lang="fr">Wiltz</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000808a">
+          <common:Name xml:lang="en">Eschweiler</common:Name>
+          <common:Name xml:lang="fr">Eschweiler</common:Name>
+          <structure:Parent>
+            <Ref id="LU0000807" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000808">
+          <common:Name xml:lang="en">Winseler</common:Name>
+          <common:Name xml:lang="fr">Winseler</common:Name>
+          <structure:Parent>
+            <Ref id="LU00008" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000901">
+          <common:Name xml:lang="en">Tandel</common:Name>
+          <common:Name xml:lang="fr">Tandel</common:Name>
+          <structure:Parent>
+            <Ref id="LU00009" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000902">
+          <common:Name xml:lang="en">Putscheid</common:Name>
+          <common:Name xml:lang="fr">Putscheid</common:Name>
+          <structure:Parent>
+            <Ref id="LU00009" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0000903">
+          <common:Name xml:lang="en">Vianden</common:Name>
+          <common:Name xml:lang="fr">Vianden</common:Name>
+          <structure:Parent>
+            <Ref id="LU00009" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001001">
+          <common:Name xml:lang="en">Beaufort</common:Name>
+          <common:Name xml:lang="fr">Beaufort</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001002">
+          <common:Name xml:lang="en">Bech</common:Name>
+          <common:Name xml:lang="fr">Bech</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001003">
+          <common:Name xml:lang="en">Berdorf</common:Name>
+          <common:Name xml:lang="fr">Berdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001004">
+          <common:Name xml:lang="en">Consdorf</common:Name>
+          <common:Name xml:lang="fr">Consdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001005">
+          <common:Name xml:lang="en">Echternach</common:Name>
+          <common:Name xml:lang="fr">Echternach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001006">
+          <common:Name xml:lang="en">Rosport - Mompach</common:Name>
+          <common:Name xml:lang="fr">Rosport - Mompach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001008">
+          <common:Name xml:lang="en">Waldbillig</common:Name>
+          <common:Name xml:lang="fr">Waldbillig</common:Name>
+          <structure:Parent>
+            <Ref id="LU00010" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001101">
+          <common:Name xml:lang="en">Betzdorf</common:Name>
+          <common:Name xml:lang="fr">Betzdorf</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001102">
+          <common:Name xml:lang="en">Biwer</common:Name>
+          <common:Name xml:lang="fr">Biwer</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001103">
+          <common:Name xml:lang="en">Flaxweiler</common:Name>
+          <common:Name xml:lang="fr">Flaxweiler</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001104">
+          <common:Name xml:lang="en">Grevenmacher</common:Name>
+          <common:Name xml:lang="fr">Grevenmacher</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001105">
+          <common:Name xml:lang="en">Junglinster</common:Name>
+          <common:Name xml:lang="fr">Junglinster</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001106">
+          <common:Name xml:lang="en">Manternach</common:Name>
+          <common:Name xml:lang="fr">Manternach</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001107">
+          <common:Name xml:lang="en">Mertert</common:Name>
+          <common:Name xml:lang="fr">Mertert</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001108">
+          <common:Name xml:lang="en">Wormeldange</common:Name>
+          <common:Name xml:lang="fr">Wormeldange</common:Name>
+          <structure:Parent>
+            <Ref id="LU00011" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001202">
+          <common:Name xml:lang="en">Dalheim</common:Name>
+          <common:Name xml:lang="fr">Dalheim</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001203">
+          <common:Name xml:lang="en">Lenningen</common:Name>
+          <common:Name xml:lang="fr">Lenningen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001204">
+          <common:Name xml:lang="en">Mondorf-les-Bains</common:Name>
+          <common:Name xml:lang="fr">Mondorf-les-Bains</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001205">
+          <common:Name xml:lang="en">Remich</common:Name>
+          <common:Name xml:lang="fr">Remich</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001206">
+          <common:Name xml:lang="en">Schengen</common:Name>
+          <common:Name xml:lang="fr">Schengen</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001206a">
+          <common:Name xml:lang="en">Burmerange</common:Name>
+          <common:Name xml:lang="fr">Burmerange</common:Name>
+          <structure:Parent>
+            <Ref id="LU0001206" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001206b">
+          <common:Name xml:lang="en">Wellenstein</common:Name>
+          <common:Name xml:lang="fr">Wellenstein</common:Name>
+          <structure:Parent>
+            <Ref id="LU0001206" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001207">
+          <common:Name xml:lang="en">Stadtbredimus</common:Name>
+          <common:Name xml:lang="fr">Stadtbredimus</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001209">
+          <common:Name xml:lang="en">Bous-Waldbredimus</common:Name>
+          <common:Name xml:lang="fr">Bous-Waldbredimus</common:Name>
+          <structure:Parent>
+            <Ref id="LU00012" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001201">
+          <common:Name xml:lang="en">Bous</common:Name>
+          <common:Name xml:lang="fr">Bous</common:Name>
+          <structure:Parent>
+            <Ref id="LU0001209" />
+          </structure:Parent>
+        </structure:Code>
+        <structure:Code id="LU0001208">
+          <common:Name xml:lang="en">Waldbredimus</common:Name>
+          <common:Name xml:lang="fr">Waldbredimus</common:Name>
+          <structure:Parent>
+            <Ref id="LU0001209" />
+          </structure:Parent>
+        </structure:Code>
+      </structure:Codelist>
+    </structure:Codelists>
+  </message:Structures>
+</message:Structure>

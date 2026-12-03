@@ -4240,6 +4240,16 @@
    "Židovi": "Jews"
   }
  },
+ "italia/istat_census2001_timeline": {
+  "foreign_citizenship_country": {
+   "Apolidi residenti in Italia": "Stateless",
+   "Stranieri in Italia - Asia": "Asia",
+   "Stranieri in Italia - Oceania": "Oceania",
+   "Stranieri residenti in Italia - Africa": "Africa",
+   "Stranieri residenti in Italia - America": "Americas",
+   "Stranieri residenti in Italia - Europa": "Europe"
+  }
+ },
  "italia/istat_rcs": {
   "citizenship_country": {
    "Antigua e Barbuda": "Antigua and Barbuda",
@@ -5416,6 +5426,21 @@
    "Žydai": "Jews"
   }
  },
+ "luxembourg/statec_communes": {
+  "citizenship_group": {
+   "Apatrides": "Stateless",
+   "Indéterminée": "Not stated",
+   "Luxembourgeoise": "Luxembourgish",
+   "Étrangère (UE-27)": "Foreign (EU-27)",
+   "Étrangère (non UE-27)": "Foreign (non EU-27)"
+  },
+  "country_of_birth_group": {
+   "Autre": "Other",
+   "Autres pays de l'UE-27": "Other EU-27 Member State",
+   "Etranger (non UE-27)": "Foreign (non EU-27)",
+   "Indéterminé": "Not stated"
+  }
+ },
  "luxembourg/statec_lustat": {
   "citizenship_country": {
    "APATRIDES ET ETRANGERS SANS INDICATION DE NATIONALITE": "Stateless persons and foreigners with no indication of nationality",
@@ -6293,6 +6318,88 @@
    "Ägypten": "Egypt",
    "Äthiopien": "Ethiopia",
    "Österreich": "Austria"
+  }
+ },
+ "osterreich/statistik_austria_vz2001_timeline": {
+  "citizenship_country": {
+   "Afrika": "Africa",
+   "Amerika (sonstige)": "America (not listed separately)",
+   "Asien": "Asia",
+   "Bulgarien": "Bulgaria",
+   "Deutschland": "Germany",
+   "Ehem. Jugoslawien (einschl. Slowenien)": "Former Yugoslavia (including Slovenia)",
+   "Ehem. Sowjetunion": "Former Soviet Union",
+   "Ehem. Tschechoslowakei": "Former Czechoslovakia",
+   "Frankreich": "France",
+   "Italien": "Italy",
+   "Niederlande": "Netherlands",
+   "Ozeanien": "Oceania",
+   "Polen": "Poland",
+   "Rumänien": "Romania",
+   "Schweiz": "Switzerland",
+   "Sonstige europäische Staaten": "Other European countries",
+   "Staatenlos, ungeklärt, unbekannt": "Stateless, unclear, unknown",
+   "Türkei": "Türkiye",
+   "Ungarn": "Hungary",
+   "Vereinigte Staaten": "United States",
+   "Vereinigtes Königreich": "United Kingdom",
+   "Österreich": "Austria"
+  },
+  "language_usually_spoken": {
+   "Albanisch": "Albanian",
+   "Andere Sprachen, unbekannt": "Other languages, unknown",
+   "Arabisch": "Arabic",
+   "Ausschließlich Deutsch": "German only",
+   "Bosnisch": "Bosnian",
+   "Bulgarisch": "Bulgarian",
+   "Burgenland-Kroatisch": "Burgenland Croatian",
+   "Chinesisch": "Chinese",
+   "Dänisch": "Danish",
+   "Englisch": "English",
+   "Finnisch": "Finnish",
+   "Französisch": "French",
+   "Griechisch": "Greek",
+   "Hebräisch": "Hebrew",
+   "Holländisch/Flämisch": "Dutch/Flemish",
+   "Indisch": "Indian languages",
+   "Indonesisch": "Indonesian",
+   "Italienisch": "Italian",
+   "Japanisch": "Japanese",
+   "Koreanisch": "Korean",
+   "Kroatisch": "Croatian",
+   "Kurdisch": "Kurdish",
+   "Mazedonisch": "Macedonian",
+   "Norwegisch": "Norwegian",
+   "Persisch": "Persian",
+   "Philippinisch": "Philippine languages",
+   "Polnisch": "Polish",
+   "Portugiesisch": "Portuguese",
+   "Romanes": "Romani",
+   "Rumänisch": "Romanian",
+   "Russisch, Ukrainisch, Weißrussisch": "Russian, Ukrainian, Belarusian",
+   "Schwedisch": "Swedish",
+   "Serbisch": "Serbian",
+   "Slowakisch": "Slovak",
+   "Slowenisch": "Slovenian",
+   "Spanisch": "Spanish",
+   "Thailändisch": "Thai",
+   "Tschechisch": "Czech",
+   "Türkisch": "Turkish",
+   "Ungarisch": "Hungarian",
+   "Vietnamesisch": "Vietnamese",
+   "andere asiatische Sprachen": "Other Asian languages",
+   "sonstige afrikanische Sprachen": "Other African languages",
+   "sonstige europäische Sprachen": "Other European languages"
+  },
+  "religion": {
+   "Altkatholisch": "Old Catholic",
+   "Evangelisch": "Protestant (Lutheran and Reformed)",
+   "Islamisch": "Islamic",
+   "Israelitisch": "Jewish",
+   "Ohne Angabe": "Not stated",
+   "Ohne Bekenntnis": "No religious affiliation",
+   "Römisch-katholisch": "Roman Catholic",
+   "Sonstiges": "Other"
   }
  },
  "polska/gus_census2002_timeline": {
@@ -9755,6 +9862,70 @@
    "Ohne Religionszugehörigkeit": "No religious affiliation",
    "Religionszugehörigkeit unbekannt": "Religious affiliation unknown",
    "Römisch-katholisch": "Roman Catholic"
+  }
+ },
+ "switzerland/bfs_vz2000_timeline": {
+  "citizenship": {
+   "Ausländer": "Foreign",
+   "Schweizer": "Swiss"
+  },
+  "main_language": {
+   "Afrikanische Sprachen": "African languages",
+   "Albanisch": "Albanian",
+   "Andere europäische Sprachen": "Other European languages",
+   "Arabisch": "Arabic",
+   "Bulgarisch": "Bulgarian",
+   "Deutsch": "German",
+   "Dänisch": "Danish",
+   "Englisch": "English",
+   "Finnisch": "Finnish",
+   "Französisch": "French",
+   "Griechisch": "Greek",
+   "Indoarische und drawidische Sprachen": "Indo-Aryan and Dravidian languages",
+   "Italienisch": "Italian",
+   "Mazedonisch": "Macedonian",
+   "Niederländisch": "Dutch",
+   "Norwegisch": "Norwegian",
+   "Ostasiatische Sprachen": "East Asian languages",
+   "Polnisch": "Polish",
+   "Portugiesisch": "Portuguese",
+   "Rumänisch": "Romanian",
+   "Russisch": "Russian",
+   "Rätoromanisch": "Romansh",
+   "Schwedisch": "Swedish",
+   "Serbisch und Kroatisch": "Serbian and Croatian",
+   "Slowakisch": "Slovak",
+   "Slowenisch": "Slovenian",
+   "Spanisch": "Spanish",
+   "Tschechisch": "Czech",
+   "Türkisch": "Turkish",
+   "Uebrige slawische Sprachen": "Other Slavic languages",
+   "Ungarisch": "Hungarian",
+   "Westasiatische Sprachen": "West Asian languages",
+   "Übrige Sprachangaben": "Other languages",
+   "Übrige nordeuropäische Sprachen": "Other Northern European languages",
+   "Übrige osteuropäische Sprachen": "Other Eastern European languages",
+   "Übrige westeuropäische Sprachen": "Other Western European languages"
+  },
+  "religion": {
+   "Andere christliche Gemeinschaften": "Other Christian communities",
+   "Buddhistische Vereinigungen": "Buddhist associations",
+   "Christkatholische Kirche": "Christian Catholic Church (Old Catholic)",
+   "Christlich-orthodoxe Kirchen": "Christian Orthodox churches",
+   "Evangelisch-methodistische Kirche": "Evangelical Methodist Church",
+   "Evangelisch-reformierte Kirche": "Swiss Reformed Church (Protestant)",
+   "Hinduistische Vereinigungen": "Hindu associations",
+   "Islamische Gemeinschaften": "Islamic communities",
+   "Jüdische Glaubensgemeinschaft": "Jewish community",
+   "Keine Zugehörigkeit": "No religious affiliation",
+   "Neuapostolische Kirchen": "New Apostolic churches",
+   "Neupietistisch-evangelikale Gemeinden": "Neo-Pietist and Evangelical congregations",
+   "Ohne Angabe": "Not stated",
+   "Pfingstgemeinden": "Pentecostal congregations",
+   "Römisch-katholische Kirche": "Roman Catholic Church",
+   "Zeugen Jehovas": "Jehovah's Witnesses",
+   "Übrige Kirchen und Religionsgemeinschaften": "Other churches and religious communities",
+   "Übrige protestantische Kirchen und Gemeinschaften": "Other Protestant churches and communities"
   }
  },
  "uk/nomis_aps_nm17": {

@@ -1,0 +1,21 @@
+# CSO — Census of Population 2002 and 2006, tables by county (PxStat)
+
+- **API**: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/<table>/JSON-stat/2.0/en
+- **Tables**: B0436, B0442, B1206, B1105, C0501, C1307, C0905
+  (2002: nationality, birthplace, religion, ability to speak Irish; 2006: ethnic or cultural background, religion,
+  ability to speak Irish; by province, county or city).
+- **Download date**: 2026-12-03
+- **Licence**: CSO copyright policy, https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (CC BY 4.0). Source
+  to cite: Central Statistics Office, Census of Population 2002 / 2006. Raw files versioned.
+- **Reference dates**: census night 28 April 2002 and 23 April 2006. Nationality, birthplace and ethnicity:
+  population usually resident and present in the State; religion: whole population (de facto); ability to speak
+  Irish: population aged 3 years and over.
+- **Use**: older figures for the timeline (QUESTIONS.md Q84).
+- **Files**:
+  - `B0436.json` (13458 bytes, SHA-256 ff7fbc4554e87a7ed91e317f76c5c1e21d5c6716b13d68ebfb2e59bdfbe412e9)
+  - `B0442.json` (32062 bytes, SHA-256 329b0eddb01e222d06c747eedc9339ae0da02c54e0e66d1760159dc394105a1b)
+  - `B1206.json` (13205 bytes, SHA-256 46de4076302b46d36e1c100fa1e0991365a4ffd18c9d8d902a8e3edfaf9e2318)
+  - `B1105.json` (7517 bytes, SHA-256 da3e1d3c5f9bd7f214ff9e08a4813fb98ee70c54c903cb97736d2ffd3695a5b9)
+  - `C0501.json` (9622 bytes, SHA-256 589f3a0318d105296cde34faa6b1fca43ddc4934607b7c23a83021c0f6d73b55)
+  - `C1307.json` (13330 bytes, SHA-256 4674ca047729190a4c3c35e235306ebc574a62b66b817e422c23c348bc8dde0b)
+  - `C0905.json` (7488 bytes, SHA-256 3a0d948e3e9b81096116069e6590e7c649df8743dbf3beb579ab6497e439e0ca)

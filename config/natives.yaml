@@ -370,6 +370,21 @@ sources:
   portugal/ine_census2001_timeline:   # INE census 2001 definitive results (timeline, Q84), 12 Mar 2001
     citizenship_country: {native: ["Portuguesa", "Portuguesa e outra"]}
     country_of_birth: {native: ["Portuguesa"]}
+  eire/cso_census_timeline:   # 2002 and 2006 censuses by county (timeline, Q84)
+    citizenship_country: {native: ["Irish", "Irish-English", "Irish-American", "Irish-European", "Irish-Other"], neutral: ["Not stated", "No nationality"]}
+    country_of_birth: {native: ["Ireland"]}
+  osterreich/statistik_austria_vz2001_timeline:   # Volkszählung 2001 (timeline, Q84), 15 May 2001
+    citizenship_country: {native: ["Österreich"], neutral: ["Staatenlos, ungeklärt, unbekannt"]}
+  switzerland/bfs_vz2000_timeline:   # Federal census 2000 (timeline, Q84), 5 Dec 2000
+    citizenship: {native: ["Schweizer"]}
+  italia/istat_census2001_timeline:   # 2001 census, foreign residents by continent only (timeline, Q84)
+    foreign_citizenship_country: {foreign_only: true}
+  luxembourg/statec_census_timeline:   # 2001 and 2011 censuses, national (timeline, Q84)
+    citizenship_country: {native: ["Luxembourgish"], neutral: ["Not stated"]}
+    country_of_birth: {native: ["Luxembourg"]}
+  luxembourg/statec_communes:   # 2021 census by commune, broad groups (DF_B1625/DF_B1626)
+    citizenship_group: {native: ["Luxembourgeoise"], neutral: ["Indéterminée"]}
+    country_of_birth_group: {native: ["Luxembourg"], neutral: ["Indéterminé"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}

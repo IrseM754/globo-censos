@@ -1,0 +1,22 @@
+{
+ "citizenship_country": {
+  "Belgian": "Belgian",
+  "French": "French",
+  "German": "German",
+  "Italian": "Italian",
+  "Luxembourgish": "Luxembourgish",
+  "Not stated": "Not stated",
+  "Other foreign citizenship (not listed separately)": "Other foreign citizenship (not listed separately)",
+  "Portuguese": "Portuguese",
+  "Stateless": "Stateless"
+ },
+ "country_of_birth": {
+  "Belgium": "Belgium",
+  "France": "France",
+  "Germany": "Germany",
+  "Italy": "Italy",
+  "Luxembourg": "Luxembourg",
+  "Other foreign country of birth (not listed separately)": "Other foreign country of birth (not listed separately)",
+  "Portugal": "Portugal"
+ }
+}

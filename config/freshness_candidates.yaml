@@ -100,7 +100,14 @@ candidates:
     level: country, departments (NUTS 3), communes (French / foreign)
     status: done
     searched: INSEE census pages (RP 2023 released 20 October 2026, the newest RP); no register of the population by nationality exists in France
-  - {country: UK, modes: [birthplace, nationality], source: "ONS / NRS / NISRA annual estimates by country of birth and nationality", status: unknown}
+  - country: UK
+    modes: [birthplace, nationality]
+    source: "ONS Annual Population Survey via Nomis NM_17_5, variables 861-864 (white / ethnic minority x UK born / not UK born) and 881-884 (x UK national / not), Jul 2025-Jun 2026"
+    url: https://www.nomisweb.co.uk/datasets/apsnew
+    reference: 2026-06-30
+    level: local authorities of England, Wales and Scotland (Northern Ireland only as a country total; the 2021 census stays there)
+    status: done
+    searched: "2026-12-03: Nomis NM_17_5 date and variable codelists (latest Jul 2025-Jun 2026 already mapped; no other country-of-birth or nationality population shares; Northern Ireland only as a country total), ONS FOI-2025-2614 and FOI-2026-3628 (APS country/nationality estimates discontinued after YE Jun 2021; ad hoc 3063 UK-wide only; admin-based research 2021, not official statistics), NRS (APS series ends Jul 2020-Jun 2021), NISRA (Census 2021 newest by LGD)"
   - country: UK
     modes: [ethnicity]
     source: ONS Annual Population Survey via Nomis NM_17_5, ethnic group aged 16+ (6 groups), Jul 2025-Jun 2026
