@@ -9,7 +9,7 @@
 - **Variable**: total resident population, all ages (sheet "MYE2 - Persons", column "All ages"). Shown as the
   region's total population in the tooltip and panel (Phase 0c F2, QUESTIONS.md Q58.3), never mixed with the
   shares of the map modes.
-- **Geography**: local authorities (`UKLAD2023`) and ITL1 = English regions, Wales, Scotland, Northern Ireland
-  (`UKITL2021`), codes as published.
+- **Geography**: local authorities (`UKLAD2023`), ITL1 = English regions, Wales, Scotland, Northern Ireland
+  (`UKITL2021`) and the four countries (`UKCTRY2023` nation), codes as published.
 - **File**: `mye25tablesuk.xlsx` (1026940 bytes, SHA-256 8ae244e3341257ecccaee55f4973fe12f46afe6656ead6c1a9ed3f4f8585e40f).
 - **Reproduce**: `pipeline/download_ons_mye_population.py` → `data/processed/population/uk_ons_mye2025.csv`.

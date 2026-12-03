@@ -41,7 +41,7 @@ SOURCE_MD = {
 - **Licence**: public domain (U.S. Government Work).
 - **Reference year**: {year} (period 2020-2024, 5-year estimates).
 - **Why not the API**: `api.census.gov` recently started requiring a key; these files do not.
-- **Levels**: county (priority) and state, both inside each `.dat`; they are separated using `Geos{year}5YR.txt`.
+- **Levels**: county (priority), state and nation (`0100000US`), all inside each `.dat`; they are separated using `Geos{year}5YR.txt`.
 - **Files**: `acsdt5y{year}-<table>.dat` (data), `Geos{year}5YR.txt` (geographies),
   `ACS{year}5YR_Table_Shells.txt` (official variable labels).
 - **Use**: counties without a newer 1-year estimate (see `data/raw/eeuu/acs1_2025/`).
@@ -53,7 +53,8 @@ SOURCE_MD = {
 - **Download date**: {fecha}
 - **Licence**: public domain (U.S. Government Work).
 - **Reference year**: {year} (calendar year {year}, 1-year estimates; released September {next}).
-- **Coverage**: only geographies with 65,000 people or more (every state, the larger counties). Smaller counties keep
+- **Coverage**: only geographies with 65,000 people or more (the nation, every state, the larger counties; the United States record, GEO_ID `0100000US`, is the
+  50 states and DC, without Puerto Rico). Smaller counties keep
   the 5-year estimates 2020-2024 (`data/raw/eeuu/acs5_2024/`): the newest official figure of each region wins
   (QUESTIONS.md Q58), with its year and kind shown in the map.
 - **Files**: `acsdt1y{year}-<table>.dat` (data), `Geos{year}1YR.txt` (geographies),

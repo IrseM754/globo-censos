@@ -1393,3 +1393,38 @@ TLJ,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
 TLK,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
 TLL,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
 TLM,ITL1,UKITL2021,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,White,1670988.0,0.9915271586045415,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Irish Traveller,1710.0,0.0010146760127623694,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Mixed,3319.0,0.0019694208692153823,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Indian,1567.0,0.0009298229894728847,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Pakistani,666.0,0.00039518960497060703,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Bangladeshi,252.0,0.00014953120188077024,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Other Asian,194.0,0.00011511529033678344,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Black Caribbean,255.0,0.00015131133523649368,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Black African,494.0,0.0002931286259091289,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Other Black,387.0,0.0002296372028883257,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Chinese,4145.0,0.0024595509198245737,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,Other ethnic group,1290.0,0.0007654573429610857,uk/nisra_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Northern Ireland,1534268.0,0.9104005478063714,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,England,61609.0,0.03655741197092212,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Scotland,16772.0,0.009952132214064597,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Wales,3008.0,0.0017848803780053843,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Republic of Ireland,39051.0,0.023171995891452215,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Other EU countries,10355.0,0.0061444269661721255,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,Elsewhere,20204.0,0.011988604773012229,uk/nisra_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Catholic,678462.0,0.40258427893028226,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Presbyterian Church in Ireland,348742.0,0.20693575558056973,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Church of Ireland,257788.0,0.152965672501746,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Methodist Church in Ireland,59173.0,0.03511194368607467,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Other Christian (including Christian related),102221.0,0.06065567058513577,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,Other religions and philosophies,5028.0,0.002983503504192511,uk/nisra_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,No religion or religion not stated,233853.0,0.13876317521199905,uk/nisra_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,no data,,,uk/nisra_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,no data,,,uk/nisra_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,no data,,,uk/nisra_census2001_timeline

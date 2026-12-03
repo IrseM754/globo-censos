@@ -41,7 +41,7 @@ def test_valid(result):
 
 def test_geography(result):
     df, _ = result
-    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    d = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["level"] == "census_division")]
     n = d[d["variable"] == "mother_tongue"].groupby("year")["region_id"].nunique()
     assert n.to_dict() == {2001: 212, 2006: 239, 2011: 254, 2016: 276}
     changed = ca.transform.changed
@@ -60,3 +60,20 @@ def test_figures(result):
     assert _get(df, "2466", 2001, "ethnic_origin", "Canadian - Total responses")[0] == 745565
     assert labels["ethnic_origin"]["Canadian - Total responses"] == "Canadian"
     assert _get(df, "1217", 2011, "immigrant_place_of_birth", ca.NHS_REST)[0] == 225
+
+
+def test_province_and_country_levels(result):
+    df, _ = result
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    for level, n in (("province", 13), ("country", 1)):
+        part = d[d["level"] == level]
+        # every year and variable of the census divisions, for every province/territory and for Canada
+        assert (part.groupby(["year", "variable"])["region_id"].nunique() == n).all()
+        cd = d[d["level"] == "census_division"]
+        assert set(zip(part["year"], part["variable"])) == set(zip(cd["year"], cd["variable"]))
+    for key in ("2016", "2011c", "2006", "2001"):
+        assert not {r for r in ca.transform.changed[key] if len(r) == 2}   # provinces and Canada unchanged
+    # Figures as published for the geography, e.g. Quebec's and Canada's French mother tongue in 2006
+    mt = d[(d["variable"] == "mother_tongue") & (d["year"] == 2006)]
+    assert mt[mt["region_id"] == "24"].set_index("category")["share"].idxmax() == "French"
+    assert mt[mt["region_id"] == "01"].set_index("category")["share"].idxmax() == "English"

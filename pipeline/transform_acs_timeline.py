@@ -4,7 +4,8 @@ Reads   data/raw/eeuu/acs5_2024_timeline/<year>/
 Writes  data/processed/eeuu_acs5_2024_timeline.parquet
 
 Same tables, variables, leaves and shares as transform_acs.py (its transform_release is reused), for the 5-year
-releases 2007-2011, 2012-2016 and 2017-2021 (year = last year of the period), county and state levels:
+releases 2007-2011, 2012-2016 and 2017-2021 (year = last year of the period), county, state and nation levels (the
+nation = the published United States record, 50 states and DC, region_id `US`; never a sum of states):
   B03002 race and Hispanic origin, B04006 ancestry, B05012 + B05006 place of birth (whole population), C16001
   language spoken at home (2011: B16001, the release has no C16001; its level-1 rows, as for C16001), B05001
   citizenship status.
@@ -106,15 +107,18 @@ class Release:
             self.labels_all = shells(year)
             self.layout = seq_layout(year)
             # one folder per state; the geography file gives each (state, LOGRECNO) its GEOID, here only the state
-            # and county summaries of the whole unit (component 00). Old GEOIDs are "<sumlevel>00US<code>"; the newest
+            # and county summaries of the whole unit (component 00), plus the country-wide folder "us" for the
+            # nation record (summary level 010 -> GEO_ID 0100000US, the published national figure). Old GEOIDs are "<sumlevel>00US<code>"; the newest
             # release writes "<sumlevel>0000US<code>".
             self.states = sorted(d.name for d in (RAW / str(year)).iterdir() if d.is_dir())
             self.geo = {}
             for st in self.states:
                 g = pd.read_csv(RAW / str(year) / st / f"g{year}5{st}.csv", header=None, dtype=str,
                                 encoding="latin-1")
-                geo_col = next(c for c in g.columns if re.fullmatch(r"04000US\d{2}", str(g.at[0, c])))   # state row
-                g = g[g[2].isin(["040", "050"]) & (g[3] == "00")]
+                # first row: the state (state folders) or the United States (country-wide folder "us")
+                geo_col = next(c for c in g.columns if re.fullmatch(r"04000US\d{2}|01000US", str(g.at[0, c])))
+                # country-wide folder: only its nation record (its other summaries are not on the map's levels)
+                g = g[g[2].isin(["010"] if st == "us" else ["040", "050"]) & (g[3] == "00")]
                 self.geo[st] = dict(zip(g[4].astype(int), g[2] + "0000US" + g[geo_col].str.split("US").str[1]))
 
     def labels(self, table: str) -> dict[int, tuple[str, int]]:

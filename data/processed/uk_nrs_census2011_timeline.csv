@@ -4029,3 +4029,108 @@ TLJ,ITL1,UKITL2021,2011,language,language_at_home,no data,,,uk/nrs_census2011_ti
 TLK,ITL1,UKITL2021,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline
 TLL,ITL1,UKITL2021,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline
 TLN,ITL1,UKITL2021,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Scottish,4445678.0,0.8395353479234725,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Other British,417109.0,0.07876813152842192,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Irish,54090.0,0.010214520028031861,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Gypsy/Traveller,4212.0,0.0007954068840464078,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Polish,61201.0,0.01155738288473984,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,White: Other White,102117.0,0.019284084705167858,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,Mixed or multiple ethnic groups,19815.0,0.003741924835560202,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Asian, Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British",49381.0,0.009325258153156615,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Asian, Asian Scottish or Asian British: Indian, Indian Scottish or Indian British",32706.0,0.006176300462873175,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Asian, Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British",3788.0,0.0007153374351300553,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Asian, Asian Scottish or Asian British: Chinese, Chinese Scottish or Chinese British",33706.0,0.006365143502770233,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Asian, Asian Scottish or Asian British: Other Asian",21097.0,0.00398402161270823,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"African: African, African Scottish or African British",29186.0,0.005511572962435532,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,African: Other African,452.0,8.535705403347017e-05,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British",3430.0,0.0006477316268469085,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Caribbean or Black: Black, Black Scottish or Black British",2380.0,0.00044944643495499774,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,Caribbean or Black: Other Caribbean or Black,730.0,0.00013785541912485224,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,"Other ethnic groups: Arab, Arab Scottish or Arab British",9366.0,0.0017687039116758441,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,ethnicity,Other ethnic groups: Other ethnic group,4959.0,0.00093647263484951,uk/nrs_census2011_timeline
+W92000004,nation,UKCTRY2023,2011,culture,ethnicity,no data,,,uk/nrs_census2011_timeline
+N92000002,nation,UKCTRY2023,2011,culture,ethnicity,no data,,,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: United Kingdom: England,459486.0,0.08677073303013953,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: United Kingdom: Northern Ireland,36655.0,0.006922041627426657,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: United Kingdom: Scotland,4411884.0,0.8331535862331914,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: United Kingdom: Wales,17381.0,0.003282280876450763,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: United Kingdom: UK part not specified,713.0,0.00013464508744660228,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Channel Islands and Isle of Man,1662.0,0.0003138571323089102,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Republic of Ireland,22952.0,0.004334325451717272,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: France,7147.0,0.0013496612061442727,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Germany,22274.0,0.004206289870667067,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Greece,2380.0,0.00044944643495499774,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Italy,6048.0,0.0011421227052974062,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Netherlands,4117.0,0.0007774667952561873,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Spain,4908.0,0.0009268416398147601,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: EU Countries: Member countries in March 2001: Other member countries,9782.0,0.0018472626162730202,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Czech Republic,2245.0,0.00042395262456889493,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Hungary,2943.0,0.0005557650664170413,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Latvia,4475.0,0.0008450726035393341,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Lithuania,4287.0,0.0008095701120386872,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Poland,55231.0,0.010429989936554404,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Romania,2387.0,0.0004507683362342772,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Slovakia,2549.0,0.0004813609086976005,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Accession countries April 2001 to March 2011: Other accession countries,4137.0,0.0007812436560541285,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Non EU countries: Russia,2180.0,0.0004116778269755862,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Non EU countries: Turkey,2424.0,0.0004577555287104683,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Europe: Other Europe: Non EU countries: Other Non EU countries,8115.0,0.0015324612687646246,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: North Africa,5985.0,0.0011302255937838915,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: Central and Western Africa: Nigeria,9458.0,0.0017860774713463735,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: Central and Western Africa: Other Central and Western Africa,4919.0,0.0009289189132536277,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: South and Eastern Africa: Kenya,2743.0,0.0005179964584376298,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: South and Eastern Africa: South Africa,10607.0,0.002003058124188093,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: South and Eastern Africa: Zimbabwe,4666.0,0.0008811416241596721,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Africa: South and Eastern Africa: Other South and Eastern Africa,8364.0,0.0015794831856989922,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Middle East: Iran,2773.0,0.0005236617496345415,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Middle East: Iraq,2246.0,0.000424141467608792,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Middle East: Other Middle East,6574.0,0.0012414541442832584,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Eastern Asia: China,15338.0,0.0028964745459410736,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Eastern Asia: Hong Kong (Special Administrative Region of China),7586.0,0.0014325633006590812,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Eastern Asia: Other Eastern Asia,3021.0,0.0005704948235290119,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Southern Asia: Bangladesh,2231.0,0.0004213088220103361,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Southern Asia: India,23489.0,0.004435734164141993,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Southern Asia: Pakistan,20039.0,0.003784225676497143,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Southern Asia: Other Southern Asia,3743.0,0.0007068394983346877,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: South-East Asia: Malaysia,4721.0,0.0008915279913540103,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: South-East Asia: Philippines,4264.0,0.0008052267221210548,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: South-East Asia: Singapore,3039.0,0.0005738939982471589,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: South-East Asia: Other South-East Asia,4747.0,0.0008964379103913338,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Middle East and Asia: Central Asia,719.0,0.00013577814568598462,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: North America: Canada,9435.0,0.001781734081428741,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: North America: United States of America,15919.0,0.0030061923521212644,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: North America: Other North America,347.0,6.552853484427908e-05,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: Central America,933.0,0.000176190556223955,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: South America,4665.0,0.000880952781119775,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,The Americas and the Caribbean: The Caribbean,2054.0,0.0003878836039485569,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Antarctica and Oceania: Australia,8279.0,0.0015634315273077423,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Antarctica and Oceania: New Zealand,3632.0,0.0006858779209061143,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Antarctica and Oceania: Other Antarctica and Oceania,497.0,9.385499082883777e-05,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,culture,country_of_birth,Other,8.0,1.5107443191764632e-06,uk/nrs_census2011_timeline
+W92000004,nation,UKCTRY2023,2011,culture,country_of_birth,no data,,,uk/nrs_census2011_timeline
+N92000002,nation,UKCTRY2023,2011,culture,country_of_birth,no data,,,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Church of Scotland,1717871.0,0.3244079817909987,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Roman Catholic,841053.0,0.15882700523454021,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Other Christian,291275.0,0.05500525644601553,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Buddhist,12795.0,0.0024162466954828557,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Hindu,16379.0,0.003093060150473911,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Jewish,5887.0,0.0011117189758739798,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Muslim,76737.0,0.01449124835258053,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Sikh,9055.0,0.001709973726267859,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Other religion,15196.0,0.0028696588342756917,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,No religion,1941116.0,0.3665662462328174,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,religion,religion,Religion not stated,368039.0,0.06950160356067328,uk/nrs_census2011_timeline
+W92000004,nation,UKCTRY2023,2011,religion,religion,no data,,,uk/nrs_census2011_timeline
+N92000002,nation,UKCTRY2023,2011,religion,religion,no data,,,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,English only,4740547.0,0.9262095457739923,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,Gaelic,24974.0,0.00487942787955898,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,Scots,55817.0,0.010905542802648497,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,British Sign Language,12533.0,0.0024487014340719426,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,Polish,54186.0,0.01058687751588784,uk/nrs_census2011_timeline
+S92000003,nation,UKCTRY2023,2011,language,language_at_home,Other,230166.0,0.04496990459384048,uk/nrs_census2011_timeline
+W92000004,nation,UKCTRY2023,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline
+N92000002,nation,UKCTRY2023,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline
+E92000001,nation,UKCTRY2023,2011,culture,ethnicity,no data,,,uk/nrs_census2011_timeline
+E92000001,nation,UKCTRY2023,2011,culture,country_of_birth,no data,,,uk/nrs_census2011_timeline
+E92000001,nation,UKCTRY2023,2011,religion,religion,no data,,,uk/nrs_census2011_timeline
+E92000001,nation,UKCTRY2023,2011,language,language_at_home,no data,,,uk/nrs_census2011_timeline

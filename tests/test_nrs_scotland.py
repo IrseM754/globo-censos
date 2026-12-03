@@ -24,7 +24,8 @@ def test_every_council_area_and_scotland_have_data(df):
         v = d[d["variable"] == variable]
         assert v[v["level"] == "local_authority"]["region_id"].nunique() == 32
         assert set(v[v["level"] == "ITL1"]["region_id"]) == {"TLM"}
-        assert v["region_id"].str.match(r"^(S12\d{6}|TLM)$").all()
+        assert set(v[v["level"] == "nation"]["region_id"]) == {"S92000003"}
+        assert v["region_id"].str.match(r"^(S12\d{6}|TLM|S92000003)$").all()
 
 
 def test_partitions_add_up_to_one(df):
@@ -41,7 +42,7 @@ def test_no_subtotals_and_no_out_of_universe_category(df):
 
 
 def test_rest_of_uk_is_no_data(df):
-    other = df[~df["region_id"].str.match(r"^(S12\d{6}|TLM)$")]
+    other = df[~df["region_id"].str.match(r"^(S12\d{6}|TLM|S92000003)$")]
     assert len(other) and (other["category"] == schema.NO_DATA_CATEGORY).all()
 
 

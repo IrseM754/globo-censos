@@ -40,10 +40,10 @@ export interface WorldLevel {
  * priority level first, then the finer levels, then the coarser ones. Design decision, easy to change.
  */
 export const NEWEST_TIE_ORDER: Record<AreaId, string[]> = {
-  us: ["county", "state"],
-  canada: ["census_division"],
+  us: ["county", "state", "nation"],
+  canada: ["census_division", "province", "country"],
   europe: ["ADM1", "NUTS3", "LAU", "NUTS2", "NUTS0"],
-  uk: ["local_authority", "ITL1"],
+  uk: ["local_authority", "ITL1", "nation"],
 };
 
 /**
@@ -56,13 +56,13 @@ export const WORLD_LEVELS: WorldLevel[] = [
     id: "countries",
     label: "level.world.countries",
     priority: true,
-    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS0"], uk: ["ITL1"] },
+    layers: { us: ["nation"], canada: ["country"], europe: ["ADM1", "NUTS0"], uk: ["nation"] },
   },
   {
     id: "large_regions",
     label: "level.world.large_regions",
     priority: false,
-    layers: { us: ["state"], canada: ["census_division"], europe: ["ADM1", "NUTS2"], uk: ["ITL1"] },
+    layers: { us: ["state"], canada: ["province"], europe: ["ADM1", "NUTS2"], uk: ["ITL1"] },
   },
   {
     id: "regions",
@@ -82,10 +82,10 @@ export const WORLD_LEVELS: WorldLevel[] = [
     priority: false,
     newest: true,
     layers: {
-      us: ["state", "county"],
-      canada: ["census_division"],
+      us: ["nation", "state", "county"],
+      canada: ["country", "province", "census_division"],
       europe: ["ADM1", "NUTS0", "NUTS2", "NUTS3", "LAU"],
-      uk: ["ITL1", "local_authority"],
+      uk: ["nation", "ITL1", "local_authority"],
     },
   },
 ];

@@ -24,7 +24,7 @@ def _frames(pr_state_total: int = 30):
 def test_parse_takes_2025_estimates_and_puerto_rico_year_code():
     df = pep.parse(*_frames())
     got = {(r.level, r.region_id): r.population for r in df.itertuples()}
-    assert got == {("state", "06"): 100, ("state", "72"): 30, ("county", "06037"): 60,
+    assert got == {("nation", "US"): 999, ("state", "06"): 100, ("state", "72"): 30, ("county", "06037"): 60,
                    ("county", "72001"): 12, ("county", "72003"): 18}
     assert set(df["year"]) == {2025} and set(df["boundary_version"]) == {"CB2024"}
 

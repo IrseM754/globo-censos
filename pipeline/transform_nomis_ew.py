@@ -18,7 +18,9 @@ Geography:
     are published values (perturbed independently, so they differ by a few persons from the sum of the local
     authorities); the region -> ITL1 match is checked by name and by the local authority sums (< 0.1 %).
   Scotland and Northern Ireland (S12/N09 local authorities, TLM/TLN): not in this source -> 'no data'.
-  England and Wales / England (no UK country geometry) are not written.
+  Countries (TYPE499): England (E92000001) as published -> UKCTRY2023 / nation (QUESTIONS.md Q122, uk_nation.py);
+    Wales at the nation level re-codes the TLL rows (the same published W92000004 figures, checked equal to the
+    TYPE499 Wales row); Scotland and Northern Ireland -> 'no data'. England and Wales (K04000001) is not written.
 
 Writes data/processed/uk_ons_census2021_ew.parquet.
 """
@@ -32,6 +34,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/ons_census2021_ew"
 RAW = schema.RAW_DIR / "uk" / "ons_census2021_ew"
@@ -102,9 +105,10 @@ def transform() -> pd.DataFrame:
     lad_itl = dict(pd.read_csv(schema.BOUNDARIES_DIR / f"{LAD_VERSION}.itl2021.csv", dtype=str).values)
     itl_names = dict(zip(cat_itl["region_id"], cat_itl["name"]))
     ew_lads = {c for c in cat_lad["region_id"] if c[0] in "EW"}
-    rows = []
+    rows, england = [], []
     for table, (layer, variable) in TABLES.items():
         lad_df, reg_df = read(table, 424), read(table, 480)
+        england += published_england(table, 499, reg_df, layer, variable, YEAR, SOURCE_ID, read, leaves, partition)
         total, cats = leaves(list(dict.fromkeys(lad_df["category"])))
         if leaves(list(dict.fromkeys(reg_df["category"]))) != (total, cats):
             raise ValueError(f"{table}: categories differ between geography types")
@@ -126,7 +130,24 @@ def transform() -> pd.DataFrame:
             rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=layer,
                           variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
                           source_id=SOURCE_ID) for rid in ids if rid not in covered]
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df, pd.DataFrame(england, columns=schema.COLUMNS))],
+                     ignore_index=True)
+
+
+def published_england(table, geo, reg_df: pd.DataFrame, layer: str, variable: str, year: int, source_id: str,
+                      read_fn, leaves_fn, partition_fn) -> list[dict]:
+    """England rows from the Nomis "countries" geography (E92000001 as published). The Wales row of the same file
+    must equal the Wales row of the regions file (W92000004), which the nation level reuses via ITL1 TLL."""
+    df = read_fn(table, geo)
+    total, cats = leaves_fn(list(dict.fromkeys(df["category"])))
+    if (total, cats) != leaves_fn(list(dict.fromkeys(reg_df["category"]))):
+        raise ValueError(f"{table}: categories differ between regions and countries")
+    part = partition_fn(df, total, cats)
+    reg = partition_fn(reg_df, total, cats)
+    if uk_nation.ENGLAND not in part or part.get(uk_nation.WALES) != reg[uk_nation.WALES]:
+        raise ValueError(f"{table}: England missing or Wales differs between the countries and regions files")
+    return uk_nation.england_rows(*part[uk_nation.ENGLAND], layer, variable, year, source_id)
 
 
 def main() -> int:

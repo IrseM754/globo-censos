@@ -4484,6 +4484,11 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 54,state,CB2024,2025,culture,citizenship,Not a U.S. citizen,17454.0,0.009882529596913507,eeuu/acs1_2025
 55,state,CB2024,2025,culture,citizenship,Not a U.S. citizen,169576.0,0.028391436024756952,eeuu/acs1_2025
 56,state,CB2024,2025,culture,citizenship,Not a U.S. citizen,11701.0,0.019874208708915285,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,citizenship,"U.S. citizen, born in the United States",285294324.0,0.8347190242268748,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,citizenship,"U.S. citizen, born in Puerto Rico or U.S. Island Areas",2152171.0,0.00629685880848221,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,citizenship,"U.S. citizen, born abroad of American parent(s)",3929044.0,0.01149566429447947,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,citizenship,U.S. citizen by naturalization,27178573.0,0.07951953483112018,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,citizenship,Not a U.S. citizen,23230747.0,0.0679689178390433,eeuu/acs1_2025
 01001,county,CB2024,2024,culture,citizenship,"U.S. citizen, born in the United States",57286.0,0.9556107895307522,eeuu/acs5_2024
 01005,county,CB2024,2024,culture,citizenship,"U.S. citizen, born in the United States",23631.0,0.9589335713995861,eeuu/acs5_2024
 01007,county,CB2024,2024,culture,citizenship,"U.S. citizen, born in the United States",21483.0,0.9707636692272933,eeuu/acs5_2024

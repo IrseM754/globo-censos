@@ -28630,3 +28630,193 @@ S12000049,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/o
 S12000050,local_authority,UKLAD2023,2001,culture,country_of_birth,no data,,,uk/ons_census2001_timeline
 TLM,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/ons_census2001_timeline
 TLN,ITL1,UKITL2021,2001,culture,country_of_birth,no data,,,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,White: British,2786605.0,0.9598771651536211,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,White: Irish,17689.0,0.006093173296682667,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,White: Other,37211.0,0.012817743882800539,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Black Caribbean,5996.0,0.0020653890602583113,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Black African,2413.0,0.0008311847569051543,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Asian,5001.0,0.001722650215202104,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: Other,4251.0,0.0014643043520944099,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Indian,8261.0,0.0028455935668435474,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Pakistani,8287.0,0.002854549556764614,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Bangladeshi,5436.0,0.0018724908158045666,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Other,3464.0,0.0011932134264067364,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Black Caribbean,2597.0,0.000894565608654242,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Black African,3727.0,0.0012838067090698343,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Other,745.0,0.00025662355735364277,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Chinese/Other: Chinese,6267.0,0.0021587380321278914,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,ethnicity,Chinese/Other: Other,5135.0,0.0017688080094106786,uk/ons_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,culture,ethnicity,no data,,,uk/ons_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,ethnicity,no data,,,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Christian,2087242.0,0.7189737813395061,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Buddhist,5407.0,0.0018625014424310691,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Hindu,5439.0,0.0018735241992569973,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Jewish,2256.0,0.0007771043562279438,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Muslim,21739.0,0.007488240957464215,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Sikh,2015.0,0.0006940892188826714,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Other religion,6909.0,0.0023798820909480775,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,No religion,537935.0,0.18529770916111654,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,religion,religion,Religion not stated,234143.0,0.0806531672341664,uk/ons_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,religion,religion,no data,,,uk/ons_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,religion,religion,no data,,,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,England,589828.0,0.2031728316601133,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Scotland,24389.0,0.0084010630071114,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Northern Ireland,7851.0,0.0027043644950113413,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Wales,2188754.0,0.753940721680557,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,United Kingdom part not specified,772.0,0.00026592400842551973,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Republic of Ireland,12740.0,0.0043884350613226965,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Channel Islands,1285.0,0.0004426325787911825,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Austria,496.0,0.00017085273080188833,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Belgium,623.0,0.00021459929695479118,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Denmark,318.0,0.00010953864595766229,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Finland,258.0,8.887097690904676e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,France,1897.0,0.0006534428030870608,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Germany,10136.0,0.0034914582246127826,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Greece,1453.0,0.0005005020521273059,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Italy,3263.0,0.0011239767350938743,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Luxembourg,32.0,1.102275682592828e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Netherlands,1148.0,0.00039544140113017705,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Portugal,523.0,0.00018015318187376532,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Spain,1132.0,0.0003899300227172129,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Sweden,336.0,0.00011573894667224694,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Non EU countries in Western Europe,2005.0,0.0006906446073745687,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Albania,24.0,8.26706761944621e-06,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Czech Republic,219.0,7.543699202744667e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Romania,126.0,4.34021050020926e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Poland,1428.0,0.0004918905233570495,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Turkey,491.0,0.00016913042504783704,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Former Yugoslavia,463.0,0.00015948551282514979,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Baltic States,243.0,8.370405964689288e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other European Countries in former USSR,549.0,0.00018910917179483204,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Eastern Europe,491.0,0.00016913042504783704,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,North Africa,1548.0,0.0005332258614542805,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Democratic Republic of Congo,44.0,1.5156290635651384e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Nigeria,588.0,0.00020254315667643215,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Sierra Leone,77.0,2.6523508612389923e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Central and Western Africa,495.0,0.00017050826965107807,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Kenya,1203.0,0.00041438676442474127,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Somalia,825.0,0.00028418044941846347,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,South Africa,2999.0,0.001033038991279966,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Zimbabwe,778.0,0.0002679907753303813,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other South and Eastern Africa,2165.0,0.0007457583915042101,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Cyprus,1006.0,0.00034652791771512027,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Iran,580.0,0.00019978746746995008,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Iraq,888.0,0.0003058815019195098,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Middle East,1953.0,0.0006727326275324353,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,China,1258.0,0.0004333321277193055,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Hong Kong,2861.0,0.0009855033524681504,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Japan,955.0,0.00032896039902379707,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Malaysia,1355.0,0.0004667448593479006,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Singapore,1085.0,0.00037374034862913073,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Far East,2549.0,0.0008780314734153495,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Asian countries in former USSR,45.0,1.5500751786461643e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Afghanistan,27.0,9.300451071876986e-06,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Bangladesh,2983.0,0.0010275276128670018,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,India,5448.0,0.0018766243496142897,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Pakistan,3492.0,0.0012028583386294236,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Sri Lanka,598.0,0.00020598776818453473,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other South Asia,221.0,7.612591432906718e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Canada,2144.0,0.0007385247073371947,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,United States of America,2718.0,0.0009362454079022833,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Jamaica,700.0,0.00024112280556718113,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Caribbean and West Indies,962.0,0.0003313716270794689,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other North America,213.0,7.337022512258511e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,South America,919.0,0.00031655979759462777,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Australia,2335.0,0.0008043167871419542,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,New Zealand,959.0,0.00033033824362703815,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other Oceania,121.0,4.167979924804131e-05,uk/ons_census2001_timeline
+W92000004,nation,UKCTRY2023,2001,culture,country_of_birth,Other,715.0,0.000246289722829335,uk/ons_census2001_timeline
+S92000003,nation,UKCTRY2023,2001,culture,country_of_birth,no data,,,uk/ons_census2001_timeline
+N92000002,nation,UKCTRY2023,2001,culture,country_of_birth,no data,,,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,White: British,42747136.0,0.8699257823207068,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,White: Irish,624115.0,0.012701055098359991,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,White: Other,1308110.0,0.026620698404485853,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Black Caribbean,231424.0,0.004709595146860535,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Black African,76498.0,0.0015567728910767127,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: White and Asian,184014.0,0.003744777729856862,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Mixed: Other,151437.0,0.003081819345682033,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Indian,1028546.0,0.0209314299723573,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Pakistani,706539.0,0.014378425078936045,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Bangladeshi,275394.0,0.005604406828481533,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Asian/Asian British: Other,237810.0,0.004839553468416862,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Black Caribbean,561246.0,0.011421639232728186,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Black African,475938.0,0.009685578397255727,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Black/Black British: Other,95324.0,0.0019398914882610863,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Chinese/Other: Chinese,220681.0,0.004490969677320976,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,ethnicity,Chinese/Other: Other,214619.0,0.004367604919213483,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Christian,35251244.0,0.7173805986552672,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Buddhist,139046.0,0.0028296562447731,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Hindu,546982.0,0.011131359636943745,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Jewish,257671.0,0.0052437348377294525,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Muslim,1524887.0,0.031032219712349284,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Sikh,327343.0,0.006661595185282287,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Other religion,143811.0,0.0029266263985807885,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,No religion,7171332.0,0.14594022393410214,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,religion,religion,Religion not stated,3776515.0,0.07685398539497205,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,England,42968596.0,0.8744326050410113,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Scotland,794577.0,0.016170042791616268,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Northern Ireland,215124.0,0.004377881923971695,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Wales,609711.0,0.01240792643194951,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,United Kingdom part not specified,6809.0,0.00013856658494785926,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Republic of Ireland,460287.0,0.009367072651769025,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Channel Islands,27550.0,0.0005606563981955533,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Austria,18076.0,0.00036785571883059243,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Belgium,19795.0,0.0004028382360174584,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Denmark,16932.0,0.0003445747417149586,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Finland,10376.0,0.00021115683439844142,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,France,87562.0,0.0017819308725516893,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Germany,233418.0,0.004750174052777121,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Greece,31771.0,0.0006465558775706325,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Italy,98757.0,0.0020097547701124594,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Luxembourg,1078.0,2.1937843820501144e-05,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Netherlands,35637.0,0.0007252309278582553,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Portugal,35344.0,0.0007192682300480449,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Spain,50431.0,0.0010262962910127023,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Sweden,20884.0,0.0004249999353871483,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Non EU countries in Western Europe,66462.0,0.001352535228198652,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Albania,2214.0,4.505601690036134e-05,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Czech Republic,11619.0,0.00023645251145677437,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Romania,7077.0,0.00014402052014627698,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Poland,56679.0,0.0011534462429519336,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Turkey,52402.0,0.0010664071353264388,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Former Yugoslavia,45997.0,0.0009360621541851494,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Baltic States,10070.0,0.0002049295800300988,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other European Countries in former USSR,27250.0,0.0005545512468540409,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Eastern Europe,22592.0,0.00045975859702482546,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,North Africa,67167.0,0.0013668823338512063,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Democratic Republic of Congo,8399.0,0.00017092388705787487,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Nigeria,86370.0,0.0017576730712214135,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Sierra Leone,16843.0,0.00034276354681697657,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Central and Western Africa,84745.0,0.0017246035014548881,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Kenya,126119.0,0.002566585273467332,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Somalia,42548.0,0.0008658732642622288,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,South Africa,129302.0,0.002631360929200778,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Zimbabwe,46379.0,0.0009438360468933418,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other South and Eastern Africa,190346.0,0.003873637124171717,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Cyprus,74757.0,0.0015213426627914692,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Iran,40187.0,0.0008178257232045264,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Iraq,29927.0,0.0006090295473248031,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Middle East,66427.0,0.0013518229605421423,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,China,47201.0,0.0009605641615690857,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Hong Kong,84770.0,0.0017251122640666808,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Japan,35322.0,0.0007188205189496673,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Malaysia,45059.0,0.0009169733809906874,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Singapore,36327.0,0.0007392727759437338,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Far East,111925.0,0.0022777302129959095,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Asian countries in former USSR,3203.0,6.518266582288049e-05,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Afghanistan,14481.0,0.00029469565525480244,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Bangladesh,150057.0,0.003053735649511076,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,India,450493.0,0.009167759810973118,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Pakistan,304706.0,0.006200920815556235,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Sri Lanka,66330.0,0.0013498489616083867,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other South Asia,5826.0,0.00011856203905217037,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Canada,59356.0,0.0012079245434226955,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,United States of America,141198.0,0.0028734505303962157,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Jamaica,145234.0,0.002955585166444029,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Caribbean and West Indies,106280.0,0.0021628516152531183,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other North America,8190.0,0.0001666706316232879,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,South America,72867.0,0.0014828802093399414,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Australia,96437.0,0.0019625415997380972,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,New Zealand,53466.0,0.001088060072084336,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other Oceania,5169.0,0.00010519175761425826,uk/ons_census2001_timeline
+E92000001,nation,UKCTRY2023,2001,culture,country_of_birth,Other,40341.0,0.0008209597008931694,uk/ons_census2001_timeline

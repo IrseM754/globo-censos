@@ -33,6 +33,8 @@ def test_foreign_only_regions_have_a_population():
             continue
         props = [f["properties"] for f in json.loads(gj.read_text(encoding="utf-8"))["features"]]
         for mf in folder.glob("*.json"):
+            if mf.name.endswith(".history.json"):   # older years (timeline Q84): not one row per feature
+                continue
             m = json.loads(mf.read_text(encoding="utf-8"))
             v2 = m.get("v") == 2
             for i, row in enumerate(m["rows"]):

@@ -81,20 +81,20 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BY | Language | **main** | `mother_tongue` | 2019 | census | oblast (7) | `belarus/belstat_census2019` |
 | BY | Language | *variant* | `language_at_home` | 2009 | census | oblast (7) | `belarus/belstat_census2009_timeline` |
 | BY | Language | *variant* | `language_at_home` | 2019 | census | oblast (7) | `belarus/belstat_census2019` |
-| CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Ethnicity | **main** | `ethnic_origin` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Ethnicity | **main** | `ethnic_origin` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Ethnicity | *variant* | `visible_minority` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Ethnicity | *variant* | `visible_minority` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Nationality | **main** | `citizenship` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Nationality | **main** | `citizenship` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Language | **main** | `mother_tongue` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Language | **main** | `mother_tongue` | 2001–2016 | census | census_division (276) | `canada/census_timeline` |
-| CA | Religion | **main** | `religion` | 2021 | census | census_division (293) | `canada/census2021_profile` |
-| CA | Religion | **main** | `religion` | 2001–2011 | census | census_division (254) | `canada/census_timeline` |
+| CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Ethnicity | **main** | `ethnic_origin` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Ethnicity | **main** | `ethnic_origin` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Ethnicity | *variant* | `visible_minority` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Ethnicity | *variant* | `visible_minority` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Nationality | **main** | `citizenship` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Nationality | **main** | `citizenship` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Language | **main** | `mother_tongue` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Language | **main** | `mother_tongue` | 2001–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
+| CA | Religion | **main** | `religion` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
+| CA | Religion | **main** | `religion` | 2001–2011 | census | census_division (254), country (1), province (13) | `canada/census_timeline` |
 | CH | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop` |
 | CH | Country of birth | **main** | `country_of_birth` | 2011–2021 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop_timeline` |
 | CH | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `europa/eurostat_cens_21cob_r3` |
@@ -519,68 +519,68 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SK | Religion | **main** | `religion` | 2001–2011 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census_timeline` |
 | SM | Nationality | **main** | `citizenship_country` | 2026 | population register, Sep | country (1) | `san_marino/statistica_cittadinanza` |
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
-| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2001_timeline` |
-| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2011_timeline` |
-| UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (18) | `uk/nrs_census2001_timeline` |
-| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (28) | `uk/nrs_census2011_timeline` |
-| UK | Country of birth | **main** | `country_of_birth` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (10), local_authority (312) | `uk/ons_census2001_timeline` |
-| UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
-| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2021` |
+| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (18), nation (1) | `uk/nrs_census2001_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (28), nation (1) | `uk/nrs_census2011_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2022 | census | ITL1 (1), local_authority (32), nation (1) | `uk/nrs_census2022` |
+| UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (10), local_authority (312), nation (2) | `uk/ons_census2001_timeline` |
+| UK | Country of birth | **main** | `country_of_birth` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
+| UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
 | UK | Country of birth | *variant* | `country_of_birth_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
 | UK | Ethnicity | **main** | `ethnicity_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2001_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2011_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (1), local_authority (18) | `uk/nrs_census2001_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (1), local_authority (28) | `uk/nrs_census2011_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (10), local_authority (312) | `uk/ons_census2001_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
-| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
-| UK | Ethnicity | *variant* | `ethnicity_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
-| UK | Ethnicity | *variant* | `ethnicity_pupils` | 2025 | pupil census, Sep , pupils only | ITL1 (1), local_authority (32) | `uk/sg_pupil_census` |
-| UK | Nationality | **main** | `passports_held` | 2011 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2011_timeline` |
-| UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Nationality | **main** | `passports_held` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2021` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (1), local_authority (18), nation (1) | `uk/nrs_census2001_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (1), local_authority (28), nation (1) | `uk/nrs_census2011_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2022 | census | ITL1 (1), local_authority (32), nation (1) | `uk/nrs_census2022` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2001 | census | ITL1 (10), local_authority (312), nation (2) | `uk/ons_census2001_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
+| UK | Ethnicity | *variant* | `ethnicity` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
+| UK | Ethnicity | *variant* | `ethnicity_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132), nation (1) | `uk/dfe_spc` |
+| UK | Ethnicity | *variant* | `ethnicity_pupils` | 2025 | pupil census, Sep , pupils only | ITL1 (1), local_authority (32), nation (1) | `uk/sg_pupil_census` |
+| UK | Nationality | **main** | `passports_held` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
+| UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2021` |
+| UK | Nationality | **main** | `passports_held` | 2022 | census | ITL1 (1), local_authority (32), nation (1) | `uk/nrs_census2022` |
+| UK | Nationality | **main** | `passports_held` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
 | UK | Nationality | *variant* | `citizenship_aps` | 2026 | Annual Population Survey, Jul 2025 to Jun 2026 | local_authority (348) | `uk/nomis_aps_nm17` |
-| UK | Language | **main** | `main_language` | 2011 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2011_timeline` |
-| UK | Language | **main** | `main_language` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Language | **main** | `main_language` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Language | **main** | `main_language` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
-| UK | Language | **main** | `main_language` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
-| UK | Language | *variant* | `first_language_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132) | `uk/dfe_spc` |
-| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2001_timeline` |
-| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2011_timeline` |
-| UK | Religion | **main** | `religion` | 2021 | census | ITL1 (1), local_authority (11) | `uk/nisra_census2021` |
-| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (1), local_authority (18) | `uk/nrs_census2001_timeline` |
-| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (1), local_authority (28) | `uk/nrs_census2011_timeline` |
-| UK | Religion | **main** | `religion` | 2022 | census | ITL1 (1), local_authority (32) | `uk/nrs_census2022` |
-| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (10), local_authority (312) | `uk/ons_census2001_timeline` |
-| UK | Religion | **main** | `religion` | 2021 | census | ITL1 (10), local_authority (318) | `uk/ons_census2021_ew` |
-| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (10), local_authority (307) | `uk/ons_census2021_ew_timeline` |
-| UK | — (not in any mode) |  | `language_at_home` | 2011 | census | ITL1 (1), local_authority (28) | `uk/nrs_census2011_timeline` |
-| US | Country of birth | **main** | `nativity_place_of_birth` | 2025 | ACS 1-year estimates | county (18), state (27) | `eeuu/acs1_2025` |
+| UK | Language | **main** | `main_language` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
+| UK | Language | **main** | `main_language` | 2021 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2021` |
+| UK | Language | **main** | `main_language` | 2022 | census | ITL1 (1), local_authority (32), nation (1) | `uk/nrs_census2022` |
+| UK | Language | **main** | `main_language` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
+| UK | Language | **main** | `main_language` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
+| UK | Language | *variant* | `first_language_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (132), nation (1) | `uk/dfe_spc` |
+| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
+| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
+| UK | Religion | **main** | `religion` | 2021 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2021` |
+| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (1), local_authority (18), nation (1) | `uk/nrs_census2001_timeline` |
+| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (1), local_authority (28), nation (1) | `uk/nrs_census2011_timeline` |
+| UK | Religion | **main** | `religion` | 2022 | census | ITL1 (1), local_authority (32), nation (1) | `uk/nrs_census2022` |
+| UK | Religion | **main** | `religion` | 2001 | census | ITL1 (10), local_authority (312), nation (2) | `uk/ons_census2001_timeline` |
+| UK | Religion | **main** | `religion` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
+| UK | Religion | **main** | `religion` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
+| UK | — (not in any mode) |  | `language_at_home` | 2011 | census | ITL1 (1), local_authority (28), nation (1) | `uk/nrs_census2011_timeline` |
+| US | Country of birth | **main** | `nativity_place_of_birth` | 2025 | ACS 1-year estimates | county (18), nation (1), state (27) | `eeuu/acs1_2025` |
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2024 | ACS 5-year estimates | county (3126), state (24) | `eeuu/acs5_2024` |
-| US | Country of birth | **main** | `nativity_place_of_birth` | 2011–2021 | ACS 5-year estimates, the five years to | county (3135), state (51) | `eeuu/acs5_2024_timeline` |
-| US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2025 | ACS 1-year estimates | county (18), state (27) | `eeuu/acs1_2025` |
+| US | Country of birth | **main** | `nativity_place_of_birth` | 2011–2021 | ACS 5-year estimates, the five years to | county (3135), nation (1), state (51) | `eeuu/acs5_2024_timeline` |
+| US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2025 | ACS 1-year estimates | county (18), nation (1), state (27) | `eeuu/acs1_2025` |
 | US | Country of birth | *variant* | `foreign_born_place_of_birth` | 2024 | ACS 5-year estimates | county (3111), state (24) | `eeuu/acs5_2024` |
-| US | Ethnicity | **main** | `ancestry` | 2025 | ACS 1-year estimates | county (73), state (42) | `eeuu/acs1_2025` |
+| US | Ethnicity | **main** | `ancestry` | 2025 | ACS 1-year estimates | county (73), nation (1), state (42) | `eeuu/acs1_2025` |
 | US | Ethnicity | **main** | `ancestry` | 2024 | ACS 5-year estimates | county (3149), state (10) | `eeuu/acs5_2024` |
-| US | Ethnicity | **main** | `ancestry` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), state (52) | `eeuu/acs5_2024_timeline` |
-| US | Ethnicity | *variant* | `race_hispanic_origin` | 2025 | ACS 1-year estimates | county (689), state (52) | `eeuu/acs1_2025` |
+| US | Ethnicity | **main** | `ancestry` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), nation (1), state (52) | `eeuu/acs5_2024_timeline` |
+| US | Ethnicity | *variant* | `race_hispanic_origin` | 2025 | ACS 1-year estimates | county (689), nation (1), state (52) | `eeuu/acs1_2025` |
 | US | Ethnicity | *variant* | `race_hispanic_origin` | 2024 | ACS 5-year estimates | county (2533) | `eeuu/acs5_2024` |
-| US | Ethnicity | *variant* | `race_hispanic_origin` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), state (52) | `eeuu/acs5_2024_timeline` |
-| US | Ethnicity | *variant* | `race_hispanic_origin` | 2000–2010 | decennial census, 1 April | county (3207), state (52) | `eeuu/census_decennial_timeline` |
-| US | Nationality | **main** | `citizenship` | 2025 | ACS 1-year estimates | county (846), state (51) | `eeuu/acs1_2025` |
+| US | Ethnicity | *variant* | `race_hispanic_origin` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), nation (1), state (52) | `eeuu/acs5_2024_timeline` |
+| US | Ethnicity | *variant* | `race_hispanic_origin` | 2000–2010 | decennial census, 1 April | county (3207), nation (1), state (52) | `eeuu/census_decennial_timeline` |
+| US | Nationality | **main** | `citizenship` | 2025 | ACS 1-year estimates | county (846), nation (1), state (51) | `eeuu/acs1_2025` |
 | US | Nationality | **main** | `citizenship` | 2024 | ACS 5-year estimates | county (2298) | `eeuu/acs5_2024` |
-| US | Nationality | **main** | `citizenship` | 2011–2021 | ACS 5-year estimates, the five years to | county (3135), state (51) | `eeuu/acs5_2024_timeline` |
-| US | Language | **main** | `language_at_home` | 2025 | ACS 1-year estimates | county (258), state (50) | `eeuu/acs1_2025` |
+| US | Nationality | **main** | `citizenship` | 2011–2021 | ACS 5-year estimates, the five years to | county (3135), nation (1), state (51) | `eeuu/acs5_2024_timeline` |
+| US | Language | **main** | `language_at_home` | 2025 | ACS 1-year estimates | county (258), nation (1), state (50) | `eeuu/acs1_2025` |
 | US | Language | **main** | `language_at_home` | 2024 | ACS 5-year estimates | county (2964), state (2) | `eeuu/acs5_2024` |
-| US | Language | **main** | `language_at_home` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), state (52) | `eeuu/acs5_2024_timeline` |
-| US | Religion | **main** | `religious_adherents` | 2020 | U.S. Religion Census | county (3132), state (51) | `eeuu/asarb_usrc2020` |
+| US | Language | **main** | `language_at_home` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), nation (1), state (52) | `eeuu/acs5_2024_timeline` |
+| US | Religion | **main** | `religious_adherents` | 2020 | U.S. Religion Census | county (3132), nation (1), state (51) | `eeuu/asarb_usrc2020` |
 | XK | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |
 | XK | Country of birth | **main** | `place_of_birth` | 2024 | census | NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38) | `kosovo/kas_census2024` |
 | XK | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |

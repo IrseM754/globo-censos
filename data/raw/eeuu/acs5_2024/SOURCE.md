@@ -6,6 +6,6 @@
 - **Licence**: public domain (U.S. Government Work).
 - **Reference year**: 2024 (period 2020-2024, 5-year estimates).
 - **Why not the API**: `api.census.gov` recently started requiring a key; these files do not.
-- **Levels**: county (priority) and state, both inside each `.dat`; they are separated using `Geos20245YR.txt`.
+- **Levels**: county (priority), state and nation (`0100000US`), all inside each `.dat`; they are separated using `Geos20245YR.txt`.
 - **Files**: `acsdt5y2024-<table>.dat` (data), `Geos20245YR.txt` (geographies),
   `ACS20245YR_Table_Shells.txt` (official variable labels).

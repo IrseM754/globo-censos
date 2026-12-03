@@ -8,7 +8,11 @@ Reads   data/raw/canada/census_timeline/ (download_statcan_census_timeline.py; s
           94-581-XCB2006001.ZIP           2006 Census profile, Canada/PR/CD/CSD (SDMX 2.0 generic XML, 3.6 GB unpacked;
                                           streamed from the zip, only the census divisions are kept)
           95F0495XCB2001001.ZIP           2001 Census profile, Canada/PR/CD/CSD (SDMX 2.0 generic XML, 3.0 GB unpacked)
-        data/raw/canada/census2021_profile/98-401-X2021004_eng_CSV.zip (only "Population, 2016", for the geography check)
+          98-401-X2016059_eng_CSV.zip     Census Profile 2016, Canada, provinces and territories (same layout as 060)
+          98-316-XWE2011001-101_CSV.zip   Census Profile 2011, Canada, provinces and territories
+          99-004-XWE2011001-101_CSV.zip   NHS Profile 2011, Canada, provinces and territories
+        data/raw/canada/census2021_profile/98-401-X2021004_eng_CSV.zip and 98-401-X2021001_eng_CSV.zip
+          (only "Population, 2016", for the geography check)
 Writes  data/processed/canada_statcan_census_timeline.parquet (as CSV ~23 MB) and the .labels_en.json sidecar
 
 Map modes = the variables of the 2021 source (transform_statcan_profile2021.py), same partition rules:
@@ -47,6 +51,11 @@ with many reserves, while their other sample variables are published), and so do
 are all 0 (a small total rounded away, e.g. 35 immigrants in Division No. 3,
 NL, 2011 NHS): both listed in `zero_total`.
 
+Levels: census_division (4-digit CDUID), province (2-digit PRUID, provinces and territories) and country (Canada,
+code 01). Each geography carries the figures StatCan published for it: the provinces and Canada come from the
+Canada/provinces/territories profiles (2016, 2011) or from the Canada/PR/CD/CSD SDMX files (2006, 2001), never from
+sums of census divisions. Their characteristics are checked to be identical to the census-division files.
+
 Geography: data are published on the census divisions of each census. A division is used for an older year only if
 its 4-digit code exists in every later census up to 2021 AND, at each step, the next census republished the earlier
 census population on its own boundaries with exactly the same figure ("Population, 2016" in the 2021 profile =
@@ -54,7 +63,9 @@ census population on its own boundaries with exactly the same figure ("Populatio
 own; "Population, 2001" of 2006 = 2001's own). StatCan adjusts those prior counts for every boundary change, so an
 identical count means no population moved between divisions. Every other division of CA2021 gets 'no data' for that
 year (the list is returned in `changed`). Land areas are not compared: StatCan recomputes them every census (e.g.
-Division No. 1, NL: 9,218.54 km2 in 2011, 9,104.58 km2 in 2021, with an identical population).
+Division No. 1, NL: 9,218.54 km2 in 2011, 9,104.58 km2 in 2021, with an identical population). The same check is
+applied to the provinces, territories and Canada (their boundaries have not changed since Nunavut was created in 1999,
+and every republished count matches).
 """
 from __future__ import annotations
 
@@ -78,6 +89,8 @@ OUT = schema.PROCESSED_DIR / "canada_statcan_census_timeline.parquet"   # parque
 LABELS_OUT = schema.PROCESSED_DIR / "canada_statcan_census_timeline.labels_en.json"
 VERSION = "CA2021"
 LEVEL = "census_division"
+LEVELS = ("census_division", "province", "country")
+COUNTRY_ID = "01"   # Canada in the profiles (ALT_GEO_CODE / GEO_CODE); CA2021_country.regions.csv
 FILES = {
     "2016": "98-401-X2016060_eng_CSV.zip",
     "2011c": "98-316-XWE2011001-701_CSV.zip",
@@ -85,6 +98,13 @@ FILES = {
     "2006": "94-581-XCB2006001.ZIP",
     "2001": "95F0495XCB2001001.ZIP",
 }
+# Canada, provinces and territories (levels country and province); 2006 and 2001 are in the SDMX files above.
+FILES_PR = {
+    "2016": "98-401-X2016059_eng_CSV.zip",
+    "2011c": "98-316-XWE2011001-101_CSV.zip",
+    "2011n": "99-004-XWE2011001-101_CSV.zip",
+}
+RAW_2021_PR = schema.RAW_DIR / "canada" / "census2021_profile" / "98-401-X2021001_eng_CSV.zip"
 RELIGION_REST_2001 = "Other religions (total minus the selected religions published)"
 # 2011 NHS: small estimates are published as 0, so the items can fall well short of the published total (e.g. 1,565
 # of 1,790 immigrants in Antigonish, 1217). The shortfall is shown as this residual (a difference of two published
@@ -216,12 +236,16 @@ def _indent(raw: str) -> tuple[str, int]:
 
 def read_2016(path: Path) -> Profile:
     with zipfile.ZipFile(path) as z:
+        names_ = z.namelist()
+        meta_name = [n for n in names_ if n.endswith("_English_meta.txt")][0]
+        data_name = [n for n in names_ if n.endswith("_English_CSV_data.csv")][0]
         # 2016 files are UTF-8 with a byte-order mark (2011 and 2021 are Latin-1)
-        meta = z.read("98-401-X2016060_English_meta.txt").decode("utf-8-sig")
-        with z.open("98-401-X2016060_English_CSV_data.csv") as f:
+        meta = z.read(meta_name).decode("utf-8-sig")
+        with z.open(data_name) as f:
             df = pd.read_csv(f, encoding="utf-8-sig", dtype=str, keep_default_na=False)
-    mid = "Member ID: Profile of Census Divisions (2247)"
-    name = "DIM: Profile of Census Divisions (2247)"
+    # "... Profile of Census Divisions (2247)" or "... Profile of Canada, Provinces and Territories (2247)"
+    mid = [c for c in df.columns if c.startswith("Member ID: Profile of ")][0]
+    name = [c for c in df.columns if c.startswith("DIM: Profile of ")][0]
     total = "Dim: Sex (3): Member ID: [1]: Total - Sex"
     # Hierarchy: the metadata lists every characteristic as "<id>. <indent><name> (<footnotes>)".
     chars, seen = [], set()
@@ -244,13 +268,16 @@ def read_2016(path: Path) -> Profile:
     return Profile(chars, values)
 
 
-def read_2011(path: Path) -> Profile:
+def read_2011(path: Path, level_code: str = "701", geo_digits: int = 4) -> Profile:
+    """level_code 701 = census divisions (4-digit codes), 101 = Canada, provinces and territories (2 digits)."""
     with zipfile.ZipFile(path) as z:
-        member = [n for n in z.namelist() if re.search(r"-701\.csv$", n, re.I)][0]
+        member = [n for n in z.namelist() if re.search(rf"-{level_code}\.csv$", n, re.I)][0]
         with z.open(member) as f:
             df = pd.read_csv(f, encoding="latin-1", dtype=str, keep_default_na=False, skiprows=1)
     geo = df.columns[0]
-    df = df[df[geo].str.fullmatch(r"\d{4}")]
+    df = df[df[geo].str.fullmatch(rf"\d{{{geo_digits}}}")]
+    # The 2011 NHS Canada/provinces file has one empty row (no topic, no characteristic) after Newfoundland's block.
+    df = df[(df["Topic"].str.strip() != "") | (df["Characteristic"].str.strip() != "")]
     chars, values, ref = None, {}, None
     for cd, g in df.groupby(geo, sort=False):
         labs = [(t, *_indent(c)) for t, c in zip(g["Topic"], g["Characteristic"])]
@@ -265,7 +292,8 @@ def read_2011(path: Path) -> Profile:
 
 
 def read_sdmx(path: Path) -> Profile:
-    """SDMX 2.0 generic XML (2006, 2001), streamed; only 4-digit GEO codes (census divisions) are kept."""
+    """SDMX 2.0 generic XML (2006, 2001), streamed; only Canada (01), the provinces/territories (2-digit codes) and the
+    census divisions (4 digits) are kept, not the census subdivisions."""
     with zipfile.ZipFile(path) as z:
         names = z.namelist()
         struct = [n for n in names if n.startswith("Structure_")][0]
@@ -284,7 +312,7 @@ def read_sdmx(path: Path) -> Profile:
         with z.open(data) as f:
             for line in io.TextIOWrapper(f, encoding="utf-8-sig"):
                 if "</generic:Series>" in line:
-                    if geo is not None and len(geo) == 4:
+                    if geo is not None and len(geo) in (2, 4):
                         values.setdefault(geo, {})[int(dim)] = None if status else float(val)
                     geo = dim = val = None
                     status = False
@@ -303,27 +331,58 @@ def read_sdmx(path: Path) -> Profile:
     return Profile(sorted(chars), values)
 
 
-def read_2021_pop2016(path: Path = RAW_2021) -> dict[str, float]:
-    with zipfile.ZipFile(path) as z, z.open("98-401-X2021004_English_CSV_data.csv") as f:
-        df = pd.read_csv(f, encoding="latin-1", dtype=str, keep_default_na=False,
-                         usecols=["ALT_GEO_CODE", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME", "C1_COUNT_TOTAL"])
-    d = df[df["CHARACTERISTIC_ID"] == "2"]
-    if set(d["CHARACTERISTIC_NAME"]) != {"Population, 2016"}:
-        raise ValueError("2021 profile: characteristic 2 is not 'Population, 2016'")
-    return {cd: float(v) for cd, v in zip(d["ALT_GEO_CODE"], d["C1_COUNT_TOTAL"])}
+def read_2021_pop2016(paths: tuple[Path, ...] = (RAW_2021, RAW_2021_PR)) -> dict[str, float]:
+    out: dict[str, float] = {}
+    for path in paths:
+        with zipfile.ZipFile(path) as z:
+            member = [n for n in z.namelist() if n.endswith("_English_CSV_data.csv")][0]
+            with z.open(member) as f:
+                df = pd.read_csv(f, encoding="latin-1", dtype=str, keep_default_na=False,
+                                 usecols=["ALT_GEO_CODE", "CHARACTERISTIC_ID", "CHARACTERISTIC_NAME", "C1_COUNT_TOTAL"])
+        d = df[df["CHARACTERISTIC_ID"] == "2"]
+        if set(d["CHARACTERISTIC_NAME"]) != {"Population, 2016"}:
+            raise ValueError(f"{path.name}: characteristic 2 is not 'Population, 2016'")
+        out.update({cd: float(v) for cd, v in zip(d["ALT_GEO_CODE"], d["C1_COUNT_TOTAL"])})
+    return out
+
+
+def merge_profiles(cd: Profile, pr: Profile, what: str) -> Profile:
+    """The census-division profile with the Canada/provinces values added (same characteristics required)."""
+    if [(lab, ind) for _, lab, ind in cd.chars] != [(lab, ind) for _, lab, ind in pr.chars]:
+        raise ValueError(f"{what}: the Canada/provinces profile has other characteristics than the census-division one")
+    if set(cd.values) & set(pr.values):
+        raise ValueError(f"{what}: geographic codes in both profiles")
+    by_label = {cid_pr: cid_cd for (cid_cd, _, _), (cid_pr, _, _) in zip(cd.chars, pr.chars)}
+    values = dict(cd.values)
+    for geo, v in pr.values.items():
+        values[geo] = {by_label[c]: x for c, x in v.items()}
+    return Profile(cd.chars, values)
 
 
 def read(key: str) -> Profile:
     path = RAW / FILES[key]
     if key == "2016":
-        return read_2016(path)
+        return merge_profiles(read_2016(path), read_2016(RAW / FILES_PR[key]), key)
     if key in ("2011c", "2011n"):
-        return read_2011(path)
+        return merge_profiles(read_2011(path), read_2011(RAW / FILES_PR[key], "101", 2), key)
     return read_sdmx(path)
 
 
 def have_raw() -> bool:
-    return RAW_2021.is_file() and all((RAW / f).is_file() for f in FILES.values())
+    return (RAW_2021.is_file() and RAW_2021_PR.is_file()
+            and all((RAW / f).is_file() for f in list(FILES.values()) + list(FILES_PR.values())))
+
+
+def catalog() -> dict[str, str]:
+    """{region_id: level} of the CA2021 geometry (census divisions, provinces and territories, Canada)."""
+    out: dict[str, str] = {}
+    for level in LEVELS:
+        reg = pd.read_csv(schema.BOUNDARIES_DIR / f"{VERSION}_{level}.regions.csv", dtype=str)
+        for rid in reg.loc[reg["level"] == level, "region_id"]:
+            if rid in out:
+                raise ValueError(f"region_id {rid} in two levels")
+            out[rid] = level
+    return out
 
 
 def unchanged_divisions(profiles: dict[str, Profile], regions: list[str]) -> tuple[dict, dict]:
@@ -416,8 +475,8 @@ def combined_2016(p: Profile) -> tuple[int, list[tuple[int, str]]]:
 def transform(profiles: dict[str, Profile] | None = None) -> tuple[pd.DataFrame, dict]:
     """(df, labels). Extra diagnostics in transform.changed / transform.low_coverage after the call."""
     profiles = profiles or {k: read(k) for k in FILES}
-    reg = pd.read_csv(schema.BOUNDARIES_DIR / "CA2021_census_division.regions.csv", dtype=str)
-    regions = list(reg.loc[reg["level"] == LEVEL, "region_id"])
+    level_of = catalog()
+    regions = list(level_of)
     ok, why = unchanged_divisions(profiles, regions)
     rows, labels, low, zero, nhs_rest = [], {}, [], [], []
     for key, specs in SPECS.items():
@@ -436,7 +495,7 @@ def transform(profiles: dict[str, Profile] | None = None) -> tuple[pd.DataFrame,
             multiple = variable in MULTIPLE
             for rid in regions:
                 v = p.values.get(rid)
-                base = dict(region_id=rid, level=LEVEL, boundary_version=VERSION, year=year, layer=layer,
+                base = dict(region_id=rid, level=level_of[rid], boundary_version=VERSION, year=year, layer=layer,
                             variable=variable, source_id=SOURCE_ID)
                 cells = None if v is None or rid not in ok[key] else [v.get(c) for c, _ in items]
                 tot = None if cells is None else v.get(total)

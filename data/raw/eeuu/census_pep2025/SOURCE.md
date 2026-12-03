@@ -7,7 +7,7 @@
   counties). The next vintage (2026) is expected in March 2027.
 - **Variable**: total resident population. Shown as the region's total population in the tooltip and panel
   (Phase 0c F2, QUESTIONS.md Q58.3), never mixed with the shares of the map modes.
-- **Geography**: states, DC and Puerto Rico (state FIPS) and counties / county equivalents (5-digit FIPS,
+- **Geography**: the United States (SUMLEV 010, 50 states and DC; region_id `US`, level `nation`), states, DC and Puerto Rico (state FIPS) and counties / county equivalents (5-digit FIPS,
   Connecticut planning regions), joined to the Cartographic Boundary 2024 catalogues (`CB2024`).
 - **Files** (bytes, SHA-256):
   - `NST-EST2025-ALLDATA.csv` (state/totals/NST-EST2025-ALLDATA.csv): 53555 bytes, 92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9

@@ -19,6 +19,9 @@ Geography: sheet LGD2014 = the 11 Local Government Districts in use since 2015 (
 names as UKLAD2023; checked), as published by NISRA in 2017 by assembling the 2001 census building bricks into the
 new districts (NISRA's figures, nothing re-estimated here). The 26 pre-2015 districts (sheet LGD) are not used. Sheet
 NI -> UKITL2021 / ITL1 TLN. Every other UK local authority and ITL1 region -> 'no data' in this source.
+
+Nation level (QUESTIONS.md Q122, uk_nation.py): the Northern Ireland (TLN) ITL1 rows, already the published whole-nation
+figures, re-coded to the ONS country code (UKCTRY2023 / nation); the other nations -> 'no data'.
 """
 from __future__ import annotations
 
@@ -33,6 +36,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/nisra_census2001_timeline"
 RAW = schema.RAW_DIR / "uk" / "nisra_census2001_timeline"
@@ -128,7 +132,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
         labels[variable] = {c: c for c in cats}  # published in English
         print(f"{stem} ({variable}): Northern Ireland {ni_total} (districts {sum(t for *_, t, _ in lgd)}), "
               f"{len(cats)} categories")
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df)], ignore_index=True), labels
 
 
 def main(argv: list[str] | None = None) -> int:

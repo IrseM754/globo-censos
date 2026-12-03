@@ -1,5 +1,6 @@
 r"""Download the older Statistics Canada census profiles by census division (2016, 2011 Census, 2011 NHS, 2006,
-2001), for the timeline (QUESTIONS.md Q84).
+2001), for the timeline (QUESTIONS.md Q84), and the profiles for Canada, provinces and territories (2021, 2016, 2011
+Census, 2011 NHS) that give the `country` and `province` levels (the 2006 and 2001 files already include them).
 
 The files are the official StatCan downloads, but www12.statcan.gc.ca sits behind a Cloudflare challenge that rejects
 automated clients (QUESTIONS.md Q6). They are therefore fetched from the Internet Archive's Wayback Machine captures
@@ -9,7 +10,8 @@ SHA-256 written in SOURCE.md, so a different or damaged file fails loudly. The 2
 served in March 2026 (the same digest in every capture from 2019-06 to 2026-03).
 
 Usage:  .venv\Scripts\python.exe pipeline/download_statcan_census_timeline.py
-Writes  data/raw/canada/census_timeline/<file> (SOURCE.md is maintained by hand next to them).
+Writes  data/raw/canada/census_timeline/<file> and, for the 2021 Canada/provinces profile,
+        data/raw/canada/census2021_profile/<file> (SOURCE.md is maintained by hand next to them).
 """
 from __future__ import annotations
 
@@ -24,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 OUT_DIR = schema.RAW_DIR / "canada" / "census_timeline"
+OUT_DIR_2021 = schema.RAW_DIR / "canada" / "census2021_profile"
 HEADERS = {"User-Agent": "census-globe-pipeline"}
 WAYBACK = "https://web.archive.org/web/{ts}id_/{url}"
 # file -> (capture timestamp, original StatCan URL, Wayback SHA-1 (base32), SHA-256)
@@ -56,6 +59,35 @@ FILES = {
         "http://www12.statcan.gc.ca/open-gc-ouvert/2001/95F0495XCB2001001.ZIP",
         "AKRQNRO7RQFV4ZFJ74V6TLIGXL2FDXYX",
         "ddc969c67bc460daac841a9a12944496c9e913038132b97ff893bcf6cda7bf6e"),
+    # Canada, provinces and territories (levels `country` and `province`)
+    "98-401-X2016059_eng_CSV.zip": (
+        "20190626192654",
+        "https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/prof/details/download-telecharger/comp/"
+        "GetFile.cfm?Lang=E&FILETYPE=CSV&GEONO=059",
+        "LODYSXAUPKAF6QM25PFKLZQ5LMHAYYPG",
+        "e4735a710cfdffdea8b844c06ddf1a85d338ed51d943d31a210718dbd0b2e7c4"),
+    "98-316-XWE2011001-101_CSV.zip": (
+        "20171017041132",
+        "http://www12.statcan.gc.ca/census-recensement/2011/dp-pd/prof/details/download-telecharger/comprehensive/"
+        "comp_download.cfm?LANG=E&CTLG=98-316-XWE2011001&FMT=CSV101",
+        "7UJTA4ATUXEA3JYN6P22T4TZ2OZ25F6A",
+        "ce5cac861ad1a2c8c091f127d991ddd57ec76d3f1be83045c559f02fb5e3c2c2"),
+    "99-004-XWE2011001-101_CSV.zip": (
+        "20170720080948",
+        "http://www12.statcan.gc.ca/nhs-enm/2011/dp-pd/prof/details/download-telecharger/comprehensive/"
+        "comp_download.cfm?LANG=E&CTLG=99-004-XWE2011001&FMT=CSV101",
+        "QHPZBDOHIM54O2XWKVRUTBOONO4NVCAR",
+        "4bbc9844cdca7d925e6691f38cf2de628b49cdabe5c40e4cd42a009735a4adbb"),
+}
+# Census Profile 2021 for Canada, provinces and territories: stored with the 2021 census-division profile (same
+# source_id canada/census2021_profile). Same digest in the January and June 2023 captures.
+FILES_2021 = {
+    "98-401-X2021001_eng_CSV.zip": (
+        "20230107203058",
+        "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger/comp/"
+        "GetFile.cfm?Lang=E&FILETYPE=CSV&GEONO=001",
+        "J46ZJ44CHRDB4GKAGTCP7JATSHHY5A7Z",
+        "6cfd0268e768ea1177f4d95fe08dc617cd552b44eee907a3eda69ee24abd078b"),
 }
 
 
@@ -67,9 +99,10 @@ def check(data: bytes, sha1_b32: str, sha256: str) -> None:
 
 
 def main() -> int:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for name, (ts, url, sha1_b32, sha256) in FILES.items():
-        path = OUT_DIR / name
+    jobs = [(OUT_DIR, n, spec) for n, spec in FILES.items()] + [(OUT_DIR_2021, n, spec) for n, spec in FILES_2021.items()]
+    for out_dir, name, (ts, url, sha1_b32, sha256) in jobs:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        path = out_dir / name
         if path.is_file():
             check(path.read_bytes(), sha1_b32, sha256)
             print("ok (present)", name)

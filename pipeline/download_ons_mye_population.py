@@ -11,7 +11,9 @@ Workbook `mye25tablesuk.xlsx`, sheet "MYE2 - Persons", column "All ages":
   - English regions (E12) and the countries Wales, Scotland, Northern Ireland (W92/S92/N92) -> `UKITL2021`
     `ITL1`: ITL1 units are exactly these 12 areas. The code correspondence below is checked against the
     official LAD -> ITL1 lookup: the published local authorities of each ITL1 unit must add up exactly to
-    the published region/country total (a check only: the figure written is the published one).
+    the published region/country total (a check only: the figure written is the published one);
+  - the countries England, Wales, Scotland, Northern Ireland (E92/W92/S92/N92) -> `UKCTRY2023` `nation`
+    (QUESTIONS.md Q122), the published country rows (England is not summed from its regions).
 
 Writes:
   data/raw/uk/ons_mye2025/mye25tablesuk.xlsx (as downloaded, + SOURCE.md)
@@ -33,6 +35,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/ons_mye2025"
 YEAR = 2025
@@ -63,8 +66,8 @@ SOURCE_MD = """# Office for National Statistics — Population estimates for the
 - **Variable**: total resident population, all ages (sheet "MYE2 - Persons", column "All ages"). Shown as the
   region's total population in the tooltip and panel (Phase 0c F2, QUESTIONS.md Q58.3), never mixed with the
   shares of the map modes.
-- **Geography**: local authorities (`UKLAD2023`) and ITL1 = English regions, Wales, Scotland, Northern Ireland
-  (`UKITL2021`), codes as published.
+- **Geography**: local authorities (`UKLAD2023`), ITL1 = English regions, Wales, Scotland, Northern Ireland
+  (`UKITL2021`) and the four countries (`UKCTRY2023` nation), codes as published.
 - **File**: `mye25tablesuk.xlsx` ({size} bytes, SHA-256 {sha}).
 - **Reproduce**: `pipeline/download_ons_mye_population.py` → `data/processed/population/uk_ons_mye2025.csv`.
 """
@@ -101,6 +104,11 @@ def parse(sheet: pd.DataFrame, lad_catalog: set[str], lad_itl1: dict[str, str]) 
     check_itl1(reg, lad, lad_itl1)
     rows += [{"region_id": ITL1[c], "level": "ITL1", "boundary_version": "UKITL2021", "population": int(v)}
              for c, v in zip(reg["code"], reg["all_ages"])]
+    nat = s[s["code"].isin(uk_nation.NATIONS)]
+    if len(nat) != len(uk_nation.NATIONS):
+        raise SystemExit(f"mid-{YEAR}: expected the 4 UK countries, found {sorted(nat['code'])}")
+    rows += [{"region_id": c, "level": uk_nation.LEVEL, "boundary_version": uk_nation.VERSION, "population": int(v)}
+             for c, v in zip(nat["code"], nat["all_ages"])]
     df = pd.DataFrame(rows)
     df["year"] = YEAR
     df["source_id"] = SOURCE_ID

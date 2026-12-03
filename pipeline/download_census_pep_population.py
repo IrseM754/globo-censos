@@ -6,7 +6,8 @@ modes. For the United States that is the Population Estimates Program, Vintage 2
 on 1 July 2025, released March 2026 for states and counties).
 
 Files (all from https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/):
-  state/totals/NST-EST2025-ALLDATA.csv           states, DC and Puerto Rico (SUMLEV 040), POPESTIMATE2025
+  state/totals/NST-EST2025-ALLDATA.csv           United States (SUMLEV 010: 50 states and DC, region_id `US`, level
+                                                  `nation`), states, DC and Puerto Rico (SUMLEV 040), POPESTIMATE2025
   counties/totals/co-est2025-alldata.csv          counties of the 50 states and DC (SUMLEV 050), POPESTIMATE2025
   puerto-rico/asrh/cc-est2025-agesex-72.csv       Puerto Rico municipios, POPESTIMATE of YEAR = 7
                                                   (YEAR 1 = 1 April 2020 base, 2-7 = 1 July 2020-2025;
@@ -49,6 +50,7 @@ FILES = {
 # Island areas in the CB2024 catalogues for which PEP publishes no estimates (American Samoa, Guam,
 # Northern Mariana Islands, U.S. Virgin Islands): they simply get no population.
 NO_PEP_STATES = {"60", "66", "69", "78"}
+NATION_ID = "US"   # region_id of the CB2024 nation geometry (50 states + DC, as the PEP United States record)
 PR_YEAR_CODE = "7"  # 1 July 2025 in the cc-est2025 files
 RAW = schema.RAW_DIR / "eeuu" / "census_pep2025"
 POPULATION_DIR = schema.PROCESSED_DIR / "population"
@@ -65,7 +67,7 @@ SOURCE_MD = """# U.S. Census Bureau — Population Estimates Program (PEP), Vint
   counties). The next vintage (2026) is expected in March 2027.
 - **Variable**: total resident population. Shown as the region's total population in the tooltip and panel
   (Phase 0c F2, QUESTIONS.md Q58.3), never mixed with the shares of the map modes.
-- **Geography**: states, DC and Puerto Rico (state FIPS) and counties / county equivalents (5-digit FIPS,
+- **Geography**: the United States (SUMLEV 010, 50 states and DC; region_id `US`, level `nation`), states, DC and Puerto Rico (state FIPS) and counties / county equivalents (5-digit FIPS,
   Connecticut planning regions), joined to the Cartographic Boundary 2024 catalogues (`CB2024`).
 - **Files** (bytes, SHA-256):
 {files}
@@ -93,7 +95,11 @@ def read(key: str) -> pd.DataFrame:
 def parse(state: pd.DataFrame, county: pd.DataFrame, pr: pd.DataFrame) -> pd.DataFrame:
     col = f"POPESTIMATE{YEAR}"
     s = state[state["SUMLEV"] == "040"]
-    rows = [{"region_id": r.STATE, "level": "state", "population": int(r[col])} for _, r in s.iterrows()]
+    n = state[state["SUMLEV"] == "010"]
+    if len(n) != 1:
+        raise SystemExit("PEP state file: expected one United States record (SUMLEV 010)")
+    rows = [{"region_id": NATION_ID, "level": "nation", "population": int(n[col].iloc[0])}]
+    rows += [{"region_id": r.STATE, "level": "state", "population": int(r[col])} for _, r in s.iterrows()]
     c = county[county["SUMLEV"] == "050"]
     rows += [{"region_id": r.STATE + r.COUNTY, "level": "county", "population": int(r[col])} for _, r in c.iterrows()]
     p = pr[(pr["SUMLEV"] == "050") & (pr["YEAR"] == PR_YEAR_CODE)]
@@ -123,7 +129,7 @@ def restrict_to_catalog(df: pd.DataFrame, catalog: dict[str, set[str]]) -> pd.Da
 
 def cb2024_catalog() -> dict[str, set[str]]:
     out = {}
-    for lvl in ("state", "county"):
+    for lvl in ("nation", "state", "county"):
         cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{lvl}.regions.csv", dtype=str)
         out[lvl] = set(cat["region_id"])
     return out

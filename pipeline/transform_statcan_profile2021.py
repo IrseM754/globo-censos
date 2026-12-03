@@ -1,7 +1,15 @@
-"""Statistics Canada Census Profile 2021, census divisions (98-401-X2021004, CSV) -> common format.
+"""Statistics Canada Census Profile 2021, census divisions (98-401-X2021004, CSV) and Canada, provinces and
+territories (98-401-X2021001, CSV) -> common format.
 
-The zip is downloaded by hand (the StatCan site rejects automated clients; QUESTIONS.md Q6) and read
-directly, without unpacking. One row per census division x characteristic; column C1_COUNT_TOTAL.
+The census-division zip is downloaded by hand (the StatCan site rejects automated clients; QUESTIONS.md Q6); the
+Canada/provinces/territories zip is fetched from a pinned Wayback Machine capture of the StatCan URL
+(pipeline/download_statcan_census_timeline.py). Both are read directly, without unpacking. One row per geography x
+characteristic; column C1_COUNT_TOTAL. The two files carry the same characteristics (checked).
+
+Levels (same partition rules for all three; figures as published for each geography, never summed here):
+  census_division  region_id = ALT_GEO_CODE (4-digit CDUID), CA2021_census_division
+  province         region_id = ALT_GEO_CODE (2-digit PRUID; provinces and territories), CA2021_province
+  country          region_id = ALT_GEO_CODE "01" (Canada; DGUID 2021A000011124), CA2021_country
 
 Each map mode is one block of the profile, identified by the CHARACTERISTIC_ID of its "Total - ..." row
 (checked against its published name, so a reissued file with other IDs fails loudly):
@@ -47,7 +55,7 @@ Counts are randomly rounded by StatCan (multiples of 5). Cells published with a 
 are never estimated: a division with any such cell in a block gets 'no data' for that mode (rule 3);
 none occur in the 2021 file for the blocks used here. Items with a published 0 are not written.
 
-region_id = ALT_GEO_CODE (4-digit CDUID), as in data/boundaries/CA2021_census_division.regions.csv.
+region_id = ALT_GEO_CODE, as in data/boundaries/CA2021_<level>.regions.csv.
 Labels are published in English (source in build_categories.ENGLISH_SOURCES).
 
 Writes data/processed/canada_statcan_census2021.parquet.
@@ -67,6 +75,12 @@ SOURCE_ID = "canada/census2021_profile"
 RAW = schema.RAW_DIR / "canada" / "census2021_profile"
 ZIP = RAW / "98-401-X2021004_eng_CSV.zip"
 MEMBER = "98-401-X2021004_English_CSV_data.csv"
+# Canada, provinces and territories (levels country and province)
+ZIP_PR = RAW / "98-401-X2021001_eng_CSV.zip"
+MEMBER_PR = "98-401-X2021001_English_CSV_data.csv"
+# GEO_LEVEL published in the profiles -> level of the common format
+GEO_LEVELS = {"Census division": "census_division", "Province": "province", "Territory": "province",
+              "Country": "country"}
 OUT = schema.PROCESSED_DIR / "canada_statcan_census2021.parquet"
 VERSION = "CA2021"
 LEVEL = "census_division"
@@ -108,13 +122,35 @@ def indent(name: str) -> int:
     return len(name) - len(name.lstrip(" "))
 
 
-def read_profile(path: Path = ZIP) -> pd.DataFrame:
-    with zipfile.ZipFile(path) as z, z.open(MEMBER) as f:
+def _read_one(path: Path, member: str, levels: set[str]) -> pd.DataFrame:
+    with zipfile.ZipFile(path) as z, z.open(member) as f:
         df = pd.read_csv(f, encoding="latin-1", dtype=str, keep_default_na=False, usecols=USECOLS)
-    if set(df["GEO_LEVEL"]) != {"Census division"}:
-        raise ValueError(f"unexpected GEO_LEVEL values: {set(df['GEO_LEVEL'])}")
-    df["cid"] = df["CHARACTERISTIC_ID"].astype(int)
+    if set(df["GEO_LEVEL"]) != levels:
+        raise ValueError(f"{path.name}: unexpected GEO_LEVEL values: {set(df['GEO_LEVEL'])}")
     return df
+
+
+def read_profile(path: Path = ZIP, path_pr: Path | None = ZIP_PR) -> pd.DataFrame:
+    """Rows of the census-division profile plus, when path_pr is given, of the Canada/provinces/territories one.
+
+    Adds `cid` (characteristic id) and `level` (common-format level)."""
+    df = _read_one(path, MEMBER, {"Census division"})
+    if path_pr is not None:
+        pr = _read_one(path_pr, MEMBER_PR, {"Country", "Province", "Territory"})
+        a = df.drop_duplicates("CHARACTERISTIC_ID")[["CHARACTERISTIC_ID", "CHARACTERISTIC_NAME"]]
+        b = pr.drop_duplicates("CHARACTERISTIC_ID")[["CHARACTERISTIC_ID", "CHARACTERISTIC_NAME"]]
+        if a.reset_index(drop=True).to_dict("records") != b.reset_index(drop=True).to_dict("records"):
+            raise ValueError("the Canada/provinces profile has other characteristics than the census-division one")
+        df = pd.concat([df, pr], ignore_index=True)
+    df["cid"] = df["CHARACTERISTIC_ID"].astype(int)
+    df["level"] = df["GEO_LEVEL"].map(GEO_LEVELS)
+    return df
+
+
+def catalog(level: str) -> list[str]:
+    """Region ids of the CA2021 geometry at a level."""
+    reg = pd.read_csv(schema.BOUNDARIES_DIR / f"{VERSION}_{level}.regions.csv", dtype=str)
+    return list(reg.loc[reg["level"] == level, "region_id"])
 
 
 def block_items(chars: pd.DataFrame, total_id: int,
@@ -143,13 +179,13 @@ def block_items(chars: pd.DataFrame, total_id: int,
     return out
 
 
-def transform(path: Path = ZIP) -> pd.DataFrame:
-    df = read_profile(path)
+def transform(path: Path = ZIP, path_pr: Path | None = ZIP_PR) -> pd.DataFrame:
+    df = read_profile(path, path_pr)
     chars = df.drop_duplicates("cid")[["cid", "CHARACTERISTIC_NAME"]].sort_values("cid")
-    reg = pd.read_csv(schema.BOUNDARIES_DIR / "CA2021_census_division.regions.csv", dtype=str)
-    regions = list(reg.loc[reg["level"] == LEVEL, "region_id"])
-    if set(df["ALT_GEO_CODE"]) != set(regions):
-        raise ValueError("census divisions in the profile differ from the CA2021 catalogue")
+    for level, g in df.groupby("level"):
+        if set(g["ALT_GEO_CODE"]) != set(catalog(level)):
+            raise ValueError(f"{level} regions in the profile differ from the CA2021 catalogue")
+    level_of = dict(zip(df["ALT_GEO_CODE"], df["level"]))
     names = dict(zip(chars["cid"], chars["CHARACTERISTIC_NAME"]))
     jobs = []
     for total_id, (prefix, layer, variable, multiple) in BLOCKS.items():
@@ -174,7 +210,7 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
         for rid, g in sub.groupby("ALT_GEO_CODE"):
             g = g.set_index("cid")
             if (g["SYMBOL"].str.strip() != "").any() or (g["C1_COUNT_TOTAL"] == "").any():
-                rows.append(dict(region_id=rid, level=LEVEL, boundary_version=VERSION, year=YEAR,
+                rows.append(dict(region_id=rid, level=level_of[rid], boundary_version=VERSION, year=YEAR,
                                  layer=layer, variable=variable, category=schema.NO_DATA_CATEGORY,
                                  value=None, share=None, source_id=SOURCE_ID))
                 continue
@@ -194,7 +230,7 @@ def transform(path: Path = ZIP) -> pd.DataFrame:
                 raise ValueError(f"{variable} {rid}: responses {denom} << population {total}")
             if denom == 0:
                 raise ValueError(f"{variable} {rid}: empty partition")
-            rows += [dict(region_id=rid, level=LEVEL, boundary_version=VERSION, year=YEAR,
+            rows += [dict(region_id=rid, level=level_of[rid], boundary_version=VERSION, year=YEAR,
                           layer=layer, variable=variable, category=lab, value=v,
                           share=v / denom, source_id=SOURCE_ID)
                      for lab, v in vals.items() if v]

@@ -2910,6 +2910,28 @@ TLE,ITL1,UKITL2021,2026,culture,ethnicity_pupils,White - White British,553676.0,
 TLL,ITL1,UKITL2021,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
 TLM,ITL1,UKITL2021,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
 TLN,ITL1,UKITL2021,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Any other ethnic group,220633.0,0.026393227788175187,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,210182.0,0.02514302666860459,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,150877.0,0.018048664655770024,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Asian - Chinese,64930.0,0.007767252769468823,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Asian - Indian,353670.0,0.04230778202645986,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,390881.0,0.04675914877225848,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,74998.0,0.008971637505076588,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Black - Black African,442053.0,0.05288060046976747,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,72951.0,0.00872676508217342,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,248391.0,0.029713779187758055,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,147651.0,0.017662754330276316,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,80139.0,0.009586629750384445,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,134069.0,0.01603800726243517,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,Unclassified,131432.0,0.015722556075725033,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,White - Any other White background,589357.0,0.0705018449169234,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,28669.0,0.0034295297959017665,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,White - Irish,19625.0,0.002347641084257287,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,6501.0,0.0007776822771340954,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,culture,ethnicity_pupils,White - White British,4992446.0,0.59722146958145,uk/dfe_spc
+N92000002,nation,UKCTRY2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
+S92000003,nation,UKCTRY2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
+W92000004,nation,UKCTRY2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
 E06000015,local_authority,UKLAD2023,2026,language,first_language_pupils,Known or believed to be English,31705.0,0.6879081776562738,uk/dfe_spc
 E06000015,local_authority,UKLAD2023,2026,language,first_language_pupils,Known or believed to be other than English,14322.0,0.31074659897155504,uk/dfe_spc
 E06000015,local_authority,UKLAD2023,2026,language,first_language_pupils,Language unclassified,62.0,0.001345223372171234,uk/dfe_spc
@@ -3565,3 +3587,9 @@ TLE,ITL1,UKITL2021,2026,language,first_language_pupils,Language unclassified,269
 TLL,ITL1,UKITL2021,2026,language,first_language_pupils,no data,,,uk/dfe_spc
 TLM,ITL1,UKITL2021,2026,language,first_language_pupils,no data,,,uk/dfe_spc
 TLN,ITL1,UKITL2021,2026,language,first_language_pupils,no data,,,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,language,first_language_pupils,Known or believed to be English,6517357.0,0.7796389836418762,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,language,first_language_pupils,Known or believed to be other than English,1808419.0,0.2163321651949798,uk/dfe_spc
+E92000001,nation,UKCTRY2023,2026,language,first_language_pupils,Language unclassified,33679.0,0.004028851163144009,uk/dfe_spc
+N92000002,nation,UKCTRY2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc
+S92000003,nation,UKCTRY2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc
+W92000004,nation,UKCTRY2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc

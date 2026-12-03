@@ -17,6 +17,9 @@ names checked against the ONS catalog); Northern Ireland (sheet NI, N92000002) -
 Every other UK local authority and ITL1 region -> 'no data' in this source.
 
 Writes data/processed/uk_nisra_census2021.parquet.
+
+Nation level (QUESTIONS.md Q122, uk_nation.py): the Northern Ireland (TLN) ITL1 rows, already the published whole-nation
+figures, re-coded to the ONS country code (UKCTRY2023 / nation); the other nations -> 'no data'.
 """
 from __future__ import annotations
 
@@ -29,6 +32,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/nisra_census2021"
 RAW = schema.RAW_DIR / "uk" / "nisra_census2021"
@@ -105,7 +109,8 @@ def transform() -> pd.DataFrame:
             rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=layer,
                           variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
                           source_id=SOURCE_ID) for rid in ids if rid not in covered]
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df)], ignore_index=True)
 
 
 def main() -> int:

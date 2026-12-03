@@ -466,14 +466,14 @@
      "kind": "census",
      "variable": "immigrant_status_place_of_birth",
      "source_id": "canada/census2021_profile",
-     "levels": "census_division (293)"
+     "levels": "census_division (293), country (1), province (13)"
     },
     {
      "years": "2001–2016",
      "kind": "census",
      "variable": "immigrant_status_place_of_birth",
      "source_id": "canada/census_timeline",
-     "levels": "census_division (276)"
+     "levels": "census_division (276), country (1), province (13)"
     }
    ],
    "ethnicity": [
@@ -482,14 +482,14 @@
      "kind": "census",
      "variable": "ethnic_origin",
      "source_id": "canada/census2021_profile",
-     "levels": "census_division (293)"
+     "levels": "census_division (293), country (1), province (13)"
     },
     {
      "years": "2001–2016",
      "kind": "census",
      "variable": "ethnic_origin",
      "source_id": "canada/census_timeline",
-     "levels": "census_division (276)"
+     "levels": "census_division (276), country (1), province (13)"
     }
    ],
    "nationality": [
@@ -498,14 +498,14 @@
      "kind": "census",
      "variable": "citizenship",
      "source_id": "canada/census2021_profile",
-     "levels": "census_division (293)"
+     "levels": "census_division (293), country (1), province (13)"
     },
     {
      "years": "2001–2016",
      "kind": "census",
      "variable": "citizenship",
      "source_id": "canada/census_timeline",
-     "levels": "census_division (276)"
+     "levels": "census_division (276), country (1), province (13)"
     }
    ],
    "language": [
@@ -514,14 +514,14 @@
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "canada/census2021_profile",
-     "levels": "census_division (293)"
+     "levels": "census_division (293), country (1), province (13)"
     },
     {
      "years": "2001–2016",
      "kind": "census",
      "variable": "mother_tongue",
      "source_id": "canada/census_timeline",
-     "levels": "census_division (276)"
+     "levels": "census_division (276), country (1), province (13)"
     }
    ],
    "religion": [
@@ -530,14 +530,14 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "canada/census2021_profile",
-     "levels": "census_division (293)"
+     "levels": "census_division (293), country (1), province (13)"
     },
     {
      "years": "2001–2011",
      "kind": "census",
      "variable": "religion",
      "source_id": "canada/census_timeline",
-     "levels": "census_division (254)"
+     "levels": "census_division (254), country (1), province (13)"
     }
    ]
   },
@@ -3082,63 +3082,63 @@
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nisra_census2001_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nisra_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nisra_census2021",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2001",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nrs_census2001_timeline",
-     "levels": "ITL1 (1), local_authority (18)"
+     "levels": "ITL1 (1), local_authority (18), nation (1)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nrs_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (28)"
+     "levels": "ITL1 (1), local_authority (28), nation (1)"
     },
     {
      "years": "2022",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/nrs_census2022",
-     "levels": "ITL1 (1), local_authority (32)"
+     "levels": "ITL1 (1), local_authority (32), nation (1)"
     },
     {
      "years": "2001",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/ons_census2001_timeline",
-     "levels": "ITL1 (10), local_authority (312)"
+     "levels": "ITL1 (10), local_authority (312), nation (2)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/ons_census2021_ew",
-     "levels": "ITL1 (10), local_authority (318)"
+     "levels": "ITL1 (10), local_authority (318), nation (2)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "country_of_birth",
      "source_id": "uk/ons_census2021_ew_timeline",
-     "levels": "ITL1 (10), local_authority (307)"
+     "levels": "ITL1 (10), local_authority (307), nation (2)"
     }
    ],
    "ethnicity": [
@@ -3156,28 +3156,28 @@
      "kind": "census",
      "variable": "passports_held",
      "source_id": "uk/nisra_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "passports_held",
      "source_id": "uk/nisra_census2021",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2022",
      "kind": "census",
      "variable": "passports_held",
      "source_id": "uk/nrs_census2022",
-     "levels": "ITL1 (1), local_authority (32)"
+     "levels": "ITL1 (1), local_authority (32), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "passports_held",
      "source_id": "uk/ons_census2021_ew",
-     "levels": "ITL1 (10), local_authority (318)"
+     "levels": "ITL1 (10), local_authority (318), nation (2)"
     }
    ],
    "language": [
@@ -3186,35 +3186,35 @@
      "kind": "census",
      "variable": "main_language",
      "source_id": "uk/nisra_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "main_language",
      "source_id": "uk/nisra_census2021",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2022",
      "kind": "census",
      "variable": "main_language",
      "source_id": "uk/nrs_census2022",
-     "levels": "ITL1 (1), local_authority (32)"
+     "levels": "ITL1 (1), local_authority (32), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "main_language",
      "source_id": "uk/ons_census2021_ew",
-     "levels": "ITL1 (10), local_authority (318)"
+     "levels": "ITL1 (10), local_authority (318), nation (2)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "main_language",
      "source_id": "uk/ons_census2021_ew_timeline",
-     "levels": "ITL1 (10), local_authority (307)"
+     "levels": "ITL1 (10), local_authority (307), nation (2)"
     }
    ],
    "religion": [
@@ -3223,63 +3223,63 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nisra_census2001_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nisra_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nisra_census2021",
-     "levels": "ITL1 (1), local_authority (11)"
+     "levels": "ITL1 (1), local_authority (11), nation (1)"
     },
     {
      "years": "2001",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nrs_census2001_timeline",
-     "levels": "ITL1 (1), local_authority (18)"
+     "levels": "ITL1 (1), local_authority (18), nation (1)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nrs_census2011_timeline",
-     "levels": "ITL1 (1), local_authority (28)"
+     "levels": "ITL1 (1), local_authority (28), nation (1)"
     },
     {
      "years": "2022",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/nrs_census2022",
-     "levels": "ITL1 (1), local_authority (32)"
+     "levels": "ITL1 (1), local_authority (32), nation (1)"
     },
     {
      "years": "2001",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/ons_census2001_timeline",
-     "levels": "ITL1 (10), local_authority (312)"
+     "levels": "ITL1 (10), local_authority (312), nation (2)"
     },
     {
      "years": "2021",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/ons_census2021_ew",
-     "levels": "ITL1 (10), local_authority (318)"
+     "levels": "ITL1 (10), local_authority (318), nation (2)"
     },
     {
      "years": "2011",
      "kind": "census",
      "variable": "religion",
      "source_id": "uk/ons_census2021_ew_timeline",
-     "levels": "ITL1 (10), local_authority (307)"
+     "levels": "ITL1 (10), local_authority (307), nation (2)"
     }
    ]
   },
@@ -3290,7 +3290,7 @@
      "kind": "ACS 1-year estimates",
      "variable": "nativity_place_of_birth",
      "source_id": "eeuu/acs1_2025",
-     "levels": "county (18), state (27)"
+     "levels": "county (18), nation (1), state (27)"
     },
     {
      "years": "2024",
@@ -3304,7 +3304,7 @@
      "kind": "ACS 5-year estimates, the five years to",
      "variable": "nativity_place_of_birth",
      "source_id": "eeuu/acs5_2024_timeline",
-     "levels": "county (3135), state (51)"
+     "levels": "county (3135), nation (1), state (51)"
     }
    ],
    "ethnicity": [
@@ -3313,7 +3313,7 @@
      "kind": "ACS 1-year estimates",
      "variable": "ancestry",
      "source_id": "eeuu/acs1_2025",
-     "levels": "county (73), state (42)"
+     "levels": "county (73), nation (1), state (42)"
     },
     {
      "years": "2024",
@@ -3327,7 +3327,7 @@
      "kind": "ACS 5-year estimates, the five years to",
      "variable": "ancestry",
      "source_id": "eeuu/acs5_2024_timeline",
-     "levels": "county (3213), state (52)"
+     "levels": "county (3213), nation (1), state (52)"
     }
    ],
    "nationality": [
@@ -3336,7 +3336,7 @@
      "kind": "ACS 1-year estimates",
      "variable": "citizenship",
      "source_id": "eeuu/acs1_2025",
-     "levels": "county (846), state (51)"
+     "levels": "county (846), nation (1), state (51)"
     },
     {
      "years": "2024",
@@ -3350,7 +3350,7 @@
      "kind": "ACS 5-year estimates, the five years to",
      "variable": "citizenship",
      "source_id": "eeuu/acs5_2024_timeline",
-     "levels": "county (3135), state (51)"
+     "levels": "county (3135), nation (1), state (51)"
     }
    ],
    "language": [
@@ -3359,7 +3359,7 @@
      "kind": "ACS 1-year estimates",
      "variable": "language_at_home",
      "source_id": "eeuu/acs1_2025",
-     "levels": "county (258), state (50)"
+     "levels": "county (258), nation (1), state (50)"
     },
     {
      "years": "2024",
@@ -3373,7 +3373,7 @@
      "kind": "ACS 5-year estimates, the five years to",
      "variable": "language_at_home",
      "source_id": "eeuu/acs5_2024_timeline",
-     "levels": "county (3213), state (52)"
+     "levels": "county (3213), nation (1), state (52)"
     }
    ],
    "religion": [
@@ -3382,7 +3382,7 @@
      "kind": "U.S. Religion Census",
      "variable": "religious_adherents",
      "source_id": "eeuu/asarb_usrc2020",
-     "levels": "county (3132), state (51)"
+     "levels": "county (3132), nation (1), state (51)"
     }
    ]
   },

@@ -5,6 +5,8 @@
   publishes no separate "April 2023" boundary product; the May 2023 release carries the LAD23 codes used by
   the Census 2021 tables "local authorities as of April 2023" on Nomis (checked one-to-one in the transform).
 - International Territorial Level 1 (January 2021) Boundaries UK BGC: 12 regions/nations (ITL121CD).
+- Countries (December 2023) Boundaries UK BGC: the 4 nations England, Wales, Scotland, Northern Ireland
+  (CTRY23CD = E92000001, W92000004, S92000003, N92000002), level "nation" (default "Countries" view, QUESTIONS.md Q122).
 - Local Authority District (April 2023) to LAU1 to ITL3 to ITL2 to ITL1 (January 2021) Lookup in the UK.
 
 All via the ArcGIS REST query endpoint (GeoJSON, EPSG:4326; BGC = generalised 20 m, clipped to the coastline).
@@ -39,6 +41,9 @@ LAYERS = {
     "ITL1_JAN_2021_UK_BGC.geojson": ("International_Territorial_Level_1_January_2021_UK_BGC_2022",
                                      "International Territorial Level 1 (January 2021) Boundaries UK BGC",
                                      12, "ITL121CD", True),
+    "CTRY_DEC_2023_UK_BGC.geojson": ("Countries_December_2023_Boundaries_UK_BGC",
+                                     "Countries (December 2023) Boundaries UK BGC",
+                                     4, "CTRY23CD", True),
     "LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU.json": (
         "LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU",
         "Local Authority District (April 2023) to LAU1 to ITL3 to ITL2 to ITL1 (January 2021) Lookup in the UK",
@@ -63,7 +68,8 @@ SOURCE_MD = """# UK boundaries — ONS Open Geography Portal
   `resultOffset`; the lookup is the same query without geometry (JSON attributes).
 - **Files** (not versioned, ~32 MB; regenerate with `pipeline/download_boundaries_uk.py`):
 {files}
-- **Transform**: `pipeline/transform_boundaries_uk.py` -> `data/boundaries/UKLAD2023.*`, `data/boundaries/UKITL2021.*`.
+- **Transform**: `pipeline/transform_boundaries_uk.py` -> `data/boundaries/UKLAD2023.*`, `data/boundaries/UKITL2021.*`,
+  `data/boundaries/UKCTRY2023.*`.
 """
 
 

@@ -20,6 +20,9 @@ Geography, as published: the 32 council areas (UKLAD2023 S12..., matched by name
 grant-aided schools) and Scotland (UKITL2021 TLM, the "Scotland" row, grant-aided schools included). Main home
 language (Table 5.8) gives only the count of pupils whose language is none of English, Gaelic, Scots, Doric or
 Sign Language: not used until QUESTIONS.md Q87 is answered.
+
+Nation level (QUESTIONS.md Q122, uk_nation.py): the Scotland (TLM) ITL1 rows, already the published whole-nation
+figures, re-coded to the ONS country code (UKCTRY2023 / nation); the other nations -> 'no data'.
 """
 from __future__ import annotations
 
@@ -32,6 +35,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/sg_pupil_census"
 YEAR = 2025
@@ -139,7 +143,8 @@ def transform() -> pd.DataFrame:
                                       layer="culture", variable="ethnicity_pupils", category=schema.NO_DATA_CATEGORY,
                                       value=None, share=None, source_id=SOURCE_ID)))
     df = pd.concat([df, *fill], ignore_index=True)
-    return schema.coerce(df.sort_values(["boundary_version", "region_id", "category"])[schema.COLUMNS])
+    df = schema.coerce(df.sort_values(["boundary_version", "region_id", "category"])[schema.COLUMNS])
+    return pd.concat([df, uk_nation.nation_rows(df)], ignore_index=True)
 
 
 def main() -> int:

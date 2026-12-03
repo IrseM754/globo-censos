@@ -31,6 +31,7 @@ OUT = schema.ROOT / "web" / "src" / "generated" / "native_fractions.json"
 RAW = schema.RAW_DIR / "uk" / "nisra_dt0021"
 NI_BORN = "Europe: United Kingdom: Northern Ireland"
 NI_ITL1 = "TLN"   # Northern Ireland as an ITL1 region (uk/nisra_census2021)
+NI_NATION = "N92000002"   # the same whole-nation figures at the UK nation level (QUESTIONS.md Q122)
 COB = "Country of Birth - 12 Categories Label"
 PASSPORT = "Passports Held - 18 Categories Label"
 
@@ -53,7 +54,7 @@ def nisra_passports(categories: list[str]) -> dict[str, dict[str, float]]:
     out = {code: fractions(g, categories) for code, g in lgd.groupby("Local Government District 2014 Code")}
     if len(out) != 11:
         raise ValueError(f"DT-0021: expected 11 LGDs, got {len(out)}")
-    out[NI_ITL1] = fractions(ni, categories)
+    out[NI_ITL1] = out[NI_NATION] = fractions(ni, categories)
     return out
 
 

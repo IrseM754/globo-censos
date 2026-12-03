@@ -9,7 +9,8 @@ The 2001 census of England and Wales did not ask about main language or passport
 counterpart of those modes.
 
 Geographies: TYPE486 ("pre-2009 local authorities: district / unitary" = the 376 districts and unitary authorities
-of the 2001 census) and TYPE480 (the 9 English regions and Wales); value measure.
+of the 2001 census), TYPE480 (the 9 English regions and Wales) and TYPE499 (countries: England and Wales,
+England, Wales; the published England total for the UK nation level, QUESTIONS.md Q122); value measure.
 
 To decide which of today's local authorities (UKLAD2023) are whole unions of 2001 districts, the script also saves:
   - KS001 (NM_1634_1) "All people" at TYPE486 and at TYPE464 (local authorities prior to April 2015, which Nomis
@@ -45,7 +46,7 @@ TABLES = {"KS006": ("NM_1606_1", "c_ethpuk11", "Ethnic group"),
           "KS007": ("NM_1607_1", "c_relpuk11", "Religion"),
           "UV008": ("NM_1641_1", "c_cob", "Country of birth")}
 GEOGRAPHIES = {"TYPE486": "pre-2009 local authorities: district / unitary (2001 census geography)",
-               "TYPE480": "regions"}
+               "TYPE480": "regions", "TYPE499": "countries"}
 KS001 = "NM_1634_1"
 GEO_EW = "2092957703"
 ARCGIS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"

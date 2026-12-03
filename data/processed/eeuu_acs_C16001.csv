@@ -4003,6 +4003,19 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 53,state,CB2024,2025,language,language_at_home,Other and unspecified languages,94995.0,0.012525198399696427,eeuu/acs1_2025
 54,state,CB2024,2025,language,language_at_home,Other and unspecified languages,2386.0,0.0014154911445782418,eeuu/acs1_2025
 55,state,CB2024,2025,language,language_at_home,Other and unspecified languages,22222.0,0.003916381673617824,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Speak only English,249390588.0,0.7707199237380011,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Spanish,44921985.0,0.13882748796181368,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,"French, Haitian, or Cajun",2159600.0,0.006674055988450484,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,German or other West Germanic languages,1441853.0,0.004455921304461611,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,"Russian, Polish, or other Slavic languages",2226195.0,0.006879862044456624,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Other Indo-European languages,7035332.0,0.021742081712047286,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Korean,1173323.0,0.0036260526924137278,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,"Chinese (incl. Mandarin, Cantonese)",3775645.0,0.011668302520148697,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Vietnamese,1659708.0,0.005129183236006286,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Tagalog (incl. Filipino),1969835.0,0.006087603759033783,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Other Asian and Pacific Island languages,3710330.0,0.01146645219282621,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Arabic,1366367.0,0.0042226383861692545,eeuu/acs1_2025
+US,nation,CB2024,2025,language,language_at_home,Other and unspecified languages,2750582.0,0.008500434464171192,eeuu/acs1_2025
 01001,county,CB2024,2024,language,language_at_home,Speak only English,54205.0,0.9623100411873313,eeuu/acs5_2024
 01003,county,CB2024,2024,language,language_at_home,Speak only English,220522.0,0.9407814746398296,eeuu/acs5_2024
 01005,county,CB2024,2024,language,language_at_home,Speak only English,21617.0,0.9272111177833061,eeuu/acs5_2024

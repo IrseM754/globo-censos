@@ -17,3 +17,7 @@
   and the Great Lakes are not part of any region), not the *digital* ones (which extend into water).
 - **Region codes**: `CDUID` (4 digits, province+division) for census divisions, `PRUID`
   (2 digits) for provinces/territories. `DGUID` is also kept.
+- **Canada as one unit**: StatCan publishes no country boundary file (the service has no country layer);
+  `data/boundaries/CA2021_country.geojson` is the dissolve (geometric union) of the cleaned province/territory
+  polygons, made by `pipeline/transform_boundaries_canada.py`. Geometry only; its figures are the ones StatCan
+  publishes for Canada.

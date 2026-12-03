@@ -469,3 +469,10 @@ W06000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/s
 W06000022,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
 W06000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
 W06000024,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W92000004,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,Minority ethnic,92496.0,0.1329112559866537,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,Not known/not disclosed,18250.0,0.026224165604528088,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,White - British,539032.0,0.7745569552953416,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,White - Other,46145.0,0.06630762311347664,uk/sg_pupil_census
+N92000002,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E92000001,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census

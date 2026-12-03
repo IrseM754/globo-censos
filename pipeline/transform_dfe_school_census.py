@@ -19,7 +19,8 @@ Geography, each figure where DfE publishes it, nothing spread or summed:
     'no data' (QUESTIONS.md Q85 asks whether to add an upper-tier geometry);
   - the 9 English regions (E12000001-9) -> UKITL2021 / ITL1 TLC..TLK, checked by name and by the sum of their
     local authorities (exact).
-  Wales, Scotland and Northern Ireland (other school censuses) are 'no data' in both geometries.
+  - England (the "National" rows, country_code E92000001, as published) -> UKCTRY2023 / nation (QUESTIONS.md Q122).
+  Wales, Scotland and Northern Ireland (other school censuses) are 'no data' in every geometry.
 Year 2026 (census day in January of the academic year 2025/26).
 """
 from __future__ import annotations
@@ -32,6 +33,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/dfe_spc"
 YEAR = 2026
@@ -39,6 +41,7 @@ RAW = schema.RAW_DIR / "uk" / "dfe_spc" / f"spc_pupils_ethnicity_and_language_{Y
 OUT = schema.PROCESSED_DIR / "uk_dfe_spc.csv"
 LAD = ("UKLAD2023", "local_authority")
 ITL = ("UKITL2021", "ITL1")
+NATION = (uk_nation.VERSION, uk_nation.LEVEL)
 REGION_ITL1 = {f"E1200000{i}": f"TL{c}" for i, c in zip(range(1, 10), "CDEFGHIJK")}
 # variable -> (layer, column that varies, the other column fixed at "Total")
 VARIABLES = {"ethnicity_pupils": ("culture", "ethnicity_minor", "language"),
@@ -101,7 +104,8 @@ def transform() -> pd.DataFrame:
     for variable, (layer, _, _) in VARIABLES.items():
         for (boundary, level), geo_level, code_col, known, recode in (
                 (LAD, "Local authority", "new_la_code", lad_known, lambda c: c),
-                (ITL, "Regional", "region_code", itl_known, REGION_ITL1.get)):
+                (ITL, "Regional", "region_code", itl_known, REGION_ITL1.get),
+                (NATION, "National", "country_code", set(uk_nation.NATIONS), lambda c: c)):
             t = table(d, variable, geo_level, code_col)
             t["region_id"] = t["code"].map(recode)
             counties = t[~t["region_id"].isin(known)]["code"].unique()

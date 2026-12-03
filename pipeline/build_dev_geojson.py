@@ -6,8 +6,8 @@ and properties file (build_dev_tiles.py, needs Docker), which the web reads.
 
 Areas (see web/src/areas.ts):
   us       counties / states (ACS, ASARB)
-  canada   census divisions (StatCan Census Profile 2021)
-  uk       local authorities (LAD April 2023) / ITL1 regions (ONS England & Wales, NISRA)
+  canada   census divisions / provinces and territories / Canada (StatCan Census Profiles 2001-2021)
+  uk       local authorities (LAD April 2023) / ITL1 regions / nations (ONS England & Wales, NRS, NISRA)
   europe   NUTS3 / NUTS2 / country (Eurostat Census 2021 hub + national censuses and
            registers) and municipalities (LAU 2024 plus the derived boundaries of merged
            municipalities and the Kosovo municipalities)
@@ -80,17 +80,24 @@ NATIONAL_SUFFIX = "__national"
 AREAS: dict[str, dict] = {
     "us": {
         "files": lambda p: p.name.startswith("eeuu_"),
-        "levels": {"county": [("CB2024_county.geojson", None)], "state": [("CB2024_state.geojson", None)]},
+        # nation: the United States as one unit (50 states + DC) with the national figures the Census Bureau / ASARB
+        # publish, never a sum of states (transform_boundaries_us.py, transform_acs.py).
+        "levels": {"county": [("CB2024_county.geojson", None)], "state": [("CB2024_state.geojson", None)],
+                   "nation": [("CB2024_nation.geojson", None)]},
     },
     "canada": {
         "files": lambda p: p.name.startswith("canada_"),
-        "levels": {"census_division": [("CA2021_census_division.geojson", None)]},
+        "levels": {"census_division": [("CA2021_census_division.geojson", None)],
+                   "province": [("CA2021_province.geojson", None)],
+                   "country": [("CA2021_country.geojson", None)]},
     },
     "uk": {
         "files": lambda p: p.name.startswith("uk_"),
         "levels": {
             "local_authority": [("UKLAD2023.geojson", None)],
             "ITL1": [("UKITL2021.geojson", None)],
+            # England, Wales, Scotland, Northern Ireland, each with its own source (QUESTIONS.md Q122, uk_nation.py)
+            "nation": [("UKCTRY2023.geojson", None)],
         },
     },
     "europe": {
@@ -204,7 +211,7 @@ def apply_nuts_partial(feats: list[dict], data: pd.DataFrame, partial: dict[str,
 
 # Coverage simplification tolerance in degrees (~100 m); coarser for country-sized regions.
 DEV_TOLERANCE = 0.001
-DEV_TOLERANCE_BY_LEVEL = {"NUTS0": 0.003, "state": 0.002, "census_division": 0.003}
+DEV_TOLERANCE_BY_LEVEL = {"NUTS0": 0.003, "state": 0.002, "census_division": 0.003, "province": 0.002, "country": 0.003, "nation": 0.002}
 # Islets smaller than this (square degrees, ~0.03 km2 at 60 N) are not drawn in development.
 DEV_MIN_PART_AREA = 1e-5
 
@@ -676,7 +683,7 @@ BORDER_SOURCES = [
     ("europe_ADM1", lambda p: p.get("country")),
     ("uk_ITL1", lambda p: {"TLL": "UK-WLS", "TLM": "UK-SCT", "TLN": "UK-NIR"}.get(p["region_id"], "UK-ENG")),
     ("us_state", lambda p: "US"),
-    ("canada_census_division", lambda p: "CA"),
+    ("canada_province", lambda p: "CA"),
 ]
 BORDERS_TOLERANCE = 0.002
 

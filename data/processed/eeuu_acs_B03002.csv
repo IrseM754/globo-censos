@@ -5927,6 +5927,14 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 55,state,CB2024,2025,culture,race_hispanic_origin,Hispanic or Latino,521813.0,0.08736507764298308,eeuu/acs1_2025
 56,state,CB2024,2025,culture,race_hispanic_origin,Hispanic or Latino,67509.0,0.11466438387575095,eeuu/acs1_2025
 72,state,CB2024,2025,culture,race_hispanic_origin,Hispanic or Latino,3153930.0,0.9902962005880995,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,187959031.0,0.5499337552574264,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: Black or African American alone,40096453.0,0.1173148895984301,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: American Indian and Alaska Native alone,2208877.0,0.0064627701954462526,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: Asian alone,22096709.0,0.06465093001676823,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: Native Hawaiian and Other Pacific Islander alone,657713.0,0.0019243479711896776,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: Some other race alone,1865864.0,0.005459176879453282,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Not Hispanic or Latino: Two or more races,16924696.0,0.049518565712707595,eeuu/acs1_2025
+US,nation,CB2024,2025,culture,race_hispanic_origin,Hispanic or Latino,69975516.0,0.20473556436857843,eeuu/acs1_2025
 01001,county,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,42336.0,0.7062238310507615,eeuu/acs5_2024
 01003,county,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,199426.0,0.8074286709124698,eeuu/acs5_2024
 01005,county,CB2024,2024,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,10773.0,0.4371626831148805,eeuu/acs5_2024

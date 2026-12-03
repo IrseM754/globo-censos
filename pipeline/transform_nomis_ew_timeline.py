@@ -1,7 +1,7 @@
 """England and Wales, 2011 Census (ONS via Nomis; download_nomis_ew_timeline.py) -> common format, for the timeline
 (QUESTIONS.md Q84).
 
-Reads   data/raw/uk/ons_census2021_ew_timeline/2011/<table>_TYPE{464,480}.csv
+Reads   data/raw/uk/ons_census2021_ew_timeline/2011/<table>_TYPE{464,480,499}.csv
 Writes  data/processed/uk_ons_census2021_ew_timeline.parquet
 
 The 2011 counterparts of four modes of transform_nomis_ew.py (same layers and variables):
@@ -23,7 +23,8 @@ the same territory: those 307 are kept; the 11 UKLAD2023 units created by the me
 Christchurch and Poole, Dorset, Buckinghamshire, North and West Northamptonshire, Cumberland, Westmorland and
 Furness, North Yorkshire, Somerset, East and West Suffolk) get 'no data'. The 9 English regions and Wales
 -> ITL1 as in the base transform (published rows, unchanged since 2011; checked against the local-authority sums).
-Scotland and Northern Ireland: not in this source -> 'no data'.
+Scotland and Northern Ireland: not in this source -> 'no data'. Nation level (QUESTIONS.md Q122): England = the
+published E92000001 row of the "countries" geography (TYPE499), Wales = the TLL rows re-coded (as the base transform).
 """
 from __future__ import annotations
 
@@ -35,6 +36,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 import transform_nomis_ew as base  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/ons_census2021_ew_timeline"
 RAW = schema.RAW_DIR / "uk" / "ons_census2021_ew_timeline"
@@ -67,9 +69,11 @@ def transform() -> pd.DataFrame:
     cat_itl = pd.read_csv(schema.BOUNDARIES_DIR / f"{base.ITL_VERSION}.regions.csv", dtype=str, keep_default_na=False)
     itl_names = dict(zip(cat_itl["region_id"], cat_itl["name"]))
     lad_ids = set(cat_lad["region_id"])
-    rows = []
+    rows, england = [], []
     for table, (layer, variable) in TABLES.items():
         lad_df, reg_df = read(table, "TYPE464"), read(table, "TYPE480")
+        england += base.published_england(table, "TYPE499", reg_df, layer, variable, YEAR, SOURCE_ID, read,
+                                          lambda c, t=table: leaves(t, c), base.partition)
         total, cats = leaves(table, list(dict.fromkeys(lad_df["category"])))
         if leaves(table, list(dict.fromkeys(reg_df["category"]))) != (total, cats):
             raise ValueError(f"{table}: categories differ between geography types")
@@ -98,7 +102,9 @@ def transform() -> pd.DataFrame:
                           variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
                           source_id=SOURCE_ID) for rid in ids if rid not in covered]
         print(table, variable, len(cats), "categories;", len(lad), "of", len(lad_all), "2011 local authorities kept")
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df, pd.DataFrame(england, columns=schema.COLUMNS))],
+                     ignore_index=True)
 
 
 def main() -> int:

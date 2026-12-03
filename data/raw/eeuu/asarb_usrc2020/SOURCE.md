@@ -18,8 +18,10 @@
   - `2020_USRC_Group_Detail.xlsx`, sheet "2020 Group by County": adherents of each religious group by county
     (FIPS) -> `religious_adherents`, level `county`.
   - same workbook, sheet "2020 Group by State": the same by state -> level `state`.
-  - `2020_USRC_Summaries.xlsx`, sheets "2020 County Summary" / "2020 State Summary": total adherents per
-    region, used only to check that the group figures add up exactly to the published total.
+  - same workbook, sheet "2020 Group by Nation": the same for the whole country (50 states and DC, as published)
+    -> level `nation`, region_id `US`.
+  - `2020_USRC_Summaries.xlsx`, sheets "2020 County Summary" / "2020 State Summary" / "2020 US Summary": total
+    adherents per region, used only to check that the group figures add up exactly to the published total.
 - **What the figures are**: adherents of congregations of each reporting group (partly estimated by the
   study itself), **not** the total population; groups that reported congregations but no adherent figure
   are not in the partition (empty cells in the workbook). No "unaffiliated" category is published, and

@@ -7,6 +7,8 @@ cell (congregations reported, adherents not) and zero rows are left out of the p
 not part of the published total. share = adherents / published total adherents of the region
 (adherents of congregations, NOT total population; no "unaffiliated" category is computed).
 
+Levels: county, state and nation (the published "Group by Nation" and "US Summary" sheets, region_id `US`).
+
 Regions of the CB2024 catalog that are not in the study (Connecticut planning regions, Puerto Rico,
 island areas) or whose total is 0 get 'no data'. Connecticut's 2020 counties (09001-09015) are not in
 CB2024 and are dropped, never re-aggregated.
@@ -29,16 +31,20 @@ OUT = schema.PROCESSED_DIR / "eeuu_asarb_usrc2020.parquet"
 VERSION = "CB2024"
 YEAR = 2020
 LAYER, VARIABLE = "religion", "religious_adherents"
-# level -> (group sheet, id column, summary sheet, summary id column, id width)
+# level -> (group sheet, id column, summary sheet, summary id column, id pattern)
+# The nation sheets ("2020 Group by Nation", "2020 US Summary": the 50 states and DC, 2020 population 331,449,281)
+# have no id column: their single record gets region_id NATION_ID, the GEOID of the CB2024 nation geometry. These are
+# ASARB's published national figures, never a sum of states.
+NATION_ID = "US"
 LEVELS = {
-    "county": ("2020 Group by County", "FIPS", "2020 County Summary", "FIPS", 5),
-    "state": ("2020 Group by State", "StateCode", "2020 State Summary", "State Code", 2),
+    "county": ("2020 Group by County", "FIPS", "2020 County Summary", "FIPS", r"\d{5}"),
+    "state": ("2020 Group by State", "StateCode", "2020 State Summary", "State Code", r"\d{2}"),
+    "nation": ("2020 Group by Nation", "Nation", "2020 US Summary", "Nation", NATION_ID),
 }
 
 
 def level_rows(level: str, groups: pd.DataFrame, summary: pd.DataFrame) -> pd.DataFrame:
-    _, gid, _, sid, width = LEVELS[level]
-    pat = rf"\d{{{width}}}"
+    _, gid, _, sid, pat = LEVELS[level]
     g = groups[groups[gid].astype(str).str.fullmatch(pat, na=False)].copy()
     s = summary[summary[sid].astype(str).str.fullmatch(pat, na=False)].copy()
     g = g[g["Adherents"].notna() & (g["Adherents"] > 0)]
@@ -74,6 +80,12 @@ def transform() -> pd.DataFrame:
                            dtype={"FIPS": str, "StateCode": str})
     summ = pd.read_excel(RAW / "2020_USRC_Summaries.xlsx", sheet_name=None,
                          dtype={"FIPS": str, "State Code": str})
+    nation_g, nation_s = groups[LEVELS["nation"][0]], summ[LEVELS["nation"][2]]
+    groups[LEVELS["nation"][0]] = nation_g.assign(Nation=nation_g["Group Name"].notna().map({True: NATION_ID}))
+    nation_s = nation_s.assign(Nation=nation_s["Adherents"].notna().map({True: NATION_ID}))
+    if (nation_s["Nation"] == NATION_ID).sum() != 1:
+        raise ValueError("2020 US Summary: expected exactly one national record")
+    summ[LEVELS["nation"][2]] = nation_s
     parts = [level_rows(lv, groups[gs], summ[ss]) for lv, (gs, _, ss, _, _) in LEVELS.items()]
     return schema.coerce(pd.concat(parts, ignore_index=True))
 

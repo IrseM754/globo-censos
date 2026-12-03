@@ -20,7 +20,9 @@ equivalent (Puerto Rico's municipios included). Geographic header: fixed width (
 by POP100 = table total). Data segment: comma separated, 5 link fields (FILEID, STUSAB, CHARITER, CIFSN, LOGRECNO),
 then the cells of the segment's tables in order: 2010 segment 03 = p3, p4, p5, ... (cells from the release's packing
 list); 2000 segment 02 = P6, P7, P8, ... (README: File 02 = P6 to P18; cells from the table metadata).
-Only summary levels 040 (state) and 050 (county), geographic component 00 (whole unit).
+Only summary levels 010 (nation), 040 (state) and 050 (county), geographic component 00 (whole unit). The nation
+rows are the published United States record (50 states and DC, without Puerto Rico), region_id `US` (CB2024 nation
+geometry); the check that the states add up to it is only a check, the figures written are the published ones.
 
 Counties on today's boundaries (CB2024): a county is written only when its territory is the same as on the census'
 boundaries (1 January of the census year). From the Census Bureau's «Substantial Changes to Counties» (saved with the
@@ -63,7 +65,8 @@ RAW = schema.RAW_DIR / "eeuu" / "census_decennial_timeline"
 OUT = schema.PROCESSED_DIR / "eeuu_census_decennial_timeline.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "eeuu_census_decennial_timeline.labels_en.json"
 BOUNDARY_VERSION = "CB2024"
-LEVELS = {"040": "state", "050": "county"}
+LEVELS = {"010": "nation", "040": "state", "050": "county"}
+NATION_ID = "US"   # region_id of the CB2024 nation geometry (50 states + DC, as the United States record)
 LAYER, VARIABLE = "culture", "race_hispanic_origin"
 YEARS = [2010, 2000]
 FILES = ["us"]   # National file (50 states, DC, Puerto Rico and their counties)
@@ -158,7 +161,7 @@ def read_file(year: int, st: str) -> pd.DataFrame:
         if sumlev == "010":
             us_total = int(cut(line, "pop100"))
         if sumlev in LEVELS:
-            code = cut(line, "state") + (cut(line, "county") if sumlev == "050" else "")
+            code = NATION_ID if sumlev == "010" else cut(line, "state") + (cut(line, "county") if sumlev == "050" else "")
             geo[int(cut(line, "logrecno"))] = (LEVELS[sumlev], code, int(cut(line, "pop100")))
     start = offset(year, st)
     rows = []
@@ -205,6 +208,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             s = d[d["level"] == "state"]
             if len(s) != 52 or PUERTO_RICO not in set(s["code"]):
                 raise ValueError(f"{year}: {len(s)} states in the National file")
+            if (d["level"] == "nation").sum() != 1 or d.loc[d["level"] == "nation", "c0"].iloc[0] != d.attrs["us_total"]:
+                raise ValueError(f"{year}: United States record missing or != its POP100")
             states = s.loc[s["code"] != PUERTO_RICO, "c0"].sum()
             if states != d.attrs["us_total"]:
                 raise ValueError(f"{year}: states add up to {states}, United States = {d.attrs['us_total']}")

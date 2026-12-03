@@ -8,7 +8,8 @@ The 2011 counterparts of the 2021 topic summaries of download_nomis_ew.py:
   KS204EW country of birth               NM_611_1
 (KS205EW passports held is not used: people with several passports are counted under each, so it is not a partition
 of the population.) Geographies: TYPE464 (local authorities: district / unitary, prior to April 2015 = the 2011
-census geography) and TYPE480 (regions); rural-urban = total; value measure; columns selected to keep the files
+census geography), TYPE480 (regions) and TYPE499 (countries: England and Wales, England, Wales; the
+published England total for the UK nation level, QUESTIONS.md Q122); rural-urban = total; value measure; columns selected to keep the files
 small. OGL v3.0: raw files versioned.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_nomis_ew_timeline.py
@@ -29,7 +30,8 @@ RAW = schema.RAW_DIR / "uk" / "ons_census2021_ew_timeline"
 YEAR = 2011
 TABLES = {"KS201EW": ("NM_608_1", "Ethnic group"), "KS209EW": ("NM_616_1", "Religion"),
           "QS204EW": ("NM_525_1", "Main language (detailed)"), "KS204EW": ("NM_611_1", "Country of birth")}
-GEOGRAPHIES = {"TYPE464": "local authorities: district / unitary (prior to April 2015)", "TYPE480": "regions"}
+GEOGRAPHIES = {"TYPE464": "local authorities: district / unitary (prior to April 2015)", "TYPE480": "regions",
+               "TYPE499": "countries"}
 SELECT = "date,geography_code,geography_name,cell_name,measures,obs_value,record_offset,record_count"
 
 SOURCE_MD = """# ONS — 2011 Census (England and Wales): ethnic group, religion, main language, country of birth (via Nomis)

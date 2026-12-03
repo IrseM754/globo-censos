@@ -18,6 +18,10 @@ category, checked against MAX_ABS_DIFF / MAX_REL_DIFF), and a district's table t
 from its KS001 total. The region rows are therefore the published ones, and a merged authority's figures are the
 sums of the published district cells (its total = the sum of the district totals).
 
+Nation level (QUESTIONS.md Q122, uk_nation.py): England = the published E92000001 row of the Nomis "countries"
+geography (TYPE499, never the sum of regions or districts); Wales = the TLL rows re-coded (the published W92000004 row,
+checked equal in both files); Scotland and Northern Ireland -> 'no data'.
+
 Geography. The figures are taken for the 376 districts / unitary authorities of the 2001 census (Nomis TYPE486,
 GSS codes) and a today's local authority (UKLAD2023) gets data only when it is a whole 2001 district or an exact
 union of whole 2001 districts; its figures are then the sums of the published district figures (never split,
@@ -51,6 +55,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/ons_census2001_timeline"
 RAW = schema.RAW_DIR / "uk" / "ons_census2001_timeline"
@@ -75,7 +80,7 @@ TABLES = {"KS006": ("culture", "ethnicity", "C_ETHPUK11"),
 
 
 def have_raw() -> bool:
-    return all((RAW / f"{t}_{g}.csv").is_file() for t in TABLES for g in ("TYPE486", "TYPE480"))
+    return all((RAW / f"{t}_{g}.csv").is_file() for t in TABLES for g in ("TYPE486", "TYPE480", "TYPE499"))
 
 
 def clean(s: str) -> str:
@@ -199,6 +204,7 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
     for n in notes:
         print("  ", n)
     rows: list[dict] = []
+    england: list[dict] = []
     labels: dict[str, dict[str, str]] = {}
     for table, (layer, variable, dim) in TABLES.items():
         leaves, children = category_tree(dim)
@@ -211,6 +217,12 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             for p, kids in children.items():
                 if sum(cells[k] for k in kids) != cells[p]:
                     raise ValueError(f"{table} {code}: children of category {p} do not add up to it")
+        ctry = read_table(table, "TYPE499", dim)
+        eng = ctry.get(uk_nation.ENGLAND)
+        if eng is None or ctry.get(uk_nation.WALES) != reg["W92000004"] or sum(eng[c] for c in leaves) != eng[0]:
+            raise ValueError(f"{table}: England missing, leaves not adding up, or Wales differs between files")
+        england += uk_nation.england_rows(eng[0], {leaves[c]: eng[c] for c in leaves}, layer, variable, YEAR,
+                                          SOURCE_ID)
         for cat in reg["W92000004"]:  # each area is adjusted on its own: sums agree only approximately
             ew_dist, ew_reg = sum(v[cat] for v in dist.values()), sum(v[cat] for v in reg.values())
             if abs(ew_dist - ew_reg) > max(MAX_ABS_DIFF, MAX_REL_DIFF * ew_reg):
@@ -235,7 +247,9 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
         labels[variable] = {v: v for v in leaves.values()}  # published in English
         print(f"{table} ({variable}): England and Wales {sum(v[0] for v in reg.values())}, {len(leaves)} categories,"
               f" {len(sums)} local authorities with data, {len(set(target.values()) - set(sums))} with a boundary change")
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    nation = uk_nation.nation_rows(df, pd.DataFrame(england, columns=schema.COLUMNS))
+    return pd.concat([df, nation], ignore_index=True), labels
 
 
 def main(argv: list[str] | None = None) -> int:

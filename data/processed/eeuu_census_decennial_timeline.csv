@@ -25606,6 +25606,14 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 78010,county,CB2024,2000,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
 78020,county,CB2024,2000,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
 78030,county,CB2024,2000,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Hispanic or Latino,35305818.0,0.12545511648975896,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: American Indian and Alaska Native alone,2068883.0,0.007351535029401727,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Asian alone,10123169.0,0.03597150322761299,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Black or African American alone,33947837.0,0.12062968900509116,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Native Hawaiian and Other Pacific Islander alone,353509.0,0.001256153101315432,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Some other race alone,467770.0,0.001662166270738,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Two or more races,4602146.0,0.01635319035896232,eeuu/census_decennial_timeline
+US,nation,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,194552774.0,0.6913206465171194,eeuu/census_decennial_timeline
 01,state,CB2024,2000,culture,race_hispanic_origin,Hispanic or Latino,75830.0,0.017051561691889098,eeuu/census_decennial_timeline
 01,state,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: American Indian and Alaska Native alone,21618.0,0.004861145465584313,eeuu/census_decennial_timeline
 01,state,CB2024,2000,culture,race_hispanic_origin,Not Hispanic or Latino: Asian alone,30989.0,0.006968361404061074,eeuu/census_decennial_timeline
@@ -51710,6 +51718,14 @@ region_id,level,boundary_version,year,layer,variable,category,value,share,source
 78010,county,CB2024,2010,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
 78020,county,CB2024,2010,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
 78030,county,CB2024,2010,culture,race_hispanic_origin,no data,,,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Hispanic or Latino,50477594.0,0.1634925457610986,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: American Indian and Alaska Native alone,2247098.0,0.007278155385034261,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Asian alone,14465124.0,0.04685128113495198,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Black or African American alone,37685848.0,0.12206119072723247,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Native Hawaiian and Other Pacific Islander alone,481576.0,0.001559782865590757,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Some Other Race alone,604265.0,0.0019571618877938244,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Two or More Races,5966481.0,0.019324914098029815,eeuu/census_decennial_timeline
+US,nation,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: White alone,196817552.0,0.6374749681402683,eeuu/census_decennial_timeline
 01,state,CB2024,2010,culture,race_hispanic_origin,Hispanic or Latino,185602.0,0.03883101493471606,eeuu/census_decennial_timeline
 01,state,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: American Indian and Alaska Native alone,25907.0,0.005420173833868649,eeuu/census_decennial_timeline
 01,state,CB2024,2010,culture,race_hispanic_origin,Not Hispanic or Latino: Asian alone,52937.0,0.011075297882560878,eeuu/census_decennial_timeline

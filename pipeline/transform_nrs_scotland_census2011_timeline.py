@@ -32,6 +32,9 @@ Perth and Kinross (S12000024), North Lanarkshire (S12000044) and Glasgow City (S
 2018-2019 (new codes S12000047-S12000050): their 2011 figures do not refer to today's areas -> 'no data' (never
 re-estimated). Scotland (S92000003) -> UKITL2021 / ITL1 TLM. Every other UK local authority and ITL1 region ->
 'no data' in this source.
+
+Nation level (QUESTIONS.md Q122, uk_nation.py): the Scotland (TLM) ITL1 rows, already the published whole-nation
+figures, re-coded to the ONS country code (UKCTRY2023 / nation); the other nations -> 'no data'.
 """
 from __future__ import annotations
 
@@ -44,6 +47,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/nrs_census2011_timeline"
 RAW = schema.RAW_DIR / "uk" / "nrs_census2011_timeline"
@@ -145,7 +149,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
         labels[variable] = {c: c for _, c in cols}  # published in English
         print(f"{fname} ({variable}): Scotland {scot[0]}, {len(cols)} categories, "
               f"{len(units) - 1} of {len(cas)} council areas kept")
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df)], ignore_index=True), labels
 
 
 def main() -> int:

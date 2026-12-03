@@ -23,6 +23,9 @@ aggregating its Small Area statistics with an official Small Area -> new distric
 SOURCE.md); they are NISRA's figures, nothing is re-estimated here. The 26 pre-2015 districts (sheet LGD) do not
 match today's geometry and are not used. Sheet NI (N92000002) -> UKITL2021 / ITL1 TLN. Every other UK local
 authority and ITL1 region -> 'no data' in this source.
+
+Nation level (QUESTIONS.md Q122, uk_nation.py): the Northern Ireland (TLN) ITL1 rows, already the published whole-nation
+figures, re-coded to the ONS country code (UKCTRY2023 / nation); the other nations -> 'no data'.
 """
 from __future__ import annotations
 
@@ -36,6 +39,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import uk_nation  # noqa: E402
 
 SOURCE_ID = "uk/nisra_census2011_timeline"
 RAW = schema.RAW_DIR / "uk" / "nisra_census2011_timeline"
@@ -137,7 +141,8 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
                           source_id=SOURCE_ID) for rid in ids if rid not in covered]
         labels[variable] = {c: c for c in cats}  # published in English
         print(f"{stem} ({variable}): Northern Ireland {ni_total}, {len(cats)} categories")
-    return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
+    df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
+    return pd.concat([df, uk_nation.nation_rows(df)], ignore_index=True), labels
 
 
 def main() -> int:

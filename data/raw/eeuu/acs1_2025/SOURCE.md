@@ -5,7 +5,8 @@
 - **Download date**: 2026-11-26
 - **Licence**: public domain (U.S. Government Work).
 - **Reference year**: 2025 (calendar year 2025, 1-year estimates; released September 2026).
-- **Coverage**: only geographies with 65,000 people or more (every state, the larger counties). Smaller counties keep
+- **Coverage**: only geographies with 65,000 people or more (the nation, every state, the larger counties; the United States record, GEO_ID `0100000US`, is the
+  50 states and DC, without Puerto Rico). Smaller counties keep
   the 5-year estimates 2020-2024 (`data/raw/eeuu/acs5_2024/`): the newest official figure of each region wins
   (QUESTIONS.md Q58), with its year and kind shown in the map.
 - **Files**: `acsdt1y2025-<table>.dat` (data), `Geos20251YR.txt` (geographies),

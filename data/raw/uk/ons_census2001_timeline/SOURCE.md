@@ -6,12 +6,15 @@
 - **URLs**:
   - KS006 Ethnic group, pre-2009 local authorities: district / unitary (2001 census geography): https://www.nomisweb.co.uk/api/v01/dataset/NM_1606_1.data.csv?date=latest&geography=2092957703TYPE486&measures=20100&select=date,geography_code,geography_name,c_ethpuk11,c_ethpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - KS006 Ethnic group, regions: https://www.nomisweb.co.uk/api/v01/dataset/NM_1606_1.data.csv?date=latest&geography=2092957703TYPE480&measures=20100&select=date,geography_code,geography_name,c_ethpuk11,c_ethpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
+  - KS006 Ethnic group, countries: https://www.nomisweb.co.uk/api/v01/dataset/NM_1606_1.data.csv?date=latest&geography=2092957703TYPE499&measures=20100&select=date,geography_code,geography_name,c_ethpuk11,c_ethpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - KS006 category codelist: https://www.nomisweb.co.uk/api/v01/dataset/NM_1606_1/c_ethpuk11.def.sdmx.json
   - KS007 Religion, pre-2009 local authorities: district / unitary (2001 census geography): https://www.nomisweb.co.uk/api/v01/dataset/NM_1607_1.data.csv?date=latest&geography=2092957703TYPE486&measures=20100&select=date,geography_code,geography_name,c_relpuk11,c_relpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - KS007 Religion, regions: https://www.nomisweb.co.uk/api/v01/dataset/NM_1607_1.data.csv?date=latest&geography=2092957703TYPE480&measures=20100&select=date,geography_code,geography_name,c_relpuk11,c_relpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
+  - KS007 Religion, countries: https://www.nomisweb.co.uk/api/v01/dataset/NM_1607_1.data.csv?date=latest&geography=2092957703TYPE499&measures=20100&select=date,geography_code,geography_name,c_relpuk11,c_relpuk11_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - KS007 category codelist: https://www.nomisweb.co.uk/api/v01/dataset/NM_1607_1/c_relpuk11.def.sdmx.json
   - UV008 Country of birth, pre-2009 local authorities: district / unitary (2001 census geography): https://www.nomisweb.co.uk/api/v01/dataset/NM_1641_1.data.csv?date=latest&geography=2092957703TYPE486&measures=20100&select=date,geography_code,geography_name,c_cob,c_cob_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - UV008 Country of birth, regions: https://www.nomisweb.co.uk/api/v01/dataset/NM_1641_1.data.csv?date=latest&geography=2092957703TYPE480&measures=20100&select=date,geography_code,geography_name,c_cob,c_cob_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
+  - UV008 Country of birth, countries: https://www.nomisweb.co.uk/api/v01/dataset/NM_1641_1.data.csv?date=latest&geography=2092957703TYPE499&measures=20100&select=date,geography_code,geography_name,c_cob,c_cob_name,measures,obs_value,record_offset,record_count (pages of 25000 rows, `&recordoffset=`)
   - UV008 category codelist: https://www.nomisweb.co.uk/api/v01/dataset/NM_1641_1/c_cob.def.sdmx.json
   - KS001 All people, pre-2009 local authorities: https://www.nomisweb.co.uk/api/v01/dataset/NM_1634_1.data.csv?date=latest&geography=2092957703TYPE486&measures=20100&cell=0&select=date,geography_code,geography_name,cell_name,obs_value
   - KS001 All people, local authorities prior to April 2015: https://www.nomisweb.co.uk/api/v01/dataset/NM_1634_1.data.csv?date=latest&geography=2092957703TYPE464&measures=20100&cell=0&select=date,geography_code,geography_name,cell_name,obs_value
@@ -48,13 +51,16 @@
 - **Files**:
   - `KS006_TYPE486.csv` (699046 bytes, SHA-256 6c71eb76c8c5a79da10178103c81f29dc5c7166ec699f0d5fc9721194106a3e5)
   - `KS006_TYPE480.csv` (18506 bytes, SHA-256 5a1ccb7c45a4835cc37c5d842f8fb530470f998ad2d0598b1f859bb338fb2848)
-  - `codelist_c_ethpuk11.json` (8543 bytes, SHA-256 9311b76b2624a01347b99512debcc0cee16b9c8685302dddde3e935920800b53)
+  - `KS006_TYPE499.csv` (5518 bytes, SHA-256 88cb43a0df27016e77d5cd42977455c42c7f1e64a83494246c03550d58020793)
+  - `codelist_c_ethpuk11.json` (8543 bytes, SHA-256 865bbe749c5d7dcec59a61e4f1ebc1b656fb335930cd4bea690a13fd7053a549)
   - `KS007_TYPE486.csv` (274445 bytes, SHA-256 4e97f6c82a9b7bf6ef1fa87222049b74cecd79ac17219c2440032360dadc241f)
   - `KS007_TYPE480.csv` (7276 bytes, SHA-256 f608f47127511b114615901c18ba88f8406a5346dc203eac663b3ccc63eefbe9)
-  - `codelist_c_relpuk11.json` (3887 bytes, SHA-256 26282f7d10f17490f5456ef88a2ab475bf65f502a5596b22765d546935748dc0)
+  - `KS007_TYPE499.csv` (2229 bytes, SHA-256 a46a6cde9d5c9d5634e6747fb9350191219ff74ca255ef7011b2a1911905b825)
+  - `codelist_c_relpuk11.json` (3887 bytes, SHA-256 eb46213fd2f032d0fac095c9b64c3453b3d359089aabf4c41a7f931462c50a57)
   - `UV008_TYPE486.csv` (2356860 bytes, SHA-256 95bc432e8bd324f8a44cb1272f31e5fa095f1f5c2894042c3897665379a49430)
   - `UV008_TYPE480.csv` (60770 bytes, SHA-256 85abb4448613266632c46653693586ae72376c685162e73d1bf813c414da9f1c)
-  - `codelist_c_cob.json` (27681 bytes, SHA-256 f3817a79b4bd950db0ca5bf6defef6e063d63353a574ef8c3d674eecab2ed2f0)
+  - `UV008_TYPE499.csv` (18191 bytes, SHA-256 cd6d11f9176aa8b9df6ae9558b4f646bcb986757b1841cf976fd68a7db8c425d)
+  - `codelist_c_cob.json` (27681 bytes, SHA-256 30cfde8b73f386516a400b334c8985059ed48c84e5531c0c7cffebb429005e2f)
   - `KS001_TYPE486.csv` (19803 bytes, SHA-256 2f53c1aabd55e33777600db7bcc8a0023ccf8f75394f84742a0b88f406a51d97)
   - `KS001_TYPE464.csv` (18336 bytes, SHA-256 3cad07a49d183a1d891b39e023e524380ef57a03dad345661d44f70cb4088889)
   - `KS001_children_E06000047.csv` (424 bytes, SHA-256 1c2df04ad5b40d6c4bed850c19ec3f0d3eecf84585c8489171097e26e3ef44f5)

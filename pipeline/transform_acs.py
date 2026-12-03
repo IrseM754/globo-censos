@@ -3,10 +3,11 @@
 Usage:  .venv\\Scripts\\python.exe pipeline/transform_acs.py [B03002 ...]   (no args: all configured tables)
 
 Reads data/raw/eeuu/acs1_2025/ and data/raw/eeuu/acs5_2024/ ({acsdt<1|5>y<year>-<table>.dat, Table_Shells}).
-Writes data/processed/eeuu_acs_<table>.{csv,parquet} with the county and state levels (Q3).
+Writes data/processed/eeuu_acs_<table>.{csv,parquet} with the county and state levels (Q3) and the nation
+(the published United States record, 0100000US, region_id `US`).
 
 Newest data first (QUESTIONS.md Q58): each region gets the 1-year 2025 estimate when the Census publishes one
-for it (every state and the counties of 65,000 people or more, with every leaf of the table present); the
+for it (the nation, every state and the counties of 65,000 people or more, with every leaf of the table present); the
 other counties keep the 5-year 2020-2024 estimate. Same tables, same labels and universes (checked: the
 2025 1-year and 2024 5-year table shells are identical for every table used); `year` and `source_id` tell
 each region's release. Figures are never mixed within a region.
@@ -37,7 +38,11 @@ def raw_dir(product: int, year: int) -> Path:
 def source_id(product: int, year: int) -> str:
     return f"eeuu/acs{product}_{year}"
 
-LEVELS = {"county": "0500000US", "state": "0400000US"}  # GEO_ID prefix
+# GEO_ID prefix. The nation (summary level 010, GEO_ID 0100000US = the 50 states and DC, without Puerto Rico) is
+# written with region_id NATION_ID, the GEOID of the CB2024 nation geometry (transform_boundaries_us.py): the figure
+# published by the Census Bureau for the United States, never a sum of states.
+LEVELS = {"county": "0500000US", "state": "0400000US", "nation": "0100000US"}
+NATION_ID = "US"
 TOTAL = 1
 
 # table -> configuration. "leaves": explicit list of leaf variables, or "auto" (every row whose
@@ -194,6 +199,8 @@ def transform_release(table: str, product: int, year: int, strict: bool = False)
     for level, prefix in LEVELS.items():
         sub = raw[raw["GEO_ID"].str.startswith(prefix)].copy()
         sub["region_id"] = sub["GEO_ID"].str[len(prefix):]
+        if level == "nation":
+            sub = sub[sub["GEO_ID"] == prefix].assign(region_id=NATION_ID)
         catalog = pd.read_csv(schema.BOUNDARIES_DIR / f"{BOUNDARY_VERSION}_{level}.regions.csv", dtype=str)
         valid = set(catalog["region_id"])
         extra = (~sub["region_id"].isin(valid)).sum()

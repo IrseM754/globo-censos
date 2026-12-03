@@ -24,6 +24,8 @@ export interface GeoLevel {
 export const US_LEVELS: GeoLevel[] = [
   { id: "county", label: "level.us.county", priority: true, file: "us_county" },
   { id: "state", label: "level.us.state", priority: false, file: "us_state" },
+  /** The United States as one unit (50 states + DC), with the national figures the Census Bureau and ASARB publish. */
+  { id: "nation", label: "level.us.nation", priority: false, file: "us_nation" },
 ];
 
 /** Europe (Eurostat Census 2021 hub): NUTS3 is the priority level, NUTS2 and country are selectable. */
@@ -37,15 +39,21 @@ export const EUROPE_LEVELS: GeoLevel[] = [
   { id: "ADM1", label: "level.eu.adm1", priority: false, file: "europe_ADM1", always: true },
 ];
 
-/** Canada: census divisions (the Census Profile used has no province rows). */
+/**
+ * Canada: census divisions (priority), provinces and territories, and Canada as a whole. Each level carries the
+ * figures Statistics Canada publishes for that geography (Census Profile), never sums of census divisions.
+ */
 export const CANADA_LEVELS: GeoLevel[] = [
   { id: "census_division", label: "level.ca.census_division", priority: true, file: "canada_census_division" },
+  { id: "province", label: "level.ca.province", priority: false, file: "canada_province" },
+  { id: "country", label: "level.ca.country", priority: false, file: "canada_country" },
 ];
 
 /** United Kingdom (Q25 = A): local authorities (April 2023) as priority, ITL1 regions. */
 export const UK_LEVELS: GeoLevel[] = [
   { id: "local_authority", label: "level.uk.local_authority", priority: true, file: "uk_local_authority" },
   { id: "ITL1", label: "level.uk.itl1", priority: false, file: "uk_ITL1" },
+  { id: "nation", label: "level.uk.nation", priority: false, file: "uk_nation" },
 ];
 
 export function defaultLevel(levels: GeoLevel[]): GeoLevel {

@@ -8,7 +8,8 @@ The newest figures (download_acs.py) are the 5-year 2020-2024 and 1-year 2025 re
 2006 and 2001 have no 5-year release (the first one is 2005-2009); the 2000 census is older than the timeline.
 Tables: B03002, B04006, B05012, B05006, C16001, B05001 (as the newest release; 2011: B16001 for C16001). The sequence files used are those
 the Census Bureau's lookup assigns to these tables, from each state's folder (the country-wide files hold no states
-or counties).
+or counties) and from the country-wide folder "UnitedStates" (saved as "us"), only for its United States record
+(summary level 010, the published national figure).
 Also saved: the Census Bureau's lists of substantial county changes (2010s and 2020s), used by the transform to
 leave out the counties whose territory changed between the release and today's boundaries.
 
@@ -25,6 +26,7 @@ import hashlib
 import io
 import re
 import sys
+import time
 import zipfile
 from datetime import date
 from pathlib import Path
@@ -51,7 +53,8 @@ SEQ = {
     2011: ("documentation/5_year/user_tools/Sequence_Number_and_Table_Number_Lookup.txt",
            "documentation/5_year/user_tools/ACS2011_5-Year_TableShells.xls"),
 }
-# the country-wide sequence files hold no states or counties: those are in each state's folder (50 states, DC, PR)
+# the country-wide sequence files hold no states or counties: those are in each state's folder (50 states, DC, PR);
+# the country-wide folder ("UnitedStates") is also taken, for the nation record (summary level 010)
 STATES = "data/5_year_seq_by_state"
 GEOS = "All_Geographies_Not_Tracts_Block_Groups"
 
@@ -62,7 +65,8 @@ SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-year estimat
   - 2021 (period 2017-2021): `table-based-SF/data/5YRData/acsdt5y2021-<table>.dat`, `table-based-SF/documentation/`
     (`Geos20215YR.txt`, `ACS20215YR_Table_Shells.txt`), same layout as `../acs5_2024/`.
   - 2016 (2012-2016) and 2011 (2007-2011): Sequence-Based Summary File, one folder per state (50 states, DC, Puerto
-    Rico): `data/5_year_seq_by_state/<State>/All_Geographies_Not_Tracts_Block_Groups/` (`<year>5<st><seq>000.zip`,
+    Rico) and the country-wide folder `UnitedStates` (`us`, used only for its United States record, summary level
+    010): `data/5_year_seq_by_state/<State>/All_Geographies_Not_Tracts_Block_Groups/` (`<year>5<st><seq>000.zip`,
     estimates file `e<year>5<st><seq>000.txt`; geography file `g<year>5<st>.csv`), saved in `<year>/<st>/`, with the
     sequence/table lookup and the table shells of each release (`documentation/…/user_tools/`).
 - **Tables**: {tables} (2011: B16001 instead of C16001, which that release does not have)
@@ -77,7 +81,11 @@ SOURCE_MD = """# U.S. Census Bureau — American Community Survey 5-year estimat
 
 
 def get(url: str) -> bytes:
-    r = requests.get(url, headers=HEADERS, timeout=600)
+    for attempt in range(5):
+        r = requests.get(url, headers=HEADERS, timeout=600)
+        if r.status_code != 429 or attempt == 4:   # the server rate-limits the many folder listings: wait and retry
+            break
+        time.sleep(30 * (attempt + 1))
     r.raise_for_status()
     return r.content
 
@@ -121,9 +129,9 @@ def main(args: list[str]) -> int:
         save(out / Path(lookup_rel).name, lookup, files)
         save(out / Path(shells_rel).name, get(f"{SF}/{year}/{shells_rel}"), files)
         seqs = sorted(set(sequences(lookup, TABLES_BY_YEAR.get(year, TABLES)).values()))
-        states = sorted(set(re.findall(r'href="([A-Za-z]+)/"', get(f"{SF}/{year}/{STATES}/").decode())) - {"UnitedStates"})
-        if len(states) != 52:
-            raise ValueError(f"{year}: {len(states)} state folders")
+        states = sorted(set(re.findall(r'href="([A-Za-z]+)/"', get(f"{SF}/{year}/{STATES}/").decode())))
+        if len(states) != 53 or "UnitedStates" not in states:
+            raise ValueError(f"{year}: {len(states)} state folders (52 + UnitedStates expected)")
         for state in states:
             folder = f"{SF}/{year}/{STATES}/{state}/{GEOS}"
             (ab,) = set(re.findall(rf'href="g{year}5([a-z]{{2}})\.csv"', get(f"{folder}/").decode()))
