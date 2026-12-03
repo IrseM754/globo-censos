@@ -1455,6 +1455,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Luxemburgo por municipio** (censo 2021, STATEC LUSTAT DF_B1625/B1626; agente): ciudadanía y país de nacimiento en grupos amplios para los 100 municipios (los dos fusionados en 2023, suma exacta). Dudas en **Q103**.
 - **Portugal, extranjeros con título de residencia 2023** (INE 0013219, AIMA; agente): por nacionalidad en NUTS 2 y NUTS 3, modo de titulares de permiso. Reino Unido: país de nacimiento/nacionalidad sin nada más nuevo que la APS ya integrada (Q104). Dudas en **Q105**.
 - **Religión en Dinamarca y Noruega** (agente): afiliación a la Iglesia nacional por municipio (DST KM6/KM1, SSB 12026), variante nueva «Membership of the national church» del modo Religión. Islandia ya tenía MAN10001. Dudas en **Q106**.
+- **Rusia, país de nacimiento** (censo 2020, tomo 6, por sujeto federal; agente). Montenegro: el censo 2023 no publica país de nacimiento. Dudas en **Q107**.
 - Test web obsoleto corregido (el color de reserva es hex desde f1a1ec5).
 - Descartado por ahora: Noruega (reformas municipales y de condados en 2020 y 2024: solo valdría a nivel de país). ACS antiguas de EE. UU.: hasta 2020 solo en el formato antiguo por secuencias y estados (sin clave de API); queda para después. Eurostat 2011: solo NUTS 2 y grupos amplios (país / otro UE / fuera de la UE).
 

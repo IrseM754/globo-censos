@@ -929,3 +929,12 @@ Dinamarca y Noruega no tenían ningún dato en el modo Religión. Añadida la **
 2. **Noruega, reparto nacional por comunidades** (SSB 06326, 1-1-2026: solo comunidades subvencionadas, 9 grupos): preparado pero **no se muestra** (`WITH_COMMUNITIES = False`): el resto mezclaría el registro de la Iglesia (año 2025), 06326 (1-1-2026) y la población del 1-1-2026. ¿Mostrarlo?
 3. **Dinamarca, nivel por defecto**: el dato del país (1-10-2026) es más nuevo que el municipal (1-1-2026); por la regla del dato más reciente, el nivel por defecto de Dinamarca en este modo es el país. ¿Preferir los municipios?
 4. La etiqueta noruega publicada «Medlemmer og tilhørige i Dnk» es antigua (desde 2021 solo cuenta miembros); se guarda tal cual, en inglés «Members of the Church of Norway».
+
+## Q107 — Rusia: país de nacimiento (censo 2020, tomo 6) y Montenegro (no bloquea) · ABIERTA · 2026-12-03
+Añadido Rosstat VPN-2020, tomo 6, tabla 1 (1-10-2021, por sujeto federal; descargado del Internet Archive con el SHA-1 del Archive, como los demás ficheros de Rosstat; crudo sin versionar, sin licencia).
+1. «Территория не указана» (lugar de nacimiento no consta, 14 % de media, hasta un tercio en Moscú) se trata como **residual** (no colorea ni raya).
+2. **Abjasia y Osetia del Sur** aparecen en la tabla de Rosstat como países: se muestran con su nombre ruso publicado, **sin traducir** (territorios disputados, la ONU los considera parte de Georgia). ¿Traducir como «Abkhazia» / «South Ossetia» con una nota?
+3. Rosstat cuenta en «Российская Федерация» a los nacidos en Crimea y Sebastopol: se deja tal cual, explicado en la nota del panel. ¿Basta?
+4. No se añade el desglose por sujeto o distrito federal de nacimiento. ¿Añadirlo como variante?
+5. **Montenegro**: el censo 2023 no publica la población por país o lugar de nacimiento (solo inmigrantes, por país de origen); el modo queda vacío. ¿Mostrar «inmigrantes por país de origen» por municipio como variante? Recomendación: no.
+6. **Bielorrusia**: el censo 2019 no publica ciudadanía ni país de nacimiento por óblast (solo «migrantes externos por país de residencia anterior», 764.043 personas, 8,1 %, boletín index_28006 y tomo 2 tabla 9.7). ¿Mostrarlo como variante con esa etiqueta explícita, o dejar Bielorrusia sin esos modos? Recomendación: dejarla sin ellos (no es la misma variable). La base interactiva census.belstat.gov.by quizá tenga ciudadanía, pero no se puede consultar por script (Fase 7).

@@ -1854,6 +1854,19 @@
    "unranked": []
   }
  },
+ "russia/rosstat_vpn2020_birthplace": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Российская Федерация"
+   ],
+   "neutral": [
+    "Территория не указана"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "san_marino/statistica_cittadinanza": {
   "citizenship_country": {
    "foreign_only": false,

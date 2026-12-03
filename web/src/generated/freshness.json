@@ -2716,6 +2716,15 @@
    ]
   },
   "RU": {
+   "birthplace": [
+    {
+     "years": "2021",
+     "kind": "census (All-Russian Population Census 2020), 1 Oct",
+     "variable": "country_of_birth",
+     "source_id": "russia/rosstat_vpn2020_birthplace",
+     "levels": "subject (60)"
+    }
+   ],
    "ethnicity": [
     {
      "years": "2010",

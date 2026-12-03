@@ -53320,6 +53320,152 @@ russia/rosstat_vpn2020:
   - en: Japanese
     original: Японский
     status: ok
+russia/rosstat_vpn2020_birthplace:
+  country_of_birth:
+  - en: Абхазия
+    original: Абхазия
+    status: needs_review
+  - en: Austria
+    original: Австрия
+    status: ok
+  - en: Azerbaijan
+    original: Азербайджан
+    status: ok
+  - en: Armenia
+    original: Армения
+    status: ok
+  - en: Afghanistan
+    original: Афганистан
+    status: ok
+  - en: Belarus
+    original: Беларусь
+    status: ok
+  - en: Bulgaria
+    original: Болгария
+    status: ok
+  - en: Hungary
+    original: Венгрия
+    status: ok
+  - en: Viet Nam
+    original: Вьетнам
+    status: ok
+  - en: Germany
+    original: Германия
+    status: ok
+  - en: Greece
+    original: Греция
+    status: ok
+  - en: Georgia
+    original: Грузия
+    status: ok
+  - en: Egypt
+    original: Египет
+    status: ok
+  - en: Israel
+    original: Израиль
+    status: ok
+  - en: India
+    original: Индия
+    status: ok
+  - en: Iraq
+    original: Ирак
+    status: ok
+  - en: Iran (Islamic Republic of)
+    original: Иран (Исламская Республика)
+    status: ok
+  - en: Spain
+    original: Испания
+    status: ok
+  - en: Italy
+    original: Италия
+    status: ok
+  - en: Kazakhstan
+    original: Казахстан
+    status: ok
+  - en: Kyrgyzstan
+    original: Киргизия
+    status: ok
+  - en: China
+    original: Китай
+    status: ok
+  - en: Korea (Democratic People's Republic of)
+    original: Корея (Народно-Демократическая Республика)
+    status: ok
+  - en: Korea (Republic of)
+    original: Корея (Республика)
+    status: ok
+  - en: Cuba
+    original: Куба
+    status: ok
+  - en: Latvia
+    original: Латвия
+    status: ok
+  - en: Lithuania
+    original: Литва
+    status: ok
+  - en: Moldova
+    original: Молдова
+    status: ok
+  - en: Mongolia
+    original: Монголия
+    status: ok
+  - en: Poland
+    original: Польша
+    status: ok
+  - en: Russian Federation
+    original: Российская Федерация
+    status: ok
+  - en: Romania
+    original: Румыния
+    status: ok
+  - en: Serbia
+    original: Сербия
+    status: ok
+  - en: Syrian Arab Republic
+    original: Сирийская Арабская Республика
+    status: ok
+  - en: United Kingdom
+    original: Соединенное Королевство
+    status: ok
+  - en: United States of America
+    original: Соединенные Штаты Америки
+    status: ok
+  - en: Tajikistan
+    original: Таджикистан
+    status: ok
+  - en: Territory of birth not stated
+    original: Территория не указана
+    status: ok
+  - en: Turkmenistan
+    original: Туркменистан
+    status: ok
+  - en: Türkiye
+    original: Турция
+    status: ok
+  - en: Uzbekistan
+    original: Узбекистан
+    status: ok
+  - en: Ukraine
+    original: Украина
+    status: ok
+  - en: Finland
+    original: Финляндия
+    status: ok
+  - en: France
+    original: Франция
+    status: ok
+  - en: Czechia
+    original: Чехия
+    status: ok
+  - en: Estonia
+    original: Эстония
+    status: ok
+  - en: Южная Осетия
+    original: Южная Осетия
+    status: needs_review
+  - en: Other countries
+    original: другие страны мира
+    status: ok
 san_marino/statistica_cittadinanza:
   citizenship_country:
   - en: Other

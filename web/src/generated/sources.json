@@ -561,7 +561,7 @@
    "reference": "1 January 2026 (persons in the Central Person Register by membership of the National Church, Folkekirken).",
    "licence": "DST open data, free reuse with source attribution (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).",
    "url": "https://api.statbank.dk/v1/data",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/national_church_membership"
    ],
@@ -585,7 +585,7 @@
    "reference": "first day of quarter 2026K4 (persons in the Central Person Register by membership of the National Church, Folkekirken).",
    "licence": "DST open data, free reuse with source attribution (https://www.dst.dk/en/OmDS/omdatabanken/licens - Creative Commons Attribution 4.0).",
    "url": "https://api.statbank.dk/v1/data",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/national_church_membership"
    ],
@@ -2679,7 +2679,7 @@
    "downloaded": "2026-12-03",
    "reference": "statistics year 2025: members of the Church of Norway from the Church's membership register for 2025 (SSB gives no exact day); 'Total population' = registered residents on 1 January 2026 (checked: equal to table 07459, 1 January 2026; SSB divides the members by it for 'Members of The Church of Norway as a percentage of inhabitants', table 12025); members outside the Church of Norway as counted on 1 January 2025 (equal to table 06326, year 2025).",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/national_church_membership"
    ],
@@ -2996,7 +2996,7 @@
    "downloaded": "2026-12-03",
    "reference": "31 December 2023 (stock of foreign citizens with legal status of residence; annual).",
    "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\"); the terms page could not be read by script (the portal answers scripts with an anti-bot check), so the exact terms are to be confirmed (Phase 7). The figures are shown citing INE.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/residence_permit_citizenship_country"
    ],
@@ -3118,6 +3118,26 @@
     "culture/citizenship_country",
     "culture/ethnicity",
     "language/mother_tongue"
+   ],
+   "levels": [
+    "subject"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "RUSUBJ2017"
+   ]
+  },
+  {
+   "source_id": "russia/rosstat_vpn2020_birthplace",
+   "title": "Rosstat — All-Russian Population Census 2020 (VPN-2020, October 2021): population by place of birth",
+   "downloaded": "2026-12-03",
+   "licence": "not stated (the volume pages only carry «© 1999—2026 Copyright Федеральная служба государственной статистики»). As for the other Rosstat files (CLAUDE.md, sources without a clear licence), the figures are shown citing \"Rosstat, All-Russian Population Census 2020\" and the workbook is not versioned (regenerate with pipeline/download_rosstat_vpn2020_birthplace.py); asking Rosstat for permission is left for Phase 7.",
+   "reference": "1 October 2021 (census held 15 October – 14 November 2021, reference 00:00 on 1 October 2021; called \"2020\" after its original, postponed date); permanent population.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
    ],
    "levels": [
     "subject"
@@ -4319,7 +4339,7 @@
    "downloaded": "2026-12-03",
    "reference": "1 January 2026 (members of the religious and life stance communities outside the Church of Norway that apply for state subsidy, as reported by the communities and checked by the County Governor).",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "polska/gus_bdl_population",
