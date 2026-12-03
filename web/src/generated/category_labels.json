@@ -1805,6 +1805,19 @@
   "main_language": {
    "Filippino": "Filipino",
    "Portugese": "Portuguese"
+  },
+  "religion": {
+   "ANGLICAN/PROTESTANT": "Anglican/Protestant",
+   "ARMENIAN CHURCH": "Armenian Church",
+   "ATHEIST/NO RELIGION": "Atheist/No Religion",
+   "BUDDHIST": "Buddhist",
+   "CHRISTIAN ORTHODOX": "Christian Orthodox",
+   "HINDU": "Hindu",
+   "MARONITE CHURCH": "Maronite Church",
+   "MUSLIM": "Muslim",
+   "NOT STATED": "Not stated",
+   "OTHER RELIGION": "Other Religion",
+   "ROMAN CATHOLIC": "Roman Catholic"
   }
  },
  "cyprus/cystat_census2021": {

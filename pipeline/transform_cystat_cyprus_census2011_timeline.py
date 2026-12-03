@@ -17,12 +17,17 @@ The "EU-COUNTRIES" / "NON EU -COUNTRIES" / "EU CITIZENS" / "NON-EU CITIZENS" sub
 of each district, the five districts to the published all-districts total, and every category of the
 all-districts sheet A1a / column "Total" to the sum of the districts. Zero cells are left out (the Ammochostos sheet
 A1c does not list Malta, Luxembourg and Congo: checked to be 0 there). Shares are over the enumerated population of
-the district (the same base, 840 407, in the three tables; checked). Religion and ethnic/religious group are
-published for the whole country only: not used.
+the district (the same base, 840 407, in the three tables; checked).
+  - religion/religion            sheet E2, column TOTAL / Total: published for the whole country only, so written
+                                 at NUTS 0 only (11 categories as published, "NOT STATED" included; same base).
+The ethnic/religious group (sheet F1) covers Cypriot citizens only: not used (as in 2001, QUESTIONS.md Q114).
 
 `category` = the label of CYSTAT's English edition as published (capitals, "*" and spellings such as "AUSTALIA",
 "Filippino", "Portugese" included), except "NOTSTATED" in sheet A1c, written "NOT STATED" as in the other five
 sheets of the same table. The labels_en.json sidecar normalises capitals and a few spellings (EN_FIXES; as Q36).
+
+Cyprus as a whole (NUTS 0 `CY`, the government-controlled area the census enumerated) gets the published
+all-districts figures (sheet A1a, column "Total" of C2 and D2), for the "Countries" view.
 
 Geography: the CYSTAT districts are matched to the CYDIST2021 units by name (district names and codes of table
 1891213E of the 2021 census, data/raw/cyprus/cystat_census2021/, via transform_boundaries_cyprus_districts.py). The
@@ -248,6 +253,24 @@ def language_sheet(sh) -> dict[str, tuple[float, dict[str, float]]]:
     return out
 
 
+def religion_sheet(sh) -> tuple[float, dict[str, float]]:
+    """Sheet E2 (religion by country-of-birth category; whole country only): (total, {religion: value}) from the
+    column TOTAL / Total (both sexes, every country of birth)."""
+    if (text(sh.cell_value(2, 1)) != "RELIGION" or text(sh.cell_value(3, 2)) != "TOTAL"
+            or text(sh.cell_value(4, 2)) != "Total" or text(sh.cell_value(5, 1)) != "TOTAL"):
+        raise ValueError("E2: unexpected header")
+    total = number(sh.cell_value(5, 2), "E2 total")
+    leaves: dict[str, float] = {}
+    for r in range(6, sh.nrows):
+        label = text(sh.cell_value(r, 1))
+        if not label:
+            break
+        add(leaves, label, number(sh.cell_value(r, 2), f"E2 row {r + 1}"), "E2")
+    if sum(leaves.values()) != total:
+        raise ValueError(f"E2: religions add up to {sum(leaves.values())}, total {total}")
+    return total, leaves
+
+
 def check_communities(book, district_codes: dict[str, str], totals: dict[str, float]) -> None:
     """2011 communities (place-of-residence sheet C2) vs the 2021 district/community list (see module docstring)."""
     listed = {c: d for d, v in hierarchy(HIERARCHY).items() for c in v["communities"]}
@@ -290,6 +313,19 @@ def row(rid: str, layer: str, variable: str, category: str, value, share) -> dic
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
 
 
+def country_row(layer: str, variable: str, category: str, value, share) -> dict:
+    """Cyprus as a whole (NUTS 0, government-controlled area): the published all-districts figure."""
+    return {"region_id": "CY", "level": "NUTS0", "boundary_version": "NUTS2024", "year": YEAR, "layer": layer,
+            "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
+
+
+def country_gaps(modes) -> list[dict]:
+    """'no data' rows for the other countries of the NUTS 0 catalogue (validator coverage), one per (layer, variable)."""
+    reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    return [country_row(layer, variable, schema.NO_DATA_CATEGORY, None, None) | {"region_id": rid}
+            for layer, variable in modes for rid in reg.loc[reg["level"] == "NUTS0", "region_id"] if rid != "CY"]
+
+
 def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
     """Long-format rows and the English labels sidecar {variable: {CYSTAT label: display label}}."""
     codes = {v["name"].upper(): code for code, v in hierarchy(HIERARCHY).items()}   # district key -> CYSTAT code
@@ -322,12 +358,21 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             raise ValueError(f"{variable}: districts do not add up to the all-districts total")
         if {c: v for c, v in summed.items() if v} != {c: v for c, v in country.items() if v}:
             raise ValueError(f"{variable}: districts do not add up to the all-districts column, category by category")
+        out += [country_row(layer, variable, c, v, v / country_total) for c, v in country.items() if v > 0]
         totals_seen.add(tuple(parts[k][0] for k in ["ALL", *sorted(codes)]))
         sidecar[variable] = {c: display(c) for c in country}
         out.append(row(NO_FIGURES_ID, layer, variable, schema.NO_DATA_CATEGORY, None, None))
         print(f"{variable}: Cyprus {country_total:.0f}, {len(country)} categories")
     if len(totals_seen) != 1:
         raise ValueError(f"the three tables have different population bases: {totals_seen}")
+    # Religion: published for the whole country only (sheet E2) -> NUTS 0 only.
+    rel_total, religions = religion_sheet(book.sheet_by_name("E2"))
+    if rel_total != birth["ALL"][0]:
+        raise ValueError(f"E2: total {rel_total} != enumerated population {birth['ALL'][0]}")
+    out += [country_row("religion", "religion", c, v, v / rel_total) for c, v in religions.items() if v > 0]
+    sidecar["religion"] = {c: display(c) for c in religions}
+    print(f"religion: Cyprus {rel_total:.0f}, {len(religions)} categories (country only)")
+    out += country_gaps([*tables, ("religion", "religion")])
     totals = {key: birth[key][0] for key in codes}
     check_communities(xlrd.open_workbook(str(PLACE_XLS)), codes, totals)
     return schema.coerce(pd.DataFrame(out, columns=schema.COLUMNS)), sidecar

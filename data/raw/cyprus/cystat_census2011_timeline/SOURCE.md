@@ -1,4 +1,4 @@
-# CYSTAT — Census of Population 2011 (Cyprus): country of birth, country of citizenship and language by district (timeline)
+# CYSTAT — Census of Population 2011 (Cyprus): country of birth, country of citizenship and language by district; religion, whole country (timeline)
 
 - **Publisher**: Statistical Service of Cyprus (CYSTAT).
 - **Where**: CYSTAT predefined tables, https://www.cystat.gov.cy/en/KeyFiguresList?s=46 (reference year 2011); files on https://library.cystat.gov.cy/.
@@ -18,6 +18,7 @@
 - **Sheets used** (transform: `pipeline/transform_cystat_cyprus_census2011_timeline.py`, sex = total, age = total,
   urban/rural = total):
   - FOREIGN_LANG_RELIG A1a-A1f: country of birth by district -> `country_of_birth`
+  - FOREIGN_LANG_RELIG E2: religion, whole country only -> `religion` (NUTS 0)
   - FOREIGN_LANG_RELIG C2: country of citizenship by district -> `citizenship_country` ("CYPRIOTS*" includes those
     who stated Cypriot citizenship as their second citizenship)
   - FOREIGN_LANG_RELIG D2: language spoken ("the language that the respondent stated that s/he speaks best") by

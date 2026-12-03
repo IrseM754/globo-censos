@@ -470,6 +470,13 @@ import transform_cystat_cyprus_census2011_timeline as cy11  # noqa: E402
 def test_cyprus_census2011():
     df, labels = cy11.transform()
     d = _check(df, [2011], "cyprus/")
+    country, d = d[d["level"] == "NUTS0"], d[d["level"] != "NUTS0"]
+    # Cyprus as a whole: the published all-districts figures, and religion (published for the country only)
+    assert set(country["region_id"]) == {"CY"}
+    assert set(country["variable"]) == {"country_of_birth", "citizenship_country", "main_language", "religion"}
+    assert country.groupby("variable")["value"].sum().eq(840407).all()
+    rel = country[country["variable"] == "religion"].set_index("category")["value"]
+    assert rel["CHRISTIAN ORTHODOX"] == 748610 and rel["MUSLIM"] == 15279 and len(rel) == 11
     assert d.groupby("variable")["region_id"].nunique().eq(5).all()      # government-controlled districts
     assert (df.loc[df["region_id"] == "CY_DX", "category"] == schema.NO_DATA_CATEGORY).all()
     tot = d.groupby("variable")["value"].sum()

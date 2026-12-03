@@ -53,6 +53,11 @@ def test_hierarchy():
 @pytest.mark.skipif(not PROCESSED.is_file(), reason="run pipeline/transform_cystat_cyprus.py")
 def test_processed():
     df = schema.coerce(schema.read_table(PROCESSED))
+    country, df = df[df["level"] == "NUTS0"], df[df["level"] != "NUTS0"]
+    country = country[country["category"] != schema.NO_DATA_CATEGORY]
+    # Cyprus as a whole: the published "Total" row of the district dimension
+    assert set(country["region_id"]) == {"CY"}
+    assert country.groupby("variable")["value"].sum().eq(923381).all()
     cat = pd.read_csv(CATALOG, dtype=str)
     assert set(df["region_id"]) == set(cat["region_id"])
     modes = {("culture", "country_of_birth"), ("culture", "citizenship_country"), ("language", "main_language")}

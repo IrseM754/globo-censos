@@ -30,13 +30,19 @@ def test_cyprus_census2001():
     df, labels = cy.transform()
     assert validate.validate(df, validate.load_region_catalog()) == []
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    country, d = d[d["level"] == "NUTS0"], d[d["level"] != "NUTS0"]
+    # Cyprus as a whole: the published all-districts figures
+    assert set(country["region_id"]) == {"CY"}
+    assert country.groupby("variable")["value"].sum().eq(689565).all()
+    assert _value(country, "CY", "religion", "Orthodox") == d.loc[
+        (d["variable"] == "religion") & (d["category"] == "Orthodox"), "value"].sum()
     assert set(d["year"]) == {2001} and (df["source_id"] == "cyprus/cystat_census2001_timeline").all()
     assert set(d["variable"]) == {"citizenship_country", "religion", "main_language"}
     total = d.groupby(["variable", "region_id"])["value"].sum()
     for var in ("citizenship_country", "religion", "main_language"):
         assert total[var].sum() == 689565                        # enumerated population, 1 October 2001
         assert total[var, "CY_D1"] == 273642 and total[var, "CY_D3"] == 37738
-    assert set(df.loc[df["category"] == schema.NO_DATA_CATEGORY, "region_id"]) == {"CY_DX"}
+    assert set(df.loc[(df["category"] == schema.NO_DATA_CATEGORY) & (df["level"] != "NUTS0"), "region_id"]) == {"CY_DX"}
     assert _value(d, "CY_D6", "citizenship_country", "United Kingdom") == 3374
     assert _value(d, "CY_D1", "citizenship_country", "Zimbabwe") == 22
     assert _value(d, "CY_D5", "religion", "Orthodox") == 185360

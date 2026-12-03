@@ -354,6 +354,19 @@ def row(rid: str, layer: str, variable: str, category: str, value, share) -> dic
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
 
 
+def country_row(layer: str, variable: str, category: str, value, share) -> dict:
+    """Cyprus as a whole (NUTS 0, government-controlled area): the published all-districts figure."""
+    return {"region_id": "CY", "level": "NUTS0", "boundary_version": "NUTS2024", "year": YEAR, "layer": layer,
+            "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
+
+
+def country_gaps(modes) -> list[dict]:
+    """'no data' rows for the other countries of the NUTS 0 catalogue (validator coverage), one per (layer, variable)."""
+    reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    return [country_row(layer, variable, schema.NO_DATA_CATEGORY, None, None) | {"region_id": rid}
+            for layer, variable in modes for rid in reg.loc[reg["level"] == "NUTS0", "region_id"] if rid != "CY"]
+
+
 # Variables written to the output. Tables 27 (born in Cyprus / abroad, three groups only) and 28
 # (ethnic group of Cypriot citizens only) are parsed and checked but not published for now
 # (QUESTIONS.md Q114): no map mode fits a base of Cypriot citizens only, and 2011/2021 give the
@@ -396,9 +409,17 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
                     cats.append(c)
                 if v > 0:
                     out.append(row(district_id(codes[d]), layer, variable, c, float(v), v / totals[d]))
+        # Cyprus as a whole (NUTS 0): every parser has checked that the districts add up, cell by cell, to the
+        # published Cyprus row / column, so these sums are the published all-districts figures.
+        country_total = sum(totals.values())
+        for c in cats:
+            v = sum(parts[d].get(c, 0) for d in DISTRICTS)
+            if v > 0:
+                out.append(country_row(layer, variable, c, float(v), v / country_total))
         sidecar[variable] = {c: display(c) for c in cats}
         out.append(row(NO_FIGURES_ID, layer, variable, schema.NO_DATA_CATEGORY, None, None))
         print(f"{variable}: Cyprus {sum(totals.values())}, {len(cats)} categories")
+    out += country_gaps([k for k in tables if k[1] in PUBLISHED])
     print(f"citizenship: {n_countries} leaf categories in the code tree")
     return schema.coerce(pd.DataFrame(out, columns=schema.COLUMNS)), sidecar
 

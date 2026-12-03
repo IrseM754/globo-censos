@@ -119,6 +119,19 @@ def row(rid: str, layer: str, variable: str, category: str, value, share) -> dic
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
 
 
+def country_row(layer: str, variable: str, category: str, value, share) -> dict:
+    """Cyprus as a whole (NUTS 0, government-controlled area): the published all-districts figure."""
+    return {"region_id": "CY", "level": "NUTS0", "boundary_version": "NUTS2024", "year": YEAR, "layer": layer,
+            "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
+
+
+def country_gaps(modes) -> list[dict]:
+    """'no data' rows for the other countries of the NUTS 0 catalogue (validator coverage), one per (layer, variable)."""
+    reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    return [country_row(layer, variable, schema.NO_DATA_CATEGORY, None, None) | {"region_id": rid}
+            for layer, variable in modes for rid in reg.loc[reg["level"] == "NUTS0", "region_id"] if rid != "CY"]
+
+
 def main() -> int:
     if not all((RAW / f"{t}.json").is_file() for t in [*TABLES, "1891213E"]):
         print(f"Missing extracts in {RAW}; run pipeline/download_cystat_cyprus.py first")
@@ -151,9 +164,15 @@ def main() -> int:
         check_subtotals(tid, cats, cells, list(names))
         if sums != country:
             raise ValueError(f"{tid}: districts add up to {sums}, Cyprus {country}")
+        # Cyprus as a whole (NUTS 0): the published "Total" row of the district dimension.
+        items = [(cname, cells[districts[0][0], c]) for c, cname in leaves if cells[districts[0][0], c] > 0]
+        if sum(v for _, v in items) != country:
+            raise ValueError(f"{tid}, Cyprus: categories add up to {sum(v for _, v in items)}, total {country}")
+        out += [country_row(layer, variable, cname, v, v / country) for cname, v in items]
         out.append(row(NO_FIGURES_ID, layer, variable, schema.NO_DATA_CATEGORY, None, None))
         print(f"{tid} ({variable}): Cyprus {country:.0f}, {len(leaves)} categories")
 
+    out += country_gaps([(layer, variable) for layer, variable, _ in TABLES.values()])
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)

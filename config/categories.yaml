@@ -10036,6 +10036,40 @@ cyprus/cystat_census2011_timeline:
   - en: Yugoslavian
     original: Yugoslavian
     status: ok
+  religion:
+  - en: Anglican/Protestant
+    original: ANGLICAN/PROTESTANT
+    status: ok
+  - en: Armenian Church
+    original: ARMENIAN CHURCH
+    status: ok
+  - en: Atheist/No Religion
+    original: ATHEIST/NO RELIGION
+    status: ok
+  - en: Buddhist
+    original: BUDDHIST
+    status: ok
+  - en: Christian Orthodox
+    original: CHRISTIAN ORTHODOX
+    status: ok
+  - en: Hindu
+    original: HINDU
+    status: ok
+  - en: Maronite Church
+    original: MARONITE CHURCH
+    status: ok
+  - en: Muslim
+    original: MUSLIM
+    status: ok
+  - en: Not stated
+    original: NOT STATED
+    status: ok
+  - en: Other Religion
+    original: OTHER RELIGION
+    status: ok
+  - en: Roman Catholic
+    original: ROMAN CATHOLIC
+    status: ok
 cyprus/cystat_census2021:
   citizenship_country:
   - en: Armenia
