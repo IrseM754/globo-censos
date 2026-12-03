@@ -344,6 +344,17 @@ PT,NUTS0,NUTS2024,2000,culture,citizenship_country,Other European countries (agg
 PT,NUTS0,NUTS2024,2000,culture,citizenship_country,Not published (total minus the published citizenships),1995.0,0.00019438993568762444,europa/eurostat_migr_pop1ctz_y2000_timeline
 MT,NUTS0,NUTS2024,2000,culture,citizenship_group,Reporting country,380201.0,0.9779863617305323,europa/eurostat_migr_pop1ctz_y2000_timeline
 MT,NUTS0,NUTS2024,2000,culture,citizenship_group,Foreign country and stateless,8558.0,0.022013638269467718,europa/eurostat_migr_pop1ctz_y2000_timeline
+HU,NUTS0,NUTS2024,2000,culture,citizenship_group,Reporting country,9890099.0,0.9847534018956463,europa/eurostat_migr_pop1ctz_y2000_timeline
+HU,NUTS0,NUTS2024,2000,culture,citizenship_group,Foreign country and stateless,152995.0,0.015233654053718208,europa/eurostat_migr_pop1ctz_y2000_timeline
+HU,NUTS0,NUTS2024,2000,culture,citizenship_group,Unknown,130.0,1.2944050635532973e-05,europa/eurostat_migr_pop1ctz_y2000_timeline
+IE,NUTS0,NUTS2024,2000,culture,citizenship_group,Reporting country,3657274.0,0.9681564711659495,europa/eurostat_migr_pop1ctz_y2000_timeline
+IE,NUTS0,NUTS2024,2000,culture,citizenship_group,Foreign country and stateless,120291.0,0.031843528834050505,europa/eurostat_migr_pop1ctz_y2000_timeline
+SE,NUTS0,NUTS2024,2000,culture,citizenship_group,Reporting country,8374251.0,0.9450229568017608,europa/eurostat_migr_pop1ctz_y2000_timeline
+SE,NUTS0,NUTS2024,2000,culture,citizenship_group,Foreign country and stateless,481951.0,0.05438752182775097,europa/eurostat_migr_pop1ctz_y2000_timeline
+SE,NUTS0,NUTS2024,2000,culture,citizenship_group,Unknown,5224.0,0.0005895213704882261,europa/eurostat_migr_pop1ctz_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,citizenship_group,Reporting country,1945231.0,0.9786070214890669,europa/eurostat_migr_pop1ctz_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,citizenship_group,Foreign country and stateless,42102.0,0.02118067870537365,europa/eurostat_migr_pop1ctz_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,citizenship_group,Unknown,422.0,0.00021229980555953829,europa/eurostat_migr_pop1ctz_y2000_timeline
 EL,NUTS0,NUTS2024,2000,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 ES,NUTS0,NUTS2024,2000,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 FI,NUTS0,NUTS2024,2000,culture,citizenship_country,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
@@ -400,17 +411,13 @@ AL,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_
 LU,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 LV,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 ME,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
-IE,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 IS,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 IT,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 MK,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 LI,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 NL,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 LT,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
-HU,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 RS,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
-SE,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
-SI,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 TR,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 UA,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline
 SK,NUTS0,NUTS2024,2000,culture,citizenship_group,no data,,,europa/eurostat_migr_pop1ctz_y2000_timeline

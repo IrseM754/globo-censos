@@ -410,6 +410,13 @@
    ],
    "religion": [
     {
+     "years": "1992",
+     "kind": "census",
+     "variable": "religion",
+     "source_id": "balgariya/nsi_census1992_timeline",
+     "levels": "NUTS0 (1)"
+    },
+    {
      "years": "2001",
      "kind": "census",
      "variable": "religion",
@@ -856,6 +863,13 @@
      "kind": "population register (Statistics Denmark), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "danmark/dst_bef5",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2006",
+     "kind": "population register (Statistics Denmark), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "danmark/dst_bef5_timeline",
      "levels": "NUTS0 (1)"
     }
    ],
@@ -1839,6 +1853,13 @@
      "variable": "religion",
      "source_id": "island/hagstofa_religion",
      "levels": "NUTS0 (1), NUTS2 (1)"
+    },
+    {
+     "years": "2000–2021",
+     "kind": "population register (Statistics Iceland), 1 Jan",
+     "variable": "religion",
+     "source_id": "island/hagstofa_religion_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1)"
     }
    ]
   },
@@ -1988,6 +2009,13 @@
      "levels": "LAU (60), NUTS0 (1), NUTS3 (10)"
     },
     {
+     "years": "1989",
+     "kind": "official population statistics",
+     "variable": "ethnicity",
+     "source_id": "lietuva/lsd_ethnicity1989_timeline",
+     "levels": "NUTS0 (1)"
+    },
+    {
      "years": "2026",
      "kind": "population register, 1 Jan",
      "variable": "ethnicity",
@@ -2107,6 +2135,13 @@
      "variable": "country_of_birth",
      "source_id": "latvija/csp_register_timeline",
      "levels": "LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    },
+    {
+     "years": "2000",
+     "kind": "census, 31 Mar",
+     "variable": "country_of_birth",
+     "source_id": "latvija/csp_y2000_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1)"
     }
    ],
    "ethnicity": [
@@ -2130,6 +2165,13 @@
      "variable": "ethnicity",
      "source_id": "latvija/csp_register_timeline",
      "levels": "LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5)"
+    },
+    {
+     "years": "2000",
+     "kind": "census, 31 Mar",
+     "variable": "ethnicity",
+     "source_id": "latvija/csp_y2000_timeline",
+     "levels": "LAU (34), NUTS3 (5)"
     }
    ],
    "nationality": [
@@ -2157,11 +2199,11 @@
    ],
    "language": [
     {
-     "years": "2011",
-     "kind": "census",
-     "variable": "language_at_home",
-     "source_id": "latvija/csp_census2011",
-     "levels": "NUTS0 (1), NUTS2 (1)"
+     "years": "2000",
+     "kind": "census, 31 Mar",
+     "variable": "mother_tongue",
+     "source_id": "latvija/csp_y2000_timeline",
+     "levels": "LAU (7), NUTS0 (1), NUTS2 (1)"
     }
    ]
   },
@@ -2268,6 +2310,13 @@
   "ME": {
    "ethnicity": [
     {
+     "years": "1991",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "crna_gora/monstat_census1991_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    },
+    {
      "years": "2003",
      "kind": "census",
      "variable": "ethnicity",
@@ -2356,6 +2405,13 @@
     }
    ],
    "ethnicity": [
+    {
+     "years": "1994",
+     "kind": "census",
+     "variable": "ethnicity",
+     "source_id": "severna_makedonija/makstat_census1994_timeline",
+     "levels": "NUTS0 (1), NUTS2 (1)"
+    },
     {
      "years": "2002",
      "kind": "census",
@@ -3064,6 +3120,13 @@
      "kind": "official annual population statistics (Eurostat), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "europa/eurostat_migr_pop3ctb_timeline",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000",
+     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "europa/eurostat_migr_pop3ctb_y2000_timeline",
      "levels": "NUTS0 (1)"
     }
    ],

@@ -44,18 +44,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
-# dataset -> (countries, title, what is published)
+# dataset -> (countries, title, what is published, transform script)
 DATASETS = {
     "migr_pop1ctz": (
         ["IT", "PT", "MT", "HU", "IE", "SE", "SI"],
         "Population on 1 January by age group, sex and citizenship",
         "Italy and Portugal (every citizenship published), Malta (only the nationals and the foreign citizens as a "
         "whole are published for 2000), Hungary, Ireland, Sweden and Slovenia (the published groups are used: "
-        "nationals, foreign citizens and stateless, unknown)"),
+        "nationals, foreign citizens and stateless, unknown)",
+        "transform_eurostat_migr_pop_y2000_timeline.py"),
     "migr_pop3ctb": (
         ["SI"],
         "Population on 1 January by age group, sex and country of birth",
-        "Slovenia (every country of birth published)"),
+        "Slovenia (every country of birth published)",
+        "transform_eurostat_migr_pop3ctb_y2000_timeline.py"),
 }
 YEAR = "2000"
 HEADERS = {"User-Agent": "Mozilla/5.0 (globo-censos data pipeline)"}
@@ -71,7 +73,7 @@ SOURCE_MD = """# Eurostat — {dataset}: {title}, 1 January 2000 ({geos})
 - **Countries**: {countries}.
 - **File** (SHA-256): `{dataset}.json` — {sha}
 - **Use**: first step of the timeline (QUESTIONS.md Q125); transform:
-  `pipeline/transform_eurostat_migr_pop_y2000_timeline.py`.
+  `pipeline/{transform}`.
 """
 
 
@@ -80,7 +82,7 @@ def out_dir(dataset: str) -> Path:
 
 
 def main() -> int:
-    for dataset, (geos, title, countries) in DATASETS.items():
+    for dataset, (geos, title, countries, transform) in DATASETS.items():
         out = out_dir(dataset)
         out.mkdir(parents=True, exist_ok=True)
         url = API + dataset
@@ -94,7 +96,7 @@ def main() -> int:
         (out / f"{dataset}.json").write_bytes(r.content)
         (out / "SOURCE.md").write_text(SOURCE_MD.format(
             dataset=dataset, title=title, geos=", ".join(geos), countries=countries, url=url, params=params,
-            today=date.today().isoformat(), updated=d.get("updated", "?"),
+            transform=transform, today=date.today().isoformat(), updated=d.get("updated", "?"),
             sha=hashlib.sha256(r.content).hexdigest()), encoding="utf-8")
         print(out / f"{dataset}.json", len(r.content), "bytes;", len(d["value"]), "values")
     return 0

@@ -1,0 +1,706 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Denmark,4964157.0,0.931358043684639,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Faroe Islands,10267.0,0.0019262591885208687,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Greenland,12056.0,0.0022619052086108493,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Albania,82.0,1.5384557656444067e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Andorra,1.0,1.8761655678590325e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Belarus,139.0,2.607870139324055e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Belgium,1190.0,0.00022326370257522485,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bosnia and Herzegovina,18191.0,0.003412932784492366,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bulgaria,643.0,0.00012063744601333578,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Cyprus,146.0,2.7392017290741875e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Estonia,444.0,8.330175121294104e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Finland,3694.0,0.0006930555607671266,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,France,4091.0,0.0007675393338111301,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Greece,1055.0,0.00019793546740912792,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ireland,1113.0,0.00020881722770271031,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Iceland,5749.0,0.0010786075849621578,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Italy,3217.0,0.0006035624631802508,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Yugoslavia,12269.0,0.002301867535206247,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,"Yugoslavia, Federal Republic",529.0,9.924915853974281e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Croatia,559.0,0.00010487765524331991,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Latvia,644.0,0.00012082506257012169,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Liechtenstein,11.0,2.0637821246449355e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Lithuania,911.0,0.00017091868323195785,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Luxembourg,218.0,4.0900409379326904e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Malta,56.0,1.0506527180010582e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Moldova,65.0,1.2195076191083711e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Monaco,7.0,1.3133158975013228e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Netherlands,4667.0,0.0008756064705198104,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Republic of North Macedonia,1276.0,0.00023939872645881253,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Norway,16075.0,0.0030159361503333945,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Poland,10574.0,0.001983857471454141,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Portugal,657.0,0.00012326407780833843,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Romania,1923.0,0.00036078663869929195,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Russia,1910.0,0.0003583476234610752,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Switzerland,1856.0,0.0003482163293946364,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Slovakia,117.0,2.195113714395068e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Slovenia,62.0,1.1632226520726001e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Soviet Union,1463.0,0.00027448302257777646,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Spain,2651.0,0.0004973714920394295,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,United Kingdom,13587.0,0.0025491461570500674,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Sweden,19087.0,0.0035810372193725354,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Czech Republic,210.0,3.939947692503968e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Czechoslovakia,888.0,0.00016660350242588207,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Turkey,29048.0,0.005449885741516917,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Germany,27089.0,0.0050823449067733326,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ukraine,671.0,0.00012589070960334107,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Hungary,1584.0,0.00029718462594887073,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Austria,1472.0,0.00027617157158884957,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Europe not stated,60.0,1.1256993407154194e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Algeria,876.0,0.00016435210374445125,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Angola,103.0,1.9324505348948035e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Benin,32.0,6.003729817148904e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Botswana,59.0,1.106937685036829e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Burkina Faso,20.0,3.752331135718065e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Burundi,233.0,4.371465773111546e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Cameroon,132.0,2.4765385495739227e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Central African Republic,2.0,3.752331135718065e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Comoros,15.0,2.8142483517885485e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,"Congo, Democratic Republic",163.0,3.0581498756102225e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,"Congo, Republic",81.0,1.5196941099658162e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Djibouti,15.0,2.8142483517885485e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Egypt,1237.0,0.00023208168074416232,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ivory Coast,300.0,5.628496703577097e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Eritrea,81.0,1.5196941099658162e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Eswatini,39.0,7.3170457146502266e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ethiopia,1044.0,0.000195871685284483,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,"Gambia, The",467.0,8.761693201901681e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ghana,931.0,0.0001746710143676759,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Guinea,52.0,9.756060952866968e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Guinea-Bissau,30.0,5.628496703577097e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Cape Verde,17.0,3.189481465360355e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Kenya,962.0,0.00018048712762803892,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Lesotho,39.0,7.3170457146502266e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Liberia,102.0,1.913688879216213e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Libya,164.0,3.0769115312888134e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Madagascar,21.0,3.9399476925039685e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Malawi,45.0,8.442745055365646e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mali,25.0,4.6904139196475815e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Morocco,4713.0,0.000884236832131962,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mauritania,25.0,4.6904139196475815e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mauritius,106.0,1.9887355019305743e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mozambique,118.0,2.213875370073658e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Namibia,36.0,6.754196044292517e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Niger,8.0,1.500932454287226e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Nigeria,539.0,0.00010112532410760185,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Rwanda,124.0,2.3264453041452002e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Senegal,78.0,1.4634091429300453e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Seychelles,20.0,3.752331135718065e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Sierra Leone,245.0,4.596605641254629e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Somalia,11185.0,0.0020984911876503276,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Sudan,198.0,3.714807824360884e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,South Africa,950.0,0.00017823572894660808,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Tanzania,765.0,0.00014352666594121598,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Chad,2.0,3.752331135718065e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Togo,96.0,1.8011189451446712e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Tunisia,698.0,0.00013095635663656045,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Uganda,909.0,0.00017054345011838606,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Zambia,329.0,6.172584718256216e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Zimbabwe,259.0,4.859268820754894e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Africa not stated,144.0,2.7016784177170068e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Canada,2762.0,0.0005181969298426647,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,USA,8299.0,0.001557029804766211,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,North America not stated,4.0,7.50466227143613e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Argentina,931.0,0.0001746710143676759,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bahamas,9.0,1.6885490110731293e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Barbados,24.0,4.502797362861678e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Belize,5.0,9.380827839295163e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bolivia,144.0,2.7016784177170068e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Brazil,1489.0,0.00027936105305420995,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Chile,1279.0,0.00023996157612917024,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Colombia,1970.0,0.0003696046168682294,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Costa Rica,90.0,1.688549011073129e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Cuba,164.0,3.0769115312888134e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Dominica,9.0,1.6885490110731293e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Dominican Republic,74.0,1.388362520215684e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Ecuador,366.0,6.866765978364059e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,El Salvador,48.0,9.005594725723356e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Grenada,7.0,1.3133158975013228e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Guatemala,128.0,2.4014919268595616e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Guyana,96.0,1.8011189451446712e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Haiti,126.0,2.363968615502381e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Honduras,66.0,1.2382692747869613e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Jamaica,127.0,2.382730271180971e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mexico,445.0,8.348936776972694e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Nicaragua,118.0,2.213875370073658e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Panama,36.0,6.754196044292517e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Paraguay,52.0,9.756060952866968e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Peru,528.0,9.90615419829569e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Saint Kitts and Nevis,1.0,1.8761655678590325e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Saint Vincent and the Grenadines,4.0,7.50466227143613e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Suriname,25.0,4.6904139196475815e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Trinidad and Tobago,146.0,2.7392017290741875e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Uruguay,197.0,3.696046168682294e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Venezuela,376.0,7.054382535149962e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,West Indies,38.0,7.129429157864323e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,South and central America not stated,10.0,1.8761655678590325e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Afghanistan,2840.0,0.0005328310212719652,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Armenia,443.0,8.311413465615514e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Azerbaijan,93.0,1.7448339781089e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bahrain,93.0,1.7448339781089e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bangladesh,384.0,7.204475780578685e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Bhutan,8.0,1.500932454287226e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Brunei,4.0,7.50466227143613e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Cambodia,125.0,2.3452069598237904e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Philippines,3794.0,0.0007118172164457169,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,United Arab Emirates,185.0,3.47090630053921e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Georgia,80.0,1.500932454287226e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,India,4239.0,0.0007953065842154439,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Indonesia,611.0,0.00011463371619618688,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Iraq,12539.0,0.0023525240055384407,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Iran,11085.0,0.0020797295319717373,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Israel,1404.0,0.00026341364572740817,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Japan,1277.0,0.00023958634301559845,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Jordan,934.0,0.00017523386403803362,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Kazakhstan,42.0,7.879895385007937e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,China,3325.0,0.0006238250513131283,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Kyrgyzstan,2.0,3.752331135718065e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Kuwait,929.0,0.00017429578125410412,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Laos,23.0,4.3151808060757745e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Lebanon,11967.0,0.002245207335056904,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Malaysia,390.0,7.317045714650226e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Maldives,3.0,5.628496703577098e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Middle East not stated,298.0,5.590973392219917e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Mongolia,16.0,3.001864908574452e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Myanmar,62.0,1.1632226520726001e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Nepal,113.0,2.1200670916807066e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,North Korea,249.0,4.6716522639689906e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Oman,14.0,2.6266317950026455e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Pakistan,9702.0,0.0018202558339368332,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Qatar,29.0,5.440880146791194e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Saudi Arabia,184.0,3.4521446448606196e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Singapore,367.0,6.885527634042648e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Sri Lanka,7728.0,0.0014499007508414602,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,South Korea,7987.0,0.0014984934390490092,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Syria,1259.0,0.00023620924499345218,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Tajikistan,7.0,1.3133158975013228e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Taiwan,132.0,2.4765385495739227e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Thailand,5402.0,0.0010135046397574494,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Turkmenistan,4.0,7.50466227143613e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Uzbekistan,41.0,7.692278828222033e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Vietnam,8346.0,0.0015658477829351486,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Yemen,136.0,2.551585172288284e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Asia not stated,30.0,5.628496703577097e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Australia,1581.0,0.00029662177627851305,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Fiji,20.0,3.752331135718065e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Kiribati,3.0,5.628496703577098e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,New Zealand,526.0,9.86863088693851e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Papua New Guinea,7.0,1.3133158975013228e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Solomon Islands,2.0,3.752331135718065e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Samoa,10.0,1.8761655678590325e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Tonga,7.0,1.3133158975013228e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Vanuatu,4.0,7.50466227143613e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Pacific Islands,8.0,1.500932454287226e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Stateless,345.0,6.472771209113662e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,Not stated,1124.0,0.00021088100982735524,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,4970347.0,0.9291736801607414,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Faroe Islands,10070.0,0.0018825202665364543,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Greenland,12125.0,0.0022666890001742314,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,92.0,1.719879488791994e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Andorra,1.0,1.8694342269478196e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,201.0,3.7575627961651176e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,1235.0,0.00023087512702805573,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,18170.0,0.003396761990364188,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,707.0,0.00013216899984521086,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,145.0,2.7106796290743383e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,503.0,9.403254161547533e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,3621.0,0.0006769221335778054,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,France,4164.0,0.000778432412101072,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,1056.0,0.00019741225436568975,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,1113.0,0.00020806802945929232,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,5841.0,0.0010919365319602215,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,3324.0,0.0006213999370374552,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Yugoslavia,12297.0,0.002298843268877734,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,"Yugoslavia, Federal Republic",951.0,0.00017778319498273765,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,590.0,0.00011029661938992135,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,835.0,0.00015609775795014295,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Liechtenstein,11.0,2.0563776496426016e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,1252.0,0.00023405316521386702,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Luxembourg,240.0,4.486642144674767e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,54.0,1.0094944825518227e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,92.0,1.719879488791994e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Monaco,7.0,1.3086039588634737e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,4915.0,0.0009188269225448533,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of North Macedonia,1463.0,0.000273498227402466,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,16455.0,0.003076154020442637,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,10632.0,0.001987582470090922,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,683.0,0.00012768235770053608,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,2049.0,0.00038304707310160823,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,2247.0,0.00042006187079517506,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,1887.0,0.00035276223862505354,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,135.0,2.5237362063795563e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,72.0,1.3459926434024301e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Soviet Union,1406.0,0.00026284245230886343,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,2742.0,0.0005125988650290922,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,13690.0,0.002559255456691565,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,19047.0,0.003560711372067512,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Czech Republic,246.0,4.598808198291636e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechoslovakia,871.0,0.0001628277211671551,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkey,29692.0,0.005550724106653466,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,26974.0,0.005042611883769048,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,889.0,0.00016619270277566116,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,1574.0,0.0002942489473215868,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,1475.0,0.0002757415484748034,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Europe not stated,56.0,1.046883167090779e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,891.0,0.00016656658962105073,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,120.0,2.2433210723373836e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,31.0,5.79524610353824e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Botswana,59.0,1.1029661938992135e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Burkina Faso,24.0,4.486642144674767e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,276.0,5.159638466375982e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cameroon,170.0,3.178038185811293e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Central African Republic,1.0,1.8694342269478196e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Comoros,14.0,2.6172079177269473e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,"Congo, Democratic Republic",168.0,3.140649501272337e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,"Congo, Republic",110.0,2.0563776496426016e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Djibouti,16.0,2.9910947631165113e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,1258.0,0.0002351748257500357,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ivory Coast,322.0,6.019578210771979e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Eritrea,93.0,1.7385738310614723e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Eswatini,40.0,7.4777369077912784e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,1104.0,0.00020638553865503928,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,"Gambia, The",507.0,9.478031530625445e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,1026.0,0.0001918039516848463,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea,52.0,9.721057980128662e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea-Bissau,25.0,4.673585567369549e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cape Verde,16.0,2.9910947631165113e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,997.0,0.00018638259242669762,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Lesotho,39.0,7.290793485096496e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,103.0,1.9255172537562543e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,169.0,3.159343843541815e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Madagascar,21.0,3.925811876590421e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Malawi,49.0,9.160227712044316e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mali,24.0,4.486642144674767e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,4824.0,0.0009018150710796282,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,26.0,4.860528990064331e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritius,109.0,2.0376833073731235e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,119.0,2.2246267300679055e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Namibia,36.0,6.7299632170121505e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,6.0,1.1216605361686917e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,567.0,0.00010599692066794137,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,155.0,2.8976230517691204e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Senegal,79.0,1.4768530392887776e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Seychelles,24.0,4.486642144674767e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,275.0,5.1409441241065036e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,11740.0,0.0021947157824367403,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,233.0,4.35578174878842e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,1001.0,0.00018713036611747675,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,781.0,0.0001460028131246247,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Chad,2.0,3.738868453895639e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Togo,104.0,1.9442115960257324e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,726.0,0.0001357209248764117,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Uganda,955.0,0.00017853096867351677,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Zambia,345.0,6.449548082969977e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,266.0,4.9726950436812e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Equatorial Guinea,1.0,1.8694342269478196e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Africa not stated,147.0,2.748068313613295e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,2765.0,0.0005168985637510721,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,USA,8323.0,0.0015559301070886703,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,North America not stated,5.0,9.347171134739098e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,943.0,0.00017628764760117938,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,9.0,1.6824908042530376e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Barbados,22.0,4.112755299285203e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Belize,6.0,1.1216605361686917e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,184.0,3.439758977583988e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,1537.0,0.00028733204068187985,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,1299.0,0.00024283950608052177,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,2111.0,0.0003946375653086847,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Costa Rica,95.0,1.7759625156004286e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,210.0,3.925811876590421e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominica,9.0,1.6824908042530376e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominican Republic,77.0,1.4394643547498211e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,395.0,7.384265196443887e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,55.0,1.0281888248213008e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Grenada,7.0,1.3086039588634737e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guatemala,136.0,2.5424305486490348e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guyana,96.0,1.7946568578699067e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Haiti,133.0,2.4863475218406e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Honduras,73.0,1.3646869856719082e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Jamaica,131.0,2.4489588373016438e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,477.0,8.917201262541099e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,123.0,2.299404099145818e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,36.0,6.7299632170121505e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Paraguay,56.0,1.046883167090779e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,568.0,0.00010618386409063616,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Kitts and Nevis,1.0,1.8694342269478196e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Vincent and the Grenadines,4.0,7.477736907791278e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Suriname,26.0,4.860528990064331e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Trinidad and Tobago,145.0,2.7106796290743383e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,195.0,3.645396742548248e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,418.0,7.814235068641885e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,West Indies,37.0,6.916906639706933e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,South and central America not stated,10.0,1.8694342269478196e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,4265.0,0.0007973136977932451,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,478.0,8.935895604810578e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,105.0,1.9629059382952106e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,97.0,1.813351200139385e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,398.0,7.440348223252323e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bhutan,10.0,1.8694342269478196e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Brunei,4.0,7.477736907791278e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,129.0,2.411570152762687e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,3966.0,0.0007414176144075053,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,202.0,3.7762571384345954e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,92.0,1.719879488791994e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,India,4466.0,0.0008348893257548963,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,622.0,0.00011627880891615438,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,15112.0,0.002825089003763545,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,11291.0,0.0021107781856467833,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,1438.0,0.00026882464183509644,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,1308.0,0.0002445219968847748,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,972.0,0.00018170900685932808,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,45.0,8.412454021265188e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,China,3862.0,0.0007219754984472479,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,3.0,5.608302680843458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,1024.0,0.00019143006483945672,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,26.0,4.860528990064331e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,12116.0,0.002265006509369978,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Malaysia,398.0,7.440348223252323e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Maldives,2.0,3.738868453895639e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Middle East not stated,307.0,5.739163076729806e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,14.0,2.6172079177269473e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Myanmar,82.0,1.532936066097212e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,117.0,2.187238045528949e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,255.0,4.76705727871694e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Oman,16.0,2.9910947631165113e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,10073.0,0.0018830810968045388,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,43.0,8.038567175875625e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,187.0,3.4958420043924224e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Singapore,363.0,6.786046243820586e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,7781.0,0.0014546067719880984,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,South Korea,8038.0,0.0015026512316206574,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,1345.0,0.00025143890352448173,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,9.0,1.6824908042530376e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Taiwan,143.0,2.673290944535382e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Thailand,5951.0,0.0011125003084566474,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,3.0,5.608302680843458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,53.0,9.908001402823444e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Vietnam,8514.0,0.0015916363008233736,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,136.0,2.5424305486490348e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Asia not stated,29.0,5.421359258148677e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,1619.0,0.000302661401342852,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Fiji,20.0,3.7388684538956392e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kiribati,3.0,5.608302680843458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,549.0,0.0001026319390594353,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Papua New Guinea,8.0,1.4955473815582556e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Solomon Islands,2.0,3.738868453895639e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Samoa,10.0,1.8694342269478196e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tonga,9.0,1.6824908042530376e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Vanuatu,4.0,7.477736907791278e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Pacific Islands,8.0,1.4955473815582556e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Stateless,305.0,5.70177439219085e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,Not stated,1578.0,0.0002949967210123659,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Denmark,4999487.0,0.921146893970088,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Faroe Islands,9907.0,0.001825347736390086,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Greenland,13134.0,0.002419916944559139,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Albania,187.0,3.4454428858882216e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Andorra,3.0,5.52744848003458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Belarus,460.0,8.475421002719688e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Belgium,1420.0,0.00026163256138830344,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bosnia and Herzegovina,17723.0,0.003265432313721762,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bulgaria,997.0,0.00018369553781981586,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Cyprus,138.0,2.5426263008159068e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Estonia,672.0,0.00012381484595277458,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Finland,3510.0,0.0006467114721640458,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,France,4662.0,0.0008589654937973737,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Greece,1129.0,0.000208016311131968,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ireland,1223.0,0.00022533564970274303,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Iceland,7394.0,0.001362331802045856,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Italy,3668.0,0.0006758227008255613,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Yugoslavia,11318.0,0.0020853220632343792,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,"Yugoslavia, Federal Republic",1580.0,0.0002911122866151545,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Croatia,634.0,0.00011681341121139745,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Latvia,1182.0,0.00021778147011336244,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Liechtenstein,16.0,2.947972522685109e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Lithuania,2407.0,0.0004434856163814411,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Luxembourg,326.0,6.00649401497091e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Malta,71.0,1.3081628069415172e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Moldova,184.0,3.390168401087875e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Monaco,12.0,2.210979392013832e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Netherlands,5612.0,0.001034001362331802,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Republic of North Macedonia,2080.0,0.00038323642794906417,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Norway,17534.0,0.003230609388297544,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Poland,12736.0,0.0023465861280573467,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Portugal,778.0,0.00014334516391556343,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Romania,2683.0,0.0004943381423977593,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Russia,3756.0,0.0006920365497003293,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Switzerland,2097.0,0.0003863686487544171,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Serbia and Montenegro,925.0,0.00017042966146773287,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Slovakia,250.0,4.606207066695483e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Slovenia,107.0,1.9714566245456666e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Soviet Union,1163.0,0.00021428075274267387,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Spain,3357.0,0.0006185214849158694,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,United Kingdom,14499.0,0.0026714158504007124,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Sweden,19077.0,0.003514904488453989,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Czech Republic,524.0,9.654610011793733e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Czechoslovakia,811.0,0.00014942535724360147,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Turkey,30993.0,0.005710407024723725,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Germany,27699.0,0.005103493181615928,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ukraine,2687.0,0.0004950751355284305,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Hungary,1739.0,0.0003204077635593378,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Austria,1474.0,0.0002715819686523657,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Europe not stated,47.0,8.659669285387509e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Algeria,883.0,0.00016269123359568445,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Angola,127.0,2.3399531898813054e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Benin,33.0,6.080193328038038e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Botswana,61.0,1.1239145242736978e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Burkina Faso,44.0,8.10692443738405e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Burundi,420.0,7.738427872048411e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Cameroon,363.0,6.688212660841841e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Central African Republic,3.0,5.52744848003458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Comoros,15.0,2.76372424001729e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,"Congo, Democratic Republic",201.0,3.703390481623169e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,"Congo, Republic",382.0,7.038284397910698e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Djibouti,19.0,3.500717370688567e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Egypt,1359.0,0.0002503934161455665,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ivory Coast,397.0,7.314656821912427e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Eritrea,172.0,3.169070461886493e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Eswatini,41.0,7.554179589380592e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ethiopia,1255.0,0.00023123159474811326,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Gabon,4.0,7.369931306712773e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,"Gambia, The",508.0,9.359812759525222e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ghana,1339.0,0.0002467084504922101,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Guinea,69.0,1.2713131504079534e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Guinea-Bissau,29.0,5.343200197366761e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Cape Verde,17.0,3.1322208053529284e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Kenya,1137.0,0.00020949029739331058,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Lesotho,43.0,7.922676154716232e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Liberia,129.0,2.376802846414869e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Libya,196.0,3.6112663402892586e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Madagascar,34.0,6.264441610705857e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Malawi,56.0,1.0317903829397882e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mali,32.0,5.895945045370218e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Morocco,4993.0,0.0009199516753604219,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mauritania,29.0,5.343200197366761e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mauritius,116.0,2.1372800789467043e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mozambique,146.0,2.6900249269501623e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Namibia,39.0,7.185683024044954e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Niger,9.0,1.6582345440103738e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Nigeria,780.0,0.00014371366048089907,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Rwanda,261.0,4.8088801776300847e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Sao Tome and Principe,1.0,1.8424828266781932e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Senegal,91.0,1.6766593722771558e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Seychelles,18.0,3.3164690880207477e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Sierra Leone,298.0,5.490598823501016e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Somalia,10560.0,0.001945661864972172,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Sudan,504.0,9.286113446458094e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,South Africa,1161.0,0.00021391225617733823,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Tanzania,871.0,0.00016048025420367063,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Chad,11.0,2.0267311093460126e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Togo,124.0,2.2846787050809597e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Tunisia,791.0,0.0001457403915902451,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Uganda,1100.0,0.00020267311093460124,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Zambia,436.0,8.033225124316923e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Zimbabwe,286.0,5.2695008842996325e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Equatorial Guinea,1.0,1.8424828266781932e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Africa not stated,150.0,2.7637242400172898e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Canada,2982.0,0.0005494283789154372,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,USA,9169.0,0.0016893725037812354,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,North America not stated,1.0,1.8424828266781932e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Antigua and Barbuda,2.0,3.6849656533563864e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Argentina,1020.0,0.0001879332483211757,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bahamas,12.0,2.210979392013832e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Barbados,25.0,4.606207066695483e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Belize,7.0,1.2897379786747353e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bolivia,327.0,6.024918843237692e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Brazil,2036.0,0.00037512950351168014,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Chile,1342.0,0.00024726119534021354,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Colombia,2492.0,0.00045914672040820576,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Costa Rica,101.0,1.8609076549449753e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Cuba,329.0,6.061768499771256e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Dominica,10.0,1.8424828266781933e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Dominican Republic,101.0,1.8609076549449753e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Ecuador,470.0,8.659669285387508e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,El Salvador,58.0,1.0686400394733521e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Grenada,6.0,1.105489696006916e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Guatemala,168.0,3.0953711488193644e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Guyana,92.0,1.6950842005439377e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Haiti,136.0,2.5057766442823427e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Honduras,81.0,1.4924110896093366e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Jamaica,131.0,2.4136525029484333e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mexico,649.0,0.00011957713545141474,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Nicaragua,149.0,2.745299411750508e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Panama,48.0,8.843917568055328e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Paraguay,56.0,1.0317903829397882e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Peru,729.0,0.0001343169980648403,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Saint Lucia,4.0,7.369931306712773e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Saint Vincent and the Grenadines,3.0,5.52744848003458e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Suriname,28.0,5.158951914698941e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Trinidad and Tobago,140.0,2.5794759573494706e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Uruguay,198.0,3.6481159968228224e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Venezuela,464.0,8.549120315786817e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,West Indies,34.0,6.264441610705857e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,South and central America not stated,7.0,1.2897379786747353e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Afghanistan,9411.0,0.0017339605881868476,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Armenia,534.0,9.838858294461552e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Azerbaijan,211.0,3.8876387642909876e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bahrain,74.0,1.363437291741863e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bangladesh,439.0,8.088499609117269e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Bhutan,20.0,3.6849656533563867e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Brunei,5.0,9.212414133390967e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Cambodia,159.0,2.929547694418327e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Philippines,5266.0,0.0009702514565287366,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,United Arab Emirates,263.0,4.8457298341636484e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Georgia,154.0,2.8374235530844177e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,India,5829.0,0.0010739832396707187,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Indonesia,966.0,0.00017798384105711346,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Iraq,20635.0,0.003801963312850452,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Iran,11637.0,0.0021440972654054135,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Israel,1497.0,0.0002758196791537255,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Japan,1473.0,0.00027139772036969786,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Jordan,1042.0,0.00019198671053986775,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Kazakhstan,102.0,1.8793324832117572e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,China,8428.0,0.0015528445263243813,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Kyrgyzstan,17.0,3.1322208053529284e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Kuwait,1272.0,0.00023436381555346617,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Laos,35.0,6.4486898933736765e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Lebanon,12180.0,0.0022441440828940393,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Malaysia,516.0,9.507211385659477e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Maldives,7.0,1.2897379786747353e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Middle East not stated,314.0,5.785396075769527e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Mongolia,31.0,5.711696762702399e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Myanmar,540.0,9.949407264062243e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Nepal,216.0,3.979762905624898e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,North Korea,305.0,5.61957262136849e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Oman,14.0,2.5794759573494705e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Pakistan,10425.0,0.0019207883468120165,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Qatar,50.0,9.212414133390965e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Saudi Arabia,222.0,4.090311875225589e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Singapore,460.0,8.475421002719688e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Sri Lanka,7602.0,0.0014006554448407625,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,South Korea,8194.0,0.0015097304281801115,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Syria,1638.0,0.00030179868700988804,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Tajikistan,17.0,3.1322208053529284e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Taiwan,204.0,3.7586649664235144e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Thailand,8039.0,0.0014811719443665996,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Turkmenistan,9.0,1.6582345440103738e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Uzbekistan,209.0,3.850789107757424e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Vietnam,9017.0,0.0016613667648157269,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Yemen,139.0,2.5610511290826887e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Asia not stated,26.0,4.7904553493633024e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Australia,1904.0,0.000350808730199528,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Fiji,23.0,4.237710501359844e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Kiribati,1.0,1.8424828266781932e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,New Zealand,621.0,0.0001144181835367158,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Papua New Guinea,8.0,1.4739862613425545e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Solomon Islands,2.0,3.6849656533563864e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Samoa,10.0,1.8424828266781933e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Tonga,14.0,2.5794759573494705e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Vanuatu,4.0,7.369931306712773e-07,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Pacific Islands,7.0,1.2897379786747353e-06,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Stateless,271.0,4.9931284602979035e-05,danmark/dst_bef5_timeline
+DK,NUTS0,NUTS2024,2006,culture,country_of_birth,Not stated,2928.0,0.000539478971651375,danmark/dst_bef5_timeline
+AL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+AT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BA,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BG,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CH,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CY,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CZ,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+DE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ES,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FI,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HU,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IS,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LI,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LU,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LV,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ME,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NO,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RO,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RS,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+TR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+UA,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+XK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+AL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CH,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CZ,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+DE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ES,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LV,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ME,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+TR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+UA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+XK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+AL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+AT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BA,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+BG,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CH,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CY,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+CZ,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+DE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+EL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ES,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+FR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+HU,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IS,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+IT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LU,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+LV,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+ME,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+MT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+NO,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PL,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+PT,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RO,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+RS,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SE,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SI,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+SK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+TR,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+UA,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline
+XK,NUTS0,NUTS2024,2006,culture,country_of_birth,no data,,,danmark/dst_bef5_timeline

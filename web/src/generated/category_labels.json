@@ -301,6 +301,14 @@
    "Տրանսցենդետալ մեդիտացիա": "Transcendental Meditation"
   }
  },
+ "balgariya/nsi_census1992_timeline": {
+  "religion": {
+   "Източно-православно": "Eastern Orthodox",
+   "Католическо": "Catholic",
+   "Мюсюлманско": "Moslem",
+   "Протестантско": "Protestant"
+  }
+ },
  "balgariya/nsi_census2001_timeline": {
   "ethnicity": {
    "Арменска": "Armenian",
@@ -1367,6 +1375,27 @@
    "Španělsko": "Spain",
    "Švédsko": "Sweden",
    "Švýcarsko": "Switzerland"
+  }
+ },
+ "crna_gora/monstat_census1991_timeline": {
+  "ethnicity": {
+   "Albanci": "Albanians",
+   "Crnogorci": "Montenegrins",
+   "Hrvati": "Croats",
+   "Italijani": "Italians",
+   "Jugosloveni": "Yugoslavs",
+   "Makedonci": "Macedonians",
+   "Mađari": "Hungarians",
+   "Muslimani": "Muslims",
+   "Neizjašnjeni – neopredijeljeni": "Undeclared and undefined",
+   "Nepoznato": "Unknown",
+   "Njemci": "Germans",
+   "Ostali": "The others",
+   "Regionalna pripadnost": "Regional affiliation",
+   "Romi": "Roma",
+   "Rusi": "Russians",
+   "Slovenci": "Slovenians",
+   "Srbi": "Serbs"
   }
  },
  "crna_gora/monstat_census2003_timeline": {
@@ -7140,6 +7169,132 @@
    "Ukraiņi": "Ukrainians"
   }
  },
+ "latvija/csp_y2000_timeline": {
+  "citizenship": {
+   "Amerikas Savienoto Valstu pilsoņi": "Citizens of United States",
+   "Apvienotās Karalistes pilsoņi": "Citizens of United Kingdom",
+   "Armēnijas pilsoņi": "Citizens of Armenia",
+   "Austrijas pilsoņi": "Citizens of Austria",
+   "Azerbaidžānas pilsoņi": "Citizens of Azerbaijan",
+   "Baltkrievijas pilsoņi": "Citizens of Belarus",
+   "Bezvalstnieki": "Stateless",
+   "Beļģijas pilsoņi": "Citizens of Belgium",
+   "Bulgārijas pilsoņi": "Citizens of Bulgaria",
+   "Cita valstiskā piederība": "Other citizenship",
+   "Dānijas pilsoņi": "Citizens of Denmark",
+   "Francijas pilsoņi": "Citizens of France",
+   "Grieķijas pilsoņi": "Citizens of Greece",
+   "Gruzijas pilsoņi": "Citizens of Georgia",
+   "Horvātijas pilsoņi": "Citizens of Croatia",
+   "Igaunijas pilsoņi": "Citizens of Estonia",
+   "Indijas pilsoņi": "Citizens of India",
+   "Itālijas pilsoņi": "Citizens of Italy",
+   "Izraēlas pilsoņi": "Citizens of Israel",
+   "Kazahstānas pilsoņi": "Citizens of Kazakhstan",
+   "Krievijas pilsoņi": "Citizens of Russian Federation",
+   "Latvijas nepilsoņi": "Non-citizens of Latvia",
+   "Latvijas pilsoņi": "Citizens of Latvia",
+   "Lietuvas pilsoņi": "Citizens of Lithuania",
+   "Maltas pilsoņi": "Citizens of Malta",
+   "Moldovas pilsoņi": "Citizens of Moldova",
+   "Norvēģijas pilsoņi": "Citizens of Norway",
+   "Nīderlandes pilsoņi": "Citizens of Netherlands",
+   "Polijas pilsoņi": "Citizens of Poland",
+   "Rumānijas pilsoņi": "Citizens of Romania",
+   "Slovākijas pilsoņi": "Citizens of Slovakia",
+   "Slovēnijas pilsoņi": "Citizens of Slovenia",
+   "Somijas pilsoņi": "Citizens of Finland",
+   "Spānijas pilsoņi": "Citizens of Spain",
+   "Turcijas pilsoņi": "Citizens of Turkey",
+   "Ukrainas pilsoņi": "Citizens of Ukraine",
+   "Ungārijas pilsoņi": "Citizens of Hungary",
+   "Uzbekistānas pilsoņi": "Citizens of Uzbekistan",
+   "Vācijas pilsoņi": "Citizens of Germany",
+   "Zviedrijas pilsoņi": "Citizens of Sweden",
+   "Čehijas pilsoņi": "Citizens of Czech Republic",
+   "Īrijas pilsoņi": "Citizens of Ireland",
+   "Ķīnas pilsoņi": "Citizens of China"
+  },
+  "country_of_birth": {
+   "Amerikas Savienotās Valstis": "United States",
+   "Apvienotā Karaliste": "United Kingdom",
+   "Armēnija": "Armenia",
+   "Austrija": "Austria",
+   "Austrālija": "Australia",
+   "Azerbaidžāna": "Azerbaijan",
+   "Baltkrievija": "Belarus",
+   "Beļģija": "Belgium",
+   "Bulgārija": "Bulgaria",
+   "Dānija": "Denmark",
+   "Francija": "France",
+   "Grieķija": "Greece",
+   "Gruzija": "Georgia",
+   "Horvātija": "Croatia",
+   "Igaunija": "Estonia",
+   "Indija": "India",
+   "Itālija": "Italy",
+   "Izraēla": "Israel",
+   "Kanāda": "Canada",
+   "Kazahstāna": "Kazakhstan",
+   "Kipra": "Cyprus",
+   "Kirgizstāna": "Kyrgyz Republic",
+   "Krievijas Federācija (Krievija)": "Russian Federation (Russia)",
+   "Latvija": "Latvia",
+   "Libāna": "Lebanon",
+   "Lietuva": "Lithuania",
+   "Luksemburga": "Luxembourg",
+   "Mongolija": "Mongolia",
+   "Nav zināms": "Unknown",
+   "Norvēģija": "Norway",
+   "Nīderlande": "Netherlands",
+   "Polija": "Poland",
+   "Portugāle": "Portugal",
+   "Pārējās valstis": "Other countries",
+   "Rumānija": "Romania",
+   "Slovākija": "Slovakia",
+   "Slovēnija": "Slovenia",
+   "Somija": "Finland",
+   "Spānija": "Spain",
+   "Tadžikistāna": "Tajikistan",
+   "Turcija": "Turkey",
+   "Turkmenistāna": "Turkmenistan",
+   "Ukraina": "Ukraine",
+   "Ungārija": "Hungary",
+   "Uzbekistāna": "Uzbekistan",
+   "Vācija": "Germany",
+   "Zviedrija": "Sweden",
+   "Čehija": "Czechia",
+   "Īrija": "Ireland",
+   "Ķīna": "China",
+   "Šrilanka": "Sri Lanka"
+  },
+  "ethnicity": {
+   "Armēņi": "Armenians",
+   "Azerbaidžāņi": "Azerbaijanis",
+   "Baltkrievi": "Belarusians",
+   "Citas tautības neieskaitot latviešus, krievus, baltkrievus, ukraiņus, poļus, lietuviešus, ieskaitot neizvēlētu un nezināmu": "Other ethnicities excluding Latvians, Russians, Belarusians, Ukrainians, Poles, Lithuanians, including not selected and not indicated ethnicity",
+   "Citas tautības, ieskaitot neizvēlētu un nezināmu": "Other ethnicities, including not selected and not indicated ethnicity",
+   "Ebreji": "Jews",
+   "Gruzīni": "Georgians",
+   "Igauņi": "Estonians",
+   "Indieši": "Indians",
+   "Krievi": "Russians",
+   "Latvieši": "Latvians",
+   "Lietuvieši": "Lithuanians",
+   "Moldāvi": "Moldavians",
+   "Poļi": "Poles",
+   "Romi (čigāni)": "Roma",
+   "Tatāri": "Tatars",
+   "Ukraiņi": "Ukrainians",
+   "Uzbeki": "Uzbeks",
+   "Vācieši": "Germans"
+  },
+  "mother_tongue": {
+   "ar citu dzimto valodu": "Other mother tongue",
+   "ar dzimto valodu krievu": "Russian as mother tongue",
+   "ar dzimto valodu latviešu": "Latvian as mother tongue"
+  }
+ },
  "liechtenstein/statistik_bevoelkerungsstand": {
   "citizenship_country": {
    "Albanien": "Albania",
@@ -7555,6 +7710,21 @@
    "Sentikių": "Old Believers",
    "Septintos dienos adventistų": "Seventh-Day Adventist Church",
    "Stačiatikių (ortodoksų)": "Orthodox"
+  }
+ },
+ "lietuva/lsd_ethnicity1989_timeline": {
+  "ethnicity": {
+   "Baltarusiai": "Belarussian",
+   "Kitos tautybės": "Other ethnicities",
+   "Latviai": "Latvian",
+   "Lenkai": "Pole",
+   "Lietuviai": "Lithuanian",
+   "Romai": "Romany",
+   "Rusai": "Russian",
+   "Totoriai": "Tatar",
+   "Ukrainiečiai": "Ukrainian",
+   "Vokiečiai": "German",
+   "Žydai": "Jew"
   }
  },
  "lietuva/lsd_register": {
@@ -11770,6 +11940,39 @@
    "Altri": "Other",
    "Italiani": "Italian",
    "Sammarinesi": "Sammarinese"
+  }
+ },
+ "severna_makedonija/makstat_census1994_timeline": {
+  "ethnicity": {
+   "Австријци": "Austrian",
+   "Албанци": "Albanian",
+   "Бошњаци": "Bosniak",
+   "Бугари": "Bulgarian",
+   "Власи": "Vlach",
+   "Германци": "German",
+   "Грци": "Greek",
+   "Други неспомнати": "Other",
+   "Евреи": "Jew",
+   "Египјани": "Egyptian",
+   "Италијанци": "Italian",
+   "Македонци": "Macedonian",
+   "Муслимани": "Muslim",
+   "Не се изјасниле": "Ethnically undeclared",
+   "Полјаци": "Polish",
+   "Романци": "Romanian",
+   "Роми": "Roma",
+   "Руси": "Russian",
+   "Русини": "Ruthenian",
+   "Се изјасниле како припадници на одредени региони": "Regional affiliation",
+   "Словаци": "Slovak",
+   "Словенци": "Slovene",
+   "Срби": "Serbian",
+   "Турци": "Turkish",
+   "Украинци": "Ukrainian",
+   "Унгарци": "Hungarian",
+   "Хрвати": "Croatian",
+   "Црногорци": "Montenegrin",
+   "Чеси": "Czech"
   }
  },
  "severna_makedonija/makstat_census2002_timeline": {

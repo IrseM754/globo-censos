@@ -206,7 +206,11 @@ sources:
     citizenship_country: {native: ["Monégasque"]}
   europa/eurostat_migr_pop1ctz_y2000_timeline:   # Italy, Portugal, Malta at 1 Jan 2000 (timeline, Q125)
     citizenship_country: {native: ["Reporting country"], neutral: ["Not published (total minus the published citizenships)"]}
-    citizenship_group: {native: ["Reporting country"]}
+    citizenship_group: {native: ["Reporting country"], neutral: ["Unknown"]}
+  europa/eurostat_migr_pop3ctb_y2000_timeline:   # Slovenia at 1 Jan 2000 (timeline, Q125)
+    country_of_birth: {native: ["Slovenia"], neutral: ["Not published (total minus the published countries of birth)"]}
+  danmark/dst_bef5_timeline:   # BEF5 older years, 1 Jan (timeline, Q84/Q125)
+    country_of_birth: {native: ["Denmark"]}
   liechtenstein/statistik_bevoelkerungsstand:   # Amt für Statistik, permanent population 31 Dec 2025 (Q58)
     citizenship_country: {native: ["Liechtenstein"]}
   europa/eurostat_migr_pop_groups:   # Eurostat broad groups, 1 Jan 2025, Croatia, Greece and Cyprus (Q68)
@@ -380,6 +384,9 @@ sources:
   cesko/czso_census1991_timeline:   # 1991 census, national tables (timeline, Q125); Slovak citizens of the federation not native
     citizenship: {native: ["Státní občanství ČR"]}
     country_of_birth: {native: ["Narození v ČR celkem"], neutral: ["Místo narození nezjištěno"]}
+  latvija/csp_y2000_timeline:   # census of 31 Mar 2000 in CSP's yearly tables (timeline, Q125)
+    citizenship: {native: ["Latvijas pilsoņi"]}
+    country_of_birth: {native: ["Latvija"], neutral: ["Nav zināms"]}
   slovensko/susr_census_timeline:   # 1991, 2001 and 2011 censuses (timeline, Q84, Q125)
     citizenship_country: {native: ["Slovenská republika"], neutral: ["Nezistené"]}
   norge/ssb_timeline:   # older years for the timeline (Q84), same names

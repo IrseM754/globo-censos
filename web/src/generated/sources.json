@@ -142,6 +142,26 @@
    ]
   },
   {
+   "source_id": "balgariya/nsi_census1992_timeline",
+   "title": "NSI — Population by religion and census year, with the census of 4 December 1992 (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485 (re-use with the source cited). Source to cite: National Statistical Institute.",
+   "reference": "4 December 1992 (census date \"4.12.1992\" as printed in NSI's comparative tables by census year, SrTables.htm, saved only for the date), column \"1992\" of the second table \"Население по вероизповедание и години на преброявания\" (national figures of the censuses of 1910, 1920, 1926, 1934, 1946, 1992 and 2001; block \"Брой\" = counts, block \"Структура - %\" = percentages).",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1992"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "balgariya/nsi_census2001_timeline",
    "title": "NSI — Census 2001 final results: population by ethnic group, mother tongue and religion, by district (timeline)",
    "downloaded": "2026-12-02",
@@ -400,7 +420,7 @@
    "downloaded": "2026-12-03",
    "licence": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu (ČSÚ terms of use: free re-use with the source cited). Source to cite: Czech Statistical Office (ČSÚ), Population and Housing Census 1991.",
    "reference": "census moment, midnight 2/3 March 1991; permanently resident population; okresy of 1991.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship",
     "culture/country_of_birth",
@@ -513,6 +533,29 @@
    ],
    "years": [
     "2024"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "crna_gora/monstat_census1991_timeline",
+   "title": "MONSTAT — Statistical Yearbook of Montenegro 2010, table 4-7: population by national or ethnic affiliation, censuses 1981, 1991 and 2003 (timeline)",
+   "downloaded": "2026-12-03",
+   "licence": "MONSTAT terms of use (https://www.monstat.org/eng/page.php?id=2242&pageid=1): data and publications on the MONSTAT website may be freely used, reproduced and further distributed citing MONSTAT as the source; CC BY 4.0 unless otherwise stated. Raw files versioned (QUESTIONS.md Q119.1).",
+   "reference": "31 March 1991 (column \"1991\"; the census date is printed in the same yearbook, housing chapter: \"31.03.1981. i 31.03.1991. prikupljeni su popisima stanovništva\"). The 1991 census counted as permanent population also the citizens working or staying abroad (methodological notes of the yearbook).",
+   "url": "https://www.monstat.org/userfiles/file/publikacije/Statisticki%20godi%C5%A1njak%20CG.-2010,%20za%20WEB.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "1991"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -698,6 +741,32 @@
    ],
    "years": [
     "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "danmark/dst_bef5_timeline",
+   "title": "DST (Statistics Denmark) — BEF5: Population 1 January by sex, age and country of birth, older years",
+   "downloaded": "2026-12-03",
+   "reference": "1 January of each year (persons in the Central Person Register). 1 January 2000 is the first position of the timeline (QUESTIONS.md Q125).",
+   "licence": "DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).",
+   "url": "https://api.statbank.dk/v1/data",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2000",
+    "2001",
+    "2006",
+    "2011",
+    "2016",
+    "2021"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -1224,7 +1293,7 @@
    "downloaded": "2026-12-03",
    "licence": "ELSTAT \"Copyright and reuse of data\" (https://www.statistics.gr/en/pneumatika-diakaiomata-kai-epanachresimopoiese-stoicheion): the statistical data published on ELSTAT's website can be reused, for commercial and non-commercial purposes, without payment or written licence, provided the source is indicated and any modification of the data or text, including translation, is stated clearly to the end user, together with the fact that ELSTAT bears no responsibility for the result of the modification. The map shows the tables re-arranged (both sexes only, nomoi summed into NUTS 2 / NUTS 3 regions) and the category names translated into English by this project. Raw files are versioned.",
    "url": "https://www.statistics.gr/el/statistics/-/publication/SAM03/1991",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/citizenship_group"
@@ -1295,7 +1364,7 @@
    "downloaded": "2026-12-03",
    "licence": "SURS data are published under Creative Commons Attribution 4.0 International (CC BY 4.0), as for the other SiStat sources of this project (see data/raw/eslovenia/surs_census2002/SOURCE.md). Source to cite: Statistical Office of the Republic of Slovenia.",
    "reference": "census of 31 March 1991 (year \"1991\" of the comparison tables). The municipal table gives the 1991 census by the 192 municipalities of the 2002 census.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue",
@@ -1722,12 +1791,12 @@
   },
   {
    "source_id": "europa/eurostat_migr_pop1ctz_y2000_timeline",
-   "title": "Eurostat — migr_pop1ctz: Population on 1 January by age group, sex and citizenship, 1 January 2000 (IT, PT, MT)",
+   "title": "Eurostat — migr_pop1ctz: Population on 1 January by age group, sex and citizenship, 1 January 2000 (IT, PT, MT, HU, IE, SE, SI)",
    "downloaded": "2026-12-03 (dataset last updated by Eurostat 2026-11-26T23:00:00+0100)",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw file versioned.",
-   "reference": "1 January 2000; figures transmitted to Eurostat by the national statistical institutes (ISTAT, INE, NSO), national level only, whole population (age TOTAL, sex T).",
+   "reference": "1 January 2000; figures transmitted to Eurostat by the national statistical institutes, national level only, whole population (age TOTAL, sex T).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/citizenship_group"
@@ -1782,6 +1851,27 @@
     "2011",
     "2016",
     "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "europa/eurostat_migr_pop3ctb_y2000_timeline",
+   "title": "Eurostat — migr_pop3ctb: Population on 1 January by age group, sex and country of birth, 1 January 2000 (SI)",
+   "downloaded": "2026-12-03 (dataset last updated by Eurostat 2026-11-26T11:00:00+0100)",
+   "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw file versioned.",
+   "reference": "1 January 2000; figures transmitted to Eurostat by the national statistical institutes, national level only, whole population (age TOTAL, sex T).",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2000"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -2126,7 +2216,7 @@
    "title": "DZS — Census 2011 summary tables: population by ethnicity (1971-2011) and by mother tongue (1991-2011); 1991 columns (timeline)",
    "downloaded": "2026-12-03",
    "licence": "DZS asks users to state the source (as ../dzs_census2021/SOURCE.md). Source: Croatian Bureau of Statistics (DZS), Census of Population, Households and Dwellings 2011 (comparison with earlier censuses).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue"
@@ -2256,6 +2346,33 @@
    ],
    "years": [
     "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "island/hagstofa_religion_timeline",
+   "title": "Statistics Iceland — MAN10001: population by religious and life stance organisations, older years",
+   "downloaded": "2026-12-03",
+   "reference": "1 January of each year (registration in religious and life stance organisations recorded in the National Registry; table note: \"Tölur miðast við 1. janúar ár hvert\"); whole country only. 1 January 2000 is the first position of the timeline (QUESTIONS.md Q125).",
+   "licence": "CC BY 4.0 (Statistics Iceland, https://www.statice.is/about-statistics-iceland/terms-of-use/).",
+   "url": "https://px.hagstofa.is/pxen/api/v1/en/Samfelag/menning/5_trufelog/trufelog/MAN10001.px",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2000",
+    "2001",
+    "2006",
+    "2011",
+    "2016",
+    "2021"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -2567,6 +2684,33 @@
    ]
   },
   {
+   "source_id": "latvija/csp_y2000_timeline",
+   "title": "Official Statistics Portal of Latvia (Central Statistical Bureau, CSP) — year-2000 figures",
+   "downloaded": "2026-12-03",
+   "reference": "the notes inside the IRV010 and IRV050 files state \"Population and Housing Census data on 31.03.2000.\" for the year 2000; TSK00-106 belongs to the folder \"Population and Housing Census 2000\" of the portal. RIG030 and RIG040 are labelled by CSP as experimental statistics in the boundaries of 2026.",
+   "licence": "no reuse licence found on the portal (QUESTIONS.md Q17). Shown citing the source: Official Statistics Portal of Latvia, Central Statistical Bureau. Raw files not versioned: regenerate with pipeline/download_csp_latvia_y2000_timeline.py.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
+    "culture/ethnicity",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "liechtenstein/statistik_bevoelkerungsstand",
    "title": "Amt für Statistik Liechtenstein — Bevölkerungsstand 31. Dezember 2025 (tables)",
    "downloaded": "2026-11-26",
@@ -2700,6 +2844,27 @@
    ]
   },
   {
+   "source_id": "lietuva/lsd_ethnicity1989_timeline",
+   "title": "Statistics Lithuania (State Data Agency) — resident population by ethnicity, 1989",
+   "reference": "1989 (the period code of the observations; the dataflow publishes the years 1989, 2001, 2011, 2021 and the recent years; its description is \"Ethnicity (1979 - 2026)\"). The files do not say in words that the 1989 figure is the census of that year, so the project labels it only by its year. Whole country.",
+   "downloaded": "2026-12-03",
+   "licence": "not verified (as for the other Statistics Lithuania sources): figures shown citing the source; raw files not versioned, regenerate with pipeline/download_lsd_lithuania_ethnicity1989_timeline.py.",
+   "url": "https://osp-rs.stat.gov.lt/ords/ipospp/ospp/rest_xml",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1989"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "lietuva/lsd_register",
    "title": "Statistics Lithuania (State Data Agency) — resident population at the beginning of the year (population register)",
    "downloaded": "2026-11-25",
@@ -2824,7 +2989,7 @@
    "title": "KSH — Population Census 2011, regional data: mother tongue and nationality 1930-2011; rows of the 1990 census (timeline)",
    "downloaded": "2026-12-03",
    "licence": "https://www.ksh.hu/copyright_eng (HCSO terms of use: all content of ksh.hu, including tables, is free to use with the source cited). Source to cite: Hungarian Central Statistical Office, Population Census 2011.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue"
@@ -3742,6 +3907,28 @@
    ]
   },
   {
+   "source_id": "severna_makedonija/makstat_census1994_timeline",
+   "title": "SSO — Statistical Yearbook of the Republic of Macedonia 2014, table T-03.01.3: population according to declared ethnic affiliation, by censuses (timeline, census 1994)",
+   "downloaded": "2026-12-03",
+   "licence": "no reuse licence found (as for the 2002 and 2021 censuses, QUESTIONS.md Q15): shown citing the SSO; raw files not versioned (*.pdf, *.txt); regenerate with pipeline/download_makstat_north_macedonia_census1994_timeline.py.",
+   "reference": "1994 (column \"1994\": census of 1994; the table prints no day; total population by the concept of usual residents, methodological notes of the chapter).",
+   "url": "https://www.stat.gov.mk/publikacii/pdfsg2014/03-naselenie-population.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "1994"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "severna_makedonija/makstat_census2002_timeline",
    "title": "SSO — Census of Population, Households and Dwellings in the Republic of Macedonia, 2002 (timeline)",
    "reference": "31 October 2002, 24:00 (census moment); reference year 2002.",
@@ -3883,7 +4070,7 @@
    "downloaded": "2026-12-03",
    "licence": "SORS terms of use (https://www.stat.gov.rs/en-us/copyright/): data \"may be downloaded, reproduced, distributed, shared, and used for commercial and non-commercial purposes (unless otherwise indicated), provided that any changes to the data are clearly indicated\" and SORS is cited. Changes made by this project: reshaping to a common table and computing shares. Source to cite: Statistical Office of the Republic of Serbia, 2011 Census of Population, Households and Dwellings (comparative overview of earlier censuses).",
    "url": "https://publikacije.stat.gov.rs/G2013/Pdf/G20134002.pdf",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
     "language/mother_tongue",
@@ -4863,6 +5050,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "georgia/geostat_census1989_timeline",
+   "title": "Geostat — Statistical Yearbook of Georgia 2018: population by ethnicity at the 1989 census",
+   "reference": "1989 (population census; the table gives only the year).",
+   "downloaded": "2026-12-03",
+   "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): free reuse for any purpose citing Geostat as the source.",
+   "raw_versioned": false
+  },
+  {
    "source_id": "georgia/geostat_population",
    "title": "Geostat — population as of 1 January 2026 by regions and self-governed units",
    "reference": "1 January 2026. Estimate based on the 2024 General Population Census plus natural and migration movement; no figures for the occupied territories (Abkhazia, Tskhinvali region / South Ossetia).",
@@ -5012,6 +5207,14 @@
    "title": "NSO Malta — Census of Population and Housing 2005 (Volume 1: Population) and 2011 (Final Report)",
    "downloaded": "2026-12-03",
    "licence": "no reuse licence stated in the reports or on the publication pages. Figures are shown citing the source (National Statistics Office, Malta). Raw files not versioned: regenerate with pipeline/download_nso_malta_census_timeline.py.",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "moldova/bns_census1989_timeline",
+   "title": "BNS Moldova — Statistical Yearbook 2017, chapter 2 \"Population\": nationalities at the 1989 census",
+   "reference": "1989 (population census of 12 January 1989, whole republic).",
+   "downloaded": "2026-12-03",
+   "licence": "BNS terms of use, Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite: National Bureau of Statistics of the Republic of Moldova, Statistical Yearbook 2017.",
    "raw_versioned": false
   },
   {

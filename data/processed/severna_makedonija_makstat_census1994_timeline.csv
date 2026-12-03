@@ -1,0 +1,395 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Македонци,1295964.0,0.6659862729016225,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Албанци,441104.0,0.22668006898493884,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Власи,8601.0,0.004419990009928405,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Роми,43707.0,0.02246070263503555,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Турци,78019.0,0.04009338455814489,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Австријци,8.0,4.111140574285227e-06,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Бошњаци,6829.0,0.0035093723727242267,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Бугари,1682.0,0.000864367305743469,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Германци,68.0,3.494469488142443e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Грци,368.0,0.00018911246641712044,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Евреи,23.0,1.1819529151070027e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Египјани,3080.0,0.0015827891210998123,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Италијанци,61.0,3.134744687892485e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Муслимани,15418.0,0.007923195671791203,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Полјаци,158.0,8.119502634213322e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Романци,37.0,1.9014025156069174e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Руси,340.0,0.00017472347440712215,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Русини,11.0,5.6528182896421866e-06,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Словаци,60.0,3.08335543071392e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Словенци,403.0,0.0002070987064296183,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Срби,40228.0,0.02067287037779326,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Украинци,102.0,5.241704232213664e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Унгарци,128.0,6.577824918856363e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Хрвати,2248.0,0.0011552305013741487,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Црногорци,2318.0,0.0011912029813991444,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Чеси,84.0,4.316697602999488e-05,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Други неспомнати,2408.0,0.0012374533128598534,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Не се изјасниле,1882.0,0.0009671458201005996,severna_makedonija/makstat_census1994_timeline
+MK,NUTS0,NUTS2024,1994,culture,ethnicity,Се изјасниле како припадници на одредени региони,593.0,0.0003047382950688924,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Македонци,1295964.0,0.6659862729016225,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Албанци,441104.0,0.22668006898493884,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Власи,8601.0,0.004419990009928405,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Роми,43707.0,0.02246070263503555,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Турци,78019.0,0.04009338455814489,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Австријци,8.0,4.111140574285227e-06,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Бошњаци,6829.0,0.0035093723727242267,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Бугари,1682.0,0.000864367305743469,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Германци,68.0,3.494469488142443e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Грци,368.0,0.00018911246641712044,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Евреи,23.0,1.1819529151070027e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Египјани,3080.0,0.0015827891210998123,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Италијанци,61.0,3.134744687892485e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Муслимани,15418.0,0.007923195671791203,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Полјаци,158.0,8.119502634213322e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Романци,37.0,1.9014025156069174e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Руси,340.0,0.00017472347440712215,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Русини,11.0,5.6528182896421866e-06,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Словаци,60.0,3.08335543071392e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Словенци,403.0,0.0002070987064296183,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Срби,40228.0,0.02067287037779326,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Украинци,102.0,5.241704232213664e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Унгарци,128.0,6.577824918856363e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Хрвати,2248.0,0.0011552305013741487,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Црногорци,2318.0,0.0011912029813991444,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Чеси,84.0,4.316697602999488e-05,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Други неспомнати,2408.0,0.0012374533128598534,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Не се изјасниле,1882.0,0.0009671458201005996,severna_makedonija/makstat_census1994_timeline
+MK00,NUTS2,NUTS2024,1994,culture,ethnicity,Се изјасниле како припадници на одредени региони,593.0,0.0003047382950688924,severna_makedonija/makstat_census1994_timeline
+AL,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BA,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CY,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EE,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FR,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HR,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IE,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IS,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IT,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LI,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LT,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LU,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LV,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ME,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+MT,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RS,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SI,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SK,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+UA,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+XK,NUTS0,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AL01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AL02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AL03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT13,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+AT34,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BA01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BA02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BA03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE10,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE24,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE25,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE34,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BE35,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG34,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+BG42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH05,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH06,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CH07,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CY00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ05,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ06,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ07,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+CZ08,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE13,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE14,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE24,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE25,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE26,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE27,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE30,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE40,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE50,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE60,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE71,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE72,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE73,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE80,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE91,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE92,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE93,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DE94,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEA1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEA2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEA3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEA4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEA5,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEB1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEB2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEB3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEC0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DED2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DED4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DED5,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEE0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEF0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DEG0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+DK05,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EE00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL30,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL43,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL51,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL52,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL53,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL54,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL61,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL62,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL63,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL64,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+EL65,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES13,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES24,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES30,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES43,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES51,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES52,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES53,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES61,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES62,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES63,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES64,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ES70,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI19,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI1B,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI1C,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI1D,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FI20,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FR10,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRB0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRC1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRC2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRD1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRD2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRE1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRE2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRF1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRF2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRF3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRG0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRH0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRI1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRI2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRI3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRJ1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRJ2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRK1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRK2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRL0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRM0,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRY1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRY2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRY3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRY4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+FRY5,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HR02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HR03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HR05,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HR06,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+HU33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IE04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IE05,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IE06,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+IS00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITC1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITC2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITC3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITC4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF5,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITF6,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITG1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITG2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITH1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITH2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITH3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITH4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITH5,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITI1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITI2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITI3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ITI4,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LI00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LT01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LT02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LU00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+LV00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+ME00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+MT00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL13,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL34,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL35,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL36,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NL42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO06,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO07,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO08,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO09,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO0A,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+NO0B,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL43,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL51,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL52,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL61,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL62,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL63,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL71,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL72,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL81,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL82,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL84,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL91,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PL92,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT15,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT19,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT1A,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT1B,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT1C,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT1D,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT20,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+PT30,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RO42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RS11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RS12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RS21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+RS22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE11,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE12,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE23,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SE33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SI03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SI04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SK01,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SK02,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SK03,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+SK04,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR10,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR21,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR22,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR31,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR32,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR33,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR41,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR42,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR51,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR52,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR61,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR62,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR63,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR71,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR72,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR81,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR82,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR83,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TR90,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRA1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRA2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRB1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRB2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRC1,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRC2,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+TRC3,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline
+XK00,NUTS2,NUTS2024,1994,culture,ethnicity,no data,,,severna_makedonija/makstat_census1994_timeline

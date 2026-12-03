@@ -1,0 +1,166 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Belgium,317.0,0.0001594763942236342,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Bulgaria,183.0,9.206365975686138e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Czechia,460.0,0.00023141684966205593,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Denmark,32.0,1.609856345475172e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Germany,12368.0,0.006222094775261539,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Estonia,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Ireland,5.0,2.5154005398049558e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Greece,57.0,2.8675566153776498e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Spain,30.0,1.5092403238829735e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,France,1698.0,0.000854230023317763,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Croatia,59921.0,0.03014506314913055,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Italy,4809.0,0.0024193122391844065,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Cyprus,4.0,2.012320431843965e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Latvia,8.0,4.02464086368793e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Lithuania,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Luxembourg,28.0,1.4086243022907752e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Hungary,398.0,0.0002002258829684745,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Malta,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Netherlands,327.0,0.0001645071953032441,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Austria,5745.0,0.002890195220235894,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Poland,254.0,0.00012778234742209175,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Portugal,13.0,6.5400414034928855e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Romania,135.0,6.791581457473381e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Slovenia,1773247.0,0.8920852922015037,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Slovakia,65.0,3.2700207017464425e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Finland,11.0,5.533881187570903e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Sweden,399.0,0.00020072896307643547,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Iceland,10.0,5.0308010796099115e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Liechtenstein,14.0,7.043121511453876e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Norway,9.0,4.52772097164892e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Switzerland,1330.0,0.0006690965435881183,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,United Kingdom,201.0,0.00010111910170015923,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Bosnia and Herzegovina,77361.0,0.038918780231970235,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Moldova,41.0,2.0626284426400637e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,North Macedonia,8231.0,0.0041408523686269185,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Georgia,11.0,5.533881187570903e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Albania,76.0,3.823408820503533e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Türkiye,26.0,1.3080082806985771e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Ukraine,438.0,0.00022034908728691413,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Belarus,31.0,1.5595483346790725e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Russia,664.0,0.00033404519168609814,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Cameroon,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Congo,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Democratic Republic of the Congo,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Gabon,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Ethiopia,13.0,6.5400414034928855e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Kenya,19.0,9.558522051258833e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Madagascar,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Malawi,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Somalia,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Uganda,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Tanzania,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Zambia,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Zimbabwe,4.0,2.012320431843965e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Algeria,25.0,1.2577002699024779e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Egypt,51.0,2.5657085506010548e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Libya,38.0,1.9117044102517665e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Morocco,9.0,4.52772097164892e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Sudan,14.0,7.043121511453876e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Tunisia,9.0,4.52772097164892e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,South Africa,27.0,1.3583162914946762e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Burkina Faso,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Côte d’Ivoire,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,"Gambia, The",1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Ghana,13.0,6.5400414034928855e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Guinea,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Guinea-Bissau,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Mali,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Mauritania,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Niger,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Nigeria,8.0,4.02464086368793e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Senegal,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Canada,345.0,0.00017356263724654196,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,United States,668.0,0.0003360575121179421,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Cuba,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Dominican Republic,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Jamaica,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Netherlands Antilles,4.0,2.012320431843965e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Costa Rica,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Honduras,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Mexico,12.0,6.036961295531894e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Panama,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Argentina,163.0,8.200205759764156e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Bolivia,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Brazil,20.0,1.0061602159219823e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Chile,16.0,8.04928172737586e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Colombia,4.0,2.012320431843965e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Ecuador,16.0,8.04928172737586e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Guyana,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Paraguay,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Peru,12.0,6.036961295531894e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Uruguay,5.0,2.5154005398049558e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Venezuela,24.0,1.2073922591063788e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Kazakhstan,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Uzbekistan,4.0,2.012320431843965e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,China,201.0,0.00010111910170015923,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Japan,30.0,1.5092403238829735e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,North Korea,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Republic of Korea,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Taiwan,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Bangladesh,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,India,19.0,9.558522051258833e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Iran,30.0,1.5092403238829735e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Nepal,5.0,2.5154005398049558e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Pakistan,13.0,6.5400414034928855e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Sri Lanka,7.0,3.521560755726938e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Indonesia,8.0,4.02464086368793e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Laos,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Malaysia,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Myanmar/Burma,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Philippines,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Singapore,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Thailand,15.0,7.546201619414867e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Iraq,46.0,2.3141684966205592e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Israel,19.0,9.558522051258833e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Jordan,53.0,2.6663245721932533e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Kuwait,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Lebanon,25.0,1.2577002699024779e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Oman,1.0,5.030801079609912e-07,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Saudi Arabia,3.0,1.5092403238829735e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Syria,27.0,1.3583162914946762e-05,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,United Arab Emirates,2.0,1.0061602159219824e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Yemen,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Australia,303.0,0.00015243327271218033,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,New Zealand,6.0,3.018480647765947e-06,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Serbia and Montenegro,35883.0,0.018052023513964247,europa/eurostat_migr_pop3ctb_y2000_timeline
+SI,NUTS0,NUTS2024,2000,culture,country_of_birth,Not published (total minus the published countries of birth),488.0,0.0002455030926849637,europa/eurostat_migr_pop3ctb_y2000_timeline
+AL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+AT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+BA,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+BE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+BG,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+CH,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+CY,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+CZ,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+DE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+DK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+EE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+EL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+ES,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+FI,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+FR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+HR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+HU,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+IE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+IS,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+IT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+LI,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+LT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+LU,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+LV,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+ME,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+MK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+MT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+NL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+NO,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+PL,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+PT,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+RO,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+RS,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+SE,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+SK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+TR,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+UA,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline
+XK,NUTS0,NUTS2024,2000,culture,country_of_birth,no data,,,europa/eurostat_migr_pop3ctb_y2000_timeline

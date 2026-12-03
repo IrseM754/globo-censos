@@ -386,6 +386,17 @@
    "unranked": []
   }
  },
+ "danmark/dst_bef5_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "danmark/dst_folk1b": {
   "citizenship_country": {
    "foreign_only": false,
@@ -1087,7 +1098,9 @@
    "native": [
     "Reporting country"
    ],
-   "neutral": [],
+   "neutral": [
+    "Unknown"
+   ],
    "partly_native": [],
    "unranked": []
   }
@@ -1113,6 +1126,19 @@
    ],
    "neutral": [
     "Unknown"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "europa/eurostat_migr_pop3ctb_y2000_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Slovenia"
+   ],
+   "neutral": [
+    "Not published (total minus the published countries of birth)"
    ],
    "partly_native": [],
    "unranked": []
@@ -1641,6 +1667,28 @@
     "Latvija"
    ],
    "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "latvija/csp_y2000_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Latvijas pilsoņi"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Latvija"
+   ],
+   "neutral": [
+    "Nav zināms"
+   ],
    "partly_native": [],
    "unranked": []
   }
