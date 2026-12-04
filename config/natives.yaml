@@ -327,6 +327,9 @@ sources:
       native: ["ք. Երևան", "Արագածոտն", "Արարատ", "Արմավիր", "Գեղարքունիք", "Լոռի", "Կոտայք", "Շիրակ", "Սյունիք",
                "Վայոց ձոր", "Տավուշ"]
     citizenship_country: {native: ["Հայաստան"]}
+  armenia/armstat_census2001_timeline:   # 2001 census, national tables 6.2 and 6.3 (timeline, Q84)
+    place_of_birth: {native: ["RA"]}
+    citizenship_country: {native: ["Armenia"]}
   armenia/armstat_census2011_timeline:   # 2011 census (timeline, Q84), same labels as 2022: born in any marz of Armenia / Armenian citizens
     place_of_birth:
       native: ["ք. Երևան", "Արագածոտն", "Արարատ", "Արմավիր", "Գեղարքունիք", "Լոռի", "Կոտայք", "Շիրակ", "Սյունիք",

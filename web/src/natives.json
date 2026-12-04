@@ -60,6 +60,26 @@
    "unranked": []
   }
  },
+ "armenia/armstat_census2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Armenia"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "RA"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "armenia/armstat_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,

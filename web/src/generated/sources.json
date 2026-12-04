@@ -72,6 +72,29 @@
    ]
   },
   {
+   "source_id": "armenia/armstat_census2001_timeline",
+   "title": "Armstat — 2001 Population Census of the Republic of Armenia, national tables 5.2, 6.2, 6.3 (timeline)",
+   "reference": "10 October 2001 (census moment).",
+   "downloaded": "2026-12-04",
+   "licence": "no open licence (\"By using the website, please refer to Statistical Committee RA. All rights reserved.\"): shown citing Armstat; PDFs and their texts not versioned; regenerate with pipeline/download_armstat_armenia_census2001_timeline.py. Permission to be asked in Phase 7.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/ethnicity",
+    "culture/place_of_birth",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "AMADM2024"
+   ]
+  },
+  {
    "source_id": "armenia/armstat_census2011_timeline",
    "title": "Armstat — 2011 Population Census of the Republic of Armenia, national tables 5.1, 5.2-1, 5.4, 6.2-1, 6.4 (timeline)",
    "reference": "12 October 2011 (census moment).",

@@ -42,6 +42,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "georgia/geostat_census2024_migration", note: "note.geostat2024_migration" },
   { source: "armenia/armstat_census2022", note: "note.armstat2022" },
   { source: "armenia/armstat_census2011", note: "note.armstat2011" },
+  { source: "armenia/armstat_census2001", note: "note.armstat2001" },
   { source: "georgia/geostat_census2014", note: "note.geostat2014" },
   { source: "moldova/bns_census2014", note: "note.bns2014" },
   { source: "cyprus/cystat_census2011", note: "note.cystat2011" },

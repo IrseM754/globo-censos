@@ -343,6 +343,113 @@ andorra/estadistica_poblacio:
   - en: Portugal
     original: PORTUGAL
     status: ok
+armenia/armstat_census2001_timeline:
+  citizenship_country:
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: USA
+    original: USA
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Stateless
+    original: Without citizenship
+    status: ok
+  ethnicity:
+  - en: Armenian
+    original: Armenians
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Russian
+    original: Russians
+    status: ok
+  - en: Ukrainian
+    original: Ukrainians
+    status: ok
+  - en: Yezidi
+    original: Yezed
+    status: ok
+  mother_tongue:
+  - en: Armenian
+    original: Armenian
+    status: ok
+  - en: Other language
+    original: Other language
+    status: ok
+  - en: Russian
+    original: Russian
+    status: ok
+  - en: Ukrainian
+    original: Ukrainian
+    status: ok
+  - en: Yezidi
+    original: Yezidian
+    status: ok
+  place_of_birth:
+  - en: Azerbaijan
+    original: Azerbaijan
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Kazakhstan
+    original: Kazakhstan
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Armenia
+    original: RA
+    status: ok
+  - en: Nagorno-Karabakh
+    original: RNK
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Uzbekistan
+    original: Uzbekistan
+    status: ok
 armenia/armstat_census2011_timeline:
   citizenship_country:
   - en: United States

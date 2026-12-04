@@ -1,0 +1,35 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+AM,NUTS0,AMADM2024,2001,culture,ethnicity,Armenians,3145354.0,0.9789428047398531,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,ethnicity,Yezed,40620.0,0.01264234700721535,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,ethnicity,Russians,14660.0,0.004562698353662655,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,ethnicity,Ukrainians,1633.0,0.0005082460035150829,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,ethnicity,Other,10744.0,0.0033439038957538583,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,language,mother_tongue,Armenian,3139152.0,0.9770125281239311,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,language,mother_tongue,Yezidian,31799.0,0.009896947131522426,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,language,mother_tongue,Russian,29563.0,0.009201026700499937,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,language,mother_tongue,Ukrainian,818.0,0.00025458985356726136,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,language,mother_tongue,Other language,11679.0,0.003634908190479273,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Armenia,3185455.0,0.9914236210209053,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Georgia,2304.0,0.0007170843797297924,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Iran,595.0,0.00018518455118890037,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Russia,7623.0,0.002372540896996618,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Ukraine,604.0,0.00018798566204721989,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,USA,343.0,0.00010675344715595434,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Other,2136.0,0.0006647969770411617,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,citizenship_country,Without citizenship,13951.0,0.00434203306493504,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,RA,2927306.0,0.9110787358026474,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Azerbaijan,115689.0,0.036006412676458315,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Germany,1094.0,0.00034049058655572607,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Turkey,3242.0,0.0010090223780746472,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Turkmenistan,1360.0,0.000423278974146058,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Iran,15999.0,0.004979441402472634,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Lebanon,1871.0,0.0005823198239906431,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,RNK,29271.0,0.009110146214874458,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Greece,2961.0,0.000921565472387116,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Kazakhstan,1304.0,0.00040584983991651444,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Russia,29077.0,0.009049766714150684,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Syria,5345.0,0.0016635486153019706,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Georgia,66796.0,0.020789222321367713,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Ukraine,4295.0,0.0013367523484980287,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Uzbekistan,1906.0,0.0005932130328841078,armenia/armstat_census2001_timeline
+AM,NUTS0,AMADM2024,2001,culture,place_of_birth,Other,5495.0,0.0017102337962739624,armenia/armstat_census2001_timeline

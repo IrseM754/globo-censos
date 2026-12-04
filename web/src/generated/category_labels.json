@@ -139,6 +139,24 @@
    "PORTUGAL": "Portugal"
   }
  },
+ "armenia/armstat_census2001_timeline": {
+  "citizenship_country": {
+   "Without citizenship": "Stateless"
+  },
+  "ethnicity": {
+   "Armenians": "Armenian",
+   "Russians": "Russian",
+   "Ukrainians": "Ukrainian",
+   "Yezed": "Yezidi"
+  },
+  "mother_tongue": {
+   "Yezidian": "Yezidi"
+  },
+  "place_of_birth": {
+   "RA": "Armenia",
+   "RNK": "Nagorno-Karabakh"
+  }
+ },
  "armenia/armstat_census2011_timeline": {
   "citizenship_country": {
    "ԱՄՆ": "United States",

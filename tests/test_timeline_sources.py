@@ -449,6 +449,7 @@ def test_kosovo_census2011():
     assert pob["value"].sum() == 1739825 and len(pob) == 5               # parent item "Kosovo" not counted twice
 
 
+import transform_armstat_armenia_census2001_timeline as am01  # noqa: E402
 import transform_armstat_armenia_census2011_timeline as am  # noqa: E402
 
 
@@ -791,3 +792,26 @@ def test_hungary_birthplace_2001_2011():
     y11 = d[d["year"] == 2011].set_index("category")["value"]
     assert y11["Románia"] == 176550 and y11["Magyarország"] == 9544643 and len(y11) == 14
     assert "Külföld együtt" not in y11.index and sorted(d[d["year"] == 2001]["value"]) == [283951, 9914364]
+
+
+def test_spaced_thousands():
+    """Rows printed with a space as thousands separator are cut by their own arithmetic (total = sum of the rest)."""
+    assert am01.spaced("40 620 5 278 31 310 230 0 3 802".split(), 6, "x") == [40620, 5278, 31310, 230, 0, 3802]
+    assert am01.spaced("1 633 291 0 629 692 21".split(), 6, "x") == [1633, 291, 0, 629, 692, 21]
+    with pytest.raises(ValueError):
+        am01.spaced("1 633 291 0 629 692 22".split(), 6, "x")
+
+
+@pytest.mark.skipif(not am01.have_raw(), reason="run download_armstat_armenia_census2001_timeline.py")
+def test_armenia_census2001():
+    df, labels = am01.transform()
+    d = _check(df, [2001], "armenia/")
+    assert set(d["region_id"]) == {"AM"} and set(d["level"]) == {"NUTS0"}
+    assert d.groupby("variable")["value"].sum().to_dict() == {
+        "citizenship_country": 3213011, "ethnicity": 3213011, "mother_tongue": 3213011, "place_of_birth": 3213011}
+    v = d.set_index(["variable", "category"])["value"]
+    assert v["ethnicity", "Armenians"] == 3145354 and v["ethnicity", "Yezed"] == 40620          # table 5.2
+    assert v["mother_tongue", "Russian"] == 29563 and v["citizenship_country", "Without citizenship"] == 13951
+    assert v["place_of_birth", "RA"] == 2927306 and v["place_of_birth", "Azerbaijan"] == 115689  # table 6.3
+    assert labels["place_of_birth"]["RA"] == "Armenia" and labels["ethnicity"]["Yezed"] == "Yezidi"
+

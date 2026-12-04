@@ -1,0 +1,44 @@
+{
+ "citizenship_country": {
+  "Armenia": "Armenia",
+  "Georgia": "Georgia",
+  "Iran": "Iran",
+  "Other": "Other",
+  "Russia": "Russia",
+  "USA": "USA",
+  "Ukraine": "Ukraine",
+  "Without citizenship": "Stateless"
+ },
+ "ethnicity": {
+  "Armenians": "Armenian",
+  "Other": "Other",
+  "Russians": "Russian",
+  "Ukrainians": "Ukrainian",
+  "Yezed": "Yezidi"
+ },
+ "mother_tongue": {
+  "Armenian": "Armenian",
+  "Other language": "Other language",
+  "Russian": "Russian",
+  "Ukrainian": "Ukrainian",
+  "Yezidian": "Yezidi"
+ },
+ "place_of_birth": {
+  "Azerbaijan": "Azerbaijan",
+  "Georgia": "Georgia",
+  "Germany": "Germany",
+  "Greece": "Greece",
+  "Iran": "Iran",
+  "Kazakhstan": "Kazakhstan",
+  "Lebanon": "Lebanon",
+  "Other": "Other",
+  "RA": "Armenia",
+  "RNK": "Nagorno-Karabakh",
+  "Russia": "Russia",
+  "Syria": "Syria",
+  "Turkey": "Turkey",
+  "Turkmenistan": "Turkmenistan",
+  "Ukraine": "Ukraine",
+  "Uzbekistan": "Uzbekistan"
+ }
+}
