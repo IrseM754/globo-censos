@@ -49846,6 +49846,35 @@ moldova/bns_census1989_timeline:
     original: Ţigani
     status: ok
 moldova/bns_census2004_timeline:
+  citizenship:
+  - en: Citizens of Moldova
+    original: Cetăţeni ai Republicii Moldova
+    status: ok
+  - en: 'Citizens of other countries: other countries'
+    original: 'Cetăţeni ai altor state: ai altor ţări'
+    status: ok
+  - en: 'Citizens of other countries: CIS and Baltic states'
+    original: 'Cetăţeni ai altor state: ai ţărilor C.S.I. şi Baltice'
+    status: ok
+  - en: Without citizenship
+    original: Fără cetăţenie
+    status: ok
+  - en: Not stated
+    original: Nedeclarată
+    status: ok
+  country_of_birth:
+  - en: Other countries
+    original: Alte ţări
+    status: ok
+  - en: Not stated
+    original: Nedeclarat
+    status: ok
+  - en: Republic of Moldova
+    original: Republica Moldova
+    status: ok
+  - en: CIS and Baltic countries
+    original: Ţările CSI şi Baltice
+    status: ok
   ethnicity:
   - en: Others, not stated
     original: Altele, nedeclarată
@@ -49876,6 +49905,56 @@ moldova/bns_census2004_timeline:
     status: ok
   - en: Roma
     original: Țigani
+    status: ok
+  language_usually_spoken:
+  - en: Other language
+    original: Altă limbă
+    status: ok
+  - en: Bulgarian
+    original: Bulgară
+    status: ok
+  - en: Gagauz
+    original: Găgăuză
+    status: ok
+  - en: Moldavian
+    original: Moldovenească
+    status: ok
+  - en: Not stated
+    original: Nedeclarată
+    status: ok
+  - en: Romanian
+    original: Română
+    status: ok
+  - en: Russian
+    original: Rusă
+    status: ok
+  - en: Ukrainian
+    original: Ucraineană
+    status: ok
+  mother_tongue:
+  - en: Other language
+    original: Altă limbă
+    status: ok
+  - en: Bulgarian
+    original: Bulgară
+    status: ok
+  - en: Gagauz
+    original: Găgăuză
+    status: ok
+  - en: Moldavian
+    original: Moldovenească
+    status: ok
+  - en: Not stated
+    original: Nedeclarată
+    status: ok
+  - en: Romanian
+    original: Română
+    status: ok
+  - en: Russian
+    original: Rusă
+    status: ok
+  - en: Ukrainian
+    original: Ucraineană
     status: ok
   religion:
   - en: Seventh-day Adventist

@@ -1,0 +1,61 @@
+{
+ "citizenship": {
+  "Cetăţeni ai Republicii Moldova": "Citizens of Moldova",
+  "Cetăţeni ai altor state: ai altor ţări": "Citizens of other countries: other countries",
+  "Cetăţeni ai altor state: ai ţărilor C.S.I. şi Baltice": "Citizens of other countries: CIS and Baltic states",
+  "Fără cetăţenie": "Without citizenship",
+  "Nedeclarată": "Not stated"
+ },
+ "country_of_birth": {
+  "Alte ţări": "Other countries",
+  "Nedeclarat": "Not stated",
+  "Republica Moldova": "Republic of Moldova",
+  "Ţările CSI şi Baltice": "CIS and Baltic countries"
+ },
+ "ethnicity": {
+  "Altele, nedeclarată": "Others, not stated",
+  "Bulgari": "Bulgarians",
+  "Evrei": "Jews",
+  "Găgăuzi": "Gagauz",
+  "Moldoveni": "Moldovans",
+  "Polonezi": "Poles",
+  "Români": "Romanians",
+  "Ruși": "Russians",
+  "Ucraineni": "Ukrainians",
+  "Țigani": "Roma"
+ },
+ "language_usually_spoken": {
+  "Altă limbă": "Other language",
+  "Bulgară": "Bulgarian",
+  "Găgăuză": "Gagauz",
+  "Moldovenească": "Moldavian",
+  "Nedeclarată": "Not stated",
+  "Română": "Romanian",
+  "Rusă": "Russian",
+  "Ucraineană": "Ukrainian"
+ },
+ "mother_tongue": {
+  "Altă limbă": "Other language",
+  "Bulgară": "Bulgarian",
+  "Găgăuză": "Gagauz",
+  "Moldovenească": "Moldavian",
+  "Nedeclarată": "Not stated",
+  "Română": "Romanian",
+  "Rusă": "Russian",
+  "Ucraineană": "Ukrainian"
+ },
+ "religion": {
+  "Adventistă de ziua a șaptea": "Seventh-day Adventist",
+  "Alte religii": "Other religions",
+  "Atei": "Atheists",
+  "Baptistă": "Baptist",
+  "Creștină de rit vechi": "Old Rite Christian",
+  "Creștină după Evanghelie": "Evangelical Christian",
+  "Evanghelică sinodo prezbiterian": "Evangelical Synodal-Presbyterian",
+  "Fără religie": "Without religion",
+  "Nedeclarată": "Not stated",
+  "Ortodoxă": "Orthodox",
+  "Penticostală": "Pentecostal",
+  "Romano-catolică": "Roman Catholic"
+ }
+}

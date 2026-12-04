@@ -543,7 +543,7 @@
    "title": "ČSÚ — Demographic Handbook 2012 (Demografická příručka 2012), table 1-17 (timeline)",
    "downloaded": "2026-12-04",
    "licence": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu (ČSÚ terms of use: free re-use with the source cited). Source to cite: Czech Statistical Office (ČSÚ), Demographic Handbook 2012 (census results of 2001 and 2011).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "language/mother_tongue"
    ],
@@ -3186,13 +3186,17 @@
   },
   {
    "source_id": "moldova/bns_census2004_timeline",
-   "title": "BNS Moldova — Population Census 2004: nationality and religion by raion",
+   "title": "BNS Moldova — Population Census 2004: nationality and religion by raion; language, citizenship and place of birth for the country",
    "reference": "2004 (Population Census 2004; the census day is not stated on the results page). Population without the eastern raioane (Left Bank of the Dniester) and Bender municipality (footnote \"*) Fara raioanele de Est si mun. Bender\" of table 7). Table 7 also lists localities of Causeni raion (Chitcani, Meresenii, Zahorna, Cremenciug, Gisca) and of Dubasari raion (Roghi) where the census was not carried out (de facto under Transnistrian jurisdiction); the raion figures are those published, without these villages.",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-04",
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\".",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth",
     "culture/ethnicity",
+    "language/language_usually_spoken",
+    "language/mother_tongue",
     "religion/religion"
    ],
    "levels": [

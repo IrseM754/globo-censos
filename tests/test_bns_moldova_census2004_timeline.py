@@ -19,6 +19,12 @@ def test_moldova_census2004():
     md = country[country["region_id"] == "MD"]
     assert md.groupby("variable")["value"].sum().eq(3383332).all()
     assert md.set_index(["variable", "category"]).loc[("ethnicity", "Moldoveni"), "value"] == 2564850
+    assert set(md["variable"]) == {"ethnicity", "religion", "mother_tongue", "language_usually_spoken", "citizenship",
+                                   "country_of_birth"}                    # the last four: country only
+    v = md.set_index(["variable", "category"])["value"]
+    assert v[("mother_tongue", "Moldovenească")] == 2029847 and v[("language_usually_spoken", "Rusă")] == 540990
+    assert v[("citizenship", "Cetăţeni ai altor state: ai altor ţări")] == 932
+    assert v[("country_of_birth", "Ţările CSI şi Baltice")] == 174654
     df = df[df["level"] != "NUTS0"]
     nd = df["category"] == schema.NO_DATA_CATEGORY
     d = df[~nd]

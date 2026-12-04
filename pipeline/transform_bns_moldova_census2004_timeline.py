@@ -10,8 +10,17 @@ Modes (rule 3: categories as published, gaps never estimated):
                         variable key as moldova/bns_census2014_timeline.
   - religion/religion   table 10 "Population by religions, in territorial aspect" (counts: 10 groups, without
                         religion, not stated).
-Mother tongue, language usually spoken, citizenship and place of birth are published for the whole country only
-(tables 8, 11 and the migration tables), so those modes are not produced for 2004 (no raion data).
+Whole country only (published without any breakdown by place of residence; no raion rows are written):
+  - language/mother_tongue, language/language_usually_spoken   table 8, row "Republica Moldova" of each block
+                        (6 languages, "altă limbă", "nedeclarată"; Moldovan and Romanian as declared, separately).
+  - culture/citizenship table 11, block "Total", column "Total": citizens of the Republic of Moldova (the "of them
+                        with double citizenship" row is not a category), citizens of other states split as
+                        published into "CIS and Baltic states" and "other countries" (category = parent label +
+                        ": " + sub-label), without citizenship, not stated.
+  - culture/country_of_birth  migration table 1, block "TOTAL", column "Total": Republic of Moldova, CIS and
+                        Baltic countries, other countries, not stated.
+  Labels as printed (citizenship with the cedilla letters, as in moldova/bns_census2014_timeline); the languages
+  are capitalised and written with the comma-below letters like the other 2004 categories.
 
 Table 7 also has a national-groups-only companion (table 6, 6 groups + "other" + "not stated" separately); table 7
 is used because it publishes more groups (Jews, Poles, tigani), as the panel shows the full published breakdown.
@@ -35,7 +44,8 @@ on MDADM2024 (drawn at the Countries level), with Bender and the Left Bank as "n
 written to a separate <name>_country.csv (their "no data" rows would repeat the keys of the raion level).
 
 Writes <out-dir>/moldova_bns_census2004_timeline.csv, moldova_bns_census2004_timeline_country.csv and
-moldova_bns_census2004_timeline.labels_en.json (default out-dir: data/processed).
+moldova_bns_census2004_timeline.labels_en.json, also copied as ..._country.labels_en.json (default out-dir:
+data/processed).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/transform_bns_moldova_census2004_timeline.py [--out-dir DIR]
 """
@@ -58,6 +68,9 @@ from transform_boundaries_moldova_raions import (  # noqa: E402
 RAW = schema.RAW_DIR / "moldova" / "bns_census2004_timeline"
 WB_NAT = RAW / "7_Populatia_pe_nation_localit_ro.xls"
 WB_REL = RAW / "10_Religia_Rne_ro.xls"
+WB_LANG = RAW / "8_Nation_Limba_vorbita__materna_ro.xls"
+WB_CIT = RAW / "11_Cetatenia_RM_ro.xls"
+WB_BIRTH = RAW / "1_Migratia.xls"
 NAME = "moldova_bns_census2004_timeline"
 SOURCE_ID = "moldova/bns_census2004_timeline"
 YEAR = 2004
@@ -79,6 +92,23 @@ RELIGIONS = [
     ("Alte religii", "Alte", "Other religions"), ("Atei", "Atei", "Atheists"),
     ("Fără religie", "Fără", "Without religion"), ("Nedeclarată", "Nedec-", "Not stated"),
 ]
+# Table 8, columns after "Total": (header as printed, lines joined; English label)
+LANGUAGES = [("moldovenească", "Moldavian"), ("ucraineană", "Ukrainian"), ("rusă", "Russian"),
+             ("găgăuză", "Gagauz"), ("română", "Romanian"), ("bulgară", "Bulgarian"),
+             ("altă limbă", "Other language"), ("nedeclarată", "Not stated")]
+LANGUAGE_BLOCKS = [("Limba maternă", "mother_tongue"), ("Limba în care vorbeşte de obicei", "language_usually_spoken")]
+# Table 11: (row label as printed, parent label or None, English label); "din aceştea ..." rows are not categories
+CITIZEN = "Cetăţeni ai Republicii Moldova"
+FOREIGN = "Cetăţeni ai altor state"
+CITIZENSHIP = [(CITIZEN, None, "Citizens of Moldova"),
+               ("ai ţărilor C.S.I. şi Baltice", FOREIGN, "Citizens of other countries: CIS and Baltic states"),
+               ("ai altor ţări", FOREIGN, "Citizens of other countries: other countries"),
+               ("Fără cetăţenie", None, "Without citizenship"), ("Nedeclarată", None, "Not stated")]
+# Migration table 1: (row label as printed, English label)
+BIRTHPLACES = [("Republica Moldova", "Republic of Moldova"), ("Ţările CSI şi Baltice", "CIS and Baltic countries"),
+               ("Alte ţări", "Other countries"), ("Nedeclarat", "Not stated")]
+COUNTRY_VARIABLES = [("language", "mother_tongue"), ("language", "language_usually_spoken"),
+                     ("culture", "citizenship"), ("culture", "country_of_birth")]
 # Spelling variants of the 2004 tables that the diacritic fold does not resolve (old î orthography, typo).
 VARIANTS = {"hincesti": "MD-HI", "riscani": "MD-RI", "singerei": "MD-SI", "alarasi": "MD-CL",
             "gagauzia": "MD-GA"}
@@ -151,7 +181,71 @@ def nodata(code: str, layer: str, variable: str, level: str = LEVEL, version: st
 
 
 def have_raw() -> bool:
-    return WB_NAT.is_file() and WB_REL.is_file()
+    return all(p.is_file() for p in (WB_NAT, WB_REL, WB_LANG, WB_CIT, WB_BIRTH))
+
+
+def text(cell) -> str:
+    return " ".join(str(cell).split())
+
+
+def languages() -> dict[str, tuple[int, list[tuple[str, int]]]]:
+    """{variable: (published total, [(language, count)])} from the rows "Republica Moldova" of table 8."""
+    sh = xlrd.open_workbook(WB_LANG).sheet_by_index(0)
+    head = [text(sh.cell_value(5, c)) for c in range(sh.ncols)]
+    below = [text(sh.cell_value(6, c)) for c in range(sh.ncols)]
+    total_col = head.index("Total")
+    cols = list(range(total_col + 1, total_col + 1 + len(LANGUAGES)))
+    for c, (ro, _) in zip(cols, LANGUAGES):
+        printed = head[c][:-1] + below[c] if head[c].endswith("-") else head[c]
+        if printed != ro:
+            raise ValueError(f"table 8 col {c}: header {printed!r} is not {ro!r}")
+    cats = [norm_label(ro) for ro, _ in LANGUAGES]
+    out = {}
+    for r in range(sh.nrows - 1):
+        for title, variable in LANGUAGE_BLOCKS:
+            if text(sh.cell_value(r, 0)).startswith(title + " /"):
+                row = sh.row_values(r + 1)
+                if text(row[0]) != "Republica Moldova" or variable in out:
+                    raise ValueError(f"table 8, {variable}: row {row[0]!r}")
+                out[variable] = (num(row[total_col]), list(zip(cats, [num(row[c]) for c in cols])))
+    if set(out) != {v for _, v in LANGUAGE_BLOCKS}:
+        raise ValueError(f"table 8: blocks {sorted(out)}")
+    return out
+
+
+def block_rows(sheet, first: str, stop: str, labels: list[str]) -> tuple[int, dict[str, int]]:
+    """(published total, {label: count}) of the column "Total" for the rows between the row whose label starts
+    with `first` (the block total) and the one starting with `stop`. Each label must appear exactly once."""
+    total_col = next(c for r in range(12) for c in range(sheet.ncols) if text(sheet.cell_value(r, c)) == "Total")
+    start = next(r for r in range(sheet.nrows) if text(sheet.cell_value(r, 0)).startswith(first))
+    out: dict[str, int] = {}
+    for r in range(start + 1, sheet.nrows):
+        label = text(sheet.cell_value(r, 0))
+        if label.startswith(stop):
+            break
+        if label in labels:
+            if label in out:
+                raise ValueError(f"{sheet.name}: row {label!r} twice")
+            out[label] = num(sheet.cell_value(r, total_col))
+    else:
+        raise ValueError(f"{sheet.name}: no row {stop!r}")
+    if set(out) != set(labels):
+        raise ValueError(f"{sheet.name}: rows missing: {sorted(set(labels) - set(out))}")
+    return num(sheet.cell_value(start, total_col)), out
+
+
+def citizenship() -> tuple[int, list[tuple[str, int]]]:
+    sh = xlrd.open_workbook(WB_CIT).sheet_by_index(0)
+    total, got = block_rows(sh, "Total /", "Bărbaţi", [ro for ro, _, _ in CITIZENSHIP] + [FOREIGN])
+    if sum(v for (ro, parent, _), v in ((c, got[c[0]]) for c in CITIZENSHIP) if parent == FOREIGN) != got[FOREIGN]:
+        raise ValueError("table 11: the groups of foreign citizens do not add up to their total")
+    return total, [(f"{parent}: {ro}" if parent else ro, got[ro]) for ro, parent, _ in CITIZENSHIP]
+
+
+def birthplaces() -> tuple[int, list[tuple[str, int]]]:
+    sh = xlrd.open_workbook(WB_BIRTH).sheet_by_index(0)
+    total, got = block_rows(sh, "TOTAL", "URBAN", [ro for ro, _ in BIRTHPLACES])
+    return total, [(ro, got[ro]) for ro, _ in BIRTHPLACES]
 
 
 def parse(sheet, first_col_total, cats, first_col, layer, variable, totals) -> list[dict]:
@@ -195,13 +289,26 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
     rel_cats = [norm_label(ro) for ro, _, _ in RELIGIONS]
     out += parse(rel, "Republica Moldova", rel_cats, 2, "religion", "religion", totals)
 
+    national = dict(languages(), citizenship=citizenship(), country_of_birth=birthplaces())
+    for layer, variable in COUNTRY_VARIABLES:
+        total, items = national[variable]
+        if total != totals["MD"] or sum(v for _, v in items) != total:
+            raise ValueError(f"{variable}: categories add up to {sum(v for _, v in items)}, published total "
+                             f"{total}, census population {totals['MD']}")
+        out += rows_for(COUNTRY_ID, layer, variable, items, total, COUNTRY_LEVEL, COUNTRY_VERSION)
+        out += [nodata(code, layer, variable, COUNTRY_LEVEL, COUNTRY_VERSION) for code in sorted(NOT_ENUMERATED)]
+
     for code in sorted(NOT_ENUMERATED):
         out += [nodata(code, "culture", "ethnicity"), nodata(code, "religion", "religion")]
         out += [nodata(code, "culture", "ethnicity", COUNTRY_LEVEL, COUNTRY_VERSION),
                 nodata(code, "religion", "religion", COUNTRY_LEVEL, COUNTRY_VERSION)]
 
     labels = {"ethnicity": {c: en for c, (_, en) in zip(eth_cats, NATIONALITIES)},
-              "religion": {c: en for c, (_, _, en) in zip(rel_cats, RELIGIONS)}}
+              "religion": {c: en for c, (_, _, en) in zip(rel_cats, RELIGIONS)},
+              "mother_tongue": {norm_label(ro): en for ro, en in LANGUAGES},
+              "language_usually_spoken": {norm_label(ro): en for ro, en in LANGUAGES},
+              "citizenship": {(f"{parent}: {ro}" if parent else ro): en for ro, parent, en in CITIZENSHIP},
+              "country_of_birth": dict(BIRTHPLACES)}
     print(f"Census population (both tables) {totals['MD']}")
     return pd.DataFrame(out, columns=schema.COLUMNS), labels
 
@@ -221,7 +328,10 @@ def main() -> int:
     df[country].to_csv(args.out_dir / f"{NAME}_country.csv", index=False)
     print(f"Saved: {args.out_dir / f'{NAME}_country.csv'} ({int(country.sum())} rows)")
     lab = args.out_dir / f"{NAME}.labels_en.json"
-    lab.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    text_labels = json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True)
+    lab.write_text(text_labels, encoding="utf-8")
+    # same labels next to the country file (build_categories.py looks for <processed file stem>.labels_en.json)
+    (args.out_dir / f"{NAME}_country.labels_en.json").write_text(text_labels, encoding="utf-8")
     print(f"Saved: {out} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {lab}")
     return 0

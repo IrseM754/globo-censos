@@ -1917,6 +1917,30 @@
    "unranked": []
   }
  },
+ "moldova/bns_census2004_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Cetăţeni ai Republicii Moldova"
+   ],
+   "neutral": [
+    "Nedeclarată"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Republica Moldova"
+   ],
+   "neutral": [
+    "Nedeclarat"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "moldova/bns_census2014_timeline": {
   "citizenship": {
    "foreign_only": false,
