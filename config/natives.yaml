@@ -503,6 +503,7 @@ sources:
         - "ALT JUDET: Municipii si orase"
         - "ALT JUDET: Comune"
     country_of_birth: {native: ["ROMANIA"]}
+    citizenship_country: {native: ["CETATENI ROMANI"], neutral: ["Informatie nedisponibila"]}
   romania/ins_census2021:
     place_of_birth:
       native:

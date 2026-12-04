@@ -376,7 +376,7 @@ def test_poland_census2011():
 import transform_ins_romania_census2011_timeline as ro  # noqa: E402
 
 
-@pytest.mark.skipif(not all((ro.RAW / f).is_file() for f in ("sR_Tab_8.xls", ro.PLACE_FILE, ro.BIRTH_FILE)), reason="run download_ins_romania_census2011_timeline.py")
+@pytest.mark.skipif(not all((ro.RAW / f).is_file() for f in ("sR_Tab_8.xls", ro.PLACE_FILE, ro.BIRTH_FILE, ro.CIT_FILE)), reason="run download_ins_romania_census2011_timeline.py")
 def test_romania_census2011():
     df, labels = ro.transform()
     d = _check(df, [2011], "romania/")
@@ -386,6 +386,13 @@ def test_romania_census2011():
     assert set(d.loc[d["variable"] == "country_of_birth", "region_id"]) == {"RO"} and len(birth) == 23
     assert birth.sum() == 20121641 and birth["ROMANIA"] == 19971077 and birth["REPUBLICA MOLDOVA"] == 37370
     assert labels["country_of_birth"]["REGATUL UNIT AL MARII BRITANII SI IRLANDEI DE NORD"] == "United Kingdom"
+    cit = d[d["variable"] == "citizenship_country"]
+    cit0 = cit[cit["region_id"] == "RO"].set_index("category")["value"]
+    assert cit0.sum() == 20121641 and cit0["CETATENI ROMANI"] == 20085616 and cit0["Fara cetatenie"] == 54
+    assert cit0["Republica Moldova"] == 6775 and "TOTAL" not in cit0 and "China 1" not in cit0
+    assert cit[cit["region_id"] == "RO11"]["value"].sum() == 2600132       # Nord-Vest, published row
+    assert cit[(cit["region_id"] == "RO111") & (cit["category"] == "Italia")]["value"].item() == 145   # Bihor
+    assert labels["citizenship_country"]["S.U.A."] == "United States"
     place = d[d["variable"] == "place_of_birth"]
     ro0 = place[place["region_id"] == "RO"].set_index("category")["value"]
     assert ro0["ALTA TARA"] == 150564 == birth.sum() - birth["ROMANIA"] and ro0["LOCALITATEA DE RECENZARE"] == 13880944

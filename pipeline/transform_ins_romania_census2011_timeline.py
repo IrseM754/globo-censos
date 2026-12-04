@@ -1,7 +1,7 @@
 """Romanian census 2011 (INS, RPL 2011 final results; download_ins_romania_census2011_timeline.py) -> common format,
 for the timeline (QUESTIONS.md Q84).
 
-Reads   data/raw/romania/ins_census2011_timeline/{sR_Tab_8,sR_TAB_10,sR_TAB_13,vol1_t8,vol1_t9}.xls
+Reads   data/raw/romania/ins_census2011_timeline/{sR_Tab_8,sR_TAB_10,sR_TAB_13,vol1_t8,vol1_t9,vol1_t22}.xls
 Writes  data/processed/romania_ins_census2011_timeline.csv and the .labels_en.json sidecar
 
   Tab 8  ethnicity     -> culture/ethnicity
@@ -17,6 +17,13 @@ Writes  data/processed/romania_ins_census2011_timeline.csv and the .labels_en.js
       than Romania to "ALTA TARA" of table 8. Footnote marks are removed from the labels (the United Kingdom
       includes the Channel Islands and the British Virgin Islands; the United States Guam, Puerto Rico, the Virgin
       Islands and American Samoa; China Hong Kong and Macao; Israel Palestine).
+  Volume I, table 22 citizenship (first block, both sexes) -> culture/citizenship_country for the country, the
+      development regions (NUTS 2, published rows, never sums) and the counties: "CETATENI ROMANI", the 16
+      countries of citizenship, "Alte tari din Europa", "Tari din alte continente", "Fara cetatenie" (stateless)
+      and "Informatie nedisponibila". "CETATENI STRAINI: TOTAL" (the subtotal of everything but the Romanian
+      citizens) is checked and not written; the two last columns (dual citizens, an overlapping count) and the
+      macroregions (NUTS 1) are not used. Cells "*" (fewer than 3) go to "Not published (confidential)" = total
+      minus the published cells, as in the other tables.
 Same rules as transform_ins_romania.py (2021): "-" = zero, "*" = confidential; where a row has confidential cells,
 the published total minus the published categories is the residual "Not published (confidential)" (Q16 = B), and
 rows without "*" must add up exactly; "Informatie nedisponibila" (information not available) is a published
@@ -58,6 +65,12 @@ BOTH_SEXES, URBAN_BLOCK = "Ambele sexe", "MUNICIPII SI ORASE"
 PLACE_GROUPS = ["LOCALITATEA DE RECENZARE", "ALTA LOCALITATE DIN JUDETUL DE RECENZARE", "ALT JUDET", "ALTA TARA"]
 PLACE_SPLIT = ["Municipii si orase", "Comune"]          # sub-columns of the two middle groups, after their TOTAL
 PLACE_ABROAD, BIRTH_HOME, BIRTH_HEADER = "ALTA TARA", "ROMANIA", "TARA DE NASTERE"
+CIT_FILE, CIT_TITLE = "vol1_t22.xls", "22. POPULATIA PE SEXE, DUPA CETATENIE"
+CIT_HOME, CIT_FOREIGN_TOTAL, CIT_NEXT_BLOCK = "CETATENI ROMANI", "TOTAL", "MASCULIN"
+CIT_COUNTRIES = ["Republica Moldova", "Turcia", "Italia", "China", "Germania", "Franta", "Siria", "Grecia", "Tunisia",
+                 "Serbia", "Israel", "Irak", "Ucraina", "S.U.A.", "Ungaria", "Iran", "Alte tari din Europa",
+                 "Tari din alte continente"]
+CIT_TAIL = ["Fara cetatenie", "Informatie nedisponibila"]      # columns after the countries, inside the subtotal
 ENGLISH: dict[str, dict[str, str]] = {   # plain English names of the 2011 wordings not in the 2021 tables
     "ethnicity": {"Romani": "Romanians",              # "Romani" (without diacritics) = Romanians in this table
                   "Chinezi": "Chinese", "Ceangai": "Csángós"},
@@ -84,6 +97,13 @@ ENGLISH: dict[str, dict[str, str]] = {   # plain English names of the 2011 wordi
         "STATELE UNITE ALE AMERICII": "United States", "CHINA": "China", "SIRIA": "Syria", "ISRAEL": "Israel",
         "SERBIA": "Serbia", "IRAK": "Iraq", "IRAN": "Iran", "TUNISIA": "Tunisia",
         "ALTE TARI DIN EUROPA": "Other European countries", "TARI DIN ALTE CONTINENTE": "Countries of other continents"},
+    "citizenship_country": {
+        "CETATENI ROMANI": "Romanian citizens", "Republica Moldova": "Republic of Moldova", "Turcia": "Turkey",
+        "Italia": "Italy", "China": "China", "Germania": "Germany", "Franta": "France", "Siria": "Syria",
+        "Grecia": "Greece", "Tunisia": "Tunisia", "Serbia": "Serbia", "Israel": "Israel", "Irak": "Iraq",
+        "Ucraina": "Ukraine", "S.U.A.": "United States", "Ungaria": "Hungary", "Iran": "Iran",
+        "Alte tari din Europa": "Other European countries", "Tari din alte continente": "Countries of other continents",
+        "Fara cetatenie": "Stateless", "Informatie nedisponibila": "Information not available"},
 }
 
 
@@ -195,6 +215,32 @@ def country_of_birth() -> tuple[int, dict[str, int]]:
     return total, values
 
 
+def citizenship() -> tuple[list[str], dict[str, tuple[int, list[int | None]]]]:
+    """(categories, {'ROMANIA', development region or county name: (total, values; None = confidential)}) from the
+    block of both sexes of table 22 of volume I."""
+    rows = sheet(CIT_FILE, CIT_TITLE)
+    cats = [CIT_HOME] + CIT_COUNTRIES + CIT_TAIL
+    n = len(cats)
+    head = [label(rows[2][2]), label(rows[3][3])] + [re.sub(r" [0-9]$", "", label(c)) for c in rows[4][4:4 + len(CIT_COUNTRIES)]] \
+        + [label(c) for c in rows[3][n + 1:n + 3]]
+    expected = [CIT_HOME, CIT_FOREIGN_TOTAL] + CIT_COUNTRIES + CIT_TAIL
+    if [norm(h) for h in head] != [norm(e) for e in expected] or [c for c in rows[5][1:n + 5]] != list(range(1, n + 5)):
+        raise ValueError(f"{CIT_FILE}: header {head}")
+    out = {}
+    for r in rows[NUMBER_ROW + 2:]:
+        name = label(r[0])
+        if name == CIT_NEXT_BLOCK:
+            return cats, out
+        if not name or name.startswith("MACROREGIUNEA"):
+            continue
+        cells = [None if isinstance(v, str) and v.strip() == CONFIDENTIAL else count(v) for v in r[1:n + 3]]
+        total, home, foreign, rest = cells[0], cells[1], cells[2], cells[3:]
+        if None in (total, home, foreign) or home + foreign != total or name in out:
+            raise ValueError(f"{CIT_FILE} {name}: total {total}, Romanian {home}, foreign {foreign}")
+        out[name] = (total, [home] + rest)
+    raise ValueError(f"{CIT_FILE}: no {CIT_NEXT_BLOCK!r} block")
+
+
 def region_rows(values: dict[str, dict[str, int]], totals: dict[str, int], layer: str, variable: str) -> list[dict]:
     """Rows of the country and the counties, plus the NUTS 2 regions as the sums of their counties."""
     values, totals = dict(values), dict(totals)
@@ -266,7 +312,33 @@ def transform() -> tuple[pd.DataFrame, dict]:
                         "country_of_birth")
     labels_en["country_of_birth"] = {c: ENGLISH["country_of_birth"][c] for c in birth}
     print("place_of_birth", len(values), "regions; country_of_birth", len(birth), "categories, total", birth_total)
+    # Citizenship: country, development regions (published) and counties (volume I, table 22)
+    nuts2 = {norm(n): r for lv, n, r in zip(ro["level"], ro["name"], ro["region_id"]) if lv == "NUTS2"}
+    cats, data = citizenship()
+    if len(data) != 51:
+        raise ValueError(f"{CIT_FILE}: {len(data)} rows")
+    values, totals = {}, {}
+    for name, (total, vals) in data.items():
+        rid = "RO" if name == "ROMANIA" else nuts2.get(norm(name)) or nuts3.get(norm(name))
+        published = sum(v for v in vals if v)
+        rest = total - published
+        if rid is None or rid in values or rest < 0 or (rest and None not in vals):
+            raise ValueError(f"{CIT_FILE} {name!r}: region {rid}, categories {published} vs total {total}")
+        d = {c: v for c, v in zip(cats, vals) if v}
+        if rest:
+            d[schema.NOT_PUBLISHED_CONFIDENTIAL] = rest
+        values[rid], totals[rid] = d, total
+    for size in (4, 5):                                          # regions and counties add up to the country
+        if sum(t for r, t in totals.items() if len(r) == size) != totals["RO"]:
+            raise ValueError(f"{CIT_FILE}: level of {size}-character codes does not add up to the country")
+    rows += [dict(region_id=rid, level="NUTS0" if rid == "RO" else "NUTS2" if len(rid) == 4 else "NUTS3",
+                  boundary_version="NUTS2024", year=YEAR, layer="culture", variable="citizenship_country", category=c,
+                  value=v, share=v / totals[rid], source_id=SOURCE_ID) for rid, d in values.items() for c, v in d.items()]
+    labels_en["citizenship_country"] = dict(ENGLISH["citizenship_country"]) | {
+        schema.NOT_PUBLISHED_CONFIDENTIAL: schema.NOT_PUBLISHED_CONFIDENTIAL}
+    print("citizenship_country", len(values), "regions,", len(cats), "categories")
     modes = [(layer, variable, ("NUTS0", "NUTS2", "NUTS3")) for layer, variable, _ in TABLES.values()] + [
+        ("culture", "citizenship_country", ("NUTS0", "NUTS2", "NUTS3")),
         ("culture", "place_of_birth", ("NUTS0", "NUTS2", "NUTS3")), ("culture", "country_of_birth", ("NUTS0",))]
     have = {(r["variable"], r["region_id"]) for r in rows}
     gaps = [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=YEAR, layer=layer, variable=variable,

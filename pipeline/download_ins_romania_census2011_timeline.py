@@ -8,7 +8,8 @@ country, the counties, municipalities, towns and communes, published on recensam
 Tables 8 ("Populatia pe sexe, dupa locul nasterii - judete si categorii de localitati") and 9 ("Populatia pe sexe,
 dupa tara de nastere si grupa de varsta - categorii de localitati") of volume I ("Populatia stabila (rezidenta) -
 structura demografica") of the final results, as republished by INS on the same site in November 2021
-(`wp-content/uploads/2021/11/vol1_t8.xls`, `vol1_t9.xls`; QUESTIONS.md Q135).
+(`wp-content/uploads/2021/11/vol1_t8.xls`, `vol1_t9.xls`; QUESTIONS.md Q135), and table 22 of the same volume
+("Populatia pe sexe, dupa cetatenie - macroregiuni, regiuni de dezvoltare si judete", `vol1_t22.xls`).
 
 As for the 2021 tables (download_ins_romania.py), the INS servers reset every connection from this machine, so the
 script first tries the official URL and, if that fails, takes the Internet Archive capture of that same URL (raw
@@ -41,12 +42,13 @@ FILES = {   # file: (Archive capture timestamp, expected SHA-1 in base32[, base 
     "sR_TAB_13.xls": ("20130921053537", "RTKQ7MSRYSGLQ3CACDGYH437QGOBFFKK"),
     "vol1_t8.xls": ("20211231233428", "7XL7TKLDNA5KJDJKU66X2BLQN5H2DAAM", VOLUMES),
     "vol1_t9.xls": ("20211231233440", "SPU6V25QJIDN7XRUZNDP62F7QEMN2FGS", VOLUMES),
+    "vol1_t22.xls": ("20211231233633", "ZXHOXNVYOVOB5BNVY2NZJBM6XMME3GEA", VOLUMES),
 }
 ARCHIVE = "https://web.archive.org/web/{ts}id_/{url}"
 OUT_DIR = schema.RAW_DIR / "romania" / "ins_census2011_timeline"
 UA = {"User-Agent": "census-globe-pipeline"}
 
-SOURCE_MD = """# INS — Population and Housing Census 2011 (RPL 2011), final results: ethnicity, mother tongue, religion, place and country of birth (timeline)
+SOURCE_MD = """# INS — Population and Housing Census 2011 (RPL 2011), final results: ethnicity, mother tongue, religion, citizenship, place and country of birth (timeline)
 
 - **Publisher**: Institutul National de Statistica (INS, National Institute of Statistics, Romania).
 - **Page**: http://www.recensamantromania.ro/rezultate-2/ (final results, published 4-5 July 2013): tables
@@ -57,7 +59,9 @@ SOURCE_MD = """# INS — Population and Housing Census 2011 (RPL 2011), final re
   birth by county) and 9 "Populatia pe sexe, dupa tara de nastere si grupa de varsta - categorii de localitati"
   (country of birth, whole country; footnotes: the United Kingdom includes the Channel Islands and the British
   Virgin Islands; the United States include Guam, Puerto Rico, the Virgin Islands and American Samoa; China
-  includes Hong Kong and Macao; Israel includes Palestine).
+  includes Hong Kong and Macao; Israel includes Palestine); table 22 "Populatia pe sexe, dupa cetatenie -
+  macroregiuni, regiuni de dezvoltare si judete" (Romanian citizens, foreign citizens by country of citizenship,
+  stateless, information not available; same footnotes for China, Israel and the United States).
 - **Files** (official URL; how each was obtained in the last run):
 {files}
 - **Download date**: {date}

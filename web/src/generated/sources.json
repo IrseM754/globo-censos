@@ -3909,12 +3909,13 @@
   },
   {
    "source_id": "romania/ins_census2011_timeline",
-   "title": "INS — Population and Housing Census 2011 (RPL 2011), final results: ethnicity, mother tongue, religion, place and country of birth (timeline)",
+   "title": "INS — Population and Housing Census 2011 (RPL 2011), final results: ethnicity, mother tongue, religion, citizenship, place and country of birth (timeline)",
    "downloaded": "2026-12-04",
    "licence": "no reuse licence found; treated as unclear (CLAUDE.md): figures shown citing the source, raw files not versioned (regenerate with pipeline/download_ins_romania_census2011_timeline.py).",
    "reference": "20 October 2011 (census moment; stable population).",
    "raw_versioned": false,
    "variables": [
+    "culture/citizenship_country",
     "culture/country_of_birth",
     "culture/ethnicity",
     "culture/place_of_birth",

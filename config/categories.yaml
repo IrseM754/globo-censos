@@ -61685,6 +61685,73 @@ romania/ins_census2002_timeline:
     original: Ucraineni
     status: ok
 romania/ins_census2011_timeline:
+  citizenship_country:
+  - en: Other European countries
+    original: Alte tari din Europa
+    status: ok
+  - en: Romanian citizens
+    original: CETATENI ROMANI
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Stateless
+    original: Fara cetatenie
+    status: ok
+  - en: France
+    original: Franta
+    status: ok
+  - en: Germany
+    original: Germania
+    status: ok
+  - en: Greece
+    original: Grecia
+    status: ok
+  - en: Information not available
+    original: Informatie nedisponibila
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Israel
+    original: Israel
+    status: ok
+  - en: Italy
+    original: Italia
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
+    status: ok
+  - en: Republic of Moldova
+    original: Republica Moldova
+    status: ok
+  - en: United States
+    original: S.U.A.
+    status: ok
+  - en: Serbia
+    original: Serbia
+    status: ok
+  - en: Syria
+    original: Siria
+    status: ok
+  - en: Countries of other continents
+    original: Tari din alte continente
+    status: ok
+  - en: Tunisia
+    original: Tunisia
+    status: ok
+  - en: Turkey
+    original: Turcia
+    status: ok
+  - en: Ukraine
+    original: Ucraina
+    status: ok
+  - en: Hungary
+    original: Ungaria
+    status: ok
   country_of_birth:
   - en: Other European countries
     original: ALTE TARI DIN EUROPA

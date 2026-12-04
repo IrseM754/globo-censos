@@ -1,4 +1,28 @@
 {
+ "citizenship_country": {
+  "Alte tari din Europa": "Other European countries",
+  "CETATENI ROMANI": "Romanian citizens",
+  "China": "China",
+  "Fara cetatenie": "Stateless",
+  "Franta": "France",
+  "Germania": "Germany",
+  "Grecia": "Greece",
+  "Informatie nedisponibila": "Information not available",
+  "Irak": "Iraq",
+  "Iran": "Iran",
+  "Israel": "Israel",
+  "Italia": "Italy",
+  "Not published (confidential)": "Not published (confidential)",
+  "Republica Moldova": "Republic of Moldova",
+  "S.U.A.": "United States",
+  "Serbia": "Serbia",
+  "Siria": "Syria",
+  "Tari din alte continente": "Countries of other continents",
+  "Tunisia": "Tunisia",
+  "Turcia": "Turkey",
+  "Ucraina": "Ukraine",
+  "Ungaria": "Hungary"
+ },
  "country_of_birth": {
   "ALTE TARI DIN EUROPA": "Other European countries",
   "BULGARIA": "Bulgaria",

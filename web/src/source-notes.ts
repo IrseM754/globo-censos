@@ -32,6 +32,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "romania/ins_census2021", note: "note.ins2021" },
   { source: "romania/ins_census2011_timeline", variable: "country_of_birth", note: "note.ins2011_birth" },
   { source: "romania/ins_census2011_timeline", variable: "place_of_birth", note: "note.ins2011_place" },
+  { source: "romania/ins_census2011_timeline", variable: "citizenship_country", note: "note.ins2011_citizenship" },
   { source: "kosovo/kas_census2024", note: "note.kas2024" },
   { source: "kosovo/kas_census2011", note: "note.kas2011" },
   { source: "belarus/belstat_census2019", note: "note.belstat2019" },

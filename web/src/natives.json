@@ -2388,6 +2388,17 @@
   }
  },
  "romania/ins_census2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "CETATENI ROMANI"
+   ],
+   "neutral": [
+    "Informatie nedisponibila"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
   "country_of_birth": {
    "foreign_only": false,
    "native": [

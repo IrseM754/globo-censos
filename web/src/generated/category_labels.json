@@ -11279,6 +11279,24 @@
   }
  },
  "romania/ins_census2011_timeline": {
+  "citizenship_country": {
+   "Alte tari din Europa": "Other European countries",
+   "CETATENI ROMANI": "Romanian citizens",
+   "Fara cetatenie": "Stateless",
+   "Franta": "France",
+   "Germania": "Germany",
+   "Grecia": "Greece",
+   "Informatie nedisponibila": "Information not available",
+   "Irak": "Iraq",
+   "Italia": "Italy",
+   "Republica Moldova": "Republic of Moldova",
+   "S.U.A.": "United States",
+   "Siria": "Syria",
+   "Tari din alte continente": "Countries of other continents",
+   "Turcia": "Turkey",
+   "Ucraina": "Ukraine",
+   "Ungaria": "Hungary"
+  },
   "country_of_birth": {
    "ALTE TARI DIN EUROPA": "Other European countries",
    "BULGARIA": "Bulgaria",
