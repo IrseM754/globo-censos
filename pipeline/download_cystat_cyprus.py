@@ -10,8 +10,9 @@ did not cover the areas not under the effective control of the Government of the
   1891616E  Population Enumerated by Language, Sex and District 1.10.2021   (language spoken best)
   1891213E  Population Enumerated by Citizenship Group, Sex, District and Municipality/Community 1.10.2021
             (used for its list of municipalities/communities by district, which builds the district geometry)
-Religion and ethnic/religious group are only published for the whole country (1891632E, 1891635E, 1891642E), so
-they are not downloaded.
+  1891632E  Population Enumerated by Religion, Sex and Citizenship Group 1.10.2021   (whole country only)
+Religion and ethnic/religious group are only published for the whole country (1891632E, 1891635E, 1891642E):
+religion is taken from 1891632E for Cyprus as a whole; the ethnic/religious group is not downloaded.
 
 For each table: the PxWeb metadata and a JSON-stat 2 extract with every value of every dimension (empty query).
 
@@ -43,6 +44,7 @@ TABLES = {
     "1891221E": "Population - Country of Citizenship, Country of Birth/1891221E.px",
     "1891616E": "Population - Language, Religion, Ethnic Religious Group/1891616E.px",
     "1891213E": "Population - Country of Citizenship, Country of Birth/1891213E.px",
+    "1891632E": "Population - Language, Religion, Ethnic Religious Group/1891632E.px",
 }
 OUT_DIR = schema.RAW_DIR / "cyprus" / "cystat_census2021"
 HEADERS = {"User-Agent": "census-globe-pipeline"}
@@ -66,6 +68,7 @@ SOURCE_MD = """# CYSTAT — Census of Population and Housing 2021 (Cyprus): coun
   - 1891210E country of birth -> `country_of_birth`
   - 1891221E country of citizenship -> `citizenship_country`
   - 1891616E language ("the language that the respondent stated that s/he speaks best") -> `main_language`
+  - 1891632E religion (Citizenship group = Total), whole country only -> `religion`
   - 1891213E only its district -> municipality/community hierarchy (codes = GISCO LAU codes `CY_<code>`), used by
     `pipeline/transform_boundaries_cyprus_districts.py` to build the district geometry CYDIST2021.
 """

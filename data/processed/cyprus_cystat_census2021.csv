@@ -985,6 +985,18 @@ CY,NUTS0,NUTS2024,2021,language,main_language,Dutch,403.0,0.0004364395628673321,
 CY,NUTS0,NUTS2024,2021,language,main_language,Other languages,3491.0,0.0037806712505455494,cyprus/cystat_census2021
 CY,NUTS0,NUTS2024,2021,language,main_language,Not stated,11111.0,0.012032952811461358,cyprus/cystat_census2021
 CY_DX,district,CYDIST2021,2021,language,main_language,no data,,,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Christian Orthodox,688075.0,0.7451691122082867,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Armenian church,2025.0,0.002193027580164634,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Maronite church,4486.0,0.004858232950428913,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Roman Catholic,13860.0,0.015010055437571274,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Muslim,19534.0,0.02115486456836344,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Anglican/Protestant,9621.0,0.010419317703093307,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Buddhist,7868.0,0.008520859753449551,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Sikh,2260.0,0.0024475270771220116,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Hindu,1681.0,0.0018204836356823456,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Other Religion,4545.0,0.0049221285688139564,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Atheist/No Religion,9591.0,0.010386828405609385,cyprus/cystat_census2021
+CY,NUTS0,NUTS2024,2021,religion,religion,Not recorded/Not stated,159835.0,0.17309756211141447,cyprus/cystat_census2021
 EL,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,cyprus/cystat_census2021
 ES,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,cyprus/cystat_census2021
 FI,NUTS0,NUTS2024,2021,culture,country_of_birth,no data,,,cyprus/cystat_census2021
@@ -1099,3 +1111,41 @@ NO,NUTS0,NUTS2024,2021,language,main_language,no data,,,cyprus/cystat_census2021
 PL,NUTS0,NUTS2024,2021,language,main_language,no data,,,cyprus/cystat_census2021
 PT,NUTS0,NUTS2024,2021,language,main_language,no data,,,cyprus/cystat_census2021
 XK,NUTS0,NUTS2024,2021,language,main_language,no data,,,cyprus/cystat_census2021
+EL,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+ES,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+FI,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+FR,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+HR,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+EE,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+DE,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+DK,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+BA,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+AT,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+BG,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+CH,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+BE,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+CZ,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+AL,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+LU,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+LV,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+ME,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+IE,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+IS,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+IT,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+MK,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+MT,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+LI,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+NL,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+LT,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+HU,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+RS,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+SE,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+SI,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+TR,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+UA,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+SK,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+RO,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+NO,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+PL,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+PT,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021
+XK,NUTS0,NUTS2024,2021,religion,religion,no data,,,cyprus/cystat_census2021

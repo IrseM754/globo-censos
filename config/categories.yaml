@@ -10566,6 +10566,43 @@ cyprus/cystat_census2021:
   - en: Yugoslavian
     original: Yugoslavian
     status: ok
+  religion:
+  - en: Anglican/Protestant
+    original: Anglican/Protestant
+    status: ok
+  - en: Armenian church
+    original: Armenian church
+    status: ok
+  - en: Atheist/No Religion
+    original: Atheist/No Religion
+    status: ok
+  - en: Buddhist
+    original: Buddhist
+    status: ok
+  - en: Christian Orthodox
+    original: Christian Orthodox
+    status: ok
+  - en: Hindu
+    original: Hindu
+    status: ok
+  - en: Maronite church
+    original: Maronite church
+    status: ok
+  - en: Muslim
+    original: Muslim
+    status: ok
+  - en: Not recorded/Not stated
+    original: Not recorded/Not stated
+    status: ok
+  - en: Other Religion
+    original: Other Religion
+    status: ok
+  - en: Roman Catholic
+    original: Roman Catholic
+    status: ok
+  - en: Sikh
+    original: Sikh
+    status: ok
 danmark/dst_bef5:
   country_of_birth:
   - en: Afghanistan

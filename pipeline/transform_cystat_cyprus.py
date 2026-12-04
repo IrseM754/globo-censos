@@ -9,6 +9,10 @@ Modes (rule 3: categories as published, gaps never estimated; Sex = Total, Urban
                                             Countries", "NOT STATED"; Cypriots include those who declared Cypriot as
                                             their second citizenship)
   - language/main_language        1891616E  language the respondent stated that s/he speaks best
+  - religion/religion             1891632E  religion (Citizenship group = Total): published for the whole country
+                                            only, so it is written for Cyprus as a whole (NUTS 0) and not by
+                                            district; the footnote mark of "Not recorded/Not stated (3)" is
+                                            dropped from the category name
 The "... - TOTAL" subtotals (other EU / non-EU countries) and the total are left out; the leaf categories must add
 up exactly to the published total of each district, and the five districts to the country total. Zero cells are
 left out, as for the other censuses. Shares are over the enumerated population of the district.
@@ -30,6 +34,7 @@ Writes data/processed/cyprus_cystat_census2021.csv and cyprus_cystat_census2021.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -50,6 +55,10 @@ TABLES = {
     "1891210E": ("culture", "country_of_birth", "COUNTRY OF BIRTH"),
     "1891221E": ("culture", "citizenship_country", "CITIZENSHIP"),
     "1891616E": ("language", "main_language", "LANGUAGE (1)"),
+}
+# tables published for the whole country only (no district dimension): Cyprus as a whole (NUTS 0)
+COUNTRY_TABLES = {
+    "1891632E": ("religion", "religion", "RELIGION (1)"),
 }
 # Spelling of a district label in a table -> CYSTAT district name of table 1891213E.
 DISTRICT_FIXES = {"Lekfosia": "Lefkosia"}
@@ -114,6 +123,34 @@ def table(ds: dict, cat_dim: str) -> tuple[list[tuple[str, str]], list[tuple[str
     return districts, cats, cells
 
 
+def footnote_free(label: str) -> str:
+    """Category label without its trailing footnote mark, e.g. "Not recorded/Not stated (3)"."""
+    return re.sub(r"\s*\(\d+\)$", "", label)
+
+
+def country_table(ds: dict, cat_dim: str) -> tuple[list[tuple[str, str]], dict]:
+    """Categories and {category code: value} of a whole-country table, every other dimension at Total."""
+    ids, size = ds["id"], ds["size"]
+    if cat_dim not in ids:
+        raise ValueError(f"unexpected dimensions {ids}")
+    for dim in ids:
+        if dim != cat_dim and labels(ds, dim)[0][1].lower() != "total":
+            raise ValueError(f"{dim}: first value is not the total")
+    status, values = ds.get("status") or {}, ds["value"]
+    if isinstance(status, list):
+        status = {str(i): s for i, s in enumerate(status) if s}
+    cats, cells = labels(ds, cat_dim), {}
+    for c_i, (code, _) in enumerate(cats):
+        i = 0
+        for dim, n in zip(ids, size):
+            i = i * n + (c_i if dim == cat_dim else 0)
+        v = values[i]
+        if status.get(str(i)) or not isinstance(v, (int, float)) or v < 0:
+            raise ValueError(f"cell {code}: unexpected value {v!r} / status {status.get(str(i))!r}")
+        cells[code] = float(v)
+    return cats, cells
+
+
 def row(rid: str, layer: str, variable: str, category: str, value, share) -> dict:
     return {"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR, "layer": layer,
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
@@ -133,7 +170,7 @@ def country_gaps(modes) -> list[dict]:
 
 
 def main() -> int:
-    if not all((RAW / f"{t}.json").is_file() for t in [*TABLES, "1891213E"]):
+    if not all((RAW / f"{t}.json").is_file() for t in [*TABLES, *COUNTRY_TABLES, "1891213E"]):
         print(f"Missing extracts in {RAW}; run pipeline/download_cystat_cyprus.py first")
         return 1
     unit = {v["name"]: district_id(code) for code, v in hierarchy(RAW / "1891213E.json").items()}
@@ -172,7 +209,20 @@ def main() -> int:
         out.append(row(NO_FIGURES_ID, layer, variable, schema.NO_DATA_CATEGORY, None, None))
         print(f"{tid} ({variable}): Cyprus {country:.0f}, {len(leaves)} categories")
 
-    out += country_gaps([(layer, variable) for layer, variable, _ in TABLES.values()])
+    for tid, (layer, variable, cat_dim) in COUNTRY_TABLES.items():
+        cats, cells = country_table(load(tid), cat_dim)
+        if not is_subtotal(cats[0][1]):
+            raise ValueError(f"{tid}: first category is not the total")
+        country = cells[cats[0][0]]
+        leaves = [(c, footnote_free(name)) for c, name in cats[1:]]
+        items = [(name, cells[c]) for c, name in leaves if cells[c] > 0]
+        if sum(v for _, v in items) != country:
+            raise ValueError(f"{tid}: categories add up to {sum(v for _, v in items)}, total {country}")
+        sidecar[variable] = {name: display(name) for _, name in leaves}
+        out += [country_row(layer, variable, name, v, v / country) for name, v in items]
+        print(f"{tid} ({variable}): Cyprus {country:.0f}, {len(leaves)} categories")
+
+    out += country_gaps([(layer, variable) for layer, variable, _ in [*TABLES.values(), *COUNTRY_TABLES.values()]])
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)

@@ -58,6 +58,9 @@ def test_processed():
     # Cyprus as a whole: the published "Total" row of the district dimension
     assert set(country["region_id"]) == {"CY"}
     assert country.groupby("variable")["value"].sum().eq(923381).all()
+    # religion: published for the whole country only (table 1891632E)
+    assert set(country["variable"]) == {"country_of_birth", "citizenship_country", "main_language", "religion"}
+    assert not country["category"].str.contains(r"\(\d\)$").any()
     cat = pd.read_csv(CATALOG, dtype=str)
     assert set(df["region_id"]) == set(cat["region_id"])
     modes = {("culture", "country_of_birth"), ("culture", "citizenship_country"), ("language", "main_language")}

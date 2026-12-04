@@ -168,5 +168,19 @@
   "Urdu": "Urdu",
   "Vietnamese": "Vietnamese",
   "Yugoslavian": "Yugoslavian"
+ },
+ "religion": {
+  "Anglican/Protestant": "Anglican/Protestant",
+  "Armenian church": "Armenian church",
+  "Atheist/No Religion": "Atheist/No Religion",
+  "Buddhist": "Buddhist",
+  "Christian Orthodox": "Christian Orthodox",
+  "Hindu": "Hindu",
+  "Maronite church": "Maronite church",
+  "Muslim": "Muslim",
+  "Not recorded/Not stated": "Not recorded/Not stated",
+  "Other Religion": "Other Religion",
+  "Roman Catholic": "Roman Catholic",
+  "Sikh": "Sikh"
  }
 }
