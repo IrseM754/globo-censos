@@ -14,6 +14,7 @@ Denmark (NUTS 0), from the published row "All Denmark": their other regions are 
 of before the 2007 reform, so 2000 has no NUTS 2, NUTS 3 or LAU rows (nothing is ever reallocated; as Norway's
 national years in transform_ssb_norway_timeline.py).
 The categories must add up exactly to the published total (second extract, category eliminated).
+The same tables give 1 January 2001 and 2006 (the timeline years before 2008), again for Denmark only.
 """
 from __future__ import annotations
 
@@ -46,11 +47,11 @@ def read(path: Path) -> pd.DataFrame:
     return df
 
 
-def baseline(folder: Path, old: str, column: str) -> pd.Series:
-    """Denmark's categories on 1 January 2000 from a discontinued table, checked against its published total."""
-    df, tot = read(folder / f"{old}_{BASELINE_YEAR}.csv"), read(folder / f"{old}_{BASELINE_YEAR}_total.csv")
+def baseline(folder: Path, old: str, column: str, year: int = BASELINE_YEAR) -> pd.Series:
+    """Denmark's categories on 1 January of `year` from a discontinued table, checked against its published total."""
+    df, tot = read(folder / f"{old}_{year}.csv"), read(folder / f"{old}_{year}_total.csv")
     for d in (df, tot):
-        if set(d["OMRÅDE_code"]) != {"000"} or set(d["TID_code"]) != {str(BASELINE_YEAR)}:
+        if set(d["OMRÅDE_code"]) != {"000"} or set(d["TID_code"]) != {str(year)}:
             raise ValueError(f"{old}: unexpected region or period")
     s = df.set_index(column)["INDHOLD"].astype(float)
     (total,) = tot["INDHOLD"]
@@ -68,9 +69,11 @@ def transform() -> tuple[pd.DataFrame, dict]:
     for table, (variable, column) in VARIABLES.items():
         source_id = f"danmark/dst_{table.lower()}_timeline"
         folder = RAW / f"dst_{table.lower()}_timeline"
-        if (folder / f"{BASELINE[table]}_{BASELINE_YEAR}.csv").is_file():
-            levels = [("NUTS0", "NUTS2024", {"DK": baseline(folder, BASELINE[table], column)})]
-            more, lab = rows_for(variable, source_id, BASELINE_YEAR, levels, cat)
+        # Discontinued table: 1 January 2000 (Q125) and the timeline years before 2008 (2001, 2006), Denmark only.
+        for old_path in sorted(folder.glob(f"{BASELINE[table]}_????.csv")):
+            old_year = int(old_path.stem[-4:])
+            levels = [("NUTS0", "NUTS2024", {"DK": baseline(folder, BASELINE[table], column, old_year)})]
+            more, lab = rows_for(variable, source_id, old_year, levels, cat)
             rows += more
             labels.setdefault(variable, {}).update(lab)
         for path in sorted(folder.glob(f"{table}_*.csv")):

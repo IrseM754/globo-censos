@@ -849,7 +849,7 @@
   {
    "source_id": "danmark/dst_folk1b_timeline",
    "title": "DST (Statistics Denmark) — FOLK1B: Population at the first day of the quarter by region, sex, age and citizenship, older years",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-04",
    "licence": "DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).",
    "url": "https://api.statbank.dk/v1/data",
    "raw_versioned": true,
@@ -864,6 +864,8 @@
    ],
    "years": [
     "2000",
+    "2001",
+    "2006",
     "2011",
     "2016",
     "2021"
@@ -901,7 +903,7 @@
   {
    "source_id": "danmark/dst_folk1c_timeline",
    "title": "DST (Statistics Denmark) — FOLK1C: Population at the first day of the quarter by region, sex, age (5 years age groups), ancestry and country of origin, older years",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-04",
    "licence": "DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).",
    "url": "https://api.statbank.dk/v1/data",
    "raw_versioned": true,
@@ -916,6 +918,8 @@
    ],
    "years": [
     "2000",
+    "2001",
+    "2006",
     "2011",
     "2016",
     "2021"

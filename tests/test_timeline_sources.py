@@ -49,7 +49,7 @@ def test_sweden():
                     reason="run download_dst_denmark_timeline.py")
 def test_denmark():
     df, _ = dk.transform()
-    d = _check(df, [2000, 2011, 2016, 2021], "danmark/")
+    d = _check(df, [2000, 2001, 2006, 2011, 2016, 2021], "danmark/")
     lau = d[d["level"] == "LAU"].groupby(["variable", "year"])["region_id"].nunique()
     assert len(lau) == 6 and lau.eq(99).all()                # the 98 municipalities and Christiansø (LAU 2024)
     # 1 January 2000 (Q125): discontinued tables BEF2A / BEF3, Denmark only (pre-2007 municipalities elsewhere)
@@ -59,6 +59,14 @@ def test_denmark():
     published = int((dk.RAW / "dst_folk1b_timeline" / "BEF2A_2000_total.csv").read_text(encoding="utf-8-sig")
                     .splitlines()[1].split(";")[-1])       # DST's published total, category eliminated
     assert totals["citizenship_country"] == totals["country_of_origin"] == published
+    # 1 January 2001 and 2006 from the same discontinued tables, Denmark only
+    for year in (2001, 2006):
+        old = d[d["year"] == year]
+        assert set(old["region_id"]) == {"DK"}
+        t = old.groupby("variable")["value"].sum()
+        pub = int((dk.RAW / "dst_folk1b_timeline" / f"BEF2A_{year}_total.csv").read_text(encoding="utf-8-sig")
+                  .splitlines()[1].split(";")[-1])
+        assert t["citizenship_country"] == t["country_of_origin"] == pub
 
 
 import transform_bfs_switzerland_timeline as ch  # noqa: E402

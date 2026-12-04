@@ -32,6 +32,9 @@ from download_dst_denmark import API, TABLES, digest, fetch  # noqa: E402
 
 TIMELINE_TABLES = ("FOLK1B", "FOLK1C")
 BASELINE_YEAR = 2000     # Q125: the newest register figures with a reference date up to 31 December 2000
+# Years taken from the discontinued tables: the baseline and the years of config/timeline.yaml they publish (they end
+# in 2006), so Denmark as a whole also has the 2001 and 2006 positions of the timeline.
+OLD_TABLE_LAST_YEAR = 2006
 # current table -> (discontinued table with the same variable before 2008, its category variable, its title)
 BASELINE = {
     "FOLK1B": ("BEF2A", "STATSB", "Population 1 January by region, sex, marital status, age and citizenship"),
@@ -47,10 +50,10 @@ SOURCE_MD = """# DST (Statistics Denmark) — {table}: {title}, older years
 - **API**: {api}/data (POST, CSV with codes and labels, lang=en).
 - **Selection**: periods {periods} (first quarter: 1 January), {selection}.
 - **1 January {baseline_year}** (first position of the timeline, QUESTIONS.md Q125; {table} starts in 2008): discontinued
-  table {old} — {old_title}, 1979/1980-2006 (https://www.statbank.dk/{old}), period {baseline_year}, region
-  "000 All Denmark" only (its other regions are the counties and municipalities of before the 2007 reform), every
-  category of {old_var}, every other variable eliminated (totals): `{old}_{baseline_year}.csv`; the same with
-  {old_var} eliminated too (published total): `{old}_{baseline_year}_total.csv`.
+  table {old} — {old_title}, 1979/1980-2006 (https://www.statbank.dk/{old}), periods {old_years} (the baseline and the
+  timeline years before 2008), region "000 All Denmark" only (its other regions are the counties and municipalities of
+  before the 2007 reform), every category of {old_var}, every other variable eliminated (totals): `{old}_<year>.csv`;
+  the same with {old_var} eliminated too (published total): `{old}_<year>_total.csv`.
 - **Download date**: {today}
 - **Licence**: DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84); the newest quarter comes from `../dst_{lower}/`.
@@ -80,20 +83,22 @@ def main() -> int:
             files.append(digest(csv))
             print(csv.name)
         old, old_var, old_title = BASELINE[table]
-        for name, variables in ((f"{old}_{BASELINE_YEAR}.csv", [{"code": old_var, "values": ["*"]}]),
-                                (f"{old}_{BASELINE_YEAR}_total.csv", [])):
-            body = {"table": old, "format": "CSV", "lang": "en", "delimiter": "Semicolon",
-                    "valuePresentation": "CodeAndValue",
-                    "variables": [{"code": "OMRÅDE", "values": [WHOLE_COUNTRY]}, *variables,
-                                  {"code": "Tid", "values": [str(BASELINE_YEAR)]}]}
-            csv = out / name
-            csv.write_bytes(fetch(f"{API}/data", body))
-            files.append(digest(csv))
-            print(csv.name)
+        old_years = sorted({BASELINE_YEAR, *(y for y in years if y <= OLD_TABLE_LAST_YEAR)})
+        for year in old_years:
+            for name, variables in ((f"{old}_{year}.csv", [{"code": old_var, "values": ["*"]}]),
+                                    (f"{old}_{year}_total.csv", [])):
+                body = {"table": old, "format": "CSV", "lang": "en", "delimiter": "Semicolon",
+                        "valuePresentation": "CodeAndValue",
+                        "variables": [{"code": "OMRÅDE", "values": [WHOLE_COUNTRY]}, *variables,
+                                      {"code": "Tid", "values": [str(year)]}]}
+                csv = out / name
+                csv.write_bytes(fetch(f"{API}/data", body))
+                files.append(digest(csv))
+                print(csv.name)
         (out / "SOURCE.md").write_text(SOURCE_MD.format(
             table=table, title=title, periods=", ".join(periods), api=API, selection=selection,
             today=date.today().isoformat(), lower=table.lower(), old=old, old_var=old_var, old_title=old_title,
-            baseline_year=BASELINE_YEAR, files="\n".join(files)), encoding="utf-8")
+            baseline_year=BASELINE_YEAR, old_years=", ".join(map(str, old_years)), files="\n".join(files)), encoding="utf-8")
     return 0
 
 
