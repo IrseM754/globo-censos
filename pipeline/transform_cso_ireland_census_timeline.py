@@ -21,6 +21,8 @@ Tables (both sexes; categories as published by the CSO, in English):
   2006  C0501 ethnic or cultural background -> culture/ethnicity
         C1307 religion                -> religion/religion
         C0905 ability to speak Irish  -> language/irish_speaking_ability   (population aged 3+)
+        C1317 nationality             -> culture/citizenship_country   (State only: religion by nationality, the
+        C1315 birthplace              -> culture/country_of_birth       "All religions" figures; no county table)
   2011 and 2016 (census 10 April 2011, 24 April 2016; population usually resident and present in the State, as
   B0436/B0442; one table holds both years):
         E7002 nationality             -> culture/citizenship_country
@@ -44,9 +46,8 @@ checked to add up to the county row) and assigned to the one NUTS 3 region of to
 areas of that county belong to, as in transform_cso_ireland_timeline.py (checked: one region per county, every region
 covered). NUTS 3 = sum of its whole counties; NUTS 0 = the published State row (checked against the counties).
 NUTS 2 is not published (as in the base source) and there are no figures on today's local electoral areas (LAU):
-'no data'. Nationality and birthplace are written for NUTS 3 and the State (2002 only: the CSO publishes no 2006
-county table of them; the 2006 State figure is Eurostat's, europa/eurostat_migr_pop1ctz_timeline) and for 2011
-and 2016.
+'no data'. Nationality and birthplace are written for NUTS 3 and the State in 2002, 2011 and 2016, and for the State
+only in 2006 (the CSO publishes no 2006 county table of them: NUTS 3 stays 'no data' that year).
 """
 from __future__ import annotations
 
@@ -90,7 +91,16 @@ TABLES = {
     ("E7050", 2011): ("culture", "country_of_birth", "All countries", set(), {"Ireland": IRELAND_SPLIT}),
     ("E7050", 2016): ("culture", "country_of_birth", "All countries", set(), {"Ireland": IRELAND_SPLIT}),
 }
-RAW_TABLES = sorted({t for t, _ in TABLES})
+# State-only tables (no area dimension), crossed with religion: (table, year) -> (layer, variable, item dimension,
+# total item, published subtotals left out). The "All religions" (and "Both sexes") figures are taken.
+STATE_TABLES = {
+    ("C1317", 2006): ("culture", "citizenship_country", "Nationality", "All nationalities",
+                      {"All Irish", "Non-Irish", "EU25 excluding Irish", "Other European (3)", "African (1)",
+                       "Asian (1)", "American (1)"}),
+    ("C1315", 2006): ("culture", "country_of_birth", "Birthplace", "All countries", set(IRELAND_SPLIT)),
+}
+STATE_FIXED = {"Religion": "All religions", "Sex": BOTH}
+RAW_TABLES = sorted({t for t, _ in TABLES} | {t for t, _ in STATE_TABLES})
 
 
 def clean(label: str) -> str:
@@ -139,6 +149,41 @@ def read(table: str, year: int) -> dict[str, dict[str, float]]:
                 raise ValueError(f"{table} {labels[area][a]} {labels[item][c]}: no value")
             row[clean(labels[item][c])] = float(v)
         out[clean(labels[area][a])] = row
+    return out
+
+
+def read_state(table: str, year: int, item_label: str) -> dict[str, float]:
+    """{item label: value} of a State-only table for the given census year (STATE_FIXED categories elsewhere)."""
+    d = json.loads((RAW / f"{table}.json").read_text(encoding="utf-8"))
+    ids, size = d["id"], d["size"]
+    dims = {k: d["dimension"][k] for k in ids}
+    labels = {k: dims[k]["category"]["label"] for k in ids}
+    order = {k: tl.ordered(dims[k]["category"]) for k in ids}
+    stride, s = {}, 1
+    for k, n in zip(reversed(ids), reversed(size)):
+        stride[k] = s
+        s *= n
+    off, item = 0, None
+    for k in ids:
+        name = dims[k]["label"]
+        if name == item_label:
+            item = k
+        elif name in STATE_FIXED:
+            (i,) = [i for i, c in enumerate(order[k]) if labels[k][c] == STATE_FIXED[name]]
+            off += i * stride[k]
+        elif k.startswith("TLIST"):
+            (i,) = [i for i, c in enumerate(order[k]) if labels[k][c] == str(year)]
+            off += i * stride[k]
+        elif len(order[k]) != 1:
+            raise ValueError(f"{table}: unexpected dimension {name}")
+    if item is None:
+        raise ValueError(f"{table}: no dimension {item_label}")
+    out = {}
+    for i, c in enumerate(order[item]):
+        v = d["value"][off + i * stride[item]]
+        if v is None:
+            raise ValueError(f"{table} {labels[item][c]}: no value")
+        out[clean(labels[item][c])] = float(v)
     return out
 
 
@@ -221,6 +266,18 @@ def transform() -> tuple[pd.DataFrame, dict]:
                               variable=variable, category=c, value=v, share=v / tot, source_id=SOURCE_ID)
                          for c, v in s.items()]
         print(year, variable, table, len(items), "categories,", "State total", int(state[total]))
+    for (table, year), (layer, variable, item_label, total, groups) in STATE_TABLES.items():
+        state = read_state(table, year, item_label)
+        missing = (groups | {total}) - set(state)
+        if missing:
+            raise ValueError(f"{table}: items not found {missing}")
+        items = {c: v for c, v in state.items() if c not in groups and c != total}
+        if sum(items.values()) != state[total]:
+            raise ValueError(f"{table}: items add up to {sum(items.values())}, total {state[total]}")
+        rows += [dict(region_id="IE", level="NUTS0", boundary_version="NUTS2024", year=year, layer=layer,
+                      variable=variable, category=c, value=v, share=v / state[total], source_id=SOURCE_ID)
+                 for c, v in items.items() if v > 0]
+        print(year, variable, table, len(items), "categories,", "State total", int(state[total]), "(State only)")
     have = {(r["year"], r["variable"], r["region_id"]) for r in rows}
     combos = {(r["year"], r["layer"], r["variable"]) for r in rows}
     gaps = [dict(region_id=rid, level=lvl, boundary_version=bv, year=year, layer=layer, variable=variable,

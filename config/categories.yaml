@@ -22240,6 +22240,21 @@ eire/cso_census_timeline:
   - en: ''
     original: Zimbabwean
     status: needs_review
+  - en: ''
+    original: Other African (1)
+    status: needs_review
+  - en: ''
+    original: Other American (1)
+    status: needs_review
+  - en: ''
+    original: Other Asian (1)
+    status: needs_review
+  - en: ''
+    original: Other European (5)
+    status: needs_review
+  - en: ''
+    original: Other nationalities (2)
+    status: needs_review
   country_of_birth:
   - en: ''
     original: Australia
@@ -22634,6 +22649,12 @@ eire/cso_census_timeline:
   - en: Other countries
     original: Other countries (20)
     status: ok
+  - en: ''
+    original: Other EU27 (5)
+    status: needs_review
+  - en: ''
+    original: Other Europe (8)
+    status: needs_review
   ethnicity:
   - en: ''
     original: Any other White background

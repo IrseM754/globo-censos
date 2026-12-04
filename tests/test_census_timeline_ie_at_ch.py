@@ -35,8 +35,16 @@ def test_ireland():
     assert ie_[(1991, "religion", "Roman Catholic")] == 3228327
     assert d[(d["year"] == 1991) & (d["region_id"] == "IE")]["value"].sum() == 3525719
     assert set(d["level"]) == {"NUTS0", "NUTS3"}
+    # 2006 nationality and birthplace: State only (C1317, C1315; the CSO publishes no 2006 county table of them)
+    only_state = (d["year"] == 2006) & d["variable"].isin(["citizenship_country", "country_of_birth"])
+    s2006 = d[only_state]
+    assert set(s2006["region_id"]) == {"IE"} and set(s2006["variable"]) == {"citizenship_country", "country_of_birth"}
+    assert s2006.groupby("variable")["value"].sum().eq(4172013).all()
+    v2006 = s2006.set_index(["variable", "category"])["value"]
+    assert v2006[("citizenship_country", "Polish")] == 63276 and v2006[("country_of_birth", "Ireland")] == 3559384
+    assert not ({"All Irish", "Non-Irish", "EU25 excluding Irish"} & set(s2006["category"]))
+    d = d[~only_state]
     assert d.groupby(["variable", "year"])["region_id"].nunique().eq(9).all()     # the State and 8 NUTS 3 regions
-    assert "citizenship_country" not in set(d[d["year"] == 2006]["variable"])        # no 2006 county table
     # 2011/2016 ethnicity and religion are in eire/cso_saps2022_timeline, not repeated here
     assert set(d[d["year"] >= 2011]["variable"]) == {"citizenship_country", "country_of_birth"}
     n3 = d[d["level"] == "NUTS3"].groupby(["variable", "year"])["value"].sum()

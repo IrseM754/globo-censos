@@ -14,12 +14,15 @@ r"""Download Irish Census 1991, 1996, 2002, 2006, 2011 and 2016 tables by county
                province, county or city
         C1307  population by sex, province, county or city and religion
         C0905  population aged 3 years and over by sex, ability to speak Irish and province, county or city
+        C1315  population usually resident and present in the State by sex, birthplace and religion (State only)
+        C1317  ... by religion and nationality (State only)
   2011 and 2016 (one table, both years)
         E7002  population usually resident and present in the State by sex, county of usual residence, nationality
         E7050  ... by sex, aggregate town or rural area, birthplace and county of usual residence
 (Ethnicity and religion by county for 2011/2016 come from the SAPS county tables, download_cso_ireland_timeline.py.)
-The CSO publishes no 2006 table of nationality or birthplace by county on PxStat (only for the State, which
-Eurostat's migr_pop1ctz already gives for 2006), and no 2002/2006 table on today's local electoral areas.
+The CSO publishes no 2006 table of nationality or birthplace by county on PxStat, only for the State (C1315 and
+C1317, crossed with religion: the "All religions" figures are used), and no 2002/2006 table on today's local
+electoral areas.
 JSON-stat 2.0 from the PxStat RESTful API (no key). CC BY 4.0 (CSO copyright policy): raw files versioned.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_cso_ireland_census_timeline.py
@@ -39,7 +42,7 @@ import schema  # noqa: E402
 
 RAW = schema.RAW_DIR / "eire" / "cso_census_timeline"
 API = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/{table}/JSON-stat/2.0/en"
-TABLES = ["A0427", "B1203", "B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905", "E7002", "E7050"]
+TABLES = ["A0427", "B1203", "B0436", "B0442", "B1206", "B1105", "C0501", "C1307", "C0905", "C1315", "C1317", "E7002", "E7050"]
 
 SOURCE_MD = """# CSO — Census of Population 1991, 1996, 2002, 2006, 2011 and 2016, tables by county (PxStat)
 
