@@ -1834,3 +1834,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 05:34 → 05:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las 83 RESPONDIDAS ya estaban aplicadas; Q126–Q136 siguen ABIERTAS). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (bucle autónomo de la línea temporal; último commit `1290329`, 05:10; capa `europe_NUTS0` reconstruida a las 05:32 y cambios puestos en el índice a las 05:33): Georgia 2002 a nivel país (`pipeline/transform_geostat_georgia_census2002_timeline.py`, su test, `data/processed/georgia_geostat_census2002_timeline*`, `web/src/generated/sources.json`, `web/src/i18n/en.json`, `web/src/palette.json`), su línea en PROGRESS.md y la pregunta nueva **Q136** en QUESTIONS.md (no bloquea), todavía sin commit. No se tocan, no se terminan ni se incluyen en el commit: esta entrada se confirmó sobre la versión de `HEAD` de PROGRESS.md (índice temporal) y se añadió también a la copia de trabajo y a la versión del índice.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
