@@ -1,4 +1,16 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+FO,NUTS0,FOADM2026,2011,religion,religion,Christianity,33018.0,0.8656372073512834,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Islam,23.0,0.0006029939962771676,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Hindu,7.0,0.00018351991191044228,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Buddism,66.0,0.0017303305980127415,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Judaism,12.0,0.00031460556327504393,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Bahá'i,13.0,0.00034082269354796424,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Sikh,3.0,7.865139081876098e-05,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Other belief,149.0,0.003906352410665129,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,More than one religous belief,85.0,0.0022284560731982276,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,No religous belief,1397.0,0.036625330991269696,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Did not state relgion,2210.0,0.057939857903153924,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,religion,religion,Not queried,1160.0,0.03041187111658758,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,religion,religion,Christianity,4153.0,0.9113451832345841,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,religion,religion,Other belief,16.0,0.003511081852095677,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,religion,religion,More than one religous belief,6.0,0.0013166556945358788,faroe/hagstova_census2011
@@ -102,6 +114,21 @@ FO-SU,region,FOSYS2026,2011,culture,country_of_birth,Central Amerika,3.0,0.00064
 FO-SU,region,FOSYS2026,2011,culture,country_of_birth,Africa,7.0,0.0015053763440860215,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,culture,country_of_birth,Other Asian countries,36.0,0.007741935483870968,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,culture,country_of_birth,Not published (confidential),5.0,0.001075268817204301,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Faroe Islands,43135.0,0.8922144541430521,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Denmark,3431.0,0.07096760848880983,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Greenland,166.0,0.0034335829230960164,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Other Nordic countries,473.0,0.009783642907375998,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Other EU-countries,312.0,0.006453481156662392,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Other European countries,163.0,0.0033715302196665703,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,USA,45.0,0.0009307905514416912,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Canada,11.0,0.00022752657924130228,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Central Amerika,16.0,0.0003309477516237124,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,South America,82.0,0.0016961072270715262,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Africa,130.0,0.002688950481942663,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Middle East,15.0,0.0003102635171472304,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Australia and New Zealand,12.0,0.0002482108137177843,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Other Asian countries,353.0,0.0073015347701981545,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,country_of_birth,Not published (confidential),2.0,4.136846895296405e-05,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,citizenship_country,Faroese/Danish,5705.0,0.986682808716707,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,citizenship_country,Other Nordic countries,16.0,0.002767208578346593,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,culture,citizenship_country,Other EU-countries,16.0,0.002767208578346593,faroe/hagstova_census2011
@@ -164,6 +191,23 @@ FO-SU,region,FOSYS2026,2011,culture,citizenship_country,Thailand,26.0,0.00559139
 FO-SU,region,FOSYS2026,2011,culture,citizenship_country,Other Asian countries,3.0,0.0006451612903225806,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,culture,citizenship_country,Dual Faroese/Danish and other,10.0,0.002150537634408602,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,culture,citizenship_country,Not published (confidential),4.0,0.0008602150537634409,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Faroese/Danish,47188.0,0.9760476564762338,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Other Nordic countries,273.0,0.005646796012079593,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Other EU-countries,240.0,0.004964216274355686,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Other European countries,153.0,0.00316468787490175,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,USA,23.0,0.0004757373929590866,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Canada,5.0,0.00010342117238241013,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Central America,6.0,0.00012410540685889215,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,South America,28.0,0.0005791585653414967,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Africa,67.0,0.0013858437099242957,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Middle East,6.0,0.00012410540685889215,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Australia and New Zealand,4.0,8.27369379059281e-05,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Philippines,74.0,0.0015306333512596698,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Thailand,71.0,0.0014685806478302239,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Other Asian countries,38.0,0.0007860009101063169,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Dual Faroese/Danish and other,161.0,0.003330161750713606,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Dual Other than Faroese/Danish,7.0,0.00014478964133537417,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,culture,citizenship_country,Not published (confidential),2.0,4.136846895296405e-05,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,language,first_language,Faroese,5542.0,0.9584918713248011,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,language,first_language,Danish,125.0,0.021618817018332757,faroe/hagstova_census2011
 FO-NO,region,FOSYS2026,2011,language,first_language,Other Nordic languages,25.0,0.004323763403666551,faroe/hagstova_census2011
@@ -210,3 +254,13 @@ FO-SU,region,FOSYS2026,2011,language,first_language,Middle East/North African la
 FO-SU,region,FOSYS2026,2011,language,first_language,Other African languages,3.0,0.0006451612903225806,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,language,first_language,No language,3.0,0.0006451612903225806,faroe/hagstova_census2011
 FO-SU,region,FOSYS2026,2011,language,first_language,Not published (confidential),2.0,0.00043010752688172043,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Faroese,45361.0,0.9382575600877011,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Danish,1546.0,0.03197782650064121,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Other Nordic languages,411.0,0.008501220369834113,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Other European languages,607.0,0.01255533032722459,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Asian languages,290.0,0.005998427998179788,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Middle East/North African languages,40.0,0.000827369379059281,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Other African languages,31.0,0.0006412112687709428,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Sign language,18.0,0.0003723162205766765,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,No language,41.0,0.0008480536135357631,faroe/hagstova_census2011
+FO,NUTS0,FOADM2026,2011,language,first_language,Not published (confidential),1.0,2.0684234476482024e-05,faroe/hagstova_census2011

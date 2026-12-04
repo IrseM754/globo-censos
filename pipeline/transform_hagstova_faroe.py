@@ -25,6 +25,9 @@ the OSM sýslur of FOSYS2026; Streymoy = N-streymoy + S-streymoy, added cell by 
 units: totals and categories; a category suppressed in one of them stays in the residual of the sum). The added unit
 is marked in the source note ("aggregated").
 
+The Faroe Islands as a whole (NUTS 0 `FO`, boundary FOADM2026) get the published whole-country row of each table
+("SUM (place of usual residence)"; "Total" in MT321), with the same rules, for the "Countries" view.
+
 Labels are published in English (English edition of the statbank): category = the label as published.
 
 Writes data/processed/faroe_hagstova_census2011.csv.
@@ -46,6 +49,7 @@ OUT = schema.PROCESSED_DIR / "faroe_hagstova_census2011.csv"
 SOURCE_ID = "faroe/hagstova_census2011"
 YEAR = 2011
 RESIDUAL = "Not published (confidential)"
+COUNTRY, COUNTRY_VERSION = "FO", "FOADM2026"   # the whole-Faroe polygon of the register source
 # table -> (layer, variable)
 TABLES = {"MT27": ("culture", "country_of_birth"),
           "MT35": ("culture", "citizenship_country"),
@@ -104,9 +108,8 @@ def religion_rows() -> list[dict]:
         raise ValueError(f"{RELIGION_TABLE}: unexpected labels {cats} / {places}")
     regions: dict[str, dict[str, float]] = {}
     for r, place in enumerate(places):
-        if place == "Total":
-            continue
-        reg = regions.setdefault(UNITS[place], {})
+        # "Total" = the Faroe Islands as a whole (published column) -> NUTS 0
+        reg = regions.setdefault(COUNTRY if place == "Total" else UNITS[place], {})
         for c, cat in enumerate(cats):
             v = ds["value"][c * nr + r]
             if cat not in RELIGION_SUBTOTALS and v is not None:
@@ -114,7 +117,8 @@ def religion_rows() -> list[dict]:
     rows = []
     for rid, items in regions.items():
         base = sum(items.values())
-        rows += [dict(region_id=rid, level=LEVEL, boundary_version=BOUNDARY_VERSION, year=YEAR, layer="religion",
+        lvl, bv = ("NUTS0", COUNTRY_VERSION) if rid == COUNTRY else (LEVEL, BOUNDARY_VERSION)
+        rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer="religion",
                       variable="religion", category=cat, value=v, share=v / base, source_id=SOURCE_ID)
                  for cat, v in items.items() if v > 0]
     return rows
@@ -142,9 +146,20 @@ def transform() -> pd.DataFrame:
             rows += [dict(region_id=rid, level=LEVEL, boundary_version=BOUNDARY_VERSION, year=YEAR, layer=layer,
                           variable=variable, category=cat, value=v, share=v / total, source_id=SOURCE_ID)
                      for cat, v in items.items() if v > 0]
-        country = data["SUM (place of usual residence)"][total_label]
+        whole = dict(data["SUM (place of usual residence)"])
+        country = whole.pop(total_label)
         if sum(sum(r.values()) for r in regions.values()) != country:
             raise ValueError(f"{table}: the units do not add up to the Faroe Islands total {country}")
+        # The Faroe Islands as a whole (NUTS 0 FO on FOADM2026): the published "SUM (place of usual residence)" row.
+        items = {cat: v for cat, v in whole.items() if v is not None}
+        published = sum(items.values())
+        if published > country:
+            raise ValueError(f"{table} FO: categories add up to {published}, more than the total {country}")
+        if country - published:
+            items[RESIDUAL] = country - published
+        rows += [dict(region_id=COUNTRY, level="NUTS0", boundary_version=COUNTRY_VERSION, year=YEAR, layer=layer,
+                      variable=variable, category=cat, value=v, share=v / country, source_id=SOURCE_ID)
+                 for cat, v in items.items() if v > 0]
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
 
 

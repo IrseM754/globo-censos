@@ -15,8 +15,10 @@ their LAU 2024 polygon and are left as 'no data' there, as are the LAU 2024 unit
 communal forests). Instead they go to the derived boundary CHMERGE2025 (QUESTIONS.md Q26.1 = A; built by
 transform_boundaries_switzerland_mergers.py from the same mutation list): each derived unit holds one current
 commune (a merger) or two (a territory exchange, data summed), name checked against the table. Communes are checked to add up
-to their canton and to Switzerland. Only the LAU level is written: at NUTS 0/2/3 Eurostat's census 2021 tables
-(cens_21cob_r3 / cens_21ctz_r3) already fill these modes.
+to their canton and to Switzerland. The published Switzerland row of the citizenship table is written at NUTS 0
+(newer than Eurostat's census 2021 table, for the "Countries" view); the place-of-birth table only tells Switzerland
+from abroad, so at NUTS 0 Eurostat's breakdown by country stays. At NUTS 2/3 Eurostat's cens_21cob_r3 /
+cens_21ctz_r3 fill these modes.
 
 Writes data/processed/switzerland_bfs_statpop.parquet.
 """
@@ -44,6 +46,7 @@ DERIVED_GEOJSON = schema.BOUNDARIES_DIR / f"{DERIVED_VERSION}.geojson"
 REGION_DIM = "Kanton (-) / Bezirk (>>) / Gemeinde (......)"
 TOTAL = "-99999"
 SWITZERLAND = "8100"
+COUNTRY_LEVEL = ("citizenship_country",)   # variables also written for Switzerland as a whole (see the docstring)
 # variable -> (extract name, dimension with the categories)
 TABLES = {"citizenship_country": ("citizenship", "Staatsangehörigkeit"),
           "country_of_birth": ("birthplace", "Geburtsort")}
@@ -141,6 +144,15 @@ def transform() -> pd.DataFrame:
             for k in cantons:
                 if sum(values[(code_of[n], cat)] for n, c in canton_of.items() if c == k) != values[(k, cat)]:
                     raise ValueError(f"{variable} {cat}: communes do not add up to canton {k}")
+        # Switzerland as a whole (NUTS 0): the published row of the table (COUNTRY_LEVEL variables only).
+        total = values[(SWITZERLAND, TOTAL)]
+        vals = {cats[c]: values[(SWITZERLAND, c)] for c in items}
+        if sum(vals.values()) != total or total <= 0:
+            raise ValueError(f"{variable} Switzerland: partition {sum(vals.values())} != total {total}")
+        if variable in COUNTRY_LEVEL:
+            rows += [dict(region_id="CH", level="NUTS0", boundary_version="NUTS2024", year=YEAR, layer="culture",
+                          variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
+                     for c, v in vals.items() if v]
         for number, cname in communes.items():
             rid = f"CH_CH{number}"
             if rid not in lau_names or number in mutated:
@@ -172,6 +184,10 @@ def transform() -> pd.DataFrame:
                  variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
             for variable in TABLES for rid in lau.loc[lau["level"] == "LAU", "region_id"]
             if (variable, rid) not in covered]
+    nuts = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+    gaps += [dict(region_id=rid, level="NUTS0", boundary_version="NUTS2024", year=YEAR, layer="culture",
+                  variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
+             for variable in COUNTRY_LEVEL for rid in nuts.loc[nuts["level"] == "NUTS0", "region_id"] if rid != "CH"]
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS))
 
 

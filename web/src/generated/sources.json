@@ -1917,12 +1917,14 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "region"
    ],
    "years": [
     "2011"
    ],
    "boundary_versions": [
+    "FOADM2026",
     "FOSYS2026"
    ]
   },
@@ -4337,14 +4339,16 @@
     "culture/country_of_birth"
    ],
    "levels": [
-    "LAU"
+    "LAU",
+    "NUTS0"
    ],
    "years": [
     "2025"
    ],
    "boundary_versions": [
     "CHMERGE2025",
-    "LAU2024"
+    "LAU2024",
+    "NUTS2024"
    ]
   },
   {
@@ -4358,7 +4362,8 @@
     "culture/country_of_birth"
    ],
    "levels": [
-    "LAU"
+    "LAU",
+    "NUTS0"
    ],
    "years": [
     "2011",
@@ -4367,7 +4372,8 @@
    ],
    "boundary_versions": [
     "CHMERGE2025",
-    "LAU2024"
+    "LAU2024",
+    "NUTS2024"
    ]
   },
   {

@@ -43,6 +43,13 @@ def test_units_cover_the_geometry():
 def test_processed():
     df = schema.coerce(schema.read_table(PROCESSED))
     cat = pd.read_csv(CATALOG, dtype=str)
+    country, df = df[df["level"] == "NUTS0"], df[df["level"] != "NUTS0"]
+    # the Faroe Islands as a whole: the published whole-country row of each table
+    assert set(country["region_id"]) == {"FO"} and set(country["boundary_version"]) == {"FOADM2026"}
+    assert set(country["variable"]) == set(df["variable"])
+    whole = country[country["variable"] != "religion"].groupby("variable")["value"].sum()
+    assert whole.eq(48346).all()
+    assert ((country.groupby("variable")["share"].sum() - 1).abs() < 1e-9).all()
     assert set(df["region_id"]) == set(cat["region_id"])
     assert set(zip(df["layer"], df["variable"])) == {("culture", "country_of_birth"),
                                                      ("culture", "citizenship_country"),
