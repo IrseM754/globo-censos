@@ -2212,6 +2212,30 @@
    ]
   }
  },
+ "polska/gus_census2011_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Posiadający obywatelstwo polskie"
+   ],
+   "neutral": [
+    "Obywatelstwo nieustalone"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Polska"
+   ],
+   "neutral": [
+    "nieustalone"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "polska/udsc_statuses": {
   "residence_permit_citizenship_country": {
    "foreign_only": true,

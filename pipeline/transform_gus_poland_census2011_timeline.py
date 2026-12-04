@@ -9,6 +9,12 @@ Same variables and rules as transform_gus_poland.py (2021):
   culture/ethnicity          national-ethnic identity, 1st or 2nd declaration   (country: Tab6, voivodeships: Tab54)
   language/language_at_home  language used at home                             (country: Tab21, voivodeships: Tab58)
   religion/religion          religious denomination                             (country: Twz43, voivodeships: Tab74)
+Country only, from the first row ("OGÓŁEM", whole population) of two cross-tabulations of the same workbook:
+  culture/citizenship        Tab9: "Posiadający obywatelstwo polskie", "Nieposiadający obywatelstwa polskiego",
+                             "Obywatelstwo nieustalone"
+  culture/country_of_birth   Tab10, columns under "Miejsce urodzenia": "Polska", "inny kraj", "nieustalone"
+  One answer per person; the columns add up to the published total up to ROUNDING persons (sample estimates;
+  share = value / the sum of the columns). GUS published no breakdown by country or voivodeship in this volume.
 Ethnicity and language at home are MULTIPLE-RESPONSE ("dane w kolumnach nie sumują się"): items = the majority
 answer ("Polska" / "Polski"), every listed non-Polish answer with a figure (the subtotal "Inna niż polska" /
 "Niepolski" is not an item), the "no identity" / undetermined rows; share = count / sum of the published items of
@@ -59,6 +65,15 @@ MULTI = {
 RELIGION = ("religion", ("TABL_4_PUBL_Wyznanie.xlsx", "Twz43"), "Tab74")
 MEMBERS, NONE, REFUSED, UNDET = ("Należący do wyznania", "Nienależący do żadnego wyznania",
                                  "Odmawiający odpowiedzi na pytanie o wyznanie", "Nie ustalono")
+# variable: sheet of TABL_1, header row(s) of the columns, {column header: English label}
+CROSS_BOOK = "TABL_1_PUBL_Narodowosc.xlsx"
+CROSS = {
+    "citizenship": ("Tab9", {"Posiadający obywatelstwo polskie": "Polish citizenship",
+                             "Nieposiadający obywatelstwa polskiego": "Without Polish citizenship",
+                             "Obywatelstwo nieustalone": "Citizenship not established"}),
+    "country_of_birth": ("Tab10", {"Polska": "Poland", "inny kraj": "Other country",
+                                   "nieustalone": "Not established"}),
+}
 SPLIT_NUTS2 = {"Mazowieckie"}     # PL91 + PL92 in NUTS 2024
 ROUNDING = 5                      # sample-survey estimates: the head rows may miss the total by a few persons
 ENGLISH: dict[str, dict[str, str]] = {   # plain English names of the 2011 categories not in the 2021 census
@@ -155,6 +170,29 @@ def religion_items(entries: list[tuple[str, int | None, bool]], where: str) -> d
     return listed | {NOT_PUBLISHED_THRESHOLD: rest, NONE: head[NONE], REFUSED: head[REFUSED], UNDET: head[UNDET]}
 
 
+def cross_items(sheet: str, columns: dict[str, str]) -> tuple[int, dict[str, int]]:
+    """(published total, {column header: count}) of the row "OGÓŁEM" (whole population) of a cross-tabulation."""
+    ws = openpyxl.load_workbook(RAW / CROSS_BOOK, read_only=True)[sheet]
+    grid = [list(r) for r in ws.iter_rows(values_only=True)]
+    first = next(i for i, r in enumerate(grid) if str(r[0] or "").strip().upper() == "OGÓŁEM")
+    cols: dict[str, int] = {}
+    for r in grid[:first]:                               # header rows above the first data row
+        for j, cell in enumerate(r):
+            name = " ".join(str(cell or "").split())
+            if name in columns:
+                if name in cols:
+                    raise ValueError(f"{sheet}: column {name!r} twice")
+                cols[name] = j
+    if set(cols) != set(columns):
+        raise ValueError(f"{sheet}: columns missing: {sorted(set(columns) - set(cols))}")
+    row = grid[first]
+    total_col = next(j for r in grid[:first] for j, cell in enumerate(r) if str(cell or "").strip() == "Ogółem")
+    total, items = int(row[total_col]), {name: int(row[j]) for name, j in cols.items()}
+    if abs(sum(items.values()) - total) > ROUNDING:
+        raise ValueError(f"{sheet}: columns add up to {sum(items.values())}, published total {total}")
+    return total, items
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     pl2 = {n: r for lv, n, r in zip(reg["level"], reg["name"], reg["region_id"]) if lv == "NUTS2" and r.startswith("PL")}
@@ -198,12 +236,26 @@ def transform() -> tuple[pd.DataFrame, dict]:
                                 en2021.get(variable, {}).get(c) or ENGLISH[variable].get(c) or "") for c in names}
         print(variable, len(per_region), "regions,", len(names), "categories;",
               "without English:", [c for c, e in labels[variable].items() if not e])
+    for variable, (sheet, columns) in CROSS.items():     # country only
+        total, items = cross_items(sheet, columns)
+        if total != nat_total:
+            raise ValueError(f"{sheet}: total {total} differs from the other tables ({nat_total})")
+        denom = sum(items.values())
+        rows += [dict(region_id="PL", level="NUTS0", boundary_version="NUTS2024", year=YEAR, layer="culture",
+                      variable=variable, category=c, value=v, share=v / denom, source_id=SOURCE_ID)
+                 for c, v in items.items() if v]
+        labels[variable] = dict(columns)
+        print(variable, total, items)
     have = {(r["variable"], r["region_id"]) for r in rows}
     gaps = [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=YEAR, layer=spec[0], variable=variable,
                  category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
             for variable, spec in specs.items()
             for level, rid in zip(reg["level"], reg["region_id"])
             if level in ("NUTS0", "NUTS2") and (variable, rid) not in have]
+    gaps += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=YEAR, layer="culture",
+                  variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
+             for variable in CROSS
+             for level, rid in zip(reg["level"], reg["region_id"]) if level == "NUTS0" and rid != "PL"]
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS)), labels
 
 

@@ -1,4 +1,14 @@
 {
+ "citizenship": {
+  "Nieposiadający obywatelstwa polskiego": "Without Polish citizenship",
+  "Obywatelstwo nieustalone": "Citizenship not established",
+  "Posiadający obywatelstwo polskie": "Polish citizenship"
+ },
+ "country_of_birth": {
+  "Polska": "Poland",
+  "inny kraj": "Other country",
+  "nieustalone": "Not established"
+ },
  "ethnicity": {
   "Bez przynależności narodowo-etnicznej": "No national-ethnic affiliation",
   "Nieustalona": "Not established",

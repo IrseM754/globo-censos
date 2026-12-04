@@ -264,6 +264,7 @@ nation_exceptions:
   - 'South Georgia.*'
   - 'Turks and Caicos.*'
   - 'Indo-.*'
+  - 'Without Polish citizenship'   # GUS 2011: the people who are NOT Polish citizens
 
 # Home categories that do not name the nation ("Reporting country", "Native", "Non-immigrants", "Citizens"...) take
 # the colour of the source's country: source folder (first part of source_id) -> nation, or, for sources covering
@@ -598,9 +599,13 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
-    sources: [latvija/csp_y2000, cesko/czso_census1991, eeuu/census_decennial, belgique/statbel_origin2000, switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, moldova/bns_census2004, moldova/bns_census2014, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
+    sources: [latvija/csp_y2000, cesko/czso_census1991, eeuu/census_decennial, belgique/statbel_origin2000, switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, polska/gus_census2011, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, moldova/bns_census2004, moldova/bns_census2014, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
     residual: ["Citizenship unknown", "No response", "Country unknown", "Not stated"]
     rules:
+      # GUS 2011 (Tab9, country only): before the nation-name rules, which would colour both groups as Poland
+      - - ["original:Posiadający obywatelstwo polskie", home]
+        - ["original:Nieposiadający obywatelstwa polskiego", status_foreign]
+        - ["original:Obywatelstwo nieustalone", status_other]
       # Census 2000 SF3 table P21 (timeline, Q125): same hues as the ACS B05001 groups below
       - - ["Native: Born in state of residence", "#d9c9a3"]
         - ["Native: Born in other state in the United States", "#cdb98a"]
@@ -1021,7 +1026,7 @@ modes:
     default: world_other
 
   culture__country_of_birth__national:   # Hungary (Eurostat migr_pop3ctb), Estonia, Latvia, Lithuania, Ireland, Finland, Switzerland, Cyprus, Greenland, Andorra, Faroe Islands, Gibraltar, Jersey, Guernsey, Isle of Man, Albania
-    sources: [europa/eurostat_migr_pop3ctb_y2000, latvija/csp_y2000, cesko/czso_census1991, espana/ine_padron2000, france/insee_rp1999, belgique/statbel_origin2000, switzerland/bfs_vz2000, nederland/cbs_statline_older, russia/rosstat_vpn2020_birthplace, eire/cso_census, luxembourg/statec_census, espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, deutschland/zensus2011, polska/gus_census2002, hrvatska/dzs_census2001, hrvatska/dzs_census2011, magyarorszag/ksh_census2011_birthplace, cyprus/cystat_census2011, albania/instat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration, moldova/bns_census2004, georgia/geostat_census2014, georgia/geostat_census2024_migration]
+    sources: [europa/eurostat_migr_pop3ctb_y2000, latvija/csp_y2000, cesko/czso_census1991, espana/ine_padron2000, france/insee_rp1999, belgique/statbel_origin2000, switzerland/bfs_vz2000, nederland/cbs_statline_older, russia/rosstat_vpn2020_birthplace, eire/cso_census, luxembourg/statec_census, espana/ine_censo2001, portugal/ine_census2001, france/insee_rp, estonia/stat_census, latvija/csp_census, lietuva/lsd_census, deutschland/zensus2011, polska/gus_census2002, polska/gus_census2011, hrvatska/dzs_census2001, hrvatska/dzs_census2011, magyarorszag/ksh_census2011_birthplace, cyprus/cystat_census2011, albania/instat_census2011, portugal/ine_census2011, europa/eurostat_migr_pop3ctb, albania/instat_census2023, andorra/estadistica_poblacio, faroe/hagstova_census2011, gibraltar/census2022, jersey/statsjersey_census2021_report, guernsey/ecensus, cyprus/cystat_census2021, eire/cso_saps2022, estonia/stat_census2021, latvija/csp_register, lietuva/lsd_register, slovensko/susr_register, suomi/statfi_vaerak, greenland/statgl_bexst8g, switzerland/bfs_statpop, isle_of_man/census2021, espana/ine_ecp, espana/ine_censo_anual, nederland/cbs_statline, sverige/scb, italia/istat_rcs, island/hagstofa, danmark/dst_bef5, osterreich/statistik_austria_bevstand, estonia/stat_register, france/insee_rp2023, faroe/hagstova_register, moldova/bns_rpl2024_migration, moldova/bns_census2004, georgia/geostat_census2014, georgia/geostat_census2024_migration]
     residual: ["Country of birth unknown", "Not stated", "unknown country of birth", "Country unknown", "Not declared", "Territory of birth not stated"]
     rules:
       - *insee_rules

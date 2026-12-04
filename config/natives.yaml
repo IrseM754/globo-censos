@@ -388,6 +388,9 @@ sources:
   polska/gus_census2002_timeline:   # 2002 census by voivodeship (timeline, Q84)
     citizenship: {native: ["wyłącznie polskie", "polskie i inne"], neutral: ["nieustalone"]}
     country_of_birth: {native: ["Urodzeni w Polsce"], neutral: ["Nieustalone miejsce urodzenia"], unranked: ["Kraj nieustalony"]}
+  polska/gus_census2011_timeline:   # 2011 census, whole country (timeline, Q84)
+    citizenship: {native: ["Posiadający obywatelstwo polskie"], neutral: ["Obywatelstwo nieustalone"]}
+    country_of_birth: {native: ["Polska"], neutral: ["nieustalone"]}
   lietuva/lsd_census_timeline:   # 2001 and 2011 censuses (timeline, Q84)
     country_of_birth: {native: ["Lietuva"]}
     citizenship_country: {native: ["Lietuvos Respublikos"], neutral: ["Gyventojai, turintys daugiau nei vieną pilietybę"]}

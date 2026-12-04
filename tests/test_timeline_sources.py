@@ -348,7 +348,12 @@ import transform_gus_poland_census2011_timeline as pl  # noqa: E402
 def test_poland_census2011():
     df, labels = pl.transform()
     d = _check(df, [2011], "polska/")
-    assert d.groupby("variable")["region_id"].nunique().eq(16).all()     # country + 15 voivodeships
+    regions = d.groupby("variable")["region_id"].nunique()
+    national_only = ["citizenship", "country_of_birth"]                  # Tab9 / Tab10: country only
+    assert regions.drop(national_only).eq(16).all() and regions[national_only].eq(1).all()   # country + 15 voivodeships
+    pl0 = d[d["region_id"] == "PL"].set_index(["variable", "category"])["value"]
+    assert pl0[("citizenship", "Nieposiadający obywatelstwa polskiego")] == 57456
+    assert pl0[("country_of_birth", "inny kraj")] == 674866 and pl0["country_of_birth"].sum() == 38511824
     assert not set(d["region_id"]) & {"PL91", "PL92"}                    # Mazowieckie split in NUTS 2024
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "PL22")].set_index("category")["value"]
     assert eth["śląska"] == 722143 and "Inna niż polska" not in eth      # the subtotal is not an item

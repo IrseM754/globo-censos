@@ -55737,6 +55737,26 @@ polska/gus_census2002_timeline:
     original: Śląski
     status: ok
 polska/gus_census2011_timeline:
+  citizenship:
+  - en: Without Polish citizenship
+    original: Nieposiadający obywatelstwa polskiego
+    status: ok
+  - en: Citizenship not established
+    original: Obywatelstwo nieustalone
+    status: ok
+  - en: Polish citizenship
+    original: Posiadający obywatelstwo polskie
+    status: ok
+  country_of_birth:
+  - en: Poland
+    original: Polska
+    status: ok
+  - en: Other country
+    original: inny kraj
+    status: ok
+  - en: Not established
+    original: nieustalone
+    status: ok
   ethnicity:
   - en: No national-ethnic affiliation
     original: Bez przynależności narodowo-etnicznej

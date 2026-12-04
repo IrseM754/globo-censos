@@ -9,7 +9,7 @@
 - **Reference date**: 31 March 2011 (census moment). NSP 2011 combined registers with a 20 % sample survey: every
   figure comes with a precision indicator ("Wskaźnik precyzji").
 - **Tables used**: Tab6 (identity, country, full list), Tab54 (identity by voivodeship), Tab21 / Tab58 (language
-  used at home), Twz43 / Tab74 (religion). Identity (up to two declarations) and language (several) are
+  used at home), Twz43 / Tab74 (religion); row "OGÓŁEM" of Tab9 (Polish citizenship) and Tab10 (place of birth), country only. Identity (up to two declarations) and language (several) are
   multiple-response; the voivodeship tables list the answers of at least 200 persons and the country gives smaller
   ones as ranges.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84). Transform:
