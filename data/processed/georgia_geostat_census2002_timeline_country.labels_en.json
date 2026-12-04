@@ -1,4 +1,36 @@
 {
+ "citizenship_country": {
+  "აზერბაიჯანი": "Azerbaijan",
+  "აშშ": "USA",
+  "ბელორუსია": "Belarus",
+  "გერმანია": "Germany",
+  "თურქეთი": "Turkey",
+  "თურქმენეთი": "Turkmenistan",
+  "მოლდოვის რესპუბლიკა": "Moldova",
+  "მოქალაქეობა არაა მითითებული": "Not stated",
+  "მოქალაქეობის გარეშე": "Stateless",
+  "პაკისტანი": "Pakistan",
+  "რუსეთის ფედერაცია": "Russia",
+  "საბერძნეთი": "Greece",
+  "საქართველოს მოქალაქეობის მქონე": "Georgia",
+  "სომხეთი": "Armenia",
+  "სხვა ქვეყნების": "Other countries",
+  "ტაჯიკეთი": "Tajikistan",
+  "უზბეკეთი": "Uzbekistan",
+  "უკრაინა": "Ukraine",
+  "ყაზახეთი": "Kazakhstan",
+  "ყირგიზეთი": "Kyrgyzstan"
+ },
+ "country_of_birth": {
+  "აზერბაიჯანში": "Azerbaijan",
+  "არაა მითითებული დაბადების ადგილი": "Place of birth not stated",
+  "ახლო საზღვარგარეთის სხვა ქვეყნებში": "Other countries of the near abroad",
+  "რუსეთში": "Russia",
+  "საქართველოში": "Georgia",
+  "სომხეთში": "Armenia",
+  "უკრაინაში": "Ukraine",
+  "შორეული საზღვარგარეთის ქვეყნებში": "Countries of the far abroad"
+ },
  "ethnicity": {
   "Other ethnicities (not listed separately)": "Other ethnicities (not listed separately)",
   "აზერბაიჯანელი": "Azerbaijanis",

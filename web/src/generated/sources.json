@@ -2110,6 +2110,8 @@
    "url": "https://www.geostat.ge/ka/modules/categories/877",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
     "culture/ethnicity",
     "religion/religion"
    ],

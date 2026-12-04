@@ -1367,6 +1367,30 @@
    "unranked": []
   }
  },
+ "georgia/geostat_census2002_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "საქართველოს მოქალაქეობის მქონე"
+   ],
+   "neutral": [
+    "მოქალაქეობა არაა მითითებული"
+   ],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "საქართველოში"
+   ],
+   "neutral": [
+    "არაა მითითებული დაბადების ადგილი"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "georgia/geostat_census2014_timeline": {
   "citizenship_country": {
    "foreign_only": false,

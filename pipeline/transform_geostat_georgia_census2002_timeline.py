@@ -12,8 +12,17 @@ Modes (rule 3: categories as published, gaps never estimated):
                         separately)" (total − listed groups; never split).
   - religion/religion   table #29: total and 6 columns by region. "სხვა სარწმუნოება" (other religion) is kept as
                         printed: at country level it equals "other" + "none" of table #28.
-Not used: table #23 (native language "of own ethnicity" vs other languages, not a distribution by mother tongue) and
-table #27 (citizenship, Georgia only). Zero cells ("-") are left out, as for the other censuses.
+  - culture/citizenship_country and culture/country_of_birth   table #27 (population by country of citizenship and
+                        place of birth), printed for Georgia as a whole only -> country level only.
+                        Citizenship = column "sul" (total) of the rows: citizens of Georgia, the 11 countries of the
+                        "near abroad" and the 5 of the "far abroad" listed, the other countries, stateless, not
+                        stated (the subtotals "citizens of other countries", near abroad and far abroad are checked
+                        and not written). Country of birth = the columns of the first row (whole population): born
+                        in Georgia, Azerbaijan, Armenia, Russia, Ukraine, other countries of the near abroad,
+                        countries of the far abroad, place of birth not stated (the subtotal "other countries" is
+                        checked and not written). Labels: the printed row and column headers (line breaks joined).
+Not used: table #23 (native language "of own ethnicity" vs other languages, not a distribution by mother tongue).
+Zero cells ("-") are left out, as for the other censuses.
 
 Geography (only units identical to today's, never split):
   - Regions (GEADM2019): Adjara, Guria, Imereti, Kakheti, Racha-Lechkhumi and Kvemo Svaneti, Samegrelo-Zemo Svaneti
@@ -87,6 +96,33 @@ ETHNICITY = [("qarTveli", "Georgians"), ("afxazi", "Abkhazians"), ("osi", "Osset
 RELIGION = [("marTlmadidebeli", "Orthodox"), ("kaTolikuri", "Catholic"),
             ("somxur-grigorianuli", "Armenian Gregorian"), ("iudeuri", "Judaism"), ("mahmadianuri", "Muslim"),
             ("sxva sarwmunoeba", "Other religion")]
+# Table #27. Citizenship rows: label on the line with the figures -> (category as printed, English); None = subtotal.
+CIT_HOME, CIT_STATELESS, CIT_UNKNOWN = "saqarTvelos moqalaqeobis mqone", "moqalaqeobis gareSe", "moqalaqeoba araa miTiTebuli"
+CIT_ROWS = [
+    ("mosaxleoba sul", None), ("saqarTvelos moqalaqeobis", (CIT_HOME, "Georgia")),
+    ("sxva qveynebis moqalaqeebi", None), ("sul", None),
+    ("azerbaijani", ("azerbaijani", "Azerbaijan")), ("somxeTi", ("somxeTi", "Armenia")),
+    ("belorusia", ("belorusia", "Belarus")), ("yazaxeTi", ("yazaxeTi", "Kazakhstan")),
+    ("yirgizeTi", ("yirgizeTi", "Kyrgyzstan")), ("moldovis respublika", ("moldovis respublika", "Moldova")),
+    ("ruseTis federacia", ("ruseTis federacia", "Russia")), ("tajikeTi", ("tajikeTi", "Tajikistan")),
+    ("TurqmeneTi", ("TurqmeneTi", "Turkmenistan")), ("uzbekeTi", ("uzbekeTi", "Uzbekistan")),
+    ("ukraina", ("ukraina", "Ukraine")), ("mqone", None),
+    ("germania", ("germania", "Germany")), ("saberZneTi", ("saberZneTi", "Greece")),
+    ("pakistani", ("pakistani", "Pakistan")), ("aSS", ("aSS", "USA")), ("TurqeTi", ("TurqeTi", "Turkey")),
+    ("sxva qveynebis - sul", ("sxva qveynebis", "Other countries")),
+    ("moqalaqeobis gareSe -", (CIT_STATELESS, "Stateless")), ("miTiTebuli", (CIT_UNKNOWN, "Not stated")),
+]
+CIT_NEAR, CIT_FAR = slice(4, 15), slice(16, 22)      # rows under the subtotals "sul" (near abroad) and "mqone" (far)
+# Country of birth: columns after "sul" (total); None = the subtotal "sxva qveynebSi" (in other countries)
+BIRTH_HOME = "saqarTveloSi"
+BIRTH_COLS = [(BIRTH_HOME, "Georgia"), None, ("azerbaijanSi", "Azerbaijan"), ("somxeTSi", "Armenia"),
+              ("ruseTSi", "Russia"), ("ukrainaSi", "Ukraine"),
+              ("axlo sazRvargareTis sxva qveynebSi", "Other countries of the near abroad"),
+              ("Soreuli sazRvargareTis qveynebSi", "Countries of the far abroad"),
+              ("araa miTiTebuli dabadebis adgili", "Place of birth not stated")]
+MIG_HEADER = ["saqarTve-", "loSi", "azerbai-", "janSi", "som-", "xeTSi", "ruseTSi", "ukrai-", "naSi", "axlo", "sazR-",
+              "vargareTis", "sxva", "qveynebSi", "Soreuli", "sazRvar-", "gareTis", "araa", "mi-", "TiTebuli",
+              "dabadebis", "adgili"]
 # header fragments that must be printed in each table (checks that the columns are the ones above)
 ETH_HEADER = ["qarTveli", "afxazi", "osi", "somexi", "rusi", "azerbai-", "janeli", "berZeni", "ukrai-", "neli",
               "qisti", "iezidi"]
@@ -276,6 +312,38 @@ def religion(lines: list[str], region_totals: dict[str, int]) -> list[dict]:
     return out
 
 
+def migration(lines: list[str]) -> list[dict]:
+    """Table #27 -> citizenship and country of birth of Georgia as a whole ("GE", country level)."""
+    tab = block(lines, "cxrili #27", "cxrili #28")
+    check_header(tab, MIG_HEADER, "#27")
+    rx = re.compile(ROW_RE % 9)
+    found = []
+    for ln in tab:
+        m = rx.match(ln)
+        if m and norm(m["label"]) not in ("kaci", "qali"):      # the rows by sex are not used
+            found.append((norm(m["label"]), [0 if x == "-" else int(x) for x in m["nums"].split()]))
+    if [lab for lab, _ in found] != [lab for lab, _ in CIT_ROWS]:
+        raise ValueError(f"table #27: unexpected rows {[lab for lab, _ in found]}")
+    total = found[0][1]
+    for lab, v in found:                 # every row: Georgia + other countries + not stated, and the countries
+        if v[0] != v[1] + v[2] + v[9] or v[2] != sum(v[3:9]):
+            raise ValueError(f"table #27, {lab}: the places of birth do not add up ({v})")
+    if total[0] != GEORGIA_TOTAL:
+        raise ValueError(f"table #27: Georgia {total[0]}")
+    first = [v[0] for _, v in found]
+    if first[3] != sum(first[CIT_NEAR]) or first[15] != sum(first[CIT_FAR]) or first[2] != first[3] + first[15]:
+        raise ValueError("table #27: the countries of citizenship do not add up to their subtotals")
+    cit = [(spec[0], v[0]) for (_, spec), (_, v) in zip(CIT_ROWS, found) if spec]
+    if sum(n for _, n in cit) != total[0]:
+        raise ValueError("table #27: the citizenships do not add up to the population")
+    birth = [(spec[0], n) for spec, n in zip(BIRTH_COLS, total[1:]) if spec]
+    out: list[dict] = []
+    for variable, items in (("citizenship_country", cit), ("country_of_birth", birth)):
+        emit_country(out, "culture", variable, [decode(c) for c, _ in items], [total[0]] + [n for _, n in items])
+    print(f"table #27 (citizenship, country of birth): Georgia {total[0]}, {len(cit)} and {len(birth)} categories")
+    return out
+
+
 def have_raw() -> bool:
     return TEXT.is_file()
 
@@ -288,12 +356,14 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
     for code in sorted(tbr.NOT_ENUMERATED - set(totals)):  # Tskhinvali region: no row in the tables
         no_data(extra, code, REG, "culture", "ethnicity")
         no_data(extra, code, REG, "religion", "religion")
-    df = pd.DataFrame(eth + rel + extra, columns=schema.COLUMNS)
+    df = pd.DataFrame(eth + rel + extra + migration(lines), columns=schema.COLUMNS)
     if set(df.loc[df["level"] == MUN, "region_id"]) != set(
             pd.read_csv(schema.BOUNDARIES_DIR / f"{tbm.BOUNDARY_VERSION}.regions.csv", dtype=str)["region_id"]):
         raise ValueError("the municipal rows do not cover the 63 units of GEMUN2019")
     sidecar = {"ethnicity": {decode(c): e for c, e in ETHNICITY} | {OTHER_RESIDUAL: OTHER_RESIDUAL},
-               "religion": {decode(c): e for c, e in RELIGION}}
+               "religion": {decode(c): e for c, e in RELIGION},
+               "citizenship_country": {decode(s[0]): s[1] for _, s in CIT_ROWS if s},
+               "country_of_birth": {decode(s[0]): s[1] for s in BIRTH_COLS if s}}
     return df, sidecar
 
 

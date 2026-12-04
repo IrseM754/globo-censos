@@ -335,6 +335,9 @@ sources:
   armenia/armstat_ilcs2024:   # ILCS 2024 survey, whole of Armenia (Q70 = 1): born in Yerevan or in a marz; Karabakh is
     # counted with the foreign-born, as Armstat itself does in the report (and as Nagorno-Karabakh in the census, Q76)
     country_of_birth_group: {native: ["Yerevan", "RA Regions (Marzes)"]}
+  georgia/geostat_census2002_timeline:   # 2002 census, table 27, whole of Georgia (timeline)
+    country_of_birth: {native: ["საქართველოში"], neutral: ["არაა მითითებული დაბადების ადგილი"]}
+    citizenship_country: {native: ["საქართველოს მოქალაქეობის მქონე"], neutral: ["მოქალაქეობა არაა მითითებული"]}
   georgia/geostat_census2014_timeline:   # 2014 census, whole of Georgia (timeline); as the 2024 census below
     country_of_birth: {native: ["საქართველო"]}
     citizenship_country: {native: ["საქართველო", "ორმაგი მოქალაქეობა"]}

@@ -39367,6 +39367,92 @@ georgia/geostat_census1989_timeline:
     original: ქართველი
     status: ok
 georgia/geostat_census2002_timeline:
+  citizenship_country:
+  - en: Azerbaijan
+    original: აზერბაიჯანი
+    status: ok
+  - en: USA
+    original: აშშ
+    status: ok
+  - en: Belarus
+    original: ბელორუსია
+    status: ok
+  - en: Germany
+    original: გერმანია
+    status: ok
+  - en: Turkey
+    original: თურქეთი
+    status: ok
+  - en: Turkmenistan
+    original: თურქმენეთი
+    status: ok
+  - en: Moldova
+    original: მოლდოვის რესპუბლიკა
+    status: ok
+  - en: Not stated
+    original: მოქალაქეობა არაა მითითებული
+    status: ok
+  - en: Stateless
+    original: მოქალაქეობის გარეშე
+    status: ok
+  - en: Pakistan
+    original: პაკისტანი
+    status: ok
+  - en: Russia
+    original: რუსეთის ფედერაცია
+    status: ok
+  - en: Greece
+    original: საბერძნეთი
+    status: ok
+  - en: Georgia
+    original: საქართველოს მოქალაქეობის მქონე
+    status: ok
+  - en: Armenia
+    original: სომხეთი
+    status: ok
+  - en: Other countries
+    original: სხვა ქვეყნების
+    status: ok
+  - en: Tajikistan
+    original: ტაჯიკეთი
+    status: ok
+  - en: Uzbekistan
+    original: უზბეკეთი
+    status: ok
+  - en: Ukraine
+    original: უკრაინა
+    status: ok
+  - en: Kazakhstan
+    original: ყაზახეთი
+    status: ok
+  - en: Kyrgyzstan
+    original: ყირგიზეთი
+    status: ok
+  country_of_birth:
+  - en: Azerbaijan
+    original: აზერბაიჯანში
+    status: ok
+  - en: Place of birth not stated
+    original: არაა მითითებული დაბადების ადგილი
+    status: ok
+  - en: Other countries of the near abroad
+    original: ახლო საზღვარგარეთის სხვა ქვეყნებში
+    status: ok
+  - en: Russia
+    original: რუსეთში
+    status: ok
+  - en: Georgia
+    original: საქართველოში
+    status: ok
+  - en: Armenia
+    original: სომხეთში
+    status: ok
+  - en: Ukraine
+    original: უკრაინაში
+    status: ok
+  - en: Countries of the far abroad
+    original: შორეული საზღვარგარეთის ქვეყნებში
+    status: ok
   ethnicity:
   - en: Other ethnicities (not listed separately)
     original: Other ethnicities (not listed separately)

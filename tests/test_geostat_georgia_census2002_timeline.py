@@ -65,7 +65,7 @@ def test_transform():
     for code in ("GE23", "GE26", "GE29", "GE35", "GE38", "GE41"):
         r = data[(data["region_id"] == code) & (data["variable"] == "ethnicity")].set_index("category")["value"]
         assert m.loc[code].sort_index().equals(r.sort_index())
-    assert set(sidecar) == {"ethnicity", "religion"}
+    assert set(sidecar) == {"ethnicity", "religion", "citizenship_country", "country_of_birth"}
     assert set(data["category"]) <= set(sidecar["ethnicity"]) | set(sidecar["religion"])
 
 
@@ -85,7 +85,13 @@ def test_country_rows():
     c = df[df["level"] == t.tbr.COUNTRY_LEVEL]
     assert set(c["boundary_version"]) == {t.tbr.COUNTRY_VERSION} and set(c["region_id"]) == {"GE", "GE12", "GE48"}
     ge = c[c["region_id"] == "GE"]
-    assert ge.groupby("variable")["value"].sum().to_dict() == {"ethnicity": 4371535, "religion": 4371535}
+    assert ge.groupby("variable")["value"].sum().to_dict() == {
+        "citizenship_country": 4371535, "country_of_birth": 4371535, "ethnicity": 4371535, "religion": 4371535}
+    cit = ge[ge["variable"] == "citizenship_country"].set_index("category")["value"]     # table #27, column "sul"
+    assert cit[t.decode(t.CIT_HOME)] == 4358513 and cit[t.decode("ruseTis federacia")] == 5316
+    assert cit[t.decode(t.CIT_STATELESS)] == 4961 and len(cit) == 20
+    born = ge[ge["variable"] == "country_of_birth"].set_index("category")["value"]       # table #27, first row
+    assert born[t.decode(t.BIRTH_HOME)] == 4294493 and born[t.decode("ruseTSi")] == 38672 and len(born) == 8
     assert abs(ge.groupby("variable")["share"].sum() - 1).max() < 1e-9
     eth = ge[ge["variable"] == "ethnicity"].set_index("category")["value"]
     assert eth[t.decode("qarTveli")] == 3661173 and eth[t.OTHER_RESIDUAL] == 19802
