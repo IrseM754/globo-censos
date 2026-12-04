@@ -1790,3 +1790,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 03:34 → 03:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 2026-12-03 23:08; Q126–Q133 siguen ABIERTAS). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (bucle autónomo de la línea temporal; commits `3a9aec9` Croacia 2011 03:06, `0983e29` Chequia 2001/2011 03:18 y `8e4af82` Moldavia 2004 03:30). Al arrancar no tenía cambios pendientes en ficheros versionados; no se toca nada suyo.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
