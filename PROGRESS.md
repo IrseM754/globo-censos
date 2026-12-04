@@ -1816,3 +1816,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 04:34 → 04:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las 83 RESPONDIDAS ya estaban aplicadas; Q126–Q133 siguen ABIERTAS). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (bucle autónomo de la línea temporal; commits `c57e5d7` 04:05 y `4fd7937` Chequia 2011 lengua materna por kraj 04:18; ficheros tocados entre las 04:25 y las 04:34, después del último commit): censo 2011 de Chequia (`pipeline/download_`/`transform_czso_census2011_timeline.py`, `data/raw/cesko/czso_census2011_timeline/SOURCE.md`, `data/processed/cesko_czso_census2011_timeline*`, `tests/test_timeline_sources.py`, `config/categories.yaml`, `config/natives.yaml`, `config/palette.yaml`, `web/src/natives.json`, `web/src/palette.json`, `web/src/generated/category_labels.json` y `sources.json`) y la pregunta nueva **Q134** en QUESTIONS.md (Chequia 2011, nacionalidad a nivel país; no bloquea), todavía sin commit. No se tocan, no se terminan ni se incluyen en el commit.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
