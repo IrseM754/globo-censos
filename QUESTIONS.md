@@ -1147,3 +1147,10 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** En el país, sustituir la cifra de Eurostat de 2011 por la suma de los 14 kraje del censo (26-3-2011), con el detalle por país; Eurostat se oculta solo para Chequia 2011.
 **Recomendación**: B (mismo origen y mismas categorías que las regiones, más detalle), pero implica ocultar una fuente para un país y año, así que lo dejo a tu decisión.
 
+## Q135 — Rumanía 2011, país de nacimiento: el INS corta la conexión y no hay copia archivada (no bloquea) · ABIERTA · 2026-12-04
+**Contexto**: el volumen I del censo rumano de 2011 tiene las tablas que faltan para el modo de país de nacimiento en 2011: `vol1_t8.xls` («Populația pe sexe, după locul nașterii – județe și categorii de localități») y `vol1_t9.xls` («… după țara de naștere și grupa de vârstă»), en `https://www.recensamantromania.ro/wp-content/uploads/2015/05/`. El servidor del INS corta todas las conexiones del pipeline (ya pasaba con las tablas de etnia, lengua y religión, que se obtuvieron de la copia del Internet Archive con su huella comprobada), y de estas dos tablas el Archive no tiene copia. No se ha intentado saltar el bloqueo.
+**Opciones**:
+- **A (aplicada)**: Rumanía se queda sin país de nacimiento en 2011 (su primer dato en ese modo es 2016).
+- **B)** Descargas tú a mano los dos ficheros desde el navegador y los dejas en `data/raw/romania/ins_census2011_timeline/`; el siguiente turno los transforma (licencia no clara: no se versionan, como el resto de esa fuente).
+**Recomendación**: B si te abre la página; si no, A.
+
