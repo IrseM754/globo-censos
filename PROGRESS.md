@@ -1731,3 +1731,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada (`git commit --only`).
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 01:04 → 01:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 2026-12-03 23:08; Q126–Q133 siguen ABIERTAS). Siguen sin aparecer `data/raw/belgique/` para la nacionalidad actual (Q63; solo está `statbel_origin2000_timeline`) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (commits `338b0fc` Finlandia 00:41 y `8434fef` Chipre 00:55; ficheros modificados entre las 00:56 y las 01:03, después del último commit): cifras a nivel país de Feroe (`pipeline/transform_hagstova_faroe.py`, `tests/test_faroe.py`, `data/processed/faroe_hagstova_census2011.csv`) y Suiza (`pipeline/transform_bfs_switzerland.py`, `data/processed/switzerland_bfs_statpop*.parquet`), más `data/processed/europa_eurostat_migr_pop_timeline.csv`, `config/categories.yaml`, `web/src/palette.json` y `web/src/generated/sources.json`. No se tocan, no se terminan ni se incluyen en el commit.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada (`git commit --only`).
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
