@@ -10117,6 +10117,163 @@ cyprus/cystat_census2001_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  country_of_birth:
+  - en: Armenia
+    original: Armenia
+    status: ok
+  - en: Australia
+    original: Australia
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China (incl. Hong Kong)
+    original: China (incl. Hong Kong)
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czech Republic
+    original: Czech Republic
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Egypt
+    original: Egypt
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Federal Republic of Yugoslavia
+    original: Federal Republic of Yugoslavia
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Georgia
+    original: Georgia
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran (Islamic Republic of)
+    original: Iran (Islamic Republic of)
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Moldova, Republic of
+    original: Moldova, Republic of
+    status: ok
+  - en: Not stated
+    original: NOT STATED
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Other European Countries
+    original: Other European Countries
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Remainder of Africa
+    original: Remainder of Africa
+    status: ok
+  - en: Remainder of America
+    original: Remainder of America
+    status: ok
+  - en: Remainder of Asia
+    original: Remainder of Asia
+    status: ok
+  - en: Remainder of Australia
+    original: Remainder of Australia
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russian Federation
+    original: Russian Federation
+    status: ok
+  - en: Slovakia (Slovak Republic)
+    original: Slovakia (Slovak Republic)
+    status: ok
+  - en: Slovenia
+    original: Slovenia
+    status: ok
+  - en: South Africa
+    original: South Africa
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Syrian Arab Republic
+    original: Syrian Arab Republic
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: United Kingdom
+    original: United Kingdom
+    status: ok
+  - en: United States
+    original: United States
+    status: ok
   main_language:
   - en: Arabic
     original: Arabic

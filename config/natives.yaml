@@ -484,6 +484,7 @@ sources:
     country_of_birth: {native: ["Rođeni na području Republike Hrvatske - svega"]}
   cyprus/cystat_census2001_timeline:   # 2001 census (timeline, Q84)
     citizenship_country: {native: ["Cyprus"]}
+    country_of_birth: {native: ["Cyprus"]}
   cyprus/cystat_census2011_timeline:   # 2011 census (timeline, Q84)
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS*"]}   # includes those with Cypriot as second citizenship

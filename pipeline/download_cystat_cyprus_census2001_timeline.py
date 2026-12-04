@@ -13,7 +13,11 @@ Population, reference year 2001):
         28  population (Cypriots) by sex, ethnic group, district ...                     (pages 251-252)
         29  population by sex, religion, district ...                                   (pages 253-254)
         30  population by sex, language, district ...                                   (pages 255-256)
-      No table of country of birth by district exists (Volume IV, table 21, has it for the whole country only).
+      No table of country of birth by district exists.
+  POPULATION_CENSUS_2001_VOL4.pdf
+      "Census of Population 2001, Volume IV: Migration" (Greek/English), same kind of PDF. Table used:
+        2   population by country of birth and place of birth of father and mother    (pages 37-40, males and
+            females): the column "Total" is the country of birth of the whole enumerated population.
   POPULATION BY MUNICIPALITY_COMMUNITY-EN.xls
       "Population by municipality / community - Population Census 2001" (predefined table, released 7 Jul 2003):
       population by district, municipality/community and quarter, 1 October 2001. Only used to check the 2001
@@ -48,6 +52,7 @@ LIBRARY = "https://library.cystat.gov.cy/Documents/"
 # local name -> (path on the library, expected magic bytes)
 FILES = {
     "CENSUS_OF_POPULATION_2001-VOL.1.pdf": ("Publication/CENSUS OF POPULATION 2001-VOL.1.pdf", b"%PDF-"),
+    "POPULATION_CENSUS_2001_VOL4.pdf": ("Publication/POPULATION_CENSUS_2001_VOL4.pdf", b"%PDF-"),
     "POPULATION_BY_MUNICIPALITY_COMMUNITY-EN.xls": ("KeyFigure/POPULATION BY MUNICIPALITY_COMMUNITY-EN.xls",
                                                     bytes.fromhex("D0CF11E0A1B11AE1")),
 }
@@ -62,6 +67,7 @@ SOURCE_MD = """# CYSTAT — Census of Population 2001 (Cyprus): citizenship, pla
 - **Where**: {listings}; files on https://library.cystat.gov.cy/.
   - "Census of Population 2001, Volume I: General Demographic Characteristics" (Greek/English, released
     17 Feb 2004, ISBN 9963-34-413-5), PDF with a text layer.
+  - "Census of Population 2001, Volume IV: Migration" (Greek/English), PDF with a text layer.
   - "Population by municipality / community - Population Census 2001" (English, released 7 Jul 2003), Excel.
 - **Reference date**: 1 October 2001 (census day). Enumerated population of the area under the effective control
   of the Government of the Republic of Cyprus (districts of Lefkosia, Ammochostos, Larnaka, Lemesos and Pafos;
@@ -81,7 +87,9 @@ SOURCE_MD = """# CYSTAT — Census of Population 2001 (Cyprus): citizenship, pla
   - Vol. I table 30: population by language ("What language does .... speak fluently?", one language recorded,
     the best spoken) and district -> `main_language`
   - Municipality/community workbook: only to check the districts against the CYDIST2021 geometry.
-  No country-of-birth table by district was published (Volume IV table 21 is for the whole country only).
+  - Vol. IV table 2: population by country of birth (column "Total"; the other columns give the place of
+    birth of the father and of the mother) -> `country_of_birth`, whole country only: no country-of-birth
+    table by district was published.
 """
 
 

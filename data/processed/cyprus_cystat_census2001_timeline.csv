@@ -760,6 +760,58 @@ CY,NUTS0,NUTS2024,2001,language,main_language,Filipino,3458.0,0.0050147556793050
 CY,NUTS0,NUTS2024,2001,language,main_language,Other,2602.0,0.0037733933711832823,cyprus/cystat_census2001_timeline
 CY,NUTS0,NUTS2024,2001,language,main_language,Not Stated,860.0,0.0012471630665709542,cyprus/cystat_census2001_timeline
 CY_DX,district,CYDIST2021,2001,language,main_language,no data,,,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,177.0,0.00025668356137564986,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,131.0,0.00018997483921022674,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,1307.0,0.001895397823265392,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,85.0,0.0001232661170448036,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,78.0,0.00011311478975876095,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,249.0,0.00036109721346065996,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,France,462.0,0.000669987600878815,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,18315.0,0.026560222749124448,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,11929.0,0.017299311885028968,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,390.0,0.0005655739487938048,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,243.0,0.00035239607578690913,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Luxembourg,6.0,8.701137673750843e-06,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,243.0,0.00035239607578690913,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,33.0,4.7856257205629635e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,459.0,0.0006656370320419395,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,600925.0,0.8714551927664542,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,16.0,2.3203033796668915e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,15.0,2.1752844184377107e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,47.0,6.815891177771494e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,82.0,0.00011891554820792819,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,173.0,0.00025088280292648264,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,355.0,0.0005148173123635916,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,9.0,1.3051706510626264e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia (Slovak Republic),68.0,9.861289363584288e-05,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Czech Republic,340.0,0.0004930644681792145,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,3096.0,0.004489787039655435,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,2720.0,0.003944515745433716,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Federal Republic of Yugoslavia,1275.0,0.0018489917556720541,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,"Moldova, Republic of",474.0,0.0006873898762263166,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Russian Federation,6543.0,0.009488590633225295,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,1649.0,0.00239136267066919,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Other European Countries,1018.0,0.0014762930253130596,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,1386.0,0.002009962802636445,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Syrian Arab Republic,1638.0,0.0023754105849339803,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,591.0,0.000857062060864458,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,7690.0,0.011151958118523996,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,327.0,0.00047421200321942094,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,China (incl. Hong Kong),800.0,0.0011601516898334457,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,India,1384.0,0.002007062423411861,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran (Islamic Republic of),604.0,0.0008759145258242515,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,4970.0,0.007207442373090281,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,3626.0,0.0052583875341700925,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Remainder of Asia,2044.0,0.0029641875675244537,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,1600.0,0.0023203033796668914,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,757.0,0.001097793536504898,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Remainder of America,345.0,0.0005003154162406734,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,2609.0,0.0037835446984693247,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,2498.0,0.0036225736515049342,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Remainder of Africa,1480.0,0.0021462806261918744,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,1499.0,0.002173834228825419,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,Remainder of Australia,70.0,0.0001015132728604265,cyprus/cystat_census2001_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,NOT STATED,735.0,0.0010658893650344783,cyprus/cystat_census2001_timeline
 EL,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,cyprus/cystat_census2001_timeline
 ES,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,cyprus/cystat_census2001_timeline
 FI,NUTS0,NUTS2024,2001,culture,citizenship_country,no data,,,cyprus/cystat_census2001_timeline
@@ -874,3 +926,41 @@ NO,NUTS0,NUTS2024,2001,language,main_language,no data,,,cyprus/cystat_census2001
 PL,NUTS0,NUTS2024,2001,language,main_language,no data,,,cyprus/cystat_census2001_timeline
 PT,NUTS0,NUTS2024,2001,language,main_language,no data,,,cyprus/cystat_census2001_timeline
 XK,NUTS0,NUTS2024,2001,language,main_language,no data,,,cyprus/cystat_census2001_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+ES,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+FI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+FR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+HR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+EE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+DE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+BA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+CH,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+BE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+CZ,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+AL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+LU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+LV,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+ME,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+IE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+IS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+MK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+MT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+LI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+NL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+HU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+RS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+SE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+SI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+TR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+UA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+RO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+NO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+PL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+PT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
+XK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,cyprus/cystat_census2001_timeline
