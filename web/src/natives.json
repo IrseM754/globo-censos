@@ -1917,6 +1917,20 @@
    "unranked": []
   }
  },
+ "magyarorszag/ksh_census2011_birthplace_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Magyarország",
+    "Magyarországon született"
+   ],
+   "neutral": [
+    "Ismeretlen"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "moldova/bns_census2004_timeline": {
   "citizenship": {
    "foreign_only": false,

@@ -49428,6 +49428,56 @@ magyarorszag/ksh_census2001_2011_timeline:
   - en: Vietnam
     original: Vietnám
     status: ok
+magyarorszag/ksh_census2011_birthplace_timeline:
+  country_of_birth:
+  - en: Africa
+    original: Afrika
+    status: ok
+  - en: America
+    original: Amerika
+    status: ok
+  - en: Austria
+    original: Ausztria
+    status: ok
+  - en: Australia and Oceania
+    original: Ausztrália és Óceánia
+    status: ok
+  - en: Other European country
+    original: Egyéb európai ország
+    status: ok
+  - en: Croatia
+    original: Horvátország
+    status: ok
+  - en: Unknown
+    original: Ismeretlen
+    status: ok
+  - en: Born abroad
+    original: Külföldön született
+    status: ok
+  - en: Hungary
+    original: Magyarország
+    status: ok
+  - en: Born in Hungary
+    original: Magyarországon született
+    status: ok
+  - en: Romania
+    original: Románia
+    status: ok
+  - en: Serbia
+    original: Szerbia
+    status: ok
+  - en: Slovakia
+    original: Szlovákia
+    status: ok
+  - en: Slovenia
+    original: Szlovénia
+    status: ok
+  - en: Ukraine
+    original: Ukrajna
+    status: ok
+  - en: Asia
+    original: Ázsia
+    status: ok
 magyarorszag/ksh_census2022:
   ethnicity:
   - en: Bulgarian

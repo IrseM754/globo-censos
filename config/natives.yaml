@@ -457,6 +457,8 @@ sources:
     country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
   magyarorszag/ksh_census2001_2011_timeline:   # 2001 and 2011 censuses, citizenship (timeline, Q84)
     citizenship_country: {native: ["Magyarország"], neutral: ["Hontalan"]}
+  magyarorszag/ksh_census2011_birthplace_timeline:   # 2001 and 2011 censuses, national place-of-birth tables (timeline, Q84)
+    country_of_birth: {native: ["Magyarország", "Magyarországon született"], neutral: ["Ismeretlen"]}
   espana/ine_padron2000_timeline:   # INE Padrón, 1 Jan 2000 (timeline start, Q125)
     citizenship_country: {native: ["Españoles"]}
     country_of_birth: {native: ["NACIDOS EN ESPAÑA"]}

@@ -1,0 +1,675 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="hu" lang="hu">
+<head>
+	<title>Központi Statisztikai Hivatal</title>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-2" />
+
+	<!--<base href="http://www.ksh.hu/nepszamlalas/" />-->
+	<!--base href="http://www.ksh.hu/nepszamlalas/" /-->
+	<base href="https://www.ksh.hu/nepszamlalas/" />
+
+	<script type="text/javascript">if (window.parent != window) window.parent.location.href = window.location.href;</script>
+
+	<link rel="stylesheet" type="text/css" media="all" href="https://www.ksh.hu/css/nepszamlalas/reset.css" />
+	<link rel="stylesheet" type="text/css" media="all" href="https://www.ksh.hu/css/nepszamlalas/common.css" />
+	<link rel="stylesheet" type="text/css" media="all" href="https://www.ksh.hu/css/nepszamlalas/layout.css" />
+	<link rel="stylesheet" type="text/css" media="all" href="https://www.ksh.hu/css/nepszamlalas/search.css" />
+
+	<script type="text/javascript" src="https://www.ksh.hu/js/jquery-1.7.1.min.js"></script>
+
+	
+	<link rel="stylesheet" type="text/css" media="all" href="/css/nepszamlalas/volumetoc.css" /></head>
+<body>
+	<div id="page">
+		<div id="header">
+			<div class="content">
+
+				<a id="logo" href="/nepszamlalas/?lang=hu"><img src="https://www.ksh.hu/images/nepszamlalas/logos/nepszamlalas2011_logo.png" alt="Népszámlálás 2011" /></a>
+				<ul id="header-links">
+					<li><a href="rss" class="icon-rss">RSS</a></li><li><a href="/nepszamlalas/?lang=en" class="icon-english">English</a></li>				</ul>
+                
+				<script type="text/javascript">
+					var submitable = true;
+					function submitSearch() {
+						if (submitable) {
+							$('.search_button').addClass('disable_submit');
+							return true;
+						} else {
+							return false;
+						}
+					}
+				</script>
+
+				<form id="search" name="kereses" onsubmit="return submitSearch()" action="Kereso" method="post">
+<div style="display:none"><input type="hidden" value="ce332ff1993b6be47e7d8eedd218e656db0b78c7" name="KSH_TOKEN" /></div>						<!--<form id="search" method="post" action="Kereso" onsubmit="return submitSearch()">-->
+					<input type="text" name="search_text" class="input-text" />
+					<input type="submit" value="Keresés" class="input-submit search_button" />
+				</form>
+
+				<ul id="menu">
+<li class="first"><a href="/nepszamlalas/?lang=hu">Nyitólap</a></li><li class="dropdown"><a href="#">Adatok</a><ul><li class="first-sub"><a href="reszletes_tablak">Részletes táblák</a></li><li><a href="/nepszamlalas/docs/modszertan.pdf" target="_blank">Módszertan</a></li><li><a href="tesztallomanyok">Tesztállományok</a></li><li class="last-sub"><a href="oktatasi_mikroadat">Oktatási célú népszámlálási mikroadatfájl</a></li></ul></li><li class="dropdown"><a href="#">Kiadványok</a><ul><li class="first-sub"><a href="elozetes_adatok">Előzetes adatok</a></li><li><a href="csaladtipusok_jellemzoi">A családtípusok jellemzői</a></li><li><a href="demografiai_adatok">Demográfiai adatok</a></li><li><a href="foglalkoztatas">Foglalkoztatás, munkanélküliség, ingázás</a></li><li><a href="kotet_ingazas">A foglalkoztatottak napi ingázása és közlekedése</a></li><li><a href="fogyatekossag">Fogyatékossággal élők</a></li><li><a href="fogyatekossaggal_elok_helyzete">A fogyatékossággal élôk helyzete és szociális ellátásuk</a></li><li><a href="haztartasok_csaladok">Háztartások, családok életkörülményei</a></li><li><a href="iskolazottsagi_adatok">Iskolázottsági adatok</a></li><li><a href="lakasok">Lakások és lakóik</a></li><li><a href="lakasviszonyok">Lakásviszonyok</a></li><li><a href="muhelytanulmanyok">Műhelytanulmányok</a></li><li><a href="nemzetisegi_adatok">Nemzetiségi adatok</a></li><li><a href="nepesseg_gazdasagi_aktivitasa">A népesség gazdasági aktivitása</a></li><li><a href="nepesseg_iskolazottsaga">A népesség iskolázottsága</a></li><li><a href="tarsadalom_retegzodese">A társadalom rétegződése</a></li><li><a href="vallas">Vallás, felekezet</a></li><li><a href="teruleti_adatok">Országos, területi adatok</a></li><li class="last-sub"><a href="modszertani_kotet">Módszertani kötet</a></li></ul></li><li class="dropdown"><a href="#">A&nbsp;népszámlálásról</a><ul><li class="first-sub"><a href="a_nepszamlalas_celja">A népszámlálás célja</a></li><li><a href="a_nepszamlalas_kerdesei">A népszámlálás kérdései</a></li><li><a href="nepszamlalasi_kerdoivek">Népszámlálási kérdőívek</a></li><li><a href="valaszadasi_modok">Válaszadási módok</a></li><li><a href="az_osszeiras_szervezete">Az összeírás szervezete</a></li><li><a href="nepszamlalasok_tortenete">A népszámlálások története</a></li><li><a href="magyarorszagi_nepszamlalasok_tortenete">A magyarországi népszámlálások története</a></li><li><a href="nepszamlalasok_kulfoldon">Népszámlálások külföldön</a></li><li><a href="nepszamlalasi_kisfilmek">Tájékoztató kisfilmek</a></li><li class="last-sub"><a href="jogi_hatter">Jogszabályi háttér</a></li></ul></li><li class="last"><a href="adatvedelem">Adatvédelem</a></li></ul>
+			</div>
+		</div>
+		<div class="content before-footer">
+
+			
+<div class="col col-200">
+
+	
+	<div class="box color2 color2-bg">
+		<h3>Részletes adatok</h3>
+		<ul class="sidemenu">
+			<li><a href="tablak_csaladtipusok_jellemzoi">A családtípusok jellemzői</a></li>
+			<li><a href="tablak_demografia">Demográfiai adatok</a></li>
+			<li><a href="tablak_foglalkoztatas">Foglalkoztatás, munkanélküliség, ingázás</a></li>
+			<li><a href="tablak_ingazas">A foglalkoztatottak napi ingázása és közlekedése</a></li>
+			<li><a href="tablak_fogyatekossag">Fogyatékossággal élők</a></li>
+			<li><a href="tablak_fogyatekossaggal_elok_helyzete">A fogyatékossággal élők helyzete és szociális ellátásuk</a></li>
+			<li><a href="tablak_haztartas">Háztartások, családok életkörülményei</a></li>
+			<li><a href="tablak_iskolazottsag">Iskolázottsági adatok</a></li>
+			<li><a href="tablak_lakas">Lakások és lakóik</a></li>
+			<li><a href="tablak_lakasviszonyok">Lakásviszonyok</a></li>
+			<li><a href="tablak_nemzetiseg">Nemzetiségi adatok</a></li>
+			<li><a href="tablak_nepesseg_gazdasagi_aktivitasa">A népesség gazdasági aktivitása</a></li>
+			<li><a href="tablak_nepesseg_iskolazottsaga">A népesség iskolázottsága</a></li>
+			<li><a href="tablak_tarsadalom_retegzodese">A társadalom rétegződése</a></li>
+			<li><a href="tablak_vallas">Vallás, felekezet</a></li>
+			<li><a href="tablak_vkerulet">Az országgyűlési egyéni választókerületek adatai</a></li>
+		</ul>
+	</div>
+	
+<div class="box color3 color3-bg">
+    <h3>Területi adatok</h3>
+    <ul class="sidemenu">
+    <li><a href="tablak_teruleti_00"> Országos adatok</a></li><li><a href="tablak_teruleti_01">Budapest</a></li><li><a href="tablak_teruleti_03">Bács-Kiskun megye</a></li><li><a href="tablak_teruleti_02">Baranya megye</a></li><li><a href="tablak_teruleti_04">Békés megye</a></li><li><a href="tablak_teruleti_05">Borsod-Abaúj-Zemplén megye</a></li><li><a href="tablak_teruleti_06">Csongrád megye</a></li><li><a href="tablak_teruleti_07">Fejér megye</a></li><li><a href="tablak_teruleti_08">Győr-Moson-Sopron megye</a></li><li><a href="tablak_teruleti_09">Hajdú-Bihar megye</a></li><li><a href="tablak_teruleti_10">Heves megye</a></li><li><a href="tablak_teruleti_16">Jász-Nagykun-Szolnok megye</a></li><li><a href="tablak_teruleti_11">Komárom-Esztergom megye</a></li><li><a href="tablak_teruleti_12">Nógrád megye</a></li><li><a href="tablak_teruleti_13">Pest megye</a></li><li><a href="tablak_teruleti_14">Somogy megye</a></li><li><a href="tablak_teruleti_15">Szabolcs-Szatmár-Bereg megye</a></li><li><a href="tablak_teruleti_17">Tolna megye</a></li><li><a href="tablak_teruleti_18">Vas megye</a></li><li><a href="tablak_teruleti_19">Veszprém megye</a></li><li><a href="tablak_teruleti_20">Zala megye</a></li>  </ul>
+</div>
+
+</div>
+
+<div class="col col-771">
+  <div class="box color2">
+    <h2>Demográfiai adatok</h2>
+<div class="lead"></div>
+<div class="box-content">
+  <table class="volumetoc">
+<tbody>
+<tr class="level1">
+<th>1</th>
+<td>Visszatekintő adatok</td>
+</tr>
+<tr class="level2">
+<th>1.1</th>
+<td>Kor és nemek szerinti megoszlás, lakóhelyek, állampolgárság</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_01.xls">1.1.1</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_01.xls">A népesség számának alakulása, népsűrűség, népszaporodás településtípusonként</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_02.xls">1.1.2</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_02.xls">A népességváltozás tényezői településtípusonként</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_03.xls">1.1.3</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_03.xls">A népességváltozás tényezői településtípusonként az időszak eleji népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_04.xls">1.1.4</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_04.xls">A népesség ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_05.xls">1.1.5</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_05.xls">A népesség megoszlása ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_06.xls">1.1.6</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_06.xls">A népesség főbb korcsoportok és nemek szerint az előző és az 1870. évi népszámlálás százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_07.xls">1.1.7</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_07.xls">A kormegoszlás főbb mutatószámai, átlagos életkor nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_08.xls">1.1.8</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_08.xls">Ezer férfira jutó nő ötéves korcsoportonként</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_09.xls">1.1.9</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_09.xls">A népesség száma és megoszlása születési hely és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_10.xls">1.1.10</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_10.xls">Az állandó és a lakónépesség bejelentettség, főbb korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_11.xls">1.1.11</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_11.xls">A bejelentett lakcímmel nem rendelkezők főbb korcsoportok, nemek és településtípus szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_12.xls">1.1.12</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_12.xls">A népesség iskolai végzettség és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_13.xls">1.1.13</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_13.xls">A népesség iskolai végzettség és ötéves korcsoportok szerint a megfelelő korcsoportú népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_14.xls">1.1.14</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_14.xls">A férfiak iskolai végzettség és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_15.xls">1.1.15</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_15.xls">A férfiak iskolai végzettség és ötéves korcsoportok szerint a megfelelő korcsoportú férfi népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_16.xls">1.1.16</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_16.xls">A nők iskolai végzettség és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_17.xls">1.1.17</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_17.xls">A nők iskolai végzettség és ötéves korcsoportok szerint a megfelelő korcsoportú női népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_18.xls">1.1.18</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_18.xls">A népesség száma és megoszlása nyelvismeret szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_19.xls">1.1.19</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_19.xls">A férfiak száma és megoszlása nyelvismeret szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_20.xls">1.1.20</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_20.xls">A nők száma és megoszlása nyelvismeret szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_21.xls">1.1.21</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_21.xls">A népesség főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_22.xls">1.1.22</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_22.xls">A népesség megoszlása főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_23.xls">1.1.23</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_23.xls">A férfiak főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_24.xls">1.1.24</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_24.xls">A férfiak megoszlása főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_25.xls">1.1.25</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_25.xls">A nők főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_26.xls">1.1.26</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_26.xls">A nők megoszlása főbb korcsoportok és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_27.xls">1.1.27</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_27.xls">A népesség száma és megoszlása állampolgárság és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_28.xls">1.1.28</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_28.xls">A népesség száma és megoszlása nemzetiséghez tartozás és főbb korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_29.xls">1.1.29</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_29.xls">A népesség vallás, felekezet és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_01_30.xls">1.1.30</a></th>
+<td><a href="docs/tablak/demografia/04_01_01_30.xls">A népesség megoszlása vallás, felekezet és nemek szerint</a></td>
+</tr>
+<tr class="level2">
+<th>1.2</th>
+<td>Családi állapot</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_01.xls">1.2.1</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_01.xls">A 15 éves és idősebb népesség száma és megoszlása családi állapot és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_02.xls">1.2.2</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_02.xls">A 15 éves és idősebb népesség családi állapot és nemek szerint az előző és az 1870. évi népszámlálás százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_03.xls">1.2.3</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_03.xls">A 15 éves és idősebb nőtlen/hajadon népesség ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_04.xls">1.2.4</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_04.xls">A 15 éves és idősebb nőtlen/hajadon népesség ötéves korcsoportok és nemek szerint a megfelelő korcsoportú népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_05.xls">1.2.5</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_05.xls">A 15 éves és idősebb házas népesség ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_06.xls">1.2.6</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_06.xls">A 15 éves és idősebb házas népesség ötéves korcsoportok és nemek szerint a megfelelő korcsoportú népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_07.xls">1.2.7</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_07.xls">A 15 éves és idősebb özvegy népesség ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_08.xls">1.2.8</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_08.xls">A 15 éves és idősebb özvegy népesség ötéves korcsoportok és nemek szerint a megfelelő korcsoportú népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_09.xls">1.2.9</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_09.xls">A 15 éves és idősebb elvált népesség ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_10.xls">1.2.10</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_10.xls">A 15 éves és idősebb elvált népesség ötéves korcsoportok és nemek szerint a megfelelő korcsoportú népesség százalékában</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_11.xls">1.2.11</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_11.xls">A 15 éves és idősebb népesség száma és megoszlása családi állapot és élettársi kapcsolat szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_12.xls">1.2.12</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_12.xls">A 15 éves és idősebb népesség élettársi kapcsolat, ötéves korcsoportok és nemek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_02_13.xls">1.2.13</a></th>
+<td><a href="docs/tablak/demografia/04_01_02_13.xls">A 15 éves és idősebb házas népesség ötéves korcsoportok, a házastárssal való együttélés és nemek szerint</a></td>
+</tr>
+<tr class="level2">
+<th>1.3</th>
+<td>Termékenység</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_01.xls">1.3.1</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_01.xls">A 15 éves és idősebb nők az élve született gyermekek száma és családi állapot szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_02.xls">1.3.2</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_02.xls">A 15 éves és idősebb nők megoszlása az élve született gyermekek száma és családi állapot szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_03.xls">1.3.3</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_03.xls">A 15 éves és idősebb hajadonok ötéves korcsoportok és az élve született gyermekek száma szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_04.xls">1.3.4</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_04.xls">A 15 éves és idősebb hajadonok megoszlása ötéves korcsoportok és az élve született gyermekek száma szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_05.xls">1.3.5</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_05.xls">A 15 éves és idősebb házas nők az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_06.xls">1.3.6</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_06.xls">A 15 éves és idősebb házas nők megoszlása az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_07.xls">1.3.7</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_07.xls">A 15 éves és idősebb özvegy nők az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_08.xls">1.3.8</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_08.xls">A 15 éves és idősebb özvegy nők megoszlása az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_09.xls">1.3.9</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_09.xls">A 15 éves és idősebb elvált nők az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_10.xls">1.3.10</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_10.xls">A 15 éves és idősebb elvált nők megoszlása az élve született gyermekek száma és ötéves korcsoportok szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_11.xls">1.3.11</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_11.xls">A 15 éves és idősebb nők az élve született gyermekek száma és a legmagasabb befejezett iskolai végzettség szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_12.xls">1.3.12</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_12.xls">A 15 éves és idősebb nők megoszlása az élve született gyermekek száma és a legmagasabb befejezett iskolai végzettség szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_13.xls">1.3.13</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_13.xls">A 15 éves és idősebb nők az élve született gyermekek száma és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_14.xls">1.3.14</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_14.xls">A 15 éves és idősebb nők megoszlása az élve született gyermekek száma és gazdasági aktivitás szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_15.xls">1.3.15</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_15.xls">A 15&ndash;49 éves nők az élve született gyermekek száma és családi állapot szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_16.xls">1.3.16</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_16.xls">A 15&ndash;49 éves nők megoszlása az élve született gyermekek száma és családi állapot szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_17.xls">1.3.17</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_17.xls">A 15&ndash;49 éves házas nők az élve született gyermekek száma és a házasságkötés óta eltelt évek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_18.xls">1.3.18</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_18.xls">A 15&ndash;49 éves házas nők megoszlása az élve született gyermekek száma és a házasságkötés óta eltelt évek szerint</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_01_03_19.xls">1.3.19</a></th>
+<td><a href="docs/tablak/demografia/04_01_03_19.xls">A 15&ndash;49 éves élettársi kapcsolatban élő nők az élve született gyermekek száma és megoszlása, a kapcsolat kezdete óta eltelt évek szerint</a></td>
+</tr>
+<tr class="level1">
+<th>2</th>
+<td>Részletes adatok</td>
+</tr>
+<tr class="level2">
+<th>2.1</th>
+<td>Kor és nemek szerinti megoszlás, lakóhelyek, állampolgárság</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_01.xls">2.1.1</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_01.xls">A népesség korév és nemek szerint, a nemek aránya, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_02.xls">2.1.2</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_02.xls">Az állandó népesség korév és nemek szerint, a nemek aránya, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_03.xls">2.1.3</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_03.xls">A népesség a születéskori lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_04.xls">2.1.4</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_04.xls">A férfiak a születéskori lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_05.xls">2.1.5</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_05.xls">A nők a születéskori lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_06.xls">2.1.6</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_06.xls">A népesség az előző lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_07.xls">2.1.7</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_07.xls">A férfiak az előző lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_08.xls">2.1.8</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_08.xls">A nők az előző lakóhely, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_09.xls">2.1.9</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_09.xls">A népesség a lakcímek száma, bejelentettség, nemek és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_10.xls">2.1.10</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_10.xls">Az egy lakcímmel rendelkező népesség nemek, bejelentettség, településtípus és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_11.xls">2.1.11</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_11.xls">A több lakcímmel rendelkező népesség bejelentettség, nemek, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_12.xls">2.1.12</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_12.xls">A több lakcímmel rendelkező népesség a máshol lévő lakcím, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_13.xls">2.1.13</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_13.xls">A több lakcímmel rendelkező férfiak a máshol lévő lakcím, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_14.xls">2.1.14</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_14.xls">A több lakcímmel rendelkező nők a máshol lévő lakcím, a tényleges lakóhely településtípusa és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_15.xls">2.1.15</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_15.xls">A népesség a jelenlegi lakóhelyére költözés ideje, korcsoport és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_16.xls">2.1.16</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_16.xls">A népesség az egy évvel korábbi lakcíméről a jelenlegi lakcímre való költözés helye, korcsoport és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_17.xls">2.1.17</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_17.xls">A népesség állampolgárság, születési hely, nemek és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_18.xls">2.1.18</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_18.xls">A népesség állampolgárság, születési ország és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_19.xls">2.1.19</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_19.xls">A magyar mellett más állampolgársággal is rendelkezők nemek és második állampolgárságuk országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_20.xls">2.1.20</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_20.xls">A külföldi állampolgárok nemek és állampolgárságuk országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_21.xls">2.1.21</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_21.xls">A Magyarországra költözők, hazatérők állampolgárság, születési ország, korcsoport és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_22.xls">2.1.22</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_22.xls">A Magyarországra költözők, hazatérők állampolgárság, az érkezés éve és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_23.xls">2.1.23</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_23.xls">A Magyarországra költöző, hazatérő külföldi állampolgárok az érkezés éve és az állampolgárság országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_24.xls">2.1.24</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_24.xls">A Magyarországra költözők, hazatérők az érkezés éve és az előző tartózkodási hely országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_25.xls">2.1.25</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_25.xls">A Magyarországra költöző, hazatérő magyar állampolgárok nemek és az előző tartózkodási hely országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_26.xls">2.1.26</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_26.xls">A Magyarországra költöző, hazatérő magyar állampolgárok az érkezés éve és az előző tartózkodási hely országa szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_27.xls">2.1.27</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_27.xls">A népesség legmagasabb befejezett iskolai végzettség, az állampolgárság országa és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_28.xls">2.1.28</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_28.xls">A népesség állampolgárság, születési hely, nyelvismeret és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_01_29.xls">2.1.29</a></th>
+<td><a href="docs/tablak/demografia/04_02_01_29.xls">A népesség gazdasági aktivitás, az állampolgárság országa és nemek szerint, 2011</a></td>
+</tr>
+<tr class="level2">
+<th>2.2</th>
+<td>Családi állapot</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_01.xls">2.2.1</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_01.xls">A 15 éves és idősebb népesség családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_02.xls">2.2.2</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_02.xls">A 15 éves és idősebb élettársi kapcsolatban élő népesség családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_03.xls">2.2.3</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_03.xls">A 15 éves és idősebb férfiak családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_04.xls">2.2.4</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_04.xls">A 15 éves és idősebb élettársi kapcsolatban élő férfiak családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_05.xls">2.2.5</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_05.xls">A 15 éves és idősebb nők családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_06.xls">2.2.6</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_06.xls">A 15 éves és idősebb élettársi kapcsolatban élő nők családi állapot és korév szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_07.xls">2.2.7</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_07.xls">A 15 éves és idősebb népesség állampolgárság, családi állapot és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_08.xls">2.2.8</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_08.xls">A 15 éves és idősebb népesség állampolgárság, születési hely, családi állapot és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_09.xls">2.2.9</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_09.xls">A 15 éves és idősebb Magyarországra hazatérő magyar állampolgárok családi állapot, az érkezés éve és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_10.xls">2.2.10</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_10.xls">A 15 éves és idősebb népesség legmagasabb befejezett iskolai végzettség, családi állapot és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_11.xls">2.2.11</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_11.xls">A 15 éves és idősebb élettársi kapcsolatban élő népesség legmagasabb befejezett iskolai végzettség, családi állapot és nemek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_02_12.xls">2.2.12</a></th>
+<td><a href="docs/tablak/demografia/04_02_02_12.xls">A 15 éves és idősebb népesség gazdasági aktivitás, családi állapot és nemek szerint, 2011</a></td>
+</tr>
+<tr class="level2">
+<th>2.3</th>
+<td>Termékenység</td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_01.xls">2.3.1</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_01.xls">A 15 éves és idősebb nők az élveszületett gyermekek száma és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_02.xls">2.3.2</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_02.xls">A 15 éves és idősebb házas nők az élveszületett gyermekek száma és a házasságkötés óta eltelt évek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_03.xls">2.3.3</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_03.xls">A 15 éves és idősebb élettársi kapcsolatban élő nők az élveszületett gyermekek száma és az élettársi kapcsolat kezdete óta eltelt évek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_04.xls">2.3.4</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_04.xls">A 15 éves és idősebb házas nők az élveszületett gyermekek száma és a házasságkötéskori életkor szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_05.xls">2.3.5</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_05.xls">A 15 éves és idősebb élettársi kapcsolatban élő nők az élveszületett gyermekek száma és az élettársi kapcsolat kezdetekori életkor szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_06.xls">2.3.6</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_06.xls">A 15 éves és idősebb nők az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_07.xls">2.3.7</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_07.xls">A 15 éves és idősebb hajadonok az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_08.xls">2.3.8</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_08.xls">A 15 éves és idősebb házas nők az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_09.xls">2.3.9</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_09.xls">A 15 éves és idősebb özvegy nők az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_10.xls">2.3.10</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_10.xls">A 15 éves és idősebb elvált nők az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_11.xls">2.3.11</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_11.xls">A 15 éves és idősebb élettársi kapcsolatban élő nők az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_12.xls">2.3.12</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_12.xls">A 15 éves és idősebb nők az élveszületett gyermekek száma és a legmagasabb befejezett iskolai végzettség szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_13.xls">2.3.13</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_13.xls">A 15 éves és idősebb nők az élveszületett gyermekek száma és gazdasági aktivitás szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_14.xls">2.3.14</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_14.xls">A 15 éves és idősebb nők az élveszületett gyermekek száma és nemzetiséghez tartozás szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_15.xls">2.3.15</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_15.xls">A 15 éves és idősebb nők az élveszületett gyermekek száma és vallás szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_16.xls">2.3.16</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_16.xls">A 15 éves és idősebb férfiak az élveszületett gyermekek száma és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_17.xls">2.3.17</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_17.xls">A 15 éves és idősebb házas férfiak az élveszületett gyermekek száma és a házasságkötés óta eltelt évek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_18.xls">2.3.18</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_18.xls">A 15 éves és idősebb élettársi kapcsolatban élő férfiak az élveszületett gyermekek száma és az élettársi kapcsolat kezdete óta eltelt évek szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_19.xls">2.3.19</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_19.xls">A 15 éves és idősebb házas férfiak az élveszületett gyermekek száma és a házasságkötéskori életkor szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_20.xls">2.3.20</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_20.xls">A 15 éves és idősebb élettársi kapcsolatban élő férfiak az élveszületett gyermekek száma és az élettársi kapcsolat kezdetekori életkor szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_21.xls">2.3.21</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_21.xls">A 15 éves és idősebb férfiak az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_22.xls">2.3.22</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_22.xls">A 15 éves és idősebb nőtlenek az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_23.xls">2.3.23</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_23.xls">A 15 éves és idősebb házas férfiak az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_24.xls">2.3.24</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_24.xls">A 15 éves és idősebb özvegy férfiak az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_25.xls">2.3.25</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_25.xls">A 15 éves és idősebb elvált férfiak az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_26.xls">2.3.26</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_26.xls">A 15 éves és idősebb élettársi kapcsolatban élő férfiak az első gyermek születésekori életkor és korcsoport szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_27.xls">2.3.27</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_27.xls">A 15 éves és idősebb férfiak az élveszületett gyermekek száma és a legmagasabb befejezett iskolai végzettség szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_28.xls">2.3.28</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_28.xls">A 15 éves és idősebb férfiak az élveszületett gyermekek száma és gazdasági aktivitás szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_29.xls">2.3.29</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_29.xls">A 15 éves és idősebb férfiak az élveszületett gyermekek száma és nemzetiséghez tartozás szerint, 2011</a></td>
+</tr>
+<tr>
+<th><a href="docs/tablak/demografia/04_02_03_30.xls">2.3.30</a></th>
+<td><a href="docs/tablak/demografia/04_02_03_30.xls">A 15 éves és idősebb férfiak az élveszületett gyermekek száma és vallás szerint, 2011</a></td>
+</tr>
+</tbody>
+</table></div>  </div>
+</div>
+		</div>
+		<div id="footer">
+			<div class="content">
+				<img id="footer-cimer" src="https://www.ksh.hu/images/nepszamlalas/cimer.png" width="20" height="41" alt="" />
+
+				<ul id="footer-menu">
+<li class="first"><a href="impresszum">Impresszum</a></li><li class="last"><a href="adatvedelmi_tajekoztato">Adatvédelmi&nbsp;tájékoztató</a></li></ul>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

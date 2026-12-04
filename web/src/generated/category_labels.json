@@ -8218,6 +8218,26 @@
    "Vietnám": "Vietnam"
   }
  },
+ "magyarorszag/ksh_census2011_birthplace_timeline": {
+  "country_of_birth": {
+   "Afrika": "Africa",
+   "Amerika": "America",
+   "Ausztria": "Austria",
+   "Ausztrália és Óceánia": "Australia and Oceania",
+   "Egyéb európai ország": "Other European country",
+   "Horvátország": "Croatia",
+   "Ismeretlen": "Unknown",
+   "Külföldön született": "Born abroad",
+   "Magyarország": "Hungary",
+   "Magyarországon született": "Born in Hungary",
+   "Románia": "Romania",
+   "Szerbia": "Serbia",
+   "Szlovákia": "Slovakia",
+   "Szlovénia": "Slovenia",
+   "Ukrajna": "Ukraine",
+   "Ázsia": "Asia"
+  }
+ },
  "magyarorszag/ksh_census2022": {
   "ethnicity": {
    "Bolgár nemzetiségű": "Bulgarian",

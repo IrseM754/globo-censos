@@ -758,3 +758,17 @@ def test_czechia_mother_tongue_2001_2011():
     y01 = d[d["year"] == 2001].set_index("category")["value"]
     assert y01["Český"] == 9707397 and "Maďarský" not in y01.index      # not published separately in 2001
     assert d[(d["year"] == 2011) & (d["category"] == "Ukrajinský")]["value"].iloc[0] == 48250
+
+
+import transform_ksh_hungary_birthplace_timeline as hub  # noqa: E402
+
+
+@pytest.mark.skipif(not (hub.RAW / "04_02_01_18.xls").is_file(), reason="run download_ksh_hungary_birthplace_timeline.py")
+def test_hungary_birthplace_2001_2011():
+    d = _check(_df(hub), [2001, 2011], "magyarorszag/")
+    assert set(d["region_id"]) == {"HU"} and set(d["variable"]) == {"country_of_birth"}
+    tot = d.groupby("year")["value"].sum()
+    assert tot[2001] == 10198315 and tot[2011] == 9937628
+    y11 = d[d["year"] == 2011].set_index("category")["value"]
+    assert y11["Románia"] == 176550 and y11["Magyarország"] == 9544643 and len(y11) == 14
+    assert "Külföld együtt" not in y11.index and sorted(d[d["year"] == 2001]["value"]) == [283951, 9914364]

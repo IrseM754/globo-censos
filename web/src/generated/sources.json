@@ -3109,6 +3109,26 @@
    ]
   },
   {
+   "source_id": "magyarorszag/ksh_census2011_birthplace_timeline",
+   "title": "KSH — Population Census 2011, demographic data: population by place and country of birth, 2001 and 2011 (timeline)",
+   "downloaded": "2026-12-04",
+   "licence": "https://www.ksh.hu/copyright_eng (HCSO terms of use: content of ksh.hu, including tables, is published under Creative Commons Attribution 4.0 International, CC BY 4.0; source to cite: \"Source: HCSO / ksh.hu\"). Small files, versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2001",
+    "2011"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "magyarorszag/ksh_census2022",
    "title": "KSH — Population Census 2022 (Népszámlálás 2022): settlement data on ethnicity, mother tongue, language used with family/friends and religion (Hungarian Central Statistical Office)",
    "downloaded": "2026-11-19",
