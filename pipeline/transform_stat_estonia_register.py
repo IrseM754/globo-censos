@@ -94,8 +94,9 @@ def clean(s) -> str:
     return " ".join(str(s).split()).lstrip(".").strip()
 
 
-def load(lang: str, table: str = TABLE) -> dict:
-    return json.loads((RAW / f"{table}.{lang}.json").read_text(encoding="utf-8-sig"))
+def load(lang: str, table: str | None = None) -> dict:
+    # TABLE is read at call time: the timeline transform points it at the closed series RV0222
+    return json.loads((RAW / f"{table or TABLE}.{lang}.json").read_text(encoding="utf-8-sig"))
 
 
 def ordered(js: dict, dim: str) -> list[str]:

@@ -1,11 +1,13 @@
-# Statistics Estonia — population register statistics, older years (RV0222U, RV068, RV069U)
+# Statistics Estonia — population register statistics, older years (RV0222U, RV068, RV069U, RV0222)
 
 - **Tables**: as in `../stat_register/SOURCE.md` (RV0222U ethnic nationality by county, RV068 citizenship by place of
   residence, RV069U country of birth by county). RV066 (citizenship by country) starts in 2022 and is not used.
+  RV0222 = ethnic nationality by county, 1 January 2012-2017 (closed series, counties before the 2017 reform): only
+  its whole-country row is used.
 - **API**: Statistics Estonia PxWeb, https://andmed.stat.ee/api/v1/{lang}/stat/<table>; English (`en`) and Estonian (`et`).
-- **Years**: 2021 (population on 1 January, compiled from the population register). The tables start in 2018,
-  after the 2017 administrative reform: every year is in today's counties and municipalities.
-- **Download date**: 2026-12-01
+- **Years**: 2016, 2021 (population on 1 January, compiled from the population register). RV0222U, RV068 and
+  RV069U start in 2018, after the 2017 administrative reform: their years are in today's counties and municipalities.
+- **Download date**: 2026-12-04
 - **Licence**: Creative Commons BY-SA 4.0 (statement on https://andmed.stat.ee/en/stat). Source cited as: Statistics
   Estonia, population statistics. Raw files versioned.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
@@ -22,3 +24,7 @@
   - `<year>/RV069U.en.json` — https://andmed.stat.ee/api/v1/en/stat/RV069U (POST, json-stat2) (5032 bytes, SHA-256 865a72ef04577fae57b38f5e7c43cece0e4683849364e0f7c23e9afa0004315e)
   - `<year>/RV069U.meta.et.json` — https://andmed.stat.ee/api/v1/et/stat/RV069U (1757 bytes, SHA-256 e1769eee77b1bd2e06f0fc089971e11f5671f0c1d53fd8b81736a654b882a49a)
   - `<year>/RV069U.et.json` — https://andmed.stat.ee/api/v1/et/stat/RV069U (POST, json-stat2) (5018 bytes, SHA-256 de4086f4ace88e0f49e75ad2c18beb6ae1e057fca09db823341ec845409fa5e6)
+  - `<year>/RV0222.meta.en.json` — https://andmed.stat.ee/api/v1/en/stat/RV0222 (1277 bytes, SHA-256 fdbbc78edf28af08d6556e3199c495220faee02e256582d3177fa62a50680529)
+  - `<year>/RV0222.en.json` — https://andmed.stat.ee/api/v1/en/stat/RV0222 (POST, json-stat2) (2907 bytes, SHA-256 cee66c6d17518e4841bd281942862106d4449f6f210361e5353cc2fb9f8426a4)
+  - `<year>/RV0222.meta.et.json` — https://andmed.stat.ee/api/v1/et/stat/RV0222 (1282 bytes, SHA-256 41d7c341fd5902149d8d211b3af2e16de1e35813e2fb2b41d66f802015655a4d)
+  - `<year>/RV0222.et.json` — https://andmed.stat.ee/api/v1/et/stat/RV0222 (POST, json-stat2) (2906 bytes, SHA-256 77f6d98aa3fd6e78788a022f7b4480919080d14eea7349e2bb8cac8c04294ff4)

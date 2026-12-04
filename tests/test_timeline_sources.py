@@ -105,8 +105,11 @@ def test_finland():
 @pytest.mark.skipif(not (ee.RAW / "2021").is_dir(), reason="run download_stat_estonia_register_timeline.py")
 def test_estonia():
     df, _ = ee.transform()
-    d = _check(df, [2021], "estonia/")
+    d = _check(df, [2016, 2021], "estonia/")
     assert "citizenship_country" not in set(d["variable"])                 # RV066 starts in 2022
+    old = d[d["year"] == 2016]                                             # closed table RV0222: whole country only
+    assert set(old["variable"]) == {"ethnicity"} and set(old["region_id"]) == {"EE", "EE00"}
+    assert old.loc[old["region_id"] == "EE", "value"].sum() == 1315944
     assert d[(d["level"] == "county") & (d["variable"] == "ethnicity")]["region_id"].nunique() == 15
 
 

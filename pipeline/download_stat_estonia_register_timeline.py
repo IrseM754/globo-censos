@@ -4,7 +4,8 @@ r"""Download older years of Estonia's population register statistics (Statistics
 Same tables and selection as download_stat_estonia_register.py (newest year), for the years of config/timeline.yaml
 that each table publishes. RV0222U, RV068 and RV069U start in 2018 (after the 2017 administrative reform, in today's
 counties and municipalities), so only 2021 qualifies; RV066 (citizenship by country) starts in 2022 and is left out.
-Older tables use the pre-2017 municipalities and counties and are not used (never split figures).
+RV0222 is the closed series of RV0222U for 2012-2017, on the counties before the 2017 reform: it gives 2016, of which
+the transform uses only the whole-country row (never split or regrouped figures).
 
 Licence CC BY-SA 4.0: raw files versioned.
 
@@ -26,13 +27,15 @@ import download_stat_estonia_register as base  # noqa: E402
 
 OUT = schema.RAW_DIR / "estonia" / "stat_register_timeline"
 
-SOURCE_MD = """# Statistics Estonia — population register statistics, older years (RV0222U, RV068, RV069U)
+SOURCE_MD = """# Statistics Estonia — population register statistics, older years (RV0222U, RV068, RV069U, RV0222)
 
 - **Tables**: as in `../stat_register/SOURCE.md` (RV0222U ethnic nationality by county, RV068 citizenship by place of
   residence, RV069U country of birth by county). RV066 (citizenship by country) starts in 2022 and is not used.
+  RV0222 = ethnic nationality by county, 1 January 2012-2017 (closed series, counties before the 2017 reform): only
+  its whole-country row is used.
 - **API**: Statistics Estonia PxWeb, {api}; English (`en`) and Estonian (`et`).
-- **Years**: {years} (population on 1 January, compiled from the population register). The tables start in 2018,
-  after the 2017 administrative reform: every year is in today's counties and municipalities.
+- **Years**: {years} (population on 1 January, compiled from the population register). RV0222U, RV068 and
+  RV069U start in 2018, after the 2017 administrative reform: their years are in today's counties and municipalities.
 - **Download date**: {date}
 - **Licence**: Creative Commons BY-SA 4.0 (statement on https://andmed.stat.ee/en/stat). Source cited as: Statistics
   Estonia, population statistics. Raw files versioned.
@@ -40,7 +43,9 @@ SOURCE_MD = """# Statistics Estonia — population register statistics, older ye
 - **Files**:
 {files}
 """
-TABLES = ["RV0222U", "RV068", "RV069U"]
+# RV0222 = the closed series of RV0222U (ethnic nationality by county, 2012-2017, on the counties before the
+# administrative reform of October 2017): gives the timeline year 2016, which RV0222U (from 2018) does not have
+TABLES = ["RV0222U", "RV068", "RV069U", "RV0222"]
 
 
 def main() -> int:
