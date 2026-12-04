@@ -269,6 +269,20 @@
    "unranked": []
   }
  },
+ "cesko/czso_census2011_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "státní občanství České republiky"
+   ],
+   "neutral": [
+    "dvojí občanství",
+    "nezjištěno"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "cesko/czso_cizinci": {
   "foreign_citizenship_country": {
    "foreign_only": true,

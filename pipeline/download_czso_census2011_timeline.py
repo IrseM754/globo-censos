@@ -74,7 +74,9 @@ SOURCE_MD = """# ČSÚ — Population and Housing Census 2011 (SLDB 2011), open 
   byty a domácnosti podle Sčítání lidu, domů a bytů 2011", https://csu.gov.cz/produkty/07000-12-n_2012-02 … -15):
   population by age and by nationality, mother tongue, religion, education and citizenship; block "1. Muži a ženy
   celkem", column "Obyvatelstvo celkem". Used for the mother tongue (26 languages and sign language listed under
-  "z toho", persons with two mother tongues, not stated).
+  "z toho", persons with two mother tongues, not stated) and for the citizenship by country (Czech Republic, the
+  other EU countries, the countries listed under each group of other countries, dual citizenship, stateless, not
+  stated).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84). Transform:
   `pipeline/transform_czso_census2011_timeline.py`.
 - **Files** (SHA-256):

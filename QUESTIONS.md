@@ -1139,3 +1139,11 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** Descargas tú a mano desde el navegador (statbank.hagstova.fo → Population → IB01041 e IB01051, sexo y edad «Total», todos los países, meses 2000M01, 2001M01, 2006M01, 2011M01, 2016M01, 2021M01, formato JSON-stat2) a `data/raw/faroe/hagstova_register_timeline/<año>/<tabla>.json`; el pipeline solo lee esos ficheros (sin versionar) y escribo el transform.
 - **C)** Escribir a Hagstova preguntando por el bloqueo y la licencia (borrador en `docs/permission-requests/`, lo envías tú; Fase 7).
 **Recomendación**: A ahora (puede ser un bloqueo temporal), y B si en unos días sigue igual. Marca además cuál es el mes preferido para «2000»: enero de 2000 (como Islandia, recomendado) o diciembre de 2000.
+
+## Q134 — Chequia 2011, nacionalidad a nivel país: ¿censo (Tab. 614) o Eurostat? (no bloquea) · ABIERTA · 2026-12-04
+**Contexto**: la Tab. 614 del censo checo de 2011 da la ciudadanía por país (unos 140 países, doble ciudadanía, apátridas, no consta) para cada kraj; ya está añadida a la línea temporal en kraje y regiones NUTS 2. A nivel país, el modo de nacionalidad ya tiene en 2011 la cifra de Eurostat (`migr_pop1ctz`, 1-1-2011, grupos amplios) y un modo solo admite una fuente por región y año.
+**Opciones**:
+- **A (aplicada)**: el país mantiene Eurostat 1-1-2011; el censo solo se muestra en kraje y NUTS 2 (la suma nacional del censo, 10 436 560, se comprueba pero no se escribe).
+- **B)** En el país, sustituir la cifra de Eurostat de 2011 por la suma de los 14 kraje del censo (26-3-2011), con el detalle por país; Eurostat se oculta solo para Chequia 2011.
+**Recomendación**: B (mismo origen y mismas categorías que las regiones, más detalle), pero implica ocultar una fuente para un país y año, así que lo dejo a tu decisión.
+

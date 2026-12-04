@@ -474,6 +474,7 @@
    "url": "https://csu.gov.cz/otevrena_data_pro_vysledky_scitani_lidu_domu_a_bytu_2011_sldb_2011",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship_country",
     "culture/ethnicity",
     "language/mother_tongue",
     "religion/religion"
