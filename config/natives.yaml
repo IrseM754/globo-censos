@@ -494,6 +494,15 @@ sources:
   switzerland/bfs_statpop_timeline:   # older years for the timeline (Q84), same names
     country_of_birth: {native: ["In Switzerland"]}
     citizenship_country: {native: ["Switzerland"]}
+  romania/ins_census2011_timeline:   # 2011 census, volume I tables 8 and 9 (timeline, Q135)
+    place_of_birth:
+      native:
+        - "LOCALITATEA DE RECENZARE"
+        - "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Municipii si orase"
+        - "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Comune"
+        - "ALT JUDET: Municipii si orase"
+        - "ALT JUDET: Comune"
+    country_of_birth: {native: ["ROMANIA"]}
   romania/ins_census2021:
     place_of_birth:
       native:

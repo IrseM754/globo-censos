@@ -376,11 +376,20 @@ def test_poland_census2011():
 import transform_ins_romania_census2011_timeline as ro  # noqa: E402
 
 
-@pytest.mark.skipif(not (ro.RAW / "sR_Tab_8.xls").is_file(), reason="run download_ins_romania_census2011_timeline.py")
+@pytest.mark.skipif(not all((ro.RAW / f).is_file() for f in ("sR_Tab_8.xls", ro.PLACE_FILE, ro.BIRTH_FILE)), reason="run download_ins_romania_census2011_timeline.py")
 def test_romania_census2011():
     df, labels = ro.transform()
     d = _check(df, [2011], "romania/")
-    assert d.groupby("variable")["region_id"].nunique().eq(51).all()     # country + 42 counties + 8 NUTS 2
+    regions = d.groupby("variable")["region_id"].nunique()
+    assert regions.pop("country_of_birth") == 1 and regions.eq(51).all()   # country + 42 counties + 8 NUTS 2
+    birth = d[d["variable"] == "country_of_birth"].set_index("category")["value"]
+    assert set(d.loc[d["variable"] == "country_of_birth", "region_id"]) == {"RO"} and len(birth) == 23
+    assert birth.sum() == 20121641 and birth["ROMANIA"] == 19971077 and birth["REPUBLICA MOLDOVA"] == 37370
+    assert labels["country_of_birth"]["REGATUL UNIT AL MARII BRITANII SI IRLANDEI DE NORD"] == "United Kingdom"
+    place = d[d["variable"] == "place_of_birth"]
+    ro0 = place[place["region_id"] == "RO"].set_index("category")["value"]
+    assert ro0["ALTA TARA"] == 150564 == birth.sum() - birth["ROMANIA"] and ro0["LOCALITATEA DE RECENZARE"] == 13880944
+    assert place[place["level"] == "NUTS3"]["value"].sum() == 20121641 == place[place["level"] == "NUTS2"]["value"].sum()
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "RO124")].set_index("category")["share"]
     assert eth.idxmax() == "Maghiari"                                    # Harghita
     assert labels["ethnicity"]["Romani"] == "Romanians" and "Romano-catolica" in labels["religion"]

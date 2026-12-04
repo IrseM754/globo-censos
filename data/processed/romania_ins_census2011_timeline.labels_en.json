@@ -1,4 +1,29 @@
 {
+ "country_of_birth": {
+  "ALTE TARI DIN EUROPA": "Other European countries",
+  "BULGARIA": "Bulgaria",
+  "CHINA": "China",
+  "FEDERATIA RUSA": "Russian Federation",
+  "FRANTA": "France",
+  "GERMANIA": "Germany",
+  "GRECIA": "Greece",
+  "IRAK": "Iraq",
+  "IRAN": "Iran",
+  "ISRAEL": "Israel",
+  "ITALIA": "Italy",
+  "REGATUL UNIT AL MARII BRITANII SI IRLANDEI DE NORD": "United Kingdom",
+  "REPUBLICA MOLDOVA": "Republic of Moldova",
+  "ROMANIA": "Romania",
+  "SERBIA": "Serbia",
+  "SIRIA": "Syria",
+  "SPANIA": "Spain",
+  "STATELE UNITE ALE AMERICII": "United States",
+  "TARI DIN ALTE CONTINENTE": "Countries of other continents",
+  "TUNISIA": "Tunisia",
+  "TURCIA": "Turkey",
+  "UCRAINA": "Ukraine",
+  "UNGARIA": "Hungary"
+ },
  "ethnicity": {
   "Alta etnie": "Other ethnicity",
   "Armeni": "Armenians",
@@ -49,6 +74,14 @@
   "Tatara": "Tatar",
   "Turca": "Turkish",
   "Ucraineana": "Ukrainian"
+ },
+ "place_of_birth": {
+  "ALT JUDET: Comune": "Another county: communes",
+  "ALT JUDET: Municipii si orase": "Another county: municipalities and towns",
+  "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Comune": "Another locality in the county of enumeration: communes",
+  "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Municipii si orase": "Another locality in the county of enumeration: municipalities and towns",
+  "ALTA TARA": "Another country",
+  "LOCALITATEA DE RECENZARE": "Locality of enumeration"
  },
  "religion": {
   "Adventista de ziua a saptea": "Seventh-day Adventist",

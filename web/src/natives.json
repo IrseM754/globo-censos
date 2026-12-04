@@ -2387,6 +2387,30 @@
    "unranked": []
   }
  },
+ "romania/ins_census2011_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "ROMANIA"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "place_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "LOCALITATEA DE RECENZARE",
+    "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Municipii si orase",
+    "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Comune",
+    "ALT JUDET: Municipii si orase",
+    "ALT JUDET: Comune"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,

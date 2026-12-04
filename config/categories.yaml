@@ -61685,6 +61685,76 @@ romania/ins_census2002_timeline:
     original: Ucraineni
     status: ok
 romania/ins_census2011_timeline:
+  country_of_birth:
+  - en: Other European countries
+    original: ALTE TARI DIN EUROPA
+    status: ok
+  - en: Bulgaria
+    original: BULGARIA
+    status: ok
+  - en: China
+    original: CHINA
+    status: ok
+  - en: Russian Federation
+    original: FEDERATIA RUSA
+    status: ok
+  - en: France
+    original: FRANTA
+    status: ok
+  - en: Germany
+    original: GERMANIA
+    status: ok
+  - en: Greece
+    original: GRECIA
+    status: ok
+  - en: Iraq
+    original: IRAK
+    status: ok
+  - en: Iran
+    original: IRAN
+    status: ok
+  - en: Israel
+    original: ISRAEL
+    status: ok
+  - en: Italy
+    original: ITALIA
+    status: ok
+  - en: United Kingdom
+    original: REGATUL UNIT AL MARII BRITANII SI IRLANDEI DE NORD
+    status: ok
+  - en: Republic of Moldova
+    original: REPUBLICA MOLDOVA
+    status: ok
+  - en: Romania
+    original: ROMANIA
+    status: ok
+  - en: Serbia
+    original: SERBIA
+    status: ok
+  - en: Syria
+    original: SIRIA
+    status: ok
+  - en: Spain
+    original: SPANIA
+    status: ok
+  - en: United States
+    original: STATELE UNITE ALE AMERICII
+    status: ok
+  - en: Countries of other continents
+    original: TARI DIN ALTE CONTINENTE
+    status: ok
+  - en: Tunisia
+    original: TUNISIA
+    status: ok
+  - en: Turkey
+    original: TURCIA
+    status: ok
+  - en: Ukraine
+    original: UCRAINA
+    status: ok
+  - en: Hungary
+    original: UNGARIA
+    status: ok
   ethnicity:
   - en: Other ethnicity
     original: Alta etnie
@@ -61827,6 +61897,25 @@ romania/ins_census2011_timeline:
     status: ok
   - en: Ukrainian
     original: Ucraineana
+    status: ok
+  place_of_birth:
+  - en: 'Another county: communes'
+    original: 'ALT JUDET: Comune'
+    status: ok
+  - en: 'Another county: municipalities and towns'
+    original: 'ALT JUDET: Municipii si orase'
+    status: ok
+  - en: 'Another locality in the county of enumeration: communes'
+    original: 'ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Comune'
+    status: ok
+  - en: 'Another locality in the county of enumeration: municipalities and towns'
+    original: 'ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Municipii si orase'
+    status: ok
+  - en: Another country
+    original: ALTA TARA
+    status: ok
+  - en: Locality of enumeration
+    original: LOCALITATEA DE RECENZARE
     status: ok
   religion:
   - en: Seventh-day Adventist
