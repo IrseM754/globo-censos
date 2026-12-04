@@ -2318,12 +2318,13 @@
   {
    "source_id": "hrvatska/dzs_census2011_timeline",
    "title": "DZS — Census of Population, Households and Dwellings 2011: ethnicity, religion, citizenship, mother tongue",
-   "downloaded": "2026-12-01",
+   "downloaded": "2026-12-04",
    "licence": "DZS asks users to state the source (as ../dzs_census2021/SOURCE.md). Source: Croatian Bureau of Statistics (DZS), Census 2011.",
    "reference": "31 March 2011.",
    "raw_versioned": true,
    "variables": [
     "culture/citizenship",
+    "culture/country_of_birth",
     "culture/ethnicity",
     "language/mother_tongue",
     "religion/religion"

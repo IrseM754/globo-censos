@@ -489,6 +489,7 @@ sources:
     citizenship: {native: ["Hrvatsko, svega"]}
   hrvatska/dzs_census2011_timeline:   # census 2011 by county (timeline, Q84)
     citizenship: {native: ["Hrvatsko, svega"]}
+    country_of_birth: {native: ["Rođeni u Republici Hrvatskoj, svega"]}
   crna_gora/monstat_census2011_timeline:   # 2011 census (timeline, Q84)
     citizenship: {native: ["Državljani Crne Gore"]}
   crna_gora/monstat_census2023:

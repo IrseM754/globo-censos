@@ -299,6 +299,8 @@ def test_croatia_census2011():
     cit = set(d.loc[d["variable"] == "citizenship", "category"])
     assert "Hrvatsko, svega" in cit and not any(c.lower().startswith("od toga") for c in cit)
     assert labels["ethnicity"]["Hrvati"] == "Croats"
+    birth = d[(d["variable"] == "country_of_birth") & (d["region_id"] == "HR")].set_index("category")["value"]
+    assert birth.sum() == 4284889 and birth["Rođeni u Republici Hrvatskoj, svega"] == 3692499 and len(birth) == 9
 
 
 @pytest.mark.skipif(not (hu.RAW / "WBS003_EG_2001.json").is_file(), reason="run download_ksh_hungary_timeline.py")

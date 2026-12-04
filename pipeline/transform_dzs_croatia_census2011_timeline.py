@@ -5,6 +5,7 @@ Reads   data/raw/hrvatska/dzs_census2011_timeline/{h,e}<table>_RH.html
 Writes  data/processed/hrvatska_dzs_census2011_timeline.csv and the .labels_en.json sidecar
 
 Same tables, variables and rules as transform_dzs_croatia.py (2021): ethnicity, religion, citizenship, mother tongue,
+plus country of birth from table 16 (place of birth and sex; see birth()),
 for the Republic of Croatia (NUTS 0) and the 21 counties (NUTS 3, unchanged since 1997; matched by name as in the
 2021 transform). The header of each HTML table is rebuilt from its cells (colspan/rowspan): each category is a leaf
 column; a leaf named "svega" (all) takes its group's name ("Hrvatsko, svega", as in 2021), and "Od toga: …" columns
@@ -33,6 +34,8 @@ LABELS_OUT = schema.PROCESSED_DIR / "hrvatska_dzs_census2011_timeline.labels_en.
 YEAR = 2011
 TABLES = {"01_01_04": ("culture", "ethnicity"), "01_01_10": ("religion", "religion"),
           "01_01_06": ("culture", "citizenship"), "01_01_08": ("language", "mother_tongue")}
+# table 16, population by place of birth and sex (Republic and counties on its first page)
+BIRTH_TABLE, BIRTH = "01_01_25", ("culture", "country_of_birth")
 
 
 def text(cell: str) -> str:
@@ -80,6 +83,38 @@ def num(v: str) -> int:
     return 0 if v in ("-", "") else int(v.replace(".", ""))
 
 
+def birth(codes: dict) -> tuple[list[dict], dict]:
+    """Table 16: born in the Republic of Croatia (its "svega" column; the columns by place within Croatia are its
+    breakdown and are left out), the countries of the "born abroad" group (its "svega" is checked against their
+    sum and is not a category) and "Nepoznato" (unknown). Rows of both sexes ("sv.")."""
+    cols, data = parse(RAW / f"h{BIRTH_TABLE}_RH.html")
+    cols_en, _ = parse(RAW / f"e{BIRTH_TABLE}_RH.html")
+    groups = [j for j, c in enumerate(cols) if c.endswith(", svega")]
+    if len(cols) != len(cols_en) or len(groups) != 2 or groups[0] != 3 or cols[1] != "Spol" or cols[-1] != "Nepoznato":
+        raise ValueError(f"{BIRTH_TABLE}: unexpected header {cols}")
+    home, abroad = groups
+    countries = list(range(abroad + 1, len(cols) - 1))
+    keep = [home] + countries + [len(cols) - 1]
+    rows, seen, name = [], set(), ""
+    for r in data:
+        name = r[0] or name
+        if r[1] != "sv.":
+            continue
+        rid, level = ("HR", "NUTS0") if name == "Republika Hrvatska" else (codes[base.norm(name)], "NUTS3")
+        total = num(r[2])
+        vals = {cols[j]: num(r[j]) for j in keep}
+        if sum(num(r[j]) for j in countries) != num(r[abroad]) or sum(vals.values()) != total:
+            raise ValueError(f"{BIRTH_TABLE} {name}: categories {sum(vals.values())} != total {total}")
+        seen.add(rid)
+        rows += [dict(region_id=rid, level=level, boundary_version=base.VERSION, year=YEAR, layer=BIRTH[0],
+                      variable=BIRTH[1], category=c, value=v, share=v / total, source_id=SOURCE_ID)
+                 for c, v in vals.items() if v]
+    if len(seen) != 22:
+        raise ValueError(f"{BIRTH_TABLE}: {len(seen)} regions (expected HR + 21 counties)")
+    print(BIRTH_TABLE, BIRTH[1], len(keep), "categories")
+    return rows, {cols[j]: cols_en[j] for j in keep}
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     codes = base.county_codes()
     rows, labels = [], {}
@@ -107,9 +142,11 @@ def transform() -> tuple[pd.DataFrame, dict]:
         if len(seen) != 22:
             raise ValueError(f"{t}: {len(seen)} regions (expected HR + 21 counties)")
         print(t, variable, len(keep), "categories")
+    birth_rows, labels[BIRTH[1]] = birth(codes)
+    rows += birth_rows
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
     have = {(r["variable"], r["region_id"]) for r in rows}
-    for layer, variable in TABLES.values():
+    for layer, variable in [*TABLES.values(), BIRTH]:
         for level in ("NUTS0", "NUTS3"):
             rows += [dict(region_id=rid, level=level, boundary_version=base.VERSION, year=YEAR, layer=layer,
                           variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,

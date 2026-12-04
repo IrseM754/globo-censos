@@ -27,9 +27,14 @@ OUT = schema.RAW_DIR / "hrvatska" / "dzs_census2011_timeline"
 BASE = "https://web.dzs.hr/{lang}/censuses/census2011/results/htm/{folder}/{page}"
 TABLES = ["01_01_04", "01_01_10", "01_01_06", "01_01_08"]
 EDITIONS = {"Hrv": ("H", "h"), "Eng": ("e", "e")}   # language -> (folder prefix, page prefix)
+# table 16 "Population by place of birth and sex": its first page holds the Republic and the 21 counties (the
+# towns and municipalities are on one page per county, not used); saved with the same file-name pattern
+BIRTH = "01_01_25"
+BIRTH_PAGES = {"Hrv": ("H01_01_25/H01_01_25.html", "h01_01_25_RH.html"),
+               "Eng": ("e01_01_25/E01_01_25.html", "e01_01_25_RH.html")}
 
 SOURCE_MD = """# DZS — Census of Population, Households and Dwellings 2011: ethnicity, religion, citizenship, mother tongue
-by county (Croatian Bureau of Statistics)
+and place of birth by county (Croatian Bureau of Statistics)
 
 - **Pages**: {pages}
   (tables "… by towns/municipalities, 2011 census", page of the Republic of Croatia and its counties; listed on
@@ -48,13 +53,15 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     files, pages = [], []
     for lang, (folder, page) in EDITIONS.items():
-        for t in TABLES:
-            url = BASE.format(lang=lang, folder=f"{folder}{t}", page=f"{page}{t}_RH.html")
+        targets = [(BASE.format(lang=lang, folder=f"{folder}{t}", page=f"{page}{t}_RH.html"), f"{page}{t}_RH.html")
+                   for t in TABLES]
+        targets.append((BASE.format(lang=lang, folder=BIRTH_PAGES[lang][0].split("/")[0],
+                                    page=BIRTH_PAGES[lang][0].split("/")[1]), BIRTH_PAGES[lang][1]))
+        for url, name in targets:
             r = requests.get(url, timeout=120)
             r.raise_for_status()
             if b"<table" not in r.content:
                 raise ValueError(f"{url}: no table")
-            name = f"{page}{t}_RH.html"
             (OUT / name).write_bytes(r.content)
             files.append(f"  - `{name}` ({len(r.content)} bytes) — {hashlib.sha256(r.content).hexdigest()}")
             pages.append(url)

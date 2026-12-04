@@ -40072,6 +40072,34 @@ hrvatska/dzs_census2011_timeline:
   - en: Foreign
     original: Strano
     status: ok
+  country_of_birth:
+  - en: Bosnia and Herzegovina
+    original: Bosna i Hercegovina
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Macedonia
+    original: Makedonija
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Germany
+    original: Njemačka
+    status: ok
+  - en: Born in the Republic of Croatia, All
+    original: Rođeni u Republici Hrvatskoj, svega
+    status: ok
+  - en: Slovenia
+    original: Slovenija
+    status: ok
+  - en: Serbia
+    original: Srbija
+    status: ok
+  - en: Other countries
+    original: ostale zemlje
+    status: ok
   ethnicity:
   - en: Albanians
     original: Albanci
