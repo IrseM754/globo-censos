@@ -1741,3 +1741,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada (`git commit --only`).
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-04 01:34 → 01:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde el 2026-12-03 23:08; Q126–Q133 siguen ABIERTAS). Siguen sin aparecer `data/raw/belgique/` para la nacionalidad actual (Q63; solo está `statbel_origin2000_timeline`) ni `ZENSUS_TOKEN` (Q75).
+- **Otra sesión trabajando a la vez** (commits `f47a0ab` Suiza/Feroe 01:14 y `c459e13` Dinamarca 01:22; cambios ya en el índice, tocados entre las 01:26 y las 01:33): Irlanda 2006, nacionalidad y lugar de nacimiento del Estado (`pipeline/download_`/`transform_cso_ireland_census_timeline.py`, `data/raw/eire/cso_census_timeline/C1315.json` y `C1317.json`, `data/processed/eire_cso_census_timeline.parquet`, `tests/test_census_timeline_ie_at_ch.py`, `config/categories.yaml`, `web/src/palette.json`, `web/src/generated/sources.json` y su línea de PROGRESS.md). No se tocan, no se terminan ni se incluyen en el commit: como su línea de PROGRESS.md estaba ya en el índice, esta entrada se confirmó sobre la versión de `HEAD` (commit hecho con un índice temporal) y después se añadió también a la copia de trabajo.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** por los mismos motivos que a las 23:04: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
