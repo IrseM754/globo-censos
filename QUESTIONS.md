@@ -1161,3 +1161,7 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** Dejar el país sin dato en 2002.
 **Recomendación**: A.
 
+## Q137 — Italia 2001, país de nacimiento: la biblioteca digital del ISTAT responde 403 (no bloquea) · ABIERTA · 2026-12-04
+**Contexto**: Italia no tiene país de nacimiento antes de 2006. El almacén DaWinci del censo de 2001 sigue fuera de servicio (Q102.4) y el fascículo nacional del censo («Struttura demografica e familiare della popolazione residente», https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop2001/) responde **403** a la descarga automática. No se ha esquivado el bloqueo ni se ha comprobado si el fascículo trae la tabla por país de nacimiento.
+**Opciones**: A (aplicada) dejar Italia sin país de nacimiento en 2000–2005; B) que el usuario descargue a mano el PDF del fascículo nacional en `data/raw/italia/istat_census2001_birthplace_timeline/` y se mira si trae la tabla; C) pedir la tabla al ISTAT (Fase 7).
+**Recomendación**: B si apetece (5 minutos); si no, A.
