@@ -1,0 +1,22 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,ქართველი,3661173.0,0.8375028451104704,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,აფხაზი,3527.0,0.00080681042242599,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,ოსი,38028.0,0.008699003896800553,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,სომეხი,248929.0,0.05694315612250617,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,რუსი,67671.0,0.015479917237309092,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,აზერბაიჯანელი,284761.0,0.06513981930832076,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,ბერძენი,15166.0,0.0034692619411716935,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,უკრაინელი,7039.0,0.001610189555842513,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,ქისტი,7110.0,0.0016264309904873231,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,იეზიდი,18329.0,0.004192806416967953,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,culture,ethnicity,Other ethnicities (not listed separately),19802.0,0.004529758997697605,georgia/geostat_census2002_timeline
+GE12,NUTS0,GEADM2024,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE48,NUTS0,GEADM2024,2002,culture,ethnicity,no data,,,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,მართლმადიდებელი,3666233.0,0.8386603332696638,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,კათოლიკური,34727.0,0.007943891562117196,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,სომხურ-გრიგორიანული,171139.0,0.039148491319410686,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,იუდეური,3541.0,0.0008100129588348257,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,მაჰმადიანური,433784.0,0.09922921811217342,georgia/geostat_census2002_timeline
+GE,NUTS0,GEADM2024,2002,religion,religion,სხვა სარწმუნოება,62111.0,0.014208052777800018,georgia/geostat_census2002_timeline
+GE12,NUTS0,GEADM2024,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline
+GE48,NUTS0,GEADM2024,2002,religion,religion,no data,,,georgia/geostat_census2002_timeline

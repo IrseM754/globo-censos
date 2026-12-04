@@ -1154,3 +1154,10 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** Descargas tú a mano los dos ficheros desde el navegador y los dejas en `data/raw/romania/ins_census2011_timeline/`; el siguiente turno los transforma (licencia no clara: no se versionan, como el resto de esa fuente).
 **Recomendación**: B si te abre la página; si no, A.
 
+## Q136 — Georgia 2002 a nivel país: la cifra impresa incluye las partes censadas de Abjasia y Osetia del Sur (no bloquea) · ABIERTA · 2026-12-04
+**Contexto**: el censo de 2002 imprime la fila «Georgia» (4 371 535 personas) en las tablas de etnia y religión; hasta ahora solo se mostraban regiones y municipios y el país quedaba sin dato en 2002. Esa fila cubre todo el territorio censado en 2002, que incluye, además de las once regiones que hoy se dibujan como «Georgia», el desfiladero de Kodori (Abjasia), el distrito de Akhalgori y las aldeas del Liakhvi (antigua Osetia del Sur). No hay cifra oficial sin esas partes para todas las categorías.
+**Opciones**:
+- **A (aplicada)**: mostrar en el país la cifra impresa tal cual, con la aclaración en el panel (mismo criterio que tu respuesta a Q131.1 para 1989); Abjasia y la región de Tsjinvali siguen en «no data».
+- **B)** Dejar el país sin dato en 2002.
+**Recomendación**: A.
+

@@ -34,9 +34,17 @@ Geography (only units identical to today's, never split):
 Checks: every region row is the sum of its district rows (all columns), Georgia is the sum of the regions and of
 the Kodori gorge, and the religion table gives the same region totals as the ethnicity table.
 
+Country: the printed row of Georgia of tables #22 and #29 -> "GE" at level NUTS0 on GEADM2024 (drawn at the
+Countries level), as for the 2014 census. It is the whole territory enumerated in 2002: besides the eleven regions
+drawn as "GE" today it includes the parts of Abkhazia and of the former South Ossetian oblast that were enumerated
+(Kodori gorge, Akhalgori district, the Liakhvi villages); the figure is shown as published and the panel says so
+(note.geostat2002). Abkhazia and the Tskhinvali region stay "no data" at that level. These rows go to
+georgia_geostat_census2002_timeline_country.csv (their "no data" rows would repeat the keys of the region level).
+
 Year 2002 (census of 17-24 January 2002).
 
-Writes <out-dir>/georgia_geostat_census2002_timeline.csv and georgia_geostat_census2002_timeline.labels_en.json
+Writes <out-dir>/georgia_geostat_census2002_timeline.csv, georgia_geostat_census2002_timeline_country.csv and the
+.labels_en.json sidecar of each
 (default out-dir: data/processed).
 
 Usage:  .venv\\Scripts\\python.exe pipeline/transform_geostat_georgia_census2002_timeline.py [--out-dir DIR]
@@ -182,6 +190,14 @@ def emit(out: list[dict], rid: str, level: str, layer: str, variable: str, cats:
     out += [row(rid, level, bv, layer, variable, c, float(v), v / total) for c, v in items]
 
 
+def emit_country(out: list[dict], layer: str, variable: str, cats: list[str], vals: list[int]) -> None:
+    """The printed row of Georgia -> "GE" (NUTS0, GEADM2024); the regions not drawn there stay "no data"."""
+    out += [row(tbr.COUNTRY_ID, tbr.COUNTRY_LEVEL, tbr.COUNTRY_VERSION, layer, variable, c, float(v), v / vals[0])
+            for c, v in zip(cats, vals[1:]) if v > 0]
+    out += [row(code, tbr.COUNTRY_LEVEL, tbr.COUNTRY_VERSION, layer, variable, schema.NO_DATA_CATEGORY, None, None)
+            for code in sorted(tbr.NOT_ENUMERATED)]
+
+
 def no_data(out: list[dict], rid: str, level: str, layer: str, variable: str) -> None:
     bv = tbr.BOUNDARY_VERSION if level == REG else tbm.BOUNDARY_VERSION
     out.append(row(rid, level, bv, layer, variable, schema.NO_DATA_CATEGORY, None, None))
@@ -228,6 +244,9 @@ def ethnicity(lines: list[str]) -> tuple[list[dict], dict[str, int]]:
     close()
     if region_sum != country or country[0] != GEORGIA_TOTAL:
         raise ValueError(f"table #22: regions add up to {region_sum}, Georgia {country}")
+    if sum(country[1:]) > country[0]:
+        raise ValueError("table #22, Georgia: groups exceed the total")
+    emit_country(out, "culture", "ethnicity", cats, country + [country[0] - sum(country[1:])])
     print(f"table #22 (ethnicity): Georgia {country[0]}, {len(cats)} categories")
     return out, region_totals
 
@@ -243,6 +262,9 @@ def religion(lines: list[str], region_totals: dict[str, int]) -> list[dict]:
     country = found[0][1]
     if country[0] != GEORGIA_TOTAL or [sum(v[i] for _, v in found[1:]) for i in range(7)] != country:
         raise ValueError("table #29: regions do not add up to Georgia")
+    if sum(country[1:]) != country[0]:
+        raise ValueError("table #29, Georgia: religions do not add up to the total")
+    emit_country(out, "religion", "religion", cats, country)
     for (lab, vals), (_, code) in zip(found[1:], REL_ROWS[1:]):
         if sum(vals[1:]) != vals[0] or vals[0] != region_totals[code]:
             raise ValueError(f"table #29, {lab}: religions or total do not match ({vals})")
@@ -284,12 +306,15 @@ def main() -> int:
         return 1
     df, sidecar = transform()
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    out = args.out_dir / f"{NAME}.csv"
-    df.to_csv(out, index=False)
-    lab = args.out_dir / f"{NAME}.labels_en.json"
-    lab.write_text(json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(f"Saved: {out} ({len(df)} rows, {df['region_id'].nunique()} units)")
-    print(f"Saved: {lab}")
+    country = df["level"] == tbr.COUNTRY_LEVEL
+    out, out_country = args.out_dir / f"{NAME}.csv", args.out_dir / f"{NAME}_country.csv"
+    df[~country].to_csv(out, index=False)
+    df[country].to_csv(out_country, index=False)
+    for path in (out, out_country):          # build_categories.py looks for the sidecar by the file name
+        path.with_suffix(".labels_en.json").write_text(
+            json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(f"Saved: {out} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} units)")
+    print(f"Saved: {out_country} ({int(country.sum())} rows)")
     return 0
 
 

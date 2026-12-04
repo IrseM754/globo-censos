@@ -2114,6 +2114,7 @@
     "religion/religion"
    ],
    "levels": [
+    "NUTS0",
     "municipality",
     "region"
    ],
@@ -2122,6 +2123,7 @@
    ],
    "boundary_versions": [
     "GEADM2019",
+    "GEADM2024",
     "GEMUN2019"
    ]
   },

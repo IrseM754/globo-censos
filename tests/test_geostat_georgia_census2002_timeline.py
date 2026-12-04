@@ -45,6 +45,7 @@ def test_units():
 @pytest.mark.skipif(not t.have_raw(), reason="run pipeline/download_geostat_georgia_census2002_timeline.py")
 def test_transform():
     df, sidecar = t.transform()
+    df = df[df["level"] != tbr.COUNTRY_LEVEL]            # the country rows: test_country_rows
     assert (df["year"] == 2002).all() and (df["source_id"] == t.SOURCE_ID).all()
     assert set(zip(df["layer"], df["variable"])) == {("culture", "ethnicity"), ("religion", "religion")}
     nd = df[df["category"] == schema.NO_DATA_CATEGORY]
@@ -75,3 +76,18 @@ def test_processed():
     # Adjara, Guria, Imereti, Kakheti, Racha-Lechkhumi, Samegrelo-Zemo Svaneti and Samtskhe-Javakheti (table #22)
     assert data.loc[data["variable"] == "religion", "value"].sum() == 2350888
     assert (df["year"] == 2002).all()
+
+
+@pytest.mark.skipif(not t.have_raw(), reason="run pipeline/download_geostat_georgia_census2002_timeline.py")
+def test_country_rows():
+    """The printed row of Georgia (all the territory enumerated in 2002) goes to "GE" at the country level."""
+    df, _ = t.transform()
+    c = df[df["level"] == t.tbr.COUNTRY_LEVEL]
+    assert set(c["boundary_version"]) == {t.tbr.COUNTRY_VERSION} and set(c["region_id"]) == {"GE", "GE12", "GE48"}
+    ge = c[c["region_id"] == "GE"]
+    assert ge.groupby("variable")["value"].sum().to_dict() == {"ethnicity": 4371535, "religion": 4371535}
+    assert abs(ge.groupby("variable")["share"].sum() - 1).max() < 1e-9
+    eth = ge[ge["variable"] == "ethnicity"].set_index("category")["value"]
+    assert eth[t.decode("qarTveli")] == 3661173 and eth[t.OTHER_RESIDUAL] == 19802
+    assert (c.loc[c["region_id"] != "GE", "category"] == schema.NO_DATA_CATEGORY).all()
+
