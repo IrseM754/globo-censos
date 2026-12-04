@@ -468,13 +468,14 @@
   {
    "source_id": "cesko/czso_census2011_timeline",
    "title": "ČSÚ — Population and Housing Census 2011 (SLDB 2011), open data: selected data on the population (timeline)",
-   "downloaded": "2026-12-02",
+   "downloaded": "2026-12-04",
    "licence": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu (ČSÚ terms of use: free re-use with the source cited). Source to cite: Czech Statistical Office (ČSÚ), Population and Housing Census 2011.",
    "reference": "26 March 2011 (census moment; usual residence), territorial structure of that date.",
    "url": "https://csu.gov.cz/otevrena_data_pro_vysledky_scitani_lidu_domu_a_bytu_2011_sldb_2011",
    "raw_versioned": true,
    "variables": [
     "culture/ethnicity",
+    "language/mother_tongue",
     "religion/religion"
    ],
    "levels": [
@@ -551,8 +552,7 @@
     "NUTS0"
    ],
    "years": [
-    "2001",
-    "2011"
+    "2001"
    ],
    "boundary_versions": [
     "NUTS2024"

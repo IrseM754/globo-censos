@@ -994,6 +994,37 @@
    "národnost vietnamská": "Vietnamese",
    "národnost česká": "Czech"
   },
+  "mother_tongue": {
+   "anglický": "English",
+   "arabský": "Arabic",
+   "bosenský": "Bosnian",
+   "bulharský": "Bulgarian",
+   "běloruský": "Belarusian",
+   "chorvatský": "Croatian",
+   "francouzský": "French",
+   "italský": "Italian",
+   "maďarský": "Hungarian",
+   "moldavský": "Moldovan",
+   "mongolský": "Mongolian",
+   "moravský": "Moravian",
+   "nezjištěno": "Not stated",
+   "německý": "German",
+   "osoby se dvěma mateřskými jazyky": "Persons with two mother tongues",
+   "polský": "Polish",
+   "romský": "Romani",
+   "rumunský": "Romanian",
+   "ruský": "Russian",
+   "rusínský": "Ruthenian",
+   "slovenský": "Slovak",
+   "srbský": "Serbian",
+   "ukrajinský": "Ukrainian",
+   "vietnamský": "Vietnamese",
+   "znaková řeč": "Sign language",
+   "český": "Czech",
+   "čínský": "Chinese",
+   "řecký": "Greek",
+   "španělský": "Spanish"
+  },
   "religion": {
    "bez náboženské víry": "No religious belief",
    "náboženské vyznání Církev československá husitská": "Czechoslovak Hussite Church",
@@ -1379,15 +1410,12 @@
  },
  "cesko/czso_handbook2012_timeline": {
   "mother_tongue": {
-   "Maďarský": "Hungarian",
    "Nezjištěn": "Not identified",
    "Německý": "German",
    "Ostatní": "Other",
    "Polský": "Polish",
    "Romský": "Roma",
-   "Rusínský": "Ruthenian",
    "Slovenský": "Slovak",
-   "Ukrajinský": "Ukrainian",
    "Český": "Czech"
   }
  },

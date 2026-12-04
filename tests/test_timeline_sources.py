@@ -327,6 +327,11 @@ def test_czechia_census2011():
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "CZ")].set_index("category")["value"]
     assert eth["národnost česká"] == 6711624 and eth[cz.RESIDUAL_ETHNICITY] > 0
     assert labels["religion"]["náboženské vyznání Církev římskokatolická"] == "Roman Catholic Church"
+    mt = d[(d["variable"] == "mother_tongue") & (d["region_id"] == "CZ")].set_index("category")["value"]
+    assert mt.sum() == 10436560 and mt["český"] == 9263300 and mt["vietnamský"] == 30830     # Tab. 614, 14 kraje
+    assert mt["osoby se dvěma mateřskými jazyky"] == 259877 and mt[cz.RESIDUAL_LANGUAGE] == 18514
+    prague = d[(d["variable"] == "mother_tongue") & (d["region_id"] == "CZ010")]["value"].sum()
+    assert prague == 1268796
 
 
 import transform_nsi_bulgaria_census2011_timeline as bg  # noqa: E402
@@ -755,14 +760,15 @@ import transform_czso_handbook2012_timeline as czh  # noqa: E402
 
 
 @pytest.mark.skipif(not (czh.RAW / "4032130117.xls").is_file(), reason="run download_czso_handbook2012_timeline.py")
-def test_czechia_mother_tongue_2001_2011():
-    d = _check(_df(czh), [2001, 2011], "cesko/")
+def test_czechia_mother_tongue_2001():
+    d = _check(_df(czh), [2001], "cesko/")
     assert set(d["region_id"]) == {"CZ"} and set(d["variable"]) == {"mother_tongue"}
     tot = d.groupby("year")["value"].sum()
-    assert tot[2001] == 10230060 and tot[2011] == 10436560
+    assert tot[2001] == 10230060
     y01 = d[d["year"] == 2001].set_index("category")["value"]
     assert y01["Český"] == 9707397 and "Maďarský" not in y01.index      # not published separately in 2001
-    assert d[(d["year"] == 2011) & (d["category"] == "Ukrajinský")]["value"].iloc[0] == 48250
+    table = dict((cz_, v) for cz_, v, _ in czh.blocks()[2011])            # 2011 block: equals Tab. 614 (below)
+    assert table["Český"] == 9263300 and table["Celkem"] == 10436560
 
 
 import transform_ksh_hungary_birthplace_timeline as hub  # noqa: E402

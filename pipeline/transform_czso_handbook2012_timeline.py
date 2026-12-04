@@ -1,5 +1,7 @@
 """ČSÚ Demographic Handbook 2012, table 1-17 (download_czso_handbook2012_timeline.py) -> common format: mother
-tongue of the Czech Republic at the censuses of 2001 and 2011, for the timeline (QUESTIONS.md Q84).
+tongue of the Czech Republic at the census of 2001, for the timeline (QUESTIONS.md Q84). The 2011 block is not
+written: the 2011 mother tongue comes, with more languages and by kraj, from Tab. 614 of the census volumes
+(transform_czso_census2011_timeline.py), whose national sums equal this table's 2011 figures.
 
 Reads   data/raw/cesko/czso_handbook2012_timeline/4032130117.xls
 Writes  <out-dir>/cesko_czso_handbook2012_timeline.csv and the .labels_en.json sidecar
@@ -28,7 +30,7 @@ SOURCE_ID = "cesko/czso_handbook2012_timeline"
 STEM = "cesko_czso_handbook2012_timeline"
 RAW = schema.RAW_DIR / "cesko" / "czso_handbook2012_timeline"
 BV = "NUTS2024"
-YEARS = (2001, 2011)
+YEARS = (2001,)   # 2011: the full list by kraj comes from Tab. 614 (transform_czso_census2011_timeline.py)
 TOTAL_ROW = "Celkem"
 NOT_PUBLISHED = "."
 

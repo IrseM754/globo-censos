@@ -37,8 +37,10 @@ SOURCE_MD = """# ČSÚ — Demographic Handbook 2012 (Demografická příručka 
 - **Reference dates**: censuses of 1 March 2001 (permanently resident population, including foreigners with
   long-term residence) and 26 March 2011 (usually resident population). "." = not published separately in that
   census (included in "Ostatní / Other"); in 2011 "Ostatní" includes persons with two mother tongues (footnote 3).
-- **Use**: mother tongue of the Czech Republic in 2001 and 2011 for the timeline (QUESTIONS.md Q84). The blocks of
-  1970 and 1991 are not used (1991 comes from the census tables themselves, `cesko/czso_census1991_timeline`).
+- **Use**: mother tongue of the Czech Republic in 2001 for the timeline (QUESTIONS.md Q84). The blocks of 1970
+  and 1991 are not used (1991 comes from the census tables themselves, `cesko/czso_census1991_timeline`); the
+  block of 2011 is only a cross-check: the 2011 mother tongue comes by kraj from Tab. 614 of the census volumes
+  (`cesko/czso_census2011_timeline`).
   Transform: `pipeline/transform_czso_handbook2012_timeline.py`.
 - **Files** (size, SHA-256, URL):
 {files}

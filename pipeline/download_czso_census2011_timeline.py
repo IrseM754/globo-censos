@@ -1,4 +1,4 @@
-"""Download the Czech 2011 census open data on the population (ČSÚ, "Výběr údajů ze SLDB 2011 za obyvatelstvo"),
+"""Download the Czech 2011 census open data and the regional Tab. 614 on the population (ČSÚ, "Výběr údajů ze SLDB 2011 za obyvatelstvo"),
 for the timeline (QUESTIONS.md Q84).
 
 ČSÚ publishes, on its open-data page for the 2011 census, one CSV per theme with one row per territory (state,
@@ -31,6 +31,26 @@ FILES = {
     "sldb2011_vou.pdf": "5c3588a7-fe61-7e10-7eb2-6ccb3c06e644/sldb2011_vou.pdf",
     "SLDB_OBYVATELSTVO.htm": "55859845-7a0c-356f-d15d-63f80c2b5cc3/SLDB_OBYVATELSTVO.htm",
 }
+# Tab. 614 of each kraj's volume "Obyvatelstvo, domy, byty a domácnosti podle SLDB 2011" (products
+# https://csu.gov.cz/produkty/07000-12-n_2012-02 ... -15): population by age and by nationality, mother tongue,
+# religion, education and citizenship, definitive results by usual residence. NUTS 3 code -> path under DOCS.
+DOCS = "https://csu.gov.cz/docs/"
+TAB614 = {
+    "CZ010": "107839/01742dd2-5f9b-210d-16b8-428bb00acb92/7000CZ010_OBKR614.xls",
+    "CZ020": "107516/dc98d31b-c565-b625-85c7-85af99d0eb41/7000cz020_obkr614.xls",
+    "CZ031": "107516/a202c8d0-2468-5c4b-c869-21d0911f15eb/7000cz031_obkr614.xls",
+    "CZ032": "107516/6bde975e-202d-9364-3ca4-50884bbbf8d1/7000cz032_obkr614.xls",
+    "CZ041": "107516/09ff7faa-6f55-3493-4d00-48fd0039ab12/7000cz041_obkr614.xls",
+    "CZ042": "107516/ca212c00-634b-76db-e627-277c9a3b899e/7000cz042_obkr614.xls",
+    "CZ051": "107516/b1f57d1e-adf0-260e-aa26-5d7c03853285/19444955 7000CZ051_OBKR614.xls",
+    "CZ052": "107516/3fc127b1-18b6-6635-6d34-4a5586121990/19445537 7000CZ052_OBKR614.xls",
+    "CZ053": "107516/90f58b42-e6e7-2520-65aa-640e130407fd/19445983 7000CZ053_OBKR614.xls",
+    "CZ063": "107516/a792f6d1-78fc-34fd-1e5e-0a4105976d2a/19904951 7000CZ063_OBKR614.xls",
+    "CZ064": "107540/88ea5afb-f0af-2d65-a406-9e77d30a6d77/7000CZ064_OBKR614.xls",
+    "CZ071": "107516/7dd2bfcf-eafa-83f2-f88a-40e175338557/19447787 7000CZ071_OBKR614.xls",
+    "CZ072": "107516/313913c1-aaaa-98a8-3df9-3a306b5eb65e/19905755 7000CZ072_OBKR614.xls",
+    "CZ080": "107815/e7a5590a-116b-62d4-4fb5-c7d8e006f955/7000CZ080_OBKR614.xls",
+}
 OUT_DIR = schema.RAW_DIR / "cesko" / "czso_census2011_timeline"
 
 SOURCE_MD = """# ČSÚ — Population and Housing Census 2011 (SLDB 2011), open data: selected data on the population (timeline)
@@ -50,6 +70,11 @@ SOURCE_MD = """# ČSÚ — Population and Housing Census 2011 (SLDB 2011), open 
   Ukrainian, Vietnamese, not stated), VSE5111 and VSE51x1 (religion: believers not affiliated / affiliated with a
   church or religious society, of whom Roman Catholic, Czechoslovak Hussite, Evangelical Church of Czech Brethren,
   Jehovah's Witnesses, Orthodox; no religious belief; not stated).
+- **Tab. 614 by kraj** (`tab614_<NUTS 3 code>.xls`, one per kraj, from the regional volumes "Obyvatelstvo, domy,
+  byty a domácnosti podle Sčítání lidu, domů a bytů 2011", https://csu.gov.cz/produkty/07000-12-n_2012-02 … -15):
+  population by age and by nationality, mother tongue, religion, education and citizenship; block "1. Muži a ženy
+  celkem", column "Obyvatelstvo celkem". Used for the mother tongue (26 languages and sign language listed under
+  "z toho", persons with two mother tongues, not stated).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84). Transform:
   `pipeline/transform_czso_census2011_timeline.py`.
 - **Files** (SHA-256):
@@ -74,10 +99,14 @@ def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     urls, files = [f"  - {PAGE}"], []
     downloads = [("page.html", PAGE)] + [(n, BASE + p) for n, p in FILES.items()]
+    downloads += [(f"tab614_{code}.xls", DOCS + path.replace(" ", "%20") + "?version=1.0")
+                  for code, path in TAB614.items()]
     for name, url in downloads:
         content = get(url)
         if name.endswith(".zip") and not content.startswith(b"PK"):
             raise ValueError(f"{url}: not a zip file")
+        if name.startswith("tab614_") and not content.startswith(b"\xd0\xcf\x11\xe0"):
+            raise ValueError(f"{url}: not an xls file")
         (OUT_DIR / name).write_bytes(content)
         if url != PAGE:
             urls.append(f"  - {url}")

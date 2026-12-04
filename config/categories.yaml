@@ -7045,6 +7045,97 @@ cesko/czso_census2011_timeline:
   - en: Czech
     original: národnost česká
     status: ok
+  mother_tongue:
+  - en: Not published (other single mother tongues)
+    original: Not published (other single mother tongues)
+    status: ok
+  - en: English
+    original: anglický
+    status: ok
+  - en: Arabic
+    original: arabský
+    status: ok
+  - en: Bosnian
+    original: bosenský
+    status: ok
+  - en: Bulgarian
+    original: bulharský
+    status: ok
+  - en: Belarusian
+    original: běloruský
+    status: ok
+  - en: Croatian
+    original: chorvatský
+    status: ok
+  - en: French
+    original: francouzský
+    status: ok
+  - en: Italian
+    original: italský
+    status: ok
+  - en: Hungarian
+    original: maďarský
+    status: ok
+  - en: Moldovan
+    original: moldavský
+    status: ok
+  - en: Mongolian
+    original: mongolský
+    status: ok
+  - en: Moravian
+    original: moravský
+    status: ok
+  - en: Not stated
+    original: nezjištěno
+    status: ok
+  - en: German
+    original: německý
+    status: ok
+  - en: Persons with two mother tongues
+    original: osoby se dvěma mateřskými jazyky
+    status: ok
+  - en: Polish
+    original: polský
+    status: ok
+  - en: Romani
+    original: romský
+    status: ok
+  - en: Romanian
+    original: rumunský
+    status: ok
+  - en: Russian
+    original: ruský
+    status: ok
+  - en: Ruthenian
+    original: rusínský
+    status: ok
+  - en: Slovak
+    original: slovenský
+    status: ok
+  - en: Serbian
+    original: srbský
+    status: ok
+  - en: Ukrainian
+    original: ukrajinský
+    status: ok
+  - en: Vietnamese
+    original: vietnamský
+    status: ok
+  - en: Sign language
+    original: znaková řeč
+    status: ok
+  - en: Czech
+    original: český
+    status: ok
+  - en: Chinese
+    original: čínský
+    status: ok
+  - en: Greek
+    original: řecký
+    status: ok
+  - en: Spanish
+    original: španělský
+    status: ok
   religion:
   - en: Not published (other churches and religious societies, other)
     original: Not published (other churches and religious societies, other)
@@ -8293,9 +8384,6 @@ cesko/czso_cizinci:
     status: ok
 cesko/czso_handbook2012_timeline:
   mother_tongue:
-  - en: Hungarian
-    original: Maďarský
-    status: ok
   - en: Not identified
     original: Nezjištěn
     status: ok
@@ -8311,14 +8399,8 @@ cesko/czso_handbook2012_timeline:
   - en: Roma
     original: Romský
     status: ok
-  - en: Ruthenian
-    original: Rusínský
-    status: ok
   - en: Slovak
     original: Slovenský
-    status: ok
-  - en: Ukrainian
-    original: Ukrajinský
     status: ok
   - en: Czech
     original: Český
