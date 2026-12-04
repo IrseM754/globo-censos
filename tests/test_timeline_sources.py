@@ -483,6 +483,8 @@ def test_moldova_census2014():
     assert set(country["boundary_version"]) == {"MDADM2024"} and set(country["region_id"]) == {"MD", "MD-BD", "MD-SN"}
     mc = country[(country["category"] != schema.NO_DATA_CATEGORY) & (country["variable"] == "religion")]
     assert mc["value"].sum() == 2804801
+    cit = country[(country["category"] != schema.NO_DATA_CATEGORY) & (country["variable"] == "citizenship")]
+    assert cit["value"].sum() == 2804801 and len(cit) == 3              # whole country only; dual citizenship is an "of which"
     df = df[df["level"] != "NUTS0"]
     d = _check(df, [2014], "moldova/")
     assert d.groupby("variable")["region_id"].nunique().eq(35).all()     # Bender and the Left Bank not enumerated

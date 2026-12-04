@@ -3194,6 +3194,7 @@
    "licence": "BNS terms of use — Creative Commons Attribution 4.0 International (CC BY 4.0) (https://statistica.gov.md/en/terms-of-use-of-data-national-bureau-of-statistics-139_4417.html). Cite as \"Source: National Bureau of Statistics of the Republic of Moldova\"; the map shows derived counts (see below), which is stated as a modification.",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship",
     "culture/ethnicity",
     "language/language_usually_spoken",
     "language/mother_tongue",

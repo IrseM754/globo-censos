@@ -311,6 +311,8 @@ sources:
   faroe/hagstova_census2011:
     country_of_birth: {native: ["Faroe Islands"]}
     citizenship_country: {native: ["Faroese/Danish", "Dual Faroese/Danish and other"]}
+  moldova/bns_census2014_timeline:   # 2014 census, whole enumerated territory (timeline): citizenship groups
+    citizenship: {native: ["Cetăţeni ai Republicii Moldova"]}
   moldova/bns_rpl2024_migration:   # 2024 census, whole enumerated territory
     country_of_birth:
       native: ["born in the country with both parents also born in the country",

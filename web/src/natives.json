@@ -1908,6 +1908,17 @@
    "unranked": []
   }
  },
+ "moldova/bns_census2014_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Cetăţeni ai Republicii Moldova"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "moldova/bns_rpl2024_migration": {
   "citizenship_country": {
    "foreign_only": false,

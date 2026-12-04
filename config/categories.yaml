@@ -49855,6 +49855,16 @@ moldova/bns_census2004_timeline:
     original: Romano-catolică
     status: ok
 moldova/bns_census2014_timeline:
+  citizenship:
+  - en: Citizens of Moldova
+    original: Cetăţeni ai Republicii Moldova
+    status: ok
+  - en: Citizens of other countries
+    original: Cetăţeni ai altor state
+    status: ok
+  - en: Without citizenship
+    original: Fără cetăţenie
+    status: ok
   ethnicity:
   - en: Other ethnicities
     original: Alte etnii

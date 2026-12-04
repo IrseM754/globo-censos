@@ -21,6 +21,8 @@
   - `Caracteristici_populatie_Comune_RPL_2014_rom_rus_eng.xls`, sheet **2.1** (population by religion, in
     territorial aspect): counts of the enumerated population, 14 religious groups and the population that did
     not declare a religion, for the 35 units (Chisinau, Balti, 32 raioane, ATU Gagauzia).
+  - same workbook, sheet **3** (persons by citizenship, age group, sex and areas), whole country only: citizens
+    of Moldova, citizens of other countries, without citizenship (all ages, total population).
 - **Files** (versioned, CC BY 4.0):
   - `Caracteristici_populatie_RPL_2014_rom_rus_eng.xls` — https://statistica.gov.md/files/files/Recensamint/Recensamint_pop_2014/Rezultate/Tabele/Caracteristici_populatie_RPL_2014_rom_rus_eng.xls (243200 bytes, SHA-256 57cc3aaea87167b3387d1121c2e38ce8763e3ed7b294f1be0828361ebdb93cdc)
   - `Caracteristici_populatie_Comune_RPL_2014_rom_rus_eng.xls` — https://statistica.gov.md/files/files/Recensamint/Recensamint_pop_2014/Rezultate/Tabele/Caracteristici_populatie_Comune_RPL_2014_rom_rus_eng.xls (191488 bytes, SHA-256 c69138b33cd4f4a550e8f8c686c4c7e60d2560b62239518f9b17ef4ffa7cbd4b)

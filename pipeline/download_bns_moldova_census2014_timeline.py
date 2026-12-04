@@ -59,6 +59,8 @@ SOURCE_MD = """# BNS Moldova — Population and Housing Census 2014: ethnicity, 
   - `Caracteristici_populatie_Comune_RPL_2014_rom_rus_eng.xls`, sheet **2.1** (population by religion, in
     territorial aspect): counts of the enumerated population, 14 religious groups and the population that did
     not declare a religion, for the 35 units (Chisinau, Balti, 32 raioane, ATU Gagauzia).
+  - same workbook, sheet **3** (persons by citizenship, age group, sex and areas), whole country only: citizens
+    of Moldova, citizens of other countries, without citizenship (all ages, total population).
 - **Files** (versioned, CC BY 4.0):
 {files}
 - **Transform**: `pipeline/transform_bns_moldova_census2014_timeline.py` -> `data/processed/moldova_bns_census2014_timeline.csv`

@@ -29,8 +29,13 @@ country "MD" at level NUTS0 on MDADM2024 (drawn at the Countries level), with Be
 there too; these rows go to moldova_bns_census2014_timeline_country.csv (their "no data" rows would repeat the keys
 of the raion level).
 
-Writes data/processed/moldova_bns_census2014_timeline.csv, moldova_bns_census2014_timeline_country.csv and
-moldova_bns_census2014_timeline.labels_en.json.
+Citizenship (sheet 3 of the communes workbook, "Persons by citizenship, age group, sex and areas") is published for
+the whole country only: citizens of the Republic of Moldova, citizens of other states, without citizenship (they add
+up to the enumerated population, checked) -> culture/citizenship for the country. The "of which, hold dual
+citizenship" row is part of the citizens of Moldova and is not a category (nothing is subtracted).
+
+Writes data/processed/moldova_bns_census2014_timeline.csv, moldova_bns_census2014_timeline_country.csv and the
+labels_en.json sidecar of each (same content).
 """
 from __future__ import annotations
 
@@ -83,6 +88,15 @@ RELIGIONS = [  # columns 3..16 of sheet 2.1, then column 17 = did not declare
     ("Alte grupări religioase", "Other religious groups"), ("Agnostic", "Agnostic"), ("Ateu", "Atheist"),
 ]
 RELIGION_RESIDUAL = ("Populația care nu a declarat religia", "Did not declare religion")
+# sheet 3 of the communes workbook: citizenship, whole country only (first block = total population; column 1 =
+# all ages). "din aceştia, au dublă cetăţenie" is an "of which" row of the citizens of Moldova: not a category.
+CITIZENSHIP_SHEET = "3"
+CITIZENSHIP_TOTAL = "Total populație"
+CITIZENSHIP = [("Cetăţeni ai Republicii Moldova", "Citizens of Moldova"),
+               ("Cetăţeni ai altor state", "Citizens of other countries"),
+               ("Fără cetăţenie", "Without citizenship")]
+# English labels: the ones printed in the workbook
+CITIZENSHIP_OF_WHICH = "din aceştia, au dublă cetăţenie"
 
 
 def num(x) -> float:
@@ -171,6 +185,21 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
             out += frame(iso.get(name, name), layer, variable, items, enumerated[name])
         labels[variable] = dict(cats + [residual])
 
+    cit = xlrd.open_workbook(WB_COMMUNES).sheet_by_name(CITIZENSHIP_SHEET)
+    block = [cit.row_values(r) for r in range(7, 12)]   # the "Total / Всего / Total" block
+    check_header(cit.cell_value(6, 0), "Total", f"sheet {CITIZENSHIP_SHEET} block")
+    for row, label in zip(block, [CITIZENSHIP_TOTAL, CITIZENSHIP[0][0], CITIZENSHIP_OF_WHICH,
+                                  CITIZENSHIP[1][0], CITIZENSHIP[2][0]]):
+        check_header(row[0], label, f"sheet {CITIZENSHIP_SHEET}")
+    cit_total = num(block[0][1])
+    items = [(CITIZENSHIP[0][0], num(block[1][1])), (CITIZENSHIP[1][0], num(block[3][1])),
+             (CITIZENSHIP[2][0], num(block[4][1]))]
+    if sum(v for _, v in items) != cit_total or cit_total != enumerated["Total"]:
+        raise ValueError(f"citizenship: {sum(v for _, v in items)} != {cit_total} / {enumerated['Total']}")
+    out += frame("Total", "culture", "citizenship", items, cit_total)
+    out += [nodata(code, "culture", "citizenship", COUNTRY_LEVEL, COUNTRY_VERSION) for code in sorted(NOT_ENUMERATED)]
+    labels["citizenship"] = dict(CITIZENSHIP)
+
     modes = [("religion", "religion")] + [(layer, var) for _, layer, var, _, _ in PERCENT_SHEETS]
     for code in sorted(NOT_ENUMERATED):
         out += [nodata(code, layer, var) for layer, var in modes]
@@ -190,7 +219,10 @@ def main() -> int:
     df[~country].to_csv(OUT, index=False)
     df[country].to_csv(OUT_COUNTRY, index=False)
     print(f"Saved: {OUT_COUNTRY} ({int(country.sum())} rows)")
-    LABELS.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    # the same sidecar next to each file: build_categories.py looks for it by the file name, and citizenship only
+    # exists in the country file
+    for path in (LABELS, OUT_COUNTRY.with_suffix(".labels_en.json")):
+        path.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     print(f"Saved: {OUT} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {LABELS}")
     return 0

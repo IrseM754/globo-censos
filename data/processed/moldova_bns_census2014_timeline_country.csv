@@ -41,6 +41,11 @@ MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Bulgară,26577.0,0.0094
 MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Romani,5764.0,0.0020550477556161737,moldova/bns_census2014_timeline
 MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Alte limbi,6970.0,0.0024850247842895094,moldova/bns_census2014_timeline
 MD,NUTS0,MDADM2024,2014,language,language_usually_spoken,Populația care nu a declarat limba vorbită de obicei,84424.0,0.03009981813326507,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,citizenship,Cetăţeni ai Republicii Moldova,2789624.0,0.9945889209252279,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,citizenship,Cetăţeni ai altor state,14744.0,0.005256700921027909,moldova/bns_census2014_timeline
+MD,NUTS0,MDADM2024,2014,culture,citizenship,Fără cetăţenie,433.0,0.0001543781537442407,moldova/bns_census2014_timeline
+MD-BD,NUTS0,MDADM2024,2014,culture,citizenship,no data,,,moldova/bns_census2014_timeline
+MD-SN,NUTS0,MDADM2024,2014,culture,citizenship,no data,,,moldova/bns_census2014_timeline
 MD-BD,NUTS0,MDADM2024,2014,religion,religion,no data,,,moldova/bns_census2014_timeline
 MD-BD,NUTS0,MDADM2024,2014,culture,ethnicity,no data,,,moldova/bns_census2014_timeline
 MD-BD,NUTS0,MDADM2024,2014,language,mother_tongue,no data,,,moldova/bns_census2014_timeline

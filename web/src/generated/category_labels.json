@@ -8372,6 +8372,11 @@
   }
  },
  "moldova/bns_census2014_timeline": {
+  "citizenship": {
+   "Cetăţeni ai Republicii Moldova": "Citizens of Moldova",
+   "Cetăţeni ai altor state": "Citizens of other countries",
+   "Fără cetăţenie": "Without citizenship"
+  },
   "ethnicity": {
    "Alte etnii": "Other ethnicities",
    "Bulgari": "Bulgarians",
