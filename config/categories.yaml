@@ -8291,6 +8291,38 @@ cesko/czso_cizinci:
   - en: Switzerland
     original: Švýcarsko
     status: ok
+cesko/czso_handbook2012_timeline:
+  mother_tongue:
+  - en: Hungarian
+    original: Maďarský
+    status: ok
+  - en: Not identified
+    original: Nezjištěn
+    status: ok
+  - en: German
+    original: Německý
+    status: ok
+  - en: Other
+    original: Ostatní
+    status: ok
+  - en: Polish
+    original: Polský
+    status: ok
+  - en: Roma
+    original: Romský
+    status: ok
+  - en: Ruthenian
+    original: Rusínský
+    status: ok
+  - en: Slovak
+    original: Slovenský
+    status: ok
+  - en: Ukrainian
+    original: Ukrajinský
+    status: ok
+  - en: Czech
+    original: Český
+    status: ok
 crna_gora/monstat_census1991_timeline:
   ethnicity:
   - en: Albanians
