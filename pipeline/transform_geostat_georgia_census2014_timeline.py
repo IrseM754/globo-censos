@@ -8,6 +8,10 @@ Modes (rule 3: categories as published, gaps never estimated):
   - culture/ethnicity        table 17 (ethnicity; Urban/Rural = Total)
   - language/mother_tongue   table 20 (native languages; fluency in Georgian = Total)
   - religion/religion        table 22 (religion; Urban/Rural = Total)
+  - culture/country_of_birth and culture/citizenship_country   tables 24 and 26 (Sex = Both sexes, Age = Total),
+    published for the whole country only: Georgia, the listed countries and "Other", "Not stated" (and "Dual
+    citizenship", "Stateless" in table 26). The group "Foreign countries" / "Other countries" is checked to equal
+    the sum of its countries and is not a category. Written for "GE" at the country level only.
 "Refusal" and "Not stated" are published categories and are kept as such. Cells of 10 or fewer persons are
 published as "..." (JSON-stat status, value null): their sum is shown as the explicit residual
 "Not published (10 or fewer persons)" = published total − published categories (QUESTIONS.md Q16 = B; never
@@ -28,7 +32,7 @@ rows go to georgia_geostat_census2014_timeline_country.csv (their "no data" rows
 level). Year 2014 (census day 5 November 2014).
 
 Writes data/processed/georgia_geostat_census2014_timeline.csv, georgia_geostat_census2014_timeline_country.csv and
-georgia_geostat_census2014_timeline.labels_en.json.
+the labels_en.json sidecar of each (same content).
 """
 from __future__ import annotations
 
@@ -54,6 +58,7 @@ COUNTRY_LABEL = "GEORGIA"
 # Geostat English label -> display label (spelling only; QUESTIONS.md Q34).
 EN_FIXES = {
     "Azerbaijanians": "Azerbaijanis",
+    "Belorussia": "Belarus",
     "Azerbaijanian": "Azerbaijani",
     "Armenian apostolic": "Armenian Apostolic",
     "Jehovah’s Witnesses": "Jehovah's Witnesses",
@@ -65,6 +70,14 @@ TABLES = {
     "20": ("language", "mother_tongue", "fluently speak Georgian language"),
     "22": ("religion", "religion", "Urban/Rural"),
 }
+
+
+# whole-country tables (folder "International Migration"; Sex = Both sexes, Age = Total): id -> (layer, variable)
+COUNTRY_TABLES = {
+    "24": ("culture", "country_of_birth"),
+    "26": ("culture", "citizenship_country"),
+}
+AMONG_THEM = "among them:"
 
 
 def load(tid: str, lang: str) -> dict:
@@ -101,8 +114,52 @@ def row(rid: str, layer: str, variable: str, category: str, value, share,
             "variable": variable, "category": category, "value": value, "share": share, "source_id": SOURCE_ID}
 
 
+def country_items(tid: str) -> tuple[float, list[tuple[str, str, float]]]:
+    """Published total and [(Georgian label, English label, value)] of a whole-country table.
+
+    Rows as published: Total, Georgia, the group of the foreign countries, the header "among them:", the countries
+    of that group (the last one "Other ..."), then the remaining categories and a footnote row. The group must equal
+    the sum of its countries and is not an item; header and footnote carry no figure.
+    """
+    en, ka = load(tid, "en"), load(tid, "ka")
+    ids, size = en["dimension"]["id"], en["dimension"]["size"]
+    if len(ids) != 3 or ids[1:] != ["Sex", "Age"] or ka["dimension"]["id"] != ids or en["value"] != ka["value"]:
+        raise ValueError(f"table {tid}: unexpected dimensions {ids} or editions differ")
+    if labels(en, "Sex")[0][1] != "Both sexes" or labels(en, "Age")[0][1] != "Total":
+        raise ValueError(f"table {tid}: first sex / age is not the total")
+    cats_en, cats_ka = labels(en, ids[0]), labels(ka, ids[0])
+    if [c for c, _ in cats_en] != [c for c, _ in cats_ka] or cats_en[0][1] != "Total":
+        raise ValueError(f"table {tid}: categories differ between editions or no total")
+    step, status = size[1] * size[2], en.get("status", {})
+    rows = []
+    for i, ((_, name_en), (_, name_ka)) in enumerate(zip(cats_en, cats_ka)):
+        v, st = en["value"][i * step], status.get(str(i * step), "")
+        if v is None and st == "..":
+            rows.append((name_ka, name_en, None))          # header "among them:" and the footnote row
+        elif st or not isinstance(v, (int, float)) or v < 0:
+            raise ValueError(f"table {tid}, {name_en}: unexpected cell {v!r} {st!r}")
+        else:
+            rows.append((name_ka, name_en, float(v)))
+    total = rows[0][2]
+    (header,) = [i for i, r in enumerate(rows) if r[1] == AMONG_THEM]
+    if rows[header][2] is not None or rows[-1][2] is not None or any(r[2] is None for r in rows[1:header]):
+        raise ValueError(f"table {tid}: unexpected layout")
+    group, members, acc = rows[header - 1][2], [], 0.0
+    for r in rows[header + 1:-1]:
+        if acc == group:
+            break
+        members.append(r)
+        acc += r[2]
+    if acc != group or not members[-1][1].startswith("Other"):
+        raise ValueError(f"table {tid}: the countries do not add up to their group ({acc} != {group})")
+    items = rows[1:header - 1] + members + rows[header + 1 + len(members):-1]
+    if sum(v for _, _, v in items) != total:
+        raise ValueError(f"table {tid}: items add up to {sum(v for _, _, v in items)}, total {total}")
+    return total, items
+
+
 def have_raw() -> bool:
-    return all((RAW / f"{t}.{lang}.json").is_file() for t in TABLES for lang in ("en", "ka"))
+    return all((RAW / f"{t}.{lang}.json").is_file() for t in [*TABLES, *COUNTRY_TABLES] for lang in ("en", "ka"))
 
 
 def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
@@ -165,6 +222,18 @@ def transform() -> tuple[pd.DataFrame, dict[str, dict[str, str]]]:
                 for code in sorted(NOT_ENUMERATED)]
         print(f"table {tid} ({variable}): Georgia {country_total:.0f}, {len(cats_ka) - 1} categories")
 
+    for tid, (layer, variable) in COUNTRY_TABLES.items():
+        total, items = country_items(tid)
+        names = [k for k, _, _ in items]
+        if len(set(names)) != len(names):
+            raise ValueError(f"table {tid}: repeated category names {names}")
+        sidecar[variable] = {k: EN_FIXES.get(e, e) for k, e, _ in items}
+        out += [row(COUNTRY_ID, layer, variable, k, v, v / total, COUNTRY_LEVEL, COUNTRY_VERSION)
+                for k, _, v in items if v > 0]
+        out += [row(code, layer, variable, schema.NO_DATA_CATEGORY, None, None, COUNTRY_LEVEL, COUNTRY_VERSION)
+                for code in sorted(NOT_ENUMERATED)]
+        print(f"table {tid} ({variable}): Georgia {total:.0f}, {len(items)} categories")
+
     return pd.DataFrame(out, columns=schema.COLUMNS), sidecar
 
 
@@ -178,7 +247,10 @@ def main() -> int:
     df[~country].to_csv(OUT, index=False)
     df[country].to_csv(OUT_COUNTRY, index=False)
     print(f"Saved: {OUT_COUNTRY} ({int(country.sum())} rows)")
-    LABELS.write_text(json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    # the same sidecar next to each file: build_categories.py looks for it by the file name, and country of birth
+    # and citizenship only exist in the country file
+    for path in (LABELS, OUT_COUNTRY.with_suffix(".labels_en.json")):
+        path.write_text(json.dumps(sidecar, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     print(f"Saved: {OUT} ({int((~country).sum())} rows, {df.loc[~country, 'region_id'].nunique()} regions)")
     print(f"Saved: {LABELS}")
     return 0

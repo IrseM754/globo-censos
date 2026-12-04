@@ -2106,13 +2106,15 @@
   },
   {
    "source_id": "georgia/geostat_census2014_timeline",
-   "title": "Geostat — 2014 General Population Census of Georgia: ethnicity, native language and religion by region",
+   "title": "Geostat — 2014 General Population Census of Georgia: ethnicity, native language and religion by region; country of birth and citizenship",
    "reference": "5 November 2014 (census day). Permanent population of the territory covered by the census: Abkhazia (Autonomous Republic of Abkhazia) and the Tskhinvali region (South Ossetia) were not enumerated.",
-   "downloaded": "2026-11-24",
+   "downloaded": "2026-12-04",
    "licence": "Geostat terms of use (https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi): Geostat allows downloading, using, adapting, modifying, creating derivative works of and sharing its statistical data for any purpose without prior permission; users should indicate Geostat as the source. Files versioned.",
    "url": "https://www.geostat.ge/en/modules/categories/568/2014-general-population-census",
    "raw_versioned": true,
    "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
     "culture/ethnicity",
     "language/mother_tongue",
     "religion/religion"

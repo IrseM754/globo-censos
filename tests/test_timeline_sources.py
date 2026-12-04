@@ -458,6 +458,10 @@ def test_georgia_census2014():
     assert set(country["boundary_version"]) == {"GEADM2024"} and set(country["region_id"]) == {"GE", "GE12", "GE48"}
     gc = country[country["category"] != schema.NO_DATA_CATEGORY]
     assert gc.groupby("variable")["value"].sum().eq(3713804).all()
+    assert {"country_of_birth", "citizenship_country"} <= set(gc["variable"])   # whole country only (tables 24, 26)
+    birth = gc[gc["variable"] == "country_of_birth"].set_index("category")["value"]
+    assert birth["საქართველო"] == 3616881 and len(birth) == 13             # the group of foreign countries is not an item
+    assert labels["citizenship_country"]["ორმაგი მოქალაქეობა"] == "Dual citizenship"
     df = df[df["level"] != "NUTS0"]
     d = _check(df, [2014], "georgia/")
     assert d.groupby("variable")["region_id"].nunique().eq(11).all()     # Abkhazia and Tskhinvali not enumerated

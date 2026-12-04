@@ -8,6 +8,9 @@ Tskhinvali region / South Ossetia):
   20  Population by region, by native languages and fluently speak Georgian language
                                                          (Regions x fluency in Georgian x native languages)
   22  Population by regions and religion                 (Regions x Urban/Rural x Religion)
+and, from the folder "International Migration", two tables for the whole country:
+  24  Population by country of birth, age and sex        (Country of Birth x Sex x Age)
+  26  Population by citizenship country and age          (Citizenship x Sex x Age)
 
 For each table: the metadata and a JSON-stat (v1) extract with every value of every dimension, in English (`en`)
 and Georgian (`ka`). Cells of 10 or fewer persons are published as ".." / "..." (JSON-stat `status`). This PxWeb
@@ -41,12 +44,18 @@ TABLES = {
     "20": "20_Population_by_region,_by_native_languages_and_fluently_speak_Georgian....px",
     "22": "22_Population by regions and religion.px",
 }
+# folder "International Migration": whole country only (Country x Sex x Age)
+MIGRATION_FOLDER = "International Migration/"
+MIGRATION_TABLES = {
+    "24": "24_Population by country of birth, age and sex.px",
+    "26": "26_Population by citizenship country and age.px",
+}
 LANGS = ("en", "ka")
 OUT_DIR = schema.RAW_DIR / "georgia" / "geostat_census2014_timeline"
 HEADERS = {"User-Agent": "census-globe-pipeline"}
 TERMS = "https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi"
 
-SOURCE_MD = """# Geostat — 2014 General Population Census of Georgia: ethnicity, native language and religion by region
+SOURCE_MD = """# Geostat — 2014 General Population Census of Georgia: ethnicity, native language and religion by region; country of birth and citizenship
 
 - **Publisher**: National Statistics Office of Georgia (Geostat).
 - **API**: Geostat PxWeb, {api} (database "Database", folder "Population Census 2014 / {folder}"); English (`en`)
@@ -68,6 +77,8 @@ SOURCE_MD = """# Geostat — 2014 General Population Census of Georgia: ethnicit
   - 17 ethnicity -> `ethnicity`
   - 20 native languages -> `mother_tongue`
   - 22 religion -> `religion`
+  - 24 country of birth -> `country_of_birth` and 26 citizenship -> `citizenship_country` (folder "International
+    Migration"; Sex = Both sexes, Age = Total; whole country only)
 - **Geography**: the 9 regions (mkhare), the city of Tbilisi and the Autonomous Republic of Adjara, drawn on the
   OCHA COD-AB geometry of Geostat's administrative units (`data/raw/georgia/ocha_cod_ab/`, boundary version
   GEADM2019).
@@ -93,9 +104,11 @@ def call(method: str, url: str, **kw) -> requests.Response:
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     lines = []
-    for tid, name in TABLES.items():
+    tables = [(tid, FOLDER + name) for tid, name in TABLES.items()]
+    tables += [(tid, MIGRATION_FOLDER + name) for tid, name in MIGRATION_TABLES.items()]
+    for tid, name in tables:
         for lang in LANGS:
-            url = urllib.parse.quote(API.format(lang=lang) + FOLDER + name, safe=":/") + "/"
+            url = urllib.parse.quote(API.format(lang=lang) + name, safe=":/") + "/"
             meta_raw = call("GET", url).content
             meta = json.loads(meta_raw.decode("utf-8-sig"))
             query = {"query": [{"code": v["code"], "selection": {"filter": "item", "values": v["values"]}}

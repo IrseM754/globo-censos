@@ -38877,6 +38877,92 @@ georgia/geostat_census2002_timeline:
     original: სხვა სარწმუნოება
     status: ok
 georgia/geostat_census2014_timeline:
+  citizenship_country:
+  - en: Azerbaijan
+    original: აზერბაიჯანი
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: USA
+    original: აშშ
+    status: ok
+  - en: Iraq
+    original: ერაყი
+    status: ok
+  - en: Turkey
+    original: თურქეთი
+    status: ok
+  - en: India
+    original: ინდოეთი
+    status: ok
+  - en: Stateless
+    original: მოქალაქეობის არმქონე
+    status: ok
+  - en: Dual citizenship
+    original: ორმაგი მოქალაქეობა
+    status: ok
+  - en: Russia
+    original: რუსეთი
+    status: ok
+  - en: Greece
+    original: საბერძნეთი
+    status: ok
+  - en: Georgia
+    original: საქართველო
+    status: ok
+  - en: Armenia
+    original: სომხეთი
+    status: ok
+  - en: Other
+    original: სხვა
+    status: ok
+  - en: Ukraine
+    original: უკრაინა
+    status: ok
+  - en: China
+    original: ჩინეთი
+    status: ok
+  country_of_birth:
+  - en: Azerbaijan
+    original: აზერბაიჯანი
+    status: ok
+  - en: Not stated
+    original: არ არის მითითებული
+    status: ok
+  - en: Belarus
+    original: ბელარუსია
+    status: ok
+  - en: Germany
+    original: გერმანია
+    status: ok
+  - en: Turkey
+    original: თურქეთი
+    status: ok
+  - en: Russia
+    original: რუსეთი
+    status: ok
+  - en: Greece
+    original: საბერძნეთი
+    status: ok
+  - en: Georgia
+    original: საქართველო
+    status: ok
+  - en: Armenia
+    original: სომხეთი
+    status: ok
+  - en: Other country
+    original: სხვა
+    status: ok
+  - en: Uzbekistan
+    original: უზბეკეთი
+    status: ok
+  - en: Ukraine
+    original: უკრაინა
+    status: ok
+  - en: Kazakhstan
+    original: ყაზახეთი
+    status: ok
   ethnicity:
   - en: Not published (10 or fewer persons)
     original: Not published (10 or fewer persons)
