@@ -259,6 +259,23 @@ def test_usa_acs():
     assert "foreign_born_place_of_birth" not in set(d["variable"])
 
 
+import transform_acs1_2006_timeline as us06  # noqa: E402
+
+
+@pytest.mark.skipif(not (us06.RAW / "us" / "g20061us.txt").is_file(), reason="run download_acs1_2006_timeline.py")
+def test_usa_acs_2006():
+    df = us06.transform()
+    d = _check(df, [2006], "eeuu/")
+    assert set(df["level"]) == {"state", "nation"}                        # 1-year: only the larger counties
+    nation = d[d["region_id"] == "US"]
+    assert nation.groupby("variable")["value"].sum()["citizenship"] == 299398485
+    birth = d[d["variable"] == "nativity_place_of_birth"]
+    assert birth.loc[birth["region_id"] == "US", "category"].eq("Native").sum() == 1
+    assert birth["region_id"].nunique() == 37 and "56" not in set(birth["region_id"])   # B05006 filtered out
+    assert birth.groupby("region_id")["category"].size().eq(98).all()     # never a partial breakdown
+    assert d.loc[d["variable"] == "language_at_home", "category"].nunique() == 12
+
+
 @pytest.mark.skipif(not (pt.RAW / "0006351.PT.json").is_file(), reason="run download_ine_portugal_census2011_timeline.py")
 def test_portugal_census2011():
     df, labels = pt.transform()
