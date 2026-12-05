@@ -217,6 +217,8 @@ sources:
     citizenship_group: {native: ["Reporting country"], neutral: ["Unknown"]}
   europa/eurostat_migr_pop3ctb_y2000_timeline:   # Slovenia at 1 Jan 2000 (timeline, Q125)
     country_of_birth: {native: ["Slovenia"], neutral: ["Not published (total minus the published countries of birth)"]}
+  europa/eurostat_census2001_birth_timeline:   # Eurostat, 2001 census round by country of birth (timeline, Q125)
+    country_of_birth: {native: ["Austria", "Bulgaria", "Greece", "Italy", "Romania", "Slovakia"], neutral: ["Not published (total minus the published countries of birth)", "Others"]}
   danmark/dst_bef5_timeline:   # BEF5 older years, 1 Jan (timeline, Q84/Q125)
     country_of_birth: {native: ["Denmark"]}
   liechtenstein/statistik_bevoelkerungsstand:   # Amt für Statistik, permanent population 31 Dec 2025 (Q58)

@@ -1162,7 +1162,7 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** Dejar el país sin dato en 2002.
 **Recomendación**: A.
 
-## Q137 — Italia 2001, país de nacimiento: la biblioteca digital del ISTAT responde 403 (no bloquea) · ABIERTA · 2026-12-04
+## Q137 — Italia 2001, país de nacimiento: la biblioteca digital del ISTAT responde 403 (no bloquea) · RESUELTA (2026-12-05: Italia 2001 sale de Eurostat cens_01nscbirth, ver Q140) · 2026-12-04
 **Contexto**: Italia no tiene país de nacimiento antes de 2006. El almacén DaWinci del censo de 2001 sigue fuera de servicio (Q102.4) y el fascículo nacional del censo («Struttura demografica e familiare della popolazione residente», https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop2001/) responde **403** a la descarga automática. No se ha esquivado el bloqueo ni se ha comprobado si el fascículo trae la tabla por país de nacimiento.
 **Opciones**: A (aplicada) dejar Italia sin país de nacimiento en 2000–2005; B) que el usuario descargue a mano el PDF del fascículo nacional en `data/raw/italia/istat_census2001_birthplace_timeline/` y se mira si trae la tabla; C) pedir la tabla al ISTAT (Fase 7).
 **Recomendación**: B si apetece (5 minutos); si no, A.
@@ -1182,3 +1182,12 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 2. La misma publicación da los miembros de las comunidades **fuera** de la Iglesia de Noruega a 1-1-2000 por comunidad (islam 49 633, católicos 42 598, Human-Etisk Forbund 67 950…). No se han usado: mezclarían fechas (1-7-1999 y 1-1-2000) y poblaciones, como en Q106.2. ¿Mostrarlos junto a la Iglesia de Noruega cuando respondas a Q106.2?
 3. **Dinamarca, mismo caso (añadido después)**: DST, «Nyt» nº 225 de 2000: 4 536 422 miembros de la Folkekirken a 1-1-2000, «85,1 %» del país. El resto es la población del 1-1-2000 (StatBank BEFOLK1) menos los miembros; reproduce el 85,1 % publicado. Opciones: A (aplicada) mostrarlo; B) no mostrar Dinamarca en 2000 en el modo Religión.
 **Recomendación**: A en el 1 y el 3; el 2, lo que decidas en Q106.2.
+
+## Q140 — País de nacimiento en 2001: ronda censal de 2001 de Eurostat para seis países (no bloquea) · ABIERTA · 2026-12-05
+**Contexto**: Austria, Bulgaria, Grecia, Italia, Rumanía y Eslovaquia no tenían dato de país de nacimiento cerca de 2000 (el primero era de 2006–2011) y sus oficinas no publican una tabla descargable del censo de 2001/2002. Eurostat sí tiene lo que cada oficina le transmitió para la ronda censal de 2001 (tabla `cens_01nscbirth`, solo país, todos los países de nacimiento). Añadido como dato de 2001 (Rumanía: 2002, su censo fue en marzo de 2002).
+**Puntos a confirmar**:
+1. ¿Vale Eurostat como fuente del censo de 2001 para estos seis países? Opciones: A (aplicada) sí, citando Eurostat; B) solo fuentes de las oficinas nacionales (quedarían sin dato hasta 2006–2011).
+2. **Eslovaquia**: Eurostat publica 539 703 personas (10 %) en «Others», sin explicar qué son. Opciones: A (aplicada) mostrarlo tal cual, avisando en la nota; B) no mostrar Eslovaquia 2001.
+3. En Austria (494 personas), Bulgaria (22), Grecia (66) y Rumanía (2 172) el total supera en eso a la suma de países; se muestra como «Not published», igual que Eslovenia 2000 (Q16 = B).
+4. La misma tabla cubre otros países que ya tienen su propia fuente de 2001 (Hungría, Portugal, Lituania, Chipre…); no se ha tocado. Polonia (2002) tiene ya fuente propia.
+**Recomendación**: A en el 1 y el 2.

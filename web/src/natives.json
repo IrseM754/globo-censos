@@ -1121,6 +1121,25 @@
    "unranked": []
   }
  },
+ "europa/eurostat_census2001_birth_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Austria",
+    "Bulgaria",
+    "Greece",
+    "Italy",
+    "Romania",
+    "Slovakia"
+   ],
+   "neutral": [
+    "Not published (total minus the published countries of birth)",
+    "Others"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "europa/eurostat_migr_pop1ctz": {
   "citizenship_country": {
    "foreign_only": false,

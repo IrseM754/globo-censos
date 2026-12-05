@@ -1,0 +1,955 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,7029527.0,0.8750892265159669,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,1523.0,0.00018959467571343243,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,7039.0,0.000876268497929646,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechia,54627.0,0.006800386310044435,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,1090.0,0.00013569152759529966,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,140099.0,0.017440593875755857,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,155.0,1.92955841993316e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,546.0,6.797025143764551e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,3060.0,0.0003809321783868045,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,2072.0,0.000257938390071065,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,France,5903.0,0.0007348505388945448,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,38808.0,0.00483111633295265,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,26099.0,0.0032490029162474546,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,228.0,2.8383181919016807e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,401.0,4.991954363827079e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,374.0,4.655837735838722e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Luxembourg,514.0,6.398664695778351e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,30953.0,0.003853265920786523,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,67.0,8.340671879711079e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,5248.0,0.0006533111346973693,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,41671.0,0.0051875244462603045,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,950.0,0.00011826325799590336,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,39044.0,0.004860495415991632,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,21021.0,0.002616854680349352,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,15981.0,0.0019894369747710857,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,1300.0,0.00016183393199439407,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,3214.0,0.0004001032749461404,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,135.0,1.6805831399417847e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Liechtenstein,327.0,4.0707458278589897e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,742.0,9.236982887680031e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,11713.0,0.0014581237272694907,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,6786.0,0.0008447731250107371,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,134402.0,0.016731387790700426,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,343.0,4.26992605185209e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,North Macedonia,13948.0,0.0017363536026598527,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,504.0,6.274177055782663e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,1834.0,0.00022831033175209133,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Türkiye,125026.0,0.015564191678100857,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,3272.0,0.00040732355806589034,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Andorra,1.0,1.2448763999568774e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,424.0,5.27827593581716e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Holy See,2.0,2.489752799913755e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Monaco,15.0,1.8673145999353162e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,6644.0,0.0008270958801313494,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Serbia and Montenegro,143077.0,0.017811318067663017,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,218.0,2.7138305519059928e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cameroon,226.0,2.8134206639025432e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Central African Republic,7.0,8.714134799698142e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Chad,8.0,9.95901119965502e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Congo,264.0,3.2864736958861567e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Democratic Republic of the Congo,379.0,4.718081555836566e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Equatorial Guinea,5.0,6.224381999784387e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Gabon,8.0,9.95901119965502e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,São Tomé and Príncipe,2.0,2.489752799913755e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,39.0,4.8550179598318225e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Djibouti,5.0,6.224381999784387e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Eritrea,31.0,3.8591168398663205e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,375.0,4.66828649983829e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,381.0,4.742979083835703e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Madagascar,42.0,5.228480879818886e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malawi,33.0,4.108092119857696e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritius,91.0,1.1328375239607586e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,37.0,4.606042679840446e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,146.0,1.817519543937041e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Seychelles,18.0,2.2407775199223796e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,137.0,1.705480667940922e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uganda,235.0,2.9254595398986622e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,128.0,1.593441791944803e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Zambia,85.0,1.0581449399633459e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,180.0,2.2407775199223793e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,562.0,6.996205367757651e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,9168.0,0.0011413026834804652,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,322.0,4.0085020078611455e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,895.0,0.00011141643779614053,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,383.0,4.767876611834841e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,2103.0,0.00026179750691093134,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Botswana,12.0,1.493851679948253e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lesotho,2.0,2.489752799913755e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Namibia,133.0,1.6556856119426472e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,1929.0,0.00024013665755168168,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Eswatini,16.0,1.991802239931004e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,50.0,6.224381999784388e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Burkina Faso,57.0,7.095795479754202e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cabo Verde,24.0,2.987703359896506e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Côte d’Ivoire,77.0,9.585548279667956e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,"Gambia, The",159.0,1.9793534759314353e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,1500.0,0.0001867314599935316,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea,91.0,1.1328375239607586e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea-Bissau,21.0,2.614240439909443e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,221.0,2.751176843904699e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mali,44.0,5.477456159810261e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,21.0,2.614240439909443e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,14.0,1.7428269599396284e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,2913.0,0.0003626324953074384,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Senegal,125.0,1.5560954999460968e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,437.0,5.440109867811555e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Togo,121.0,1.5063004439478217e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,1658.0,0.00020640050711285028,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,7371.0,0.0009175983944082144,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Antigua and Barbuda,5.0,6.224381999784387e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,12.0,1.493851679948253e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Barbados,15.0,1.8673145999353162e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,369.0,4.5935939158408776e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominica,8.0,9.95901119965502e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominican Republic,1502.0,0.000186980435273523,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Grenada,11.0,1.3693640399525653e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Haiti,35.0,4.357067399849071e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Kitts and Nevis,1.0,1.2448763999568774e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Lucia,8.0,9.95901119965502e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Vincent and the Grenadines,4.0,4.97950559982751e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Trinidad and Tobago,61.0,7.593746039736953e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belize,7.0,8.714134799698142e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Costa Rica,87.0,1.0830424679624833e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,44.0,5.477456159810261e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guatemala,193.0,2.4026114519167735e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Honduras,57.0,7.095795479754202e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,721.0,8.975558843689087e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,146.0,1.817519543937041e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,33.0,4.108092119857696e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,892.0,0.00011104297487615348,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,277.0,3.4483076278805505e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,2722.0,0.00033885535606826205,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,841.0,0.00010469410523637339,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,850.0,0.00010581449399633459,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,300.0,3.7346291998706327e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guyana,12.0,1.493851679948253e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Paraguay,115.0,1.431607859950409e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,878.0,0.00010930014791621384,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Suriname,13.0,1.6183393199439408e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,147.0,1.82996830793661e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,510.0,6.348869639780075e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,187.0,2.327918867919361e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,66.0,8.216184239715392e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,141.0,1.7552757239391973e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,23.0,2.863215719900818e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,381.0,4.742979083835703e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,China,8515.0,0.0010600122545632812,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,1957.0,0.00024362231147156092,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,147.0,1.82996830793661e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,19.0,2.3652651599180672e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of Korea,1446.0,0.00018000912743376449,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,2405.0,0.000299392774189629,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,1349.0,0.00016793382635418277,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bhutan,13.0,1.6183393199439408e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,India,8163.0,0.001016192605284799,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,11459.0,0.0014265038667105859,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Maldives,9.0,1.1203887599611898e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,158.0,1.9669047119318664e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,2197.0,0.000273499345070526,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,701.0,8.726583563697711e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Brunei Darussalam,4.0,4.97950559982751e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,610.0,7.593746039736952e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,849.0,0.0001056900063563389,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,110.0,1.3693640399525653e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malaysia,332.0,4.132989647856833e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Myanmar/Burma,35.0,4.357067399849071e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,8881.0,0.0011055747308017028,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Singapore,151.0,1.879763363934885e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Thailand,2607.0,0.000324539277468758,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Viet Nam,2376.0,0.0002957826326297541,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,451.0,5.614392563805517e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,150.0,1.8673145999353163e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,9.0,1.1203887599611898e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,3101.0,0.0003860361716266277,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,1658.0,0.00020640050711285028,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,416.0,5.1786858238206104e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,185.0,2.3030213399202234e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,1147.0,0.00014278732307505384,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Oman,12.0,1.493851679948253e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,23.0,2.863215719900818e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,230.0,2.863215719900818e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,1659.0,0.00020652499475284596,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,76.0,9.461060639672269e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,44.0,5.477456159810261e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,1686.0,0.00020988616103272955,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,246.0,3.0623959438939187e-05,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Fiji,18.0,2.2407775199223796e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Papua New Guinea,56.0,6.971307839758514e-06,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Federated States of Micronesia,1.0,1.2448763999568774e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Naoero,1.0,1.2448763999568774e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Palau,2.0,2.489752799913755e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Samoa,6.0,7.469258399741265e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tonga,3.0,3.7346291998706323e-07,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Others,867.0,0.00010793078387626128,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2001,culture,country_of_birth,Not published (total minus the published countries of birth),494.0,6.149689415786974e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,7885041.0,0.9944683380458401,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,29.0,3.6575056240455015e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechia,383.0,4.8304298414118174e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,13.0,1.6395714866410869e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,669.0,8.437487112022209e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,16.0,2.0179341374044144e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,8.0,1.0089670687022072e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,3108.0,0.00039198370619080754,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,36.0,4.540351809159933e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,France,155.0,1.9548736956105265e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,34.0,4.288110041984381e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,236.0,2.9764528526715115e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,169.0,2.131442932633413e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,48.0,6.053802412213243e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,44.0,5.54931887786214e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,160.0,2.0179341374044146e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,25.0,3.1530220896943977e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,61.0,7.693373898854331e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,796.0,0.00010039222333586962,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,13.0,1.6395714866410869e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,7364.0,0.0009287541867403818,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,15.0,1.8918132538166386e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,135.0,1.702631928434975e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,14.0,1.7656923702288627e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,40.0,5.0448353435110365e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,17.0,2.1440550209921905e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,43.0,5.423197994274364e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,124.0,1.5638989564884213e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,41.0,5.170956227098812e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,1062.0,0.000133940378370218,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,North Macedonia,1648.0,0.0002078472161526547,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,166.0,2.09360666755708e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,186.0,2.345848434732632e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Türkiye,1106.0,0.00013948969724808015,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,3416.0,0.00043082893833584253,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,224.0,2.8251077923661804e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,12792.0,0.0016133383428548293,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Serbia and Montenegro,987.0,0.00012448131210113483,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,5.0,6.306044179388796e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Cameroon,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Congo,20.0,2.5224176717555183e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Democratic Republic of the Congo,7.0,8.828461851144314e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Equatorial Guinea,6.0,7.567253015266554e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,43.0,5.423197994274364e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,8.0,1.0089670687022072e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,4.0,5.044835343511036e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Uganda,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,10.0,1.2612088358777591e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,5.0,6.306044179388796e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,71.0,8.954582734732089e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,67.0,8.450099200380986e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,63.0,7.945615666029882e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,41.0,5.170956227098812e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,22.0,2.77465943893107e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,26.0,3.2791429732821738e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Botswana,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,25.0,3.1530220896943977e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Burkina Faso,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Côte d’Ivoire,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,5.0,6.306044179388796e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,11.0,1.387329719465535e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,48.0,6.053802412213243e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Senegal,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,53.0,6.684406830152123e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,256.0,3.228694619847063e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Barbados,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,137.0,1.72785610515253e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,10.0,1.2612088358777591e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,33.0,4.161989158396605e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,4.0,5.044835343511036e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,20.0,2.5224176717555183e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,15.0,1.8918132538166386e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,9.0,1.1350879522899833e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,6.0,7.567253015266554e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,17.0,2.1440550209921905e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,4.0,5.044835343511036e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,371.0,4.679084781106486e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,33.0,4.161989158396605e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,51.0,6.432165062976571e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,76.0,9.585187152670969e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,199.0,2.5098055833967406e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,China,524.0,6.608734299999458e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,40.0,5.0448353435110365e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,37.0,4.666472692747709e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of Korea,33.0,4.161989158396605e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,362.0,4.565575985877488e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,281.0,3.543996828816503e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bhutan,37.0,4.666472692747709e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,India,229.0,2.8881682341600682e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,209.0,2.6359264669845166e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Maldives,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,2.0,2.522417671755518e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,47.0,5.927681528625468e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,10.0,1.2612088358777591e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,7.0,8.828461851144314e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,1.0,1.261208835877759e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,17.0,2.1440550209921905e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Viet Nam,615.0,7.756434340648218e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,1850.0,0.00023332363463738544,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,51.0,6.432165062976571e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,4.0,5.044835343511036e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,311.0,3.922359479579831e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,148.0,1.8665890770990835e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,158.0,1.9927099606868595e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,69.0,8.702340967556538e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,515.0,6.495225504770459e-05,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,4.0,5.044835343511036e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,6.0,7.567253015266554e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,951.0,0.00011994096029197489,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,7.0,8.828461851144314e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,48.0,6.053802412213243e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,22.0,2.77465943893107e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,3.0,3.783626507633277e-07,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Others,34.0,4.288110041984381e-06,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2001,culture,country_of_birth,Not published (total minus the published countries of birth),22.0,2.77465943893107e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,9811203.0,0.8973034535910922,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,4671.0,0.000427195771173422,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,38880.0,0.0035558491935822408,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechia,3725.0,0.0003406774240250475,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,820.0,7.49947617988024e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,101425.0,0.009276028921272602,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,61.0,5.578878621618228e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,498.0,4.554559923878487e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,972.0,8.889622983955602e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,France,6638.0,0.0006070917424639638,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,358.0,3.2741615517038126e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,5929.0,0.000542248710615975,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,22535.0,0.0020609840940683075,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,57.0,5.213050515282606e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,169.0,1.5456237492680008e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Luxembourg,99.0,9.054245631806633e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,1586.0,0.00014505084416207393,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,100.0,9.145702658390538e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,3083.0,0.0002819620129581803,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,2252.0,0.0002059612238669549,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,15468.0,0.0014146572871998483,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,292.0,2.670545176250037e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,26548.0,0.00242800114174952,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,108.0,9.877358871061781e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,411.0,3.758883792598511e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,849.0,7.764701556973566e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,5428.0,0.0004964287402974384,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,32.0,2.926624850684972e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Liechtenstein,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,459.0,4.1978775202012564e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,3567.0,0.00032622721382479045,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,13304.0,0.0012167442816722772,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,366.0,3.347327172970937e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,6354.0,0.0005811179469141347,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,North Macedonia,936.0,8.560377688253543e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,71686.0,0.006556188407693841,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,403852.0,0.036935103099963354,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Türkiye,76561.0,0.0070020414122903794,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,16660.0,0.0015236740628878636,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Andorra,4.0,3.658281063356215e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,569.0,5.2039048126242155e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Holy See,8.0,7.31656212671243e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Monaco,22.0,2.0120545848459184e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,72680.0,0.006647096692118243,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,San Marino,9.0,8.231132392551484e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Serbia and Montenegro,5102.0,0.00046661374963108523,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,19.0,1.737683505094202e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Cameroon,438.0,4.0058177643750555e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Central African Republic,92.0,8.414046445719295e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Chad,24.0,2.194968638013729e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Congo,851.0,7.782992962290348e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Democratic Republic of the Congo,1226.0,0.000112126314591868,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Gabon,45.0,4.115566196275742e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,São Tomé and Príncipe,4.0,3.658281063356215e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,138.0,1.2621069668578942e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Djibouti,24.0,2.194968638013729e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Eritrea,100.0,9.145702658390538e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,2506.0,0.00022919130861926687,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,368.0,3.365618578287718e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Madagascar,141.0,1.2895440748330657e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Malawi,20.0,1.8291405316781074e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritius,52.0,4.755765382363079e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,66.0,6.0361637545377545e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,126.0,1.1523585349572078e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Seychelles,33.0,3.0180818772688772e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,67.0,6.12762078112166e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Uganda,94.0,8.596960498887105e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,402.0,3.676572468672996e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Zambia,242.0,2.21326004333051e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,448.0,4.097274790958961e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,320.0,2.926624850684972e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,32687.0,0.002989455827948115,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,592.0,5.414255973767198e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,802.0,7.334853532029211e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,1417.0,0.0001295946066693939,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,294.0,2.688836581566818e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Western Sahara,4.0,3.658281063356215e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Botswana,3.0,2.743710797517161e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Lesotho,2.0,1.8291405316781075e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Namibia,7.0,6.401991860873376e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,5546.0,0.0005072206694343392,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Eswatini,13.0,1.1889413455907698e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,9.0,8.231132392551484e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Burkina Faso,7.0,6.401991860873376e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Cabo Verde,34.0,3.109538903852783e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Côte d’Ivoire,117.0,1.070047211031693e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,"Gambia, The",44.0,4.024109169691837e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,407.0,3.722300981964949e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea,24.0,2.194968638013729e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea-Bissau,7.0,6.401991860873376e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,21.0,1.920597558262013e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mali,17.0,1.5547694519263914e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,5.0,4.5728513291952685e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,76.0,6.950734020376808e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,1889.0,0.00017276232321699724,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Senegal,46.0,4.207023222859647e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,260.0,2.3778826911815397e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Togo,14.0,1.2803983721746752e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bermuda,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,12477.0,0.0011411093206873874,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,23091.0,0.002111834200848959,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Antigua and Barbuda,14.0,1.2803983721746752e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,21.0,1.920597558262013e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Barbados,8.0,7.31656212671243e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,210.0,1.9205975582620127e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominica,402.0,3.676572468672996e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominican Republic,171.0,1.5639151545847818e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Grenada,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Haiti,32.0,2.926624850684972e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Kitts and Nevis,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Lucia,1.0,9.145702658390538e-08,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Vincent and the Grenadines,115.0,1.0517558057149117e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Trinidad and Tobago,10.0,9.145702658390537e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Belize,2.0,1.8291405316781075e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Costa Rica,27.0,2.4693397177654452e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,34.0,3.109538903852783e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Guatemala,33.0,3.0180818772688772e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Honduras,33.0,3.0180818772688772e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,363.0,3.319890064995765e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,30.0,2.7437107975171612e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,138.0,1.2621069668578942e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,632.0,5.7800840801028196e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,18.0,1.6462264785102968e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,2113.0,0.00019324869717179206,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,395.0,3.6125525500642625e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,388.0,3.548532631455528e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,46.0,4.207023222859647e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Guyana,12.0,1.0974843190068644e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Paraguay,57.0,5.213050515282606e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,170.0,1.5547694519263913e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Suriname,2.0,1.8291405316781075e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,120.0,1.0974843190068645e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,867.0,7.929324204824596e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,24399.0,0.0022314599916207073,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,213.0,1.9480346662371846e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,67.0,6.12762078112166e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,98.0,8.962788605222727e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,5213.0,0.0004767654795818987,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,China,616.0,5.633752837568571e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,560.0,5.121593488698701e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,12.0,1.0974843190068644e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,11.0,1.0060272924229592e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of Korea,204.0,1.8657233423116696e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,334.0,3.0546646879024395e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,4736.0,0.00043314047790137585,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bhutan,3.0,2.743710797517161e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,India,7046.0,0.0006444062093101972,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,1291.0,0.00011807102131982183,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Maldives,4.0,3.658281063356215e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,14.0,1.2803983721746752e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,10877.0,0.0009947780781531387,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,818.0,7.48118477456346e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,10.0,9.145702658390537e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,261.0,2.3870283938399302e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Malaysia,47.0,4.2984802494435524e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Myanmar/Burma,21.0,1.920597558262013e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,6115.0,0.0005592597175605814,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Singapore,71.0,6.493448887457281e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Thailand,325.0,2.9723533639769248e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Timor-Leste,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Viet Nam,226.0,2.0669288007962614e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,8979.0,0.0008211926416968864,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,390.0,3.56682403677231e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,26.0,2.3778826911815396e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,6937.0,0.0006344373934125516,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,673.0,6.155057889096832e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,820.0,7.49947617988024e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,148.0,1.3535639934417995e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,2227.0,0.00020367479820235728,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Palestine*,396.0,3.621698252722653e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Oman,3.0,2.743710797517161e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,12.0,1.0974843190068644e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,460.0,4.207023222859647e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,6050.0,0.0005533150108326275,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,78.0,7.133648073544619e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,25.0,2.2864256645976344e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,20449.0,0.001870204736614281,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,506.0,4.627725545145612e-05,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Fiji,9.0,8.231132392551484e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Papua New Guinea,1.0,9.145702658390538e-08,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Solomon Islands,19.0,1.737683505094202e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Vanuatu,5.0,4.5728513291952685e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Kiribati,3.0,2.743710797517161e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Federated States of Micronesia,5.0,4.5728513291952685e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Naoero,4.0,3.658281063356215e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Palau,12.0,1.0974843190068644e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Samoa,6.0,5.487421595034322e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Tonga,3.0,2.743710797517161e-07,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Tuvalu,78.0,7.133648073544619e-06,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Others,1521.0,0.00013910613743412008,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2001,culture,country_of_birth,Not published (total minus the published countries of birth),66.0,6.0361637545377545e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,54755699.0,0.9606980303652146,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,42977.0,0.0007540387577009258,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,9645.0,0.00016922316164519232,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechia,7126.0,0.00012502687919996273,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,2593.0,4.54946250021756e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,195309.0,0.003426729546683345,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,338.0,5.930267354699326e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,2206.0,3.870464433274176e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,14853.0,0.0002605984053826896,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,20433.0,0.00035850045224429387,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,France,131293.0,0.002303557963906919,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,78677.0,0.0013804013155789315,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,274.0,4.807376494637915e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,583.0,1.0228833928371915e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,530.0,9.298939934883559e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Luxembourg,4732.0,8.302374296579057e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,6073.0,0.00010655181551801482,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,1576.0,2.7651187429012242e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,10046.0,0.0001762587746902646,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,16982.0,0.00029795207164942,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,33968.0,0.0005959743239775939,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,4158.0,7.295281556461479e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,86616.0,0.001519692417735612,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,20872.0,0.0003662027817375276,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,2803.0,4.9179110636752104e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,2230.0,3.9125728405264784e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,5091.0,8.932245888394755e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,173.0,3.0353143561035015e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Liechtenstein,95.0,1.6667911204036568e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,1071.0,1.8790876736340172e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,194370.0,0.003410254632345882,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,50888.0,0.0008928385951063293,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,15936.0,0.0002795998241552913,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,4335.0,7.605831059947212e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,North Macedonia,24873.0,0.00043640100566105425,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,294.0,5.158279888407106e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,159207.0,0.002793313830590579,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Türkiye,8149.0,0.00014297558779125682,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,11409.0,0.00020017284097563495,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Andorra,23.0,4.0353890283456956e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,1830.0,3.210766052988097e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Holy See,61.0,1.0702553509960324e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Monaco,1706.0,2.9932059488511984e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,17948.0,0.00031490070556847193,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,San Marino,2273.0,3.9880170701868545e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Serbia and Montenegro,52518.0,0.0009214372216985184,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,1124.0,1.9720770729828528e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cameroon,2256.0,3.9581902817164736e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Central African Republic,78.0,1.3685232356998445e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Chad,118.0,2.0703300232382264e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Congo,2101.0,3.68624015154535e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Democratic Republic of the Congo,2129.0,3.735366626673037e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Equatorial Guinea,59.0,1.0351650116191132e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Gabon,114.0,2.000149344484388e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,São Tomé and Príncipe,41.0,7.193519572268414e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,585.0,1.0263924267748833e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Comoros,18.0,3.158130543922718e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Djibouti,64.0,1.122890860061411e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Eritrea,12537.0,0.00021996379238421732,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,13415.0,0.0002353684513706848,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,1632.0,2.863371693156598e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Madagascar,1205.0,2.114192947459375e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malawi,121.0,2.122965532303605e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritius,5727.0,0.00010048118680580782,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,496.0,8.702404165475934e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,535.0,9.386665783325856e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Seychelles,778.0,1.3650142017621526e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,6717.0,0.00011785090479738276,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uganda,548.0,9.61475298927583e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,980.0,1.7194266294690354e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Zambia,639.0,1.121136343092565e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,665.0,1.1667537842825598e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,11834.0,0.00020762953809323027,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,34657.0,0.0006080629458929425,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,37608.0,0.0006598387416435865,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,155807.0,0.002733660253649816,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,738.0,1.2948335230083144e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,59758.0,0.0010484642502429655,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Botswana,21.0,3.6844856345765044e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lesotho,12.0,2.1054203626151455e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Namibia,68.0,1.193071538815249e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,4638.0,8.137449701507537e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Eswatini,22.0,3.8599373314610997e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,762.0,1.3369419302606174e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Burkina Faso,2545.0,4.4652456857129546e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cabo Verde,3263.0,5.7249888693443495e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Côte d’Ivoire,7242.0,0.00012706211888382403,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,"Gambia, The",338.0,5.930267354699326e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,17471.0,0.0003065316596270767,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea,739.0,1.2965880399771603e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea-Bissau,196.0,3.438853258938071e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,248.0,4.351202082737967e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mali,288.0,5.053008870276349e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,212.0,3.7195759739534236e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,114.0,2.000149344484388e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,15408.0,0.00027033597455978467,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Senegal,29408.0,0.0005159683501982183,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,521.0,9.141033407687423e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Togo,775.0,1.3597506508556148e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,23487.0,0.0004120834004728493,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,50781.0,0.0008909612619496641,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Antigua and Barbuda,15.0,2.631775453268932e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,95.0,1.6667911204036568e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Barbados,33.0,5.78990599719165e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,9287.0,0.0001629419908967238,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominica,44.0,7.719874662922199e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominican Republic,14916.0,0.0002617037510730626,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Grenada,12.0,2.1054203626151455e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Haiti,403.0,7.070703384449197e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Jamaica,238.0,4.175750385853372e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Kitts and Nevis,7.0,1.228161878192168e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Lucia,20.0,3.509033937691909e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saint Vincent and the Grenadines,7.0,1.228161878192168e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Trinidad and Tobago,110.0,1.92996866573055e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Belize,13.0,2.2808720594997408e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Costa Rica,799.0,1.4018590581079177e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,4051.0,7.107548240794961e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guatemala,1294.0,2.2703449576866653e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Honduras,663.0,1.1632447503448678e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,4338.0,7.61109461085375e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,601.0,1.0544646982764187e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,731.0,1.2825519042263928e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,51677.0,0.000906681733990524,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,2411.0,4.2301404118875964e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,42799.0,0.0007509157174963801,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,9013.0,0.0001581346144020859,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,16398.0,0.0002877056925513596,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,14557.0,0.0002554050351549056,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Guyana,46.0,8.070778056691391e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Paraguay,707.0,1.2404434969740898e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,32875.0,0.0005767974535081076,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Suriname,36.0,6.316261087845436e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,4999.0,8.770830327260926e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,35986.0,0.0006313804764089052,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,495.0,8.684858995787475e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,72.0,1.2632522175690872e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,53.0,9.298939934883559e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,60.0,1.0527101813075728e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,870.0,1.5264297628959806e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,China,39877.0,0.0006996487316667013,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,5002.0,8.776093878167464e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,46.0,8.070778056691391e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,46.0,8.070778056691391e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of Korea,2767.0,4.854748452796756e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Taiwan,533.0,9.351575443948938e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,201.0,3.5265791073803686e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,13099.0,0.00022982417774913158,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bhutan,25.0,4.386292422114886e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,India,29299.0,0.0005140559267021762,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,7229.0,0.00012683403167787404,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Maldives,10.0,1.7545169688459545e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,257.0,4.509108609934103e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,14507.0,0.00025452777667048264,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Sri Lanka,23425.0,0.00041099559995216487,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Brunei Darussalam,25.0,4.386292422114886e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,298.0,5.2284605671609445e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,1295.0,2.2720994746555112e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,220.0,3.8599373314611e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Malaysia,355.0,6.228535239403139e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Myanmar/Burma,162.0,2.8423174895304464e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,48285.0,0.0008471685184072692,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Singapore,351.0,6.1583545606493e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Thailand,3986.0,6.993504637819974e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Timor-Leste,60.0,1.0527101813075728e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Viet Nam,2533.0,4.444191482086803e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,226.0,3.965208349591857e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,91.0,1.5966104416498186e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,27.0,4.7371958158840774e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,1311.0,2.3001717461570462e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,2311.0,4.054688715003001e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,2022.0,3.54763331100652e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,278.0,4.877557173391754e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,3706.0,6.502239886543107e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Palestine*,275.0,4.824921664326375e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Oman,30.0,5.263550906537864e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,23.0,4.0353890283456956e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,462.0,8.10586839606831e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,2767.0,4.854748452796756e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,122.0,2.1405107019920647e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,255.0,4.4740182705571845e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,17872.0,0.00031356727267214897,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,602.0,1.0562192152452646e-05,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Fiji,40.0,7.018067875383818e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Papua New Guinea,32.0,5.614454300307055e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Solomon Islands,6.0,1.0527101813075727e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Vanuatu,19.0,3.333582240807314e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Kiribati,9.0,1.579065271961359e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Marshall Islands,10.0,1.7545169688459545e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Federated States of Micronesia,19.0,3.333582240807314e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Naoero,8.0,1.4036135750767636e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Palau,9.0,1.579065271961359e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Samoa,57.0,1.000074672242194e-06,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tonga,22.0,3.8599373314610997e-07,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2001,culture,country_of_birth,Tuvalu,24.0,4.210840725230291e-07,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Romania,21546991.0,0.993820249957405,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Belgium,243.0,1.1207983552768431e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Bulgaria,19928.0,0.0009191468981052235,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Czechia,562.0,2.5921344677596128e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Denmark,56.0,2.582909789938404e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Germany,2361.0,0.00010889732167936736,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Ireland,72.0,3.320884015635091e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Greece,4438.0,0.00020469560085261852,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Spain,219.0,1.0101022214223401e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,France,968.0,4.464744065464956e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Croatia,1540.0,7.103001922330611e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Italy,2536.0,0.00011696891477292487,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Hungary,5775.0,0.00026636257208739793,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Netherlands,284.0,1.3099042506116192e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Austria,551.0,2.5413987397429653e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Poland,432.0,1.9925304093810547e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Portugal,116.0,5.35031313630098e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Slovenia,80.0,3.6898711284834342e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Slovakia,277.0,1.2776178782373892e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Finland,102.0,4.704585688816379e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Sweden,93.0,4.289475186861992e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,United Kingdom,452.0,2.0847771875931405e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Bosnia and Herzegovina,122.0,5.627053470937238e-06,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Moldova,39440.0,0.001819106466342333,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,North Macedonia,517.0,2.3845792167824196e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Albania,694.0,3.2009632039593796e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Türkiye,2873.0,0.00013251249690166133,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Ukraine,14014.0,0.0006463731749320856,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Russia,7829.0,0.0003611000133112101,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Serbia and Montenegro,2043.0,9.42300839436457e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,United States,1463.0,6.747851826214081e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,China,2157.0,9.94881503017346e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Iran,925.0,4.266413492308971e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Iraq,1026.0,4.732259722280005e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Israel,808.0,3.7267698397682684e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Jordan,831.0,3.8328536347121673e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Lebanon,1027.0,4.736872061190609e-05,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Syria,7412.0,0.0003418665600539902,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Others,7545.0,0.0003480009708050939,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2002,culture,country_of_birth,Not published (total minus the published countries of birth),2172.0,0.00010018000113832524,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovakia,4720680.0,0.8775387097763621,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Belgium,179.0,3.327474623358686e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bulgaria,1043.0,0.00019388581185268767,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Czechia,75585.0,0.014050679855115435,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Denmark,17.0,3.160171430005456e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Germany,735.0,0.0001366309412384712,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Estonia,9.0,1.6730319335323003e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ireland,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Greece,26.0,4.833203363537756e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Spain,30.0,5.576773111774334e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,France,1393.0,0.00025894816482338823,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Croatia,273.0,5.074863531714644e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Italy,117.0,2.1749415135919904e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cyprus,12.0,2.2307092447097337e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Latvia,14.0,2.6024941188280227e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Lithuania,27.0,5.019095800596901e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Hungary,17293.0,0.0032146379140637854,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Malta,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Netherlands,33.0,6.134450422951767e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Austria,808.0,0.00015020108914378874,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Poland,3473.0,0.0006456044339064088,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Portugal,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Romania,3207.0,0.0005961570456486763,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Slovenia,42.0,7.807482356484067e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Finland,11.0,2.044816807650589e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sweden,23.0,4.275526052360323e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iceland,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Liechtenstein,7.0,1.3012470594140113e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Norway,9.0,1.6730319335323003e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Switzerland,51.0,9.480514290016368e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,United Kingdom,98.0,1.8217458831796158e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bosnia and Herzegovina,135.0,2.5095479002984503e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Moldova,23.0,4.275526052360323e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,North Macedonia,156.0,2.8999220181226538e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Georgia,31.0,5.762665548833479e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Albania,17.0,3.160171430005456e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Türkiye,30.0,5.576773111774334e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ukraine,7535.0,0.0014006995132406536,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Belarus,174.0,3.234528404829114e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Russia,1790.0,0.0003327474623358686,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Serbia and Montenegro,1518.0,0.0002821847194557813,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Angola,31.0,5.762665548833479e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Central African Republic,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Chad,24.0,4.4614184894194675e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Congo,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Democratic Republic of the Congo,6.0,1.1153546223548669e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,São Tomé and Príncipe,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Burundi,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ethiopia,13.0,2.416601681768878e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kenya,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Madagascar,15.0,2.788386555887167e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mozambique,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Rwanda,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Somalia,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tanzania,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Zambia,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Zimbabwe,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Algeria,24.0,4.4614184894194675e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Egypt,27.0,5.019095800596901e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Libya,19.0,3.531956304123745e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Morocco,10.0,1.8589243705914448e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sudan,13.0,2.416601681768878e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tunisia,16.0,2.9742789929463116e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,South Africa,16.0,2.9742789929463116e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Benin,33.0,6.134450422951767e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Côte d’Ivoire,11.0,2.044816807650589e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ghana,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guinea-Bissau,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Liberia,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mauritania,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Niger,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nigeria,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Sierra Leone,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Canada,115.0,2.1377630261801613e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,United States,835.0,0.00015522018494438562,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahamas,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cuba,66.0,1.2268900845903534e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Dominican Republic,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Grenada,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Costa Rica,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,El Salvador,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guatemala,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mexico,9.0,1.6730319335323003e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nicaragua,8.0,1.4871394964731558e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Panama,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Argentina,58.0,1.0781761349430378e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bolivia,7.0,1.3012470594140113e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Brazil,12.0,2.2307092447097337e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Chile,5.0,9.294621852957224e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Colombia,10.0,1.8589243705914448e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Ecuador,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Guyana,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Paraguay,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Peru,14.0,2.6024941188280227e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Uruguay,7.0,1.3012470594140113e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Venezuela,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kazakhstan,59.0,1.0967653786489524e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kyrgyzstan,10.0,1.8589243705914448e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Tajikistan,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Turkmenistan,7.0,1.3012470594140113e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Uzbekistan,23.0,4.275526052360323e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,China,142.0,2.6396726062398514e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Japan,16.0,2.9742789929463116e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Mongolia,31.0,5.762665548833479e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,North Korea,13.0,2.416601681768878e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Republic of Korea,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Afghanistan,74.0,1.375604034237669e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bangladesh,9.0,1.6730319335323003e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,India,19.0,3.531956304123745e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iran,31.0,5.762665548833479e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Nepal,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Pakistan,6.0,1.1153546223548669e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Cambodia,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Indonesia,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Laos,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Myanmar/Burma,22.0,4.089633615301178e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Philippines,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Singapore,7.0,1.3012470594140113e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Thailand,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Viet Nam,693.0,0.00012882345888198712,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Armenia,106.0,1.9704598328269315e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Azerbaijan,11.0,2.044816807650589e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Bahrain,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Iraq,29.0,5.390880674715189e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Israel,43.0,7.993374793543212e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Jordan,26.0,4.833203363537756e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kuwait,29.0,5.390880674715189e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Lebanon,39.0,7.249805045306634e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Oman,2.0,3.7178487411828895e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Qatar,4.0,7.435697482365779e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Saudi Arabia,6.0,1.1153546223548669e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Syria,107.0,1.989049076532846e-05,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,United Arab Emirates,12.0,2.2307092447097337e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Yemen,17.0,3.160171430005456e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Australia,53.0,9.852299164134658e-06,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,New Zealand,3.0,5.576773111774334e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Papua New Guinea,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Kiribati,1.0,1.8589243705914448e-07,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2001,culture,country_of_birth,Others,539703.0,0.10032670595813145,europa/eurostat_census2001_birth_timeline
+AL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+BA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+BE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CH,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CY,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CZ,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+DE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+DK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+EE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+ES,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+FI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+FR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+HR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+HU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+IE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+IS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LU,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LV,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+ME,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+MK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+MT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+NL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+NO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+PL,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+PT,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+RO,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+RS,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+SE,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+SI,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+TR,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+UA,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+XK,NUTS0,NUTS2024,2001,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+AL,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+AT,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+BA,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+BE,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+BG,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CH,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CY,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+CZ,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+DE,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+DK,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+EE,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+EL,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+ES,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+FI,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+FR,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+HR,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+HU,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+IE,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+IS,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+IT,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LI,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LT,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LU,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+LV,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+ME,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+MK,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+MT,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+NL,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+NO,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+PL,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+PT,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+RS,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+SE,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+SI,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+SK,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+TR,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+UA,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline
+XK,NUTS0,NUTS2024,2002,culture,country_of_birth,no data,,,europa/eurostat_census2001_birth_timeline

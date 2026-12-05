@@ -122,6 +122,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "crna_gora/monstat_census1991", note: "note.monstat1991" },
   { source: "severna_makedonija/makstat_census1994", note: "note.makstat1994" },
   { source: "europa/eurostat_migr_pop3ctb_y2000_timeline", note: "note.eurostat2000_birth" },
+  { source: "europa/eurostat_census2001_birth_timeline", note: "note.eurostat_cens01_birth" },
   { source: "romania/ins_census2002", note: "note.ins2002" },
   { source: "srbija/rzs_census2002", note: "note.rzs2002" },
   { source: "eeuu/census_decennial", note: "note.us_decennial" },
