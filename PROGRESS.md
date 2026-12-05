@@ -2020,3 +2020,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Enviado el resumen de la noche (06:00 o más tarde) con `notify.ps1`.
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-05 15:02 → 15:30 — turno nocturno (tarea programada, disparada fuera de la ventana 23:00–07:30) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde `7e86485`). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Suiza, país de nacimiento 2025**: al arrancar estaba sin commit desde las 06:25 y no había ninguna tarea marcada «EN CURSO (sesión interactiva)», así que se revisó para cerrarla (test `tests/test_bfs_switzerland_birth.py` verde, `validate.py` completo verde, `tsc --noEmit` sin errores, 120/120 tests de la web). **La sesión interactiva seguía viva y la cerró ella misma a las 15:07 con `c75fcd7`** mientras corría el validador; el commit de este turno no encontró nada que añadir (sin cambios en el repositorio). **Nota para los turnos siguientes**: que los ficheros lleven horas sin tocar no significa que la sesión interactiva haya terminado.
+- La suite completa de `pytest tests` no terminó en 10 minutos (se dejó en segundo plano); no es un fallo conocido, solo lenta.
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133). Queda además un `.git/next-index-10008.lock` huérfano (proceso inexistente), no tocado.
+- Reintentos (uno por portal, cliente normal): `statbank.hagstova.fo` **403** (Q133), `nso.gov.mt` **403** (Malta), WFS de `www.ideandorra.ad` **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
