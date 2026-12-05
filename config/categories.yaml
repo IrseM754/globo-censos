@@ -55824,6 +55824,29 @@ osterreich/statistik_austria_bevstand_timeline:
   - en: Austria
     original: Österreich
     status: ok
+osterreich/statistik_austria_religion2021:
+  religion:
+  - en: Other religion, denomination or religious community
+    original: Andere Religion, Konfession oder Glaubensgemeinschaft
+    status: ok
+  - en: Protestant (Augsburg and Helvetic Confessions)
+    original: Evangelisch A.B. und H.B.
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: No religion, denomination or religious community
+    original: Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig
+    status: ok
+  - en: Not published (other Christian churches)
+    original: Not published (rest of «Christentum»)
+    status: ok
+  - en: Orthodox
+    original: Orthodox
+    status: ok
+  - en: Roman Catholic
+    original: Römisch-katholisch
+    status: ok
 osterreich/statistik_austria_vz2001_timeline:
   citizenship_country:
   - en: Africa

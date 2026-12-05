@@ -3624,6 +3624,26 @@
    ]
   },
   {
+   "source_id": "osterreich/statistik_austria_religion2021",
+   "title": "Statistik Austria — Population by religion and Bundesland, 2021 (Microcensus additional questions)",
+   "downloaded": "2026-12-05",
+   "licence": "Statistik Austria, CC BY 4.0 (as ../statistik_austria_bevstand/SOURCE.md). Source to cite: STATISTIK AUSTRIA, Zusatzfragen zur Mikrozensus-Arbeitskräfteerhebung zu \"Religionszugehörigkeit\" 2021. Raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "osterreich/statistik_austria_vz2001_timeline",
    "title": "Statistik Austria — Volkszählung 2001 (census of 15 May 2001), tables of the historical censuses page",
    "downloaded": "2026-12-03",

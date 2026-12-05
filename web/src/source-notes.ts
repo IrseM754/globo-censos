@@ -79,6 +79,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "eire/cso_census_timeline", note: "note.cso_census_timeline" },
   { source: "uk/nomis_census1991_timeline", note: "note.nomis_census1991" },
   { source: "osterreich/statistik_austria_vz2001_timeline", note: "note.statistik_austria_vz2001" },
+  { source: "osterreich/statistik_austria_religion2021", note: "note.statistik_austria_religion2021" },
   { source: "switzerland/bfs_vz2000_timeline", note: "note.bfs_vz2000" },
   { source: "italia/istat_census2001", note: "note.istat_census2001_timeline" },
   { source: "luxembourg/statec_census", note: "note.statec_census_timeline" },

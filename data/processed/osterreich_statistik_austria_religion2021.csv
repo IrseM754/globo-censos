@@ -1,0 +1,399 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+AT,NUTS0,NUTS2024,2021,religion,religion,Römisch-katholisch,4933332.991583783,0.5520838914459916,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,340291.8361805024,0.03808168665410127,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,Orthodox,436667.5693175303,0.04886698938595055,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),383438.26132434607,0.042910155832247936,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,Islam,745568.5553568298,0.08343576038418209,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",98846.24558630012,0.011061775074013663,osterreich/statistik_austria_religion2021
+AT,NUTS0,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",1997693.944808352,0.2235597412235128,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,194119.8444837253,0.6550381173088556,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,33660.83520189571,0.1135851420875313,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,Orthodox,7967.821311220329,0.02688662091521876,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),2115.178123227992,0.0071374583020969926,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,Islam,6433.604376670666,0.02170955838962504,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",2134.6750988020162,0.007203248907932227,osterreich/statistik_austria_religion2021
+AT11,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",49916.97035113219,0.16843985408874004,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,356860.9263068448,0.6344381519320293,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,41795.002763373006,0.07430442045758885,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,Orthodox,20712.057453216512,0.03682252240199001,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),15112.725078762764,0.02686785989392074,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,Islam,31058.94561263269,0.05521753322607497,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",3879.517326214014,0.006897123280779583,osterreich/statistik_austria_religion2021
+AT21,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",93064.22154746443,0.1654523888076165,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,983061.0566296024,0.5806278600302172,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,56682.65375005072,0.0334786204028486,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,Orthodox,49007.30049121595,0.028945306924912394,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),153245.2484901903,0.09051163210118225,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,Islam,83157.59056838969,0.0491155798832395,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",21450.890214426854,0.012669594016517507,osterreich/statistik_austria_religion2021
+AT12,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",346495.30603448313,0.20465140664108264,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,931314.968660127,0.6225534544938417,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,48468.192790641966,0.032399394265399534,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,Orthodox,43005.454553695934,0.028747733253981334,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),75770.06019516512,0.05064979551393946,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,Islam,125471.46492966072,0.08387355144172448,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",12760.86215795131,0.008530217043737343,osterreich/statistik_austria_religion2021
+AT31,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",259168.84070289292,0.17324585398737613,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,322038.9734454442,0.5747301176568779,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,17068.41280737494,0.030461315896166224,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,Orthodox,28137.07013871294,0.05021510737762254,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),48250.065641034154,0.0861099686355864,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,Islam,36408.05921974859,0.06497601186326445,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",6555.980302220997,0.011700196687808539,osterreich/statistik_austria_religion2021
+AT32,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",101872.21553848934,0.1818072818826739,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,789275.5726106908,0.6326384673881364,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,39598.28967990569,0.03173973978622492,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,Orthodox,34102.75183150441,0.02733482879881627,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),31366.542846868244,0.02514163909605107,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,Islam,63401.06537144072,0.050818692759857516,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",8367.978967802072,0.0067072966312840335,osterreich/statistik_austria_religion2021
+AT22,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",281481.1925447332,0.22561933553962987,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,502583.0938840744,0.6616829722770922,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,22746.754781744286,0.029947565878756775,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,Orthodox,23401.407067555276,0.03080945772421412,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),7585.245935487819,0.009986464202880648,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,Islam,65871.30277691968,0.08672380734567645,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",2532.216539434427,0.003333825961620309,osterreich/statistik_austria_religion2021
+AT33,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",134832.6877001882,0.17751590660975972,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,242404.83978515066,0.6068318396308893,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,9976.438080560256,0.02497483251058792,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,Orthodox,15148.114706792981,0.037921513129070876,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),5196.4089546869445,0.013008595076905199,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,Islam,48836.73316799876,0.12225698404440433,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",2473.7622813213534,0.0061927712223660844,osterreich/statistik_austria_religion2021
+AT34,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",75423.36211552926,0.18881346438577623,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,Römisch-katholisch,611673.7157781244,0.3184124542488678,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,Evangelisch A.B. und H.B.,70295.25632495583,0.03659285091236697,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,Orthodox,215185.59176361613,0.11201686556906393,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,Not published (rest of «Christentum»),44796.78605892343,0.0233193845403965,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,Islam,284929.78933336854,0.14832285770991013,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,"Andere Religion, Konfession oder Glaubensgemeinschaft",38690.36269812708,0.020140628941064727,osterreich/statistik_austria_religion2021
+AT13,NUTS2,NUTS2024,2021,religion,religion,"Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig",655439.1482734397,0.34119495807833006,osterreich/statistik_austria_religion2021
+BE22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG34,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BA01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE24,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE25,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BA02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BA03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE10,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE33,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE34,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE35,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+AL01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+AL02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+AL03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG33,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL63,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DED4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DED5,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL43,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL64,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEE0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL51,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEF0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL65,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEA3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL52,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEA4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEG0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL53,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEA5,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK05,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL54,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEB1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEB2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL61,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEB3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EE00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEC0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL62,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DED2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL30,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE92,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE24,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE27,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE30,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE93,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE25,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEA2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE26,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE40,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE50,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE60,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE94,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DEA1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE13,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ05,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE71,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE72,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE14,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ06,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE73,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ07,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH05,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ08,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE80,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH06,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH07,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE91,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CY00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRB0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRF1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRE1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRI1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRF2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRE2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRI2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRF3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRC1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRG0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRC2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FR10,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRD1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRH0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRI3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRD2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES52,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES24,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI19,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI1B,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI1C,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI1D,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI20,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES30,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES53,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES13,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES61,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES62,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES63,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES64,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES70,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES43,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES51,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITI3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITC4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LT02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LU00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITI4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LI00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LV00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LT01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ME00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+MK00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+MT00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF5,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL13,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITH3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IS00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITF6,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITH4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITC1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITG1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITC2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL34,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITH5,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITG2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL35,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL36,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITC3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITH1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITI1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITH2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ITI2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IE06,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRK2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRL0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU33,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRJ1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRM0,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRY1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRY2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRY3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRY4,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRJ2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRY5,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IE04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IE05,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HR03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HR05,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HR06,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FRK1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HR02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL92,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL51,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL62,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT15,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL52,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL63,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL61,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT19,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT1A,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL71,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT1B,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL72,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL81,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL82,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL84,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL91,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL43,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO08,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO09,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO0A,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO0B,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO06,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO07,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SK04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR90,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR72,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR81,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR10,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR82,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRA1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR83,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRA2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRB1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRB2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRC1,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SI03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRC2,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SI04,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TRC3,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR51,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR52,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SK01,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR61,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SK02,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR62,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SK03,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR33,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR63,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR71,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE33,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT1C,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO41,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT1D,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT20,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO42,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RS11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT30,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE23,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE32,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RS12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO11,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RS21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE31,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO12,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RS22,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO21,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+XK00,NUTS2,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EL,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ES,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FI,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+FR,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HR,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+EE,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DE,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+DK,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BA,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BG,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CH,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CY,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+BE,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+CZ,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+AL,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LU,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LV,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+ME,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IE,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IS,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+IT,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+MK,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+MT,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LI,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NL,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+LT,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+HU,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RS,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SE,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SI,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+TR,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+UA,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+SK,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+RO,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+NO,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PL,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+PT,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021
+XK,NUTS0,NUTS2024,2021,religion,religion,no data,,,osterreich/statistik_austria_religion2021

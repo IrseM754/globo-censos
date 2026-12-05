@@ -1166,3 +1166,11 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 **Contexto**: Italia no tiene país de nacimiento antes de 2006. El almacén DaWinci del censo de 2001 sigue fuera de servicio (Q102.4) y el fascículo nacional del censo («Struttura demografica e familiare della popolazione residente», https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop2001/) responde **403** a la descarga automática. No se ha esquivado el bloqueo ni se ha comprobado si el fascículo trae la tabla por país de nacimiento.
 **Opciones**: A (aplicada) dejar Italia sin país de nacimiento en 2000–2005; B) que el usuario descargue a mano el PDF del fascículo nacional en `data/raw/italia/istat_census2001_birthplace_timeline/` y se mira si trae la tabla; C) pedir la tabla al ISTAT (Fase 7).
 **Recomendación**: B si apetece (5 minutos); si no, A.
+
+## Q138 — Austria, religión: encuesta del Microcenso 2021 como dato actual (no bloquea) · ABIERTA · 2026-12-05
+**Contexto**: Austria no pregunta la religión en un censo desde 2001. Statistik Austria publicó en 2022 la «Religionszugehörigkeit 2021»: preguntas voluntarias añadidas al Microcenso (27 656 respuestas), ponderadas a la población, por Bundesland. Es lo único oficial más nuevo que 2001. Lo he añadido como dato actual de religión de Austria (país y Bundesländer), marcado como encuesta por muestreo, siguiendo el precedente del Microcenso alemán y la encuesta estructural suiza.
+**Puntos a confirmar**:
+1. ¿Vale una encuesta por muestreo como dato actual cuando el último censo es de 2001? Opciones: A (aplicada) sí, marcada como encuesta; B) dejar el censo de 2001 como último dato.
+2. Los recuentos son estimaciones publicadas en miles con decimales; se muestran como personas (4 933 333). Opciones: A (aplicada) tal cual, con la advertencia de Statistik Austria en la nota; B) mostrar solo porcentajes para esta fuente.
+3. «Otras iglesias cristianas» (4,3 %) no se publica aparte: se muestra como «Not published (other Christian churches)» = subtotal «Christentum» menos católicos, evangélicos y ortodoxos. Opciones: A (aplicada); B) mostrar solo «Christentum» entero (perdería el detalle católico/evangélico/ortodoxo).
+**Recomendación**: A en los tres.

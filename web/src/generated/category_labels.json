@@ -9398,6 +9398,15 @@
    "Österreich": "Austria"
   }
  },
+ "osterreich/statistik_austria_religion2021": {
+  "religion": {
+   "Andere Religion, Konfession oder Glaubensgemeinschaft": "Other religion, denomination or religious community",
+   "Evangelisch A.B. und H.B.": "Protestant (Augsburg and Helvetic Confessions)",
+   "Keiner Religion, Konfession oder Glaubensgemeinschaft angehörig": "No religion, denomination or religious community",
+   "Not published (rest of «Christentum»)": "Not published (other Christian churches)",
+   "Römisch-katholisch": "Roman Catholic"
+  }
+ },
  "osterreich/statistik_austria_vz2001_timeline": {
   "citizenship_country": {
    "Afrika": "Africa",

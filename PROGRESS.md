@@ -1968,3 +1968,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133), `nso.gov.mt` sigue en **403** (Malta) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-05 — sesión interactiva, bucle de la línea temporal reanudado con nueva prioridad
+- **Prioridad fijada por el usuario (2026-12-04)**: primero los dos extremos de la línea temporal en los cinco modos — el dato de 2000 (o el censo/registro anterior más cercano) y el dato actual (2026) —; los años intermedios (p. ej. Chequia 2011, Rumanía 2011) se dejan para después.
+- **Austria, religión actual (2021)**: nueva fuente `osterreich/statistik_austria_religion2021` (Statistik Austria, preguntas adicionales voluntarias del Microcenso 2021, CC BY 4.0, fichero versionado), para Austria y los 9 Bundesländer (NUTS 2). Sustituye como dato más reciente al censo de 2001. Es una **encuesta por muestreo**: se marca así en el panel («Microcensus sample survey») y en la nota; valores = miles publicados × 1000, sin redondear (como el Microcenso alemán). Solo se publican aparte tres iglesias cristianas; el resto del subtotal «Christentum» va como «Not published (rest of «Christentum»)» (subtotal menos sus partes, nunca estimado). Comprobado en el navegador (Austria 55,2 % católicos, 22,4 % sin religión; Viena 34,1 % sin religión). → Q138.
+- Revisado y descartado: Armenia, lengua 2022 (la tabla 5.2 solo distingue «lengua de la propia etnia / otra»; ya estaba documentado en el transform).
+- Docker Desktop estaba parado; arrancado para reconstruir las teselas.
