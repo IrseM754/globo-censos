@@ -11,7 +11,10 @@ level, every country of birth. The other countries of the dataset keep their own
 Licence: Eurostat, free reuse with attribution (Commission Decision 2011/833/EU): raw file versioned.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_eurostat_cens01_birth_timeline.py
-Writes data/raw/europa/eurostat_census2001_birth_timeline/{cens_01nscbirth.json, SOURCE.md}.
+Also the same round by citizenship (cens_01nsctz) for Bulgaria and Romania, which have no citizenship figure
+before their 2011 censuses in the project.
+
+Writes data/raw/europa/eurostat_census2001_{birth,citizenship}_timeline/{<dataset>.json, SOURCE.md}.
 """
 from __future__ import annotations
 
@@ -26,14 +29,20 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
-DATASET = "cens_01nscbirth"
-URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/" + DATASET
-GEOS = ["AT", "BG", "EL", "IT", "RO", "SK"]
-PARAMS = {"format": "JSON", "lang": "EN", "age": "TOTAL", "sex": "T", "unit": "PER", "geo": GEOS, "time": "2001"}
+API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (census data pipeline)"}
-OUT = schema.RAW_DIR / "europa" / "eurostat_census2001_birth_timeline"
+# dataset -> (raw folder, countries, title, transform script)
+DATASETS = {
+    "cens_01nscbirth": ("eurostat_census2001_birth_timeline", ["AT", "BG", "EL", "IT", "RO", "SK"],
+                        "Population by sex, age group and country of birth",
+                        "transform_eurostat_cens01_birth_timeline.py"),
+    # citizenship: Bulgaria and Romania have no figure by citizenship before their 2011 censuses in the project
+    "cens_01nsctz": ("eurostat_census2001_citizenship_timeline", ["BG", "RO"],
+                     "Population by sex, age group and country of citizenship",
+                     "transform_eurostat_cens01_citizenship_timeline.py"),
+}
 
-SOURCE_MD = """# Eurostat — cens_01nscbirth: Population by sex, age group and country of birth, 2001 census round ({geos})
+SOURCE_MD = """# Eurostat — {dataset}: {title}, 2001 census round ({geos})
 
 - **URL**: {url}
 - **Query**: {params}
@@ -46,23 +55,29 @@ SOURCE_MD = """# Eurostat — cens_01nscbirth: Population by sex, age group and 
   TOTAL, sex T). Eurostat flags the totals of Austria and Romania "d" (definition differs, see metadata).
 - **File** (SHA-256): `{dataset}.json` — {sha}
 - **Use**: start of the timeline (QUESTIONS.md Q125); transform:
-  `pipeline/transform_eurostat_cens01_birth_timeline.py`.
+  `pipeline/{transform}`.
 """
 
 
 def main() -> int:
-    OUT.mkdir(parents=True, exist_ok=True)
-    r = requests.get(URL, params=PARAMS, timeout=300, headers=HEADERS)
-    r.raise_for_status()
-    d = json.loads(r.content.decode("utf-8"))
-    if list(d["dimension"]["time"]["category"]["index"]) != ["2001"] \
-            or sorted(d["dimension"]["geo"]["category"]["index"]) != GEOS:
-        raise ValueError("unexpected years or countries in the answer")
-    (OUT / f"{DATASET}.json").write_bytes(r.content)
-    (OUT / "SOURCE.md").write_text(SOURCE_MD.format(
-        dataset=DATASET, geos=", ".join(GEOS), url=URL, params=PARAMS, today=date.today().isoformat(),
-        updated=d.get("updated", "?"), sha=hashlib.sha256(r.content).hexdigest()), encoding="utf-8")
-    print(OUT / f"{DATASET}.json", len(r.content), "bytes;", len(d["value"]), "values")
+    for dataset, (folder, geos, title, transform) in DATASETS.items():
+        out = schema.RAW_DIR / "europa" / folder
+        out.mkdir(parents=True, exist_ok=True)
+        url = API + dataset
+        params = {"format": "JSON", "lang": "EN", "age": "TOTAL", "sex": "T", "unit": "PER", "geo": geos,
+                  "time": "2001"}
+        r = requests.get(url, params=params, timeout=300, headers=HEADERS)
+        r.raise_for_status()
+        d = json.loads(r.content.decode("utf-8"))
+        if list(d["dimension"]["time"]["category"]["index"]) != ["2001"] \
+                or sorted(d["dimension"]["geo"]["category"]["index"]) != geos:
+            raise ValueError(f"{dataset}: unexpected years or countries in the answer")
+        (out / f"{dataset}.json").write_bytes(r.content)
+        (out / "SOURCE.md").write_text(SOURCE_MD.format(
+            dataset=dataset, title=title, geos=", ".join(geos), url=url, params=params, transform=transform,
+            today=date.today().isoformat(), updated=d.get("updated", "?"),
+            sha=hashlib.sha256(r.content).hexdigest()), encoding="utf-8")
+        print(out / f"{dataset}.json", len(r.content), "bytes;", len(d["value"]), "values")
     return 0
 
 

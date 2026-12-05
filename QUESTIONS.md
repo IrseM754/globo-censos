@@ -1190,4 +1190,5 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 2. **Eslovaquia**: Eurostat publica 539 703 personas (10 %) en «Others», sin explicar qué son. Opciones: A (aplicada) mostrarlo tal cual, avisando en la nota; B) no mostrar Eslovaquia 2001.
 3. En Austria (494 personas), Bulgaria (22), Grecia (66) y Rumanía (2 172) el total supera en eso a la suma de países; se muestra como «Not published», igual que Eslovenia 2000 (Q16 = B).
 4. La misma tabla cubre otros países que ya tienen su propia fuente de 2001 (Hungría, Portugal, Lituania, Chipre…); no se ha tocado. Polonia (2002) tiene ya fuente propia.
+5. **Nacionalidad (añadido después)**: con la tabla hermana `cens_01nsctz` se ha añadido la nacionalidad de Bulgaria (2001) y Rumanía (2002), que no tenían dato antes de 2011; mismas reglas (resto de 7 y 216 personas como «Not published»). Vale la respuesta del punto 1.
 **Recomendación**: A en el 1 y el 2.

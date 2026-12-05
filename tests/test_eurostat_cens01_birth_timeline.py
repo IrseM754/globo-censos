@@ -40,3 +40,24 @@ def test_eurostat_cens01_birth():
     assert at["Austria"] == 7029527 and at["Serbia and Montenegro"] == 143077 and at[es.RESIDUAL] == 494
     assert es.RESIDUAL not in set(d[d["region_id"] == "IT"]["category"])
     assert all(labels[es.VARIABLE].get(c) for c in set(d["category"]))
+
+
+def test_partition_own_code_only():
+    # Bulgaria's citizenship figures: no "NAT", the reporting country only under its own code
+    total, items = es.partition("XX", {"TOTAL": 100000, "XX": 90000, "DE": 9999}, LABELS, "rest")
+    assert (total, items) == (100000, {"Xland": 90000, "Germany": 9999, "rest": 1})
+
+
+def test_eurostat_cens01_citizenship():
+    import transform_eurostat_cens01_citizenship_timeline as ctz
+    if not ctz.have_raw():
+        pytest.skip("run download_eurostat_cens01_birth_timeline.py")
+    df, labels = ctz.transform()
+    assert validate.validate(df, validate.load_region_catalog()) == []
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    assert dict(d.groupby("region_id")["year"].first()) == {"BG": 2001, "RO": 2002}
+    bg = d[d["region_id"] == "BG"].set_index("category")["value"]
+    ro = d[d["region_id"] == "RO"].set_index("category")["value"]
+    assert bg.sum() == 7928901 and bg["Bulgaria"] == 7903267 and bg[ctz.RESIDUAL] == 7
+    assert ro.sum() == 21680974 and ro["Romania"] == 21655329 and ro[ctz.RESIDUAL] == 216
+    assert all(labels[ctz.VARIABLE].get(c) for c in set(d["category"]))

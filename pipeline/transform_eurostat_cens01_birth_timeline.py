@@ -49,9 +49,10 @@ def have_raw() -> bool:
     return RAW.is_file()
 
 
-def partition(geo: str, values: dict[str, float | None], labels: dict[str, str]) -> tuple[int, dict[str, int]]:
+def partition(geo: str, values: dict[str, float | None], labels: dict[str, str],
+              residual: str = RESIDUAL) -> tuple[int, dict[str, int]]:
     """(total, {category: persons}) of one country from its {code: value} figures."""
-    total, nat = values.get("TOTAL"), values.get("NAT")
+    total, nat = values.get("TOTAL"), values.get("NAT") or values.get(geo)   # some countries only use their code
     if not total or not nat or values.get(geo) not in (None, 0, nat):
         raise ValueError(f"{geo}: unexpected total {total}, reporting country {nat}, own code {values.get(geo)}")
     extra = [k for k in OTHER_LEAVES if values.get(k)]
@@ -65,35 +66,41 @@ def partition(geo: str, values: dict[str, float | None], labels: dict[str, str])
         raise ValueError(f"{geo}: two codes with the same label")
     rest = int(total) - sum(items.values())
     if rest < 0 or rest > RESIDUAL_LIMIT * total:
-        raise ValueError(f"{geo}: the countries of birth differ from the total by {rest}")
+        raise ValueError(f"{geo}: the countries differ from the total by {rest}")
     if rest:
-        items[RESIDUAL] = rest
+        items[residual] = rest
     return int(total), items
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
-    d = json.loads(RAW.read_text(encoding="utf-8"))
+    return transform_dataset(RAW, DIM, SOURCE_ID, VARIABLE, YEARS, RESIDUAL)
+
+
+def transform_dataset(raw: Path, dim: str, source_id: str, variable: str, years: dict[str, int],
+                      residual: str) -> tuple[pd.DataFrame, dict]:
+    """One table of the 2001 census round (also used by transform_eurostat_cens01_citizenship_timeline.py)."""
+    d = json.loads(raw.read_text(encoding="utf-8"))
     ids, size = d["id"], d["size"]
     cat = {k: d["dimension"][k]["category"] for k in ids}
     for k in ids:
-        if k not in (DIM, "geo") and size[ids.index(k)] != 1:
+        if k not in (dim, "geo") and size[ids.index(k)] != 1:
             raise ValueError(f"unexpected dimension {k}: {size}")
-    if list(cat["time"]["index"]) != ["2001"] or set(cat["geo"]["index"]) != set(YEARS):
+    if list(cat["time"]["index"]) != ["2001"] or set(cat["geo"]["index"]) != set(years):
         raise ValueError("unexpected years or countries")
-    labels, cidx, gidx = cat[DIM]["label"], cat[DIM]["index"], cat["geo"]["index"]
+    labels, cidx, gidx = cat[dim]["label"], cat[dim]["index"], cat["geo"]["index"]
     stride = {k: 1 for k in ids}
     for i in range(len(ids) - 2, -1, -1):
         stride[ids[i]] = stride[ids[i + 1]] * size[i + 1]
     vals = d["value"]
 
-    parts = tl.Partitions(SOURCE_ID)
+    parts = tl.Partitions(source_id)
     sidecar: dict[str, str] = {}
-    for geo, year in sorted(YEARS.items()):
-        values = {code: vals.get(str(cidx[code] * stride[DIM] + gidx[geo] * stride["geo"])) for code in cidx}
-        total, items = partition(geo, values, labels)
-        parts.add(geo, "NUTS0", base.VERSION, year, LAYER, VARIABLE, total, items, where=geo)
+    for geo, year in sorted(years.items()):
+        values = {code: vals.get(str(cidx[code] * stride[dim] + gidx[geo] * stride["geo"])) for code in cidx}
+        total, items = partition(geo, values, labels, residual)
+        parts.add(geo, "NUTS0", base.VERSION, year, LAYER, variable, total, items, where=geo)
         sidecar.update({c: c for c in items})
-    return parts.frame(), {VARIABLE: sidecar}
+    return parts.frame(), {variable: sidecar}
 
 
 def main(argv: list[str] | None = None) -> int:

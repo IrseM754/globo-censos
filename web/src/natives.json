@@ -1140,6 +1140,21 @@
    "unranked": []
   }
  },
+ "europa/eurostat_census2001_citizenship_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Bulgaria",
+    "Romania"
+   ],
+   "neutral": [
+    "Not published (total minus the published citizenships)",
+    "Others"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "europa/eurostat_migr_pop1ctz": {
   "citizenship_country": {
    "foreign_only": false,
