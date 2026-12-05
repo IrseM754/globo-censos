@@ -847,6 +847,26 @@
    ]
   },
   {
+   "source_id": "danmark/dst_church2000_timeline",
+   "title": "DST (Statistics Denmark) — members of the National Church (Folkekirken), 1 January 2000 (timeline)",
+   "reference": "1 January 2000 (members of the National Church as recorded in the Central Person Register, CPR; population of the same day).",
+   "downloaded": "2026-12-05",
+   "licence": "DST open data, free reuse with source attribution (Creative Commons Attribution 4.0, https://www.dst.dk/en/OmDS/omdatabanken/licens); raw files versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "religion/national_church_membership"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "danmark/dst_church_quarterly",
    "title": "DST (Statistics Denmark) — KM1: Population at the first day of the quarter by parish and membership of the National Church, 2026K4",
    "downloaded": "2026-12-03",
@@ -3546,6 +3566,26 @@
    ]
   },
   {
+   "source_id": "norge/ssb_church_members1999_timeline",
+   "title": "SSB (Statistics Norway) — members of the Church of Norway, 1 July 1999 (timeline)",
+   "reference": "members of the Church of Norway at 1 July 1999; population at 1 January 1999 (the population that reproduces the published \"Prosent av befolkninga\", 86.2).",
+   "downloaded": "2026-12-05",
+   "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens); raw files versioned.",
+   "raw_versioned": true,
+   "variables": [
+    "religion/national_church_membership"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "1999"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "norge/ssb_timeline",
    "title": "SSB (Statistics Norway) — population by citizenship, older years",
    "downloaded": "2026-12-03",
@@ -3628,7 +3668,7 @@
    "title": "Statistik Austria — Population by religion and Bundesland, 2021 (Microcensus additional questions)",
    "downloaded": "2026-12-05",
    "licence": "Statistik Austria, CC BY 4.0 (as ../statistik_austria_bevstand/SOURCE.md). Source to cite: STATISTIK AUSTRIA, Zusatzfragen zur Mikrozensus-Arbeitskräfteerhebung zu \"Religionszugehörigkeit\" 2021. Raw files versioned.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/religion"
    ],

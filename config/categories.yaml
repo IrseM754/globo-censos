@@ -12689,6 +12689,14 @@ danmark/dst_church:
   - en: Member of National Church
     original: Medlem af Folkekirken
     status: ok
+danmark/dst_church2000_timeline:
+  national_church_membership:
+  - en: Member of National Church
+    original: Folkekirkemedlemmer
+    status: ok
+  - en: Not member of National Church (population minus members)
+    original: Not member of National Church (population minus members)
+    status: ok
 danmark/dst_church_quarterly:
   national_church_membership:
   - en: Not member of National Church

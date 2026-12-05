@@ -547,6 +547,8 @@
   "mode.eu.nat.national_church_membership": "Membership of the national church",
   "variable.eu.nat.national_church_membership": "Membership of the national Lutheran church as recorded in the population or church register (Denmark: Folkekirken; Norway: Church of Norway); the other share includes members of every other religion and people with none",
   "sourcekind.danmark/dst_church": "church register (Statistics Denmark), 1 Jan {year}",
+  "sourcekind.danmark/dst_church2000_timeline": "population register (Statistics Denmark), 1 Jan {year}",
+  "note.dst_church2000": "Members of the Evangelical Lutheran National Church of Denmark (Folkekirken) on 1 January 2000, as recorded in the Central Person Register and published by Statistics Denmark in June 2000, whole country only. The other share is the population on the same day minus those members (it gives the published 85.1 %), so it includes members of all other communities and people with no religion. Source: Statistics Denmark, CC BY 4.0.",
   "sourcekind.danmark/dst_church_quarterly": "church register (Statistics Denmark), 1 Oct {year}",
   "sourcekind.norge/ssb_church_members": "church register (SSB), {year}",
   "sourcekind.norge/ssb_church_members1999_timeline": "church register (SSB), 1 Jul {year}",

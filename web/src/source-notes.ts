@@ -72,6 +72,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "nederland/cbs_statline_older_timeline", note: "note.cbs_statline_older_timeline" },
   { source: "russia/rosstat_vpn2020_birthplace", note: "note.rosstat_vpn2020_birthplace" },
   { source: "danmark/dst_church", note: "note.dst_church" },
+  { source: "danmark/dst_church2000_timeline", note: "note.dst_church2000" },
   { source: "danmark/dst_church_quarterly", note: "note.dst_church" },
   { source: "norge/ssb_church_members", note: "note.ssb_church_members" },
   { source: "norge/ssb_church_members1999_timeline", note: "note.ssb_church_members1999" },

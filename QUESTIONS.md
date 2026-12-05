@@ -1180,4 +1180,5 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 **Puntos a confirmar**:
 1. El resto («no miembro») es la **población del 1-1-1999 (StatBank 07459) menos los miembros**: dos tablas distintas de SSB, pero es exactamente la población con la que SSB calcula su 86,2 % (el script lo comprueba y falla si no cuadra). Opciones: A (aplicada) mostrarlo así; B) no mostrar nada de Noruega en 2000 en el modo Religión.
 2. La misma publicación da los miembros de las comunidades **fuera** de la Iglesia de Noruega a 1-1-2000 por comunidad (islam 49 633, católicos 42 598, Human-Etisk Forbund 67 950…). No se han usado: mezclarían fechas (1-7-1999 y 1-1-2000) y poblaciones, como en Q106.2. ¿Mostrarlos junto a la Iglesia de Noruega cuando respondas a Q106.2?
-**Recomendación**: A en el 1; el 2, lo que decidas en Q106.2.
+3. **Dinamarca, mismo caso (añadido después)**: DST, «Nyt» nº 225 de 2000: 4 536 422 miembros de la Folkekirken a 1-1-2000, «85,1 %» del país. El resto es la población del 1-1-2000 (StatBank BEFOLK1) menos los miembros; reproduce el 85,1 % publicado. Opciones: A (aplicada) mostrarlo; B) no mostrar Dinamarca en 2000 en el modo Religión.
+**Recomendación**: A en el 1 y el 3; el 2, lo que decidas en Q106.2.
