@@ -166,6 +166,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "eire/cso_saps2022", note: "note.cso2022_saps" },
   { source: "eire/cso_saps2022_timeline", note: "note.cso_timeline" },
   { source: "switzerland/bfs_statpop", note: "note.bfs_statpop" },
+  { source: "switzerland/bfs_statpop_birth", note: "note.bfs_statpop_birth" },
   { source: "switzerland/bfs_structural_survey", variable: "main_language", note: "note.bfs_se_main_language" },
   { source: "switzerland/bfs_structural_survey", variable: "religion", note: "note.bfs_se_religion" },
   { source: "lietuva/lsd_census2021", note: "note.lsd2021" },

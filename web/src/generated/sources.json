@@ -1873,7 +1873,7 @@
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU). Raw file versioned.",
    "reference": "the national census of the 2001 round (Eurostat's time label is 2001 for every country): Austria 15 May 2001, Bulgaria 1 March 2001, Greece 18 March 2001, Italy 21 October 2001, Slovakia 26 May 2001, Romania 18 March 2002 (its total, 21 680 974, is that of the 2002 census, romania/ins_census2002_timeline). Figures transmitted to Eurostat by the national statistical institutes, national level, whole population (age TOTAL, sex T). Eurostat flags the totals of Austria and Romania \"d\" (definition differs, see metadata).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_01nsctz",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country"
    ],
@@ -4565,6 +4565,29 @@
    "boundary_versions": [
     "CHMERGE2025",
     "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "switzerland/bfs_statpop_birth",
+   "title": "FSO — STATPOP: permanent resident population by canton and country of birth, 31 December 2025",
+   "downloaded": "2026-12-05",
+   "licence": "FSO terms of use; the FSO's published data tables carry the code OPEN-BY (\"Open use. Must provide the source\"), but the PxWeb table itself states no terms. Source to cite: Federal Statistical Office (FSO), Population and Households Statistics (STATPOP). Raw files are not versioned (regenerate with pipeline/download_bfs_switzerland_birth.py).",
+   "reference": "2025, the newest in the table on the download date (permanent resident population on 31 December 2025; register-based, not a sample).",
+   "url": "https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-0103010000_425/px-x-0103010000_425.px",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
     "NUTS2024"
    ]
   },

@@ -2745,6 +2745,20 @@
    "unranked": []
   }
  },
+ "switzerland/bfs_statpop_birth": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Switzerland"
+   ],
+   "neutral": [
+    "No indication",
+    "Not attributable according to current borders"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "switzerland/bfs_statpop_timeline": {
   "citizenship_country": {
    "foreign_only": false,

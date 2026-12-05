@@ -632,6 +632,8 @@ sources:
   # ---------------------------------------------------------------- Switzerland
   switzerland/bfs_statpop:
     - {kind: pxweb, url: "https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-0102010000_104", table: px-x-0102010000_104, note: yearly register update}
+  switzerland/bfs_statpop_birth:   # country of birth by canton: one table per year (_425 = 2025), so watch the multi-year table
+    - {kind: pxweb, url: "https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-0103010000_499", table: px-x-0103010000_499, note: yearly register update}
   switzerland/bfs_structural_survey:
     - kind: json    # the current asset of each order number (a new edition gets a new DAM id)
       url: https://dam-api.bfs.admin.ch/hub/api/dam/assets
