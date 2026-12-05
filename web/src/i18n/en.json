@@ -524,6 +524,8 @@
   "sourcekind.cyprus/cystat_census1992_timeline": "census {year}",
   "note.cy1992": "Census of 1 October 1992, Government-controlled area, whole country only. Figures from the comparative table of the 2001 census volume; 282 enumerated persons are in neither citizenship row. Ethnic/religious group was asked of Cypriot citizens only. Source: Statistical Service of Cyprus (CYSTAT).",
   "sourcekind.monaco/census2000_timeline": "census {year}",
+  "sourcekind.gibraltar/census2001_timeline": "census {year}",
+  "note.gi2001": "Census of Gibraltar 2001 (census night 12 November 2001, usually-resident population) by HM Government of Gibraltar, for the whole territory: place of birth (Table 3), nationality group and religion (Table 4 c). The report notes that Moroccans were harder to enumerate in 2001 (Ramadan was close to the census date). Source: HM Government of Gibraltar, Statistics Office, Census of Gibraltar 2001.",
   "note.mc2000": "General census of 2000, as republished in the 2008 census report of the Government of Monaco. \"Autres\" includes every other nationality.",
   "sourcekind.europa/eurostat_migr_pop1ctz_y2000_timeline": "official annual population statistics (Eurostat), 1 Jan {year}",
   "note.eurostat2000": "Eurostat, population by citizenship on 1 January 2000, whole country only, as reported by the national statistical offices. Italy and Portugal: every citizenship (Portugal: 1,995 persons are in the published total but in no published citizenship). Malta, Hungary, Ireland, Sweden and Slovenia: only nationals / foreign citizens and stateless / unknown, the groups that add up to the published total. Source: Eurostat, table migr_pop1ctz.",

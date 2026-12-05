@@ -1,0 +1,21 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GI,country,GIADM2021,2001,culture,country_of_birth,Gibraltar,19441.0,0.7070740134569922,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,country_of_birth,U.K.,3607.0,0.13118748863429713,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,country_of_birth,Morocco,1107.0,0.04026186579378069,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,country_of_birth,Spain,2077.0,0.07554100745590107,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,country_of_birth,Other EU,421.0,0.01531187488634297,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,country_of_birth,Other,842.0,0.03062374977268594,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Gibraltarian,22882.0,0.832224040734679,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Other British,2627.0,0.09554464448081469,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Moroccan,961.0,0.03495180941989453,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Spanish,326.0,0.011856701218403346,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Other EU,275.0,0.01000181851245681,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,culture,citizenship_country,Other,424.0,0.015420985633751591,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Roman Catholic,21470.0,0.7808692489543554,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Church of England,1920.0,0.06983087834151663,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Other Christian,883.0,0.03211492998727041,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Moslem,1102.0,0.04008001454809965,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Jewish,584.0,0.021240225495544645,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Hindu,491.0,0.017857792325877433,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,Other,259.0,0.009419894526277506,gibraltar/census2001_timeline
+GI,country,GIADM2021,2001,religion,religion,None,786.0,0.028587015821058374,gibraltar/census2001_timeline

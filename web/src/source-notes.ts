@@ -63,6 +63,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "ellada/elstat_census1991_timeline", note: "note.el1991" },
   { source: "cyprus/cystat_census1992_timeline", note: "note.cy1992" },
   { source: "monaco/census2000_timeline", note: "note.mc2000" },
+  { source: "gibraltar/census2001_timeline", note: "note.gi2001" },
   { source: "europa/eurostat_migr_pop1ctz_y2000_timeline", note: "note.eurostat2000" },
   { source: "cyprus/cystat_census2001_timeline", note: "note.cystat2001" },
   { source: "ellada/elstat_census2001_timeline", note: "note.elstat2001" },

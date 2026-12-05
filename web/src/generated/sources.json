@@ -2292,6 +2292,29 @@
    ]
   },
   {
+   "source_id": "gibraltar/census2001_timeline",
+   "title": "HM Government of Gibraltar — Census of Gibraltar 2001, report (timeline)",
+   "reference": "census night of Monday 12 November 2001; usually-resident population (27,495 persons; British servicemen, their families, visitors and transients excluded, report Table A).",
+   "downloaded": "2026-12-05",
+   "licence": "Crown Copyright; site notice (https://www.gibraltar.gov.gi/copyright-and-disclaimer): \"Reproduction is authorised, provided that the material is used accurately\". PDF versioned.",
+   "url": "https://www.gibraltar.gov.gi/new/sites/default/files/HMGoG_Documents/census_of_gibraltar_2001.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country",
+    "culture/country_of_birth",
+    "religion/religion"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "GIADM2021"
+   ]
+  },
+  {
    "source_id": "gibraltar/census2022",
    "title": "HM Government of Gibraltar — Census of Gibraltar 2022, report",
    "reference": "census night 14 November 2022.",

@@ -41118,6 +41118,70 @@ georgia/geostat_census2024_migration:
   - en: Kazakhstan
     original: ყაზახეთი
     status: ok
+gibraltar/census2001_timeline:
+  citizenship_country:
+  - en: ''
+    original: Gibraltarian
+    status: needs_review
+  - en: ''
+    original: Moroccan
+    status: needs_review
+  - en: ''
+    original: Other
+    status: needs_review
+  - en: ''
+    original: Other British
+    status: needs_review
+  - en: ''
+    original: Other EU
+    status: needs_review
+  - en: ''
+    original: Spanish
+    status: needs_review
+  country_of_birth:
+  - en: ''
+    original: Gibraltar
+    status: needs_review
+  - en: ''
+    original: Morocco
+    status: needs_review
+  - en: ''
+    original: Other
+    status: needs_review
+  - en: ''
+    original: Other EU
+    status: needs_review
+  - en: ''
+    original: Spain
+    status: needs_review
+  - en: UK
+    original: U.K.
+    status: ok
+  religion:
+  - en: ''
+    original: Church of England
+    status: needs_review
+  - en: ''
+    original: Hindu
+    status: needs_review
+  - en: ''
+    original: Jewish
+    status: needs_review
+  - en: Muslim
+    original: Moslem
+    status: ok
+  - en: No religion
+    original: None
+    status: ok
+  - en: ''
+    original: Other
+    status: needs_review
+  - en: ''
+    original: Other Christian
+    status: needs_review
+  - en: ''
+    original: Roman Catholic
+    status: needs_review
 gibraltar/census2022:
   citizenship_country:
   - en: Gibraltarian

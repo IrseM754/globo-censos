@@ -1496,6 +1496,26 @@
    "unranked": []
   }
  },
+ "gibraltar/census2001_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "native": [
+    "Gibraltarian"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Gibraltar"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "gibraltar/census2022": {
   "citizenship_country": {
    "foreign_only": false,
