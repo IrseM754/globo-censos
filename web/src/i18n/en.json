@@ -525,6 +525,8 @@
   "note.cy1992": "Census of 1 October 1992, Government-controlled area, whole country only. Figures from the comparative table of the 2001 census volume; 282 enumerated persons are in neither citizenship row. Ethnic/religious group was asked of Cypriot citizens only. Source: Statistical Service of Cyprus (CYSTAT).",
   "sourcekind.monaco/census2000_timeline": "census {year}",
   "sourcekind.gibraltar/census2001_timeline": "census {year}",
+  "sourcekind.guernsey/census2001_timeline": "census {year}",
+  "note.gg2001": "2001 Guernsey Census (29 April 2001) by the States of Guernsey: population of the island of Guernsey by country of birth (Appendix 3, Table 4, Total column; 59,807 persons). The last traditional census; the Electronic Census starts in 2014. Source: States of Guernsey, 2001 Guernsey Census Report.",
   "note.gi2001": "Census of Gibraltar 2001 (census night 12 November 2001, usually-resident population) by HM Government of Gibraltar, for the whole territory: place of birth (Table 3), nationality group and religion (Table 4 c). The report notes that Moroccans were harder to enumerate in 2001 (Ramadan was close to the census date). Source: HM Government of Gibraltar, Statistics Office, Census of Gibraltar 2001.",
   "note.mc2000": "General census of 2000, as republished in the 2008 census report of the Government of Monaco. \"Autres\" includes every other nationality.",
   "sourcekind.europa/eurostat_migr_pop1ctz_y2000_timeline": "official annual population statistics (Eurostat), 1 Jan {year}",

@@ -1558,6 +1558,17 @@
    "unranked": []
   }
  },
+ "guernsey/census2001_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "native": [
+    "Guernsey"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "guernsey/ecensus": {
   "country_of_birth": {
    "foreign_only": false,

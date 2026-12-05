@@ -1,0 +1,13 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Guernsey,38485.0,0.6434865483973448,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Alderney,118.0,0.001973013192435668,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Sark,55.0,0.0009196247930844216,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Jersey,403.0,0.006738341665691307,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,UK,16400.0,0.27421539284699115,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Republic Of Ireland,391.0,0.00653769625629107,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Portugal,1116.0,0.01866002307422208,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Other EU,944.0,0.015784105539485345,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Other Europe,411.0,0.006872105271958132,guernsey/census2001_timeline
+GG-GSY,island,GGISL2021,2001,culture,country_of_birth,Other,1484.0,0.024813148962496027,guernsey/census2001_timeline
+GG-ALD,island,GGISL2021,2001,culture,country_of_birth,no data,,,guernsey/census2001_timeline
+GG-SRK,island,GGISL2021,2001,culture,country_of_birth,no data,,,guernsey/census2001_timeline

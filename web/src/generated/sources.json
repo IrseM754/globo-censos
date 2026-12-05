@@ -2298,7 +2298,7 @@
    "downloaded": "2026-12-05",
    "licence": "Crown Copyright; site notice (https://www.gibraltar.gov.gi/copyright-and-disclaimer): \"Reproduction is authorised, provided that the material is used accurately\". PDF versioned.",
    "url": "https://www.gibraltar.gov.gi/new/sites/default/files/HMGoG_Documents/census_of_gibraltar_2001.pdf",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth",
@@ -2384,6 +2384,27 @@
    "boundary_versions": [
     "GLADM2026",
     "GLMUN2018"
+   ]
+  },
+  {
+   "source_id": "guernsey/census2001_timeline",
+   "title": "States of Guernsey — 2001 Guernsey Census Report (timeline)",
+   "reference": "census of 2001 (29 April 2001); population of the island of Guernsey, 59,807 persons.",
+   "downloaded": "2026-12-05",
+   "licence": "no licence or reuse statement found on gov.gg (as for the Electronic Census, QUESTIONS.md Q45): not versioned (.gitignore); regenerate with pipeline/download_gov_guernsey_census2001_timeline.py. Shown citing the States of Guernsey.",
+   "url": "https://www.gov.gg/CHttpHandler.ashx?id=5509&p=0",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "island"
+   ],
+   "years": [
+    "2001"
+   ],
+   "boundary_versions": [
+    "GGISL2021"
    ]
   },
   {

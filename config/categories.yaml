@@ -41317,6 +41317,38 @@ greenland/statgl_bexst8g_timeline:
   - en: Rest of Europe
     original: Rest of Europe
     status: ok
+guernsey/census2001_timeline:
+  country_of_birth:
+  - en: ''
+    original: Alderney
+    status: needs_review
+  - en: ''
+    original: Guernsey
+    status: needs_review
+  - en: ''
+    original: Jersey
+    status: needs_review
+  - en: ''
+    original: Other
+    status: needs_review
+  - en: ''
+    original: Other EU
+    status: needs_review
+  - en: ''
+    original: Other Europe
+    status: needs_review
+  - en: ''
+    original: Portugal
+    status: needs_review
+  - en: Republic of Ireland
+    original: Republic Of Ireland
+    status: ok
+  - en: ''
+    original: Sark
+    status: needs_review
+  - en: ''
+    original: UK
+    status: needs_review
 guernsey/ecensus:
   country_of_birth:
   - en: Alderney

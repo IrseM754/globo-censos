@@ -210,6 +210,8 @@ sources:
     citizenship_group: {native: ["Ελληνική (1)"], neutral: ["Χωρίς υπηκοότητα"]}
   cyprus/cystat_census1992_timeline:   # 1992 census, comparative table of the 2001 volume (timeline, Q125)
     citizenship_group: {native: ["Cypriots"], neutral: ["Not published (not in the citizenship rows)"]}
+  guernsey/census2001_timeline:   # census of 29 Apr 2001, island of Guernsey (timeline, Q125)
+    country_of_birth: {native: ["Guernsey"]}
   gibraltar/census2001_timeline:   # census night 12 Nov 2001 (timeline, Q125)
     country_of_birth: {native: ["Gibraltar"]}
     citizenship_country: {native: ["Gibraltarian"]}
