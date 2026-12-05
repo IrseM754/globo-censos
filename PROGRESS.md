@@ -1974,3 +1974,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Austria, religión actual (2021)**: nueva fuente `osterreich/statistik_austria_religion2021` (Statistik Austria, preguntas adicionales voluntarias del Microcenso 2021, CC BY 4.0, fichero versionado), para Austria y los 9 Bundesländer (NUTS 2). Sustituye como dato más reciente al censo de 2001. Es una **encuesta por muestreo**: se marca así en el panel («Microcensus sample survey») y en la nota; valores = miles publicados × 1000, sin redondear (como el Microcenso alemán). Solo se publican aparte tres iglesias cristianas; el resto del subtotal «Christentum» va como «Not published (rest of «Christentum»)» (subtotal menos sus partes, nunca estimado). Comprobado en el navegador (Austria 55,2 % católicos, 22,4 % sin religión; Viena 34,1 % sin religión). → Q138.
 - Revisado y descartado: Armenia, lengua 2022 (la tabla 5.2 solo distingue «lengua de la propia etnia / otra»; ya estaba documentado en el transform).
 - Docker Desktop estaba parado; arrancado para reconstruir las teselas.
+
+### 2026-12-05 04:04 → 04:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las RESPONDIDAS ya estaban aplicadas; Q126–Q134 y Q136–Q138 siguen ABIERTAS; el único cambio desde `df2d8ce` es la Q138 nueva de Austria, añadida por la sesión interactiva en `7b567a8`). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- **Sin otra sesión activa ahora**: la interactiva cerró Austria (religión 2021) con el commit `7b567a8` a las 03:45; desde entonces no hay ficheros de datos, config, web ni pipeline modificados sin commit.
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133), ambos a la espera de que el portal deje de responder 403.
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133), `nso.gov.mt` sigue en **403** (Malta) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
