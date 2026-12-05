@@ -2010,3 +2010,12 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133), `nso.gov.mt` sigue en **403** (Malta) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-05 06:05 → 06:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (las RESPONDIDAS ya estaban aplicadas; Q126–Q134, Q136 y Q138–Q140 siguen ABIERTAS; el único cambio desde la ejecución anterior es el punto 5 de Q140 —nacionalidad 2001 de Bulgaria y Rumanía—, añadido por la sesión interactiva en `7d8f932` a las 05:53). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63; solo está `statbel_origin2000_timeline`) ni `ZENSUS_TOKEN` (Q75).
+- **Sin cambios sin commit ajenos**: la sesión interactiva cerró la nacionalidad de 2001 (Bulgaria y Rumanía, Eurostat) con `7d8f932`.
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133), ambos a la espera de que el portal deje de responder 403.
+- Reintentos de esta ejecución (uno por portal, cliente normal): `statbank.hagstova.fo` sigue en **403** (Q133), `nso.gov.mt` sigue en **403** (Malta) y el WFS de `www.ideandorra.ad` sigue en **503** (Andorra, geometría ATASCADA).
+- Enviado el resumen de la noche (06:00 o más tarde) con `notify.ps1`.
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
