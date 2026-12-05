@@ -133,6 +133,11 @@ sources:
       url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-nach-staatsangehoerigkeit/-geburtsland
       pattern: 'Bev_Staatsangeh_Geburtsland_Gebietseinheiten_\d{4}\.ods$'
       note: new Statistik Austria population by citizenship and country of birth (each June, reference 1 January)
+  osterreich/statistik_austria_religion2021:
+    - kind: links   # religion tables (.ods) linked from the publisher's page; a newer Microcensus round adds or renames a file
+      url: https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/weiterfuehrende-bevoelkerungsstatistiken/religionsbekenntnis
+      pattern: 'Religion[^/]*\.ods$'
+      note: new Statistik Austria religion table (Microcensus additional questions)
   france/insee_estimations:   # INSEE Melodi catalogue: "modified" changes with each release of the estimates (January/June)
     - {kind: json, url: "https://api.insee.fr/melodi/catalog/DS_ESTIMATION_POPULATION", fields: ["modified"], note: new INSEE population estimates by department (1 January)}
   france/insee_populations_legales:   # INSEE Melodi catalogue: legal populations by commune (next census year each December)
