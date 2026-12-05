@@ -23275,11 +23275,13 @@
    "colors": {
     "Ikke medlem af Folkekirken": "#857b6c",
     "Medlem af Folkekirken": "#2f5fbf",
+    "Medlemmer i Den norske kyrkja": "#2f5fbf",
     "Medlemmer og tilhørige i Dnk": "#2f5fbf",
     "Not a member of the Church of Norway (population minus members)": "#857b6c"
    },
    "family": {
     "Medlem af Folkekirken": "rel_lutheran",
+    "Medlemmer i Den norske kyrkja": "rel_lutheran",
     "Medlemmer og tilhørige i Dnk": "rel_lutheran"
    },
    "residual": []

@@ -1174,3 +1174,10 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 2. Los recuentos son estimaciones publicadas en miles con decimales; se muestran como personas (4 933 333). Opciones: A (aplicada) tal cual, con la advertencia de Statistik Austria en la nota; B) mostrar solo porcentajes para esta fuente.
 3. «Otras iglesias cristianas» (4,3 %) no se publica aparte: se muestra como «Not published (other Christian churches)» = subtotal «Christentum» menos católicos, evangélicos y ortodoxos. Opciones: A (aplicada); B) mostrar solo «Christentum» entero (perdería el detalle católico/evangélico/ortodoxo).
 **Recomendación**: A en los tres.
+
+## Q139 — Noruega, religión en 2000: miembros de la Iglesia de Noruega a 1-7-1999 (no bloquea) · ABIERTA · 2026-12-05
+**Contexto**: para el extremo de 2000 de Noruega solo hay la afiliación a la Iglesia de Noruega: SSB, publicación del 4-10-2000, tabla 2: 3 832 666 miembros a 1 de julio de 1999, «86,2 % de la población», solo país y obispados (no hay municipios ni condados). Añadido a nivel de país en la variante «Membership of the national church», igual que el dato actual (Q106).
+**Puntos a confirmar**:
+1. El resto («no miembro») es la **población del 1-1-1999 (StatBank 07459) menos los miembros**: dos tablas distintas de SSB, pero es exactamente la población con la que SSB calcula su 86,2 % (el script lo comprueba y falla si no cuadra). Opciones: A (aplicada) mostrarlo así; B) no mostrar nada de Noruega en 2000 en el modo Religión.
+2. La misma publicación da los miembros de las comunidades **fuera** de la Iglesia de Noruega a 1-1-2000 por comunidad (islam 49 633, católicos 42 598, Human-Etisk Forbund 67 950…). No se han usado: mezclarían fechas (1-7-1999 y 1-1-2000) y poblaciones, como en Q106.2. ¿Mostrarlos junto a la Iglesia de Noruega cuando respondas a Q106.2?
+**Recomendación**: A en el 1; el 2, lo que decidas en Q106.2.

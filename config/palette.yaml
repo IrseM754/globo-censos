@@ -856,7 +856,7 @@ modes:
   religion__national_church_membership:   # Denmark (Folkekirken, DST KM6/KM1), Norway (Church of Norway, SSB 12026)
     lightness_spread: 0
     hue_spread: 0
-    sources: [danmark/dst_church, danmark/dst_church_quarterly, norge/ssb_church_members]
+    sources: [norge/ssb_church_members1999, danmark/dst_church, danmark/dst_church_quarterly, norge/ssb_church_members]
     rules:
       - ["Member of National Church|Members of the Church of Norway", rel_lutheran]
       - ["Not member of National Church|Not a member of the Church of Norway.*", "#857b6c"]   # not members: every other religion and none, like Zensus 2022 "Other, none, not stated"

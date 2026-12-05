@@ -54517,6 +54517,14 @@ norge/ssb_church_members:
   - en: Not a member of the Church of Norway (population minus members)
     original: Not a member of the Church of Norway (population minus members)
     status: ok
+norge/ssb_church_members1999_timeline:
+  national_church_membership:
+  - en: Members of the Church of Norway
+    original: Medlemmer i Den norske kyrkja
+    status: ok
+  - en: Not a member of the Church of Norway (population minus members)
+    original: Not a member of the Church of Norway (population minus members)
+    status: ok
 norge/ssb_timeline:
   citizenship_country:
   - en: Afghanistan

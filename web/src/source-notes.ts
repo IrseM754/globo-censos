@@ -74,6 +74,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "danmark/dst_church", note: "note.dst_church" },
   { source: "danmark/dst_church_quarterly", note: "note.dst_church" },
   { source: "norge/ssb_church_members", note: "note.ssb_church_members" },
+  { source: "norge/ssb_church_members1999_timeline", note: "note.ssb_church_members1999" },
   { source: "portugal/ine_foreign_residents", note: "note.ine_foreign_residents" },
   { source: "luxembourg/statec_communes", note: "note.statec_communes" },
   { source: "eire/cso_census_timeline", note: "note.cso_census_timeline" },
